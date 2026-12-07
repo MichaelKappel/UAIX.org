@@ -1218,6 +1218,10 @@
           },
           "boundary": {
             "type": "string"
+          },
+          "operationUrl": {
+            "type": "string",
+            "description": "Configured Create URL for Create; unified Update operation URL for repair. canonicalSetupUrl remains the reviewed configuration reference."
           }
         },
         "required": [
@@ -1237,7 +1241,8 @@
           "wizardClientUrl",
           "guidanceUrl",
           "requiredAgentCapabilities",
-          "boundary"
+          "boundary",
+          "operationUrl"
         ],
         "additionalProperties": false
       },

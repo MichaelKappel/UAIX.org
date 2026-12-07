@@ -234,7 +234,7 @@ $renderItems = static function (
             </div>
         </div>
     </div>
-    <div class="site-footer__meta"><div class="uaix-container site-footer__meta-inner"><p><?= $escape($t('UAIX is the public standards and publication site for UAI and the current UAI-1 release.')) ?></p><p>Native PHP publication · deployment <?= $escape((string) ($site['deployment_version'] ?? '2026.12.06.50')) ?> · <a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/agent-discovery.html" lang="en">Agent discovery (English)</a> · <a href="/docs/project-types/authoritative-answers.html" lang="en">Authoritative answers (English)</a></p></div></div>
+    <div class="site-footer__meta"><div class="uaix-container site-footer__meta-inner"><p><?= $escape($t('UAIX is the public standards and publication site for UAI and the current UAI-1 release.')) ?></p><p>Native PHP publication · deployment <?= $escape((string) ($site['deployment_version'] ?? '2026.12.06.51')) ?> · <a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/agent-discovery.html" lang="en">Agent discovery (English)</a> · <a href="/docs/project-types/authoritative-answers.html" lang="en">Authoritative answers (English)</a></p></div></div>
 </footer>
 <script src="/assets/js/navigation.js?v=<?= $escape((string) ($site['navigation_asset_version'] ?? '')) ?>" defer></script>
 </body>

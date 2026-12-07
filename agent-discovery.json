@@ -1,6 +1,6 @@
 {
   "format": "uaix.public-capability-catalog.v1",
-  "deployment_version": "2026.12.06.48",
+  "deployment_version": "2026.12.06.51",
   "standard_version": "UAI-1 1.0",
   "origin": "https://uaix.org",
   "publication_status": "deployment candidate; production not verified",
@@ -404,7 +404,7 @@
   },
   "agent_setup_entry": {
     "format": "uaix.agent-setup-entry.v1",
-    "version": "1.1.5",
+    "version": "1.1.6",
     "instructionsUrl": "https://uaix.org/agent-setup.txt",
     "configurationUrl": "https://uaix.org/memory-setup-contract.json",
     "projectCatalogUrl": "https://uaix.org/assets/project-types/project-types.json",
@@ -445,7 +445,7 @@
       "persona-safety-overlay": "https://uaix.org/assets/agent-setup-guidance/persona-safety-overlay.txt",
       "loops": "https://uaix.org/assets/agent-setup-guidance/loops.txt"
     },
-    "instructionSha256": "fe785654454946208a02a41167dc71600c99bc8c0c217bc0c3c36c1f1f503a32",
+    "instructionSha256": "7dcfc55ec3e1c2a997a24422fafb15bdd7b4f7c109597317bc252328c7f6b04d",
     "roleOptionsUrl": "https://uaix.org/assets/project-types/role-options.json",
     "updateGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
     "updateGuidanceSha256": "bb989764c4b8ad69d5b081a0cc4e53a723cff165586c11ee96f61bfd0abaa95e",
@@ -463,7 +463,7 @@
       "add-agent-type": "dcb10a1f9e0daa0eb9f618aa6c2e522ff898c6bc2fbb38685b1034e8b4773f72",
       "add-project-type": "b715e28038b20d31636911ce0542a16c4349a781e9d04552d4cdbbdb1b5db0c0",
       "update": "bb989764c4b8ad69d5b081a0cc4e53a723cff165586c11ee96f61bfd0abaa95e",
-      "create": "fe785654454946208a02a41167dc71600c99bc8c0c217bc0c3c36c1f1f503a32",
+      "create": "7dcfc55ec3e1c2a997a24422fafb15bdd7b4f7c109597317bc252328c7f6b04d",
       "restore-from-handoff": "29e7bb60a54a8399a769e80b5308ce059142163f1d86422bd2ee4e69bb5aa7d2",
       "reinforce-and-clean-for-pre-handoff": "0981791a1f3d12eb6ad16bd8b56b31e99b60d4ac487d00a4418d48430b0c77b5"
     },
@@ -471,8 +471,8 @@
     "individualWorkGuidanceSha256": "1ea13b1ef8d436c7e920f39412de812ac47c70400bfb21e63dd7c5f02937217c",
     "sessionHandoff": {
       "format": "uaix.session-handoff-prompts.v1",
-      "pageUrl": "https://uaix.org/docs/project-types/session-handoff-prompts.html",
-      "notSetupOperations": true,
+      "pageUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+      "notSetupOperations": false,
       "prompts": [
         {
           "id": "finish-project",
@@ -501,7 +501,15 @@
     "referenceOnly": false,
     "requiresAdditionalHumanFormAfterGeneratedPrompt": false,
     "urlOnlySupported": true,
-    "fullPromptOptional": true
+    "fullPromptOptional": true,
+    "operationBuilderUrls": {
+      "create": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=create",
+      "add-agent-type": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type",
+      "add-project-type": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-project-type",
+      "update": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=update",
+      "restore-from-handoff": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff",
+      "reinforce-and-clean-for-pre-handoff": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"
+    }
   },
   "setup_builder_ux": {
     "intentFirst": true,

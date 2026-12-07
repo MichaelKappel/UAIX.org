@@ -1,6 +1,6 @@
 {
   "format": "uaix.ai-memory.integration-config.v1",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "wizardVersion": "uai-ai-memory-wizard@3",
   "source": {
     "optionsSha256": "8049ca97f1c201c578e5c63b4a155227e8a3ef267942f3de5272dc5cb85665b3",
@@ -509,7 +509,7 @@
     }
   ],
   "scope": "Ordinary setup URL Builder options including public project-type planning. Specialized Wizard profiles, actual file generation, local book details and role attachment remain in the canonical Wizard/receiving agent; no private inputs.",
-  "modeIsUrlParameter": false,
+  "modeIsUrlParameter": true,
   "workflows": {
     "create": [
       "The configured URL alone is a complete agent entry for its operation; the full prompt is optional. Read the exact supplied URL and honor its public configuration values; resolve only delegated choices from local evidence. No extra prompt, form, JavaScript or MCP is required by the receiving agent. A request to read or explain a URL is not authorization to modify files. Private names, custom descriptions and task notes must stay in local context or the optional full prompt, never in a URL. Identify authorized destination and actual project purpose, artifact and code scope. Inspect existing instructions and root .uai locally. If present, use Update, not Create.",
@@ -567,7 +567,7 @@
   ],
   "agentEntry": {
     "format": "uaix.agent-setup-entry.v1",
-    "version": "1.1.5",
+    "version": "1.1.6",
     "instructionsUrl": "https://uaix.org/agent-setup.txt",
     "configurationUrl": "https://uaix.org/memory-setup-contract.json",
     "projectCatalogUrl": "https://uaix.org/assets/project-types/project-types.json",
@@ -608,7 +608,7 @@
       "persona-safety-overlay": "https://uaix.org/assets/agent-setup-guidance/persona-safety-overlay.txt",
       "loops": "https://uaix.org/assets/agent-setup-guidance/loops.txt"
     },
-    "instructionSha256": "fe785654454946208a02a41167dc71600c99bc8c0c217bc0c3c36c1f1f503a32",
+    "instructionSha256": "7dcfc55ec3e1c2a997a24422fafb15bdd7b4f7c109597317bc252328c7f6b04d",
     "roleOptionsUrl": "https://uaix.org/assets/project-types/role-options.json",
     "updateGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
     "updateGuidanceSha256": "bb989764c4b8ad69d5b081a0cc4e53a723cff165586c11ee96f61bfd0abaa95e",
@@ -626,7 +626,7 @@
       "add-agent-type": "dcb10a1f9e0daa0eb9f618aa6c2e522ff898c6bc2fbb38685b1034e8b4773f72",
       "add-project-type": "b715e28038b20d31636911ce0542a16c4349a781e9d04552d4cdbbdb1b5db0c0",
       "update": "bb989764c4b8ad69d5b081a0cc4e53a723cff165586c11ee96f61bfd0abaa95e",
-      "create": "fe785654454946208a02a41167dc71600c99bc8c0c217bc0c3c36c1f1f503a32",
+      "create": "7dcfc55ec3e1c2a997a24422fafb15bdd7b4f7c109597317bc252328c7f6b04d",
       "restore-from-handoff": "29e7bb60a54a8399a769e80b5308ce059142163f1d86422bd2ee4e69bb5aa7d2",
       "reinforce-and-clean-for-pre-handoff": "0981791a1f3d12eb6ad16bd8b56b31e99b60d4ac487d00a4418d48430b0c77b5"
     },
@@ -634,8 +634,8 @@
     "individualWorkGuidanceSha256": "1ea13b1ef8d436c7e920f39412de812ac47c70400bfb21e63dd7c5f02937217c",
     "sessionHandoff": {
       "format": "uaix.session-handoff-prompts.v1",
-      "pageUrl": "https://uaix.org/docs/project-types/session-handoff-prompts.html",
-      "notSetupOperations": true,
+      "pageUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+      "notSetupOperations": false,
       "prompts": [
         {
           "id": "finish-project",
@@ -664,7 +664,15 @@
     "referenceOnly": false,
     "requiresAdditionalHumanFormAfterGeneratedPrompt": false,
     "urlOnlySupported": true,
-    "fullPromptOptional": true
+    "fullPromptOptional": true,
+    "operationBuilderUrls": {
+      "create": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=create",
+      "add-agent-type": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type",
+      "add-project-type": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-project-type",
+      "update": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=update",
+      "restore-from-handoff": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff",
+      "reinforce-and-clean-for-pre-handoff": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"
+    }
   },
   "operations": [
     {
@@ -673,7 +681,8 @@
       "description": "Create project memory from actual evidence.",
       "guidanceUrl": "https://uaix.org/agent-setup.txt",
       "requiresExistingProject": false,
-      "requiresEnabledMultiAgent": false
+      "requiresEnabledMultiAgent": false,
+      "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=create"
     },
     {
       "id": "add-agent-type",
@@ -681,7 +690,8 @@
       "description": "Extend an existing agent with one additional approved type; work prompts select the active type.",
       "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt",
       "requiresExistingProject": true,
-      "requiresEnabledMultiAgent": true
+      "requiresEnabledMultiAgent": true,
+      "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type"
     },
     {
       "id": "add-project-type",
@@ -689,7 +699,8 @@
       "description": "Extend an existing project with one additional type.",
       "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/add-project-type.txt",
       "requiresExistingProject": true,
-      "requiresEnabledMultiAgent": false
+      "requiresEnabledMultiAgent": false,
+      "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-project-type"
     },
     {
       "id": "update",
@@ -697,7 +708,8 @@
       "description": "Repair and refresh existing memory.",
       "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
       "requiresExistingProject": true,
-      "requiresEnabledMultiAgent": false
+      "requiresEnabledMultiAgent": false,
+      "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=update"
     },
     {
       "id": "restore-from-handoff",
@@ -706,7 +718,8 @@
       "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/open-project.txt",
       "requiresExistingProject": true,
       "requiresEnabledMultiAgent": false,
-      "operationKind": "session-handoff"
+      "operationKind": "session-handoff",
+      "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff"
     },
     {
       "id": "reinforce-and-clean-for-pre-handoff",
@@ -715,15 +728,18 @@
       "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
       "requiresExistingProject": true,
       "requiresEnabledMultiAgent": false,
-      "operationKind": "session-handoff"
+      "operationKind": "session-handoff",
+      "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"
     }
   ],
   "urlOnlyEntry": {
     "supported": true,
     "fullPromptOptional": true,
-    "create": "Canonical configured Wizard URL; visible and machine-readable server-rendered selection and guidance digest.",
-    "existing": "Operation-specific guidance URL; optional public role or project ID, including explicit __custom__ role sentinel.",
+    "create": "Localized builder URL with operation=create and public selections; server-rendered prompt and machine-readable configuration.",
+    "existing": "Localized builder URL with operation and applicable public role/project ID. Existing configuration is preserved.",
     "privateInputs": "Only local conversation or optional full prompt; never URL.",
-    "handoff": "Use existing approved configuration. No new configuration or upload."
+    "handoff": "Use existing approved configuration. No new configuration or upload.",
+    "humanPromptBuilderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+    "canonicalConfigurationReference": "operation=create carries the reviewed configuration; existing operation URLs do not reset it. API mode=update returns the complete configuration reference and separate operationUrl."
   }
 }

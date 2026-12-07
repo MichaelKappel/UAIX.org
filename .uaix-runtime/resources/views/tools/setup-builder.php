@@ -45,12 +45,54 @@ $requestedOperation = $_GET['operation'] ?? null;
 if (is_string($requestedOperation) && in_array($requestedOperation, array_column($promptModes, 'id'), true)) {
     $defaultPromptMode = $requestedOperation;
 }
+$tag = strtolower((string) ($locale->tag ?? 'en-us'));
+$builderUrl = 'https://uaix.org/'.$tag.'/tools/ai-memory-setup-url-builder/';
+$operation = array_column($promptModes, null, 'id')[$defaultPromptMode];
+$roleCatalogForUrl = json_decode(file_get_contents(dirname(__DIR__,4).'/assets/project-types/role-options.json'),true,64,JSON_THROW_ON_ERROR);
+$public = ['operation'=>$defaultPromptMode,'locale'=>$tag,'urlOnlySupported'=>true,'fullPromptOptional'=>true,'guidanceUrl'=>$operation['guidanceUrl'],'invalidParameters'=>[]];
+$query = ['operation'=>$defaultPromptMode];
+$allowed = ['operation'];
+if (isset($_GET['operation']) && $_GET['operation'] !== $defaultPromptMode) $public['invalidParameters'][]='operation';
+if ($defaultPromptMode === 'create') {
+    $allowed = array_merge($allowed,['memory','project','code','role'],array_column($agentContract['features'],'queryParameter'));
+    $memory = $_GET['memory'] ?? '';
+    $public['memory']='none';
+    foreach ($agentContract['memoryOptions'] as $m) if ($memory === $m['queryValue']) $public['memory']=$m['id'];
+    if (!in_array($memory,array_column($agentContract['memoryOptions'],'queryValue'),true)) $public['invalidParameters'][]='memory';
+    elseif ($memory !== '') $query['memory']=$memory;
+    $public['features']=[];
+    foreach ($agentContract['features'] as $f) {
+        $key=$f['queryParameter']; $value=$_GET[$key]??($f['default']?'1':'0');
+        if (!in_array($value,['0','1'],true)) $public['invalidParameters'][]=$key;
+        $public['features'][$f['id']]=$value==='1';
+        if ($value==='1'||$f['default']) $query[$key]=$value==='1'?'1':'0';
+    }
+    if ($public['features']['persona-safety-overlay']&&!$public['features']['advanced-persona']) $public['invalidParameters'][]='persona-safety-overlay';
+    $public['projectTypes']=[]; $public['codeScope']=null;
+    if (isset($_GET['project'])) { $ids=is_string($_GET['project'])?explode(',',$_GET['project']):[]; if (!$ids||array_diff($ids,$agentContract['projectTypeIds'])||count(array_unique($ids))!==count($ids)) $public['invalidParameters'][]='project'; else {$public['projectTypes']=$ids;$query['project']=implode(',',$ids);} }
+    if ($public['projectTypes']) { $code=$_GET['code']??'auto'; if(in_array($code,['auto','yes','no'],true)) {$public['codeScope']=$code;$query['code']=$code;} else $public['invalidParameters'][]='code'; } elseif(isset($_GET['code'])) $public['invalidParameters'][]='code';
+    if (isset($_GET['role'])) { $role=$_GET['role']; $allowedRoles=array_filter(array_keys($roleCatalogForUrl['roles']),fn($id)=>str_starts_with($id,'common.')); foreach($public['projectTypes'] as $id) $allowedRoles=array_merge($allowedRoles,$roleCatalogForUrl['projectRoleIds'][$id]??[]); if (!$public['features']['multi-agent']||!is_string($role)||($role!=='__custom__'&&!in_array($role,$allowedRoles,true))) $public['invalidParameters'][]='role'; else {$public['role']=$role;$query['role']=$role;} }
+} elseif ($defaultPromptMode === 'add-agent-type') {
+    $allowed[]='role'; if(isset($_GET['role'])) { $role=$_GET['role']; if(!is_string($role)||($role!=='__custom__'&&!isset($roleCatalogForUrl['roles'][$role]))) $public['invalidParameters'][]='role'; else {$public['role']=$role;$query['role']=$role;} }
+} elseif ($defaultPromptMode === 'add-project-type') {
+    $allowed[]='project'; if(isset($_GET['project'])) { $type=$_GET['project']; if(!is_string($type)||!in_array($type,$agentContract['projectTypeIds'],true)) $public['invalidParameters'][]='project'; else {$public['projectType']=$type;$query['project']=$type;} }
+}
+$allKeys=array_merge(['operation','role','project','code','memory'],array_column($agentContract['features'],'queryParameter'));
+$seen=[]; foreach(explode('&',(string)($_SERVER['QUERY_STRING']??'')) as $pair) { if($pair==='')continue; $key=urldecode(explode('=',$pair,2)[0]); if(in_array($key,$allKeys,true)){if(isset($seen[$key])||!in_array($key,$allowed,true))$public['invalidParameters'][]=$key;$seen[$key]=true;} elseif(in_array(explode('[',$key,2)[0],$allKeys,true))$public['invalidParameters'][]='ambiguous-public-key'; }
+$public['invalidParameters']=array_values(array_unique($public['invalidParameters']));
+$public['selectionValid']=!$public['invalidParameters'];
+$public['url']=$builderUrl.'?'.http_build_query($query,'','&',PHP_QUERY_RFC3986);
+$public['privateInputs']='Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed.';
+$guidancePath=parse_url($operation['guidanceUrl'],PHP_URL_PATH);
+$guidance=file_get_contents(dirname(__DIR__,4).$guidancePath);
+$serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflicting public selection parameters before execution.\n\n').$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve reviewed settings for existing-project operations.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".$guidance."\n\n".implode("\n\n",$agentContract['workflows'][$defaultPromptMode]);
 ?>
 <section
     class="uaix-memory-setup-url-builder"
     data-memory-setup-url-builder
     data-memory-setup-options="<?= Escaper::attribute(Json::encode($setupOptions)) ?>"
-    data-wizard-target-url="<?= $attribute($wizardUrl ?? '') ?>"
+    data-wizard-target-url="<?= $attribute($builderUrl) ?>"
+    data-public-selection="<?= $attribute(Json::encode($public)) ?>"
     data-copy-success="<?= $attribute($translate('Copied')) ?>"
     data-copy-failed="<?= $attribute($translate('Copy unavailable')) ?>"
     data-prompt-copy-success="<?= $attribute($translate('Prompt copied')) ?>"
@@ -110,7 +152,7 @@ if (is_string($requestedOperation) && in_array($requestedOperation, array_column
             </p>
         </fieldset>
 
-        <div data-create-only>
+        <div data-create-only <?= $defaultPromptMode==='create'?'':'hidden inert' ?>>
         <p class="uaix-memory-wizard__hint" data-setup-defaults><?= Escaper::html($flow[1]) ?></p>
         <fieldset class="uaix-project-selector" data-uaix-project-selector data-simple-project-selector data-project-controls-state="pending">
             <legend><?= $slabel(0) ?></legend>
@@ -118,6 +160,7 @@ if (is_string($requestedOperation) && in_array($requestedOperation, array_column
             <label data-simple-custom hidden><?= $slabel(8) ?><input data-project-custom maxlength="240" autocomplete="off"></label>
             <details class="uaix-simple-details" data-simple-project-more hidden><summary><?= $slabel(2) ?></summary>
 
+                <label><?= $slabel(3) ?><select multiple data-project-additional aria-label="<?= $attribute($sl[3]) ?>"><?php $projectOptions(); ?></select></label>
                 <label><?= $slabel(4) ?><select data-project-code><option value="auto"><?= $slabel(5) ?></option><option value="no"><?= $slabel(6) ?></option><option value="yes"><?= $slabel(7) ?></option></select></label>
             </details>
             <p role="alert" data-project-init-warning><?= $slabel(33) ?></p>
@@ -144,7 +187,7 @@ if (is_string($requestedOperation) && in_array($requestedOperation, array_column
                             name="uaix-memory-setup-url-memory"
                             value="<?= $attribute($queryValue) ?>"
                             data-memory-url-memory="<?= $attribute($memoryId) ?>"
-                            <?= $memoryId === 'none' ? 'checked' : '' ?>
+                            <?= $memoryId === ($public['memory'] ?? 'none') ? 'checked' : '' ?>
                         >
                         <span>
                             <strong><?= $text((string) ($memoryOption['label'] ?? $memoryId)) ?></strong>
@@ -172,7 +215,7 @@ if (is_string($requestedOperation) && in_array($requestedOperation, array_column
                             type="checkbox"
                             value="<?= $attribute($featureId) ?>"
                             data-memory-url-feature="<?= $attribute($featureId) ?>"
-                            <?= !empty($featureOption['default_selected']) ? 'checked' : '' ?>
+                            <?= ($public['features'][$featureId] ?? !empty($featureOption['default_selected'])) ? 'checked' : '' ?>
                         >
                         <span>
                             <strong><?= $text((string) ($featureOption['label'] ?? $featureId)) ?></strong>
@@ -207,28 +250,29 @@ if (is_string($requestedOperation) && in_array($requestedOperation, array_column
           'zh-cn'=>['需要修复或更改什么？（可选）', '留空即可全面检查并修复记忆。', '代理更新链接', '复制代理链接', '将此链接发送给代理以修复现有记忆。']];
         $ul=$updateLabels[strtolower((string) ($locale->tag ?? 'en-us'))] ?? $updateLabels['en-us'];
         ?>
-        <fieldset class="uaix-project-selector" data-update-only hidden inert>
+        <fieldset class="uaix-project-selector" data-update-only <?= $defaultPromptMode==='update'?'':'hidden inert' ?>>
             <legend><?= Escaper::html($ul[0]) ?></legend>
             <textarea aria-label="<?= $attribute($ul[0]) ?>" data-update-request maxlength="1000" rows="3" placeholder="<?= $attribute($ul[1]) ?>" disabled autocomplete="off"></textarea>
         </fieldset>
-        <fieldset class="uaix-project-selector" data-add-agent-only hidden inert>
+        <fieldset class="uaix-project-selector" data-add-agent-only <?= $defaultPromptMode==='add-agent-type'?'':'hidden inert' ?>>
             <legend><?= $text('Agent type to add') ?></legend>
             <label><?= $text('Existing agent (optional if known)') ?><input data-add-agent-target maxlength="120" autocomplete="off" disabled></label>
             <label><?= $text('Agent type (optional if known)') ?><select data-add-agent-role disabled><option value=""><?= $text('Let my agent identify the role') ?></option><?php foreach ($roleCatalog['roles'] as $id=>$role): ?><option value="<?= $attribute($id) ?>"><?= $text($role['label']) ?></option><?php endforeach; ?><option value="__custom__"><?= $text('Other role') ?></option></select></label>
             <label data-add-agent-custom-row hidden><?= $text('Role name') ?><input data-add-agent-custom maxlength="120" autocomplete="off" disabled></label>
             <small><?= $text('Requires Multi-Agent. Add one type at a time; existing types stay available. The work prompt selects the active type.') ?></small>
         </fieldset>
-        <fieldset class="uaix-project-selector" data-add-project-only hidden inert>
+        <fieldset class="uaix-project-selector" data-add-project-only <?= $defaultPromptMode==='add-project-type'?'':'hidden inert' ?>>
             <legend><?= $text('Project type to add') ?></legend>
             <select aria-label="<?= $attribute($translate('Project type to add')) ?>" data-add-project-type disabled><option value=""><?= $slabel(1) ?></option><?php $projectOptions(); ?></select>
             <label data-add-project-custom-row hidden><?= $slabel(8) ?><input data-add-project-custom maxlength="240" autocomplete="off" disabled></label>
             <small><?= $text('Your existing project type and settings are preserved.') ?></small>
         </fieldset>
-        <p data-handoff-only hidden class="uaix-memory-wizard__hint"><?= $text('Use the attached project handoff or authorized workspace. Recover its existing settings; no new project configuration is needed.') ?></p>
-        <div data-project-gated-controls hidden inert>
+        <p data-handoff-only <?= ($operation['operationKind']??'')==='session-handoff'?'':'hidden' ?> class="uaix-memory-wizard__hint"><?= $text('Use the attached project handoff or authorized workspace. Recover its existing settings; no new project configuration is needed.') ?></p>
+        <p role="alert" data-invalid-selection <?= $public['selectionValid'] ? 'hidden' : '' ?>><?= $text('Invalid or conflicting URL selections. Review and change the form before copying.') ?></p>
+        <div data-project-gated-controls>
         <label class="uaix-memory-wizard__setup-url-output">
             <span><?= $text('Agent setup URL') ?></span>
-            <input type="url" readonly data-memory-setup-url value="">
+            <input type="url" readonly data-memory-setup-url value="<?= $attribute($public['url']) ?>">
             <small><?= Escaper::html($flow[2]) ?></small>
         </label>
         <div class="uaix-memory-setup-url-builder__actions">
@@ -237,22 +281,20 @@ if (is_string($requestedOperation) && in_array($requestedOperation, array_column
         </div>
         <label class="uaix-memory-setup-url-builder__prompt-output">
             <span><?= $text('Tailored agent prompt') ?> (<?= $text('optional') ?>)</span>
-            <textarea readonly rows="24" wrap="soft" spellcheck="false" data-memory-setup-prompt></textarea>
+            <textarea readonly rows="24" wrap="soft" spellcheck="false" data-memory-setup-prompt><?= Escaper::html($serverPrompt) ?></textarea>
         </label>
         <div class="uaix-memory-setup-url-builder__actions">
             <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-prompt disabled><?= $text('Copy prompt') ?></button>
             <span aria-live="polite" data-memory-setup-prompt-status></span>
         </div>
-        <details class="uaix-memory-wizard__hint" data-setup-url-reference>
-            <summary><?= $text('Advanced wizard') ?></summary>
-            <a class="uaix-memory-setup-url-builder__open" data-memory-open-wizard aria-disabled="true"><?= $text('Open configured wizard') ?></a>
-        </details>
+
         </div>
     </div>
 </section>
-<p class="uaix-project-type-documentation"><a href="/uaix-project-types.html">Universal project types</a> · <a href="/assets/project-types/project-types.json">Project type registry (JSON)</a> · deployment 2026.12.06.50</p>
+<p class="uaix-project-type-documentation">deployment 2026.12.06.51</p>
+<script type="application/json" data-agent-url-only-entry><?= json_encode($public,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR) ?></script>
 <link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.39">
 <script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/native-interface.js?v=2026.12.06.47" defer></script>
-<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.48" defer></script>
+<script src="/assets/project-types/native-interface.js?v=2026.12.06.51" defer></script>
+<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.51" defer></script>

@@ -13,6 +13,8 @@ DirectoryIndex index.php
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
+    RewriteRule ^docs/project-types/project-member-setup\.html$ /en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type [R=302,L,NE]
+    RewriteRule ^docs/project-types/session-handoff-prompts\.html$ /en-us/tools/ai-memory-setup-url-builder/ [R=302,L,NE]
     # Private project memory: deny before redirects and public-file shortcuts.
     RewriteRule (^|/)\.uai(?:/|$) - [F,L,NC]
     RewriteRule (^|/)[^/]*\.uai(?:/|$) - [F,L,NC]

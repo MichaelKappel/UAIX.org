@@ -158,3 +158,7 @@ Add Agent Type extends the approved set one type per operation (existing identic
 ## Source review release 2026.12.06.50
 
 Added localized Source and Contributions pages and footer links, and prepared a narrowly allowlisted review candidate outside the deployment root. Ownership, contributor rights, dependency compatibility and publication approval remain blocked pending upstream evidence. The independent-agent gate remains blocked; public retrieval still shows .39 and four operations. Preserve private memory and URL-only support.
+
+## Unified prompt builder and public dogfooding
+
+All six setup intents must generate localized builder URLs with round-trip public selections, a server-rendered agent entry and one optional prompt. Public-safe project memory stays visible; audit sensitive files individually. Production and independent-agent acceptance require actual evidence.

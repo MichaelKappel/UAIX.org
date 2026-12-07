@@ -31,7 +31,7 @@ final class ArchitecturePublication
         'guides/chatbot-access', 'guides/agent-capability-ladder', 'guides/agent-consent-boundaries',
         'guides/agent-communication-operating-model', 'ai-memory', 'ai-memory/multi-agent-workloads',
         'guides/swarm-failure-and-recovery', 'tools/ai-memory-package-wizard',
-        'tools/ai-memory-setup-url-builder', 'tools/validator', 'tools/api-reference',
+        'tools/validator', 'tools/api-reference',
         'tools/conformance-pack', 'specification/agent-file-handoff', 'implementations',
         'implementations/wordpress-reference', 'implementations/dotnet-bridge', 'roadmap',
         'governance/changelog', 'governance/accessibility',

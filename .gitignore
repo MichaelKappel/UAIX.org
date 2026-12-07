@@ -1,0 +1,10 @@
+# Public-safe typed memory is tracked; these operator/private categories are not new public contributions.
+.uai/private/
+.uai/reports/
+.uai/deployment/
+.uaix-runtime/var/cache/*
+!.uaix-runtime/var/cache/.keep
+*.env
+.env
+UAIX.org-*-root-deployment.zip
+UAIX-source-review-candidate-*.zip
