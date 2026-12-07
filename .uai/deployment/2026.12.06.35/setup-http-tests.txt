@@ -1,0 +1,89 @@
+PASS modern four bounded tools
+PASS schema uaix_get_memory_configuration
+PASS schema uaix_resolve_memory_setup
+PASS schema uaix_get_memory_bundle
+PASS schema uaix_get_setup_guidance
+PASS one fixed setup resource
+PASS resource exact bytes
+PASS catalog parity
+PASS default URL
+PASS Create Update exact URL parity
+PASS memory + handoff none False
+PASS memory + handoff none True
+PASS memory + handoff docs-folder False
+PASS memory + handoff docs-folder True
+PASS memory + handoff project-wiki False
+PASS memory + handoff project-wiki True
+PASS memory + handoff llmwiki-llmwikis False
+PASS memory + handoff llmwiki-llmwikis True
+PASS memory + handoff matm-memoryendpoints False
+PASS memory + handoff matm-memoryendpoints True
+PASS memory + handoff matm False
+PASS memory + handoff matm True
+PASS starter inventory project-ai-memory
+PASS actual shard response hash project-ai-memory
+PASS starter inventory project-handoff
+PASS actual shard response hash project-handoff
+PASS starter inventory agent-session-memory
+PASS actual shard response hash agent-session-memory
+PASS starter inventory onboarding-memory
+PASS actual shard response hash onboarding-memory
+PASS starter inventory decision-memory
+PASS actual shard response hash decision-memory
+PASS starter inventory external-handoff-memory
+PASS actual shard response hash external-handoff-memory
+PASS starter inventory incident-audit-memory
+PASS actual shard response hash incident-audit-memory
+PASS starter inventory llm-wiki-export-memory
+PASS actual shard response hash llm-wiki-export-memory
+PASS starter inventory office-assistant-memory
+PASS actual shard response hash office-assistant-memory
+PASS starter inventory executive-assistant-memory
+PASS actual shard response hash executive-assistant-memory
+PASS starter inventory personal-assistant-memory
+PASS actual shard response hash personal-assistant-memory
+PASS starter inventory chatbot-friend-memory
+PASS actual shard response hash chatbot-friend-memory
+PASS starter inventory companion-memory
+PASS actual shard response hash companion-memory
+PASS starter inventory tutor-coach-memory
+PASS actual shard response hash tutor-coach-memory
+PASS starter inventory creative-partner-memory
+PASS actual shard response hash creative-partner-memory
+PASS starter inventory household-assistant-memory
+PASS actual shard response hash household-assistant-memory
+PASS starter inventory customer-front-desk-memory
+PASS actual shard response hash customer-front-desk-memory
+PASS starter inventory general-non-project-ai-memory
+PASS actual shard response hash general-non-project-ai-memory
+PASS guidance create
+PASS guidance update
+PASS reject invalid config {'mode': 'create', 'projectName': 'PRIVATE_SENTINEL'}
+PASS reject invalid config {'mode': 'create', 'memory': None}
+PASS reject invalid config {'mode': 'create', 'memory': 'PRIVATE_SENTINEL'}
+PASS reject invalid config {'mode': 'create', 'features': {'loops': '1'}}
+PASS reject invalid config {'mode': 'create', 'features': {'persona-safety-overlay': True}}
+PASS reject invalid config {'mode': 'create', 'features': {'secret': 'PRIVATE_SENTINEL'}}
+PASS reject invalid config {'mode': 'update'}
+PASS reject invalid config {'mode': 'update', 'memory': 'none', 'features': {}}
+PASS reject invalid config {'mode': 'create', 'projectTypes': ['book', 'book']}
+PASS reject invalid config {'mode': 'create', 'projectTypes': ['PRIVATE_SENTINEL']}
+PASS reject invalid config {'mode': 'create', 'projectTypes': None}
+PASS reject invalid config {'mode': 'create', 'codeScope': 'no'}
+PASS reject invalid config {'mode': 'create', 'locale': None}
+PASS reject invalid config {'mode': 'create', 'locale': '../../private'}
+PASS reject invalid config {'mode': 'create', 'roleId': 'book.author'}
+PASS reject uaix_lookup_public_answer
+PASS reject uaix_get_memory_bundle
+PASS reject uaix_get_memory_configuration
+PASS duplicate escaped key rejected
+PASS cross origin refused
+PASS private URI refused
+PASS legacy handshake
+PASS legacy initialized notification 202
+PASS legacy tools parity
+PASS legacy and modern resolver parity
+PASS legacy ping
+PASS legacy private resource denied
+PASS legacy other tools denied
+TOTAL 88

@@ -1,0 +1,11 @@
+# UAIX.org root deployment — 2026.12.06.37
+
+Acceptance-only release. Adds two fictional clean-start Create cases and a private reviewer procedure to complement the existing .34 Update cases. Neither synthetic input includes prebuilt project memory. The receiving agent authors its own project memory. Public setup instructions, canonical profiles, human UI and portable skill v0.1.6 are unchanged. Only release metadata, current internal memory and new private evidence changed. 35 new fixture/evaluator checks (includes one check of the three real software unit test results), 27 staged HTTP delivery checks and 8 GET/HEAD private denials passed (70 checks, no double count of unit tests). 43 typed hashes verified. 2271 previous files byte-identical before the deployment manifest rebuild. No independent agent execution, production deployment or upstream source change.
+
+Deploy only with authorization. Back up the current root/configuration, stage and extract all hidden files, preserve live-only data, credentials, SSL and minimally writable protected cache. Never serve this root ZIP, private reviewer files, reports or review kit. Verify actual denial and live version. Run from extracted root with authorized network access:
+
+    python .uai/deployment/2026.12.06.37/verify-public-entry.py
+
+The fixed GET-only gate compares current release resources and both canonical profile JSON objects. Nonzero means not ready. Loopback staging results are not production. External web retrieval on Dec 7 returned older manual setup guidance; direct agent entry and repair text were unavailable to the client. Origin deployment remains unverified.
+
+After public delivery is verified, run the four existing independent cases. New Create reviewer: `.uai/deployment/2026.12.06.37/CREATE-REVIEWER-GUIDE.md`. Separate input archives `UAIX-synthetic-create-software-v2026.12.06.37.zip` and `UAIX-synthetic-create-book-v2026.12.06.37.zip`; reviewer-only manifest has their SHA-256 values. Existing Update reviewer: `.uai/deployment/2026.12.06.34/REVIEWER-GUIDE.md`. Give receiving agents only the applicable isolated project and public URL. Review real source and memory, actual edits, independent cold pickup and healthy repeat Update. No artificial control or local checker establishes host acceptance. Stop on actual delivery/host blockers; do not add speculative features.

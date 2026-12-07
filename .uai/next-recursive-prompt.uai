@@ -3,26 +3,26 @@
   "profile": "uaix.next-recursive-prompt.v1",
   "schema_version": 1,
   "activation_policy": {
-    "activation_rule": "Use for explainer or charter review feedback; human steering governs.",
+    "activation_rule": "Use for authorized continuation of current project priorities; direct user steering and actual intake take precedence.",
     "intake_precedence_rule": "Directly scan live intake and complete related new inputs before unrelated work.",
     "regeneration_rule": "Derive this plan from current typed owners after accepted work.",
     "next_prompt_visibility_rule": "Suggested Next Prompt includes Feature/improvement focus, Code/source changes and Automated tests/checks with concrete work or a bounded source-validation stop condition."
   },
   "next_loop": {
-    "objective": "Resolve concrete poster feedback.",
-    "Feature/improvement focus": "Preserve FULL VIDEO wording and click-to-load privacy.",
+    "objective": "Verify the two session handoff prompts in actual independent receiving-agent sessions after public delivery.",
+    "Feature/improvement focus": "Prove full report distribution, source links, verified private ZIP close, fresh startup and persona adaptation without prior conversation or inherited authority.",
     "Code/source changes": [
-      "Scan intake; read public-surface and thumbnail proof.",
-      "Edit the image/component/importer as needed; regenerate assets.",
-      "Preserve technical contracts and protected anchors."
+      "Verify the full Wizard in an actual browser: open draft preview at every step, edit project and roster settings, compare preview and exact downloaded draft ZIP contents, handle loading failures, preserve final review and all four operations. Never treat draft as installed or verified memory.",
+      "Verify advanced Wizard roster dropdown in actual browser, including project-filtered types, custom preservation, selected templates and review/export behavior. Preserve existing authority and separate Add Agent Type lifecycle.",
+      "Verify current public delivery first. Use the Finish and Verify Project prompt on an authorized synthetic degraded project ZIP and collect the actual returned archive, not merely a summary.",
+      "Open that archive in a fresh independent agent session using Open and Resume Project. Verify actual startup, persona/role boundaries and report retrieval before separately authorizing work."
     ],
     "Automated tests/checks": [
-      "Verify image hash, locale/keyboard/no-JS, responsive and Axe checks.",
-      "Check package bytes and clean source.",
-      "Without feedback or a defect, record no change and stop."
+      "Compare exact input/output artifact and protected hashes, root, configuration, report dispositions, owner facts and deep links; verify archive CRC, inventory, SHA-256 and fresh extraction.",
+      "Check read-only pickup, required records, applicable persona readiness, current Loops setting and persisted next prompt/stop condition. Distinguish same-agent cold read from independent host execution."
     ],
-    "stop_condition": "Verify the correction or name the missing prerequisite.",
-    "separate_pending_work": "Human review, YouTube tracks and deployment require separate evidence.",
+    "stop_condition": "Independent host acceptance completed or actual host/delivery blocker documented; do not invent work.",
+    "separate_pending_work": "Production deployment, upstream source generator, native-speaker review and independent receiving-agent acceptance remain separate evidence gates.",
     "final_response_contract": {
       "must_include": [
         "changed_behavior",
@@ -36,9 +36,24 @@
   },
   "provenance": {
     "derived_from": [
-      ".uai/public-surface.uai",
-      "resources/native/explainer-video.mjs",
-      "tests/Browser/explainer-video.spec.mjs"
+      ".uai/memory-maintenance.uai",
+      ".uai/report-synthesis.uai",
+      ".uai/progress.uai",
+      "assets/agent-setup-guidance/update.txt",
+      ".uai/deployment/2026.12.06.33/",
+      "assets/agent-setup-guidance/repair-verification.txt",
+      ".uai/deployment/2026.12.06.34/REVIEWER-GUIDE.md",
+      ".uai/deployment/2026.12.06.36/README-DEPLOYMENT.human",
+      ".uai/deployment/2026.12.06.37/CREATE-REVIEWER-GUIDE.md",
+      ".uai/deployment/2026.12.06.37/README-DEPLOYMENT.human",
+      "docs/project-types/reports/four-memory-operations.html",
+      "docs/project-types/reports/additive-agent-types.html",
+      "docs/project-types/reports/task-local-agent-activation.html",
+      "docs/project-types/reports/additive-project-type-extension.html",
+      "docs/project-types/reports/session-continuity.html",
+      "docs/project-types/reports/session-handoff-prompts.html",
+      "docs/project-types/reports/wizard-agent-type-dropdown.html",
+      "docs/project-types/reports/wizard-draft-preview.html"
     ]
   }
 }

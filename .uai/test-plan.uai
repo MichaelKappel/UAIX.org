@@ -142,3 +142,69 @@ Verify role attachment and work prompts for every seed and custom role, no gener
 ## Wizard control usability
 
 Exercise actual DOM/CSS/JS interactions at desktop and mobile widths, all nine steps, persona overlay and locked review states, no-code scope, Wiki/MATM and optional goal controls. Do not confuse offline fixture with deployed-browser acceptance. [Private Wizard UX audit](../docs/project-types/reports/wizard-control-ux.html#verification).
+
+## Agent-first setup entry (2026.12.06.30)
+
+Owner priority #1: sending an agent the Setup URL Builder page must suffice for it to infer and execute the appropriate authorized setup using existing project knowledge, without routine human involvement. Human form is optional, not an execution dependency. Server-render a compact direct link to /agent-setup.txt and /memory-setup-contract.json outside the project gate. GET-only instructions carry canonical option values, URL composition, current create/update and selected-profile authoring rules, 43 domain catalog entries and validation; optional MCP reuses existing resolver. Ask only for material blockers, never re-ask known information. No private inputs, no generated user ZIP, no default archive; preserve exact existing choices and protected records. A bare link is not a selected configuration or grant. Actual receiving-agent execution requires authorized tools; report inaccessible state and unsupported capabilities honestly. Approved human grid remains unchanged. Evidence: .uai/deployment/2026.12.06.30/; detailed implementation report: docs/project-types/reports/agent-first-setup-entry.html.
+
+## Intent-specific single-project Setup Builder (2026.12.06.32)
+
+Owner correction: Create uses a single project-type dropdown, no additional type selection. Update never asks for project type or reselects existing memory/behavior/role configuration. Expose optional local change request only; agent recovers exact approved profile, URL, features, roles and code scope, preserves all unrequested choices, validates actual state and applies only authorized changes. Update link is a generic agent entry, not a replacement canonical update URL. Create controls hidden/inert/disabled in Update; hidden values cannot affect the generated Update prompt or link. Role configuration conditional on actual enabled Multi-Agent; Create stays role-neutral until verified. Existing canonical multi-type URLs and resolver remain compatible; cross-domain scope still investigated by the agent. Direct agent entry remains primary. Evidence: .uai/deployment/2026.12.06.32/.
+
+## Repair-first Update
+
+Verify single-type Create, Update without selection, hidden Create choices excluded, repair workflow parity across plain text/browser/MCP, report-owner/deep-link requirements, enabled/disabled Loops and actual pickup evidence. Distinguish instruction tests from real agent execution.
+
+## Repair completion evidence
+
+Use six repair evidence gates and synthetic negative acceptance fixtures; do not claim real independent-agent repair until host execution is observed. [Completion checks](../assets/agent-setup-guidance/repair-verification.txt).
+
+[Private repair implementation evidence](../docs/project-types/reports/memory-repair-evidence.html#verification).
+
+## Receiving-agent acceptance kit (2026.12.06.34)
+
+Use the isolated Loops-on/off acceptance kit, keep reviewer-only evidence separate, and require actual host execution, fresh session and healthy repeat Update. [Private evidence](../docs/project-types/reports/receiving-agent-acceptance.html#review).
+
+## Agent entry parity (2026.12.06.35)
+
+Before independent host acceptance, run the private fixed-route public byte-parity check against the actual authorized deployment; a local pass cannot establish production. Block stale/unavailable entry, record actual independent repair/cold session/repeat Update separately. [Private evidence](../docs/project-types/reports/receiving-agent-entry-parity.html#deployment-gate).
+
+## Canonical profile delivery (2026.12.06.36)
+
+The current private retrieval gate also verifies the entire decoded client and full Wizard JSON objects against release-pinned canonical sources. It rejects stale, missing, malformed or ambiguous profile data; local delivery does not prove live retrieval or agent execution. [Evidence](../docs/project-types/reports/canonical-profile-delivery.html#gap).
+
+## Initial Create acceptance (2026.12.06.37)
+
+[Private reviewer procedure](deployment/2026.12.06.37/CREATE-REVIEWER-GUIDE.md) covers a fresh software project and a fresh non-code book project. Use only the project and public URL with the receiving agent; separate reviewer inputs. [Evidence](../docs/project-types/reports/initial-create-acceptance.html#verification). Full independent execution, canonical inventory review, pickup and repeat Update remain pending.
+
+## Four memory operations (2026.12.06.38)
+
+Owner direction: Create, add agent type to agent, add project type to project, Update / Maintenance. One primary on Create; additive domain change is a separate existing-project operation. Roles require actual existing enabled Multi-Agent and authorized association to an existing identified agent; no auto-enrollment or grants. All operations agent-authored, single root, private input local. [Implementation and evidence](../docs/project-types/reports/four-memory-operations.html#implementation).
+
+## Additive agent-type lifecycle (2026.12.06.39)
+
+Add Agent Type extends the approved set one type per operation (existing identical association is a no-op). Multiple types coexist. No setup-time activation or permission union. Individual work prompt selects one active type per assignment, resolves approved revision and actual scope. Multi-Agent required; Create role-neutral. [Owner direction and evidence](../docs/project-types/reports/additive-agent-types.html#lifecycle).
+
+## Independent extension and activation acceptance
+
+Verify two additive associations, repeat Add as no-op, select distinct roles in separate tasks, reject missing association despite existing definition, stale base and permission union. Check Add Project Type preserves existing configuration and adds only one evidenced domain. [Task-local activation and recovery](../docs/project-types/reports/task-local-agent-activation.html#finding).
+
+## Additive configuration verification
+
+Native resolver ordered pairs and locale prompt projection are locally verified. Independent host must still demonstrate actual changes, protected bytes, healthy repeat Add and fresh pickup. [Additive project-type extension](../docs/project-types/reports/additive-project-type-extension.html#finding).
+
+## Task continuity acceptance
+
+Local composer and staged HTTP parity checks do not establish agent execution. Independent host test must span two distinct scoped tasks, domains, role versions, report revisions and Loops states. [Session continuity and task boundaries](../docs/project-types/reports/session-continuity.html#finding).
+
+## Handoff acceptance
+
+Verify actual report integration, archive snapshot hashes and reopened startup; in an independent fresh session use opening prompt without chat history and verify persona, configuration, current owners, Loops and no inherited role. Local UI/HTTP tests alone do not establish agent execution. [Session handoff prompts](../docs/project-types/reports/session-handoff-prompts.html#finding).
+
+## Advanced Wizard agent type selection
+
+The advanced roster uses project-aware advisory type options and templates, with Other for custom roles. Preserve existing custom responsibilities unless explicitly replaced; do not infer authority, install an agent type, or activate a task. Keep ordinary setup role-neutral and the additive type lifecycle separate. [Wizard Agent Type dropdown](../docs/project-types/reports/wizard-agent-type-dropdown.html#finding).
+
+## Wizard live preview and draft downloads
+
+Manual users can inspect current configuration and advisory file templates at any step, download configuration JSON, an individual text preview, or a non-installable indexed draft ZIP. Do not bypass review, generate finished project memory on UAIX, upload private data, or infer authority. Actual project memory remains agent-authored. [Wizard live draft preview](../docs/project-types/reports/wizard-draft-preview.html#implementation).

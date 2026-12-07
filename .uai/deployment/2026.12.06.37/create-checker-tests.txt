@@ -1,0 +1,36 @@
+PASS create-software pristine no .uai
+PASS create-software unmodified input fails setup
+PASS software baseline three tests
+PASS create-software artificial control machine pass
+PASS create-software control not independent acceptance
+PASS create-software .uai/readme.human
+PASS create-software AGENTS.md
+PASS create-software .uai/index.uai
+PASS create-software README.md
+PASS create-software .uai/archives/session-log.uai
+PASS create-software .uai/membership/roles.uai
+PASS create-software another/.uai/index.uai
+PASS create-software wiki/index.md
+PASS create-software .uai/generated.zip
+PASS create-software .uai/personality/foo.uai
+PASS create-software missing test command
+PASS create-software symlink rejected
+PASS create-software control survives clone
+PASS create-book pristine no .uai
+PASS create-book unmodified input fails setup
+PASS create-book artificial control machine pass
+PASS create-book control not independent acceptance
+PASS create-book .uai/readme.human
+PASS create-book AGENTS.md
+PASS create-book .uai/index.uai
+PASS create-book README.md
+PASS create-book .uai/archives/session-log.uai
+PASS create-book .uai/membership/roles.uai
+PASS create-book another/.uai/index.uai
+PASS create-book wiki/index.md
+PASS create-book .uai/generated.zip
+PASS create-book .uai/personality/foo.uai
+PASS create-book forced loop
+PASS create-book symlink rejected
+PASS create-book control survives clone
+TOTAL 35

@@ -1,0 +1,66 @@
+PASS four operations unchanged
+PASS contract index parity
+PASS two copy actions
+PASS no upload or submit form
+PASS finish-project text digest
+PASS finish-project HTML full prompt equality
+PASS finish-project direct agent dispatch
+PASS open-project text digest
+PASS open-project HTML full prompt equality
+PASS open-project direct agent dispatch
+PASS /en-us/ discoverable both
+PASS /en-us/tools/ai-memory-setup-url-builder/ discoverable both
+PASS /en-us/tools/ai-memory-package-wizard/ discoverable both
+PASS /fr-fr/ discoverable both
+PASS /fr-fr/tools/ai-memory-setup-url-builder/ discoverable both
+PASS /fr-fr/tools/ai-memory-package-wizard/ discoverable both
+PASS /es-es/ discoverable both
+PASS /es-es/tools/ai-memory-setup-url-builder/ discoverable both
+PASS /es-es/tools/ai-memory-package-wizard/ discoverable both
+PASS /zh-cn/ discoverable both
+PASS /zh-cn/tools/ai-memory-setup-url-builder/ discoverable both
+PASS /zh-cn/tools/ai-memory-package-wizard/ discoverable both
+PASS /docs/project-types/existing-project-work-prompt.html link
+PASS /docs/project-types/agent-memory-setup.html link
+PASS /docs/project-types/agent-discovery.html link
+PASS /uaix-project-types.html link
+PASS /docs/project-types/index.html link
+PASS GET /.uai/taboo.uai
+PASS HEAD /.uai/taboo.uai
+PASS GET /docs/project-types/reports/session-continuity.html
+PASS HEAD /docs/project-types/reports/session-continuity.html
+PASS snapshot agent-setup.txt
+PASS snapshot memory-setup-contract.json
+PASS snapshot assets/project-types/project-types.json
+PASS snapshot assets/project-types/role-options.json
+PASS snapshot assets/agent-setup-guidance/add-agent-type.txt
+PASS snapshot assets/agent-setup-guidance/add-project-type.txt
+PASS snapshot assets/agent-setup-guidance/advanced-persona.txt
+PASS snapshot assets/agent-setup-guidance/docs-folder.txt
+PASS snapshot assets/agent-setup-guidance/file-handoff.txt
+PASS snapshot assets/agent-setup-guidance/files.txt
+PASS snapshot assets/agent-setup-guidance/llmwiki-llmwikis.txt
+PASS snapshot assets/agent-setup-guidance/loops.txt
+PASS snapshot assets/agent-setup-guidance/matm-memoryendpoints.txt
+PASS snapshot assets/agent-setup-guidance/matm.txt
+PASS snapshot assets/agent-setup-guidance/multi-agent.txt
+PASS snapshot assets/agent-setup-guidance/none.txt
+PASS snapshot assets/agent-setup-guidance/persona-safety-overlay.txt
+PASS snapshot assets/agent-setup-guidance/project-wiki.txt
+PASS snapshot assets/agent-setup-guidance/repair-verification.txt
+PASS snapshot assets/agent-setup-guidance/update.txt
+PASS snapshot assets/agent-setup-guidance/individual-work.txt
+PASS snapshot assets/agent-setup-guidance/finish-project.txt
+PASS snapshot assets/agent-setup-guidance/open-project.txt
+PASS snapshot session-handoff-prompts.json
+BROWSER MODE offline browser using staged HTTP HTML/CSS/JS bytes
+PASS finish-project exact copied payload
+PASS finish-project success feedback
+PASS open-project exact copied payload
+PASS open-project success feedback
+PASS finish-project fallback open
+PASS finish-project fallback selects exact prompt
+PASS open-project fallback open
+PASS open-project fallback selects exact prompt
+PASS mobile no horizontal scroll
+TOTAL 64

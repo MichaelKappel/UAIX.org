@@ -17,18 +17,18 @@
   const physicalModules = Object.freeze([
   {
     "id": "controller",
-    "integrity": "sha384-N/3TIUsXEtUkxpY1U+ViJCqOsK78ynrpGHCLaFmKREM6vx8gkiS7ls6JvUHPcq28",
-    "url": "/assets/js/memory-wizard/controller.js?v=8d8354766c2b99ae"
+    "integrity": "sha384-YgIXnIQXG9dthtZvAu+/mIOqJzbxaAEE3x4UIeKXk+JPYYuER7Q0F5PKpGgZWEFE",
+    "url": "/assets/js/memory-wizard/controller.js?v=0ddc17e9cc0d6c95"
   },
   {
     "id": "model",
-    "integrity": "sha384-Co3ME2nTQ9WiYD+4E/phC9r4G6zDf16XgtV5yKt/FgGEQoAjnrkQ1TtLgJT62ACL",
-    "url": "/assets/js/memory-wizard/model.js?v=92bcc2e6775ab057"
+    "integrity": "sha384-6RPmJoP7DxAKw95SAFw4e92OMiuHEwIgIi1xm9GoUrVCUPhdaSkgCp14N6YAAs/g",
+    "url": "/assets/js/memory-wizard/model.js?v=2a9b5a23556614c3"
   },
   {
     "id": "rendering",
-    "integrity": "sha384-FiSGguVU3lEI5g4f8X9LWemCXzDjUFYpW5VFygVyR0DU2rrAtP4SUpJT6DUMxCsb",
-    "url": "/assets/js/memory-wizard/renderer.js?v=60c750e4879b4119"
+    "integrity": "sha384-mopWTXbAu9EDwWSL90hyxI6CQ6mfR/NW2/vi9m6iVoYzDXnSHFQb7R8RNFzTBRRT",
+    "url": "/assets/js/memory-wizard/renderer.js?v=05556a098b01b737"
   },
   {
     "id": "validation",

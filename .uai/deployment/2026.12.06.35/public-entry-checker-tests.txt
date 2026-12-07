@@ -1,0 +1,64 @@
+PASS current exact staged bytes and discoverable entry
+PASS reject stale /agent-setup.txt
+PASS reject stale /assets/agent-setup-guidance/update.txt
+PASS reject stale /assets/agent-setup-guidance/repair-verification.txt
+PASS reject stale /memory-setup-contract.json
+PASS reject stale /uaix-release.json
+PASS reject stale /downloads/uaix-memory-setup-skill-v0.1.6.zip
+PASS reject wrong content type
+PASS reject old form-only builder
+PASS reject missing contract link
+PASS blocked retrieval not success
+PASS retrieval never claims execution
+PASS exact public snapshot agent-setup.txt
+PASS exact public snapshot memory-setup-contract.json
+PASS exact public snapshot assets/project-types/project-types.json
+PASS exact public snapshot assets/project-types/role-options.json
+PASS exact public snapshot assets/agent-setup-guidance/advanced-persona.txt
+PASS exact public snapshot assets/agent-setup-guidance/docs-folder.txt
+PASS exact public snapshot assets/agent-setup-guidance/file-handoff.txt
+PASS exact public snapshot assets/agent-setup-guidance/files.txt
+PASS exact public snapshot assets/agent-setup-guidance/llmwiki-llmwikis.txt
+PASS exact public snapshot assets/agent-setup-guidance/loops.txt
+PASS exact public snapshot assets/agent-setup-guidance/matm-memoryendpoints.txt
+PASS exact public snapshot assets/agent-setup-guidance/matm.txt
+PASS exact public snapshot assets/agent-setup-guidance/multi-agent.txt
+PASS exact public snapshot assets/agent-setup-guidance/none.txt
+PASS exact public snapshot assets/agent-setup-guidance/persona-safety-overlay.txt
+PASS exact public snapshot assets/agent-setup-guidance/project-wiki.txt
+PASS exact public snapshot assets/agent-setup-guidance/repair-verification.txt
+PASS exact public snapshot assets/agent-setup-guidance/update.txt
+PASS portable/plugin equality uaix-memory-setup/SKILL.md
+PASS portable/plugin equality uaix-memory-setup/references/contract.md
+PASS portable/plugin equality uaix-memory-setup/references/execution.md
+PASS portable/plugin equality uaix-memory-setup/references/local-validation.md
+PASS portable/plugin equality uaix-memory-setup/references/project-member-work.md
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/agent-setup.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/advanced-persona.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/docs-folder.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/file-handoff.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/files.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/llmwiki-llmwikis.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/loops.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/matm-memoryendpoints.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/matm.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/multi-agent.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/none.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/persona-safety-overlay.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/project-wiki.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/repair-verification.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/agent-setup-guidance/update.txt
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/project-types/project-types.json
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/assets/project-types/role-options.json
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/memory-setup-contract.json
+PASS portable/plugin equality uaix-memory-setup/references/public-guidance/snapshot.json
+PASS portable/plugin equality uaix-memory-setup/scripts/persona_check.cjs
+PASS portable/plugin equality uaix-memory-setup/scripts/validate_local.py
+PASS portable/plugin equality uaix-memory-setup/scripts/vendor/advanced-persona-contract.json
+PASS portable/plugin equality uaix-memory-setup/scripts/vendor/advanced-persona-validator.cjs
+PASS portable/plugin equality uaix-memory-setup/scripts/vendor/source.json
+PASS repair-first skill instructions
+PASS no package generator or installer reintroduced
+PASS published archive hash
+PASS plugin version
+TOTAL 63

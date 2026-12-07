@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "/mnt/data/uaix-four-operation-release/.uai/deployment/2026.12.06.38/test-builder-tail.py", line 35, in <module>
+    root=load(page,q='?operation=add-agent-type');ck(root.locator('[data-memory-prompt-mode="add-agent-type"]').is_checked() and root.locator('[data-add-agent-only]').is_visible(),'direct manual operation link');root=load(page,q='?project=book,software&code=no&memory=docs-folder&multi-agent=1');ck(root.locator('[data-project-primary]').input_value()=='book' and 'project=book&' in root.locator('[data-memory-setup-url]').input_value() and 'software' not in root.locator('[data-memory-setup-url]').input_value(),'legacy human Create link uses single primary');root.locator('[data-memory-prompt-mode="update"]').check();ck('project=' not in root.locator('[data-memory-setup-url]').input_value(),'legacy Update recovers original stored URL');root=load(page,fail=True);ck(not root.locator('[data-project-gated-controls]').is_visible() and root.locator('[data-project-init-warning]').is_visible(),'failure closed');
+  File "/mnt/data/uaix-four-operation-release/.uai/deployment/2026.12.06.38/test-builder-tail.py", line 30, in load
+    if not fail:root.locator('[data-project-controls-state="ready"]').wait_for()
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18080, in wait_for
+    self._sync(self._impl_obj.wait_for(timeout=timeout, state=state))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_locator.py", line 710, in wait_for
+    await self._frame.wait_for_selector(
+        self._selector, strict=True, timeout=timeout, state=state
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("[data-memory-setup-url-builder]").locator("[data-project-controls-state=\"ready\"]") to be visible
+    64 × locator resolved to hidden <fieldset class="uaix-project-selector" data-uaix-project-selector="" data-simple-project-selector="" data-project-controls-state="ready">…</fieldset>
+
+
+Tail navigation run timed out; no checks from this run counted. Direct operation preselection checked on actual staged HTTP; separate final browser layout smoke passed.

@@ -19,8 +19,15 @@ $attribute = static fn (mixed $value): string => Escaper::attribute(
 foreach ($setupOptions['prompt_builder']['modes'] ?? [] as $i => $mode) {
     if (($mode['id'] ?? '') === 'create') {
         $setupOptions['prompt_builder']['modes'][$i]['description'] = 'Inspect actual project artifacts, create missing required memory records, and apply code requirements only to actual code-bearing work.';
+    } elseif (($mode['id'] ?? '') === 'update') {
+        $setupOptions['prompt_builder']['modes'][$i]['description'] = 'Refresh and repair existing memory, reports and Loops.';
     }
 }
+$agentContract = json_decode(file_get_contents(dirname(__DIR__,4).'/memory-setup-contract.json'), true, 64, JSON_THROW_ON_ERROR);
+$setupOptions['agent_operations'] = ['entries'=>$agentContract['operations'], 'workflows'=>$agentContract['workflows']];
+$setupOptions['agent_update'] = ['url'=>$agentContract['agentEntry']['updateGuidanceUrl'], 'steps'=>$agentContract['workflows']['update']];
+// Add current execution guidance to the Create prompt, not to the visible form.
+$setupOptions['prompt_builder']['completion'][] = $agentContract['workflows']['create'][count($agentContract['workflows']['create'])-1];
 $promptContract = is_array($setupOptions['prompt_builder'] ?? null)
     ? $setupOptions['prompt_builder']
     : [];
@@ -30,10 +37,14 @@ $memoryOptions = is_array($setupOptions['long_term_memory_options'] ?? null)
 $featureOptions = is_array($setupOptions['feature_options'] ?? null)
     ? $setupOptions['feature_options']
     : [];
-$promptModes = is_array($promptContract['modes'] ?? null) ? $promptContract['modes'] : [];
+$promptModes = $agentContract['operations'];
 $defaultPromptMode = is_scalar($promptContract['default_mode'] ?? null)
     ? (string) $promptContract['default_mode']
     : 'create';
+$requestedOperation = $_GET['operation'] ?? null;
+if (is_string($requestedOperation) && in_array($requestedOperation, array_column($promptModes, 'id'), true)) {
+    $defaultPromptMode = $requestedOperation;
+}
 ?>
 <section
     class="uaix-memory-setup-url-builder"
@@ -46,9 +57,73 @@ $defaultPromptMode = is_scalar($promptContract['default_mode'] ?? null)
     data-prompt-copy-failed="<?= $attribute($translate('Prompt copy unavailable')) ?>"
     aria-label="<?= $attribute($translate('AI Memory Setup URL Builder')) ?>"
 >
-    <p class="uaix-project-type-documentation"><strong>Your agent creates your memory.</strong> Copy the setup prompt to your authorized agent. It inspects your project and creates or updates the actual files locally; no UAIX-generated project ZIP is required. If you need a ZIP, your agent prepares it from its own reviewed project files.</p>
+    <?php
+    $agentEntryLabels = [
+        'en-us' => ['AI agents: use existing project context and set up memory directly. No form required.', 'Agent setup instructions'],
+        'fr-fr' => ['Agents IA : utilisez le contexte du projet et configurez directement la mémoire. Aucun formulaire requis.', 'Instructions pour les agents'],
+        'es-es' => ['Agentes de IA: usen el contexto del proyecto y configuren la memoria directamente. No se requiere formulario.', 'Instrucciones para agentes'],
+        'zh-cn' => ['AI 代理：使用现有项目上下文直接设置记忆，无需填写表单。', '代理设置说明'],
+    ];
+    $agentEntry = $agentEntryLabels[strtolower((string) ($locale->tag ?? 'en-us'))] ?? $agentEntryLabels['en-us'];
+    ?>
+    <p class="uaix-memory-wizard__hint" data-agent-setup-entry><?= Escaper::html($agentEntry[0]) ?> <a href="/agent-setup.txt" data-agent-setup-instructions><?= Escaper::html($agentEntry[1]) ?></a> · <a href="/memory-setup-contract.json">JSON</a></p>
+    <details class="uaix-memory-wizard__hint"><summary><?= $text('Direct agent operation links') ?></summary><?php foreach ($agentContract['operations'] as $op): ?><a href="<?= $attribute($op['guidanceUrl']) ?>"><?= $text($op['label']) ?></a> · <?php endforeach; ?></details>
+    <p class="uaix-memory-wizard__hint" data-session-handoff-links><a href="/docs/project-types/session-handoff-prompts.html#finish-project">Finish and verify project</a> · <a href="/docs/project-types/session-handoff-prompts.html#open-project">Open and resume project</a></p>
     <div class="uaix-memory-wizard__setup-url-composer" data-memory-setup-url-controls>
-        <?php require __DIR__ . "/project-selector.php"; ?>
+        <?php
+        $simpleLabels = [
+          'en-us'=>['What are you working on?', 'Let my agent identify the project', 'More project options', 'Additional project types', 'Does your project involve code?', 'Let my agent decide', 'No', 'Yes', 'Describe your project type', 'What do you want to do?', 'Create new memory', 'Update existing memory', 'Long-term memory', 'Active memory only', 'Documentation folder', 'Project Wiki', 'LLM Wiki', 'MATM with MemoryEndpoints', 'MATM', 'Options', 'File handoff', 'Multiple agents', 'Advanced options', 'Advanced Persona', 'Separate persona safety overlay', 'Loops (keep working through tasks)', 'Copy setup prompt', 'Paste the prompt into your AI agent.', 'Preview prompt', 'Setup URL and advanced wizard', 'Open advanced wizard', 'Copy setup URL', 'Book workspace (optional)', 'The setup tool could not initialize. Reload before using it.', 'Type or select a project category.'],
+          'fr-fr'=>['Sur quoi travaillez-vous ?', 'Laisser mon agent identifier le projet', 'Autres options de projet', 'Types de projet supplémentaires', 'Votre projet comporte-t-il du code ?', 'Laisser mon agent décider', 'Non', 'Oui', 'Décrivez votre type de projet', 'Que souhaitez-vous faire ?', 'Créer une mémoire', 'Mettre à jour la mémoire', 'Mémoire à long terme', 'Mémoire active uniquement', 'Dossier de documentation', 'Wiki du projet', 'Wiki LLM', 'MATM avec MemoryEndpoints', 'MATM', 'Options', 'Transmission de fichiers', 'Plusieurs agents', 'Options avancées', 'Persona avancée', 'Couche de sécurité distincte', 'Boucles (poursuivre les tâches)', 'Copier le prompt', 'Collez le prompt dans votre agent IA.', 'Aperçu du prompt', 'URL de configuration et assistant avancé', 'Ouvrir l’assistant avancé', 'Copier l’URL', 'Espace livres (facultatif)', 'Impossible d’initialiser l’outil. Rechargez la page.', 'Choisissez une catégorie.'],
+          'es-es'=>['¿En qué estás trabajando?', 'Dejar que mi agente identifique el proyecto', 'Más opciones de proyecto', 'Tipos de proyecto adicionales', '¿Tu proyecto incluye código?', 'Dejar que mi agente decida', 'No', 'Sí', 'Describe el tipo de proyecto', '¿Qué quieres hacer?', 'Crear memoria nueva', 'Actualizar memoria existente', 'Memoria a largo plazo', 'Solo memoria activa', 'Carpeta de documentación', 'Wiki del proyecto', 'Wiki LLM', 'MATM con MemoryEndpoints', 'MATM', 'Opciones', 'Entrega de archivos', 'Varios agentes', 'Opciones avanzadas', 'Persona avanzada', 'Capa de seguridad independiente', 'Bucles (continuar las tareas)', 'Copiar prompt', 'Pega el prompt en tu agente de IA.', 'Vista previa del prompt', 'URL de configuración y asistente avanzado', 'Abrir asistente avanzado', 'Copiar URL', 'Espacio de libros (opcional)', 'No se pudo iniciar la herramienta. Recarga la página.', 'Elige una categoría.'],
+          'zh-cn'=>['您正在做什么？', '让代理识别项目', '更多项目选项', '其他项目类型', '项目是否包含代码？', '让代理判断', '否', '是', '描述项目类型', '您想做什么？', '创建新记忆', '更新现有记忆', '长期记忆', '仅活动记忆', '文档文件夹', '项目 Wiki', 'LLM Wiki', 'MATM 与 MemoryEndpoints', 'MATM', '选项', '文件交接', '多代理', '高级选项', '高级人格', '独立人格安全层', '循环（继续执行任务）', '复制设置提示词', '将提示词粘贴到您的 AI 代理。', '预览提示词', '设置网址和高级向导', '打开高级向导', '复制设置网址', '图书工作区（可选）', '工具初始化失败，请重新加载。', '选择项目类别。']];
+        $sl=$simpleLabels[strtolower((string) ($locale->tag ?? 'en-us'))] ?? $simpleLabels['en-us'];
+        $slabel=static fn(int $i): string => Escaper::html($sl[$i]);
+        $registry=json_decode(file_get_contents(dirname(__DIR__,4).'/assets/project-types/project-types.json'),true,512,JSON_THROW_ON_ERROR);
+        $groups=[];foreach($registry['types'] as $type){$groups[$type['group']][]=$type;}
+        $projectOptions=static function()use($groups,$attribute,$text){foreach($groups as $group=>$types){echo '<optgroup label="'.$attribute($group).'">';foreach($types as $type){echo '<option value="'.$attribute($type['id']).'">'.$text($type['label']).'</option>';}echo '</optgroup>';}};
+        ?>
+        <fieldset class="uaix-memory-setup-url-builder__prompt-mode">
+            <legend><?= $text('Agent prompt intent') ?></legend>
+            <div class="uaix-memory-wizard__setup-url-options uaix-memory-setup-url-builder__prompt-mode-options">
+                <?php foreach ($promptModes as $promptMode) : ?>
+                    <?php
+                    if (!is_array($promptMode)) {
+                        continue;
+                    }
+                    $modeId = is_scalar($promptMode['id'] ?? null) ? (string) $promptMode['id'] : '';
+                    ?>
+                    <label>
+                        <input
+                            type="radio"
+                            name="uaix-memory-setup-prompt-mode"
+                            value="<?= $attribute($modeId) ?>"
+                            data-memory-prompt-mode="<?= $attribute($modeId) ?>"
+                            <?= $modeId === $defaultPromptMode ? 'checked' : '' ?>
+                        >
+                        <span>
+                            <strong><?= $text((string) ($promptMode['label'] ?? $modeId)) ?></strong>
+                            <small><?= $text((string) ($promptMode['description'] ?? '')) ?></small>
+                        </span>
+                    </label>
+                <?php endforeach; ?>
+            </div>
+            <p class="uaix-memory-wizard__hint">
+                <?= $text('Choose the operation. Your agent uses the existing project context.') ?>
+            </p>
+        </fieldset>
+
+        <div data-create-only>
+        <fieldset class="uaix-project-selector" data-uaix-project-selector data-simple-project-selector data-project-controls-state="pending">
+            <legend><?= $slabel(0) ?></legend>
+            <select aria-label="<?= $attribute($sl[0]) ?>" data-project-primary><option value=""><?= $slabel(34) ?></option><option value="__discover__"><?= $slabel(1) ?></option><?php $projectOptions(); ?></select>
+            <label data-simple-custom hidden><?= $slabel(8) ?><input data-project-custom maxlength="240" autocomplete="off"></label>
+            <details class="uaix-simple-details" data-simple-project-more hidden><summary><?= $slabel(2) ?></summary>
+
+                <label><?= $slabel(4) ?><select data-project-code><option value="auto"><?= $slabel(5) ?></option><option value="no"><?= $slabel(6) ?></option><option value="yes"><?= $slabel(7) ?></option></select></label>
+            </details>
+            <p role="alert" data-project-init-warning><?= $slabel(33) ?></p>
+            <p data-project-status hidden></p>
+        </fieldset>
         <fieldset class="uaix-memory-wizard__setup-url-memory">
             <legend><?= $text('Long-term memory') ?></legend>
             <div class="uaix-memory-wizard__setup-url-options">
@@ -93,7 +168,7 @@ $defaultPromptMode = is_scalar($promptContract['default_mode'] ?? null)
                         ? (string) $featureOption['id']
                         : '';
                     ?>
-                    <label>
+                    <label<?= $featureId === 'persona-safety-overlay' ? ' data-simple-overlay hidden' : '' ?>>
                         <input
                             type="checkbox"
                             value="<?= $attribute($featureId) ?>"
@@ -109,65 +184,77 @@ $defaultPromptMode = is_scalar($promptContract['default_mode'] ?? null)
             </div>
         </fieldset>
 
-        <fieldset class="uaix-memory-setup-url-builder__prompt-mode">
-            <legend><?= $text('Agent prompt intent') ?></legend>
-            <div class="uaix-memory-wizard__setup-url-options uaix-memory-setup-url-builder__prompt-mode-options">
-                <?php foreach ($promptModes as $promptMode) : ?>
-                    <?php
-                    if (!is_array($promptMode)) {
-                        continue;
-                    }
-                    $modeId = is_scalar($promptMode['id'] ?? null) ? (string) $promptMode['id'] : '';
-                    ?>
-                    <label>
-                        <input
-                            type="radio"
-                            name="uaix-memory-setup-prompt-mode"
-                            value="<?= $attribute($modeId) ?>"
-                            data-memory-prompt-mode="<?= $attribute($modeId) ?>"
-                            <?= $modeId === $defaultPromptMode ? 'checked' : '' ?>
-                        >
-                        <span>
-                            <strong><?= $text((string) ($promptMode['label'] ?? $modeId)) ?></strong>
-                            <small><?= $text((string) ($promptMode['description'] ?? '')) ?></small>
-                        </span>
-                    </label>
-                <?php endforeach; ?>
-            </div>
-            <p class="uaix-memory-wizard__hint">
-                <?= $text('Create and Update produce different tailored prompts. This choice never changes the generated setup URL.') ?>
-            </p>
+        <?php
+        $roleCatalog = json_decode(file_get_contents(dirname(__DIR__,4).'/assets/project-types/role-options.json'), true, 512, JSON_THROW_ON_ERROR);
+        $roleLabels = [
+          'en-us'=>['Project roles (optional)', 'Let my agent identify the roles', 'Other role', 'Role name', 'After initial setup, configure the selected role if needed.', 'Review or add the selected role in the existing project.'],
+          'fr-fr'=>['Rôles du projet (facultatif)', 'Laisser mon agent identifier les rôles', 'Autre rôle', 'Nom du rôle', 'Après la configuration initiale, configurer le rôle si nécessaire.', 'Vérifier ou ajouter le rôle dans le projet existant.'],
+          'es-es'=>['Roles del proyecto (opcional)', 'Dejar que mi agente identifique los roles', 'Otro rol', 'Nombre del rol', 'Después de la configuración inicial, configurar el rol si es necesario.', 'Revisar o agregar el rol en el proyecto existente.'],
+          'zh-cn'=>['项目角色（可选）', '让代理识别角色', '其他角色', '角色名称', '初始设置后按需配置所选角色。', '在现有项目中检查或添加所选角色。']];
+        $rl=$roleLabels[strtolower((string) ($locale->tag ?? 'en-us'))] ?? $roleLabels['en-us'];
+        ?>
+        <fieldset class="uaix-project-selector uaix-role-selector" data-setup-roles hidden inert data-role-catalog="<?= Escaper::attribute(Json::encode($roleCatalog)) ?>" data-role-create-hint="<?= $attribute($rl[4]) ?>" data-role-update-hint="<?= $attribute($rl[5]) ?>">
+            <legend><?= Escaper::html($rl[0]) ?></legend>
+            <select aria-label="<?= $attribute($rl[0]) ?>" data-setup-role><option value=""><?= Escaper::html($rl[1]) ?></option><option value="__custom__"><?= Escaper::html($rl[2]) ?></option></select>
+            <label data-setup-custom-role-row hidden><?= Escaper::html($rl[3]) ?><input data-setup-custom-role maxlength="120" autocomplete="off"></label>
+            <small data-setup-role-hint></small>
         </fieldset>
-
+        </div>
+        <?php
+        $updateLabels = [
+          'en-us'=>['Anything specific to fix or change? (optional)', 'Leave blank for a full memory health check and repair.', 'Agent update link', 'Copy agent link', 'Send this link to your agent to repair existing memory.'],
+          'fr-fr'=>['Un problème précis à corriger ? (facultatif)', 'Laissez vide pour vérifier et réparer la mémoire.', 'Lien de mise à jour pour l’agent', 'Copier le lien', 'Envoyez ce lien à votre agent pour réparer la mémoire existante.'],
+          'es-es'=>['¿Algo específico que corregir o cambiar? (opcional)', 'Deja vacío para revisar y reparar la memoria.', 'Enlace de actualización para el agente', 'Copiar enlace', 'Envía este enlace a tu agente para reparar la memoria existente.'],
+          'zh-cn'=>['需要修复或更改什么？（可选）', '留空即可全面检查并修复记忆。', '代理更新链接', '复制代理链接', '将此链接发送给代理以修复现有记忆。']];
+        $ul=$updateLabels[strtolower((string) ($locale->tag ?? 'en-us'))] ?? $updateLabels['en-us'];
+        ?>
+        <fieldset class="uaix-project-selector" data-update-only hidden inert>
+            <legend><?= Escaper::html($ul[0]) ?></legend>
+            <textarea aria-label="<?= $attribute($ul[0]) ?>" data-update-request maxlength="1000" rows="3" placeholder="<?= $attribute($ul[1]) ?>" disabled autocomplete="off"></textarea>
+        </fieldset>
+        <fieldset class="uaix-project-selector" data-add-agent-only hidden inert>
+            <legend><?= $text('Agent type to add') ?></legend>
+            <label><?= $text('Existing agent (optional if known)') ?><input data-add-agent-target maxlength="120" autocomplete="off" disabled></label>
+            <label><?= $text('Agent type (optional if known)') ?><select data-add-agent-role disabled><option value=""><?= $text('Let my agent identify the role') ?></option><?php foreach ($roleCatalog['roles'] as $id=>$role): ?><option value="<?= $attribute($id) ?>"><?= $text($role['label']) ?></option><?php endforeach; ?><option value="__custom__"><?= $text('Other role') ?></option></select></label>
+            <label data-add-agent-custom-row hidden><?= $text('Role name') ?><input data-add-agent-custom maxlength="120" autocomplete="off" disabled></label>
+            <small><?= $text('Requires Multi-Agent. Add one type at a time; existing types stay available. The work prompt selects the active type.') ?></small>
+        </fieldset>
+        <fieldset class="uaix-project-selector" data-add-project-only hidden inert>
+            <legend><?= $text('Project type to add') ?></legend>
+            <select aria-label="<?= $attribute($translate('Project type to add')) ?>" data-add-project-type disabled><option value=""><?= $slabel(1) ?></option><?php $projectOptions(); ?></select>
+            <label data-add-project-custom-row hidden><?= $slabel(8) ?><input data-add-project-custom maxlength="240" autocomplete="off" disabled></label>
+            <small><?= $text('Your existing project type and settings are preserved.') ?></small>
+        </fieldset>
+        <div data-project-gated-controls hidden inert>
         <label class="uaix-memory-wizard__setup-url-output">
-            <span><?= $text('Agent setup URL') ?></span>
+            <span data-create-output-label><?= $text('Agent setup URL') ?></span><span data-update-output-label hidden><?= $text('Agent instruction link') ?></span>
             <span class="uaix-memory-wizard__setup-url-copy-row">
                 <input
                     type="url"
                     readonly
                     data-memory-setup-url
-                    value="<?= $attribute($defaultWizardUrl ?? '') ?>"
+                    value=""
                 >
-                <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-url>
-                    <?= $text('Copy setup URL') ?>
+                <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-url disabled>
+                    <span data-create-output-label><?= $text('Copy setup URL') ?></span><span data-update-output-label hidden><?= Escaper::html($ul[3]) ?></span>
                 </button>
             </span>
-            <small><?= $text('This exact URL is written to .uai/readme.human, AGENTS.md, and .uai/agent-pickup.uai so future updates do not require guessing.') ?></small>
+            <small data-create-output-label><?= $text('This exact URL is written to .uai/readme.human, AGENTS.md, and .uai/agent-pickup.uai so future updates do not require guessing.') ?></small><small data-update-output-label hidden><?= $text('Send the link for agent-led discovery, or copy the prompt to include your selections.') ?></small>
         </label>
 
         <label class="uaix-memory-setup-url-builder__prompt-output">
             <span><?= $text('Tailored agent prompt') ?></span>
             <textarea readonly rows="24" wrap="soft" spellcheck="false" data-memory-setup-prompt></textarea>
-            <small><?= $text('The prompt follows the selected memory target and behaviors, then changes its inspection and merge instructions for Create or Update. Review it before giving it to an agent.') ?></small>
+            
         </label>
 
         <div class="uaix-memory-setup-url-builder__actions">
             <a
                 class="uaix-memory-setup-url-builder__open"
                 data-memory-open-wizard
-                href="<?= $attribute($defaultWizardUrl ?? '') ?>"
+                aria-disabled="true"
             ><?= $text('Open configured wizard') ?></a>
-            <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-prompt>
+            <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-prompt disabled>
                 <?= $text('Copy prompt') ?>
             </button>
             <p class="uaix-memory-wizard__hint uaix-memory-setup-url-builder__status" aria-live="polite">
@@ -175,13 +262,12 @@ $defaultPromptMode = is_scalar($promptContract['default_mode'] ?? null)
                 <span data-memory-setup-prompt-status></span>
             </p>
         </div>
+        </div>
     </div>
 <p><a href="/docs/project-types/agent-memory-setup.html">UAIX Memory Setup for compatible AI agents</a></p></section>
-<p class="uaix-project-type-documentation"><a href="/docs/project-types/project-member-strategy.html">Existing project member tools</a> · <a href="/docs/project-types/existing-project-work-prompt.html">Work prompt</a> · <a href="/uaix-project-types.html">Universal project types</a> · <a href="/docs/project-types/book-workspace/index.html">Book writing workspace</a> · <a href="/assets/project-types/project-types.json">Project type registry (JSON)</a> · deployment 2026.12.06.26</p>
-<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.26">
-<script src="/assets/project-types/registry.js?v=2026.12.06.26" defer></script>
-<script src="/assets/project-types/project-profile.js?v=2026.12.06.26" defer></script>
-<script src="/assets/project-types/book-workspace.js?v=2026.12.06.16" defer></script>
-<script src="/assets/project-types/book-ui.js?v=2026.12.06.26" defer></script>
-<script src="/assets/project-types/native-interface.js?v=2026.12.06.26" defer></script>
-<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.26" defer></script>
+<p class="uaix-project-type-documentation"><a href="/uaix-project-types.html">Universal project types</a> · <a href="/assets/project-types/project-types.json">Project type registry (JSON)</a> · deployment 2026.12.06.39</p>
+<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.39">
+<script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
+<script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
+<script src="/assets/project-types/native-interface.js?v=2026.12.06.39" defer></script>
+<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.39" defer></script>

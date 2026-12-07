@@ -21,13 +21,13 @@
     "embeddedManifest": ".uaix-runtime/DEPLOYMENT-MANIFEST.json",
     "serverContract": "Apache 2.4 with mod_rewrite/mod_headers/mod_mime and AllowOverride AuthConfig FileInfo Indexes Options",
     "privateMemory": ".uai/ (protected by Apache root and nested access rules)",
-    "archiveName": "UAIX.org-v2026.12.06.26-root-deployment.zip",
+    "archiveName": "UAIX.org-v2026.12.06.45-root-deployment.zip",
     "privateReports": "docs/project-types/reports/ (including project-members/) and docs/project-types/report-index.json (Apache denied)",
     "writableRuntime": ".uaix-runtime/var/cache/ (grant PHP minimal necessary write permissions; no live cache bundled)"
   },
   "payload": {
-    "files": 2126,
-    "bytes": 63984227,
+    "files": 2465,
+    "bytes": 81054336,
     "entries": [
       {
         "path": ".htaccess",
@@ -41,8 +41,8 @@
       },
       {
         "path": ".uai/architecture.uai",
-        "bytes": 16536,
-        "sha256": "874321d68a51480094a51ae0f843a3a9d41b740f7e6e44e83c0ceac089c90b09"
+        "bytes": 22053,
+        "sha256": "be00d14460f014da456c8ecec51f6a894de12ba1941324f81b4283664e8134a8"
       },
       {
         "path": ".uai/coding-standards.uai",
@@ -51,8 +51,8 @@
       },
       {
         "path": ".uai/constraints.uai",
-        "bytes": 16314,
-        "sha256": "67f712c6555a7401511a9643d410831b9224cf5b49001c24dc02f3dc233d95c1"
+        "bytes": 22673,
+        "sha256": "4854a3af837d2b1c623c70b169ee17f949f9ffc04e23ee3ca3850d5dd876ad91"
       },
       {
         "path": ".uai/context.uai",
@@ -945,6 +945,176 @@
         "sha256": "5b49867198029c07217f7d1d937db19864b91e10f64bbcf7b54b56bc107d9067"
       },
       {
+        "path": ".uai/deployment/2026.12.06.27/README-DEPLOYMENT.human",
+        "bytes": 2260,
+        "sha256": "ad736aea8d21f4c90046fb9b2a121d8342eeeb07cb197aa4ccc1f53e3b9be6d3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/book-regression.txt",
+        "bytes": 1270,
+        "sha256": "f0c51cb1fb53b0a783a88b28fc9c3145f82910c63b8ce971d680753900cec9bd"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/browser-checks.txt",
+        "bytes": 2695,
+        "sha256": "c94a4109ce20023c0c04995c8a79e18b5773a83811c2ac69b1ff9ccbc693bbcc"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/builder-desktop.png",
+        "bytes": 87108,
+        "sha256": "7d55ff4ce22304e723b975c87ec2960a3ead8a66857943f61b30bc1b79a2cf4b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/builder-mobile.png",
+        "bytes": 72015,
+        "sha256": "b64a0d97fc4687d60ae8707fbe768e285751a251d297d662c0f278165fb3f1a4"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/checksums.json",
+        "bytes": 464986,
+        "sha256": "7bdfdb0e44183e97ad71fdd4361528cbc60bbc333c246f1c0fec1eeb8d1e0db8"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/discovery-checks.txt",
+        "bytes": 5540,
+        "sha256": "c11d47f15dbd43d66f51bd6253b277f47b1f0d2d614e2a033fffd7ed91e096ac"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/discovery-tests.txt",
+        "bytes": 5541,
+        "sha256": "b284db1c98dfed437bdb3ebd8eb42d2f8e5ec8b6f872f839e7902dc91fbe421d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/privacy-checks.txt",
+        "bytes": 429,
+        "sha256": "c7040515252e2e36981af7b44b4b353fb14170e69fa5002ced22872fad5c4d53"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/prompt-regression.txt",
+        "bytes": 143,
+        "sha256": "8c016d571d785672a02e9f52773b50e5bb34d5e231a4fa6603878187791b1fe6"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/role-regression.txt",
+        "bytes": 749,
+        "sha256": "d1d7fab4bfefc2d92d8bdd0725182398b4bc9438aea7dab30417a45eb91d3bc9"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/setup-http-tests.txt",
+        "bytes": 4147,
+        "sha256": "7b14f6d9524460be022a5f6f1d234b3e809f4cc675bcf367fdcd0a7c885cf87b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/test-builder-browser.py",
+        "bytes": 11362,
+        "sha256": "7f9107f62f4456f4c7610e42eb798aaf82b6324d0eba5fe0e3d80b4922347fc1"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/test-discovery.py",
+        "bytes": 5190,
+        "sha256": "81cfc0f9a9ba82140b833c6dafb16e68d72ae63219b91c44f416ce66e726f55b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/url-parity-regression.txt",
+        "bytes": 135,
+        "sha256": "8bd4fe666c64a7354d64284526f1a16ed01da3a4426f011882cbde770757a652"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.27/verification.json",
+        "bytes": 484,
+        "sha256": "67f85a316cda46056543cebe06514181a5da95eebcd988d32b9efd0a944db83e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.28/README-DEPLOYMENT.human",
+        "bytes": 1823,
+        "sha256": "c496af7fe9944e273f3a6614bf535aad75d4a113d02ac70bf8a3b187b4e29774"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.28/additional-checks.txt",
+        "bytes": 589,
+        "sha256": "dab15265d19b0bce4e98dcb41050bf798a20d0a214510661b79e13d171de03f2"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.28/browser-checks.txt",
+        "bytes": 1993,
+        "sha256": "7f379afd8d8d1c18ec2172ada1a6a040cf6c64c6f46a9887eef0079d3e502ca1"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.28/builder-desktop.png",
+        "bytes": 375234,
+        "sha256": "5b9493f38ce68ca024e89b199d711c42c1a5c3364c4fd42ffd51385a656d689a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.28/builder-mobile.png",
+        "bytes": 269524,
+        "sha256": "a8179ca0d838df2a4c3c5207c14c521d6de5866b45d9602b6fc0d3e6c9b342e0"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.28/checksums.json",
+        "bytes": 466463,
+        "sha256": "de83243a5a09bb1b0c9a2e8fc32cf439028a76f33b4e92b560915a02478485f7"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.28/test-builder-browser.py",
+        "bytes": 5525,
+        "sha256": "504a5095ab882600658832d07c0ec0aac0469e0c1c18c26a38b4a1023ea248dc"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.28/verification.json",
+        "bytes": 244,
+        "sha256": "1b5953057f8cd45b736841996f3f25c5e4fd502a1701af8a8112debd6374e151"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/README-DEPLOYMENT.human",
+        "bytes": 2130,
+        "sha256": "d83541538961978bd6b2c85542a383f432fd4cf1a0ffbcb152aef3ee80027118"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/additional-checks.txt",
+        "bytes": 588,
+        "sha256": "6ca00086ed807fc6e1a3b24742c12012a63be52584f7d7aca79f02ab523a2cbb"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/browser-checks.txt",
+        "bytes": 4348,
+        "sha256": "de642f0f4f890740a4485eb99ebb601a7e0b94affc8c974760a9c71b855ea62d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/builder-initial.png",
+        "bytes": 14149,
+        "sha256": "86fcd86e06aa5ec7e90c0d4ed074576480aedffd4cd948830f01a96fa7058e75"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/builder-mobile-initial.png",
+        "bytes": 11388,
+        "sha256": "69d9f663a2fca2fa7c67efade1bca0dddff466fe2a98a4bd674b92557992b9c5"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/builder-mobile-selected.png",
+        "bytes": 258314,
+        "sha256": "7726176b99d52bb9ac8fae174a00531920965c8f17f8831d6fa9b513f7fbf032"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/builder-selected.png",
+        "bytes": 344131,
+        "sha256": "16028070d94c7523bfde0c60f1044dfcfb7e2cd9b0039dc821b96a4515e259ce"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/checksums.json",
+        "bytes": 468328,
+        "sha256": "347e1a1fc5ff794b9ea1b1515a204c99e4702d070c79b92862375d32bf964926"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/test-builder-browser.py",
+        "bytes": 8206,
+        "sha256": "a9173178e92d07215077f59c6a66bfd4ba2501fd9a869c2d01d785871679f47d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.29/verification.json",
+        "bytes": 286,
+        "sha256": "314dede7d701ac52e6c81cf07d7bea2379b78f456c89861f0d991a7efd3e3345"
+      },
+      {
         "path": ".uai/deployment/2026.12.06.3/README-DEPLOYMENT.md",
         "bytes": 2681,
         "sha256": "7f0c1ea02591e0473adf24e26b7f2511ea47aa5a6e06f48cdbd668a231cc8f17"
@@ -968,6 +1138,771 @@
         "path": ".uai/deployment/2026.12.06.3/test-project-profiles.cjs",
         "bytes": 1674,
         "sha256": "16407462a4768fb236b352ae6f3657a3eeb10bd3c2d41816723230a7e74d7612"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/README-DEPLOYMENT.human",
+        "bytes": 2366,
+        "sha256": "51dbc0f41a2bd158b4275c59f57e7e384cca767b58ece40a919564361979819a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/agent-entry-tests.txt",
+        "bytes": 4641,
+        "sha256": "815f5028f692a1b3fdf21c4a3b25a372f445002995c5e380ef4b7d0fc8adcece"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/browser-checks.txt",
+        "bytes": 4348,
+        "sha256": "de642f0f4f890740a4485eb99ebb601a7e0b94affc8c974760a9c71b855ea62d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/builder-initial.png",
+        "bytes": 25844,
+        "sha256": "929922464ef78a755de75b75c9802a227ce8800fdbddefc66e271b55b594d3e3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/builder-mobile-initial.png",
+        "bytes": 22451,
+        "sha256": "02bb17066470372f3780e7db6060db956cb29467285d9783570198d111f86405"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/builder-mobile-selected.png",
+        "bytes": 269930,
+        "sha256": "9568175f387993170b3e117492bea470e457fa6b9c020b78171562f4ba267b73"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/builder-selected.png",
+        "bytes": 354103,
+        "sha256": "9be0ac7e605a871dda5208dd0c27048e17cf222f9cf1e39bc7fb7e9aad6247ef"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/checksums.json",
+        "bytes": 473769,
+        "sha256": "552c0353ac63e6533d5e3303aee6c66ca0f5fc6bc53a00d6c6406077e5f3b832"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/implementation-notes.txt",
+        "bytes": 412,
+        "sha256": "14cb96c51380c41297642dc659f30bd2593c1dfe67a311017b362760d0200185"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/setup-http-tests.txt",
+        "bytes": 4147,
+        "sha256": "7b14f6d9524460be022a5f6f1d234b3e809f4cc675bcf367fdcd0a7c885cf87b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/test-agent-entry.py",
+        "bytes": 5426,
+        "sha256": "b21c86cf7c580d009aca5ee47474a78cc106642d1d50636cded940bd3c25281a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/test-builder-browser.py",
+        "bytes": 8209,
+        "sha256": "672e88a178f3b61c512a7fd49aa03caab4d995d60065a946c1129210e5610fe6"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/uaix30.py",
+        "bytes": 24519,
+        "sha256": "6aca6014fb2f69d8c654b1c9eb2217d8687792acfdb1e4a0f2bdffda9517806b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/uaix30_refine.py",
+        "bytes": 3679,
+        "sha256": "483491a25a7704f2e1451075ad7a1b3cb299b5f187a21d3d0540b80755074a8e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/url-parity-tests.txt",
+        "bytes": 135,
+        "sha256": "8bd4fe666c64a7354d64284526f1a16ed01da3a4426f011882cbde770757a652"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.30/verification.json",
+        "bytes": 392,
+        "sha256": "35c3c9bcbecea4d85b9c536ce9de79326a9f4c50835033cfc99bf452d62dee7f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/README-DEPLOYMENT.human",
+        "bytes": 2079,
+        "sha256": "813193df002d3b733bd0945736884a4d8bbb220b56a002f02edd308cbeffd3f3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/agent-entry-tests.txt",
+        "bytes": 4641,
+        "sha256": "815f5028f692a1b3fdf21c4a3b25a372f445002995c5e380ef4b7d0fc8adcece"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/book-update.png",
+        "bytes": 394478,
+        "sha256": "71ec043e87b968328b14e361c7e3ab4ac17091c8654682a7e361c48138e61857"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/browser-checks.txt",
+        "bytes": 4107,
+        "sha256": "0a631188b93151122521d44e7e3ab9e7a559d25dc94a19d51d15d7773d3ef08c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/checksums.json",
+        "bytes": 476307,
+        "sha256": "e5d014566a6f17f8a8e2951755a13815e2940c3f57c5f12b02895efeb56778b4"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/initial.png",
+        "bytes": 179234,
+        "sha256": "6e5db7056cfc74402b969a64bd69b90c25031fbbb85eed14edf3df67876c6594"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/mobile.png",
+        "bytes": 275130,
+        "sha256": "28b0721b7f4a04d77b1b4a7fc727771a35075c15c2bcb53dcf545b62f3aa35ed"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/setup-http-tests.txt",
+        "bytes": 4147,
+        "sha256": "7b14f6d9524460be022a5f6f1d234b3e809f4cc675bcf367fdcd0a7c885cf87b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/test-agent-entry.py",
+        "bytes": 5426,
+        "sha256": "b21c86cf7c580d009aca5ee47474a78cc106642d1d50636cded940bd3c25281a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/test-builder.py",
+        "bytes": 8688,
+        "sha256": "3dc1c76d3ac471ad35f841d0c60873f29dd0a8963d780751867269edc425aa28"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/uaix31.py",
+        "bytes": 14027,
+        "sha256": "b9b255139144244e46913cec0b41f81a9bbc17882dfa30b7dff1abe6f0a961ed"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/url-parity-tests.txt",
+        "bytes": 135,
+        "sha256": "8bd4fe666c64a7354d64284526f1a16ed01da3a4426f011882cbde770757a652"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.31/verification.json",
+        "bytes": 318,
+        "sha256": "0b540eec2270503365b8ca085a1041abc4b5fa87d24834778e51a8b909d361f2"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/README-DEPLOYMENT.human",
+        "bytes": 3419,
+        "sha256": "d2a058a134b5473f37cf2e2b7beb6d8e562e4557504aae1e8420237da0e77158"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/agent-entry-tests.txt",
+        "bytes": 5209,
+        "sha256": "cbea31e2e604310f984247a28bae1db5eb45755afce22f22ec5b89ee467139e8"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/browser-checks.txt",
+        "bytes": 5995,
+        "sha256": "2bbfaedbc4261249a0b8d296cb70bd3835b007316e934aab312f95e99d9c67bd"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/checksums.json",
+        "bytes": 479210,
+        "sha256": "690883794f40b7c455829bf65c5a4bcd9acbbdaef03a11e195bce4fc34d7b3d2"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/create.png",
+        "bytes": 351015,
+        "sha256": "131fdece0b6654918c89f75fa8323384738e6f68bc020d2ee12f4fe3cd65e4b3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/mobile-update.png",
+        "bytes": 125542,
+        "sha256": "708827aa452e6b6e44ca3ef39180fb342ac019f2dfdfaf576d30b4aa4eb8742b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/setup-http-tests.txt",
+        "bytes": 4147,
+        "sha256": "7b14f6d9524460be022a5f6f1d234b3e809f4cc675bcf367fdcd0a7c885cf87b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/test-agent-entry.py",
+        "bytes": 6570,
+        "sha256": "f71062d381a157cea33d8c3aa6e36754d52e2ae54a1bad40a79eb411a3b7db6f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/test-builder.py",
+        "bytes": 9964,
+        "sha256": "f9b00790401cfc3cba1564bff41117c27c0a9da6e1735a3e8b1d497f37f55ea3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/test-setup-http.py",
+        "bytes": 6312,
+        "sha256": "b91d68faa057b434170bd06888ee6490717d99616db81cafbb274bdee8b57721"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/uaix32.py",
+        "bytes": 14516,
+        "sha256": "31be494ad34c0e3b17d604f536b2b05500807515b3bce9fecda7b7619b683120"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/uaix32_repair.py",
+        "bytes": 19963,
+        "sha256": "25f544ae74b37208da81afdbd820e193226eb055eb1e8c0fe5c5458c68b0b795"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/update.png",
+        "bytes": 215485,
+        "sha256": "2d1576234c13f244e35f7d40cd532b9ab720c4fd2502f7ed986ce104cdba9da7"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/url-parity-tests.txt",
+        "bytes": 135,
+        "sha256": "8bd4fe666c64a7354d64284526f1a16ed01da3a4426f011882cbde770757a652"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.32/verification.json",
+        "bytes": 318,
+        "sha256": "ea2aa61f7e2e61448ddbdc2a5810b50268672478af556534df8492365e1dc429"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/README-DEPLOYMENT.human",
+        "bytes": 3576,
+        "sha256": "de52544000b002eb4825762de93dcdd69eb6038681069cf316c6b995e4363ce3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/agent-entry-tests.txt",
+        "bytes": 5209,
+        "sha256": "cbea31e2e604310f984247a28bae1db5eb45755afce22f22ec5b89ee467139e8"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/browser-checks.txt",
+        "bytes": 5995,
+        "sha256": "2bbfaedbc4261249a0b8d296cb70bd3835b007316e934aab312f95e99d9c67bd"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/checksums.json",
+        "bytes": 482709,
+        "sha256": "614e55522ceba61c35a622fa4377bcda86db53c6d5c370197cdd5478534810d5"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/private-report-http.txt",
+        "bytes": 139,
+        "sha256": "9832c33af1a8693b49a17db05bc1e2d46b78000ca6a642b984feab364e7b6c62"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/repair-evidence-tests.txt",
+        "bytes": 1409,
+        "sha256": "3a0175278b8679e5c0964c8da7c43c03862c7ede375038395ef5ee736cf6e32b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/self-audit.json",
+        "bytes": 433,
+        "sha256": "ff33073ffee2018176ce028d489104f5e91eb371a3ef0cacc4dc777b8cd8a76f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/setup-http-tests.txt",
+        "bytes": 4147,
+        "sha256": "7b14f6d9524460be022a5f6f1d234b3e809f4cc675bcf367fdcd0a7c885cf87b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/synthetic-degraded-book.json",
+        "bytes": 1136,
+        "sha256": "2297ef228f1e5fc295692ad1586494c43f2a61ff5c5dd51abafcd0205df2e119"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/test-agent-entry.py",
+        "bytes": 6570,
+        "sha256": "f71062d381a157cea33d8c3aa6e36754d52e2ae54a1bad40a79eb411a3b7db6f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/test-builder.py",
+        "bytes": 9965,
+        "sha256": "5ccceea9f59dc7118218918ef632ec29363c4d905c2929bfce175ef3a0a35a86"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/test-repair-evidence.py",
+        "bytes": 8201,
+        "sha256": "8a7f48a5edb1d9c60091872ab5babc5be3cec0a8b20f513c8d7b93e02fc319db"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/test-setup-http.py",
+        "bytes": 6312,
+        "sha256": "b91d68faa057b434170bd06888ee6490717d99616db81cafbb274bdee8b57721"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/uaix33.py",
+        "bytes": 14866,
+        "sha256": "7be278b5e82cfcf9a4a3fcd7f99ef64cd52e73865e1fff0098822917d0ce19bf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/uaix33_finish.py",
+        "bytes": 5970,
+        "sha256": "18a52d4d13304b2fbde24a2a68a11ed63aef2dde0e4b9ac1d0b62c77235e7049"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/uaix33_pack.py",
+        "bytes": 8623,
+        "sha256": "5f7b1ba2173c3bae41f33138a9393e7830a3102ba2e9129634bb30261d5fdb4f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.33/verification.json",
+        "bytes": 1159,
+        "sha256": "35cee7ee6c7fdd0d1dc4b9f487395a888cbb3e234cd06dbfd288597228a1efab"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/README-DEPLOYMENT.human",
+        "bytes": 1268,
+        "sha256": "1edab1e2061d73418e1dbf60e137370959aed808b2d8eec76c756ed3c305a7f9"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/REVIEWER-GUIDE.md",
+        "bytes": 5200,
+        "sha256": "29fa1cb4d6dced15d47782d8050441ffb910c970fb30eaaab84c53d3d0e995a6"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/acceptance-kit-tests.txt",
+        "bytes": 1572,
+        "sha256": "48a6202cee9fc8b47f9edc63d835048002e4e71219cfcd8b0b5f5aea29845c8d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/checksums.json",
+        "bytes": 484739,
+        "sha256": "da8bc6087a646117c642225349022fb38cae9d7781909f8e615fafc43ac6c4ff"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/evaluate-receiving-agent.py",
+        "bytes": 5030,
+        "sha256": "11ebd99e1c396fbb93f4a944c0b03a7d2bdba4cc5b6df5e55037f5c9d8574755"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/fixture-inputs.json",
+        "bytes": 8844,
+        "sha256": "453b1ae79f71b572a7bfdbad5f88e0cb643add86d5bde1aeb762a8f5329efbf0"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/test-acceptance-kit.py",
+        "bytes": 4303,
+        "sha256": "65a5e0de28ea2f78290362b218e0d574759edad750ddbcd6a079fa0c3fb454a3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/uaix34.py",
+        "bytes": 5468,
+        "sha256": "a9aa3a6112c4ac4f2b3421521ec4120c4cb2560a61fd8fada70ef3503b989245"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/uaix34_pack.py",
+        "bytes": 9492,
+        "sha256": "aea52a5fe1b9f6e0a161b51b6a29483e08397cc593b5e4b3cd67c806dd003785"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.34/verification.json",
+        "bytes": 213,
+        "sha256": "9f813026cdbed7f26a3741a4e954e4ebf33f1420d9853845bc79298ab63e680b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/README-DEPLOYMENT.human",
+        "bytes": 2436,
+        "sha256": "156969a19f8a9a88e55ae1ddb748a896b2f78a1d2a44b0bad436c3cc24822980"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/acceptance-kit-tests.txt",
+        "bytes": 1572,
+        "sha256": "48a6202cee9fc8b47f9edc63d835048002e4e71219cfcd8b0b5f5aea29845c8d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/agent-entry-tests.txt",
+        "bytes": 5209,
+        "sha256": "cbea31e2e604310f984247a28bae1db5eb45755afce22f22ec5b89ee467139e8"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/checksums.json",
+        "bytes": 488080,
+        "sha256": "dfa6c450283d1a993257e57b319dfc63c5bf5c760171e67e65f0fc702fd70ae4"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/private-denial.txt",
+        "bytes": 395,
+        "sha256": "4cae3d1a2923f16fc143ca8d1ee332bac5703cea2e1b2e1cb768a0b249350238"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/public-entry-checker-tests.txt",
+        "bytes": 4875,
+        "sha256": "8024900439b2361ae8424f4250b16b20a4081f9d228af558100120ea7e56c3e0"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/public-entry-expected.json",
+        "bytes": 3690,
+        "sha256": "ea4a07b208e89bd596b5c5a0ac59b53b768724ded4d18d2174f07e54e007077a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/public-observation.json",
+        "bytes": 745,
+        "sha256": "df8f3c3037feb3d161547c019ee3c4a6abe21a06207ca5920ac06fa6ced4f90d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/setup-http-tests.txt",
+        "bytes": 4147,
+        "sha256": "7b14f6d9524460be022a5f6f1d234b3e809f4cc675bcf367fdcd0a7c885cf87b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/staged-public-entry.json",
+        "bytes": 5986,
+        "sha256": "379f2d043903eb08ad1c51cc13963c07a75c16229c709e8fdd1a4d5fa5217466"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/test-public-entry.py",
+        "bytes": 3253,
+        "sha256": "941b30b5857b4925c606d2e699e1c36bd9198fd47b53fa6bf53238d5a2274f13"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/uaix35.py",
+        "bytes": 8636,
+        "sha256": "af58ffe58ba55b099427df28c641e6f30f474059069255492f0e3ff220aebb15"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/uaix35_pack.py",
+        "bytes": 15869,
+        "sha256": "e0c27247cdc6d7ffdee3eaaaa555750abcec803ea4dcc3652ed8260a6a3e8159"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/verification.json",
+        "bytes": 1012,
+        "sha256": "2e6bde978822747e3a74db20f8cc249b4cad7361958cde90bdde551da0ad2462"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.35/verify-public-entry.py",
+        "bytes": 3447,
+        "sha256": "d4322f520f7925ca2c0ca33b55c7cbcbc43bba2087cf0284cf5076f43949fa8c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/README-DEPLOYMENT.human",
+        "bytes": 2028,
+        "sha256": "70705baea7d934d262296766bfb846db94190dedc8a755afaa24cfc577aac4a4"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/agent-entry-tests.txt",
+        "bytes": 5209,
+        "sha256": "cbea31e2e604310f984247a28bae1db5eb45755afce22f22ec5b89ee467139e8"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/checksums.json",
+        "bytes": 490863,
+        "sha256": "272048ad7a87b04539e01974d2158e2f89131ed92a386364f4315c0bd0fc9c51"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/private-denial.txt",
+        "bytes": 395,
+        "sha256": "673e7a00a39a343cbd29416a03b3a9ea881ed5c8bd01626af507fcbfe10d4df1"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/profile-checker-tests.txt",
+        "bytes": 1689,
+        "sha256": "050d4cf4a6f52f293ce7da6fb71ae9eb5376c544c678589f71f96ac72659c1ca"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/public-entry-expected.json",
+        "bytes": 4456,
+        "sha256": "a8e611bc1d8df46d34124006c779d51d727313a994549729b4c6951743ea76b4"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/public-observation.json",
+        "bytes": 548,
+        "sha256": "ba78267c674647906e0f9d0c66064fe6d05ecfe614568a271f4bac775863a9a3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/setup-http-tests.txt",
+        "bytes": 4147,
+        "sha256": "7b14f6d9524460be022a5f6f1d234b3e809f4cc675bcf367fdcd0a7c885cf87b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/staged-public-entry.json",
+        "bytes": 6498,
+        "sha256": "590b32dcf5a483a5b4a8b86d933279034dd78b1bf3068c230a5b237def6d44c6"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/test-profile-delivery.py",
+        "bytes": 2560,
+        "sha256": "852e0c3fdcfef364b839a0e33e62e1883acdf69eafcede73f18f9a6a7cba3f23"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/uaix36.py",
+        "bytes": 6154,
+        "sha256": "f7bc6ad0ad9b106de7e068e0f0e5604e4612eaa41951bdd85f417522c3facda3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/uaix36_pack.py",
+        "bytes": 11759,
+        "sha256": "453a7d7a0a7443a9d1935918b43aea01d506900039e0bc1654b781c2885c27bf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/verification.json",
+        "bytes": 847,
+        "sha256": "560797589fadfbf991b42131528c9716ab26f23b1b253dc15e802d1c58e06bcc"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.36/verify-public-entry.py",
+        "bytes": 5007,
+        "sha256": "c1d4df20ef349a1a01884eee60bc503254e53d52a99f1df98bd6ddaed5475407"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/CREATE-REVIEWER-GUIDE.md",
+        "bytes": 4754,
+        "sha256": "e123191369e4a09bb476de026905e7f1c831f7554cc62602c7531cb601dab2e6"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/README-DEPLOYMENT.human",
+        "bytes": 2368,
+        "sha256": "963e4f49b3301c2d62df9d81f82467d7722512f691abe8bd1fc1c7db3a6d5a3c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/checksums.json",
+        "bytes": 494199,
+        "sha256": "d1c4396db39dbdeb800dcd8d63d97ba0bac4c96d57a602d799730731fa767f96"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/create-checker-tests.txt",
+        "bytes": 1409,
+        "sha256": "9f182a699f592e598b33cc15ab9e097368907cff6f9829b12e9cb01dd0038451"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/create-fixture-inputs.json",
+        "bytes": 2629,
+        "sha256": "34a46bda3b8962f8754a10c44f7be061fd27fb44225edcb6ea6db499d933a61c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/evaluate-create.py",
+        "bytes": 4502,
+        "sha256": "f512fab2314112ac949d9910398c54f59f417a222ee648f2f2dd749508bc9b90"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/private-denial.txt",
+        "bytes": 514,
+        "sha256": "7a213755bd71460ae96aff62af6f0574ca4a363768f43d642c9e5fef4c4a6254"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/public-entry-expected.json",
+        "bytes": 4456,
+        "sha256": "ed90da085989d080fb8cc103a76b7becfea11f9da9a88dd9c57f5a6537269aab"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/public-observation.json",
+        "bytes": 473,
+        "sha256": "6df92bcfecf7018cfca96e8cacbb1481932b2e91996429f529be19a7c877a9fd"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/software-baseline-tests.txt",
+        "bytes": 298,
+        "sha256": "f0c41b88b95c7ec0603a7d277104506663e5a1e7caa984b7e627ebe42cd13e24"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/staged-public-entry.json",
+        "bytes": 6498,
+        "sha256": "379fd23c7f6aacdb8e8b68e352e373d683f7c21bf39e852cee663bfb129a8a77"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/uaix37.py",
+        "bytes": 15110,
+        "sha256": "48702df05bc112cf7b79343f06250979072133a9379b45ac91cf3bf84003ad9b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/uaix37_finish.py",
+        "bytes": 8201,
+        "sha256": "695403277ae8d0151cda4056555121a161cdba239aad1d38be8a5e0d4f19b927"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/uaix37_pack.py",
+        "bytes": 6755,
+        "sha256": "6ab2e8c18a2c30136864d569a542975391c7a35c2f9cd309b012e95fbf3087e5"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/uaix37_tests.py",
+        "bytes": 4510,
+        "sha256": "d0b81bdfc66ac008dc303f204bcc6cff550609370b43216eaaee95524f5a5d9b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/verification.json",
+        "bytes": 952,
+        "sha256": "3c0509fc15e00a1dab45de9f3564dbf77df9fe8ceb62d6c5dff4ee969388b6d7"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.37/verify-public-entry.py",
+        "bytes": 5007,
+        "sha256": "c1d4df20ef349a1a01884eee60bc503254e53d52a99f1df98bd6ddaed5475407"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/README-DEPLOYMENT.human",
+        "bytes": 2686,
+        "sha256": "9053e816f1f66c0f7854d235c83e08c599a9fa06f46343b139910c5fc1f7a7cd"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/add-agent-type-final.png",
+        "bytes": 208573,
+        "sha256": "9aa42bb646ac5eb4b187461b1bd249a6b34f644a8855fb5921f98db87f0fda5e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/add-agent-type.png",
+        "bytes": 214661,
+        "sha256": "562aa5366f3e4a476de53b0af3304b11421af19e953323db5c8e1589cecf7e87"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/add-project-type-final.png",
+        "bytes": 218488,
+        "sha256": "a23d6c3ab97c65829e750db97d003e0ca066f904cfa8e893b2d2674efd052855"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/add-project-type.png",
+        "bytes": 214513,
+        "sha256": "8796e1e1bbb171819313ddb9e1a56ff2f784c982958b6ea38060b6fcdf117f35"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/browser-checks.txt",
+        "bytes": 7053,
+        "sha256": "4a8a0784fef5dd284e3f63d85031b646d47435bb7b8a1ba56caaafff2dea8dc4"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/browser-tail-checks.txt",
+        "bytes": 3170,
+        "sha256": "92a13e01b6a84d887ed6f34fc45a398e55be923bff7335ff4c1070d9cc9c608a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/checksums.json",
+        "bytes": 499739,
+        "sha256": "169dca323b78979338871b44f68b7d07fef76d9455bddc9c6d8cbceac28aca89"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/create.png",
+        "bytes": 388974,
+        "sha256": "fe002f954b700f008adeb9badf3d7932ac7f66791146e4c0fdba2554f29b9beb"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/final-layout-checks.txt",
+        "bytes": 124,
+        "sha256": "9fbdbccdb2a462d68bf4196702cfec6759f861239b65a693f01920180fc724a1"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/manual-http-tests.txt",
+        "bytes": 684,
+        "sha256": "06edcae23e378484489e803b74e67853095fcb8cd8a660ca04f6564d1edda803"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/mobile-add-project-final.png",
+        "bytes": 130563,
+        "sha256": "81a71635ebf4a22bb64e3b56d2e65acf41cf1bb490e3adcf03642faf7598cb76"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/public-entry-expected.json",
+        "bytes": 4939,
+        "sha256": "876fbab11e51e22b197662bd5512ed4c9dba56601c21b6e5713fd5c82195b2fd"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/setup-http-tests.txt",
+        "bytes": 4207,
+        "sha256": "2c02b321f5be21a54ffe9da07092e51a64c8c637b8d838601e4d4f49917c618e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/staged-public-entry.json",
+        "bytes": 7206,
+        "sha256": "85c5c8ccb4196e8672c5f25bff7ef2b8b4682d623f1a4160daa24c7f80ee0241"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/test-builder-tail.py",
+        "bytes": 3536,
+        "sha256": "d3dd4c2c235037081a972a0ac8284d8162332c223be27702ba54e793057d0b7f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/test-builder.py",
+        "bytes": 12539,
+        "sha256": "b3368f1943a0857e54fb2eb454f5eb1eba01ebf44d1cf4c453b0db3a1d2f26f5"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/test-final-layout.py",
+        "bytes": 3465,
+        "sha256": "7aa9ea6c61ebfd7e13191aea3c34b2eeafd5fdd28b37dc32db4586415ddd231e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/test-setup-http.py",
+        "bytes": 6348,
+        "sha256": "d6dc59a57b324f4e5e8feeb228cc6d5c47180378ac862443a23637271e859cdf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/uaix38.py",
+        "bytes": 21446,
+        "sha256": "cab865bee2ecfb25d5729cba949ab982d8470f73f38e1e834e6b771cee7a2318"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/uaix38_finish.py",
+        "bytes": 11788,
+        "sha256": "bef5cdb65573cf97522e70baa725f12121522d249ce3ab7b73211724fbda3764"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/uaix38_pack.py",
+        "bytes": 8127,
+        "sha256": "be1ab3a8cb9bc48842e8031b501cc66d12ed57927214ab79a62f9d285a6d6378"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/update.png",
+        "bytes": 224982,
+        "sha256": "c3cc09922b1bc7044ec05dce03ba97a516122097cfb523150ab871a3a20c500a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/verification.json",
+        "bytes": 1520,
+        "sha256": "eaa36eb4dd5b1bfe9294937846442d1709dbff68ff5a7ca72a1769a19d46d52a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.38/verify-public-entry.py",
+        "bytes": 5007,
+        "sha256": "c1d4df20ef349a1a01884eee60bc503254e53d52a99f1df98bd6ddaed5475407"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/README-DEPLOYMENT.human",
+        "bytes": 1730,
+        "sha256": "3997ea6235c5a373e01b6dee85512b5fcaa6e36336f4057f32189131e2c6148f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/checksums.json",
+        "bytes": 502315,
+        "sha256": "0dc6106dee469ed9535a28db0d28f0c92c8f16f60bd32ce6747ed3588eca3cbd"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/public-entry-expected.json",
+        "bytes": 4940,
+        "sha256": "adad1a264f9b7a8a3fe04830ed3a424954576f750c6f912bd6f85389a01dd7a8"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/setup-http-tests.txt",
+        "bytes": 4207,
+        "sha256": "2c02b321f5be21a54ffe9da07092e51a64c8c637b8d838601e4d4f49917c618e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/staged-public-entry.json",
+        "bytes": 7207,
+        "sha256": "f8ae15991d19864266346fdab535b36ff9592b0ef81c8c1d02576bbe7ac6f798"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/test-setup-http.py",
+        "bytes": 6348,
+        "sha256": "d6dc59a57b324f4e5e8feeb228cc6d5c47180378ac862443a23637271e859cdf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/uaix39.py",
+        "bytes": 10229,
+        "sha256": "223974d7828558caf8cd273fd52bef16935f82cb65a8e6736ce6e7b484d568e4"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/uaix39_finalize.py",
+        "bytes": 5840,
+        "sha256": "ff7f68981dc98cb3f7b3bf40a3803390922e5574880e8cf1452788965dc32069"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/uaix39_pack.py",
+        "bytes": 1424,
+        "sha256": "641a9c1b912e0e13f557d642ab705c1400ef40ee7f14ffd559e1ad164c53abb0"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/verification.json",
+        "bytes": 1266,
+        "sha256": "2c8c916c5e87383c1565119128a08e012de6b1d0e5c872dfaf72f7ef9323361d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.39/verify-public-entry.py",
+        "bytes": 5007,
+        "sha256": "c1d4df20ef349a1a01884eee60bc503254e53d52a99f1df98bd6ddaed5475407"
       },
       {
         "path": ".uai/deployment/2026.12.06.4/README-DEPLOYMENT.md",
@@ -1033,6 +1968,491 @@
         "path": ".uai/deployment/2026.12.06.4/research-originals/08-documentation-and-qa.md",
         "bytes": 253823,
         "sha256": "af10f529aa656491457cae96bd9e9963a2c4f7ec5ee546288fdc58f3b553db95"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/README-DEPLOYMENT.human",
+        "bytes": 1900,
+        "sha256": "2c31d6269c567fc4bc7a24284165ba59a5ab4d3abb2a4d1f56142259c2836639"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/checksums.json",
+        "bytes": 506200,
+        "sha256": "10d50a17516fd2c87f3455036b4c122ba985120ccb7ec669bfe60b2e8c40b606"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/public-entry-expected.json",
+        "bytes": 5109,
+        "sha256": "95b570800ca269aceb1b05cbdfc4f4205d26da54be79b130733fe7b9d70bbb54"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/report-privacy.txt",
+        "bytes": 17,
+        "sha256": "c5c543debac8e9e76d531335407cc0a361a55dd7b6d8a5dbf67040da7d4fbf3b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/setup-http-tests.txt",
+        "bytes": 4207,
+        "sha256": "2c02b321f5be21a54ffe9da07092e51a64c8c637b8d838601e4d4f49917c618e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/staged-public-entry.json",
+        "bytes": 7449,
+        "sha256": "f1714b1ae0b54bf35120f0d3d10a743214e27f213a2463586e7589f2c729e91b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/task-activation-tests.txt",
+        "bytes": 2064,
+        "sha256": "e6d69ce6cf74b71329d873b782a990a8a2ed47c0c7c6a27eecf8df233e77f64c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/task-http-tests.txt",
+        "bytes": 609,
+        "sha256": "76cf2a48942d8b27dd844afe6975839b5f18dfdd7b8b8ecc6b7c72a4d13d8aac"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/test-public-operations.py",
+        "bytes": 4437,
+        "sha256": "c9ec41b074b5eb42bcc767a9a30c698b230297457411af8e15e137fa3eadbf27"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/test-setup-http.py",
+        "bytes": 6348,
+        "sha256": "d6dc59a57b324f4e5e8feeb228cc6d5c47180378ac862443a23637271e859cdf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/test-task-activation.cjs",
+        "bytes": 3464,
+        "sha256": "f778b474594c23cdb8dcfbf091395ce9dcba3eef06e9c21027cdfcec5db43e5d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/test-task-http.py",
+        "bytes": 1558,
+        "sha256": "3f0646f1f23f68722176912077efa9650b5de35ac5d07d8e862013a648be10ba"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/uaix40.py",
+        "bytes": 13751,
+        "sha256": "d29af97fcc638812aee5b37d83ce3c302d52001b92a88708c9347ee05043a3cb"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/uaix40_finalize.py",
+        "bytes": 11686,
+        "sha256": "5d99e8557037fe73185f5d43122e940a67a0a536131d8bff565b8916e026cdf2"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/verification.json",
+        "bytes": 1304,
+        "sha256": "a748b6ea874d61f2bd1282a83685e08febbc763d62edbb3d28618d9fb2d15b4d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/verify-public-entry.py",
+        "bytes": 5007,
+        "sha256": "c1d4df20ef349a1a01884eee60bc503254e53d52a99f1df98bd6ddaed5475407"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.40/work-mcp-tests.txt",
+        "bytes": 1721,
+        "sha256": "44ef25783b9efe666766e169af4b7386211762e3c7723fd52d44b626cd34b624"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/README-DEPLOYMENT.human",
+        "bytes": 1743,
+        "sha256": "e9213e9a55d8f27da2ccf346ca3e3dee2533f821779ac422452cb4be7718b2cf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/checksums.json",
+        "bytes": 509701,
+        "sha256": "38982ef7485d6d1b0ced96d88dcd1b2c90ecfdf16be8d33e5b1cec68328ae1c0"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/extension-tests.txt",
+        "bytes": 52154,
+        "sha256": "bc54e1a26e284fa791dc5f443d7f04f9c35d8c20ba352e8627732b725008eaa1"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/guidance-tests.txt",
+        "bytes": 1894,
+        "sha256": "c0941030d43fde2b4b2dfd6015310e2a40069b6a24981c2c407db8e9274c6ab4"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/public-entry-expected.json",
+        "bytes": 5110,
+        "sha256": "47cc103e7a9c9e3ea0beab323dad17e9f5c3f37ce57266c0f050448fbb32c467"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/report-privacy.txt",
+        "bytes": 17,
+        "sha256": "c5c543debac8e9e76d531335407cc0a361a55dd7b6d8a5dbf67040da7d4fbf3b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/setup-http-tests.txt",
+        "bytes": 4207,
+        "sha256": "2c02b321f5be21a54ffe9da07092e51a64c8c637b8d838601e4d4f49917c618e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/staged-public-entry.json",
+        "bytes": 7450,
+        "sha256": "fb8be455f74d42ab25527498543400b1d05955556ae8989fc5ff18669be8f3ee"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/test-extension.php",
+        "bytes": 2502,
+        "sha256": "3e8b573a0f1704edbff0887fbf442c5bce81259d5d3996212d8c51ad9c00ac36"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/test-guidance.py",
+        "bytes": 2174,
+        "sha256": "72dc539e75a5e190a854b6938875ff876130bc344a826562f5657e9a42ee5fa3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/test-setup-http.py",
+        "bytes": 6348,
+        "sha256": "d6dc59a57b324f4e5e8feeb228cc6d5c47180378ac862443a23637271e859cdf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/uaix41.py",
+        "bytes": 9600,
+        "sha256": "3444d10765a9dc23e00cfd115eb7759c5b7e40e91b9679f731ce3dd510312e42"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/uaix41_finalize.py",
+        "bytes": 6550,
+        "sha256": "c1df5e8b064f079cc4f1ac911c3a500e7fd9a4e15a52d265a8e57850df84d2b2"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/uaix41_pack.py",
+        "bytes": 6367,
+        "sha256": "bc601dd104578a6596cd8efdbf5b3320ea90d9732f9fdd407ebad3f05c1605af"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/verification.json",
+        "bytes": 1135,
+        "sha256": "13f366e48a81823c71b6218960310a69b453fd6d2799c51823cbbc9c5e37e0dd"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.41/verify-public-entry.py",
+        "bytes": 5007,
+        "sha256": "c1d4df20ef349a1a01884eee60bc503254e53d52a99f1df98bd6ddaed5475407"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/README-DEPLOYMENT.human",
+        "bytes": 1923,
+        "sha256": "8167d4def233d35d0730624bc096f8e738a8e8d6afedc37e07b818628e49de30"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/checksums.json",
+        "bytes": 514493,
+        "sha256": "096e5b371c004b7bb8774fc94a68e6321a6b9ae5229f2be7485988121db4c9a2"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/continuity-tests.txt",
+        "bytes": 2295,
+        "sha256": "33905a61e40a1d66461e50d2315e8added6fa5d50ecbbbddcbdc8d5c58f3f16c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/guidance-tests.txt",
+        "bytes": 2387,
+        "sha256": "49f9d0e2f64ef0be191061b3cc6556ab3541fdff24fb5113979185022414b028"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/overlay-readback.json",
+        "bytes": 1714,
+        "sha256": "32a40e782016b6a82f4f4037ddf3dce67cdc48887611e9d56eb9f123d7db6c23"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/public-entry-expected.json",
+        "bytes": 5266,
+        "sha256": "57ce0677f1264681d611a1fa54171320976f692e4e046c88f67187dbd198a5ab"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/report-privacy.txt",
+        "bytes": 17,
+        "sha256": "c5c543debac8e9e76d531335407cc0a361a55dd7b6d8a5dbf67040da7d4fbf3b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/setup-http-tests.txt",
+        "bytes": 4207,
+        "sha256": "2c02b321f5be21a54ffe9da07092e51a64c8c637b8d838601e4d4f49917c618e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/staged-public-entry.json",
+        "bytes": 7684,
+        "sha256": "db4810cbd102102e1b8bc8e14b9c156b50f23c632160e0ca96df1a6865194993"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/task-activation-tests.txt",
+        "bytes": 2064,
+        "sha256": "e6d69ce6cf74b71329d873b782a990a8a2ed47c0c7c6a27eecf8df233e77f64c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/task-http-tests.txt",
+        "bytes": 609,
+        "sha256": "76cf2a48942d8b27dd844afe6975839b5f18dfdd7b8b8ecc6b7c72a4d13d8aac"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/test-continuity.cjs",
+        "bytes": 2334,
+        "sha256": "3dbabd1b1e285edd5643177487e42fc264e6a707f1d2e5fd5f6666d0769314dc"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/test-guidance.py",
+        "bytes": 2769,
+        "sha256": "3256b809d5547ebd9fe49160222d9f4996889f8c87774e3facc10fd741c5e0b3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/test-public-operations.py",
+        "bytes": 4437,
+        "sha256": "c9ec41b074b5eb42bcc767a9a30c698b230297457411af8e15e137fa3eadbf27"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/test-setup-http.py",
+        "bytes": 6348,
+        "sha256": "d6dc59a57b324f4e5e8feeb228cc6d5c47180378ac862443a23637271e859cdf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/test-task-activation.cjs",
+        "bytes": 3464,
+        "sha256": "f778b474594c23cdb8dcfbf091395ce9dcba3eef06e9c21027cdfcec5db43e5d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/test-task-http.py",
+        "bytes": 1558,
+        "sha256": "3f0646f1f23f68722176912077efa9650b5de35ac5d07d8e862013a648be10ba"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/uaix42.py",
+        "bytes": 12548,
+        "sha256": "f5bfa1bfc2e44bdcbb267677be7e9ca9e2d9885ad04603ccd1c51d93c4c82001"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/uaix42_memory.py",
+        "bytes": 8776,
+        "sha256": "4813442f3f27921e7385dc8f01c97789c68ee9f8aba262fc04fec3f69923b55a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/uaix42_pack.py",
+        "bytes": 7171,
+        "sha256": "b4a027988ebf6a3b516b063994072ce6de3f34579ff5de480e7dd1016879499a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/verification.json",
+        "bytes": 1681,
+        "sha256": "d21b2d7d0333324014ed1cfcd738d9c65a45df5c886eb39ae206926f43d1c2fb"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/verify-public-entry.py",
+        "bytes": 5007,
+        "sha256": "c1d4df20ef349a1a01884eee60bc503254e53d52a99f1df98bd6ddaed5475407"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.42/work-mcp-tests.txt",
+        "bytes": 1721,
+        "sha256": "44ef25783b9efe666766e169af4b7386211762e3c7723fd52d44b626cd34b624"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/README-DEPLOYMENT.human",
+        "bytes": 2027,
+        "sha256": "5a49a094a7a22207b68d7a18c113b31476504a1438834ef64d310354441a89f2"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/checksums.json",
+        "bytes": 518668,
+        "sha256": "fff1817033ac7cd7b85477df1ac4dba8e61c01255fb0dbb321108125ec37c856"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/handoff-desktop.png",
+        "bytes": 75384,
+        "sha256": "9bb4bafe49f49e309b492047c23873fb3f48230539dc97c1b46d13ecdbae0b38"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/handoff-mobile.png",
+        "bytes": 73815,
+        "sha256": "7335601a6e21bd07bfe77660ad477a46013aa4d69d3f502f51b67017a9a5c155"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/handoff-tests.txt",
+        "bytes": 3166,
+        "sha256": "6b0787fe8facee312d20e65d29c10ca0a7dbfe24716a5944e6b6274e1c2b3de9"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/public-entry-expected.json",
+        "bytes": 6236,
+        "sha256": "084097a774caab18261a6adda797637fca8cd1d487863c800d93c5ee3835e996"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/report-privacy.txt",
+        "bytes": 17,
+        "sha256": "c5c543debac8e9e76d531335407cc0a361a55dd7b6d8a5dbf67040da7d4fbf3b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/setup-http-tests.txt",
+        "bytes": 4207,
+        "sha256": "2c02b321f5be21a54ffe9da07092e51a64c8c637b8d838601e4d4f49917c618e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/staged-public-entry.json",
+        "bytes": 9100,
+        "sha256": "604bca4c2cea2ac45b1fd70247172e8811f3181fb918673400d9f0b2d2aa845a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/uaix43.py",
+        "bytes": 25794,
+        "sha256": "375a6e32edbcffc5b3c21706c5e967356d110e280c16ec76f7876ed9653cb7e2"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/uaix43_pack.py",
+        "bytes": 14672,
+        "sha256": "0d375cf55f9afa91fe66e13b7c924658e17f29ea3b778c6dd0c0f3d6a1404dac"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/uaix43_test.py",
+        "bytes": 5127,
+        "sha256": "8572e56931c9a134deca3595eac80931d0022a1e8bc92fa4cbaaabf31ab2425c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/verification.json",
+        "bytes": 1559,
+        "sha256": "334af36a5f75ba3a2850ea896fb751280cf58dc9bff4e52ce762d78ad88cd64b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.43/verify-public-entry.py",
+        "bytes": 5137,
+        "sha256": "eb84b7b1d6234355ca3eca05193a2a825109f8cb71530d3cb959ca64a1fd3181"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/README-DEPLOYMENT.human",
+        "bytes": 1468,
+        "sha256": "ce47a2f01267785cf0eea194d094360984f32a4c4f2be3a9bae099eddf4dc894"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/checksums.json",
+        "bytes": 520855,
+        "sha256": "950d9b5493280bb4d8a58288a8c487126d2f42c0c1a5cc4830b9c85ced306d98"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/focused-tests.txt",
+        "bytes": 1971,
+        "sha256": "75b42cada16e3d89d33f7609f58b93a3bcb745444e30ec7cf9249f87c0b47221"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/http-tests.txt",
+        "bytes": 213,
+        "sha256": "2f178ccfe492ddc5d0811d307a31db69490f7a5df28ed77d73bfc988d6bbedf1"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/incomplete-browser-test.txt",
+        "bytes": 25,
+        "sha256": "7c5901f157d11f9bd96492d9e4b2d097d7410aa0e072840f26d7fbcf2949da20"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/uaix44.py",
+        "bytes": 10462,
+        "sha256": "d55c7891e165aaeffc3214080edd1fe958d661169d00a55a4921b20504b2e13f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/uaix44_fix.py",
+        "bytes": 2470,
+        "sha256": "af55ae8ecd211b2fd3ae1f69160e32521a761f7e2f8dc18b9398439e2bf75775"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/uaix44_focus.cjs",
+        "bytes": 6125,
+        "sha256": "9066cb3c8f45879277debec0208248d40f4ebf916601dc5af56d6014d1de3732"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/uaix44_pack.py",
+        "bytes": 10493,
+        "sha256": "ad0e6383235dedce1d4a70937004976adeda06c1eb3e53d370dce1d29ba18761"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/uaix44_test.py",
+        "bytes": 7285,
+        "sha256": "78ce4ddd6ee7f915d74a1f0ef636069203f93b2d04c1c40033b9604a10c47833"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.44/verification.json",
+        "bytes": 1003,
+        "sha256": "4b1de0f09a184c05ee915d28bb925d13cae4e118b4c1c0a4efedb08ab384df9b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/README-DEPLOYMENT.human",
+        "bytes": 1821,
+        "sha256": "056ca6f827deb8fda23bb841a8c7bec2f226746bce5092a446d9ca14b9b79964"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/blocked-full-browser.txt",
+        "bytes": 2052,
+        "sha256": "d0ebbf5b7a520371b92415970d1b1e21d89b7fc83fa3ffadbaacb0aa523a628f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/checksums.json",
+        "bytes": 524137,
+        "sha256": "1264ed53b9b16fad99d701606062588e43a492ea4f9412c60abac7f008ca11ef"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/draft-desktop.png",
+        "bytes": 36490,
+        "sha256": "e13cc1f9c250f0cb1f7439d507408b7a3d64973a8d695769165e531d5a7cfaaf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/draft-example.zip",
+        "bytes": 2968,
+        "sha256": "a1eadfef1a1fe2d94c4ca4ec61763f793e621cafcfb9db45053c6e8008e6289a"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/draft-mobile.png",
+        "bytes": 34655,
+        "sha256": "e5736113863a62bd6513f9e007464cef04b4df3345a3ddf5c60a095b700e1fc1"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/focused-tests.txt",
+        "bytes": 1130,
+        "sha256": "3e695a50f314627874660f2bd5a18beb00ddaef0f551e3319b5820f997a261f8"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/http-privacy-tests.txt",
+        "bytes": 57,
+        "sha256": "6f5f62a98eae4804ed0b7fdf61a7687561f32bac35028dbe74647609e15caa28"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/roster-regression.txt",
+        "bytes": 1971,
+        "sha256": "75b42cada16e3d89d33f7609f58b93a3bcb745444e30ec7cf9249f87c0b47221"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/uaix45_browser.py",
+        "bytes": 4699,
+        "sha256": "c02777987129448f4f5dda76e8d0728b7734073154bbd140d96436b5b553904c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/uaix45_build.py",
+        "bytes": 16287,
+        "sha256": "a67dab376386cd9536b3418cbc0c17197ceae84d5957a1dffa1e725569010ab4"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/uaix45_fix.py",
+        "bytes": 4581,
+        "sha256": "4285704f737b647cdc8968d73f501d244385d6bf876dc33f75068a1776d30e7d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/uaix45_focus.py",
+        "bytes": 7652,
+        "sha256": "a5c2b75fd806397a28dc08e7832cb8e2c6d594106df27ecd68d2b6cddc51570d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/uaix45_pack.py",
+        "bytes": 11823,
+        "sha256": "1c899866e92ab75147c80a2998d653b2fbc260575b716e0dacca44ec8ab6d785"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/uaix45_roster.cjs",
+        "bytes": 6126,
+        "sha256": "67f30754cde171bcc7072b369ca715a3cfe612c467a79b43eb3812ab0ac6b95f"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.45/verification.json",
+        "bytes": 1038,
+        "sha256": "493adae7465a9f5642342bd6b508053258a559a4805166fd238e6ee47f515076"
       },
       {
         "path": ".uai/deployment/2026.12.06.5/README-DEPLOYMENT.md",
@@ -1222,7 +2642,7 @@
       {
         "path": ".uai/exports/knowledge-graph.json",
         "bytes": 14011,
-        "sha256": "8c455d720a4cde499af4b95d8cd37b0e0a5985b05bc16a2e2b0d55eabcab69cb"
+        "sha256": "0c0ed00b0513e1612a093ff85eba0a16806e014a82b5307e44180df011615d44"
       },
       {
         "path": ".uai/exports/llms-full.uai",
@@ -1241,8 +2661,8 @@
       },
       {
         "path": ".uai/exports/manifest.json",
-        "bytes": 9856,
-        "sha256": "9b695dcea37842728be790ed75c173bd43de693c0b13fea95b48398ab613f8c2"
+        "bytes": 9858,
+        "sha256": "54ce565d2146939fae4d620e9c8882875db380d48e8b79c03ed1980749e38be4"
       },
       {
         "path": ".uai/exports/package-model.json",
@@ -1256,8 +2676,8 @@
       },
       {
         "path": ".uai/handoff-pattern.uai",
-        "bytes": 10914,
-        "sha256": "9b935d29e41611b1939de085c6983aa1f65e332113c713a7b41645735f6685b1"
+        "bytes": 15649,
+        "sha256": "e2d6f6890d5ec375371cf764349c241af2ced022631cb368cae769f3d239adc5"
       },
       {
         "path": ".uai/identity.uai",
@@ -1266,8 +2686,8 @@
       },
       {
         "path": ".uai/index.uai",
-        "bytes": 8757,
-        "sha256": "72c2f7b4453e7dfbe57cc69250d5e81450cbd635b9d5d68cda8510cda24765dc"
+        "bytes": 16117,
+        "sha256": "a4fbba65986ec5648a70e651900b1edfb87185d8f3bc71fe9ae7143ea382612a"
       },
       {
         "path": ".uai/intake-outcome-ledger.uai",
@@ -1286,8 +2706,8 @@
       },
       {
         "path": ".uai/matm-capabilities.uai",
-        "bytes": 6494,
-        "sha256": "86fd173684d14074647776c853a9e96b51239a5ebaf1733b876b166905ff939e"
+        "bytes": 7653,
+        "sha256": "a43efd4b9ed774518ee19f713ed6a54490ac8747e55c989320453423fd9ae1cd"
       },
       {
         "path": ".uai/matm-coordination.uai",
@@ -1321,8 +2741,8 @@
       },
       {
         "path": ".uai/memory-maintenance.uai",
-        "bytes": 7702,
-        "sha256": "cee11ffad69665940eb7ef1aa6f391f1a940f94ccd6d8068e6c8386cb5c8bd48"
+        "bytes": 10525,
+        "sha256": "ed51350abea60a628b44cce1f0701d2f2e9f736a92c17543c5893997e70a5d4d"
       },
       {
         "path": ".uai/memory.uai",
@@ -1331,8 +2751,8 @@
       },
       {
         "path": ".uai/next-recursive-prompt.uai",
-        "bytes": 1945,
-        "sha256": "fdb6f61aa95204cd2fec4ef8cc63880338d7c8644f05b32d43860a91bec17871"
+        "bytes": 4146,
+        "sha256": "3658770fcdc19131b76736a4cdc7745b18c850b999317c8de89e0ef27d47afa9"
       },
       {
         "path": ".uai/operations.uai",
@@ -1341,18 +2761,18 @@
       },
       {
         "path": ".uai/progress.uai",
-        "bytes": 11422,
-        "sha256": "4b4499e1164c6d0c02b20818c8c6b09cac0b7a033ce7646a4a05eaff4fb08af4"
+        "bytes": 15386,
+        "sha256": "5b60cb4949486bce18b7d0d0b9cffef8c83c64cf74afdcc4e3b2dd86472eb981"
       },
       {
         "path": ".uai/public-surface.uai",
-        "bytes": 17348,
-        "sha256": "f705ce50f589f2e30c6d601e70b2bd16e8f6aaffbd7cb7cb609cc5ecbf9aca1f"
+        "bytes": 20850,
+        "sha256": "7139eec3bbb7a6bbd3af8f209553a8bc7dc25189fddab55155d6ba1d38383a73"
       },
       {
         "path": ".uai/readme.human",
-        "bytes": 1225,
-        "sha256": "758fafd53896812b3653290a7ea616102c164d8dedb1843dd5bdfb7f9f285664"
+        "bytes": 1536,
+        "sha256": "3948bff0fce6d1f901568652773a509b0a07cf6b0c17b5bca16f79c8fc3f0f9a"
       },
       {
         "path": ".uai/receiver-brief.uai",
@@ -1361,13 +2781,13 @@
       },
       {
         "path": ".uai/report-synthesis.uai",
-        "bytes": 12173,
-        "sha256": "b1c161894bd22068d44e2976ea21a1e497eb7ff09c73f6d7e2cda2bbdc25f911"
+        "bytes": 16941,
+        "sha256": "a551cd6238fb4aea33aa19b82e386bbe6ea4ed1d8576fac8323dc58a0fbe9b04"
       },
       {
         "path": ".uai/short-term-memory.uai",
-        "bytes": 3021,
-        "sha256": "10a51d24ecf9bd6e644e3fe38feba1f8859a68827c0ba7e1a9c2bdba423d5e9d"
+        "bytes": 3060,
+        "sha256": "e9f8cd3b565833a065bbf9174e6ff555bf5f750051dfef3ec2d82d3d6a717bf0"
       },
       {
         "path": ".uai/stack.uai",
@@ -1406,8 +2826,8 @@
       },
       {
         "path": ".uai/test-plan.uai",
-        "bytes": 15701,
-        "sha256": "2be9488d26071cffd964d23c20972e19f94265d13fa7635d728ae6eec6c45a50"
+        "bytes": 23581,
+        "sha256": "8fc79a64f5ad1a1bad06bf9b00640395025c3e7b6d5ea18774cc575b6a3aacc3"
       },
       {
         "path": ".uai/totem.uai",
@@ -1656,8 +3076,8 @@
       },
       {
         "path": ".uaix-runtime/app/Http/Controller/PageController.php",
-        "bytes": 18590,
-        "sha256": "9011e7b05bad6f126ebcace474cdb12b5f8d491f1b822d1747bcaa84be523f71"
+        "bytes": 19816,
+        "sha256": "2b343fac56bed83368f4a8cfae3ff4c2733a9d4db4506dc18b24159aac562511"
       },
       {
         "path": ".uaix-runtime/app/Http/Controller/SearchController.php",
@@ -1706,8 +3126,8 @@
       },
       {
         "path": ".uaix-runtime/app/Http/PublicSetup.php",
-        "bytes": 8150,
-        "sha256": "9c8c93028c63286c75228bb287e7fabbee956d4a78b352f21fc5a2cb6bceb965"
+        "bytes": 8299,
+        "sha256": "5f649430e36fe8ab09ec86855992f125ec14634b8f00225ce55d5f74ebe2173f"
       },
       {
         "path": ".uaix-runtime/app/Http/RateLimit/FileRateLimiter.php",
@@ -1862,7 +3282,7 @@
       {
         "path": ".uaix-runtime/config/app.php",
         "bytes": 3698,
-        "sha256": "28b19c53305976cb0a56eff45d2bbc456c43c12a5dd83fa1cd5cf805d959dbb6"
+        "sha256": "03886b44994dc3bcbf8a6cdb269b829f0cc8949884d1b6c7bf3040e30575c928"
       },
       {
         "path": ".uaix-runtime/config/backup-restore-rehearsal-proof.schema.json",
@@ -8201,8 +9621,8 @@
       },
       {
         "path": ".uaix-runtime/resources/views/pages/home.php",
-        "bytes": 64770,
-        "sha256": "4e42bdcb102ecb7a79fa743e8a7cc749b804880e433a788f8fdcff35f61c22d2"
+        "bytes": 65027,
+        "sha256": "0b9c04399efd4d926e176a0385381adfda2ff5fa4a570bcaff035d8bbe707568"
       },
       {
         "path": ".uaix-runtime/resources/views/pages/news-index.php",
@@ -8236,13 +9656,13 @@
       },
       {
         "path": ".uaix-runtime/resources/views/tools/project-selector.php",
-        "bytes": 4585,
-        "sha256": "87a32beaab54845b57fafe37e40998ffb1874198ce61ac532c34b670feb05b79"
+        "bytes": 4050,
+        "sha256": "d8676e560e75b2ddb8b42f15a5cbb660862db50a05b5e2803c5e3e572bb343f8"
       },
       {
         "path": ".uaix-runtime/resources/views/tools/setup-builder.php",
-        "bytes": 10280,
-        "sha256": "0d7dcfd8ca3cc1fc743d2f118faf13a97d150220d755f5505d004053ea4e2f78"
+        "bytes": 22754,
+        "sha256": "31ca5abc317dd007b5f95b6d63c6b2886da273a49c21344af84a38caf8a600f5"
       },
       {
         "path": ".uaix-runtime/resources/views/tools/validator.php",
@@ -8251,8 +9671,8 @@
       },
       {
         "path": ".uaix-runtime/resources/views/tools/wizard.php",
-        "bytes": 3393,
-        "sha256": "9b3cbb64256ecd1efa6280c50c2908944223e8e11be5ebe3811f32a0e8398ddb"
+        "bytes": 6700,
+        "sha256": "069a8e9bf1987c6e79c2596b4b1440f68df24a8595c689fb05c4629086b980e1"
       },
       {
         "path": ".uaix-runtime/var/cache/.keep",
@@ -8261,8 +9681,8 @@
       },
       {
         "path": ".well-known/ai-agent.json",
-        "bytes": 80257,
-        "sha256": "2cca82d2e7fd2108c1b52bd4f902107b3cff452d8829714d8e647a87fb1ecd94"
+        "bytes": 81234,
+        "sha256": "0e45fb6e44ea6cbc5bc13aa2497c31fa0c95346eaf4971b3c62bebbbb81c433b"
       },
       {
         "path": ".well-known/openapi.json",
@@ -8271,18 +9691,18 @@
       },
       {
         "path": ".well-known/uai.json",
-        "bytes": 80252,
-        "sha256": "2fabb220561f70e29420cf00ac1c9b9ab5c9da04803cf0a5c44515881caeb3f9"
+        "bytes": 81229,
+        "sha256": "ee2b9a19af6c42f3f8b599d326c3b42f1674206dc97ad9d62ce7753ca78167a5"
       },
       {
         "path": ".well-known/uaix-agent-access.json",
-        "bytes": 96864,
-        "sha256": "f81538d8e004b294850e47aa2ebc829a8853c92e8212b7260f6af3beaada882a"
+        "bytes": 97841,
+        "sha256": "48de8d04589beb4da96541e6840ff260bf95341b5da13bf0c5df161126f594e2"
       },
       {
         "path": ".well-known/uaix.json",
-        "bytes": 85747,
-        "sha256": "3c48d0feedd86ac89392ce46e3940fba48011f20ea9859c26162723edc809a95"
+        "bytes": 91503,
+        "sha256": "45f01d3df0359927257408543e6a7cea477cc6260e1027f8d9054505189150e9"
       },
       {
         "path": "advanced-agent-support.json",
@@ -8311,13 +9731,113 @@
       },
       {
         "path": "agent-discovery.json",
-        "bytes": 17634,
-        "sha256": "f21e8aba9e774b5f2866ed9da36c371d7283de7e84937c262075f562f68814b5"
+        "bytes": 24616,
+        "sha256": "01de6f4a77f64d390ef8eb8ea69953366a08438e10de61911c1a5830e872b052"
+      },
+      {
+        "path": "agent-setup.txt",
+        "bytes": 25892,
+        "sha256": "b729d8d19b6c1d78cde008f3546dd170d8d9fec095b1f93907ec1e3b8f5aeaf3"
       },
       {
         "path": "architecture-proposals.json",
         "bytes": 24602,
         "sha256": "d5aa9a1d68b26d6bc4c2864b3fd27263a3a894d2cc4bfe8df28ff8aeaea922f8"
+      },
+      {
+        "path": "assets/agent-setup-guidance/add-agent-type.txt",
+        "bytes": 3468,
+        "sha256": "5460db4d4246ed549cc81b1cdcd7523647bbe8109a6b0be507be4eeea0babbc2"
+      },
+      {
+        "path": "assets/agent-setup-guidance/add-project-type.txt",
+        "bytes": 4361,
+        "sha256": "63484678400d737e076b4c97b5ea4017d55f3056c8f1520540a8d4ff228ade44"
+      },
+      {
+        "path": "assets/agent-setup-guidance/advanced-persona.txt",
+        "bytes": 20357,
+        "sha256": "1505b65f6fad59f4389fb8a0bf7e4859467bfe400c2595057fa57cac70b97eaf"
+      },
+      {
+        "path": "assets/agent-setup-guidance/docs-folder.txt",
+        "bytes": 1007,
+        "sha256": "bf888e832c089c60dd0c7611ded730543e3f9af40d8f9196e8064312e2cec384"
+      },
+      {
+        "path": "assets/agent-setup-guidance/file-handoff.txt",
+        "bytes": 989,
+        "sha256": "1dc9f998ccddff88a6d06278a7f3d5de266f47e661a367fb57ed5895c2462ac4"
+      },
+      {
+        "path": "assets/agent-setup-guidance/files.txt",
+        "bytes": 10843,
+        "sha256": "5f8809d6393d30535c5fd862ddc6e9d1f7ace2ad2b8961bf9e9029f9d3f1c677"
+      },
+      {
+        "path": "assets/agent-setup-guidance/finish-project.txt",
+        "bytes": 7326,
+        "sha256": "8c622242d01d608ebce581caa2ecc70c872b250302c3ded06a29dcad8c67383c"
+      },
+      {
+        "path": "assets/agent-setup-guidance/individual-work.txt",
+        "bytes": 6646,
+        "sha256": "1ea13b1ef8d436c7e920f39412de812ac47c70400bfb21e63dd7c5f02937217c"
+      },
+      {
+        "path": "assets/agent-setup-guidance/llmwiki-llmwikis.txt",
+        "bytes": 786,
+        "sha256": "6e308b90b6a0929aade09ddfbb7ff6ed967ffdeda125e4f5ecb49e5a17db6f48"
+      },
+      {
+        "path": "assets/agent-setup-guidance/loops.txt",
+        "bytes": 1960,
+        "sha256": "d8d3d8da10bd20a0662a0a311e33bf2f75c266a9515e87f973b8971a0f9a81ec"
+      },
+      {
+        "path": "assets/agent-setup-guidance/matm-memoryendpoints.txt",
+        "bytes": 1009,
+        "sha256": "a7ca3df0f86aa4766f484ba2d4052db7cdc03f443026cd6df530063e913dce08"
+      },
+      {
+        "path": "assets/agent-setup-guidance/matm.txt",
+        "bytes": 749,
+        "sha256": "d7c3d9075afd4fd7f276c3bef9239ec1c77355496335cb2367e96662ac4e5e5f"
+      },
+      {
+        "path": "assets/agent-setup-guidance/multi-agent.txt",
+        "bytes": 1043,
+        "sha256": "eddac5cff5bb054a497e8106f41749ab3ef2b3f6aa765f8b57121ff4dd66e6ad"
+      },
+      {
+        "path": "assets/agent-setup-guidance/none.txt",
+        "bytes": 666,
+        "sha256": "edd35789a304139da07ccbb86c8f2edcb5f29bdcfe6c734436c92e85c8249a6d"
+      },
+      {
+        "path": "assets/agent-setup-guidance/open-project.txt",
+        "bytes": 6767,
+        "sha256": "842bb634c3b22516c872b847ba2875af6e6374da9cda0fcef8e836b5732d9290"
+      },
+      {
+        "path": "assets/agent-setup-guidance/persona-safety-overlay.txt",
+        "bytes": 938,
+        "sha256": "83bbc92618dccb6e9102b69c4f288ceb24f69dc2fde715cdd1d216d276b22163"
+      },
+      {
+        "path": "assets/agent-setup-guidance/project-wiki.txt",
+        "bytes": 759,
+        "sha256": "805ab3c5f858526943b9da8d3f4f38003f605e407f21cb218a1de9801b91e0be"
+      },
+      {
+        "path": "assets/agent-setup-guidance/repair-verification.txt",
+        "bytes": 5553,
+        "sha256": "2ac8cb11e6af5ab7572b973cefc4c0f4c8a917887289983600339c47b884a8f7"
+      },
+      {
+        "path": "assets/agent-setup-guidance/update.txt",
+        "bytes": 8546,
+        "sha256": "c630f8c99fe61f42c37e646c85aaddcda7353ccb8fb5d01525acf4599b694321"
       },
       {
         "path": "assets/agent-skills/uaix-uai-1/SKILL.md",
@@ -8341,13 +9861,18 @@
       },
       {
         "path": "assets/asset-manifest.json",
-        "bytes": 59054,
-        "sha256": "7ef3af04f66388bf444e9a314e1b31aa52fb9de83344d87821a071d58183bd79"
+        "bytes": 60160,
+        "sha256": "9eb4bb9cb4df88615532a5434be2c43a0177a7031cfb1ceffc6e0bff1905dd6a"
       },
       {
         "path": "assets/css/protocol-surface.css",
         "bytes": 21558,
         "sha256": "f89caa993e663bb64359dfe6b8030616ff694d78b54254b68802ad3a4cda6b90"
+      },
+      {
+        "path": "assets/css/session-handoff-prompts.css",
+        "bytes": 605,
+        "sha256": "109a61f6b5a30d26b41257142521e9920428b4dc3f392a52481bfd2a1aa0e578"
       },
       {
         "path": "assets/css/site.css",
@@ -8371,8 +9896,8 @@
       },
       {
         "path": "assets/js/ai-memory-setup-url-builder.js",
-        "bytes": 14573,
-        "sha256": "8f74831d2d05695e4a163a3b668b92693d9d5c1d9a69bf30c5f9caea98c1220f"
+        "bytes": 27010,
+        "sha256": "e15d99fe083f907c90272bba1d8c9626075843330f848d60af5811c4681f48f1"
       },
       {
         "path": "assets/js/ai-memory-wizard-core.js",
@@ -8382,7 +9907,7 @@
       {
         "path": "assets/js/ai-memory-wizard-modules.json",
         "bytes": 121080,
-        "sha256": "8b6b0b180ca039b227a70a99e283ac529cf19ae836205a5bb2dd758b5dc14abb"
+        "sha256": "5a73f301d05bf2594c5ce5a26e23da60a81e98d727851029a836955165b7d30b"
       },
       {
         "path": "assets/js/ai-memory-wizard-package.js",
@@ -8402,7 +9927,7 @@
       {
         "path": "assets/js/ai-memory-wizard.js",
         "bytes": 7053,
-        "sha256": "52d7f1f44b52c1bfd93c8dd86050b9fb3b49a6d6394523a2ecaad10c13f8b84e"
+        "sha256": "e38c861ad4168ed4213199413b854d30b8985470c33a5268cadc9e9d91723278"
       },
       {
         "path": "assets/js/core/http.js",
@@ -8411,8 +9936,8 @@
       },
       {
         "path": "assets/js/memory-wizard/controller.js",
-        "bytes": 40575,
-        "sha256": "8d8354766c2b99aeeba4ade88e7ab89a41b5b4afea71415dee7c994aac4bbb6d"
+        "bytes": 51135,
+        "sha256": "0ddc17e9cc0d6c9564b58e1d5c24ec5efe1af532c43a9f2f7fb4cfe1c3acf837"
       },
       {
         "path": "assets/js/memory-wizard/exporters.js",
@@ -8421,8 +9946,8 @@
       },
       {
         "path": "assets/js/memory-wizard/model.js",
-        "bytes": 201460,
-        "sha256": "92bcc2e6775ab05768fa2d6d132923a356453bf477d619d8096d3004c5ae7949"
+        "bytes": 201614,
+        "sha256": "2a9b5a23556614c35620056958fd88e7bbf64c203a69976d64a7460489bb94e4"
       },
       {
         "path": "assets/js/memory-wizard/package.js",
@@ -8441,8 +9966,8 @@
       },
       {
         "path": "assets/js/memory-wizard/renderer.js",
-        "bytes": 103981,
-        "sha256": "60c750e4879b41198e09679f144a11f3dfed0d80e7d08d7098bbdaf5b1cf30e6"
+        "bytes": 109708,
+        "sha256": "05556a098b01b737ebb8c272d36bc8050bab0950f89439e18b99ba5aba1c2353"
       },
       {
         "path": "assets/js/memory-wizard/url-state.js",
@@ -8463,6 +9988,11 @@
         "path": "assets/js/protocol-surface.js",
         "bytes": 1925,
         "sha256": "53a8f22683c279352ca50735449375b2279135d53944ee2c20c1cb9dd97e60cf"
+      },
+      {
+        "path": "assets/js/session-handoff-prompts.js",
+        "bytes": 550,
+        "sha256": "a61fd2a7c55f0700605e74722eca204c60665b468fad364aa2b4f046872d5764"
       },
       {
         "path": "assets/js/uai-validator.js",
@@ -8611,13 +10141,13 @@
       },
       {
         "path": "assets/project-types/native-interface.js",
-        "bytes": 3392,
-        "sha256": "afa3cedbd3139448402c66f2cda4d75a23ce756beb247b70e4edb69dd661b96c"
+        "bytes": 4103,
+        "sha256": "c309cba0212c5b0f39466230def4cc0dc854955dc64202562c21fe475dbba456"
       },
       {
         "path": "assets/project-types/profile.css",
-        "bytes": 1341,
-        "sha256": "9861853a6610eabfb5ac1ae7f8796d037ea123810fb08567cbc01890052417fe"
+        "bytes": 4160,
+        "sha256": "492452dd8edf77b39fe52d122352e16b3c675b41db149898f3c6c628100778a0"
       },
       {
         "path": "assets/project-types/project-profile.js",
@@ -8640,6 +10170,11 @@
         "sha256": "8bfeceb1de0de5b031b3cc33e1fdb341cdfce0e7f2e6688ccf3cb92eab96ff86"
       },
       {
+        "path": "assets/project-types/role-options.json",
+        "bytes": 27529,
+        "sha256": "7ca66487a2e3d7a7ed7b88e10891b485c3b2bac32d016cdcbb1d0343f73c3103"
+      },
+      {
         "path": "assets/project-types/role-proposal.js",
         "bytes": 15633,
         "sha256": "60c4d2cc8d29adeea3db131a5283dca962bc62a5a4316688e895fc3c906b3caa"
@@ -8651,8 +10186,13 @@
       },
       {
         "path": "assets/project-types/role-work.js",
-        "bytes": 9650,
-        "sha256": "dcb216e03fe3a97f17db99d0a432c8e4c9306b668836b54c7929a6e986f70e80"
+        "bytes": 12741,
+        "sha256": "8c3209965a96f8546e837bd25d746dc5432996108126aa26b65ba142431845c7"
+      },
+      {
+        "path": "assets/project-types/wizard-draft.css",
+        "bytes": 1279,
+        "sha256": "86d575a9c94f818ad0f1df8c8c7f6a900b3bfeee4ea98a3e2cb15e8c735602e6"
       },
       {
         "path": "assets/promos/uai-for-agents-wizard-transparent.png",
@@ -8716,13 +10256,13 @@
       },
       {
         "path": "docs/project-types/agent-discovery.html",
-        "bytes": 5168,
-        "sha256": "db83e3d6fc2aa2e37d6d6ed354ea4ef82f032750951b1567731d602d086e6f41"
+        "bytes": 5258,
+        "sha256": "95fa777324216a2d3d281e9f5978c876878351745296b68d2f44eea94991dd04"
       },
       {
         "path": "docs/project-types/agent-memory-setup.html",
-        "bytes": 8789,
-        "sha256": "d545ec5763b999c1653c54cfaa4dca70e34c78c89894c903b478860bd0238c8a"
+        "bytes": 10784,
+        "sha256": "dfa3ad88669c75306394608097426abcfb57f0825f9ad7095f15db441e1bf9b3"
       },
       {
         "path": "docs/project-types/authoritative-answers.html",
@@ -8751,13 +10291,13 @@
       },
       {
         "path": "docs/project-types/existing-project-work-prompt.html",
-        "bytes": 8817,
-        "sha256": "05b8f87364938b4abbe927c9963a4f005c2b70d5f8e125e481ccbf3ed18e70d0"
+        "bytes": 9081,
+        "sha256": "40d9646f5a19142e19f66b0e75f7ab660c3f72ba92af3a9c9981ef27b2162c0c"
       },
       {
         "path": "docs/project-types/index.html",
-        "bytes": 6162,
-        "sha256": "bc3a1b5634c41293b94651f84c66bc501c01a77f8b0b724b4fe4b930b8b275fe"
+        "bytes": 6252,
+        "sha256": "d02e6126726ade1957aeaefe6c2e1f51ab2545164f77373147f336c75ca38456"
       },
       {
         "path": "docs/project-types/integration-roadmap.html",
@@ -8777,7 +10317,7 @@
       {
         "path": "docs/project-types/project-member-setup.html",
         "bytes": 8674,
-        "sha256": "03502fcec18acfdb6536c0044624077957531dd5eaddedabeda34949fb6fcab7"
+        "sha256": "652d745f80f5b704c8670f51c282db7e5cf951c1b37f473d612e72153069174d"
       },
       {
         "path": "docs/project-types/project-member-strategy.html",
@@ -8843,6 +10383,16 @@
         "path": "docs/project-types/reports/08-documentation-and-qa/index.html",
         "bytes": 123892,
         "sha256": "a836b67a7cebed079287f56ac90d1e75d437673a6d1d6e57769c70e51cc1a9cc"
+      },
+      {
+        "path": "docs/project-types/reports/additive-agent-types.html",
+        "bytes": 799,
+        "sha256": "6a6af5ca6c88dad385acab7ec59b22c2b739b01a9005d76798fe983534c39cb8"
+      },
+      {
+        "path": "docs/project-types/reports/additive-project-type-extension.html",
+        "bytes": 2308,
+        "sha256": "3ade8234dce87f095d6c38338b3017c94a02539e3db2622a38db6860f7caeddd"
       },
       {
         "path": "docs/project-types/reports/advanced-persona-readiness-evidence/build-review-scaffold.py",
@@ -8993,6 +10543,11 @@
         "path": "docs/project-types/reports/agent-first-evidence/url-parity-tests.txt",
         "bytes": 135,
         "sha256": "8bd4fe666c64a7354d64284526f1a16ed01da3a4426f011882cbde770757a652"
+      },
+      {
+        "path": "docs/project-types/reports/agent-first-setup-entry.html",
+        "bytes": 1472,
+        "sha256": "0e3593d5e1a8663897340edc6663ae20b78b3413b86f7d7425668887eee0f60c"
       },
       {
         "path": "docs/project-types/reports/agent-memory-setup-brief.md",
@@ -9240,6 +10795,11 @@
         "sha256": "3b6a34028a02598f809c1ce56b2ae5edb1156c6245ede865a8e246bdd65549c8"
       },
       {
+        "path": "docs/project-types/reports/canonical-profile-delivery.html",
+        "bytes": 2050,
+        "sha256": "97e1f020aceae3ee6edce600819bf0650b1d3237dd2618966a005c06ac04310e"
+      },
+      {
         "path": "docs/project-types/reports/engine-neutral-discovery.html",
         "bytes": 16201,
         "sha256": "c50aba75c9fc6adbca7495faf314835e7f98600f0103143d9071f367b0c2fb8a"
@@ -9250,9 +10810,24 @@
         "sha256": "db87a8f0267c7f7eba1a934d48d8bcb936cae1fc69df5465d0f4fc5cfd1fe057"
       },
       {
+        "path": "docs/project-types/reports/four-memory-operations.html",
+        "bytes": 1130,
+        "sha256": "4d4fc473e25cad547b18d26da7ed8347f21d7dd1407de5ef9ad9ae5aa14fa578"
+      },
+      {
+        "path": "docs/project-types/reports/initial-create-acceptance.html",
+        "bytes": 2248,
+        "sha256": "1a75d51f0db2f611d19ba4ab559a12f88bf903cce5c98c67341127340c417f15"
+      },
+      {
         "path": "docs/project-types/reports/mcp-public-knowledge-pilot.html",
         "bytes": 5372,
         "sha256": "056745906279eecc30dd7237b7492f102c4c891aa8bee3332381b135dd2bdfc6"
+      },
+      {
+        "path": "docs/project-types/reports/memory-repair-evidence.html",
+        "bytes": 2218,
+        "sha256": "2c0fb84178e58c1deaa99b531c4a852a496c28def1659340b0b800a52e79d098"
       },
       {
         "path": "docs/project-types/reports/project-members/.htaccess",
@@ -9348,6 +10923,16 @@
         "path": "docs/project-types/reports/public-operation-contracts.html",
         "bytes": 4319,
         "sha256": "ecaa50153e644a440eba5e0918a5e656b02968fc4d4e4c63867ecc072e5e853c"
+      },
+      {
+        "path": "docs/project-types/reports/receiving-agent-acceptance.html",
+        "bytes": 1248,
+        "sha256": "be235cdf18d99bf3bdfe096d7db0a571e0ed8a1491ed5d8bed0a610117543814"
+      },
+      {
+        "path": "docs/project-types/reports/receiving-agent-entry-parity.html",
+        "bytes": 2296,
+        "sha256": "32424ae4b813235c17caf11e4712384969151f596e9e7cac5a8c2a7b9d8e044b"
       },
       {
         "path": "docs/project-types/reports/reviewed-package-evidence/discovery-run.txt",
@@ -9500,9 +11085,39 @@
         "sha256": "8bd4fe666c64a7354d64284526f1a16ed01da3a4426f011882cbde770757a652"
       },
       {
+        "path": "docs/project-types/reports/session-continuity.html",
+        "bytes": 2898,
+        "sha256": "5bd9166f6411d9017a6933742ede092711908d7c7aa98ead89cf65830df306a4"
+      },
+      {
+        "path": "docs/project-types/reports/session-handoff-prompts.html",
+        "bytes": 2672,
+        "sha256": "42cb7a1a619525878771a12fc9838c9d1f71493e45b4495934891223d2fd931f"
+      },
+      {
+        "path": "docs/project-types/reports/setup-builder-simple-ux.html",
+        "bytes": 3177,
+        "sha256": "ae68bc02e4291d5a83c23dab892a0febe847c5043616a04e35613454ecbbfd1e"
+      },
+      {
+        "path": "docs/project-types/reports/task-local-agent-activation.html",
+        "bytes": 2404,
+        "sha256": "5fe218a82131d75d02f924f009133856e625ce41eee4ffb131b8cf332ab01294"
+      },
+      {
+        "path": "docs/project-types/reports/wizard-agent-type-dropdown.html",
+        "bytes": 1571,
+        "sha256": "4d4cfadd0f2f37d8c6ca816727ac4db2edc471321413cdaa304c492390b4a439"
+      },
+      {
         "path": "docs/project-types/reports/wizard-control-ux.html",
         "bytes": 4186,
         "sha256": "5867eb68079573b5149f634630235223409ac636eca4481f32fee69503ab0140"
+      },
+      {
+        "path": "docs/project-types/reports/wizard-draft-preview.html",
+        "bytes": 2050,
+        "sha256": "c97b3a478f010e028a21cbbf4aa821a486b5517875abbf8b49bf7e27305e49a2"
       },
       {
         "path": "docs/project-types/research.css",
@@ -9523,6 +11138,11 @@
         "path": "docs/project-types/role-memory-pilot.html",
         "bytes": 4449,
         "sha256": "9cf41331ce53c6fef1f983be9591a8d6cc9f64152acd42525aceb351e39fcf14"
+      },
+      {
+        "path": "docs/project-types/session-handoff-prompts.html",
+        "bytes": 16972,
+        "sha256": "1a3de9465ade0b154299cc0b5ec8dff2101eaae5287760be701347321434fd59"
       },
       {
         "path": "downloads/manifest.json",
@@ -9580,6 +11200,36 @@
         "sha256": "da24bb3e298b6e1c4027c8a5aa9f0edf897447aca9be88d6891b196362c8135a"
       },
       {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.10.zip",
+        "bytes": 105259,
+        "sha256": "fe3fbc8b20bdc4a117486e553bcdcc41add83744e5ab33855674e676b2967756"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.10.zip.sha256",
+        "bytes": 102,
+        "sha256": "0251835a2370f591c7e846e431b8aa288e50848076e2786bad405cf30c1fbba8"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.11.zip",
+        "bytes": 107493,
+        "sha256": "a0cf521c8aab3c7cadd0942ba904dd00d0cb1b3639afa7446ed093c53727a475"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.11.zip.sha256",
+        "bytes": 102,
+        "sha256": "250a24ab084d9f4fae0ea0939e5d7606827d74be9cddd90802f6b683b4ae3e05"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.12.zip",
+        "bytes": 115923,
+        "sha256": "06ade95b5eff01028fa8b11577af9f23aa995d9d3bf5755847121c7bd7c8a163"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.12.zip.sha256",
+        "bytes": 102,
+        "sha256": "f07b103777dbc582732adfcbcbe5a39854e3219fa33eb50c16cd34d273458623"
+      },
+      {
         "path": "downloads/uaix-memory-setup-skill-v0.1.2.zip",
         "bytes": 40867,
         "sha256": "cdc3daed16390413fd60e6c6ed78fd089cc7f99721872fa5526961929287adda"
@@ -9618,6 +11268,46 @@
         "path": "downloads/uaix-memory-setup-skill-v0.1.5.zip.sha256",
         "bytes": 101,
         "sha256": "b0e37e5d2ed38a40b02082e357d0cae336caea74ad410f8cea27e5b9e18a34bd"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.6.zip",
+        "bytes": 92953,
+        "sha256": "884eb73499532f57862edc2b2ef90feb266a7b7181960efdb74e65839a228114"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.6.zip.sha256",
+        "bytes": 101,
+        "sha256": "670aa631aea227e8fde7dde71d4f70668875eb5f3946bf89c8e30a9a9472d777"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.7.zip",
+        "bytes": 98732,
+        "sha256": "58e60f1e4e3bcb31d4a3b051b55216c5956a718218747edc34b3f43a6dc9a769"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.7.zip.sha256",
+        "bytes": 101,
+        "sha256": "2aff133e836806c9eba0ec67347b280e7ceac449eda2e3409fdd333b4b58a2b3"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.8.zip",
+        "bytes": 100114,
+        "sha256": "0a51dda8545bb7bc4430877951dc96d517950f5ab6b3b2a19a14c70242f5d0fd"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.8.zip.sha256",
+        "bytes": 101,
+        "sha256": "74ed290e5689b879d1d2f2c4af9199ecc63da7af4b8f1afc786da7fd08418638"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.9.zip",
+        "bytes": 103097,
+        "sha256": "64d66c919744a7217c2ae4a1b5ee8c7a35d646887715933533e8e0aaa7408e82"
+      },
+      {
+        "path": "downloads/uaix-memory-setup-skill-v0.1.9.zip.sha256",
+        "bytes": 101,
+        "sha256": "d6e04d998d581284d8aeb78a2942c3bf50dea1a0441c374b8f65f9ae7122d526"
       },
       {
         "path": "downloads/uaix-role-memory-pilot-v1.zip",
@@ -10181,13 +11871,13 @@
       },
       {
         "path": "llms-full.txt",
-        "bytes": 26721,
-        "sha256": "bf2765088e75e86ecc84dd3ef1c08097348ace0f472d365423372b9ca43c3caf"
+        "bytes": 28884,
+        "sha256": "cde97661dda5e195fc05bcd401676875e358598287470048fd8b05ebac034d5c"
       },
       {
         "path": "llms.txt",
-        "bytes": 21677,
-        "sha256": "f18147bc349d03d9ab506ddc0cd92bdb211155e4e1f150172324e4f1907f0a66"
+        "bytes": 23840,
+        "sha256": "b77708d8c7acd77987655dedce4744e3f89f83ea8bb7dfb8e5c866656356933d"
       },
       {
         "path": "memory-firewall.json",
@@ -10196,13 +11886,13 @@
       },
       {
         "path": "memory-setup-contract.json",
-        "bytes": 20733,
-        "sha256": "7629f4de64720d643b9cd40c7033b42f5d827738e3335c098e130eba49f5a330"
+        "bytes": 50918,
+        "sha256": "e2103fd6fe0e9201c50373b765f1a7ed3d414c12d8790dd2e2e8463fc119a8ba"
       },
       {
         "path": "memory-setup-distribution.json",
-        "bytes": 2128,
-        "sha256": "3c83117f2e01baaffed97a4a043c46f86c5759c947b4738fe8ee6addc70e6f29"
+        "bytes": 2534,
+        "sha256": "63cc3899b8d17592193948f4ec2d036b8985b8bd777a50634ba957114e783965"
       },
       {
         "path": "minimal-access-tier.json",
@@ -10226,8 +11916,8 @@
       },
       {
         "path": "public-operations.json",
-        "bytes": 41817,
-        "sha256": "0a245b56b433e93c34d5ee299b7dd25c3254ec7fccf6b8681c0eae89183b423b"
+        "bytes": 45580,
+        "sha256": "292bbf6ecd56d86c4ae466ccd19dfadac9c66269a7755022bd311ab26e692499"
       },
       {
         "path": "quarantine-first-import.json",
@@ -10540,9 +12230,14 @@
         "sha256": "3bc7f98c1001c7f919418af31f1b27633d4ba283394b686b98c1b59c003829ea"
       },
       {
+        "path": "session-handoff-prompts.json",
+        "bytes": 1012,
+        "sha256": "8cb0e9f76c98da5f1d74b2ab54f51846b37b63f39b1c90a8f8061a0d06d8d376"
+      },
+      {
         "path": "sitemap-project-tools.xml",
-        "bytes": 1873,
-        "sha256": "5176be6cbca1b1c262641098a7b4a6bee74aab2f866d6d5ae1b00402baa47edf"
+        "bytes": 1960,
+        "sha256": "2352e1cad586a80173e965730bd22801ad2252af41619388c08e1fbf54a53cad"
       },
       {
         "path": "spec/agent-executability-matrix.json",
@@ -10641,13 +12336,13 @@
       },
       {
         "path": "uaix-project-types.html",
-        "bytes": 6695,
-        "sha256": "e4b58c5ef6c48bb3b198907f6a7f0d8cc4d6bb09a139427aacd5777bcfd85359"
+        "bytes": 6788,
+        "sha256": "1ed857957c476376b1f1d9a3de0450d0759d5aac39d00559c028bdd5e0712775"
       },
       {
         "path": "uaix-release.json",
-        "bytes": 10487,
-        "sha256": "12ea194e67fddac3acaf134ee8c0597bd464c37b55877df8bad3d7c2fb69e220"
+        "bytes": 16899,
+        "sha256": "afe3a46f246e6bdd8df8549dccd2604f9a345f457efc2fe8de81566b915e1113"
       },
       {
         "path": "uaix-teleodynamic-alignment.json",
@@ -10656,8 +12351,8 @@
       },
       {
         "path": "visitor-ai-digest.json",
-        "bytes": 11086,
-        "sha256": "b24edb8d53889d999af888460eab849de4023d8f8c2110dd2d3b0ba175862edb"
+        "bytes": 17498,
+        "sha256": "f1677497065b0c145f60a2776d65a68fcc4a4544784e711f6225057b50b599b9"
       }
     ]
   },
@@ -10671,7 +12366,7 @@
     "test runtime state",
     "embedded manifest self hash"
   ],
-  "deploymentVersion": "2026.12.06.26",
-  "deploymentReleaseId": "uaix-2026.12.06.26-root-deployment",
-  "upstreamSourceAuthorityNote": "Upstream metadata retained; native deployment overlay corrects Wizard control layout and applicability, preserving all canonical payloads and original form fragments."
+  "deploymentVersion": "2026.12.06.45",
+  "deploymentReleaseId": "uaix-2026.12.06.45-root-deployment",
+  "upstreamSourceAuthorityNote": "Native overlay adds Wizard live draft previews and downloads; upstream generator metadata retained."
 }

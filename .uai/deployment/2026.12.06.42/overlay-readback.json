@@ -1,0 +1,55 @@
+{
+  "scope": "same-agent deployment-overlay path and readback inspection only, not full source startup or independent session",
+  "paths": [
+    {
+      "path": "AGENTS.md",
+      "state": "unavailable-in-overlay"
+    },
+    {
+      "path": "agent-file-handoff/Content",
+      "state": "unavailable-in-overlay"
+    },
+    {
+      "path": "agent-file-handoff/Improvement",
+      "state": "unavailable-in-overlay"
+    },
+    {
+      "path": ".uai/readme.human",
+      "state": "read",
+      "sha256": "3948bff0fce6d1f901568652773a509b0a07cf6b0c17b5bca16f79c8fc3f0f9a"
+    },
+    {
+      "path": ".uai/startup-packet.uai",
+      "state": "read",
+      "sha256": "52f110838bcd3753a4b6e624940c2d0cefdc1a6da04126dc163974f9185b2e17"
+    },
+    {
+      "path": ".uai/index.uai",
+      "state": "read",
+      "sha256": "978589e1c60276f39bda954bd52c385b987b2c755f6f8d210dc8914d73f19597"
+    },
+    {
+      "path": ".uai/progress.uai",
+      "state": "read",
+      "sha256": "2759680eeb2a2a08498e7711fdd75cd2eaaa5adb8d905c2c482012a226aba711"
+    },
+    {
+      "path": ".uai/short-term-memory.uai",
+      "state": "read",
+      "sha256": "1851b67b596dde59e1d658526430a9bf833908e1256e36401119b564c4e956ce"
+    },
+    {
+      "path": ".uai/next-recursive-prompt.uai",
+      "state": "read",
+      "sha256": "35bf1ca743483604bdf553a9cd35e53548853e9fa7cc8d44bdb812382c70de2f"
+    },
+    {
+      "path": "docs/project-types/reports/session-continuity.html",
+      "state": "read",
+      "sha256": "5bd9166f6411d9017a6933742ede092711908d7c7aa98ead89cf65830df306a4"
+    }
+  ],
+  "externalWorkspace": "not available in deployment archive",
+  "liveIntake": "not available in deployment archive",
+  "independentAgentExecuted": false
+}

@@ -1,0 +1,44 @@
+PASS domain + boundary + pickup parity book.author
+PASS domain + boundary + pickup parity book.continuity
+PASS domain + boundary + pickup parity book.copyeditor
+PASS domain + boundary + pickup parity book.developmental_editor
+PASS domain + boundary + pickup parity book.illustrator
+PASS domain + boundary + pickup parity book.librarian
+PASS domain + boundary + pickup parity book.production
+PASS domain + boundary + pickup parity book.proofreader
+PASS domain + boundary + pickup parity book.publication_qa
+PASS domain + boundary + pickup parity book.researcher
+PASS domain + boundary + pickup parity book.translator
+PASS domain + boundary + pickup parity business.analyst
+PASS domain + boundary + pickup parity business.operations
+PASS domain + boundary + pickup parity common.accessibility
+PASS domain + boundary + pickup parity common.architect
+PASS domain + boundary + pickup parity common.coordinator
+PASS domain + boundary + pickup parity common.qa
+PASS domain + boundary + pickup parity common.researcher
+PASS domain + boundary + pickup parity common.steward
+PASS domain + boundary + pickup parity education.curriculum
+PASS domain + boundary + pickup parity education.instructor
+PASS domain + boundary + pickup parity engineering.designer
+PASS domain + boundary + pickup parity media.artist
+PASS domain + boundary + pickup parity media.audio
+PASS domain + boundary + pickup parity media.director
+PASS domain + boundary + pickup parity media.editor
+PASS domain + boundary + pickup parity media.rights
+PASS domain + boundary + pickup parity research.evidence_reviewer
+PASS domain + boundary + pickup parity research.investigator
+PASS domain + boundary + pickup parity research.methodologist
+PASS domain + boundary + pickup parity research.replication
+PASS domain + boundary + pickup parity software.architect
+PASS domain + boundary + pickup parity software.developer
+PASS domain + boundary + pickup parity software.qa
+PASS domain + boundary + pickup parity software.release
+PASS domain + boundary + pickup parity software.security
+PASS single-agent bypass
+PASS domain and role are distinct
+PASS work end does not broaden scope
+PASS cold pickup revalidates not inherits
+PASS four operations only
+PASS update and create share guidance
+PASS attach prompt does not activate or run work
+TOTAL 43

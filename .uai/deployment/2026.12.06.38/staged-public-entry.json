@@ -1,0 +1,215 @@
+{
+  "expectedDeployment": "2026.12.06.38",
+  "testedOrigin": "http://127.0.0.1:18838",
+  "scope": "public retrieval only",
+  "readyForHostAcceptance": true,
+  "independentAgentExecuted": false,
+  "results": [
+    {
+      "path": "/agent-setup.txt",
+      "status": "PASS",
+      "sha256": "666579d1283337ffd8613c0911886f9e695b0865b4a7b311a46c4b1c8064211f",
+      "bytes": 24094,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/memory-setup-contract.json",
+      "status": "PASS",
+      "sha256": "0bd593d25cc31b9129649f4650c99220bbe20e1944f49c0d7942fba0795e6be6",
+      "bytes": 45259,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/assets/project-types/project-types.json",
+      "status": "PASS",
+      "sha256": "3a3a44a511506837134bbd56d66edf3d6b5421a02a93b0b82de239d7b2038b28",
+      "bytes": 15762,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/assets/project-types/role-options.json",
+      "status": "PASS",
+      "sha256": "7ca66487a2e3d7a7ed7b88e10891b485c3b2bac32d016cdcbb1d0343f73c3103",
+      "bytes": 27529,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/advanced-persona.txt",
+      "status": "PASS",
+      "sha256": "1505b65f6fad59f4389fb8a0bf7e4859467bfe400c2595057fa57cac70b97eaf",
+      "bytes": 20357,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/docs-folder.txt",
+      "status": "PASS",
+      "sha256": "bf888e832c089c60dd0c7611ded730543e3f9af40d8f9196e8064312e2cec384",
+      "bytes": 1007,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/file-handoff.txt",
+      "status": "PASS",
+      "sha256": "1dc9f998ccddff88a6d06278a7f3d5de266f47e661a367fb57ed5895c2462ac4",
+      "bytes": 989,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/files.txt",
+      "status": "PASS",
+      "sha256": "5f8809d6393d30535c5fd862ddc6e9d1f7ace2ad2b8961bf9e9029f9d3f1c677",
+      "bytes": 10843,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/llmwiki-llmwikis.txt",
+      "status": "PASS",
+      "sha256": "6e308b90b6a0929aade09ddfbb7ff6ed967ffdeda125e4f5ecb49e5a17db6f48",
+      "bytes": 786,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/loops.txt",
+      "status": "PASS",
+      "sha256": "c1d77872cb135a1d316f80c6de7f6718ef668b022c3248e61a0533d5017ff504",
+      "bytes": 1585,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/matm-memoryendpoints.txt",
+      "status": "PASS",
+      "sha256": "a7ca3df0f86aa4766f484ba2d4052db7cdc03f443026cd6df530063e913dce08",
+      "bytes": 1009,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/matm.txt",
+      "status": "PASS",
+      "sha256": "d7c3d9075afd4fd7f276c3bef9239ec1c77355496335cb2367e96662ac4e5e5f",
+      "bytes": 749,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/multi-agent.txt",
+      "status": "PASS",
+      "sha256": "eddac5cff5bb054a497e8106f41749ab3ef2b3f6aa765f8b57121ff4dd66e6ad",
+      "bytes": 1043,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/none.txt",
+      "status": "PASS",
+      "sha256": "edd35789a304139da07ccbb86c8f2edcb5f29bdcfe6c734436c92e85c8249a6d",
+      "bytes": 666,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/persona-safety-overlay.txt",
+      "status": "PASS",
+      "sha256": "83bbc92618dccb6e9102b69c4f288ceb24f69dc2fde715cdd1d216d276b22163",
+      "bytes": 938,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/project-wiki.txt",
+      "status": "PASS",
+      "sha256": "805ab3c5f858526943b9da8d3f4f38003f605e407f21cb218a1de9801b91e0be",
+      "bytes": 759,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/repair-verification.txt",
+      "status": "PASS",
+      "sha256": "3d09d08c503b090cca94438063b094db641d6ff159c2fe9fb9de5b76c257b247",
+      "bytes": 5205,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/update.txt",
+      "status": "PASS",
+      "sha256": "75f0967c29f95aed04e56540f273b7f17198836d6d7721b26f023db9eea7fa0c",
+      "bytes": 8218,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/uaix-release.json",
+      "status": "PASS",
+      "sha256": "5cd6a44a613af214d28f85aa36492a35f7df70535de667d0652c69300a564e39",
+      "bytes": 13615,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/memory-setup-distribution.json",
+      "status": "PASS",
+      "sha256": "79558036c1d800624140cddb3f6a84c7b0ff65ee0cfc5a197d5d40a540405763",
+      "bytes": 2428,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/add-agent-type.txt",
+      "status": "PASS",
+      "sha256": "7152eaa9c17bb67587d5ecbb05461fdd49281229f9986b3909416c507fd149a6",
+      "bytes": 2605,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/assets/agent-setup-guidance/add-project-type.txt",
+      "status": "PASS",
+      "sha256": "17f3ac064e61c4e6757c7982666fabca7de490326b5b18d1ea3e368c2db60b8c",
+      "bytes": 2568,
+      "contentType": "text/plain"
+    },
+    {
+      "path": "/public-operations.json",
+      "status": "PASS",
+      "sha256": "0ad03603e8cb1e663fecb137ec928da28afff59acc4afa0afd57e4636e6b223a",
+      "bytes": 41993,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/downloads/uaix-memory-setup-skill-v0.1.7.zip",
+      "status": "PASS",
+      "sha256": "58e60f1e4e3bcb31d4a3b051b55216c5956a718218747edc34b3f43a6dc9a769",
+      "bytes": 98732,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/wp-json/uaix/v1/ai-memory-package-wizard/client",
+      "status": "PASS",
+      "canonicalSha256": "8fdc7d9474f233c0d0ce0e273a61e678d10f77e5958a14f827aeff75691110aa",
+      "bytes": 182541,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/wp-json/uaix/v1/ai-memory-package-wizard",
+      "status": "PASS",
+      "canonicalSha256": "17558d46af6a8c76bf3ef621d13e79b26090cab851b5a5a5eeecd6317bdbf940",
+      "bytes": 1885761,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/en-us/tools/ai-memory-setup-url-builder/",
+      "status": "PASS",
+      "sha256": "7d96d027deb6d52f1e9e8467fce06ccbfcb7dd51c18086e5fb2a8a9f678f3734",
+      "entryLinks": true
+    },
+    {
+      "path": "/zh-cn/tools/ai-memory-setup-url-builder/",
+      "status": "PASS",
+      "sha256": "2d6ce300c793773062167b53cd91046d3bdb2962987046690167f20806bd243d",
+      "entryLinks": true
+    },
+    {
+      "path": "/fr-fr/tools/ai-memory-setup-url-builder/",
+      "status": "PASS",
+      "sha256": "c3db7a68684685f7196dce3c4bb64696c7afd130ce15347bf0854c20e8a85d1a",
+      "entryLinks": true
+    },
+    {
+      "path": "/es-es/tools/ai-memory-setup-url-builder/",
+      "status": "PASS",
+      "sha256": "9e1520ab88ea10a1a7d3a6c8613fec8cc3a387edf758a272499a39cb718c8d80",
+      "entryLinks": true
+    }
+  ]
+}

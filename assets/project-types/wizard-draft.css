@@ -1,0 +1,10 @@
+/* Draft preview only; leave existing Wizard and Builder controls unchanged. */
+.uaix-memory-wizard .uaix-wizard-draft-preview { margin: .8rem 0; border: 1px solid #b9cbdc; border-radius: .45rem; background: #fff; color: #19354a; }
+.uaix-memory-wizard .uaix-wizard-draft-preview summary { cursor: pointer; padding: .65rem .85rem; }
+.uaix-memory-wizard .uaix-wizard-draft-preview summary span { font-size: .8em; margin-inline-start: .4rem; }
+.uaix-memory-wizard .uaix-wizard-draft-body { padding: 0 .85rem .85rem; }
+.uaix-memory-wizard .uaix-wizard-draft-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.uaix-memory-wizard .uaix-wizard-draft-preview button { color: #19354a; background: #fff; border: 1px solid #8ea8bf; border-radius: .3rem; padding: .45rem .7rem; cursor: pointer; }
+.uaix-memory-wizard .uaix-wizard-draft-preview button:disabled { opacity: .55; cursor: not-allowed; }
+.uaix-memory-wizard .uaix-wizard-draft-preview select { width: 100%; color: #19354a; background: #fff; border: 1px solid #8ea8bf; padding: .45rem; }
+.uaix-memory-wizard .uaix-wizard-draft-preview pre { white-space: pre-wrap; overflow-wrap: anywhere; overflow: auto; max-height: 24rem; padding: .7rem; border: 1px solid #b9cbdc; background: #f6f8fa; color: #19354a; font-size: .85rem; }

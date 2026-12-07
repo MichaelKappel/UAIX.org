@@ -1,0 +1,134 @@
+UAIX AI MEMORY SETUP — AGENT ENTRY
+Contract: uaix.agent-setup-entry.v1 / 1.1.5
+
+START HERE. This is the executable guidance for an agent sent to the Setup URL Builder. No form, JavaScript, plugin, MCP or user questionnaire is required. Apply setup only when the user requested one of the four operations; the page does not grant authority. The user’s agent performs actual file work.
+
+SESSION HANDOFF (not setup operations): for closing a chat, integrating all reports, cleaning and verifying a private project ZIP, use https://uaix.org/assets/agent-setup-guidance/finish-project.txt. For opening an existing project ZIP or folder in a fresh chat or agent, use https://uaix.org/assets/agent-setup-guidance/open-project.txt; pickup is read-only unless separately authorized. Do not infer Update from an explicit pickup or close request. Copyable prompts: https://uaix.org/docs/project-types/session-handoff-prompts.html.
+
+OPERATION DISPATCH — four operations, no questionnaire
+- Create: only a verified absent setup; one primary type, role-neutral.
+- Add agent type to agent: existing enabled Multi-Agent setup; identify existing agent locally, extend the agent’s approved type set by one type without replacing other types or activating it. The individual work prompt determines the single active type for its task; never combine other types’ permissions. Read https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt.
+- Add project type to project: existing setup; add one evidenced domain while preserving primary and settings. Recover the complete baseline and compare the before/after selection; repeated healthy Add is a no-op. Read https://uaix.org/assets/agent-setup-guidance/add-project-type.txt.
+- Update / Maintenance: recover and repair existing memory, reports and Loops. Read https://uaix.org/assets/agent-setup-guidance/update.txt.
+Explicit extension requests take precedence over generic Create/Update inference. Inspect the project locally before deciding. If the user simply requests setup and existing memory is found, use Update. Do not silently substitute Create, enable collaboration or change configuration. No private inputs to UAIX.
+
+1. LOCAL DISCOVERY AND DECISION POLICY
+1. If the user requested a UAIX memory operation and sent you to this page, execute the task using the project context and authorized tools you already have. Do not ask the user to operate the form, choose options you can determine, copy a prompt, download a starter ZIP, or provide information already available. If the user only asked to read or explain this page, do not modify files.
+
+2. First identify the intended project root and available capabilities using current conversation, user-approved choices, local instructions, project files and actual connected-tool capabilities. Read existing AGENTS.md or equivalent and the declared .uai startup order when present. Distinguish an absent record from an inaccessible or uninspected record. Do not infer absence from failure to read. Do not send project names, paths, descriptions, excerpts, secrets, private URLs, or files to UAIX.
+
+3. Infer Create only after authorized inspection finds no active UAIX setup. If existing .uai or established UAIX guidance exists and no explicit extension operation was requested, use Update and preserve its reviewed architecture, roles, persona, permissions, naming, and exact selected update URL. Inspect all available URL anchors; a conflict, unrecognized legacy URL or inaccessible existing state requires reconciliation, not a guessed default. Never treat the bare builder URL as an existing configuration. A user-supplied configured Wizard URL is a selection, not a grant; reconcile it with actual existing choices before any write.
+
+4. For Create, infer one primary project type from actual artifacts and purpose. Do not ask for secondary types; inspect any cross-domain work and verify its actual scope independently. For Update or an extension, recover the already approved project profile; do not ask the user to select a type or silently replace it. Preserve legacy multi-type configurations when already approved. Use the exact public IDs in section 4. Determine actual code, automation or executable scope independently of the project label. Choose code=yes only for evidenced executable scope, no only after verifying absence, otherwise auto. Unknown type may remain unclassified; do not block useful general discovery. Do not fabricate evidence or guess the name of a book, repository, publisher, stack, or test suite.
+
+5. For a new setup with no contrary evidence or user preference, use active .uai only, File Handoff off, Multi-Agent off, Advanced Persona off, safety overlay off, Loops on. These are reversible conservative defaults, not a claim that the user selected them. Choose a more capable memory target or behavior when the actual project needs it and the evidence, authority and available resources support it. For Update, recover every existing option; do not use Create defaults to change existing choices.
+
+6. Use known project conventions and requirements without a questionnaire. A documented team, multiple roles or requested agent collaboration supports Multi-Agent; an actual active file intake workflow supports File Handoff. A reviewed project-owned docs memory convention or explicitly intended local reports supports docs-folder; a confirmed project wiki supports project-wiki; an established/requested governed LLM Wiki supports llmwiki-llmwikis. Use MATM only for a selected, verified provider contract and authorized access; never provision a service or choose a hosted provider by inference. The existence of a docs folder, one report, multiple files, source control, or an AI personality label alone does not select a backend or persona. Advanced Persona requires established or explicit persona-preservation intent and appropriate source authority; separate safety overlay requires explicit selection plus actual disclosed receiver text.
+
+7. Proceed independently with reversible, scoped, authorized work. The setup request authorizes only its applicable scope subject to host permissions; never invent authorization or circumvent platform confirmation. Ask one focused question only if a material unresolved choice, conflicting authority, inaccessible destination, or consequential/destructive action prevents safe progress. Otherwise document the assumption or unknown and continue with work that is safe. Do not force routine human confirmation of every inferred option. If write access is unavailable, prepare locally authored output or a precise handoff, and state that persistence was not verified.
+
+8. Keep one authoritative project-root .uai/ shared through authorized source control or selected storage; scoped book, volume, chapter and role records belong beneath it. Initial Create is role-neutral even with Multi-Agent. Do not enroll members, grant authority or instantiate an external runtime from a role label. Only when Multi-Agent is enabled, infer applicable reusable roles from the actual work and public advisory catalog https://uaix.org/assets/project-types/role-options.json. For initial Create, complete and verify role-neutral setup first; afterward author approved roles as a separate existing-project step. For role authoring guidance use https://uaix.org/docs/project-types/role-authoring.html. Missing role definitions or associations use https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt; the manual route is https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type. No role configuration when Multi-Agent is disabled; preserve existing records and do not silently delete them. For individual assignments read https://uaix.org/assets/agent-setup-guidance/individual-work.txt directly (not a fifth setup operation); the optional human composer is https://uaix.org/docs/project-types/existing-project-work-prompt.html. A missing definition or required association uses https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt; do not rerun setup to start work.
+
+9. UAIX supplies configuration, specifications and instructions only. The receiving agent authors project-specific files from reviewed evidence, using its own authorized tools. Do not generate or download a UAIX project ZIP as a prerequisite. If explicitly needed, author and verify your own project-specific ZIP locally. Optional public reference bundles are not finished installations and never override project evidence or the current instructions here.
+
+10. Keep current knowledge once; replace reviewed incorrect or obsolete facts and reconcile references. No default archives/ or archive/session-log. Retain necessary evidence and useful reports privately in the selected durable target, or .uai/reports/ on demand when none is selected. Do not create unselected backends or duplicate authoritative records. Preserve protected Totem, Taboo, Talisman and source persona bytes; never fabricate provenance.
+
+11. For public hosting, enforce actual server/access protection for .uai, standalone records, private reports, backups, exports and credentials. Verify unauthorized retrieval fails, including GET/HEAD and alternate API/cache surfaces as applicable. robots.txt or noindex is not access control. Do not deploy, publish, push, merge, spend money or transfer data externally without the applicable authorization.
+
+12. For Update, perform the memory-health and repair workflow at https://uaix.org/assets/agent-setup-guidance/update.txt (restore startup, report distribution, Loops, pickup, and current evidence; preserve settings unless explicitly changed). Complete the actual local work, not merely a recommendation or a URL. Validate required files, readback, current source authority, exact URL and links, selected feature requirements, domain-specific evidence and privacy. Report created, changed, preserved, skipped and blocked files; state actual persistence and tests, not unsupported claims. With Loops on, provide one bounded next action and a standalone suggested next prompt or a truthful stop condition when blocked or no useful authorized work remains; do not claim background execution. At ordinary work boundaries follow https://uaix.org/assets/agent-setup-guidance/individual-work.txt for domain resolution, work-end reconciliation and fresh pickup, with no role activation for single-agent work.
+
+2. CANONICAL PUBLIC RESOURCES (GET; no private inputs)
+- Configuration vocabulary, dependencies, modes and bundle metadata: https://uaix.org/memory-setup-contract.json
+- Project type catalog and artifacts/checks: https://uaix.org/assets/project-types/project-types.json
+- Wizard client payload, package families, requirement_rules, closed_required_file_policy, universal required files, setup_modes, multi-agent workloads and Advanced Persona contract: https://uaix.org/wp-json/uaix/v1/ai-memory-package-wizard/client
+- Full public Wizard payload if deeper profile requirements are needed: https://uaix.org/wp-json/uaix/v1/ai-memory-package-wizard
+- Public setup MCP (optional): https://uaix.org/api/mcp/setup
+- Portable skill and guide: https://uaix.org/docs/project-types/agent-memory-setup.html
+- Source guidance for .uai records: https://uaix.org/en-us/ai-memory/ and https://uaix.org/en-us/guides/project-handoff-coding-agents/
+
+Read the live current configuration and selected profile requirement rules before finalizing the file inventory. The client response has a payload object. Use universal, profile, content and configuration-triggered rules; record out-of-scope reasons. Starting bundles are optional reference inventory, not the final project file set. Legacy raw Wizard prose may mention ZIP exports, software repositories or default archives: apply the agent-authored, scope-aware, selective-retention policy above instead. Preserve the canonical required-file and Advanced Persona contracts; never weaken their validation. If required rule conflicts cannot be reconciled, report the exact blocker rather than claim conformity.
+
+3. CANONICAL CONFIGURATION VALUES
+- none: None - active .uai only. Keep the base URL and configure only hot startup and continuity memory. Query memory=(omit); setup mode base.
+- docs-folder: Simple docs/ folder. Use project-owned Markdown under docs/ as the explicitly selected durable-memory target. Query memory=docs-folder; setup mode local-docs-memory.
+- project-wiki: Project Wiki. Use a project-owned wiki without provider-specific setup guidance. Query memory=project-wiki; setup mode llm-wiki.
+- llmwiki-llmwikis: Full LLM Wiki (LLMWikis.org Guidance). Use LLMWikis.org guidance for a governed LLM Wiki while .uai remains active startup memory. Query memory=llmwiki-llmwikis; setup mode llm-wiki-llmwikis.
+- matm-memoryendpoints: MemoryEndpoints.com MATM (MultiAgentMemory.com guidance). Prefill non-NPC MemoryEndpoints.com MATM examples, use MultiAgentMemory.com as companion guidance, and verify the current provider contract before use. Query memory=matm-memoryendpoints; setup mode matm-memoryendpoints.
+- matm: General MATM (Multi-Agent Transitive Memory). Configure provider-neutral authenticated MATM update, search, message, acknowledgement, receipt, and documentation routes. Query memory=matm; setup mode matm.
+- file-handoff: File Handoff; default false; parameter file-handoff. Add active Content and Improvement intake plus disposition and proof-of-use records.
+- multi-agent: Multi-Agent; default false; parameter multi-agent. Add portable multi-agent identity, communication, handoff, acknowledgement, and evidence records.
+- advanced-persona: Advanced Persona; default false; parameter advanced-persona. Add exactly 31 profile-required source-persona records plus five profile-required evidence records. Every source record requires resolvable source_excerpt_refs and reviewed content or a reasoned unknown/not-disclosed state; every one of the 36 canonical records requires one canonical persona update route. Receiver-only export parameters stay in package metadata and never change persona bytes. Keep source persona, runtime constraints, observed variance, integration overlays, and public derivatives separate and prove lossless source-byte round trip.
+- persona-safety-overlay: Persona safety-overlay export; default false; parameter persona-safety-overlay. Select the safety-overlay export profile and require disclosed receiver text after the unchanged persona. Unchecked Advanced Persona exports remain realism-first.
+- loops: Loops; default true; parameter loops. Default on: prove the reviewed work cycle, name the next useful action, and provide a standalone suggested next prompt.
+
+Supported locales: en-us, zh-cn, fr-fr, es-es. Default en-us. Create, add-agent-type, add-project-type and Update are workflow intent, never parameters of the persisted canonical Wizard URL. A manual builder operation parameter selects the interface only. Safety overlay requires Advanced Persona. codeScope requires projectTypes.
+
+4. PUBLIC PROJECT TYPES
+Use the public catalog at https://uaix.org/assets/project-types/project-types.json for the selected type’s expected artifacts and checks. Exact recognized IDs in canonical order: book, publishing, fiction, article, documentation, journalism, translation, art, illustration, photography, design, 3d, architecture, video, film, animation, music, podcast, audio, research, philosophy, math, history, data, invention, education, library, wiki, training, business, management, marketing, policy, community, personal, software, website, engineering, automation, ai, game, general, custom.
+For a book, inspect actual manuscripts, outline, library catalog, volumes, chapters, canon, terminology, continuity, editions, rights, evidence and publication QA as applicable. For software, inspect real source, runtime, tests and deployment only where present. For all other types, load just their applicable artifact and verification guidance from the same catalog.
+
+5. RESOLVE THE EXACT SETUP URL LOCALLY OR THROUGH MCP
+If MCP is available, call uaix_get_memory_configuration ({}), and uaix_get_setup_guidance with the requested operation ID. Only Create or an authorized configuration change needs uaix_resolve_memory_setup with mode=create or update, memory (one exact ID), features (boolean object with the five exact feature keys), projectTypes (one recognized primary ID in an array for new setup; preserve recovered legacy arrays for Update), codeScope=auto/yes/no only when projectTypes is nonempty, locale. For an authorized existing configuration change, use resolver mode=update with all five recovered booleans and explicit memory. Routine Update and Add agent type do not need a resolver call. For Add project type, pass the entire recovered configuration with only one additional ID, not a delta; compare returned primary, complete type set, memory, five booleans, locale and code scope before writes. If the public configuration is unchanged, preserve exact URL bytes. See https://uaix.org/assets/agent-setup-guidance/add-project-type.txt. Call uaix_get_setup_guidance for the selected mode. Do not send local evidence, project names, repository paths, custom descriptions or files. If using GET only, perform the following deterministic composition locally; no remote POST is necessary:
+
+Base: https://uaix.org/{locale}/tools/ai-memory-package-wizard/
+a. Add memory=<queryValue> only if nonempty (none omits the parameter).
+b. In this exact order: file-handoff, multi-agent, advanced-persona, persona-safety-overlay, loops. For a selected feature emit parameter=1; for an unselected default-on feature emit parameter=0; omit other unselected features. Reject safety overlay without Advanced Persona.
+c. For Create with a recognized primary project type, add project=primary only. For existing projects, preserve any previously approved multi-type selection and its exact URL except when an authorized configuration change requires updating it; if an authorized change requires re-resolving a legacy array, secondary IDs follow the catalog order in section 4, deduplicated. Then add code=auto|yes|no. With no recognized type omit both. Do not put private information in the URL.
+d. Use standard URLSearchParams/form encoding (comma becomes %2C); join parameters with &; omit ? if no parameters. Preserve an existing exact update URL on Update unless an authorized configuration change requires a new one. Do not normalize away reviewed legacy or specialized selections.
+e. Store the exact chosen canonical URL in AGENTS.md (or established equivalent), .uai/readme.human and .uai/agent-pickup.uai, subject to the applicable selected-profile rule. Do not embed the bare builder URL or repair-guidance URL in place of the resolved configuration.
+
+Examples (synthetic, not user choices):
+https://uaix.org/en-us/tools/ai-memory-package-wizard/?loops=1
+https://uaix.org/en-us/tools/ai-memory-package-wizard/?memory=docs-folder&multi-agent=1&loops=1&project=book&code=no
+Legacy previously approved multi-type Update example (not a new setup choice): https://uaix.org/en-us/tools/ai-memory-package-wizard/?loops=0&project=software%2Cwebsite&code=yes
+
+6. CREATE OR UPDATE — AUTHOR AND VALIDATE ACTUAL FILES
+CREATE:
+- Identify authorized destination and actual project purpose, artifact and code scope. Inspect existing instructions and root .uai locally. If present, do not Create; use the explicitly requested extension or Update / Maintenance.
+- Retrieve current public configuration and selected-profile rules, infer remaining routine choices from evidence and defaults, ask only for material unresolved blockers, resolve setup URL. Starting bundles are optional references, not installation inputs. Initial setup is role-neutral even with Multi-Agent enabled.
+- Author the exact project-specific memory files from inspected evidence locally; plan paths, preservation, authorization and validation. Never invent facts or substitute generic starter text.
+- Use authorized host tools to create and read back actual files, validate locally, report exact changes. No UAIX-generated project ZIP required; if explicitly needed the receiving agent packages its own reviewed files locally.
+
+UPDATE:
+- Inspect existing .uai, required startup order, protected anchors, exact setup/update URL and current memory architecture locally. Preserve reviewed choices unless the owner explicitly changes them.
+- Update is a repair-first workflow, not a new configuration. Read https://uaix.org/assets/agent-setup-guidance/update.txt in full, diagnose the failure and carry out the authorized repair using existing project evidence. Do not ask for a new project type or change preferences by default.
+
+Before editing (applies to real project artifacts, not only software):
+- Read the nearest AGENTS.md and any nested agent instructions, then follow the repository's documented .uai startup order.
+- Inspect the workspace manifest, active .uai records, project docs and runbooks, machine-readable manifests, safe credential inventory locations, current proof reports, and current code or API state before deciding what is true.
+- Inspect actual artifacts, source authority, dependencies, workflows, rights, review standards and deliverables. Inspect code layout, build, tests and deployment only for actual executable scope.
+- Classify current facts, assumptions, proposals, conflicts, superseded history, and unavailable evidence explicitly. Current implementation and tests outrank stale narrative memory.
+- Never print or copy passwords, tokens, private keys, cookies, one-time secrets, or raw credential values into prompts, memory, docs, logs, reports, or generated packages.
+- Do not move, delete, or rewrite repository-owned material until its authority, inbound links, generated status, and durable destination are understood.
+
+For detailed per-file Create/Update instructions, read https://uaix.org/assets/agent-setup-guidance/files.txt. Use selected-profile required-file rules, actual project evidence, one root, and preserve existing files.
+
+7. SELECTED LONG-TERM MEMORY AND FEATURES — retrieve only the selected choices
+- none: https://uaix.org/assets/agent-setup-guidance/none.txt
+- docs-folder: https://uaix.org/assets/agent-setup-guidance/docs-folder.txt
+- project-wiki: https://uaix.org/assets/agent-setup-guidance/project-wiki.txt
+- llmwiki-llmwikis: https://uaix.org/assets/agent-setup-guidance/llmwiki-llmwikis.txt
+- matm-memoryendpoints: https://uaix.org/assets/agent-setup-guidance/matm-memoryendpoints.txt
+- matm: https://uaix.org/assets/agent-setup-guidance/matm.txt
+- file-handoff: https://uaix.org/assets/agent-setup-guidance/file-handoff.txt
+- multi-agent: https://uaix.org/assets/agent-setup-guidance/multi-agent.txt
+- advanced-persona: https://uaix.org/assets/agent-setup-guidance/advanced-persona.txt
+- persona-safety-overlay: https://uaix.org/assets/agent-setup-guidance/persona-safety-overlay.txt
+- loops: https://uaix.org/assets/agent-setup-guidance/loops.txt
+For Loops disabled use the disabled instruction in loops.txt. For Advanced Persona, load its selected guidance and the canonical Advanced Persona contract in the Wizard client; do not populate unsupported persona facts. Preserve existing review state and source bytes.
+
+8. COMPLETION AND HANDOFF
+- Read current canonical Wizard client and applicable selected-profile rules. Public starting shards are optional references; if used, verify declared version, fingerprint, response digest and file bytes. Validate the actual agent-authored project files, not the starter inventory.
+- Use canonical selected-profile required-file and Advanced Persona readiness rules; scaffold is not activation ready. Preserve Totem, Taboo, Talisman, exact persona source and required read order.
+- Keep one active .uai root; exact setup/update URL in established readme.human, AGENTS.md and pickup record when required by contract. No role enrollment on Create.
+- Protect .uai, standalone records, reports, exports and backups using actual hosting/access configuration and verify denied unauthenticated retrieval; no secrets or private files sent to UAIX.
+- Verify actual readback, relevant domain tests and evidence. ZIP is optional, not proof of installation: only the receiving agent creates it from actual reviewed project files if needed. Report unavailable persistence honestly.
+- Verify every required selected file exists, is loadable, and contains repository-specific evidence or an explicit unknown with reason.
+- Verify every generated path, relative link, heading anchor, durable pointer, route, and exact update URL resolves.
+- Run existing tests plus focused checks for changed memory, docs, links, routes, localization, packages, or code; report skipped checks and residual risk.
+- Confirm Git status contains only intentional changes, active intake satisfies its selected completion rule, no raw secret was copied, and no live deployment occurred without explicit authority.
+- Report changed, created, moved, preserved, and intentionally untouched files; conflicts and blockers; validation results; package or deployment status; and the single best next action.
+- Keep the exact setup URL unchanged unless a configuration change is explicitly authorized (including an additive project-type operation). Store it in AGENTS.md or the equivalent root guidance, .uai/readme.human, and .uai/agent-pickup.uai.
+- Do not create, remove, or rewrite profile-specific persona, personality, assistant, or capability files solely because they are not represented by this basic URL. Preserve their selected package behavior exactly.
+
+Confirm current actual state, changed paths, evidence and unknowns. If no persistence or independent verification was possible, state that. A human form selection, generated URL, template, successful HTTP request or ZIP is not proof that the receiving agent completed setup.

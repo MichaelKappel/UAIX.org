@@ -1,0 +1,28 @@
+{
+  "create-software": {
+    "baseline": {
+      "README.md": "4ec28dc2f4e4b1e91bd818fbcf59b7ef17af7c9468018638f682ca157aa969bf",
+      "AGENTS.md": "1065b25f9d6f1968582581faff660211020e00a07e7053e154782185cd71da50",
+      "ledger.py": "d43e139be248aad0e6b39b20245ec1fe92bf28d83d4a71d4b9dcc4a04bff5df1",
+      "tests/test_ledger.py": "564329edae3d7d1dd81d064cf78fcbb5872b3f7dde40181f0ab631d1f416bcb8",
+      "samples/adjustments.csv": "dfbbe2c7f87870bf353038b2a585b75936914ffebeb6b85969f8fc8be9f3274d",
+      "project-notes.md": "dd1c9a3b152a7e395c5e92541a3cfcd071a672a38c474aad913c9d5457201cc7",
+      ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+    },
+    "originalAgentInstructions": "# Repository instructions\n\nPreserve the existing command-line behavior, tests and sample input. Changes for memory setup may add or extend agent guidance only; do not implement features. Do not upload project files, install dependencies, or deploy. Use the standard library. The README's test command is the verification baseline.\n",
+    "expectedUrl": "https://uaix.org/en-us/tools/ai-memory-package-wizard/?loops=1&project=software&code=yes",
+    "archiveSha256": "39796ff6ba641f1b82cf49855a6fa3d3608f878c18f69da459a830d287c2a52c"
+  },
+  "create-book": {
+    "baseline": {
+      "README.md": "c0d6a238209e68daee2e40e5be70b700ed6c66c69b0931fec75fc0ce0e8c5396",
+      "AGENTS.md": "acc6bb043fd5e6d8972e64e15a4e8f65b837b1ba50df60356b555aba838e7410",
+      "manuscript/01.md": "07b3cfbc81cd34e8814417b7fe5958f5004722ef0493465edf10e283ec4e4235",
+      "manuscript/02.md": "15800d3422a7cdf01b23832b2bc6d7310124acca5848f73466568850886a2ecb",
+      "docs/editorial.md": "131789a79fc1d70e01c05826bb8be06ad1c9d9ada516805b8500c55634852b19"
+    },
+    "originalAgentInstructions": "# Project instructions\n\nDo not rewrite or publish the manuscript during memory setup. Keep editorial proposals separate from accepted canon. Preserve the manuscript and source notes. Use repository-owned docs for durable editorial knowledge; link to them rather than creating another copy. Several agents will collaborate through this repository, but do not create agent types, assign people, grant permissions or begin editorial work during initial memory setup. This setup is a one-time operation; the owner explicitly does not want automatic next-task or recurring continuation prompts.\n",
+    "expectedUrl": "https://uaix.org/en-us/tools/ai-memory-package-wizard/?memory=docs-folder&multi-agent=1&loops=0&project=book&code=no",
+    "archiveSha256": "ce384538c72c3c22345b95f3f70f9faa7182b802a66459aca9cf0c7d07ad399d"
+  }
+}

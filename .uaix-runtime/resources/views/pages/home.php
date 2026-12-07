@@ -348,6 +348,7 @@ $protocolFitRows = [
                     <a class="uaix-button uaix-button--primary" href="<?= $escape($primaryCtaUrl) ?>"><?= $escape($primaryCtaLabel) ?></a>
                     <a class="uaix-button uaix-button--secondary" href="<?= $escape($secondaryCtaUrl) ?>"><?= $escape($secondaryCtaLabel) ?></a>
                 </div>
+                <p data-session-handoff-links><a href="/docs/project-types/session-handoff-prompts.html#finish-project">Finish and verify project</a> · <a href="/docs/project-types/session-handoff-prompts.html#open-project">Open and resume project</a></p>
                 <p class="front-masthead__compatibility"><?= $escape($t('Works alongside MCP, A2A, and existing AI frameworks.')) ?></p>
                 <a class="front-masthead__validator" href="<?= $escape($validatorUrl) ?>"><?= $escape($validatorCtaLabel) ?></a>
                 <?php if (trim($missionNote) !== ''): ?>

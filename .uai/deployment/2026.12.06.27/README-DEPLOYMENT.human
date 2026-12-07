@@ -1,0 +1,13 @@
+# UAIX.org complete root deployment — 2026.12.06.27
+
+## Simple, agent-first Setup URL Builder
+
+Minimal form-first page at `/en-us/tools/ai-memory-setup-url-builder/` and all four locale routes. No file uploads or embedded book workspace. Default screen shows project dropdown, Create/Update, memory dropdown, File Handoff and Multi-Agent, and Copy setup prompt. Advanced options, preview, URL and technical documentation are collapsed. Book link only for explicit Book selection. Detailed project-specific instructions stay in the copied prompt. Clipboard denial opens a selectable preview. Existing public reference packages, wizard payloads and plugin/skill v0.1.5 unchanged. Persona overlay is conditional; incompatible orphan overlay is cleared. Private custom description is not added to the URL. Existing role tools are available in the advanced URL disclosure for Update with Multi-Agent.
+
+## Deploy
+
+Back up the live document root, private data, configuration and any other services. Extract the entire ZIP (including dot directories) into a clean staging document root. Do not serve the archive itself. Retain host/TLS configuration, `.htaccess` protections and minimum necessary PHP write permissions on `.uaix-runtime/var/cache/`. Purge page/CDN/OPcache and browser caches. Confirm normal builder page, Book and non-Book choices, advanced settings, preview, copy and canonical URL on desktop and mobile, in all locales. Verify unauthorized access to `.uai/`, private reports and deployment archive is denied. No production deployment performed.
+
+## Verification
+
+1023 local checks/comparisons/groups passed, including 74 offline Chromium checks with actual Apache-rendered HTML, JS and CSS. Query hydration and clipboard use fixtures; actual clipboard permissions, live browser network behavior, full accessibility conformance and native-speaker translations remain unverified. All 43 typed memory hashes and 225 prior protected/reference files verified. New report `docs/project-types/reports/setup-builder-simple-ux.html` and evidence `.uai/deployment/2026.12.06.27/` are private. Upstream editable source generator is unavailable; carry overlay changes into source. Existing canonical URL semantics and selected configuration remain unchanged.

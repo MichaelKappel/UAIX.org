@@ -1,0 +1,124 @@
+PASS en-us plain HTML entry links
+PASS en-us independent of hidden form
+PASS en-us no upload
+PASS en-us direct text reachable
+PASS fr-fr plain HTML entry links
+PASS fr-fr independent of hidden form
+PASS fr-fr no upload
+PASS fr-fr direct text reachable
+PASS es-es plain HTML entry links
+PASS es-es independent of hidden form
+PASS es-es no upload
+PASS es-es direct text reachable
+PASS zh-cn plain HTML entry links
+PASS zh-cn independent of hidden form
+PASS zh-cn no upload
+PASS zh-cn direct text reachable
+PASS actual contract bytes
+PASS direct text digest
+PASS no human/JS/MCP requirement
+PASS decision policy Do not ask the user to operate the form
+PASS decision policy Infer Create only after authorized inspection
+PASS decision policy use Update and preserve
+PASS decision policy Do not infer absence from failure to read
+PASS decision policy No default archives/
+PASS decision policy Initial Create is role-neutral
+PASS decision policy only if a material unresolved choice
+PASS decision policy Do not send project names
+PASS decision policy Complete the actual local work
+PASS decision policy no remote POST is necessary
+PASS linked public resource /assets/project-types/project-types.json
+PASS linked public resource /wp-json/uaix/v1/ai-memory-package-wizard/client
+PASS linked public resource /assets/agent-setup-guidance/files.txt
+PASS linked public resource /assets/agent-setup-guidance/none.txt
+PASS linked public resource /assets/agent-setup-guidance/docs-folder.txt
+PASS linked public resource /assets/agent-setup-guidance/project-wiki.txt
+PASS linked public resource /assets/agent-setup-guidance/llmwiki-llmwikis.txt
+PASS linked public resource /assets/agent-setup-guidance/matm-memoryendpoints.txt
+PASS linked public resource /assets/agent-setup-guidance/matm.txt
+PASS linked public resource /assets/agent-setup-guidance/file-handoff.txt
+PASS linked public resource /assets/agent-setup-guidance/multi-agent.txt
+PASS linked public resource /assets/agent-setup-guidance/advanced-persona.txt
+PASS linked public resource /assets/agent-setup-guidance/persona-safety-overlay.txt
+PASS linked public resource /assets/agent-setup-guidance/loops.txt
+PASS all selected option guidance resources
+PASS /.well-known/uaix.json agent entry
+PASS /.well-known/ai-agent.json agent entry
+PASS /.well-known/uai.json agent entry
+PASS /.well-known/uaix-agent-access.json agent entry
+PASS /agent-discovery.json agent entry
+PASS /visitor-ai-digest.json agent entry
+PASS /uaix-release.json agent entry
+PASS /llms.txt entry link
+PASS /llms-full.txt entry link
+PASS /docs/project-types/agent-memory-setup.html entry link
+PASS GET-only URL parity case 1
+PASS GET-only URL parity case 2
+PASS GET-only URL parity case 3
+PASS GET-only URL parity case 4
+PASS GET-only URL parity case 5
+PASS GET-only URL parity case 6
+PASS GET-only URL parity case 7
+PASS GET-only URL parity case 8
+PASS GET-only URL parity case 9
+PASS GET-only URL parity case 10
+PASS GET-only URL parity case 11
+PASS GET-only URL parity case 12
+PASS GET-only URL parity case 13
+PASS GET-only URL parity case 14
+PASS GET-only URL parity case 15
+PASS GET-only URL parity case 16
+PASS GET-only URL parity case 17
+PASS GET-only URL parity case 18
+PASS GET-only URL parity case 19
+PASS GET-only URL parity case 20
+PASS GET-only URL parity case 21
+PASS GET-only URL parity case 22
+PASS GET-only URL parity case 23
+PASS GET-only URL parity case 24
+PASS GET-only URL parity case 25
+PASS GET-only URL parity case 26
+PASS GET-only URL parity case 27
+PASS GET-only URL parity case 28
+PASS GET-only URL parity case 29
+PASS GET-only URL parity case 30
+PASS GET-only URL parity case 31
+PASS GET-only URL parity case 32
+PASS GET-only URL parity case 33
+PASS GET-only URL parity case 34
+PASS GET-only URL parity case 35
+PASS GET-only URL parity case 36
+PASS GET-only URL parity case 37
+PASS GET-only URL parity case 38
+PASS GET-only URL parity case 39
+PASS GET-only URL parity case 40
+PASS GET-only URL parity case 41
+PASS GET-only URL parity case 42
+PASS GET-only URL parity case 43
+PASS GET-only URL parity case 44
+PASS GET-only URL parity case 45
+PASS GET-only URL parity case 46
+PASS GET-only URL parity case 47
+PASS GET-only URL parity case 48
+PASS GET-only URL parity case 49
+PASS GET-only URL parity case 50
+PASS GET private denied /.uai/constraints.uai
+PASS HEAD private denied /.uai/constraints.uai
+PASS GET private denied /.uaix-runtime/app/Http/PublicSetup.php
+PASS HEAD private denied /.uaix-runtime/app/Http/PublicSetup.php
+PASS GET private denied /docs/project-types/reports/agent-first-setup-entry.html
+PASS HEAD private denied /docs/project-types/reports/agent-first-setup-entry.html
+PASS repair guidance digest
+PASS agent entry links repair guidance
+PASS repair text canonical steps
+PASS repair acceptance instructions
+PASS single Create type and recover Update type
+PASS JSON agent policy matches text
+PASS /.well-known/uaix.json repair route parity
+PASS /.well-known/ai-agent.json repair route parity
+PASS /.well-known/uai.json repair route parity
+PASS /.well-known/uaix-agent-access.json repair route parity
+PASS /agent-discovery.json repair route parity
+PASS /visitor-ai-digest.json repair route parity
+PASS /uaix-release.json repair route parity
+TOTAL 123

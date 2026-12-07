@@ -202,6 +202,20 @@ final class PageController
         }
         if (str_contains($html, 'data-memory-setup-url-builder')) {
             $html = str_replace([
+                'Build one exact, shareable setup URL and a tailored agent prompt before opening the full AI Memory Package Wizard.',
+                'Choose the durable-memory shape and project behaviors, then copy either a Create prompt for inspected first-time setup or an Update prompt that preserves an established package.',
+                'verify the created ZIP by exact path, byte, and hash readback',
+                'After choosing the URL options, open the',
+                'to complete package metadata, credential inventory, source authority, receiver guidance, review, and export.',
+            ], [
+                'Send your agent to this page to configure AI memory from existing project context.',
+                'The form is optional: agents can follow the direct setup instructions without human selections.',
+                'verify actual agent-authored files by exact path, byte, and hash readback where applicable',
+                'For optional advanced reference guidance, open the',
+                'for applicable profile requirements. The receiving agent authors and validates the actual project files in the authorized environment.',
+            ], $html);
+
+            $html = str_replace([
                 'Choose the durable-memory shape and project behaviors',
                 'A Create prompt tells the receiving agent to inspect the codebase deeply, infer the actual stack, populate architecture and coding standards from repository evidence, create only required files, and merge any useful existing memory.',
                 'Keep prompt intent out of URL state and tailor repository inspection',

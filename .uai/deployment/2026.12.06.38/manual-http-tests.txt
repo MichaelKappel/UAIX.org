@@ -1,0 +1,16 @@
+PASS en-us ai-memory-setup-url-builder
+PASS en-us ai-memory-package-wizard
+PASS fr-fr ai-memory-setup-url-builder
+PASS fr-fr ai-memory-package-wizard
+PASS es-es ai-memory-setup-url-builder
+PASS es-es ai-memory-package-wizard
+PASS zh-cn ai-memory-setup-url-builder
+PASS zh-cn ai-memory-package-wizard
+PASS GET /.uai/index.uai 403
+PASS HEAD /.uai/index.uai 403
+PASS GET /docs/project-types/reports/four-memory-operations.html 403
+PASS HEAD /docs/project-types/reports/four-memory-operations.html 403
+PASS direct operation preselection create
+PASS direct operation preselection add-agent-type
+PASS direct operation preselection add-project-type
+PASS direct operation preselection update

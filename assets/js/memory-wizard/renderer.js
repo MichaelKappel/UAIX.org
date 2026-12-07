@@ -113,14 +113,99 @@
         });
       }
 
+  // Use the same public role catalog as Add Agent Type. This is a single
+  // advisory roster field, not an association grant or task activation.
+  let rosterTypeContext = null;
+  function rosterTypeData() {
+        const node = s.root.querySelector("[data-wizard-agent-types]");
+        let catalog = {};
+        try { catalog = JSON.parse(node ? node.textContent : "{}"); } catch (_) {}
+        const roles = Object.assign(Object.create(null), (catalog["role-guidance-seeds"] || {}).roles || {});
+        const mapping = Object.assign(Object.create(null), (catalog["role-options"] || {}).projectRoleIds || {});
+        const profile = window.UAIXNativeProject && window.UAIXNativeProject.selection(s.root);
+        const ids = profile && Array.isArray(profile.project_types) ? profile.project_types : [];
+        const recommended = ids.length ? Array.from(new Set(ids.flatMap(id => mapping[id] || []))) : Object.keys(roles);
+        return { roles, recommended, key: ids.join(",") };
+      }
+
+  function typeTemplate(role) {
+        if (!role) return "";
+        return [role.responsibilities, role.intended_work && "Intended work: " + role.intended_work,
+          role.read_order && "Read order: " + role.read_order,
+          role.verification_and_limits && "Verification and limits: " + role.verification_and_limits,
+          "Adapt to actual project evidence. This guidance grants no authority and does not activate an agent type."].filter(Boolean).join("\n");
+      }
+
+  function createAgentTypeField(record, index, data, responsibilityInput) {
+        const label = document.createElement("label");
+        const title = document.createElement("span");
+        const select = document.createElement("select");
+        const custom = createRepeaterField("Other agent type", record.role, "role", false);
+        const button = document.createElement("button");
+        const wrapper = document.createElement("div");
+        title.textContent = s.uiText("Agent type");
+        select.setAttribute("data-wizard-agent-type-select", "");
+        select.setAttribute("data-wizard-agent-index", String(index));
+        const option = (value, text) => { const opt = document.createElement("option"); opt.value = value; opt.textContent = s.uiText(text); select.appendChild(opt); };
+        option("", "Select agent type");
+        data.recommended.forEach(id => { if (data.roles[id]) option(id, data.roles[id].label); });
+        if (data.roles[record.role] && !data.recommended.includes(record.role)) option(record.role, data.roles[record.role].label + " (existing selection)");
+        option("__uaix_other__", "Other");
+        const existingCustom = !!record.role && !data.roles[record.role];
+        select.value = existingCustom ? "__uaix_other__" : record.role || "";
+        custom.input.value = existingCustom ? record.role : "";
+        custom.input.setAttribute("data-wizard-custom-agent-type", "");
+        custom.input.setAttribute("data-wizard-agent-index", String(index));
+        button.type = "button";
+        button.className = s.wizardStrings[85];
+        button.textContent = s.uiText("Replace responsibilities with type template");
+        function showApplicable() {
+          const other = select.value === "__uaix_other__";
+          custom.label.hidden = !other;
+          custom.input.disabled = !other;
+          (other ? custom.input : select).setAttribute("data-wizard-agent-field", "role");
+          (other ? select : custom.input).removeAttribute("data-wizard-agent-field");
+          button.hidden = !data.roles[select.value] || responsibilityInput.value === typeTemplate(data.roles[select.value]);
+          button.disabled = button.hidden;
+        }
+        select.addEventListener("change", () => {
+          const old = s.agentRoster()[index];
+          const template = typeTemplate(data.roles[select.value]);
+          const oldTemplate = typeTemplate(data.roles[old.role]);
+          const replace = (!responsibilityInput.value.trim() && !!template) || (!!oldTemplate && responsibilityInput.value === oldTemplate);
+          if (replace) responsibilityInput.value = template;
+          const other = select.value === "__uaix_other__";
+          // A custom name is local data, never a catalog lookup or URL parameter.
+          if (other) custom.input.value = "";
+          s.updateAgentRecord(index, "role", other ? custom.input.value : select.value, replace ? { responsibilities: template } : undefined);
+          showApplicable();
+          if (other) custom.input.focus();
+        });
+        bindRepeaterInput(custom.input, value => s.updateAgentRecord(index, "role", value));
+        responsibilityInput.addEventListener("input", showApplicable);
+        button.addEventListener("click", () => {
+          const template = typeTemplate(data.roles[select.value]);
+          if (!template) return;
+          responsibilityInput.value = template;
+          s.updateAgentRecord(index, "responsibilities", template);
+          showApplicable();
+        });
+        label.append(title, select);
+        wrapper.append(label, custom.label, button);
+        showApplicable();
+        return wrapper;
+      }
+
   function renderAgentRoster() {
         const signature = s.fieldValue("swarm_agent_roster_json") || "[]";
 
-        if (!s.agentRosterNode || s.rosterRenderSignature === signature) {
+        const typeData = rosterTypeData();
+        if (!s.agentRosterNode || (s.rosterRenderSignature === signature && rosterTypeContext === typeData.key)) {
           return;
         }
 
         s.rosterRenderSignature = signature;
+        rosterTypeContext = typeData.key;
         const records = s.agentRoster();
         s.agentRosterNode.textContent = "";
 
@@ -134,7 +219,7 @@
             ["Logical ID", "logical_id", false],
             ["Registered name", "registered_name", false],
             ["Display label", "display_label", false],
-            ["Role", "role", false],
+            ["Agent type", "role", false],
             ["Responsibilities", "responsibilities", true],
             ["Credential principal reference", "credential_principal_ref", false],
             ["Project binding", "project_binding", false],
@@ -156,8 +241,13 @@
           header.append(title, actions);
           fields.className = s.wizardStrings[86];
 
+          const responsibilityControl = createRepeaterField("Responsibilities", record.responsibilities, "responsibilities", true);
           definitions.forEach(function (definition) {
-            const control = createRepeaterField(definition[0], record[definition[1]], definition[1], definition[2]);
+            if (definition[1] === "role") {
+              fields.appendChild(createAgentTypeField(record, index, typeData, responsibilityControl.input));
+              return;
+            }
+            const control = definition[1] === "responsibilities" ? responsibilityControl : createRepeaterField(definition[0], record[definition[1]], definition[1], definition[2]);
             control.input.setAttribute("data-wizard-agent-field", definition[1]);
             control.input.setAttribute("data-wizard-agent-index", String(index));
             bindRepeaterInput(control.input, function (value) {
@@ -2184,6 +2274,7 @@
 
   function render() {
         if (s.root.hasAttribute("data-wizard-composing")) { return; }
+        if (s.refreshDraftPreview) s.refreshDraftPreview();
         const bundle = s.currentBundle();
         if (!bundle) {
           status("No bundles available");

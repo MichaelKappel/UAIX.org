@@ -1,0 +1,17 @@
+# UAIX.org root deployment — 2026.12.06.35
+
+Public agent-entry retrieval gate and portable skill/plugin v0.1.6 parity. Approved human setup interface, core public guidance and canonical configuration unchanged. 18 public guidance resources embedded byte-for-byte in the portable skill. Actual local evidence: 63 new checker and archive parity tests, 25 staged HTTP checks, 123 agent-entry checks, 88 setup MCP checks, 27 acceptance checker tests and 6 private denial checks (332 total). 43 typed memory hashes; 2233 prior files unchanged before rebuilding deployment manifest. No independent receiving-agent execution or production deployment. External text retrieval on Dec 7 returned older manual guidance; three direct guidance resources were not retrievable. Origin version and status unverified.
+
+Deploy only with owner authorization. Backup existing live root and configuration; stage/extract all hidden paths; preserve live-only data/credentials, SSL and minimal writable cache; do not serve root or reviewer ZIPs. Verify actual private-path denial and live version.
+
+## Public entry verification
+
+From extracted deployment root, with Python 3 and network access, run:
+
+    python .uai/deployment/2026.12.06.35/verify-public-entry.py
+
+This reads only fixed public routes on https://uaix.org, no project data. Requires exact static hashes, current content types and visible entry links in returned HTML. Returns nonzero on failure or blocked retrieval. No redirect following or TLS verification bypass. Local staging: add `--local-port PORT` (loopback only); local result is not a production result. This is retrieval parity only; check actual accessibility/privacy and agent execution separately.
+
+After actual public retrieval passes, follow the private reviewer guide in .uai/deployment/2026.12.06.34/REVIEWER-GUIDE.md and the existing isolated Loops-on/off fixtures. Do not supply the evaluator to the receiving agent. Record actual independent run, semantic review, cold pickup and healthy repeated Update. If host access is unavailable, report blocked; do not count a reference candidate as independent acceptance.
+
+Portable skill may use its bundled guidance snapshot for safe scoped work if current public resources are unavailable; never claim current canonical profile verification without evidence. Plugin registration, external source-generator integration and actual receiving-agent performance remain outstanding.

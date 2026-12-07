@@ -1,0 +1,10 @@
+PASS original form markup preserved except dependent overlay and inactive outputs
+PASS original shared site CSS unchanged
+PASS GET /.uai/constraints.uai: 403
+PASS HEAD /.uai/constraints.uai: 403
+PASS GET /docs/project-types/reports/setup-builder-simple-ux.html: 403
+PASS HEAD /docs/project-types/reports/setup-builder-simple-ux.html: 403
+PASS GET /.uai/deployment/2026.12.06.29/builder-initial.png: 403
+PASS HEAD /.uai/deployment/2026.12.06.29/builder-initial.png: 403
+PASS GET /UAIX.org-v2026.12.06.29-root-deployment.zip: 403
+PASS HEAD /UAIX.org-v2026.12.06.29-root-deployment.zip: 403

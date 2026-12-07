@@ -8,6 +8,10 @@ status: active
 
 # Current Work And Next Actions
 
+## Current priority
+
+Wizard live preview and draft downloads are available throughout all steps; actual project memory remains agent-authored and final review remains separate. [Wizard live draft preview](../docs/project-types/reports/wizard-draft-preview.html#implementation). Next: full staged browser acceptance of draft and roster behavior, then independent agent handoff acceptance after public delivery. Full page browser navigation was blocked by the environment; isolated control and ZIP tests passed.
+
 ## Current Memory State
 
 Hot memory is organized by current topic and read order. Accepted MATM requirements have typed owners, actionable source/evidence acceptance criteria and bidirectional report links. The native repository owns the full architecture report corpus; AIWikis retains archival originals, detailed historical dispositions, prior test runs and pre-compaction snapshots. [Intake outcome routing](intake-outcome-ledger.uai) resolves the complete review and preservation proof; always re-enumerate the live buckets for new work.
@@ -25,7 +29,7 @@ The [fifteen-report architecture update](../docs/architecture-update/README.md) 
 
 For memory changes, run the [memory integrity validator](../scripts/test-native-memory-integrity.cjs), native corpus/owner checks and diff check. The durable [review evidence](../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md#verification) records actual runs. This file carries no historical pass counts or release identity.
 
-## Immediate Project-Type Priority
+## Earlier project-type planning slice (historical)
 
 The book-first planning vertical slice is implemented in deployment 2026.12.06.5. [Book workspace](../docs/project-types/book-workspace/index.html) and native setup controls capture work scope, genre, phase, task and edition details. Local profile JSON, standalone prompts, and advisory SHA-256 ZIP are implemented. Next: verify full native browser interaction; reconcile canonical composable book memory records and package generator/validator; add localization. Do not rerun the eight reports.
 
@@ -91,7 +95,7 @@ Shared public operation contract, project/role catalogs and generic templates im
 
 ## Portable AI Memory Setup — current integration
 
-Current setup integration: native configuration facade, four setup tools, modern/legacy bounded endpoint, portable skill, local add-only helper and plugin review package implemented/tested locally. Next actual host registration and authorized end-to-end canonical Create/Update, schema/SDK, production and source-generator integration. See verification; no directory publication.
+Current setup integration: native configuration facade, four setup tools, modern/legacy bounded endpoint, portable skill and plugin review package implemented/tested locally. The historical add-only helper is not part of the current skill. Current v0.1.6 skill uses the agent-authored repair-first workflow with an exact public guidance snapshot. Next verify public retrieval and actual receiving-agent execution, production and source-generator integration. See verification; no directory publication.
 
 [Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#next).
 
@@ -122,3 +126,25 @@ Current role prompts and portable skill emphasize agent-authored reusable record
 ## Wizard control usability
 
 Wizard control UX correction implemented in native deployment; all nine steps exercised offline and four locales checked. Next verify live browser network, cache, draft persistence, translation review and contract-aware legacy field cleanup. [Private Wizard UX audit](../docs/project-types/reports/wizard-control-ux.html#follow-up).
+
+## Agent-first setup entry (2026.12.06.30)
+
+Owner priority #1: sending an agent the Setup URL Builder page must suffice for it to infer and execute the appropriate authorized setup using existing project knowledge, without routine human involvement. Human form is optional, not an execution dependency. Server-render a compact direct link to /agent-setup.txt and /memory-setup-contract.json outside the project gate. GET-only instructions carry canonical option values, URL composition, current create/update and selected-profile authoring rules, 43 domain catalog entries and validation; optional MCP reuses existing resolver. Ask only for material blockers, never re-ask known information. No private inputs, no generated user ZIP, no default archive; preserve exact existing choices and protected records. A bare link is not a selected configuration or grant. Actual receiving-agent execution requires authorized tools; report inaccessible state and unsupported capabilities honestly. Approved human grid remains unchanged. Evidence: .uai/deployment/2026.12.06.30/; detailed implementation report: docs/project-types/reports/agent-first-setup-entry.html.
+
+## Intent-specific single-project Setup Builder (2026.12.06.32)
+
+Owner correction: Create uses a single project-type dropdown, no additional type selection. Update never asks for project type or reselects existing memory/behavior/role configuration. Expose optional local change request only; agent recovers exact approved profile, URL, features, roles and code scope, preserves all unrequested choices, validates actual state and applies only authorized changes. Update link is a generic agent entry, not a replacement canonical update URL. Create controls hidden/inert/disabled in Update; hidden values cannot affect the generated Update prompt or link. Role configuration conditional on actual enabled Multi-Agent; Create stays role-neutral until verified. Existing canonical multi-type URLs and resolver remain compatible; cross-domain scope still investigated by the agent. Direct agent entry remains primary. Evidence: .uai/deployment/2026.12.06.32/.
+
+## Repair-first Update
+
+Update now defaults to diagnosis and repair: restore memory structure, distribute reports, recover Loops and verify pickup. Keep actual independent-agent execution acceptance outstanding. [Repair workflow](../assets/agent-setup-guidance/update.txt).
+
+[Private repair implementation evidence](../docs/project-types/reports/memory-repair-evidence.html#next).
+
+## Receiving-agent acceptance kit (2026.12.06.34)
+
+The receiving-agent acceptance kit is ready; 27 local checker tests passed, not agent execution. Next run it on an authorized independent host, then a fresh session and healthy repeat Update. [Private evidence](../docs/project-types/reports/receiving-agent-acceptance.html#results).
+
+## Additive agent-type lifecycle (2026.12.06.39)
+
+Add Agent Type extends the approved set one type per operation (existing identical association is a no-op). Multiple types coexist. No setup-time activation or permission union. Individual work prompt selects one active type per assignment, resolves approved revision and actual scope. Multi-Agent required; Create role-neutral. [Owner direction and evidence](../docs/project-types/reports/additive-agent-types.html#lifecycle).

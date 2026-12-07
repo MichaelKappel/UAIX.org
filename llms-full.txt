@@ -257,7 +257,7 @@ UAIX publishes the exchange contract and portable evidence. Participants choose 
 
 # END UAIX ARCHITECTURE PROPOSALS
 
-## Universal project types — deployment 2026.12.06.26
+## Universal project types — deployment 2026.12.06.45
 - Registry: https://uaix.org/assets/project-types/project-types.json
 - Guide: https://uaix.org/uaix-project-types.html
 - Setup URL and native Wizard support advisory project profiles via project and code query options. Canonical package file sets remain unchanged.
@@ -267,7 +267,7 @@ UAIX publishes the exchange contract and portable evidence. Participants choose 
 - https://uaix.org/docs/project-types/book-writing-priority.html — first planned non-code implementation.
 - https://uaix.org/docs/project-types/recommendation-register.json — accepted design directions and proposed contracts with source links.
 
-## Book writing workspace — deployment 2026.12.06.26
+## Book writing workspace — deployment 2026.12.06.45
 - https://uaix.org/docs/project-types/book-workspace/index.html — book-specific planning configuration, standalone independent report prompts, local import/export and advisory planning ZIP; no canonical file-set changes.
 - https://uaix.org/schemas/uaix-book-workspace-planning-v1.json — advisory profile schema.
 - https://uaix.org/docs/project-types/book-memory-root.html — single-root shared and per-volume book memory; staged intake; no canonical file-set change.
@@ -278,7 +278,7 @@ Private memory and report access: https://uaix.org/docs/project-types/private-me
 
 Existing book memory audit: https://uaix.org/docs/project-types/book-memory-audit.html — local read-only inventory tool; no upload, automatic migration or canonical validation.
 
-Native project setup 2026.12.06.26: 43 server-rendered choices on both setup tools; JavaScript binds the controls and regenerates URL/prompt. If initialization does not complete, do not use the generated output.
+Native project setup 2026.12.06.45: 43 server-rendered choices on both setup tools; JavaScript binds the controls and regenerates URL/prompt. If initialization does not complete, do not use the generated output.
 
 Project member expansion (advisory planning pilot): https://uaix.org/docs/project-types/project-member-strategy.html. Create remains role-neutral even with Multi-Agent enabled. Role attachment and work prompt pages are available; actual membership apply and agent execution are pending; no enrollment or permission grant implied. Full research is private.
 
@@ -320,3 +320,26 @@ These informational answers link to public sources and are not execution grants.
 - Agent-owned setup: The receiving agent authors and maintains the actual project-specific memory in the authorized user environment. UAIX supplies public configuration, reference specifications and guidance only. Do not download or generate a UAIX project ZIP as a prerequisite. Create or update the actual files from inspected evidence. If the user explicitly needs a ZIP for handoff, the receiving agent prepares it locally from the reviewed project-specific files, with actual integrity and privacy checks. No private data goes to UAIX. https://uaix.org/docs/project-types/agent-memory-setup.html
 
 - Project-specific role authoring: https://uaix.org/docs/project-types/role-authoring.html — Teach the receiving agent to author reusable project-specific role instructions from actual project evidence. Ordinary work prompts activate the approved role; UAIX does not create user project files or packages.
+
+## Agent-first memory setup
+- https://uaix.org/agent-setup.txt — direct plain-text executable guidance, no JavaScript or human form selection. Use project knowledge locally; resolve canonical public options; perform authorized actual file work. Ask only for material blockers.
+- https://uaix.org/memory-setup-contract.json — canonical option vocabulary and agent-entry discovery; MCP optional.
+
+- Existing project memory repair (Update): https://uaix.org/assets/agent-setup-guidance/update.txt — restore memory structure, report distribution, Loops and pickup; preserve reviewed configuration.
+- Existing-project repair evidence and completion checks: https://uaix.org/assets/agent-setup-guidance/repair-verification.txt
+
+## Four memory operations
+- Create: https://uaix.org/agent-setup.txt
+- Add agent type to agent: https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt
+- Add project type to project: https://uaix.org/assets/agent-setup-guidance/add-project-type.txt
+- Update / Maintenance: https://uaix.org/assets/agent-setup-guidance/update.txt
+
+Add Agent Type extends one existing agent by one approved type at a time, preserving its other types. Each individual work prompt selects the one active type for its assignment; no setup-time activation or permission union. See https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt.
+
+Individual work prompts select exactly one approved type for the assignment, verify definition and required association separately, and expire the active type at task completion. Direct task guidance: https://uaix.org/assets/agent-setup-guidance/individual-work.txt. Missing association or definition: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type. This is not a fifth setup operation.
+
+## Project handoff prompts (not setup operations)
+- https://uaix.org/docs/project-types/session-handoff-prompts.html — copy either prompt.
+- https://uaix.org/assets/agent-setup-guidance/finish-project.txt — finish and verify.
+- https://uaix.org/assets/agent-setup-guidance/open-project.txt — fresh pickup.
+- https://uaix.org/session-handoff-prompts.json — prompt index.

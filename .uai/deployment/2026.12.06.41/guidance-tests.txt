@@ -1,0 +1,43 @@
+PASS en-us prompt exact shared workflow
+PASS zh-cn prompt exact shared workflow
+PASS fr-fr prompt exact shared workflow
+PASS es-es prompt exact shared workflow
+PASS create guidance hash
+PASS add-agent-type guidance hash
+PASS add-project-type guidance hash
+PASS update guidance hash
+PASS all steps exact direct text
+PASS role policy exact entry paragraph
+PASS guide ALL recovered fields
+PASS guide stateless, not a delta
+PASS guide exact URL bytes
+PASS guide custom ID once
+PASS guide no approved primary
+PASS guide one authoritative owner
+PASS guide never bind or activate
+PASS guide repeated healthy Add
+PASS guide protected hashes match
+PASS snapshot agent-setup.txt
+PASS snapshot memory-setup-contract.json
+PASS snapshot assets/project-types/project-types.json
+PASS snapshot assets/project-types/role-options.json
+PASS snapshot assets/agent-setup-guidance/add-agent-type.txt
+PASS snapshot assets/agent-setup-guidance/add-project-type.txt
+PASS snapshot assets/agent-setup-guidance/advanced-persona.txt
+PASS snapshot assets/agent-setup-guidance/docs-folder.txt
+PASS snapshot assets/agent-setup-guidance/file-handoff.txt
+PASS snapshot assets/agent-setup-guidance/files.txt
+PASS snapshot assets/agent-setup-guidance/llmwiki-llmwikis.txt
+PASS snapshot assets/agent-setup-guidance/loops.txt
+PASS snapshot assets/agent-setup-guidance/matm-memoryendpoints.txt
+PASS snapshot assets/agent-setup-guidance/matm.txt
+PASS snapshot assets/agent-setup-guidance/multi-agent.txt
+PASS snapshot assets/agent-setup-guidance/none.txt
+PASS snapshot assets/agent-setup-guidance/persona-safety-overlay.txt
+PASS snapshot assets/agent-setup-guidance/project-wiki.txt
+PASS snapshot assets/agent-setup-guidance/repair-verification.txt
+PASS snapshot assets/agent-setup-guidance/update.txt
+PASS snapshot assets/agent-setup-guidance/individual-work.txt
+PASS GET private tests denied
+PASS HEAD private tests denied
+TOTAL 42

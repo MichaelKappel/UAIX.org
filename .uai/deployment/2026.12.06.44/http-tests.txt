@@ -1,0 +1,6 @@
+PASS en-us HTTP embedded catalog exact
+PASS es-es HTTP embedded catalog exact
+PASS fr-fr HTTP embedded catalog exact
+PASS zh-cn HTTP embedded catalog exact
+PASS private report GET 403
+PASS private report HEAD 403

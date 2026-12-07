@@ -1,0 +1,46 @@
+PASS template book.author
+PASS template book.continuity
+PASS template book.copyeditor
+PASS template book.developmental_editor
+PASS template book.illustrator
+PASS template book.librarian
+PASS template book.production
+PASS template book.proofreader
+PASS template book.publication_qa
+PASS template book.researcher
+PASS template book.translator
+PASS template business.analyst
+PASS template business.operations
+PASS template common.accessibility
+PASS template common.architect
+PASS template common.coordinator
+PASS template common.qa
+PASS template common.researcher
+PASS template common.steward
+PASS template education.curriculum
+PASS template education.instructor
+PASS template engineering.designer
+PASS template media.artist
+PASS template media.audio
+PASS template media.director
+PASS template media.editor
+PASS template media.rights
+PASS template research.evidence_reviewer
+PASS template research.investigator
+PASS template research.methodologist
+PASS template research.replication
+PASS template software.architect
+PASS template software.developer
+PASS template software.qa
+PASS template software.release
+PASS template software.security
+PASS reject uaix_get_work_prompt_template {'roleId': 'book.author', 'task': 'PRIVATE_SENTINEL'}
+PASS reject uaix_get_work_prompt_template {'roleId': 'PRIVATE_SENTINEL'}
+PASS reject uaix_describe_member_type {'roleId': '../../.uai/taboo.uai'}
+PASS reject uaix_describe_project_type {'projectTypeId': 'https://example.com/'}
+PASS reject uaix_list_member_types {'path': '/.uai/'}
+PASS reject uaix_get_work_prompt_template {'roleId': None}
+PASS reject uaix_get_work_prompt_template {}
+PASS reject uaix_get_work_prompt_template {'roleId': ['book.author']}
+PASS repeat deterministic
+TOTAL 45

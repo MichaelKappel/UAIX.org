@@ -2,3 +2,21 @@
 .uaix-book-workspace{border:1px solid #9aa7b5;border-radius:.5rem;padding:1rem;margin:1rem 0;min-width:0}.uaix-book-workspace label{display:block;margin:.7rem 0}.uaix-book-workspace input,.uaix-book-workspace select,.uaix-book-workspace textarea{display:block;width:100%;max-width:48rem;box-sizing:border-box;padding:.4rem;font:inherit}.uaix-book-workspace button{margin:.3rem .35rem .3rem 0;padding:.5rem .75rem;cursor:pointer}.uaix-book-workspace [role=status]{overflow-wrap:anywhere}.uaix-book-workspace[hidden]{display:none}.uaix-book-workspace summary{cursor:pointer;font-weight:600}
 
 [data-project-init-warning]{padding:.6rem;border:1px solid currentColor;font-weight:600}[data-project-init-warning][hidden]{display:none!important}.uaix-memory-wizard__setup-url-composer .uaix-project-selector{border:1px solid currentColor;padding:1rem;margin-bottom:.6rem}.uaix-project-selector select{font:inherit}
+
+/* Compact additive setup project controls; existing builder grid untouched. */
+.uaix-memory-setup-url-builder [data-simple-project-selector]{border:0;padding:0;margin:0;min-width:0}.uaix-memory-setup-url-builder [data-simple-project-selector] select,.uaix-memory-setup-url-builder [data-simple-project-selector] input{max-width:42rem;box-sizing:border-box}.uaix-memory-setup-url-builder [hidden]{display:none!important}.uaix-memory-setup-url-builder [data-simple-project-more]{margin:.3rem 0}.uaix-memory-setup-url-builder [data-simple-project-more] summary{font-size:.78rem;cursor:pointer;color:#173f33}.uaix-memory-setup-url-builder [data-simple-book-link],.uaix-memory-setup-url-builder [data-simple-existing-tools]{font-size:.78rem;margin:.3rem 0}.uaix-memory-setup-url-builder [data-simple-project-selector] :focus-visible{outline:2px solid #2e6b58;outline-offset:2px}
+
+/* Project-first gate: preserve the original composer grid after selection. */
+.uaix-memory-setup-url-builder [data-project-gated-controls]:not([hidden]){display:contents}
+
+/* Shared compact role selector, same for every project type. */
+.uaix-memory-setup-url-builder .uaix-role-selector{border:0;padding:0;margin:0;min-width:0}.uaix-memory-setup-url-builder .uaix-role-selector select,.uaix-memory-setup-url-builder .uaix-role-selector input{max-width:42rem;box-sizing:border-box}.uaix-memory-setup-url-builder .uaix-role-selector small{display:block;margin-top:.3rem}
+
+/* Intent-specific setup; hidden choices cannot leak into Update. */
+.uaix-memory-setup-url-builder [data-create-only][hidden],.uaix-memory-setup-url-builder [data-update-only][hidden],.uaix-memory-setup-url-builder [data-update-output-label][hidden],.uaix-memory-setup-url-builder [data-create-output-label][hidden],.uaix-memory-setup-url-builder [data-memory-open-wizard][hidden]{display:none!important;}
+.uaix-memory-setup-url-builder [data-update-only] textarea{width:100%;max-width:100%;box-sizing:border-box;font:inherit;}
+
+/* Four-operation extensions: use the existing light form surface and compact field layout. */
+.uaix-memory-setup-url-builder [data-add-agent-only],.uaix-memory-setup-url-builder [data-add-project-only]{border:0;padding:0;margin:0;min-width:0}
+.uaix-memory-setup-url-builder [data-add-agent-only] input,.uaix-memory-setup-url-builder [data-add-project-only] input,.uaix-memory-setup-url-builder [data-add-agent-only] select,.uaix-memory-setup-url-builder [data-add-project-only] select{box-sizing:border-box;background:#fff;color:#17334a;border:1px solid #aebdcb;border-radius:4px;font:inherit;max-width:42rem;min-width:0;width:100%;padding:.45rem .55rem}
+.uaix-memory-setup-url-builder [data-add-agent-only] :focus-visible,.uaix-memory-setup-url-builder [data-add-project-only] :focus-visible{outline:2px solid #2e6b58;outline-offset:2px}

@@ -1,0 +1,5 @@
+UAIX selected setup guidance: persona-safety-overlay
+Apply current agent-setup.txt decision policy first. Use only when actually selected or required to preserve existing reviewed configuration. Agent authors actual files locally. No default archive, no generated UAIX user package.
+
+enabled_create: Select the safety_overlay persona export profile. Preserve all 31 source-persona and five persona-evidence records byte-for-byte, require non-empty disclosed receiver text at receiver/generic-chatbot/safety-overlay.txt, exclude it from the canonical content-set digest, and load it after the preserved persona.
+  enabled_update: Keep the receiver safety overlay separate from persona identity. Update only the disclosed overlay text and receiver projection, preserve canonical persona and evidence bytes, and record the overlay as required_for_selected_safety_overlay_export_profile rather than a source revision or sanitized derivative.

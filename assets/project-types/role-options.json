@@ -1,0 +1,796 @@
+{
+  "format": "uaix.role-option-advice.v1",
+  "status": "advisory selection only; never grants or installation",
+  "projectRoleIds": {
+    "book": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "book.author",
+      "book.researcher",
+      "book.developmental_editor",
+      "book.continuity",
+      "book.copyeditor",
+      "book.proofreader",
+      "book.translator",
+      "book.librarian",
+      "book.illustrator",
+      "book.production",
+      "book.publication_qa"
+    ],
+    "publishing": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "book.author",
+      "book.researcher",
+      "book.developmental_editor",
+      "book.continuity",
+      "book.copyeditor",
+      "book.proofreader",
+      "book.translator",
+      "book.librarian",
+      "book.illustrator",
+      "book.production",
+      "book.publication_qa"
+    ],
+    "fiction": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "book.author",
+      "book.researcher",
+      "book.developmental_editor",
+      "book.continuity",
+      "book.copyeditor",
+      "book.proofreader",
+      "book.translator",
+      "book.librarian",
+      "book.illustrator",
+      "book.production",
+      "book.publication_qa"
+    ],
+    "article": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "book.copyeditor"
+    ],
+    "documentation": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "book.copyeditor"
+    ],
+    "journalism": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "book.copyeditor",
+      "research.investigator",
+      "research.methodologist",
+      "research.evidence_reviewer",
+      "research.replication"
+    ],
+    "translation": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "book.translator"
+    ],
+    "art": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "illustration": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "book.illustrator",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "photography": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "design": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "3d": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "architecture": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "engineering.designer"
+    ],
+    "video": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "film": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "animation": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "music": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "podcast": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "audio": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "research": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "research.investigator",
+      "research.methodologist",
+      "research.evidence_reviewer",
+      "research.replication"
+    ],
+    "philosophy": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "research.investigator",
+      "research.methodologist",
+      "research.evidence_reviewer",
+      "research.replication"
+    ],
+    "math": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "research.investigator",
+      "research.methodologist",
+      "research.evidence_reviewer",
+      "research.replication"
+    ],
+    "history": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "research.investigator",
+      "research.methodologist",
+      "research.evidence_reviewer",
+      "research.replication"
+    ],
+    "data": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "research.investigator",
+      "research.methodologist",
+      "research.evidence_reviewer",
+      "research.replication"
+    ],
+    "invention": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "engineering.designer",
+      "research.investigator",
+      "research.methodologist",
+      "research.evidence_reviewer",
+      "research.replication"
+    ],
+    "education": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "education.curriculum",
+      "education.instructor"
+    ],
+    "library": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "book.librarian",
+      "education.curriculum",
+      "education.instructor"
+    ],
+    "wiki": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "education.curriculum",
+      "education.instructor"
+    ],
+    "training": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "education.curriculum",
+      "education.instructor"
+    ],
+    "business": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "business.analyst",
+      "business.operations"
+    ],
+    "management": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "business.analyst",
+      "business.operations"
+    ],
+    "marketing": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "business.analyst",
+      "business.operations"
+    ],
+    "policy": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "research.investigator",
+      "research.methodologist",
+      "research.evidence_reviewer",
+      "research.replication",
+      "business.analyst",
+      "business.operations"
+    ],
+    "community": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "business.analyst",
+      "business.operations"
+    ],
+    "personal": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "business.analyst",
+      "business.operations"
+    ],
+    "software": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "software.developer",
+      "software.architect",
+      "software.qa",
+      "software.security",
+      "software.release"
+    ],
+    "website": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "software.developer",
+      "software.architect",
+      "software.qa",
+      "software.security",
+      "software.release"
+    ],
+    "engineering": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "engineering.designer"
+    ],
+    "automation": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "software.developer",
+      "software.architect",
+      "software.qa",
+      "software.security",
+      "software.release"
+    ],
+    "ai": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "software.developer",
+      "software.architect",
+      "software.qa",
+      "software.security",
+      "software.release"
+    ],
+    "game": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "software.developer",
+      "software.architect",
+      "software.qa",
+      "software.security",
+      "software.release",
+      "media.director",
+      "media.artist",
+      "media.editor",
+      "media.audio",
+      "media.rights"
+    ],
+    "general": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility",
+      "business.analyst",
+      "business.operations"
+    ],
+    "custom": [
+      "common.coordinator",
+      "common.architect",
+      "common.qa",
+      "common.researcher",
+      "common.steward",
+      "common.accessibility"
+    ]
+  },
+  "roles": {
+    "common.coordinator": {
+      "label": "Coordinator",
+      "responsibilities": "Align dependencies; backlog → allocation proposal",
+      "intended_work": "Task index → task proposals",
+      "verification_and_limits": "Check ownership/dependencies; not supervisor by default",
+      "compatible_types": "All"
+    },
+    "common.architect": {
+      "label": "Architect",
+      "responsibilities": "Design alternatives; constraints → decision proposal",
+      "intended_work": "Shared constraints → design proposal",
+      "verification_and_limits": "Tradeoffs, feasibility; no automatic approval/deploy",
+      "compatible_types": "All complex projects"
+    },
+    "common.qa": {
+      "label": "Quality reviewer",
+      "responsibilities": "Evaluate acceptance; artifact + criteria → findings",
+      "intended_work": "Assigned artifact → evidence",
+      "verification_and_limits": "Independent revision-bound checks; no source changes",
+      "compatible_types": "All"
+    },
+    "common.researcher": {
+      "label": "Researcher",
+      "responsibilities": "Investigate question; brief + sources → cited report",
+      "intended_work": "Sources → report/evidence",
+      "verification_and_limits": "Provenance and uncertainty; no automatic truth promotion",
+      "compatible_types": "All"
+    },
+    "common.steward": {
+      "label": "Knowledge steward",
+      "responsibilities": "Consolidate approved facts; decisions → memory update proposal",
+      "intended_work": "Shared memory → scoped correction proposal",
+      "verification_and_limits": "Deduplicate and trace authority; no unilateral protected edits",
+      "compatible_types": "All"
+    },
+    "common.accessibility": {
+      "label": "Accessibility reviewer",
+      "responsibilities": "Evaluate access; artifact + audience → issues",
+      "intended_work": "Artifact → evidence",
+      "verification_and_limits": "Relevant accessibility checks, manual review; no certification claims",
+      "compatible_types": "Web, books, media, education"
+    },
+    "book.author": {
+      "label": "Author",
+      "responsibilities": "Draft chapter/sections, claim list, scoped manuscript proposal",
+      "intended_work": "Library + volume/chapter → assigned manuscript",
+      "verification_and_limits": "Outline/argument, terminology, citations; no other chapter/canon/publish. Owner accepts; handoff draft revision, source confidence and canon discrepancies to editor",
+      "compatible_types": "Books, fiction, nonfiction",
+      "read_order": "Canon → volume outline → chapter outline/base → approved sources"
+    },
+    "book.researcher": {
+      "label": "Book researcher",
+      "responsibilities": "Cited research memo, source extracts within rights, uncertainty and candidate facts; W report only",
+      "intended_work": "Canon + sources → report",
+      "verification_and_limits": "Check provenance, dates, reliability and counterevidence; no automatic shared facts or manuscript edits. Owner approves fact; handoff claim-source matrix to author",
+      "compatible_types": "Books, publishing",
+      "read_order": "Canon → research question/volume/chapter → source policy → sources"
+    },
+    "book.developmental_editor": {
+      "label": "Developmental editor",
+      "responsibilities": "Prioritized editorial memo, proposed structural edits, questions; W comments/proposal unless separately authorized",
+      "intended_work": "Volume outline + chapter → comments/proposal",
+      "verification_and_limits": "Check reasoning, gaps, audience, continuity; no unilateral rewrite or canon approval. Author/owner dispositions; handoff location/rationale/options",
+      "compatible_types": "Books",
+      "read_order": "Canon → volume goals → chapter draft, audience, outline"
+    },
+    "book.continuity": {
+      "label": "Canon and continuity reviewer",
+      "responsibilities": "Discrepancy report, candidate canon change with affected volumes; W findings/proposal",
+      "intended_work": "Library + relevant volumes → findings",
+      "verification_and_limits": "Compare exact terms and chronology/claims, cite both passages; no direct canon mutation. Authorized owner decides; handoff impact and follow-up checks",
+      "compatible_types": "Series, fiction, nonfiction",
+      "read_order": "Library canon/decision index → relevant volume/chapter passages"
+    },
+    "book.copyeditor": {
+      "label": "Copyeditor",
+      "responsibilities": "Tracked copy edits or suggestions, query list; W assigned copy-edit proposal",
+      "intended_work": "Assigned text → proposed copy edits",
+      "verification_and_limits": "Grammar, consistency, meaning preserved; no substantive change without referral. Author/owner accepts; handoff diff and unresolved questions",
+      "compatible_types": "Books, articles",
+      "read_order": "Canon/glossary → style guide → scoped draft"
+    },
+    "book.proofreader": {
+      "label": "Proofreader",
+      "responsibilities": "Page-specific typo/format inconsistency list; W evidence",
+      "intended_work": "Edition proof → findings",
+      "verification_and_limits": "Compare source/proof, pagination, spelling; no redesign or prose rewrite. Production/author handles separately authorized fix; handoff page/line/evidence",
+      "compatible_types": "Publishing",
+      "read_order": "Canon → frozen text → edition proof and prior corrections"
+    },
+    "book.translator": {
+      "label": "Translator",
+      "responsibilities": "Scoped translation and translator notes; W target artifact only",
+      "intended_work": "Source chapter + canon → target-language artifact",
+      "verification_and_limits": "Fidelity, names/terminology, idiom, locale review; no source rewrite or new canon. Authorized language reviewer/owner accepts; handoff bilingual mapping and ambiguities",
+      "compatible_types": "Translation, books",
+      "read_order": "Canon/glossary → source revision → locale/style → chapter"
+    },
+    "book.librarian": {
+      "label": "Series librarian",
+      "responsibilities": "Metadata/index correction, missing links and approved fact routing; W scoped index if authorized",
+      "intended_work": "Library + metadata → index/approved updates",
+      "verification_and_limits": "Unique IDs, edition links, canon references; no independent canon approval or duplicate roots. Owner confirms changes; handoff index revision/decision refs",
+      "compatible_types": "Series, publishing",
+      "read_order": "Library index/canon/accepted decisions → volume/chapter pointers"
+    },
+    "book.illustrator": {
+      "label": "Book illustrator",
+      "responsibilities": "Source art, export and rights/provenance metadata; W assigned assets",
+      "intended_work": "Style/rights + assigned spread → asset candidates",
+      "verification_and_limits": "Dimensions per actual edition, composition, rights, consistency; no manuscript edits/rights clearance/upload. Owner accepts asset; handoff source/export/spec/license refs",
+      "compatible_types": "Books, illustration",
+      "read_order": "Shared style/rights → volume/edition brief → assigned spread/cover"
+    },
+    "book.production": {
+      "label": "Publishing production specialist",
+      "responsibilities": "Layout correction, derived interior/cover proof, preflight report; W approved layout/derived files only",
+      "intended_work": "Manuscript + edition spec → layout/derived files",
+      "verification_and_limits": "Actual trim/bleed/gutter/page count/fonts/render, text fidelity; no prose rewrite or upload by role. Owner accepts readiness after independent QA; handoff proof digest and changes",
+      "compatible_types": "Publishing",
+      "read_order": "Canon → edition metadata → frozen manuscript/cover/layout → current retailer spec"
+    },
+    "book.publication_qa": {
+      "label": "Publication QA",
+      "responsibilities": "Findings, page-specific evidence and readiness recommendation; W evidence only, source/layout write none",
+      "intended_work": "Proof/source/spec → evidence",
+      "verification_and_limits": "Actual geometry, render, text/cover, EPUB conformance if applicable; no correction or publishing/retailer acceptance claim. Owner routes fixes; handoff exact candidate, spec/date and results",
+      "compatible_types": "Publishing",
+      "read_order": "Canon → edition pointers/spec → frozen source and candidate proof/EPUB"
+    },
+    "software.developer": {
+      "label": "Developer",
+      "responsibilities": "Implement issue; design + repo → scoped patch",
+      "intended_work": "Relevant code → authorized code/test files",
+      "verification_and_limits": "Build/test relevant scope; no deployment by role",
+      "compatible_types": "Software, executable engineering"
+    },
+    "software.architect": {
+      "label": "Software architect",
+      "responsibilities": "Design system boundaries; requirements → ADR proposal",
+      "intended_work": "Relevant architecture → proposals",
+      "verification_and_limits": "Security, alternatives, interfaces; no implicit merge",
+      "compatible_types": "Software"
+    },
+    "software.qa": {
+      "label": "Software QA",
+      "responsibilities": "Independently test candidate; criteria + build → evidence",
+      "intended_work": "Candidate/test environment → review evidence",
+      "verification_and_limits": "Reproducible tests with commit/build; no implementation edit",
+      "compatible_types": "Software"
+    },
+    "software.security": {
+      "label": "Security reviewer",
+      "responsibilities": "Threat model; design/code → findings",
+      "intended_work": "Approved scope → evidence",
+      "verification_and_limits": "Reproduce safely; no credential disclosure or unsolicited exploit",
+      "compatible_types": "Software, executable systems"
+    },
+    "software.release": {
+      "label": "Release preparer",
+      "responsibilities": "Assemble candidate; changelog + build → release bundle",
+      "intended_work": "Candidate → staging bundle",
+      "verification_and_limits": "Provenance, hashes, rollback plan; no deploy authority",
+      "compatible_types": "Software"
+    },
+    "engineering.designer": {
+      "label": "Engineering designer",
+      "responsibilities": "Design physical/system solution; constraints → drawings/specs",
+      "intended_work": "Requirements → design artifacts",
+      "verification_and_limits": "Relevant standards and tolerances; no safety sign-off by role",
+      "compatible_types": "Engineering"
+    },
+    "media.director": {
+      "label": "Director",
+      "responsibilities": "Define creative direction; story + style → briefs",
+      "intended_work": "Shared creative direction → proposed shot briefs",
+      "verification_and_limits": "Continuity, budget constraints; not rights clearance",
+      "compatible_types": "Film, art, video"
+    },
+    "media.artist": {
+      "label": "Artist or illustrator",
+      "responsibilities": "Create visual assets; brief → source assets",
+      "intended_work": "Style + shot scope → assigned assets",
+      "verification_and_limits": "Style, resolution, source provenance; no rights approval",
+      "compatible_types": "Art, media"
+    },
+    "media.editor": {
+      "label": "Media editor",
+      "responsibilities": "Assemble sequence; footage → edit",
+      "intended_work": "Assigned clips → timeline/export",
+      "verification_and_limits": "Audio/visual sync, continuity; preserve originals",
+      "compatible_types": "Video, audio"
+    },
+    "media.audio": {
+      "label": "Audio specialist",
+      "responsibilities": "Record/mix; script + stems → audio",
+      "intended_work": "Assigned tracks → stems/mix",
+      "verification_and_limits": "Levels per delivery spec, intelligibility, rights",
+      "compatible_types": "Music, film"
+    },
+    "media.rights": {
+      "label": "Rights reviewer",
+      "responsibilities": "Check licenses/releases; asset register → exceptions",
+      "intended_work": "Rights evidence → review report",
+      "verification_and_limits": "Territory, media, term, provenance; no license purchase/clearance by role",
+      "compatible_types": "Media, publishing"
+    },
+    "research.investigator": {
+      "label": "Investigator",
+      "responsibilities": "Collect/analyze; question + protocol → results",
+      "intended_work": "Approved data → analysis artifacts",
+      "verification_and_limits": "Trace methods, uncertainty; no fabricated data",
+      "compatible_types": "Research"
+    },
+    "research.methodologist": {
+      "label": "Methodologist",
+      "responsibilities": "Design method; hypothesis → protocol proposal",
+      "intended_work": "Literature + design → method proposal",
+      "verification_and_limits": "Bias, validity, ethics; no approval by role",
+      "compatible_types": "Research, evaluation"
+    },
+    "research.evidence_reviewer": {
+      "label": "Evidence reviewer",
+      "responsibilities": "Evaluate claims; sources + findings → appraisal",
+      "intended_work": "Data/report → evidence",
+      "verification_and_limits": "Claim-source mapping, quality; no data mutation",
+      "compatible_types": "Research, policy"
+    },
+    "research.replication": {
+      "label": "Replication reviewer",
+      "responsibilities": "Reproduce results; method + data → independent results",
+      "intended_work": "Authorized data → replication report",
+      "verification_and_limits": "Record deviations/environment; no false independent label",
+      "compatible_types": "Research"
+    },
+    "education.curriculum": {
+      "label": "Curriculum designer",
+      "responsibilities": "Design learning sequence; goals → lessons",
+      "intended_work": "Standards/audience → curriculum draft",
+      "verification_and_limits": "Alignment and accessibility; no accreditation claim",
+      "compatible_types": "Education"
+    },
+    "education.instructor": {
+      "label": "Instructor",
+      "responsibilities": "Deliver lessons; curriculum → activities/feedback",
+      "intended_work": "Assigned materials → feedback",
+      "verification_and_limits": "Learning evidence, privacy; no automatic student-data access",
+      "compatible_types": "Education"
+    },
+    "business.analyst": {
+      "label": "Business analyst",
+      "responsibilities": "Study needs; constraints/data → options",
+      "intended_work": "Approved business data → proposal",
+      "verification_and_limits": "Assumptions, sensitivity, validation; no spend authority",
+      "compatible_types": "Business, operations"
+    },
+    "business.operations": {
+      "label": "Operations specialist",
+      "responsibilities": "Prepare workflow; policy + task → procedure",
+      "intended_work": "Assigned process → procedure draft",
+      "verification_and_limits": "Controls, exceptions, owner review; no payments",
+      "compatible_types": "Business, general"
+    }
+  }
+}

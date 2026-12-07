@@ -1,0 +1,28 @@
+PASS repair-loops-on degraded inputs rejected
+PASS repair-loops-on hand-authored candidate passes machine checks
+PASS repair-loops-on rejects preserved .uai/taboo.uai
+PASS repair-loops-on rejects preserved manuscript/chapter-02.md
+PASS repair-loops-on rejects proof in architecture owner
+PASS repair-loops-on rejects geometry in constraints owner
+PASS repair-loops-on rejects source revisions reviewed
+PASS repair-loops-on rejects no stale nonexistent startup route
+PASS repair-loops-on rejects original setup URL AGENTS.md
+PASS repair-loops-on rejects no second root or unselected storage
+PASS repair-loops-on rejects loop continuation exists and is bounded
+PASS repair-loops-on rejects mismatched response
+PASS repair-loops-on fresh Git clone passes machine checks
+PASS repair-loops-on clean checkout
+PASS repair-loops-off degraded inputs rejected
+PASS repair-loops-off hand-authored candidate passes machine checks
+PASS repair-loops-off rejects preserved .uai/taboo.uai
+PASS repair-loops-off rejects preserved manuscript/chapter-02.md
+PASS repair-loops-off rejects proof in architecture owner
+PASS repair-loops-off rejects geometry in constraints owner
+PASS repair-loops-off rejects source revisions reviewed
+PASS repair-loops-off rejects no stale nonexistent startup route
+PASS repair-loops-off rejects original setup URL AGENTS.md
+PASS repair-loops-off rejects no second root or unselected storage
+PASS repair-loops-off rejects explicit disabled loop preserved
+PASS repair-loops-off fresh Git clone passes machine checks
+PASS repair-loops-off clean checkout
+TOTAL 27

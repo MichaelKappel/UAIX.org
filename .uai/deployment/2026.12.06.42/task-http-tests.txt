@@ -1,0 +1,23 @@
+PASS en-us create
+PASS en-us add-agent-type
+PASS en-us add-project-type
+PASS en-us update
+PASS zh-cn create
+PASS zh-cn add-agent-type
+PASS zh-cn add-project-type
+PASS zh-cn update
+PASS fr-fr create
+PASS fr-fr add-agent-type
+PASS fr-fr add-project-type
+PASS fr-fr update
+PASS es-es create
+PASS es-es add-agent-type
+PASS es-es add-project-type
+PASS es-es update
+PASS direct work link
+PASS manual Add recovery link
+PASS GET deny /.uai/deployment/2026.12.06.40/test-task-http.py
+PASS HEAD deny /.uai/deployment/2026.12.06.40/test-task-http.py
+PASS GET deny /.uai/totem.uai
+PASS HEAD deny /.uai/totem.uai
+TOTAL 22

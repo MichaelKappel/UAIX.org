@@ -1,0 +1,5 @@
+UAIX selected setup guidance: multi-agent
+Apply current agent-setup.txt decision policy first. Use only when actually selected or required to preserve existing reviewed configuration. Agent authors actual files locally. No default archive, no generated UAIX user package.
+
+enabled_create: Create the Wizard-selected multi-agent identity, roster, ownership, communication, acknowledgement, status, blocker, handoff, final-report, correction, and evidence records. Define stable logical IDs, write scopes, coordinator authority, idempotency, readback, conflict, and offline behavior from the real runtime boundary. Keep initial setup role-neutral; do not create individual roles, enroll members or grant permissions.
+  enabled_update: Preserve stable logical identities, established write scopes, coordinator rules, and communication contracts. Reconcile current roster, ownership, acknowledgement, idempotency, conflict, handoff, and evidence records with the actual runtime without claiming delivery or completion from an attempted operation.

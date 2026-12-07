@@ -12,15 +12,11 @@ $uaixLabels = [
 $uaixLocale = isset($locale) && is_object($locale) ? strtolower($locale->tag) : 'en-us';
 $uaixL = $uaixLabels[$uaixLocale] ?? $uaixLabels['en-us'];
 ?>
-<fieldset class="uaix-project-selector" data-uaix-project-selector data-project-controls-state="pending">
+<fieldset class="uaix-project-selector" data-uaix-project-selector data-simple-project-selector data-project-controls-state="pending">
  <legend><?= $uaixEscape($uaixL[0]) ?></legend>
- <p><?= $uaixEscape($uaixL[1]) ?></p>
  <label><?= $uaixEscape($uaixL[2]) ?> <select data-project-primary><option value=""><?= $uaixEscape($uaixL[6]) ?></option><?php foreach ($uaixGroups as $uaixGroup => $uaixTypes) : ?><optgroup label="<?= $uaixEscape($uaixGroup) ?>"><?php foreach ($uaixTypes as $uaixType) : ?><option value="<?= $uaixEscape($uaixType['id']) ?>"><?= $uaixEscape($uaixType['label']) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?></select></label>
- <label><?= $uaixEscape($uaixL[3]) ?> <select data-project-additional multiple size="6"><?php foreach ($uaixGroups as $uaixGroup => $uaixTypes) : ?><optgroup label="<?= $uaixEscape($uaixGroup) ?>"><?php foreach ($uaixTypes as $uaixType) : ?><option value="<?= $uaixEscape($uaixType['id']) ?>"><?= $uaixEscape($uaixType['label']) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?></select></label>
- <label><?= $uaixEscape($uaixL[4]) ?> <select data-project-code><option value="auto"><?= $uaixEscape($uaixL[7]) ?></option><option value="no"><?= $uaixEscape($uaixL[8]) ?></option><option value="yes"><?= $uaixEscape($uaixL[9]) ?></option></select></label>
- <label><?= $uaixEscape($uaixL[5]) ?> <input data-project-custom maxlength="240" autocomplete="off"></label>
+ <details data-simple-project-more><summary>Code scope</summary><label><?= $uaixEscape($uaixL[4]) ?> <select data-project-code><option value="auto"><?= $uaixEscape($uaixL[7]) ?></option><option value="no"><?= $uaixEscape($uaixL[8]) ?></option><option value="yes"><?= $uaixEscape($uaixL[9]) ?></option></select></label></details>
+ <label data-simple-custom hidden><?= $uaixEscape($uaixL[5]) ?> <input data-project-custom maxlength="240" autocomplete="off"></label>
  <p role="alert" data-project-init-warning><?= $uaixEscape($uaixL[10]) ?></p>
  <p role="status" data-project-status></p>
- <p><a href="/docs/project-types/book-workspace/index.html"><?= $uaixEscape($uaixL[11]) ?></a> · <a href="/uaix-project-types.html">Project type guide</a> · 43 project types</p>
- <div data-project-book-host></div>
 </fieldset>

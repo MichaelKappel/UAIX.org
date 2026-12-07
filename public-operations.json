@@ -1,6 +1,6 @@
 {
   "format": "uaix.public-operations.v1",
-  "version": "1.1.0",
+  "version": "1.2.3",
   "scope": "public advisory; no private context, permission grants, project writes or execution of agents",
   "tools": [
     {
@@ -1356,7 +1356,7 @@
     {
       "name": "uaix_get_setup_guidance",
       "title": "Get local setup and validation guidance",
-      "description": "Return Create or Update receiving-agent procedure, including local validation. No private inputs or remote writes.",
+      "description": "Get instructions for Create, add agent type, add project type, or Update / Maintenance. Public operation ID only; all project and agent identities stay local.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1364,6 +1364,8 @@
             "type": "string",
             "enum": [
               "create",
+              "add-agent-type",
+              "add-project-type",
               "update"
             ]
           }
@@ -1386,6 +1388,8 @@
             "type": "string",
             "enum": [
               "create",
+              "add-agent-type",
+              "add-project-type",
               "update"
             ]
           },
@@ -1434,10 +1438,15 @@
     "Activate the approved role {roleId} for the existing project identified locally as [PROJECT].",
     "Read the current authorized project-root .uai/ startup instructions and shared memory; resolve the approved role definition and any current member/assignment binding. The public seed is not project authority.",
     "Work assignment: [TASK]. Authorized scope: [SCOPE]. Member/assignment (if applicable): [MEMBER / ASSIGNMENT]. Expected revision: [REVISION]. Fill these placeholders locally before sending to the receiving agent.",
-    "Verify Multi-Agent, current revision, actual authorization and role scope. If role missing, pause role-dependent work and direct the user to https://uaix.org/docs/project-types/project-member-setup.html ; choose the exact role and apply only a reviewed additive update to the existing root .uai/ memory. Share through authorized source control, then revalidate and resume. If Multi-Agent off or unknown, verify and explicitly update via https://uaix.org/en-us/tools/ai-memory-setup-url-builder/ with owner approval. If access unavailable, report separately; do not infer role absence.",
+    "Verify Multi-Agent, current revision, actual authorization and role scope. Resolve the approved definition/version separately from the required agent association. If either is missing, pause role-dependent work and direct the user to https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type or https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt. Reuse an approved definition when only the association is missing. Add only on separate authorization; share reviewed changes through authorized source control, then revalidate and resume. If Multi-Agent off or unknown, verify and explicitly update via https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=update with owner approval. Inaccessible, stale, conflicting, denied or unreviewed state requires reconciliation, not duplicate creation.",
     "Do not rerun initial setup, enroll a member, grant permissions, publish, deploy, commit or push by implication. Follow the stored project role, shared continuity, scoped deliverables and verification; preserve protected anchors and private reports. Keep project-specific information local.",
-    "Resolve one approved role version and, for a bound task, one active assignment; unbound briefs require explicit task-level authorization without invented membership; check exact artifact identity, base revision, access, acceptance criteria and independence. Never union role permissions or bypass a stale base. Use the project-stored role-specific instructions, not public seeds as authority. Separate findings, proposals, approval and application. Stop when role guidance, binding or evidence is missing; ask for reviewed reconciliation. Keep one authoritative root, and author actual project files locally; no UAIX-generated project ZIP is required. Return scoped deliverables, actual verification evidence and unresolved issues; maintain only accepted useful knowledge in its existing owner."
+    "Resolve one approved role version and, for a bound task, one active assignment matching the current agent’s approved type/version; explicitly unbound advisory briefs require explicit task-level authorization and no invented membership, must be labeled unbound and cannot bypass known binding requirements; check exact artifact identity, base revision, access, acceptance criteria and independence. Never union role permissions or bypass a stale base. Use the project-stored role-specific instructions, not public seeds as authority. Separate findings, proposals, approval and application. Stop when role guidance, binding or evidence is missing; ask for reviewed reconciliation. Keep one authoritative root, and author actual project files locally; no UAIX-generated project ZIP is required. Return scoped deliverables, actual verification evidence and unresolved issues; maintain only accepted useful knowledge in its existing owner.",
+    "The individual work prompt selects exactly one active approved type for this task. An agent may hold multiple approved types; Add Agent Type extends the set one at a time and does not activate a type. Never inherit a previous task’s active type or combine permissions from other available types.",
+    "Follow the direct task guidance at https://uaix.org/assets/agent-setup-guidance/individual-work.txt. Active type is task-local and expires with the assignment; do not persist a project-global active role.",
+    "Resolve the task’s applicable domain(s) from the recovered approved project types, actual artifact, dependencies and scope, not just the primary type or role ID prefix. Start with required startup and protected policies, current configuration, index and authoritative decisions; follow only the relevant domain and selected role pointers to actual sources and current revisions. Shared facts have one owner; load cross-domain constraints when they affect the task. A domain label or role is not a grant. If a necessary domain is not yet approved, pause the affected expansion and use the separate authorized Add Project Type operation; continue only safe in-scope work. Do not silently expand configuration, add types, or activate a second role.",
+    "At the accepted work boundary, recheck actual current revision, scoped artifacts and memory owners before writing; reconcile changes by another participant without overwriting them. Check live authorized intake and report content identities, integrate accepted applicable findings into their existing authoritative owners with verified source-section links, keep unresolved proposals separate, and do not claim unavailable sources were processed. Do not broaden a read-only assignment into source or memory writes; if write authority is absent, return a precise proposed handoff. Reconcile progress, indexes, derived fingerprints and applicable durable pointers; preserve protected bytes and existing configuration. Follow the current Loops setting: when enabled, persist and return the same standalone next prompt with Feature/improvement focus, Code/source changes, and Automated tests/checks, or the same truthful stop condition when blocked or no useful next task remains. When disabled, no new continuation. Do not invent work, rewrite healthy records merely to record a visit, or claim background execution.",
+    "Before claiming continuity, cold-read the actual persisted startup and current owners in a separate read context where available; verify that the next session can recover project configuration, domain scope, accepted facts and their source links, current artifact revision, and pending work or stop condition without the previous chat. A continuation is a recommendation, not authority or an active role: a later work prompt resolves its own approved type, binding, scope and revision again. Report read paths, evidence and failures, distinguishing same-agent cold-read/readback from an actually independent agent session. If persistence or a required source is blocked, report partial or blocked completion; never claim independent success from a local assertion."
   ],
-  "setupUrl": "https://uaix.org/docs/project-types/project-member-setup.html",
+  "setupUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type",
   "workBuilderUrl": "https://uaix.org/docs/project-types/existing-project-work-prompt.html"
 }

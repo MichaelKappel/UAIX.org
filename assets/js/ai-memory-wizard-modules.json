@@ -9,9 +9,9 @@
       "id": "controller",
       "delivery": "initial-module",
       "asset": "/assets/js/memory-wizard/controller.js",
-      "bytes": 40575,
-      "gzip_bytes": 7168,
-      "sha256": "8d8354766c2b99aeeba4ade88e7ab89a41b5b4afea71415dee7c994aac4bbb6d",
+      "bytes": 51135,
+      "gzip_bytes": 9691,
+      "sha256": "0ddc17e9cc0d6c9564b58e1d5c24ec5efe1af532c43a9f2f7fb4cfe1c3acf837",
       "functions": [
         {
           "name": "downloadText",
@@ -157,9 +157,9 @@
       "id": "model",
       "delivery": "initial-module",
       "asset": "/assets/js/memory-wizard/model.js",
-      "bytes": 201460,
-      "gzip_bytes": 38620,
-      "sha256": "92bcc2e6775ab05768fa2d6d132923a356453bf477d619d8096d3004c5ae7949",
+      "bytes": 201614,
+      "gzip_bytes": 38630,
+      "sha256": "2a9b5a23556614c35620056958fd88e7bbf64c203a69976d64a7460489bb94e4",
       "functions": [
         {
           "name": "slugify",
@@ -1422,9 +1422,9 @@
       "id": "rendering",
       "delivery": "initial-module",
       "asset": "/assets/js/memory-wizard/renderer.js",
-      "bytes": 103981,
-      "gzip_bytes": 20118,
-      "sha256": "60c750e4879b41198e09679f144a11f3dfed0d80e7d08d7098bbdaf5b1cf30e6",
+      "bytes": 109708,
+      "gzip_bytes": 21518,
+      "sha256": "05556a098b01b737ebb8c272d36bc8050bab0950f89439e18b99ba5aba1c2353",
       "functions": [
         {
           "name": "status",
@@ -1895,7 +1895,7 @@
       "delivery": "initial-module",
       "asset": "/assets/js/memory-wizard/persistence.js",
       "bytes": 7686,
-      "gzip_bytes": 2048,
+      "gzip_bytes": 2053,
       "sha256": "2a31131266d3629a7da888399270c5a7e93fda896ca52e4129142abcd2547d91",
       "functions": [
         {
@@ -2618,7 +2618,7 @@
       "delivery": "initial-module",
       "asset": "/assets/js/memory-wizard/persona-exporters.js",
       "bytes": 87643,
-      "gzip_bytes": 14512,
+      "gzip_bytes": 14513,
       "sha256": "4ec5bb66547b6ab16e6bdbc00d1c488ac0b4d955bb70196238c0acd66b6d2513",
       "functions": [
         {
@@ -2874,7 +2874,7 @@
       "delivery": "initial-module-plus-intent-lazy-zip",
       "asset": "/assets/js/memory-wizard/package.js",
       "bytes": 10171,
-      "gzip_bytes": 2348,
+      "gzip_bytes": 2355,
       "sha256": "1d38bf9a1713412740cc5a93c8bdd1482084de31fd01df21f197ac917c5f61d5",
       "functions": [
         {
@@ -2938,7 +2938,7 @@
       "delivery": "intent-lazy-module",
       "asset": "/assets/js/ai-memory-wizard-package.js",
       "bytes": 9942,
-      "gzip_bytes": 2708,
+      "gzip_bytes": 2718,
       "sha256": "caa4123cfb8554f52892136884ad3c2456b9591f444e8a918c5af2a0c841e7d1",
       "functions": [
         {
@@ -2978,8 +2978,8 @@
     "shared_http_raw_bytes": 9061,
     "core_raw_bytes": 44990,
     "physical_module_count": 9,
-    "physical_module_raw_bytes": 666028,
-    "largest_module_raw_bytes": 201460,
+    "physical_module_raw_bytes": 692411,
+    "largest_module_raw_bytes": 201614,
     "initial_executable_raw_bytes": 727132,
     "initial_route_raw_bytes": 816081,
     "fallback_route_raw_bytes": 1047699,
@@ -2992,8 +2992,8 @@
     "loader": {
       "public_url": "/assets/js/ai-memory-wizard.js",
       "bytes": 7053,
-      "gzip_bytes": 2630,
-      "sha256": "52d7f1f44b52c1bfd93c8dd86050b9fb3b49a6d6394523a2ecaad10c13f8b84e"
+      "gzip_bytes": 2629,
+      "sha256": "e38c861ad4168ed4213199413b854d30b8985470c33a5268cadc9e9d91723278"
     },
     "shared_http": {
       "public_url": "/assets/js/core/http.js",
@@ -3016,7 +3016,7 @@
     "strings_transfer": {
       "public_url": "/assets/js/ai-memory-wizard-strings.bin",
       "bytes": 88949,
-      "gzip_bytes": 88949,
+      "gzip_bytes": 88997,
       "sha256": "14f986555051a0a07e0a2922468181351c08167bb9bbae15bcc323e0fb5207c1"
     },
     "package": {
@@ -3028,21 +3028,21 @@
     "physical_modules": {
       "controller": {
         "public_url": "/assets/js/memory-wizard/controller.js",
-        "bytes": 40575,
-        "gzip_bytes": 7176,
-        "sha256": "8d8354766c2b99aeeba4ade88e7ab89a41b5b4afea71415dee7c994aac4bbb6d"
+        "bytes": 51135,
+        "gzip_bytes": 9691,
+        "sha256": "0ddc17e9cc0d6c9564b58e1d5c24ec5efe1af532c43a9f2f7fb4cfe1c3acf837"
       },
       "model": {
         "public_url": "/assets/js/memory-wizard/model.js",
-        "bytes": 201460,
-        "gzip_bytes": 38620,
-        "sha256": "92bcc2e6775ab05768fa2d6d132923a356453bf477d619d8096d3004c5ae7949"
+        "bytes": 201614,
+        "gzip_bytes": 38630,
+        "sha256": "2a9b5a23556614c35620056958fd88e7bbf64c203a69976d64a7460489bb94e4"
       },
       "rendering": {
         "public_url": "/assets/js/memory-wizard/renderer.js",
-        "bytes": 103981,
-        "gzip_bytes": 20118,
-        "sha256": "60c750e4879b41198e09679f144a11f3dfed0d80e7d08d7098bbdaf5b1cf30e6"
+        "bytes": 109708,
+        "gzip_bytes": 21518,
+        "sha256": "05556a098b01b737ebb8c272d36bc8050bab0950f89439e18b99ba5aba1c2353"
       },
       "validation": {
         "public_url": "/assets/js/memory-wizard/validation.js",
@@ -3099,6 +3099,6 @@
     "scanHotMemoryDateFiles"
   ],
   "state_boundary": "Wizard fields, checks, preset, and output mode use uaix.memory-wizard.state.v1 as the normalized authority. DOM controls are synchronized views and event inputs; draft and URL serializers consume model accessors.",
-  "deployment_patch": "2026.12.06.26",
+  "deployment_patch": "2026.12.06.45",
   "function_hash_scope": "upstream generator snapshot; module-level hashes reflect deployed bytes"
 }

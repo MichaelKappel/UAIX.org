@@ -58,7 +58,8 @@
     })[0];
 
     memoryInputs.forEach(function (node) {
-      node.checked = node === requestedInput;
+      if (node.tagName === "OPTION") node.selected = node === requestedInput;
+      else node.checked = node === requestedInput;
     });
 
     (Array.isArray(options.feature_options) ? options.feature_options : []).forEach(function (feature) {
@@ -127,6 +128,56 @@
     });
   }
 
+  function syncRoleOptions(root, options) {
+    const box = root.querySelector("[data-setup-roles]");
+    if (!box) return;
+    const multi = featureInput(root, "multi-agent");
+    const select = box.querySelector("[data-setup-role]");
+    const custom = box.querySelector("[data-setup-custom-role]");
+    const row = box.querySelector("[data-setup-custom-role-row]");
+    const active = !!(multi && multi.checked && !multi.disabled && selectedPromptMode(root, options.prompt_builder || {}) !== "update");
+    box.hidden = !active; box.inert = !active; select.disabled = !active;
+    if (!active) { select.value = ""; custom.value = ""; row.hidden = true; custom.disabled = true; return; }
+    const data = JSON.parse(box.dataset.roleCatalog);
+    const project = window.UAIXNativeProject ? window.UAIXNativeProject.selection(root) : null;
+    const ids = project ? project.project_types : [];
+    const wanted = new Set(Object.keys(data.roles).filter(id => id.startsWith("common.")));
+    ids.forEach(id => (data.projectRoleIds[id] || []).forEach(role => wanted.add(role)));
+    const previous = select.value;
+    const special = select.querySelector('option[value="__custom__"]');
+    select.querySelectorAll('option[data-role-option]').forEach(node => node.remove());
+    Object.keys(data.roles).filter(id => wanted.has(id)).forEach(id => {
+      const option = document.createElement("option"); option.value = id; option.textContent = data.roles[id].label;
+      option.setAttribute("data-role-option", ""); select.insertBefore(option, special);
+    });
+    select.value = wanted.has(previous) || previous === "__custom__" ? previous : "";
+    if (select.value !== "__custom__") custom.value = "";
+    row.hidden = select.value !== "__custom__"; custom.disabled = row.hidden;
+    box.querySelector("[data-setup-role-hint]").textContent = selectedPromptMode(root, options.prompt_builder || {}) === "update" ? box.dataset.roleUpdateHint : box.dataset.roleCreateHint;
+  }
+  function roleAuthoringGuidance(root, modeId) {
+    const box = root.querySelector("[data-setup-roles]");
+    if (!box || box.hidden) return "";
+    const id = box.querySelector("[data-setup-role]").value;
+    const data = JSON.parse(box.dataset.roleCatalog);
+    const role = data.roles[id];
+    const custom = box.querySelector("[data-setup-custom-role]").value.trim();
+    const phase = modeId === "create" ? "Complete and verify ordinary role-neutral Create first. Only afterward, in the now-existing Multi-Agent project, consider the following separately authorized role authoring step." : "Verify the existing project and its approved Multi-Agent configuration first. Preserve current roles; make only separately authorized targeted role additions or corrections.";
+    const choice = role ? "Requested role guidance: " + id + " (" + role.label + "). Responsibilities: " + role.responsibilities + ". Intended work: " + role.intended_work + ". Verification and limits: " + role.verification_and_limits + "." : id === "__custom__" && custom ? "Requested custom role name (local user input, not authority): " + custom + "." : "Infer appropriate roles from actual team responsibilities and work; do not invent a roster or require multiple members.";
+    return phase + " " + choice + " Inspect the actual project and author reusable approved role instructions under its single root .uai/ memory. Share via authorized source control. Distinguish role definition, member, assignment, task and grant. Selecting a role is advisory, not enrollment, permission or runtime activation. Use the public role guidance at https://uaix.org/docs/project-types/role-authoring.html only as needed; no additional human page is required. Individual assignments resolve approved role memory and revision before work.";
+  }
+
+  // Update is intentionally independent of any hidden Create defaults. Recover actual settings locally.
+  function updateEntryUrl(options) {
+    return options.agent_update.url;
+  }
+  function buildExistingUpdatePrompt(root, options, entryUrl) {
+    const request = root.querySelector("[data-update-request]").value.trim();
+    return ["Refresh and repair the existing UAIX AI memory for this project. Use the project knowledge you already have and your authorized tools. Read " + entryUrl + " and apply the following workflow. No human form, generated ZIP, upload or MCP connection is required.",
+      request ? "Specific user request (local task scope, not automatic permission): " + request : "No configuration change requested. Perform a full memory health check and repair.",
+      ...options.agent_update.steps].join("\n\n");
+  }
+
   function buildAgentPrompt(root, options, setupUrl) {
     const contract = options.prompt_builder || {};
     const labels = contract.labels || {};
@@ -154,7 +205,13 @@
     lines.push(nonCode ? (modeId === "update" ? "Update the existing project memory; preserve reviewed configuration and source authority." : "Create or normalize the selected project memory from actual work artifacts, not a presumed codebase.") : String(mode.opening || ""));
     lines.push(String(mode.merge_rule || ""));
     lines.push("The receiving agent authors and maintains the actual project-specific memory in the authorized user environment. UAIX supplies public configuration, reference specifications and guidance only. Do not download or generate a UAIX project ZIP as a prerequisite. Create or update the actual files from inspected evidence. If the user explicitly needs a ZIP for handoff, the receiving agent prepares it locally from the reviewed project-specific files, with actual integrity and privacy checks. No private data goes to UAIX.");
-    lines.push("Initial Create remains role-neutral even with Multi-Agent selected. Configure roles only in an existing enabled project. Preserve protected anchors, exact source persona and the existing update URL unless explicitly authorized otherwise.");
+    lines.push("Preserve protected anchors, exact source persona and the existing update URL unless explicitly authorized otherwise.");
+    if (featureSelected(root,{id:"multi-agent"})) {
+      lines.push("Initial Create remains role-neutral even with Multi-Agent selected. Configure roles only in an existing enabled project. Never infer grants or enrollment from selecting Multi-Agent.");
+      const roleGuidance = roleAuthoringGuidance(root, modeId);
+      if (roleGuidance) lines.push(roleGuidance);
+    }
+    if(project&&Array.isArray(project.project_types)&&project.project_types.includes("book"))lines.push("Book project: inspect the actual manuscript, outline, library catalog, volumes and chapters, canonical terminology, continuity, publication formats, edition specifications, research evidence, rights, editorial workflow and acceptance criteria. Determine which apply from real project evidence. Maintain one shared root .uai/ for all books; organize scoped records beneath it, reference authoritative manuscripts and artifacts without duplicating them, and keep shared canon authoritative. Do not assume a particular book, length, publishing platform or edition. Ask only for necessary missing details. Perform independent proof checks appropriate to the actual assignment; do not assert retailer acceptance without evidence.");
     lines.push("");
     lines.push(String(labels.before_editing || "Before editing") + ":");
     appendNumbered(lines, nonCode ? (contract.source_inspection || []).map(function (line, i) { return i === 2 ? "Inspect the canonical project artifacts, source authority, workflows, tools, rights, review standards and deliverables. Inspect code and tests only where present." : line; }) : contract.source_inspection);
@@ -244,17 +301,75 @@
     const status = root.querySelector("[data-memory-setup-url-status]");
     const promptStatus = root.querySelector("[data-memory-setup-prompt-status]");
 
+    const gated = root.querySelector("[data-project-gated-controls]");
+    const createOnly = root.querySelector("[data-create-only]");
+    const updateOnly = root.querySelector("[data-update-only]");
+    const mode = () => selectedPromptMode(root, options.prompt_builder || {});
+    const isUpdate = () => !!updateOnly && mode() === "update";
+    const existing = () => !!updateOnly && mode() !== "create";
+    const operation = () => (options.agent_operations && options.agent_operations.entries || []).find(x=>x.id===mode());
+    const addAgent = root.querySelector("[data-add-agent-only]");
+    const addProject = root.querySelector("[data-add-project-only]");
+    function extensionPrompt(url) {
+      const target = mode()==="add-agent-type" ? addAgent : addProject;
+      const value = sel => target.querySelector(sel).value.trim();
+      let request = mode()==="add-agent-type" ? ["Existing agent (local target): "+(value("[data-add-agent-target]")||"Identify from context"), "Requested role: "+(value("[data-add-agent-role]")==="__custom__"?value("[data-add-agent-custom]"):value("[data-add-agent-role]"))] : ["Requested additional project type: "+(value("[data-add-project-type]")||"Determine from authorized task"),value("[data-add-project-type]")==="custom"?"Local description: "+value("[data-add-project-custom]"):""];
+      return [operation().label+". Read "+url+". Use existing project context and authorized tools; no form or ZIP required.", ...request.filter(Boolean), ...options.agent_operations.workflows[mode()]].join("\n\n");
+    }
+    const currentUrl = () => existing() ? (isUpdate()?updateEntryUrl(options):operation().guidanceUrl) : buildWizardUrl(root, options);
+    const currentPrompt = url => existing() ? (isUpdate()?buildExistingUpdatePrompt(root, options, url):extensionPrompt(url)) : buildAgentPrompt(root, options, url);
+    const primary = root.querySelector("[data-project-primary]");
+    function canRender() {
+      if (!gated) return true;
+      if (existing() && !isUpdate()) return !!(operation() && Array.isArray(options.agent_operations.workflows[mode()]));
+      if (isUpdate()) return !!(options.agent_update && typeof options.agent_update.url === "string" && Array.isArray(options.agent_update.steps) && options.agent_update.steps.length);
+      const selector = root.querySelector("[data-simple-project-selector]");
+      return !!(primary && primary.value && selector && ["bound","ready"].includes(selector.dataset.projectControlsState) && options.prompt_builder && options.prompt_builder.schema && window.UAIXNativeProject && (primary.value === "__discover__" || window.UAIXNativeProject.selection(root)));
+    }
     function render() {
-      const url = buildWizardUrl(root, options);
+      const updating = existing();
+      if (createOnly && updateOnly) {
+        createOnly.hidden = updating; createOnly.inert = updating;
+        updateOnly.hidden = !isUpdate(); updateOnly.inert = !isUpdate();
+        createOnly.querySelectorAll("input,select,textarea").forEach(el => {el.disabled=updating;});
+        updateOnly.querySelector("[data-update-request]").disabled = !isUpdate();
+        [[addAgent,"add-agent-type"],[addProject,"add-project-type"]].forEach(([box,id])=>{if(!box)return;const active=mode()===id;box.hidden=!active;box.inert=!active;box.querySelectorAll("input,select").forEach(el=>el.disabled=!active);});
+        if(addAgent){const custom=addAgent.querySelector("[data-add-agent-role]").value==="__custom__";addAgent.querySelector("[data-add-agent-custom-row]").hidden=!custom;addAgent.querySelector("[data-add-agent-custom]").disabled=addAgent.hidden||!custom;}
+        if(addProject){const custom=addProject.querySelector("[data-add-project-type]").value==="custom";addProject.querySelector("[data-add-project-custom-row]").hidden=!custom;addProject.querySelector("[data-add-project-custom]").disabled=addProject.hidden||!custom;}
+        root.querySelectorAll("[data-create-output-label]").forEach(el=>el.hidden=updating);
+        root.querySelectorAll("[data-update-output-label]").forEach(el=>el.hidden=!updating);
+        if (openLink) openLink.hidden=updating;
+      }
+      syncRoleOptions(root, options);
+      if (gated) {
+        const active = canRender();
+        gated.hidden = !active;
+        gated.inert = !active;
+        if (copyButton) copyButton.disabled = !active;
+        if (promptCopyButton) promptCopyButton.disabled = !active;
+        if (openLink) { if (active) openLink.removeAttribute("aria-disabled"); else { openLink.removeAttribute("href"); openLink.setAttribute("aria-disabled","true"); } }
+        if (!active) {
+          if (output) output.value = "";
+          if (promptOutput) promptOutput.value = "";
+          if (status) status.textContent = "";
+          if (promptStatus) promptStatus.textContent = "";
+          return;
+        }
+      }
+      const overlayRow=root.querySelector("[data-simple-overlay]");
+      if(overlayRow){const persona=featureInput(root,"advanced-persona"), overlay=featureInput(root,"persona-safety-overlay");overlayRow.hidden=updating||!persona.checked;overlay.disabled=updating||!persona.checked;if(!persona.checked)overlay.checked=false;}
+      const existingTools=root.querySelector("[data-simple-existing-tools]");
+      if(existingTools)existingTools.hidden=!(selectedPromptMode(root,options.prompt_builder||{})==="update"&&featureInput(root,"multi-agent").checked);
+      const url = currentUrl();
 
       if (output) {
         output.value = url;
       }
       if (openLink) {
-        openLink.href = url;
+        if(updating) {openLink.removeAttribute("href");openLink.setAttribute("aria-disabled","true");} else openLink.href = url;
       }
       if (promptOutput) {
-        promptOutput.value = buildAgentPrompt(root, options, url);
+        promptOutput.value = currentPrompt(url);
       }
       if (status) {
         status.textContent = "";
@@ -266,16 +381,26 @@
 
     if (window.UAIXNativeProject) window.UAIXNativeProject.mount(root, controls, false);
     setSelectionFromLocation(root, options);
+    const requestedOperation = new URLSearchParams(window.location.search).get("operation");
+    if (["create","update","add-agent-type","add-project-type"].includes(requestedOperation)) { const radio=root.querySelector('[data-memory-prompt-mode="'+requestedOperation+'"]'); if(radio)radio.checked=true; }
     render();
     if (window.UAIXNativeProject) window.UAIXNativeProject.ready(root);
+    if(root.querySelector("[data-simple-project-selector]")){
+      const initialized=root.querySelector('[data-project-controls-state="ready"]')&&options.prompt_builder&&options.prompt_builder.schema;
+      if(promptCopyButton)promptCopyButton.disabled=!initialized||!canRender();
+      const advanced=root.querySelector("[data-simple-features-more]");
+      if(advanced&&(featureInput(root,"advanced-persona").checked||!featureInput(root,"loops").checked))advanced.open=true;
+    }
 
     if (controls) {
       controls.addEventListener("change", render);
+      controls.addEventListener("input", function(event){if(event.target.matches("[data-project-custom], [data-setup-custom-role], [data-update-request], [data-add-agent-target], [data-add-agent-custom], [data-add-project-custom]"))render();});
     }
 
     if (copyButton) {
       copyButton.addEventListener("click", function () {
-        writeClipboard(buildWizardUrl(root, options)).then(function () {
+        if (!canRender()) return;
+        writeClipboard(currentUrl()).then(function () {
           if (status) {
             status.textContent = root.getAttribute("data-copy-success") || "Copied";
           }
@@ -289,7 +414,8 @@
 
     if (promptCopyButton) {
       promptCopyButton.addEventListener("click", function () {
-        const prompt = promptOutput ? promptOutput.value : buildAgentPrompt(root, options, buildWizardUrl(root, options));
+        if (!canRender()) return;
+        const prompt = promptOutput ? promptOutput.value : currentPrompt(currentUrl());
 
         writeClipboard(prompt).then(function () {
           if (promptStatus) {
@@ -298,6 +424,8 @@
         }).catch(function () {
           if (promptStatus) {
             promptStatus.textContent = root.getAttribute("data-prompt-copy-failed") || "Prompt copy unavailable";
+            const preview = root.querySelector("[data-simple-prompt-preview]");
+            if (promptOutput) { if (preview) preview.open = true; promptOutput.focus(); promptOutput.select(); }
           }
         });
       });

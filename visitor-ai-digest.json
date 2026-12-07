@@ -41,7 +41,7 @@
       "code"
     ],
     "canonical_required_file_sets": "unchanged",
-    "deployment_version": "2026.12.06.26",
+    "deployment_version": "2026.12.06.45",
     "setup_controls": "server-rendered on both tools, 43 choices; bind via JavaScript; no canonical package changes",
     "setup_builder": "/en-us/tools/ai-memory-setup-url-builder/",
     "wizard": "/en-us/tools/ai-memory-package-wizard/",
@@ -55,7 +55,7 @@
     "recommendations": "/docs/project-types/recommendation-register.json"
   },
   "book_workspace": {
-    "release": "2026.12.06.26",
+    "release": "2026.12.06.45",
     "url": "/docs/project-types/book-workspace/index.html",
     "schema": "/schemas/uaix-book-workspace-planning-v1.json",
     "status": "local deployment candidate; planning handoff, not a canonical memory package",
@@ -63,7 +63,7 @@
     "research_report_mode": "standalone only, no unavailable private prerequisites"
   },
   "book_memory_root": {
-    "release": "2026.12.06.26",
+    "release": "2026.12.06.45",
     "guide": "/docs/project-types/book-memory-root.html",
     "active_root": ".uai/",
     "shared_namespace": ".uai/books/shared/",
@@ -108,7 +108,7 @@
     "role_memory_pilot": "/docs/project-types/role-memory-pilot.html"
   },
   "engine_neutral_discovery": {
-    "release": "2026.12.06.26",
+    "release": "2026.12.06.45",
     "catalog": "/agent-discovery.json",
     "guide": "/docs/project-types/agent-discovery.html",
     "sitemap": "/sitemap-project-tools.xml",
@@ -231,7 +231,7 @@
     "privateInputs": false,
     "remoteWrites": false,
     "pluginDirectoryApproved": false,
-    "portableSkillVersion": "0.1.5",
+    "portableSkillVersion": "0.1.12",
     "offlineValidation": "reviewed ordinary inventory plus pinned Advanced Persona ZIP validator; no claim of full installation"
   },
   "advanced_persona_review": {
@@ -246,7 +246,7 @@
   },
   "agent_owned_setup": {
     "guide": "https://uaix.org/docs/project-types/agent-memory-setup.html",
-    "skillVersion": "0.1.5",
+    "skillVersion": "0.1.12",
     "projectFileAuthor": "receiving agent",
     "projectZip": "optional; authored by receiving agent from reviewed project files",
     "uaixPrivateFileProcessing": false,
@@ -260,5 +260,138 @@
     "bookRoleCount": 11,
     "privateInputsToUaix": false,
     "runtimeActivationTested": false
+  },
+  "agent_setup_entry": {
+    "format": "uaix.agent-setup-entry.v1",
+    "version": "1.1.5",
+    "instructionsUrl": "https://uaix.org/agent-setup.txt",
+    "configurationUrl": "https://uaix.org/memory-setup-contract.json",
+    "projectCatalogUrl": "https://uaix.org/assets/project-types/project-types.json",
+    "wizardClientUrl": "https://uaix.org/wp-json/uaix/v1/ai-memory-package-wizard/client",
+    "mcpEndpoint": "https://uaix.org/api/mcp/setup",
+    "requiresJavascript": false,
+    "requiresHumanFormSelection": false,
+    "requiresMcp": false,
+    "execution": "receiving-agent-only",
+    "updateGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
+    "updateGuidanceSha256": "c630f8c99fe61f42c37e646c85aaddcda7353ccb8fb5d01525acf4599b694321",
+    "repairVerificationUrl": "https://uaix.org/assets/agent-setup-guidance/repair-verification.txt",
+    "repairVerificationSha256": "2ac8cb11e6af5ab7572b973cefc4c0f4c8a917887289983600339c47b884a8f7",
+    "instructionSha256": "b729d8d19b6c1d78cde008f3546dd170d8d9fec095b1f93907ec1e3b8f5aeaf3",
+    "operationGuidanceUrls": {
+      "create": "https://uaix.org/agent-setup.txt",
+      "add-agent-type": "https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt",
+      "add-project-type": "https://uaix.org/assets/agent-setup-guidance/add-project-type.txt",
+      "update": "https://uaix.org/assets/agent-setup-guidance/update.txt"
+    },
+    "operationGuidanceSha256": {
+      "add-agent-type": "5460db4d4246ed549cc81b1cdcd7523647bbe8109a6b0be507be4eeea0babbc2",
+      "add-project-type": "63484678400d737e076b4c97b5ea4017d55f3056c8f1520540a8d4ff228ade44",
+      "update": "c630f8c99fe61f42c37e646c85aaddcda7353ccb8fb5d01525acf4599b694321",
+      "create": "b729d8d19b6c1d78cde008f3546dd170d8d9fec095b1f93907ec1e3b8f5aeaf3"
+    },
+    "individualWorkGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/individual-work.txt",
+    "individualWorkGuidanceSha256": "1ea13b1ef8d436c7e920f39412de812ac47c70400bfb21e63dd7c5f02937217c",
+    "sessionHandoff": {
+      "format": "uaix.session-handoff-prompts.v1",
+      "pageUrl": "https://uaix.org/docs/project-types/session-handoff-prompts.html",
+      "notSetupOperations": true,
+      "prompts": [
+        {
+          "id": "finish-project",
+          "label": "Finish and verify project",
+          "purpose": "End a chat, integrate reports, clean and verify memory, and return a new verified ZIP when closing an archive.",
+          "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
+          "sha256": "8c622242d01d608ebce581caa2ecc70c872b250302c3ded06a29dcad8c67383c",
+          "execution": "receiving-agent-only"
+        },
+        {
+          "id": "open-project",
+          "label": "Open and resume project",
+          "purpose": "Start a fresh chat or agent using a project ZIP or folder with existing .uai memory.",
+          "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/open-project.txt",
+          "sha256": "842bb634c3b22516c872b847ba2875af6e6374da9cda0fcef8e836b5732d9290",
+          "execution": "receiving-agent-only"
+        }
+      ]
+    }
+  },
+  "setup_builder_ux": {
+    "intentFirst": true,
+    "createSingleProjectType": true,
+    "updateProjectTypeSelection": false,
+    "updatePreservesExistingConfiguration": true,
+    "createControlsOnly": true,
+    "updateOptionalChangeRequest": true,
+    "rolesRequireMultiAgent": true,
+    "initialCreateRoleNeutral": true,
+    "legacyCanonicalUrlsPreserved": true,
+    "directAgentEntry": "https://uaix.org/agent-setup.txt",
+    "updatePurpose": "repair-first-existing-memory",
+    "updateRestoresLoopsWhenEnabled": true,
+    "updateDistributesReportFindings": true,
+    "updateGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt"
+  },
+  "memory_operations": {
+    "contract": "https://uaix.org/memory-setup-contract.json",
+    "operations": [
+      {
+        "id": "create",
+        "label": "Create",
+        "description": "Create project memory from actual evidence.",
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "requiresExistingProject": false,
+        "requiresEnabledMultiAgent": false
+      },
+      {
+        "id": "add-agent-type",
+        "label": "Add agent type to agent",
+        "description": "Extend an existing agent with one additional approved type; work prompts select the active type.",
+        "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt",
+        "requiresExistingProject": true,
+        "requiresEnabledMultiAgent": true
+      },
+      {
+        "id": "add-project-type",
+        "label": "Add project type to project",
+        "description": "Extend an existing project with one additional type.",
+        "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/add-project-type.txt",
+        "requiresExistingProject": true,
+        "requiresEnabledMultiAgent": false
+      },
+      {
+        "id": "update",
+        "label": "Update / Maintenance",
+        "description": "Repair and refresh existing memory.",
+        "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
+        "requiresExistingProject": true,
+        "requiresEnabledMultiAgent": false
+      }
+    ],
+    "agentEntry": "https://uaix.org/agent-setup.txt",
+    "privateInputs": false
+  },
+  "session_handoff": {
+    "format": "uaix.session-handoff-prompts.v1",
+    "pageUrl": "https://uaix.org/docs/project-types/session-handoff-prompts.html",
+    "notSetupOperations": true,
+    "prompts": [
+      {
+        "id": "finish-project",
+        "label": "Finish and verify project",
+        "purpose": "End a chat, integrate reports, clean and verify memory, and return a new verified ZIP when closing an archive.",
+        "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
+        "sha256": "8c622242d01d608ebce581caa2ecc70c872b250302c3ded06a29dcad8c67383c",
+        "execution": "receiving-agent-only"
+      },
+      {
+        "id": "open-project",
+        "label": "Open and resume project",
+        "purpose": "Start a fresh chat or agent using a project ZIP or folder with existing .uai memory.",
+        "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/open-project.txt",
+        "sha256": "842bb634c3b22516c872b847ba2875af6e6374da9cda0fcef8e836b5732d9290",
+        "execution": "receiving-agent-only"
+      }
+    ]
   }
 }

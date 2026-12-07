@@ -1,0 +1,23 @@
+{
+  "format": "uaix.session-handoff-prompts.v1",
+  "pageUrl": "https://uaix.org/docs/project-types/session-handoff-prompts.html",
+  "notSetupOperations": true,
+  "prompts": [
+    {
+      "id": "finish-project",
+      "label": "Finish and verify project",
+      "purpose": "End a chat, integrate reports, clean and verify memory, and return a new verified ZIP when closing an archive.",
+      "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
+      "sha256": "8c622242d01d608ebce581caa2ecc70c872b250302c3ded06a29dcad8c67383c",
+      "execution": "receiving-agent-only"
+    },
+    {
+      "id": "open-project",
+      "label": "Open and resume project",
+      "purpose": "Start a fresh chat or agent using a project ZIP or folder with existing .uai memory.",
+      "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/open-project.txt",
+      "sha256": "842bb634c3b22516c872b847ba2875af6e6374da9cda0fcef8e836b5732d9290",
+      "execution": "receiving-agent-only"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# UAIX.org root deployment — 2026.12.06.36
+
+Targeted acceptance correction: verify the required live Wizard client and full profile JSON objects as well as existing public entry/static resources. Both profile payloads matched their canonical release source over actual staged HTTP. Public guidance, human interface, skill v0.1.6 and existing canonical contracts unchanged. 26 checker tests, 27 staged HTTP checks, 123 agent-entry checks, 88 setup MCP checks and 6 private denial checks (270 total). 43 typed hashes; 2256 previous files unchanged before rebuilding the deployment manifest. No independent receiving-agent execution or production deployment. External web text retrieval on Dec 7 again returned older instructions and could not fetch the three direct guidance resources; origin deployment remains unverified.
+
+Deploy only with authorization. Backup the current live root/configuration, stage and extract hidden paths, preserve live-only data/credentials, SSL and minimal writable protected cache. Never serve this root ZIP, private reports or review kit. Verify actual private denial and live version.
+
+From the extracted root, run with network access:
+
+    python .uai/deployment/2026.12.06.36/verify-public-entry.py
+
+This uses fixed GET-only public URLs, no project data, no redirects and normal TLS. Verifies static exact bytes, four HTML entry links and both complete decoded JSON objects (not raw formatting); rejects duplicate keys and missing or stale profiles. Nonzero means not ready. Local staging uses --local-port PORT and cannot establish production.
+
+When the public gate passes, execute the existing private reviewer procedure .uai/deployment/2026.12.06.34/REVIEWER-GUIDE.md on an authorized independent receiving-agent host. Supply only the public entry URL and isolated synthetic project, not the evaluator. Record actual edits, semantic review, independent cold pickup, and repeated Update. No speculative feature work or new fixture release is required while host/deployment access is blocked.

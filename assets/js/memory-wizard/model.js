@@ -586,7 +586,7 @@
           logical_id: "",
           registered_name: "",
           display_label: "",
-          role: index === 0 ? "coordinator" : "worker",
+          role: "",
           responsibilities: "",
           credential_principal_ref: "",
           project_binding: "",
@@ -627,7 +627,7 @@
         s.allocationRenderSignature = "";
       }
 
-  function updateAgentRecord(index, field, value) {
+  function updateAgentRecord(index, field, value, options) {
         let records = agentRoster();
 
         if (!records[index]) {
@@ -635,6 +635,10 @@
         }
 
         records[index][field] = value;
+        if (options && typeof options.responsibilities === "string") {
+          records[index].responsibilities = options.responsibilities;
+        }
+        s.invalidateReview();
         records = records.map(normalizeAgentRecord);
         setJsonArrayField("swarm_agent_roster_json", records);
         s.rosterRenderSignature = fieldValue("swarm_agent_roster_json");

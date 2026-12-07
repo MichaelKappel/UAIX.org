@@ -1,0 +1,10 @@
+PASS original core form markup matches v26 except copy button initialization guard
+PASS original shared site CSS unchanged
+PASS GET /.uai/constraints.uai: 403
+PASS HEAD /.uai/constraints.uai: 403
+PASS GET /docs/project-types/reports/setup-builder-simple-ux.html: 403
+PASS HEAD /docs/project-types/reports/setup-builder-simple-ux.html: 403
+PASS GET /.uai/deployment/2026.12.06.28/builder-desktop.png: 403
+PASS HEAD /.uai/deployment/2026.12.06.28/builder-desktop.png: 403
+PASS GET /UAIX.org-v2026.12.06.28-root-deployment.zip: 403
+PASS HEAD /UAIX.org-v2026.12.06.28-root-deployment.zip: 403

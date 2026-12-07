@@ -1537,5 +1537,22 @@
     "catalog": "https://uaix.org/wp-json/uaix/v1/architecture-proposals",
     "conformance_pack": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/architecture-conformance-pack",
     "boundary": "UAIX publishes the exchange contract and portable evidence. Participants choose their execution environments, identity bindings and local operating rules. The proposed records and local reference fixtures do not create a hosted runtime, mandatory registry call, identity service, broker, private room, payment system or certification program."
+  },
+  "agent_setup_entry": {
+    "format": "uaix.agent-setup-entry.v1",
+    "version": "1.0.0",
+    "instructionsUrl": "https://uaix.org/agent-setup.txt",
+    "configurationUrl": "https://uaix.org/memory-setup-contract.json",
+    "projectCatalogUrl": "https://uaix.org/assets/project-types/project-types.json",
+    "wizardClientUrl": "https://uaix.org/wp-json/uaix/v1/ai-memory-package-wizard/client",
+    "mcpEndpoint": "https://uaix.org/api/mcp/setup",
+    "requiresJavascript": false,
+    "requiresHumanFormSelection": false,
+    "requiresMcp": false,
+    "execution": "receiving-agent-only",
+    "updateGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
+    "updateGuidanceSha256": "75f0967c29f95aed04e56540f273b7f17198836d6d7721b26f023db9eea7fa0c",
+    "repairVerificationUrl": "https://uaix.org/assets/agent-setup-guidance/repair-verification.txt",
+    "repairVerificationSha256": "3d09d08c503b090cca94438063b094db641d6ff159c2fe9fb9de5b76c257b247"
   }
 }

@@ -1,0 +1,82 @@
+UAIX agent-authored file guidance — apply current agent-setup.txt policy first.
+
+Per-file authoring guidance (conditional examples; use the selected canonical profile rules, not this list as a universal required inventory):
+- AGENTS.md
+  Create: Create or normalize the single agent front door, point it to the exact startup order and update URL, and keep detailed current memory in typed .uai files.
+  Update: Preserve the established front door and owner instructions; repair only stale routing, read order, selected-feature guidance, or the exact update URL.
+- .uai/readme.human
+  Create: Explain the selected package to a human, including memory layers, update URL, review boundaries, expected files, and how to resume.
+  Update: Keep the human explanation aligned with the existing package and current repository; retain intentional operator notes and correct only proven drift.
+- .uai/index.uai
+  Create: Index actual required and conditional records, startup order, derived exports and selected durable pointers; no default archive.
+  Update: Reconcile the index with files that actually exist and the selected setup; repair stale paths or ordering without inventing a second source of truth.
+- .uai/memory-maintenance.uai
+  Create: Maintain one authoritative current root; reviewed replacement/pruning, useful private evidence and reports, no default archive.
+  Update: Maintain one authoritative current root; reviewed replacement/pruning, useful private evidence and reports, no default archive.
+- .uai/identity.uai
+  Create: Record stable project identity, target scope, responsible parties, authority boundaries, and aliases from verified repository evidence.
+  Update: Keep stable identifiers stable; update renamed targets, ownership, aliases, or authority only when current evidence supports the change.
+- .uai/world-context.uai
+  Create: Record the observable workspace, roots, branch, runtime, deployment boundary, allowed paths, current external state, and verify-before-use rules.
+  Update: Refresh environment facts that can drift, remove stale proof, and keep historical observations out of active world context.
+- .uai/context.uai
+  Create: Summarize the project purpose, users, scope, product boundaries, current priorities, and the evidence that supports them.
+  Update: Preserve current product intent and owner preferences; replace only stale scope, priorities, or claims after checking implementation and current instructions.
+- .uai/constraints.uai
+  Create: Extract hard repository, product, data, authority, deployment, and destructive-operation constraints from current instructions and implementation.
+  Update: Do not weaken existing constraints. Add or revise a constraint only when a current authoritative instruction or verified implementation boundary requires it.
+- .uai/progress.uai
+  Create: Write concise current state, completed foundations, active work, blockers, and evidence links without a dated narrative.
+  Update: Replace stale status with current verified state, retain unresolved blockers, remove completed noise, and link durable evidence instead of copying reports.
+- .uai/decisions.uai
+  Create: Record active decisions, rationale, authority, consequences, alternatives, and durable evidence; separate proposals from accepted decisions.
+  Update: Preserve accepted decisions unless superseded with evidence; mark conflicts and supersession explicitly instead of silently rewriting history.
+- .uai/memory.uai
+  Create: Create a compact synthesis of current accepted project knowledge with pointers to owning records and durable evidence.
+  Update: Keep only current accepted synthesis, remove duplication, and refresh pointers when the owning record or durable target changed.
+- .uai/long-term-memory.uai
+  Create: When durable memory is selected, create a semantic pointer ledger with stable IDs, paths or endpoint routes, section-level deep links when available, routing summaries, authority, review evidence, truth boundaries, source identity, and supersession metadata; never paste full durable bodies into it.
+  Update: Preserve stable pointer identities, verify every target and useful heading anchor, refresh stale routing or review metadata, add missing authoritative targets, and mark supersession without copying durable bodies into hot memory.
+- .uai/report-synthesis.uai
+  Create: Distill useful reports into owning memory records and link to retained private reports in the selected target, or .uai/reports/ when none is selected. Do not create a second authority.
+  Update: Directly inventory relevant incoming/unprocessed reports; inspect full sources, classify findings and distribute accepted actionable knowledge into the existing typed owners. Keep precise section links and disposition evidence; verify retained private reports in the selected target or .uai/reports/ when none is selected. Do not merely summarize reports or create a second authority. See https://uaix.org/assets/agent-setup-guidance/update.txt.
+- .uai/stack.uai
+  Create: Derive languages, frameworks, runtimes, package managers, data stores, APIs, build tools, and deployment targets from real files. Apply to actual domain tools, artifacts, workflows and verification; software requirements only to actual code scope. Record inapplicability where permitted.
+  Update: Compare the recorded stack to current manifests and source; preserve intentional choices and correct removed, upgraded, or newly introduced components.
+- .uai/architecture.uai
+  Create: Perform a codebase deep dive and document actual components, ownership boundaries, entry points, data flows, integrations, generated surfaces, failure paths, and deployment shape with source links. Apply to actual domain tools, artifacts, workflows and verification; software requirements only to actual code scope. Record inapplicability where permitted.
+  Update: Compare existing architecture memory to current code and tests. Preserve intentional architecture and update only proven drift, new boundaries, removed paths, changed data flow, or newly discovered risks.
+- .uai/coding-standards.uai
+  Create: Inspect the codebase good parts and populate project-specific naming, layout, framework practices, validation, testing, DRY and once-only ownership, SOLID defaults, generated-file rules, and review commands. Apply to actual domain tools, artifacts, workflows and verification; software requirements only to actual code scope. Record inapplicability where permitted.
+  Update: Preserve the team's established coding preferences. Reconcile them with current code, tooling, and tests; add missing conventions or resolve conflicts without replacing local practice with generic advice.
+- .uai/operations.uai
+  Create: Document verified setup, build, run, test, package, deploy, rollback, cache, proof, and troubleshooting procedures with exact commands and authority boundaries. Apply to actual domain tools, artifacts, workflows and verification; software requirements only to actual code scope. Record inapplicability where permitted.
+  Update: Test or verify current operational commands, remove obsolete steps, preserve environment-specific procedures, and distinguish package readiness from live deployment proof.
+- .uai/test-plan.uai
+  Create: Discover the real test stack and map unit, integration, browser, route, localization, package, lint, performance, and deployment checks to project risks. Apply to actual domain tools, artifacts, workflows and verification; software requirements only to actual code scope. Record inapplicability where permitted.
+  Update: Preserve working test strategy, add checks for changed behavior, remove obsolete commands, and record exact blockers or skipped checks with residual risk.
+- .uai/startup-packet.uai
+  Create: Create the compact first-load sequence, required files, configuration-triggered files, immediate verification, current objective, and stop conditions.
+  Update: Keep startup compact and loadable; update its read order and immediate objective only after the authoritative files and selected package requirements agree.
+- .uai/receiver-brief.uai
+  Create: Tell a receiving agent what to read, what is current, what must be verified, what authority is missing, and how to report completion.
+  Update: Preserve useful handoff conventions and refresh only current scope, verification needs, blockers, and receiver actions.
+- .uai/system-profile.uai
+  Create: Record observable operating system, toolchain, runtime, network, storage, credential-custody, package, and deployment capabilities without guessing.
+  Update: Re-inventory environment capabilities that can drift; preserve unknowns as unknown and do not turn remembered tools or credentials into current proof.
+- .uai/credential-inventory.uai
+  Create: Inventory credential file names, safe locations, intended use, deploy versus API or tool type, scope, and safe host or user hashes without storing raw secrets.
+  Update: Re-enumerate referenced and adjacent credential inventory safely; correct stale locations or scopes without echoing, copying, or validating raw secret values.
+- .uai/agent-pickup.uai
+  Create: Store the exact wizard update URL, package identity, first read, first bounded task, expected evidence, and current pickup boundary.
+  Update: Preserve pickup history outside hot current state and refresh the exact update URL, current package identity, first task, and evidence expectations.
+- .uai/next-recursive-prompt.uai
+  Create: When Loops is selected, derive one standalone next prompt from authoritative current memory after the setup work is accepted; do not make it a second source of truth.
+  Update: When Loops is selected, replace stale continuation with the next bounded action derived from updated authoritative memory and show the same usable prompt in the final response.
+- .uai/exports/
+  Create: Generate exports only when the selected package or repository workflow requires them, bind them to current source identity, and treat them as derived artifacts rather than editable authority.
+  Update: Regenerate derived exports from current owning records, validate machine-readable shape and checksums, and do not hand-edit generated output when a source generator owns it.
+- other existing or selected .uai records
+  Create: Inventory the package profile and repository signals before creating profile-specific files. Populate each selected record from project evidence and mark genuinely out-of-scope records explicitly instead of filling them with generic text.
+  Update: Preserve established profile-specific persona, personality, capability, relationship, contact, calendar, communication, task, privacy, and public-boundary records exactly unless the current task and authoritative evidence require a scoped update; never remove one merely because this basic URL does not encode it.
+
