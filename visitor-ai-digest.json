@@ -263,7 +263,7 @@
   },
   "agent_setup_entry": {
     "format": "uaix.agent-setup-entry.v1",
-    "version": "1.1.6",
+    "version": "1.1.7",
     "instructionsUrl": "https://uaix.org/agent-setup.txt",
     "configurationUrl": "https://uaix.org/memory-setup-contract.json",
     "projectCatalogUrl": "https://uaix.org/assets/project-types/project-types.json",
@@ -304,7 +304,7 @@
       "persona-safety-overlay": "https://uaix.org/assets/agent-setup-guidance/persona-safety-overlay.txt",
       "loops": "https://uaix.org/assets/agent-setup-guidance/loops.txt"
     },
-    "instructionSha256": "7dcfc55ec3e1c2a997a24422fafb15bdd7b4f7c109597317bc252328c7f6b04d",
+    "instructionSha256": "a909eaab8060a4013c483388f0cbc919c5107ecf09cd82f5b8e02b4cbe5cb9ff",
     "roleOptionsUrl": "https://uaix.org/assets/project-types/role-options.json",
     "updateGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
     "updateGuidanceSha256": "bb989764c4b8ad69d5b081a0cc4e53a723cff165586c11ee96f61bfd0abaa95e",
@@ -322,9 +322,9 @@
       "add-agent-type": "dcb10a1f9e0daa0eb9f618aa6c2e522ff898c6bc2fbb38685b1034e8b4773f72",
       "add-project-type": "b715e28038b20d31636911ce0542a16c4349a781e9d04552d4cdbbdb1b5db0c0",
       "update": "bb989764c4b8ad69d5b081a0cc4e53a723cff165586c11ee96f61bfd0abaa95e",
-      "create": "7dcfc55ec3e1c2a997a24422fafb15bdd7b4f7c109597317bc252328c7f6b04d",
+      "create": "a909eaab8060a4013c483388f0cbc919c5107ecf09cd82f5b8e02b4cbe5cb9ff",
       "restore-from-handoff": "29e7bb60a54a8399a769e80b5308ce059142163f1d86422bd2ee4e69bb5aa7d2",
-      "reinforce-and-clean-for-pre-handoff": "0981791a1f3d12eb6ad16bd8b56b31e99b60d4ac487d00a4418d48430b0c77b5"
+      "reinforce-and-clean-for-pre-handoff": "ad82fe650f846fc8e42301320a726f1079bd371d5ffe6797b9efd9b7e6958431"
     },
     "individualWorkGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/individual-work.txt",
     "individualWorkGuidanceSha256": "1ea13b1ef8d436c7e920f39412de812ac47c70400bfb21e63dd7c5f02937217c",
@@ -336,9 +336,9 @@
         {
           "id": "finish-project",
           "label": "Reinforce and Clean for Pre-Handoff",
-          "purpose": "End a chat, integrate reports, clean and verify memory, and return a new verified ZIP when closing an archive.",
+          "purpose": "Consolidate useful current-session knowledge and reports, clean and verify memory, and return a new verified private ZIP when closing an archive.",
           "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
-          "sha256": "0981791a1f3d12eb6ad16bd8b56b31e99b60d4ac487d00a4418d48430b0c77b5",
+          "sha256": "ad82fe650f846fc8e42301320a726f1079bd371d5ffe6797b9efd9b7e6958431",
           "execution": "receiving-agent-only",
           "builderOperation": "reinforce-and-clean-for-pre-handoff",
           "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"
@@ -400,7 +400,8 @@
         "description": "Create project memory from actual evidence.",
         "guidanceUrl": "https://uaix.org/agent-setup.txt",
         "requiresExistingProject": false,
-        "requiresEnabledMultiAgent": false
+        "requiresEnabledMultiAgent": false,
+        "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=create"
       },
       {
         "id": "add-agent-type",
@@ -408,7 +409,8 @@
         "description": "Extend an existing agent with one additional approved type; work prompts select the active type.",
         "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt",
         "requiresExistingProject": true,
-        "requiresEnabledMultiAgent": true
+        "requiresEnabledMultiAgent": true,
+        "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type"
       },
       {
         "id": "add-project-type",
@@ -416,7 +418,8 @@
         "description": "Extend an existing project with one additional type.",
         "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/add-project-type.txt",
         "requiresExistingProject": true,
-        "requiresEnabledMultiAgent": false
+        "requiresEnabledMultiAgent": false,
+        "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-project-type"
       },
       {
         "id": "update",
@@ -424,7 +427,8 @@
         "description": "Repair and refresh existing memory.",
         "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
         "requiresExistingProject": true,
-        "requiresEnabledMultiAgent": false
+        "requiresEnabledMultiAgent": false,
+        "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=update"
       },
       {
         "id": "restore-from-handoff",
@@ -433,16 +437,18 @@
         "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/open-project.txt",
         "requiresExistingProject": true,
         "requiresEnabledMultiAgent": false,
-        "operationKind": "session-handoff"
+        "operationKind": "session-handoff",
+        "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff"
       },
       {
         "id": "reinforce-and-clean-for-pre-handoff",
         "label": "Reinforce and Clean for Pre-Handoff",
-        "description": "Integrate reports, clean and verify existing project memory before handoff.",
+        "description": "Consolidate useful session knowledge, integrate reports, clean and verify existing memory before handoff.",
         "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
         "requiresExistingProject": true,
         "requiresEnabledMultiAgent": false,
-        "operationKind": "session-handoff"
+        "operationKind": "session-handoff",
+        "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"
       }
     ],
     "agentEntry": "https://uaix.org/agent-setup.txt",
@@ -453,15 +459,15 @@
   },
   "session_handoff": {
     "format": "uaix.session-handoff-prompts.v1",
-    "pageUrl": "https://uaix.org/docs/project-types/session-handoff-prompts.html",
-    "notSetupOperations": true,
+    "pageUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+    "notSetupOperations": false,
     "prompts": [
       {
         "id": "finish-project",
         "label": "Reinforce and Clean for Pre-Handoff",
-        "purpose": "End a chat, integrate reports, clean and verify memory, and return a new verified ZIP when closing an archive.",
+        "purpose": "Consolidate useful current-session knowledge and reports, clean and verify memory, and return a new verified private ZIP when closing an archive.",
         "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
-        "sha256": "0981791a1f3d12eb6ad16bd8b56b31e99b60d4ac487d00a4418d48430b0c77b5",
+        "sha256": "ad82fe650f846fc8e42301320a726f1079bd371d5ffe6797b9efd9b7e6958431",
         "execution": "receiving-agent-only",
         "builderOperation": "reinforce-and-clean-for-pre-handoff",
         "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"

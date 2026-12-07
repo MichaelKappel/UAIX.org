@@ -85,7 +85,10 @@ $public['url']=$builderUrl.'?'.http_build_query($query,'','&',PHP_QUERY_RFC3986)
 $public['privateInputs']='Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed.';
 $guidancePath=parse_url($operation['guidanceUrl'],PHP_URL_PATH);
 $guidance=file_get_contents(dirname(__DIR__,4).$guidancePath);
-$serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflicting public selection parameters before execution.\n\n').$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve reviewed settings for existing-project operations.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".$guidance."\n\n".implode("\n\n",$agentContract['workflows'][$defaultPromptMode]);
+$workflow = $agentContract['workflows'][$defaultPromptMode];
+$guidanceParts = array_map('trim', $workflow);
+if (!in_array(trim($guidance), $guidanceParts, true)) array_unshift($guidanceParts, trim($guidance));
+$serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflicting public selection parameters before execution.\n\n').$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve reviewed settings for existing-project operations.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".implode("\n\n",$guidanceParts);
 ?>
 <section
     class="uaix-memory-setup-url-builder"
@@ -291,10 +294,10 @@ $serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflict
         </div>
     </div>
 </section>
-<p class="uaix-project-type-documentation">deployment 2026.12.06.51</p>
+<p class="uaix-project-type-documentation">deployment 2026.12.06.52</p>
 <script type="application/json" data-agent-url-only-entry><?= json_encode($public,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR) ?></script>
 <link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.39">
 <script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/native-interface.js?v=2026.12.06.51" defer></script>
-<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.51" defer></script>
+<script src="/assets/project-types/native-interface.js?v=2026.12.06.52" defer></script>
+<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.52" defer></script>

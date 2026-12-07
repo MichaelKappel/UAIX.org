@@ -21,11 +21,11 @@ Follow [startup order](startup-packet.uai#required-startup-order). Load an ownin
 3. Put an accepted actionable rule in its single typed owner; update its index and dependent current views. Describe accepted designs as designs until implementation and relevant checks prove the behavior.
 4. Preserve source bytes and review evidence where they remain useful or required; use the configured durable target, or .uai/reports/ for useful reports when no target was selected. Do not retain superseded memory merely because it existed.
 5. Correct the owning record and dependent links, remove reviewed obsolete or incorrect memory with no remaining value, and verify retained report links before removing processed intake. Keep preferences, customizations, protected source-persona bytes and required evidence intact. No automatic archive or unselected long-memory target.
-6. Regenerate current exports, then run the [memory integrity check](../scripts/test-native-memory-integrity.cjs) and handoff lint. Record dated execution evidence in AIWikis. Refresh only concise current status in [progress](progress.uai).
+6. Regenerate current exports, then run the native memory integrity check and handoff lint in the authorized upstream workspace. In an isolated deployment or source checkout where the upstream scripts are absent, check the actual manifest, startup paths and protected hashes locally; label upstream checks blocked. Record dated execution evidence in the configured AIWikis store when available, otherwise retain an authorized local evidence receipt for later reconciliation without silently changing storage. Refresh only concise current status in [progress](progress.uai).
 
 ## Storage And Authority
 
-This project uses [AIWikis UAIX memory](../../AIWikis/wiki/uaix/matm-memory-index.md), which also routes older UAIX dossiers. Keep that configured destination; other projects may deliberately choose local docs or a site-local wiki. Organization-scale memory should have shared owners, review states and retrieval indexes; consult LLMWikis guidance for that scope.
+This project uses [AIWikis UAIX memory](../../AIWikis/wiki/uaix/matm-memory-index.md), which also routes older UAIX dossiers. The external store and upstream workspace coordinator are not bundled in a standalone deployment. If unavailable, preserve the pointers and report access blocked; use `uaix-release.json` only for the isolated checkout release evidence, never as a fabricated workspace coordinator. Keep that configured destination; other projects may deliberately choose local docs or a site-local wiki. Organization-scale memory should have shared owners, review states and retrieval indexes; consult LLMWikis guidance for that scope.
 
 [Long-term memory](long-term-memory.uai) is a contextual pointer ledger, not a content store. Every current pointer names the source, purpose, status, reviewer, verified hash or source identity, and current-truth boundary. Verify mutable targets before relying on them; do not update a hash and silently imply a semantic review.
 
@@ -73,9 +73,9 @@ Role instructions refer to existing shared memory owners, including one book can
 
 [Focused implementation and role authoring evidence](../docs/project-types/reports/agent-authored-roles.html#implementation).
 
-## Agent-first setup entry (2026.12.06.30)
+## Unified agent setup entry
 
-Owner priority #1: sending an agent the Setup URL Builder page must suffice for it to infer and execute the appropriate authorized setup using existing project knowledge, without routine human involvement. Human form is optional, not an execution dependency. Server-render a compact direct link to /agent-setup.txt and /memory-setup-contract.json outside the project gate. GET-only instructions carry canonical option values, URL composition, current create/update and selected-profile authoring rules, 43 domain catalog entries and validation; optional MCP reuses existing resolver. Ask only for material blockers, never re-ask known information. No private inputs, no generated user ZIP, no default archive; preserve exact existing choices and protected records. A bare link is not a selected configuration or grant. Actual receiving-agent execution requires authorized tools; report inaccessible state and unsupported capabilities honestly. Approved human grid remains unchanged. Evidence: .uai/deployment/2026.12.06.30/; detailed implementation report: docs/project-types/reports/agent-first-setup-entry.html.
+Use the localized [AI Memory Setup URL Builder](https://uaix.org/en-us/tools/ai-memory-setup-url-builder/) for all six operations. A configured URL alone is sufficient as an authorized task: the same page restores public selections and shows one optional complete prompt. Do not expose competing instruction links in the human form. Machine-only guidance is available to receivers without JavaScript or MCP; keep private context local. Preserve exact existing selections and protected anchors. Distinguish authorization, unavailable access and absent memory; never infer permission from a URL. Use actual authorized tools and report blocked capabilities.
 
 ## Repair-first Update
 
@@ -93,4 +93,4 @@ Apply appropriate repair verification at each accepted work boundary, including 
 
 ## Close-session report coverage
 
-Account for each accessible report, compare actual source identity, verify accepted findings in their typed authoritative owners and real section links, retain useful evidence in the selected private store and close only genuinely processed intake. [Session handoff prompts](../docs/project-types/reports/session-handoff-prompts.html#finding).
+Review the available closing conversation, human corrections, accepted decisions, preferences, discoveries, failures and unfinished work; record useful current knowledge in typed owners with authority, provenance and unresolved gaps. Reinforce confirmed facts without unnecessary writes; reconcile stale or duplicate knowledge after review. Account for each accessible report, compare actual source identity, verify accepted findings in their typed authoritative owners and real section links, retain useful evidence in the selected private store and close only genuinely processed intake. Do not execute the next task during handoff. [Session handoff prompts](../docs/project-types/reports/session-handoff-prompts.html#finding).

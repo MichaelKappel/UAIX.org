@@ -68,7 +68,7 @@ return [
     'api_rate_window_seconds' => max(1, (int) Environment::string('API_RATE_WINDOW_SECONDS', '300')),
     'api_rate_limit_file' => $apiRateLimitFile,
     'version' => '3.198.0',
-    'deployment_version' => '2026.12.06.51',
+    'deployment_version' => '2026.12.06.52',
     'standard' => 'UAI-1 v1.0',
     'attribution' => 'Michael Kappel and the UAIX contributors',
     'locales' => $localeCatalog->locales(),
