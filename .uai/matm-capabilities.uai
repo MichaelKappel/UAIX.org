@@ -1,0 +1,77 @@
+---
+uai: "1.0"
+type: matm-capabilities
+title: "MATM Capabilities And Access"
+project: "UAIX.org"
+status: active
+---
+
+# MATM Capabilities And Access
+
+## Discovery Contract
+
+Required for capability-adaptive interactions: publish stable identity, source authority, operation, input/output schema identity, protocol/profile version, language/modality support, current availability, authorization requirements, cost/limit estimates and evidence references. Keep public introduction separate from permission-gated detail. Filter exact compatibility and scope before semantic ranking. An advertised skill or credential is not verified performance or a grant.
+
+Use canonical route registries for human/API parity and explicit unavailable reasons. Retain the URL-only read baseline; richer protocols are selected by capability and host constraints. HTTP errors, JSON-RPC errors, redirects and no-content responses retain their protocol semantics. Linkset JSON uses application/linkset+json; an authorization_details request is not the granted policy.
+
+## Bounded Selection
+
+Track query scope, maximum fanout/depth, visited identities, timeout, freshness/revocation status, input constraints and expected result acceptance. Cache by exact schema/configuration/source revision and expiry. Recheck authorization at execution. A selected peer's failure requires effect reconciliation before alternative dispatch; discovery is not permission to spawn agents or select another model.
+
+## Implementation Gate
+
+Extend existing compatibility/workload evidence rather than require every deployment to adopt MCP, A2A, DIDs, SPIFFE or a global registry. Add cases for incompatible schemas, unavailable peers, expired evidence, unauthorized capability and duplicate failover effects before support claims. See roadmap M01.
+
+## Evidence Routing
+
+For original wording, review decisions and primary-source corrections, use the [reviewed report map](../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md#matm-capabilities). Current UAIX source and these scoped decisions govern implementation.
+
+## Capability Dimensions And Requirement Scope
+
+Describe transport, browser interaction, implemented profiles, resource behavior and tested evidence separately. Always name the level model when using L labels; no scalar rank implies every preceding feature, intelligence or authorization. Missing evidence means unverified. Self-declaration, observed behavior and trusted evidence require separate scope/freshness; a resource owner can require evidence for access.
+
+Distinguish core message interpretation, selected transport binding, public accessibility, local runtime rules and publication claims. Structural validity does not require philosophical agreement, and it does not grant execution authority. Preserve current required contract checks and exact protected anchors; proposed minimal-core/vector schemas are design work pending source/registry tests.
+
+## Peer Discovery And Caching
+
+Configured peers can use trusted local schemas and direct peer manifests without a mandatory online UAIX directory. DNS, mDNS, mirrors and discovery metadata are hints until their origin, integrity, freshness and authorized egress are checked. Proposed service names and extension fields need an explicit binding. Bound redirects and prevent credential forwarding across origins. Stale cache permission does not establish current resource authority; offline verification needs available trusted keys and an explicit revocation policy.
+
+## Engine-neutral discovery and agent interoperability
+
+AG-UI 1.0, MCP, A2A and experimental WebMCP are distinct adapter targets; actual callable tools must have versioned schemas, real enforcement, supported capability and independent verification. [Research section](../docs/project-types/reports/engine-neutral-discovery.html#adapters).
+
+## Public answer registry and evaluation
+
+Public answer registry is the only input to the bounded AG-UI adapter; full conformance remains a separate gate.
+
+[Focused strategy](../docs/project-types/reports/answer-registry-evaluation.html#protocol-gate).
+
+## Bounded AG-UI public answer pilot
+
+Bounded AG-UI 1.0 reference implemented in candidate .17: one public text request, lifecycle, state snapshot and text events over SSE. MCP now has a bounded modern pilot; A2A and WebMCP remain planned. Official schema suite and independent SDK pending.
+
+[Focused implementation strategy](../docs/project-types/reports/ag-ui-reference-pilot.html#profile).
+
+## Shared public knowledge and modern MCP reference
+
+MCP 2026-07-28 modern stateless reference profile implemented; AG-UI remains bounded 1.0 pilot. No initialization/ping or session support. Version/method/name parity, supported version error, fixed resources, resultType and modern errors. A2A/WebMCP remain planned.
+
+[Focused implementation strategy](../docs/project-types/reports/mcp-public-knowledge-pilot.html#protocol).
+
+## Public operation contracts — current implementation
+
+General modern MCP exposes public operations and fixed resources; AG-UI continues answer-only via shared operation. The separate setup profile is described below.
+
+[Focused implementation report](../docs/project-types/reports/public-operation-contracts.html#contracts).
+
+## Portable AI Memory Setup — current integration
+
+Setup-only MCP supports bounded modern 2026-07-28 and 2025-11-25 handshake profiles; general MCP stays modern only. Four setup operations reuse canonical wizard vocabulary, fixed starter references and host-local execution. No official conformance or client install claim.
+
+[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#operations).
+
+## Setup integration follow-up — 2026.12.06.21
+
+Portable plugin v0.1.1 explicitly declares anonymous MCP auth in the current documented extension. Standalone skill contains identical skill bytes and is published in this deployment candidate only; plugin archive remains outside website. Local registration and external publication require owner authorization. Include remote MCP in initial public submission. No free-form search or fetch added to setup-only endpoint; public general discovery exists, and client-side enum-only validation minimizes disclosure. No new routes or duplicated canonical config. Do not assume arbitrary Dropbox/Drive/GitHub write permissions; detect actual host capabilities.
+
+[Focused follow-up](../docs/project-types/reports/agent-memory-setup-followup.html#distribution).

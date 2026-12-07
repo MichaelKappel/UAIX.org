@@ -1,0 +1,644 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Creative Media Profiles | UAIX</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><nav aria-label="Documentation"><a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/index.html">Research index</a> · <a href="/docs/project-types/book-writing-priority.html">Book priority</a></nav><p class="eyebrow">UAIX · Research intake · 2026.12.06.4</p><h1>Creative Media Profiles</h1><p class="notice">This is a reviewed research edition of an independent report. Public-site observations describe the report-time public surface, not the local deployment. Proposed schemas, examples, prompts, code and test results are research inputs, not adopted requirements or proof of production behavior. Prototype results are reported by the author, not independently reproduced here. Missing private-source access was outside the research assignment and is not an actionable blocker. Original integration manifests and embedded illustrations are retained only in the private provenance archive.</p><h2 id="sections">Key sections</h2><ul><li><a href="#taxonomy">Creative taxonomy extensions</a></li><li><a href="#modules">Reusable media modules</a></li><li><a href="#verification">Media checks and rights</a></li><li><a href="#tool-limits">Unavailable rendering capabilities</a></li><li><a href="#mixed">Book illustration and mixed media</a></li></ul><h2 id="review">Review disposition</h2><p>Retain substantive design and verification proposals for integration review. Discard source-access prerequisites; preserve real technical evidence limits. Do not execute report examples or adopt new required records without review.</p><h2><strong>1. Baseline Inspection, Current Defects, and Design Decisions</strong></h2>
+<h3><strong>1.1 Baseline Reference and Inspected Surfaces</strong></h3>
+<p>To ground all interfaces in active UAIX conventions rather than conjecture, Agent 05 inspected public canonical UAIX.org records covering the UAI-1 v1.0 envelope and standards fit2, the complete .uai typed-file taxonomy and required-file scopes5, the .uaix Draft v0.1 container and manifest contract3, the AI Memory Setup URL Builder (UAIX-TOOL-6477) including its loops default-on rule and Create vs. Update prompt semantics7, Agent File Handoff intake governance8, Project Handoff boundaries9, and the public roadmap12. Automated direct fetch of https://uaix.org/en-us/tools/ai-memory-package-wizard/ returned access-restricted13, though indexed public excerpts confirmed its starter families—including Creative Partner Memory (uai-creative-partner-memory-starter.zip)—and its local-only, no-repository-write support boundary13.</p>
+<h3><strong>1.2 Baseline Defects Identified for Creative and Media Projects</strong></h3>
+<p>Inspection of the public UAIX records and documented pilot surfaces exposes six concrete defects that currently degrade non-software creative workflows:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Defect ID</th>
+  <th style="text-align:left">Surface / Path</th>
+  <th style="text-align:left">Observed Behavior or Gap</th>
+  <th style="text-align:left">Impact on Creative &amp; Media Users</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>DEF-05-01</strong></td>
+  <td style="text-align:left">https://uaix.org/en-us/tools/ai-memory-setup-url-builder/ (Create Prompt Composer) &amp; assets/js/ai-memory-setup-url-builder.js</td>
+  <td style="text-align:left">The documented Create prompt instructs receiving agents to inspect a repository deeply, infer the actual tech stack, and populate architecture.uai and coding-standards.uai from repository evidence7.</td>
+  <td style="text-align:left">Forces non-code projects (?project=art&amp;code=no) into software repository assumptions or causes startup failures when no codebase exists.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-05-02</strong></td>
+  <td style="text-align:left">assets/project-types/project-types.json (architecture) vs. .uai/architecture.uai5</td>
+  <td style="text-align:left">Pilot project type ID architecture (built-environment spatial design) collides semantically with .uai/architecture.uai, which UAIX defines strictly for code-bearing software architecture and system modules5.</td>
+  <td style="text-align:left">Conflates spatial design with software modules and creates risk of implying AI authority over licensed construction documents.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-05-03</strong></td>
+  <td style="text-align:left">.uai file taxonomy3 &amp; canonical starter bundles</td>
+  <td style="text-align:left">Existing non-code support includes .uai/style.uai, .uai/constraints.uai, and uai-creative-partner-memory-starter.zip5, but lacks typed records for continuity, external-pointer asset lineage, rights/likeness consent, and export specs.</td>
+  <td style="text-align:left">Encourages unstructured dumping into context.uai or embedding binary media inside .uai/ packages, violating pointer-and-hash discipline.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-05-04</strong></td>
+  <td style="text-align:left">Pilot code-scope handling (code=no vs. workspace scripts)</td>
+  <td style="text-align:left">Without executable-file detection, a creator choosing ?project=3d,animation&amp;code=no while storing Blender Python rigs (.py) or OSL shaders (.osl) can silently waive code-bearing verification.</td>
+  <td style="text-align:left">Violates the shared UAIX invariant that code=no must never waive checks for actual executable code.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-05-05</strong></td>
+  <td style="text-align:left">Verification &amp; approval contract (.uai/test-plan.uai5)</td>
+  <td style="text-align:left">Current verification templates target software test suites and do not separate measurable media checks (DPI, LUFS, EBU R37 sync, glTF/USD schema) from subjective human aesthetic review or legal rights clearance.</td>
+  <td style="text-align:left">Risks agents treating passing technical metrics or self-generated metadata as artistic approval or licensing clearance.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-05-06</strong></td>
+  <td style="text-align:left">Legacy platform references inventoried in public docs</td>
+  <td style="text-align:left">Public UAIX.org roadmap text still mentions a retired publishing platform publishing workflow12, and official NuGet client documentation shows /wp-json/uaix/v1/validate14.</td>
+  <td style="text-align:left">Logged strictly as an inventory item for reviewed migration; Agent 05 introduces zero retired platform dependencies.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>1.3 Design Decisions, Alternatives Considered, and Implementation Scope</strong></h3>
+<p>To uphold UAIX's closed required-file-set contract while making creative workflows practical from early ideation to licensed delivery, Agent 05 evaluated concrete architectural alternatives across taxonomy, memory shape, asset storage, and approval enforcement:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Decision Area</th>
+  <th style="text-align:left">Chosen Design</th>
+  <th style="text-align:left">Alternative Considered &amp; Reason Rejected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Missing Disciplines</strong></td>
+  <td style="text-align:left">Propose 4 new stable IDs (comics, sound-design, motion-graphics, performance) and model game-art and mixed-media as subprofiles over multi-type composition.</td>
+  <td style="text-align:left">Creating top-level IDs for all 6 candidates was rejected because game-art duplicates the existing game ID and mixed-media creates a vague catch-all that obscures medium-specific verification rules.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Creative Memory Shape</strong></td>
+  <td style="text-align:left">Reuse 17 existing .uai files and add 6 consolidated typed records (creative-direction.uai, creative-continuity.json, creative-production-plan.json, asset-inventory.json, rights-and-consent.json, export-specs.json).</td>
+  <td style="text-align:left">Generating one .uai file per creative field (e.g., separate files for screenplay, storyboard, shot list, stems, LUTs, credits) was rejected because it violates UAIX's anti-bloat rule and inflates startup token budgets.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Large Binary Media</strong></td>
+  <td style="text-align:left">Pointer-and-hash references only (uri + SHA-256) in asset-inventory.json, schema-rejecting inline data: URIs.</td>
+  <td style="text-align:left">Embedding compressed previews or base64 assets inside .uaix ZIPs was rejected because it breaks text-first reviewability, bloats handoff bundles, and risks accidental distribution of unredacted masters.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Code-Scope Escalation</strong></td>
+  <td style="text-align:left">Scan workspace extensions (.py, .osl, .vex, .mel, .glsl, .js, etc.) and override code=no automatically when scripts exist.</td>
+  <td style="text-align:left">Trusting user-declared code=no blindly was rejected because creative pipelines (Blender, Houdini, After Effects, Max/MSP) routinely embed executable code that requires .uai/coding-standards.uai and automated tests.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Subjective &amp; Legal Sign-Off</strong></td>
+  <td style="text-align:left">Enforce named human approverId + signedUtc gates and actively warn/ignore &quot;autoApproved&quot;: true generated metadata.</td>
+  <td style="text-align:left">Allowing automated QA plugins or LLM critiques to flip approval status was rejected because creative preference and legal clearance are non-delegable human authorities.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Deliverable</th>
+  <th style="text-align:left">Status</th>
+  <th style="text-align:left">Scope Boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">12-type audit &amp; taxonomy extension proposal</td>
+  <td style="text-align:left"><strong>proposal</strong></td>
+  <td style="text-align:left">Requires shared registry review (IR-05-01).</td>
+</tr>
+<tr>
+  <td style="text-align:left">Reusable JSON Schema (CreativeMediaDomainModuleV01) &amp; 12 domain module specs</td>
+  <td style="text-align:left"><strong>prototype</strong></td>
+  <td style="text-align:left">Draft 2020-12 schema validated in sandbox1; ready to commit under owned assets/project-types/modules/creative-media/.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Shared Creative Memory Schema (CreativeMemoryPackV01) &amp; 6 typed record specs</td>
+  <td style="text-align:left"><strong>prototype</strong></td>
+  <td style="text-align:left">Draft 2020-12 schema validated in sandbox1; closed-file-set registration requires protocol-owner approval (IR-05-04).</td>
+</tr>
+<tr>
+  <td style="text-align:left">Medium verification, rights framework, and 6 walkthroughs</td>
+  <td style="text-align:left"><strong>proposal</strong></td>
+  <td style="text-align:left">Ready for documentation/wizard prompt integration (IR-05-02, IR-05-05).</td>
+</tr>
+<tr>
+  <td style="text-align:left">Synthetic fixtures &amp; 11-test Python reference validator</td>
+  <td style="text-align:left"><strong>prototype</strong></td>
+  <td style="text-align:left">Executed in Python 3.11.8 (11 run, 11 passed, 0 failed)1.</td>
+</tr>
+</tbody>
+</table>
+<span id="taxonomy"></span><h2><strong>2. Audit of the 12 Existing Creative Types and Proposed Taxonomy Extensions</strong></h2>
+<h3><strong>2.1 Audit of the 12 Owned Pilot IDs</strong></h3>
+<p>The 43 stable pilot project type IDs include two creative/media clusters totaling 12 IDs: six under <strong>Art/Design</strong> (art, illustration, photography, design, 3d, architecture) and six under <strong>Video/Audio</strong> (video, film, animation, music, podcast, audio). Programmatic verification confirmed that all 12 IDs belong to the 43-ID pilot set with consistent lowercase slug syntax1.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Pilot ID</th>
+  <th style="text-align:left">Cluster</th>
+  <th style="text-align:left">Current Strengths in Pilot</th>
+  <th style="text-align:left">Primary Gaps Addressed by Agent 05</th>
+  <th style="text-align:left">Default Code Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">art</td>
+  <td style="text-align:left">Art/Design</td>
+  <td style="text-align:left">Broad anchor for fine art, digital painting, and commissions.</td>
+  <td style="text-align:left">Lacks progressive brief tiers, original-vs-print lineage, and explicit human aesthetic sign-off gates.</td>
+  <td style="text-align:left">no</td>
+</tr>
+<tr>
+  <td style="text-align:left">illustration</td>
+  <td style="text-align:left">Art/Design</td>
+  <td style="text-align:left">Separates narrative, editorial, and commercial drawing from gallery fine art.</td>
+  <td style="text-align:left">Needs style-bible continuity, print vs. digital color profiles (CMYK/sRGB), and publishing layout handoffs.</td>
+  <td style="text-align:left">no</td>
+</tr>
+<tr>
+  <td style="text-align:left">photography</td>
+  <td style="text-align:left">Art/Design</td>
+  <td style="text-align:left">Distinct capture-first discipline with clear RAW-to-export lineage.</td>
+  <td style="text-align:left">Lacks RAW negative integrity checks, EXIF/IPTC/C2PA provenance rules, and model/property release tracking.</td>
+  <td style="text-align:left">no</td>
+</tr>
+<tr>
+  <td style="text-align:left">design</td>
+  <td style="text-align:left">Art/Design</td>
+  <td style="text-align:left">Covers graphic, brand, packaging, editorial, and UI visual systems.</td>
+  <td style="text-align:left">Needs print preflight (PDF/X-4, bleed, font embedding), brand token continuity, and handoff separation from website/software.</td>
+  <td style="text-align:left">optional</td>
+</tr>
+<tr>
+  <td style="text-align:left">3d</td>
+  <td style="text-align:left">Art/Design</td>
+  <td style="text-align:left">Captures modeling, look-dev, CAD/asset creation, and rendering.</td>
+  <td style="text-align:left">Must handle hybrid code-bearing pipelines (Python/VEX/OSL scripts), glTF-Validator/usdchecker checks, and native DCC master preservation.</td>
+  <td style="text-align:left">optional</td>
+</tr>
+<tr>
+  <td style="text-align:left">architecture</td>
+  <td style="text-align:left">Art/Design</td>
+  <td style="text-align:left">Recognizes built-environment spatial design as a core creative discipline.</td>
+  <td style="text-align:left"><strong>High-risk ambiguity:</strong> Must explicitly disambiguate from software .uai/architecture.uai and from licensed Architect of Record (AOR) stamping/construction authorization15.</td>
+  <td style="text-align:left">optional</td>
+</tr>
+<tr>
+  <td style="text-align:left">video</td>
+  <td style="text-align:left">Video/Audio</td>
+  <td style="text-align:left">Broad container for commercial, documentary, social, and corporate video.</td>
+  <td style="text-align:left">Needs delivery spec matrices (aspect, fps, loudness, captions), OTIO timeline pointers, and multi-type music/design composition.</td>
+  <td style="text-align:left">no</td>
+</tr>
+<tr>
+  <td style="text-align:left">film</td>
+  <td style="text-align:left">Video/Audio</td>
+  <td style="text-align:left">Distinguishes scripted/narrative cinema workflows (screenplay, shot list, dailies, IMF/DCP).</td>
+  <td style="text-align:left">Needs screenplay/storyboard/shot-list linkage, scene continuity ledger, and performer likeness/digital-replica consent tracking18.</td>
+  <td style="text-align:left">no</td>
+</tr>
+<tr>
+  <td style="text-align:left">animation</td>
+  <td style="text-align:left">Video/Audio</td>
+  <td style="text-align:left">Captures frame-by-frame, rigged 2D/3D, and stop-motion pipelines.</td>
+  <td style="text-align:left">High continuity sensitivity (character turnarounds, rigs, palettes) plus frequent procedural code/scripting requiring code-scope escalation.</td>
+  <td style="text-align:left">optional</td>
+</tr>
+<tr>
+  <td style="text-align:left">music</td>
+  <td style="text-align:left">Video/Audio</td>
+  <td style="text-align:left">Covers composition, arrangement, recording, mixing, and mastering.</td>
+  <td style="text-align:left">Needs score/tempo/key memory, DAW project vs. stem vs. master lineage, streaming LUFS/true-peak specs, and master/publishing/sample licensing.</td>
+  <td style="text-align:left">optional</td>
+</tr>
+<tr>
+  <td style="text-align:left">podcast</td>
+  <td style="text-align:left">Video/Audio</td>
+  <td style="text-align:left">Distinct spoken-word episodic production and RSS/video distribution.</td>
+  <td style="text-align:left">Needs episode rundown, guest consent releases, Apple Podcasts/AES TD1008 loudness targets, WCAG 2.2 transcripts, and editorial/publication approval gates21.</td>
+  <td style="text-align:left">no</td>
+</tr>
+<tr>
+  <td style="text-align:left">audio</td>
+  <td style="text-align:left">Video/Audio</td>
+  <td style="text-align:left">Covers non-music, non-podcast audio (audiobooks, narration, restoration, field recording).</td>
+  <td style="text-align:left">Needs ACX RMS/noise-floor specs alongside LUFS workflows, clean capture provenance, and voice-cloning/replica prohibition guardrails21.</td>
+  <td style="text-align:left">optional</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>2.2 Evaluation of Missing Creative Disciplines</strong></h3>
+<p>Adding new top-level IDs indiscriminately fragments onboarding and duplicates maintenance surfaces. Agent 05 evaluated six candidate missing disciplines against three strict tests: whether the discipline has a distinct primary artifact grammar, whether it enforces distinct objective verification or rights gates, and whether composing two existing pilot IDs already models it cleanly. Programmatic verification confirmed zero slug collisions between the four proposed new IDs and all 43 existing pilot IDs1.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Candidate Discipline</th>
+  <th style="text-align:left">Recommendation</th>
+  <th style="text-align:left">Classification</th>
+  <th style="text-align:left">Reasoning and Pilot Composition Strategy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>comics</strong></td>
+  <td style="text-align:left"><strong>Add new stable ID</strong></td>
+  <td style="text-align:left">proposed_new_id</td>
+  <td style="text-align:left">Sequential art relies on page-turn pacing, panel/gutter geometry, speech-balloon lettering layers, script-to-thumbnail breakdowns, and dual print/vertical-scroll (webtoon) formats that neither illustration nor book models natively.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>sound-design</strong></td>
+  <td style="text-align:left"><strong>Add new stable ID</strong></td>
+  <td style="text-align:left">proposed_new_id</td>
+  <td style="text-align:left">Sound designers manage Foley, SFX libraries, picture-locked SMPTE timecode cue sheets, spatial/Atmos stems, and game audio middleware (Wwise/FMOD)—fundamentally distinct from tonal music composition or general audio editing.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>motion-graphics</strong></td>
+  <td style="text-align:left"><strong>Add new stable ID</strong></td>
+  <td style="text-align:left">proposed_new_id</td>
+  <td style="text-align:left">Kinetic typography, broadcast packages, lower-thirds, and template-driven comps (After Effects/Cavalry/C4D expressions) combine graphic design rules with frame-rate timing and parameterized expression code, distinct from character-driven animation.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>performance</strong></td>
+  <td style="text-align:left"><strong>Add new stable ID</strong></td>
+  <td style="text-align:left">proposed_new_id</td>
+  <td style="text-align:left">Live theater, concerts, dance, spoken word, and physical installations require stage plots, lighting/sound cue sheets, rehearsal callbooks, venue technical riders, and live-recording performer rights—unrepresented in any current pilot ID.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>game-art</strong></td>
+  <td style="text-align:left"><strong>Subprofile + multi-type composition</strong></td>
+  <td style="text-align:left">proposed_subprofile</td>
+  <td style="text-align:left">Avoids duplicating the existing game ID. Modeled via ?project=art,game, ?project=3d,game, or ?project=illustration,game with an optional subprofile=game-art overlay adding real-time budgets (triangle count, LODs, draw calls, ORM texture packing, shader code triggers).</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>mixed-media</strong></td>
+  <td style="text-align:left"><strong>Subprofile + multi-type composition</strong></td>
+  <td style="text-align:left">proposed_subprofile</td>
+  <td style="text-align:left">Avoids creating a vague catch-all ID that hides medium-specific verification. Modeled via UAIX's existing primary + additional IDs (e.g., ?project=art,audio&amp;code=no or ?project=video,music,design) plus a mixed-media coordination tag for cross-medium assembly rules.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>2.3 Disambiguation of Built-Environment Architecture from Software and Construction Authority</strong></h3>
+<p>In UAIX, architecture requires a strict two-way boundary to eliminate both technical file-routing collisions and professional-liability hazards. First, the pilot ID architecture denotes <strong>built-environment, interior, landscape, urban, or spatial design</strong> (concept studies, massing models, schematic drawings, material boards, spatial visualizations). It must never auto-load .uai/architecture.uai—which UAIX reserves strictly for code-bearing software architecture and module boundaries5—unless the spatial design workspace actually contains executable code (such as Grasshopper Python/C# scripts, Revit API add-ins, or BIM automation), in which case code-bearing rules attach strictly to those scripts.<br />
+Second, built-environment conceptual design must be explicitly separated from physical construction authorization and professional licensure. Standard industry contract structures—such as AIA Contract Documents B111-2022, which separates Design Architect services from the <strong>Architect of Record (AOR)</strong>—and U.S. state licensing frameworks (as summarized in NCARB Model Rules commentary and forensic/legal architecture guides) establish that only a state-licensed AOR exercising direct &quot;responsible control&quot; may sign and seal construction documents for permitting, while licensed <strong>Engineers of Record (EOR)</strong> must independently seal structural, mechanical, electrical, and civil engineering sheets15. Accordingly, the architecture profile mandates in its boundaries.doesNotGrant contract that UAIX packages and AI agents never grant licensure, building-code compliance certification, structural or life-safety validation, or construction/permitting authorization. All UAIX architectural outputs are classified as pre-permit conceptual, schematic, or coordination artifacts pending licensed human AOR and EOR review.</p>
+<span id="modules"></span><h2><strong>3. Reusable Domain Module Schema and 12 Discipline Modules</strong></h2>
+<h3><strong>3.1 Pilot-Compatible Domain Module Schema</strong></h3>
+<p>To remain compatible with the pilot's assets/project-types/project-types.json and registry.js without editing shared registry or validator code, Agent 05 defines an externalizable JSON Schema (https://uaix.org/schemas/proposed/creative-media-module.v0.1.schema.json) validated cleanly against JSON Schema Draft 2020-12 (Draft202012Validator.check_schema)1. Every creative module enforces two non-negotiable invariants directly in schema constraints: &quot;assumesMediaTool&quot;: { &quot;const&quot;: false } and &quot;assumesRenderCapability&quot;: { &quot;const&quot;: false }1.</p>
+<p>JSON<br />
+{<br />
+&quot;$schema&quot;: &quot;https://json-schema.org/draft/2020-12/schema&quot;,<br />
+&quot;$id&quot;: &quot;https://uaix.org/schemas/proposed/creative-media-module.v0.1.schema.json&quot;,<br />
+&quot;title&quot;: &quot;UAIX Proposed Creative Media Domain Module v0.1&quot;,<br />
+&quot;type&quot;: &quot;object&quot;,<br />
+&quot;required&quot;: [<br />
+&quot;id&quot;, &quot;category&quot;, &quot;status&quot;, &quot;pilotCompatible&quot;, &quot;title&quot;, &quot;purpose&quot;,<br />
+&quot;defaultCodeScope&quot;, &quot;audiences&quot;, &quot;landingPage&quot;, &quot;setupQuestions&quot;,<br />
+&quot;artifactRoles&quot;, &quot;workflowStages&quot;, &quot;agentPromptContract&quot;,<br />
+&quot;reviewCriteria&quot;, &quot;handoffExample&quot;, &quot;boundaries&quot;<br />
+],<br />
+&quot;properties&quot;: {<br />
+&quot;id&quot;: { &quot;type&quot;: &quot;string&quot;, &quot;pattern&quot;: &quot;^[a-z0-9-]+$&quot; },<br />
+&quot;category&quot;: { &quot;type&quot;: &quot;string&quot;, &quot;enum&quot;: [&quot;art-design&quot;, &quot;video-audio&quot;] },<br />
+&quot;status&quot;: { &quot;type&quot;: &quot;string&quot;, &quot;enum&quot;: [&quot;pilot_audit_extension&quot;, &quot;proposed_new_id&quot;] },<br />
+&quot;pilotCompatible&quot;: { &quot;type&quot;: &quot;boolean&quot; },<br />
+&quot;defaultCodeScope&quot;: { &quot;type&quot;: &quot;string&quot;, &quot;enum&quot;: [&quot;no&quot;, &quot;optional&quot;] },<br />
+&quot;setupQuestions&quot;: {<br />
+&quot;type&quot;: &quot;object&quot;,<br />
+&quot;required&quot;: [&quot;tier1_ideation_core&quot;, &quot;tier2_production_specs&quot;, &quot;tier3_governance_delivery&quot;]<br />
+},<br />
+&quot;agentPromptContract&quot;: {<br />
+&quot;type&quot;: &quot;object&quot;,<br />
+&quot;required&quot;: [&quot;assumesMediaTool&quot;, &quot;assumesRenderCapability&quot;, &quot;createModeRules&quot;, &quot;updateModeRules&quot;, &quot;noToolFallback&quot;],<br />
+&quot;properties&quot;: {<br />
+&quot;assumesMediaTool&quot;: { &quot;const&quot;: false },<br />
+&quot;assumesRenderCapability&quot;: { &quot;const&quot;: false }<br />
+}<br />
+}<br />
+}<br />
+}<br />
+{<br />
+&quot;assetId&quot;: &quot;gen-draft-01&quot;,<br />
+&quot;role&quot;: &quot;concept_lighting_study&quot;,<br />
+&quot;derivativeClass&quot;: &quot;generated_draft&quot;,<br />
+&quot;uri&quot;: &quot;file://studio/drafts/harbor_dusk_study_01.png&quot;,<br />
+&quot;sha256&quot;: &quot;8b7d4c9e3f1a2b0d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d&quot;,<br />
+&quot;parentAssetId&quot;: null,<br />
+&quot;present&quot;: true,<br />
+&quot;generationProvenance&quot;: {<br />
+&quot;digitalSourceType&quot;: &quot;http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia&quot;,<br />
+&quot;tool&quot;: &quot;external-human-operated-generator&quot;,<br />
+&quot;model&quot;: &quot;example-diffusion-vX&quot;,<br />
+&quot;seed&quot;: 424242,<br />
+&quot;reproducibilityClaim&quot;: &quot;non_deterministic_stochastic&quot;<br />
+},<br />
+&quot;rights&quot;: {<br />
+&quot;licenseStatus&quot;: &quot;restricted_internal&quot;,<br />
+&quot;consentStatus&quot;: &quot;not_applicable&quot;,<br />
+&quot;attributionRequired&quot;: false,<br />
+&quot;attributionText&quot;: null<br />
+}<br />
+}</p>
+<span id="verification"></span><h2><strong>5. Verification by Medium, Quantitative Standards, and Rights Governance</strong></h2>
+<h3><strong>5.1 Separating Objective Technical Checks from Subjective Human Judgment</strong></h3>
+<p>A foundational UAIX invariant is that <strong>human creative preferences must never be confused with factual or automated test results</strong>, and <strong>no generated metadata record may ever mark artistic quality or licensing approved</strong>. Agent 05 operationalizes this boundary through three sequential verification gates: <strong>Gate 1 (Objective Technical Verification)</strong> runs deterministic measurements against explicit delivery specifications (resolution, ICC color profile, PDF/X-4, glTF-Validator/usdchecker, fractional frame rate, LUFS/dBTP, EBU R37 sync, WCAG captions/transcripts, SHA-256 lineage); <strong>Gate 2 (Rights, Consent, and Safety Verification)</strong> enforces human/legal confirmation of licenses, chain-of-title, model/property/guest releases, digital-replica consent boundaries, confidentiality, and prior-version preservation; and <strong>Gate 3 (Subjective Artistic and Editorial Review)</strong> captures human creative authority via a named approverId and signedUtc timestamp, actively ignoring self-certifying AI quality scores or &quot;autoApproved&quot;: true metadata with a logged warning1.<br />
+Two subtleties in the standards above directly govern how UAIX creative prompts prevent expensive post-production errors. First, loudness targets vary sharply by medium and authority: Spotify's official -14 LUFS guidance applies to <em>music</em> playback normalization (with -2 dBTP headroom recommended for masters louder than -14 LUFS) rather than acting as a mandatory podcast upload rule, whereas Apple Podcasts publishes -16 LKFS ±1 dB (stereo, -1 dBTP) under ITU-R BS.1770-5 and rejects single-channel WAV/FLAC uploads to Apple Podcasts Connect21. Targets for Apple Music Sound Check (-16 LUFS) and YouTube (-14 LUFS, turn-down only) are industry-observed practices rather than official published platform specs21. Second, lip-sync sign conventions invert across tools: ITU-R BT.1359-1 defines positive values (+) as sound advanced ahead of picture and negative values (-) as sound delayed, whereas several NLEs display clips slipped later as positive29. UAIX verification records therefore require stating sync direction explicitly in words (audio_early vs. audio_late) alongside signed milliseconds, and checking both the start and end of a program to detect clock drift (such as a ~1,000 ppm / 3.6 s-per-hour error caused by a 23.976 vs. 24 fps pull-down mismatch)29.</p>
+<h3><strong>5.2 Medium-by-Medium Verification Matrix</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Medium Cluster</th>
+  <th style="text-align:left">Objective / Measurable Checks (Gate 1)</th>
+  <th style="text-align:left">Rights, Consent &amp; Preservation Checks (Gate 2)</th>
+  <th style="text-align:left">Subjective Creative Gates (Gate 3 — Human Only)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>2D Art, Illustration, Photography, Design</strong></td>
+  <td style="text-align:left">Pixel dimensions, aspect ratio, PDF/X-4 (ISO 15930-7:2010) or PDF/X-1a (ISO 15930-4) conformance31, embedded fonts, color space &amp; ICC profile (sRGB/Display P3 for screen; printer-specified CMYK profile such as FOGRA39, GRACoL 2006, or SWOP for press33). Standard commercial prepress guides further recommend 300 DPI continuous-tone / 1200 DPI line-art resolution, 3 mm bleed with crop marks, and CMYK total ink limits (≤300% coated / ≤260% uncoated), subject to the printer's spec sheet33. Verify non-destructive RAW/layered master SHA-256 presence.</td>
+  <td style="text-align:left">Chain-of-title &amp; license clearance for stock, textures, and fonts; signed model &amp; property releases for photography; C2PA / IPTC DigitalSourceType disclosure where generative AI is used35; read-only preservation of RAW negatives and prior versions.</td>
+  <td style="text-align:left">Composition, lighting mood, color harmony, brushwork/craft, narrative fit, physical press-proof sign-off, brand identity approval.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>3D &amp; Architecture</strong></td>
+  <td style="text-align:left">Khronos glTF-Validator zero errors (glTF 2.0 JSON schema, accessor bounds, NaN/unit-quaternion checks, tangents, normalized skin weights37); OpenUSD usdchecker validation (upAxis, metersPerUnit, defaultPrim40); real-world unit scale consistency; PBR texture slot &amp; ORM channel packing; normal-map green-channel convention (note: spec-valid glTF can still have inverted normals, wrong units, or swapped textures, so visual QA remains mandatory37); native DCC master preservation; automated script tests when code exists.</td>
+  <td style="text-align:left">Third-party 3D asset/HDRI/texture licensing; scan subject consent; for architecture: mandatory non-licensure boundary and explicit handoff to licensed AOR/EOR before permitting or construction15; zero AI building-code certification claims.</td>
+  <td style="text-align:left">Silhouette, topology flow, material/shader look-dev, lighting atmosphere, spatial experience, client program alignment.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Video, Film, Animation</strong></td>
+  <td style="text-align:left">Container/codec/bit-depth &amp; color pipeline (Rec. 709 SDR / Rec. 2020 PQ HDR / SMPTE ST 2067 IMF App 2E for major streaming delivery43); exact fractional frame rates (24000/1001 = 23.976, 30000/1001 = 29.97, 60000/1001 = 59.9429); A/V sync within EBU R37 (+5/-15 ms per stage; +40/-60 ms end-to-end), ATSC IS-191 (+15/-45 ms), or film ±22 ms, plus start-vs-end clock-drift check29; .otio editorial link integrity47; zero continuity-ledger conflicts1; W3C WCAG 2.2 SC 1.2.2 prerecorded captions (Level A) and SC 1.2.3/1.2.5 audio description (Level A/AA)22.</td>
+  <td style="text-align:left">Full chain-of-title; music sync &amp; master licenses; location/artwork clearances; <strong>SAG-AFTRA digital-replica &amp; synthetic-performer informed consent</strong> (project-specific, clear and conspicuous, separately signed18; per legal/industry summaries of the 2026 TV/Theatrical and TV Animation agreements, performer consent is also required for AI foreign-language voice dubbing on productions and contracts commencing on/after July 1, 202719); state likeness statutes (e.g., NY General Obligations Law § 5-302, TN ELVIS Act19); distributor E&amp;O documentation19.</td>
+  <td style="text-align:left">Acting/performance, directorial pacing, edit rhythm, cinematography/color grade aesthetics, character appeal, audience emotional impact, final-cut sign-off.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Music, Podcast, Audio</strong></td>
+  <td style="text-align:left">Integrated loudness &amp; True Peak (ITU-R BS.1770 / EBU R128 / AES TD1008): Spotify Music -14 LUFS / -1 dBTP (-2 dBTP if &gt; -14 LUFS)27; industry-reported Apple Music -16 LUFS / -1 dBTP28; Apple Podcasts -16 LUFS ±1 stereo / -19 LUFS mono convention, -1 dBTP (plus 2-channel stereo WAV/FLAC for Apple Podcasts Connect21); AES TD1008 speech -18 LUFS21; EBU R128 broadcast -23 LUFS ±0.528; ATSC A/85 -24 LKFS21; Netflix -27 LKFS ±2 dialog-gated / -2 dBTP28; ACX audiobooks -23 to -18 dB RMS, -3 dB peak, -60 dB RMS noise floor21; re-measure after <em>any</em> editorial cut26; 24-bit/48 kHz stems for video43; WCAG 2.2 SC 1.2.1 full text transcript for audio-only podcasts22.</td>
+  <td style="text-align:left">Co-writer publishing &amp; master splits; sample clearances; guest appearance &amp; voice release; explicit anti-voice-cloning boundary (requiring signed permission before any vocal digital replica23); confidentiality/NDA respect for unreleased recordings; lossless DAW &amp; multitrack preservation.</td>
+  <td style="text-align:left">Musicality, arrangement dynamics, vocal intimacy, stereo/spatial balance, conversational naturalness, editorial accuracy, host/artist/label release sign-off.</td>
+</tr>
+</tbody>
+</table>
+<span id="tool-limits"></span><h3><strong>5.3 Handling Agents Without Media or Rendering Tools</strong></h3>
+<p>A recurring failure mode in AI creative pipelines is an agent pretending to inspect visual, acoustic, or motion outputs it cannot perceive or render. Every Agent 05 module enforces explicit capability reflection via agentCapabilities (modalities, canRender, canGenerateMedia)1. A <strong>text-only agent</strong> (modalities: [&quot;text&quot;], canRender: false) remains genuinely useful for structuring briefs, editing scripts, auditing continuity JSON, checking .otio manifests, verifying asset SHA-256 lineage, maintaining rights ledgers, and reviewing objective metric logs exported by external tools (ffmpeg, gltf_validator, LUFS meters), while deterministically emitting render_execution_pending_capable_tool_or_human and medium-specific inspection pending states (video_playback_and_motion_check_pending_capable_tool_or_human, audible_mix_and_sync_check_pending_capable_tool_or_human, 3d_viewport_geometry_check_pending_capable_tool_or_human)1. Similarly, an <strong>image-only agent</strong> (modalities: [&quot;text&quot;, &quot;image_inspection&quot;]) assigned to film or animation records still_frame_or_storyboard_inspection_supported for turnarounds and storyboard panels while holding motion playback, frame pacing, audio mix, and lip-sync strictly pending a capable tool or human reviewer1.</p>
+<h2><strong>6. Six End-to-End Walkthroughs and Before/After Prompt Comparison</strong></h2>
+<h3><strong>6.1 Before/After Worked Example: Pilot Baseline vs. Agent 05 Creative Prompt</strong></h3>
+<p>The worked example below compares the current documented Setup URL Builder Create prompt behavior7 against Agent 05's proposed creative-media prompt contract for ?project=art&amp;code=no.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Dimension</th>
+  <th style="text-align:left">Baseline Pilot Behavior (Before)</th>
+  <th style="text-align:left">Agent 05 Creative-Media Behavior (After — Proposed)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Setup URL</strong></td>
+  <td style="text-align:left">.../ai-memory-package-wizard/?project=art&amp;code=no</td>
+  <td style="text-align:left">Identical shareable URL (?project=art&amp;code=no); custom free text remains strictly local-only and never serialized into URLs.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Create Prompt First Action</strong></td>
+  <td style="text-align:left"><em>&quot;Inspect the repository deeply, infer the actual tech stack, populate architecture.uai and coding-standards.uai from repository evidence...&quot;</em>7</td>
+  <td style="text-align:left"><em>&quot;Verify workspace contains no executable scripts (code=no confirmed). Do not create coding-standards.uai or software architecture.uai. Initialize .uai/creative-direction.uai (leaving unknown Tier 2/3 fields open), .uai/asset-inventory.json (URI + SHA-256 pointers only), and .uai/rights-and-consent.json. Do not assume image-generation or rendering tools exist.&quot;</em></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Verification &amp; Sign-Off</strong></td>
+  <td style="text-align:left">Generic software test-suite prompt; risk of treating generated metadata as passing QA.</td>
+  <td style="text-align:left">Separates Gate 1 (300 DPI, CMYK ICC profile, layered master present) from Gate 2 (rights/attribution verified) and Gate 3 (explicit human artisticQuality &amp; publicationRelease sign-off required).</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>6.2 Six Concrete Walkthroughs from Landing to Handoff</strong></h3>
+<p>All six walkthroughs preserve UAIX Setup URL Builder invariants: <strong>Create and Update carry the identical shareable setup URL</strong>, loops defaults on (unless loops=0 is explicitly set for one-shot work), and custom free text remains strictly local-only7.</p>
+<h4><strong>Walkthrough 1: Art Commission (?project=art&amp;code=no)</strong></h4>
+<p>An independent painter opens the art landing page (<em>&quot;Keep your artistic direction, masters, and revisions intact across every session&quot;</em>), selects <em>Start Art Memory Setup</em>, enters Tier 1 details (coastal dusk digital oil commission for a private collector with two owned mood-photo pointers), leaves Tier 2 canvas size provisional (24x36 in TBD), and enters Tier 3 collector identity with a single-print personal-use license boundary. In <strong>Create mode</strong>, the prompt directs the agent to verify zero executable code in the workspace (omitting software .uai records), initialize .uai/creative-direction.uai and .uai/style.uai with unknown Tier 2 fields left open, hash the external reference pointers into .uai/asset-inventory.json, and leave humanApprovals.artisticQuality set to pending. In <strong>Update mode</strong> (Revision 2 → 3), the prompt shifts to read .uai/startup-packet.uai and .uai/decisions.uai first, preserve locked palette and collector license boundaries, register commission_master_v3.psd (editable_master) without overwriting v2, and add the finalized 300 DPI / CMYK-GRACoL2006 spec to .uai/export-specs.json. At <strong>Handoff</strong> to the print shop, the package transfers .uai/receiver-brief.uai, .uai/export-specs.json, and the SHA-256 pointer to commission_print_v3.tiff (parentAssetId: orig-01), reporting Gate 1 preflight pass while explicitly holding physical press-proof and collector artistic approval pending.</p>
+<h4><strong>Walkthrough 2: Storyboard-to-Film Project with a No-Media-Tool Agent (?project=film&amp;code=no)</strong></h4>
+<p>An independent director selects film (code=no), records Tier 1 parameters (12-minute dramatic short, 23.976 fps, festival and streaming release), attaches external pointers to script_v4.fountain and a storyboard PDF, and declares in Tier 3 that the receiving agent is <strong>text-only (modalities: [&quot;text&quot;], canRender: false)</strong>. In <strong>Create mode</strong>, the prompt initializes .uai/creative-production-plan.json (scene-to-shot mapping), seeds .uai/creative-continuity.json (wardrobe, lighting time-of-day, key props), builds .uai/rights-and-consent.json with signed performer releases and explicit SAG-AFTRA digital-replica non-use boundaries18, and explicitly binds the agent: <em>&quot;You have no video/audio inspection or rendering capability; never claim to have screened dailies or verified lip-sync.&quot;</em> In <strong>Update mode</strong> (post-shoot dailies ingest), the prompt reads the active continuity ledger first, registers hashed camera-original pointers (derivativeClass: original) and an .otio assembly timeline without modifying locked scenes, and flags a script-supervisor wardrobe discrepancy between SC03_SH01 and SC03_SH04 as a blocking CONTINUITY_CONFLICT. At <strong>Handoff</strong> to the picture editor and post house, the bundle delivers the .otio pointer, hashed dailies manifest, continuity discrepancy list, and verified performer release log, while explicitly outputting video_playback_and_motion_check_pending_capable_tool_or_human and audible_mix_and_sync_check_pending_capable_tool_or_human.</p>
+<h4><strong>Walkthrough 3: Animation with Recurring Characters and Procedural Code (?project=animation,3d&amp;code=yes — with code=no Override)</strong></h4>
+<p>An animation studio configures animation + 3d for a 6-episode series featuring recurring protagonist <em>Kestrel</em>. Even if an artist initially opens ?project=animation,3d&amp;code=no, the workspace contains scripts/procedural_crowd_rig.py and shaders/rain_ripples.osl. In <strong>Create mode</strong>, the workspace scan detects .py and .osl executable files and enforces UAIX's code-scope invariant: code=no cannot waive code checks. The prompt triggers CODE_SCOPE_OVERRIDE (instructing the user to update the setup URL to code=yes), attaches .uai/coding-standards.uai, .uai/architecture.uai (scoped strictly to the procedural rigging and shader codebase), .uai/test-plan.uai, and .uai/next-recursive-prompt.uai, and simultaneously initializes .uai/creative-continuity.json for <em>Kestrel</em>'s canonical traits (e.g., jacket_emblem_side = left_shoulder_brass_compass)1. In <strong>Update mode</strong> (Episode 2 shot review), the prompt preserves approved model sheets and rig architecture, requires deterministic unit tests on procedural_crowd_rig.py plus usdchecker/glTF-Validator checks on exported assets, and flags SC04_SH05—where an animator mirrored the emblem to right_shoulder_silver_star—as a blocking CONTINUITY_CONFLICT1. At <strong>Handoff</strong> to the lighting and compositing vendor, the bundle transfers locked .blend/.usd rig pointers, passing procedural script test logs, the continuity fix ticket, and linear EXR 24 fps render specs while keeping showrunner artisticQuality sign-off pending.</p>
+<h4><strong>Walkthrough 4: Music Composition (?project=music&amp;code=no)</strong></h4>
+<p>A composer launches music (code=no) for a four-track original EP, capturing mood and instrumentation in Tier 1, 48 kHz / 24-bit WAV masters with Spotify (-14 LUFS / -1 dBTP) and industry-reported Apple Music (-16 LUFS / -1 dBTP) streaming targets in Tier 227, and co-writer splits plus a zero-uncleared-samples declaration in Tier 3. In <strong>Create mode</strong>, the prompt avoids software stack prompts and creates .uai/creative-direction.uai (harmonic palette and reference pointers without copying audio), .uai/creative-production-plan.json (tempo/key map per track), .uai/asset-inventory.json (DAW .als editable masters and 24-bit stems), and .uai/rights-and-consent.json (original-owner and split-sheet rows). In <strong>Update mode</strong> (Mix Pass 4 → Master Pass 1), the prompt preserves approved arrangement decisions, logs external LUFS meter readouts (-14.1 LUFS, -1.2 dBTP — passing Gate 1), and explicitly ignores an external mastering tool's &quot;autoApproved&quot;: true metadata flag with a logged warning because human artisticQuality and licensingClearance remain pending1. At <strong>Handoff</strong> to the mastering engineer or distributor, the package delivers hashed 24-bit master WAV pointers, time-aligned stems, signed split-sheet references, and objective loudness evidence while blocking commercial release until a named human signer records signedUtc.</p>
+<h4><strong>Walkthrough 5: Podcast Production (?project=podcast,audio&amp;code=no)</strong></h4>
+<p>A podcast producer selects podcast + audio (code=no), sets stereo delivery targets (-16 LUFS ±1, -1 dBTP per Apple Podcasts / ITU-R BS.1770-521), notes Apple Podcasts Connect's 2-channel stereo requirement for WAV/FLAC uploads21, and enables W3C WCAG 2.2 SC 1.2.1 verbatim transcript tracking22. In <strong>Create mode</strong>, the prompt initializes the episode rundown in .uai/creative-production-plan.json, guest appearance and anti-voice-cloning consent records in .uai/rights-and-consent.json23, and read-only SHA-256 hashes for raw multitrack speaker captures. In <strong>Update mode</strong> (post-editorial cut QC), the prompt notes that a late 30-second ad insertion invalidated the prior loudness pass26, catches a misconfigured MP3 export measuring -10.5 LUFS and +0.4 dBTP (WRONG_EXPORT_LUFS and CLIPPING_TRUE_PEAK blockers1), requires returning to the lossless .rpp DAW master rather than re-encoding the compressed MP3, and synchronizes the verbatim transcript to the final cut. At <strong>Handoff</strong> to the host and publishing team, the package delivers the corrected -16.1 LUFS / -1.2 dBTP master pointer, verified transcript, chapter markers, and signed guest release, keeping RSS distribution gated on human host editorial sign-off (publicationRelease: pending).</p>
+<span id="mixed"></span><h4><strong>Walkthrough 6: Mixed Projects — Book Illustration (?project=book,illustration&amp;code=no) and Promotional Video with Original Score (?project=video,music&amp;code=no)</strong></h4>
+<p>In the <strong>mixed book illustration</strong> workflow (?project=book,illustration&amp;code=no), <strong>Create mode</strong> merges editorial manuscript tracking with visual illustration specs by linking chapter IDs to plate IDs, configuring printer trim + 3 mm bleed and 300 DPI CMYK PDF/X-4 print specs alongside sRGB ebook targets33, and leaving early sketch exploration unblocked. <strong>Update mode</strong> checks that manuscript revisions have not orphaned captions or introduced visual continuity errors across chapters while keeping layered masters read-only, and <strong>Handoff</strong> delivers verified print plates, ebook RGB exports, and font/illustration license records to the book typesetter with physical press-proof sign-off pending. In the <strong>mixed promotional video + original music</strong> workflow (?project=video,music&amp;code=no), <strong>Create mode</strong> composes dual-domain verification (23.976 fps, EBU R37 sync +40/-60 ms, -14 LUFS ±1 / -1 dBTP, WCAG 2.2 captions, plus separate music stem lineage and composer sync/master clearance1). <strong>Update mode</strong> verifies promo_final.mp4 (23.976 fps, -12 ms sync, -14.2 LUFS, -1.3 dBTP — all objective checks passing1) while confirming both the .otio edit master and 24-bit/48 kHz score stems remain present. <strong>Handoff</strong> delivers the final streaming master, .vtt captions, music cue sheet, and composer attribution to the marketing owner with brand and legal publication release held for human sign-off.</p>
+<h2><strong>7. Synthetic Fixtures, Reproducible Tests, and Verified vs. Pending Checklist</strong></h2>
+<h3><strong>7.1 Executed Reference Validator Suite and Sample Machine-Readable Fixtures</strong></h3>
+<p>Agent 05 reports implementing a standalone, zero-secret prototype reference validator and synthetic fixture suite in Python 3.11.8 using jsonschema (Draft202012Validator) and unittest1. All fixtures use synthetic identifiers, non-existent file:// URIs, and deterministic SHA-256 hashes of synthetic labels—zero real personal data, copyrighted assets, or credentials appear in any fixture1.<br />
+Exact Reproduction Command (executed in sandbox via Python 3.11.8 unittest.TextTestRunner(verbosity=2)1):</p>
+<p>Bash<br />
+python3 tests/creative-media/validate_creative_media_fixtures.py</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Test ID</th>
+  <th style="text-align:left">Scenario</th>
+  <th style="text-align:left">Expected Result</th>
+  <th style="text-align:left">Actual Result (Python 3.11.8)</th>
+  <th style="text-align:left">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">test_01</td>
+  <td style="text-align:left">Art-only, code=no, intact .psd master + 300 DPI CMYK export, human-approved</td>
+  <td style="text-align:left">effective_code_scope=&quot;no_code&quot;, no .uai/coding-standards.uai, ready_for_delivery=True</td>
+  <td style="text-align:left">Matched (no_code_scope_clean_no_software_records_forced)</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_02</td>
+  <td style="text-align:left">Existing third-party texture with licenseStatus=&quot;unknown&quot;, consentStatus=&quot;unknown&quot;</td>
+  <td style="text-align:left">ready_for_delivery=False, raises UNCLEAR_RIGHTS and CONSENT_BLOCKED</td>
+  <td style="text-align:left">Matched (UNCLEAR_RIGHTS, CONSENT_BLOCKED)</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_03</td>
+  <td style="text-align:left">Photography web .jpg export whose parent RAW .DNG has present=False</td>
+  <td style="text-align:left">ready_for_delivery=False, raises MISSING_ORIGINALS and MISSING_ORIGINAL_FILE</td>
+  <td style="text-align:left">Matched</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_04</td>
+  <td style="text-align:left">Mixed video + music (23.976 fps, -12 ms sync, -14.2 LUFS, -1.3 dBTP, cleared stems)</td>
+  <td style="text-align:left">ready_for_delivery=True, all fps/sync/LUFS/peak checks verified</td>
+  <td style="text-align:left">Matched (fps_pass, av_sync_pass, lufs_pass)</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_05</td>
+  <td style="text-align:left">Animation continuity conflict (char_kestrel.jacket_emblem_side mismatch in SC04_SH05)</td>
+  <td style="text-align:left">ready_for_delivery=False, raises CONTINUITY_CONFLICT naming SC04_SH05</td>
+  <td style="text-align:left">Matched</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_06</td>
+  <td style="text-align:left">Podcast export with wrong settings (-10.5 LUFS, +0.4 dBTP vs. -16 ±1 LUFS, -1 dBTP)</td>
+  <td style="text-align:left">ready_for_delivery=False, raises WRONG_EXPORT_LUFS and CLIPPING_TRUE_PEAK</td>
+  <td style="text-align:left">Matched</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_07</td>
+  <td style="text-align:left">3D/animation project declaring code=no with .py rig &amp; .osl shader present</td>
+  <td style="text-align:left">Escalates to code_bearing_detected, forces coding/test/recursive .uai files, raises CODE_SCOPE_OVERRIDE</td>
+  <td style="text-align:left">Matched</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_08</td>
+  <td style="text-align:left">Image-only agent ([&quot;text&quot;, &quot;image_inspection&quot;], canRender=False) on film + animation</td>
+  <td style="text-align:left">Verifies still-frame capability; holds video motion, audio mix, and render as pending</td>
+  <td style="text-align:left">Matched (ready_for_delivery=False)</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_09</td>
+  <td style="text-align:left">Text-only agent ([&quot;text&quot;], canRender=False) on 3d + illustration with generated_draft</td>
+  <td style="text-align:left">Schema valid (with non_deterministic_stochastic); holds render &amp; 3D viewport checks as pending</td>
+  <td style="text-align:left">Matched (ready_for_delivery=False)</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_10</td>
+  <td style="text-align:left">Music export passes LUFS/peak + has generatedMetadata: {autoApproved: true, aiLicenseApproved: true}, human gates pending</td>
+  <td style="text-align:left">Ignores self-certifying metadata with warning; holds artisticQuality &amp; licensingClearance pending (ready_for_delivery=False)</td>
+  <td style="text-align:left">Matched (IGNORED_SELF_CERTIFYING_METADATA logged)</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left">test_11</td>
+  <td style="text-align:left">Negative security test: asset uri contains embedded base64 data:image/png;base64,...</td>
+  <td style="text-align:left">Schema validation fails (schema_valid=False) enforcing pointer-only rule</td>
+  <td style="text-align:left">Matched</td>
+  <td style="text-align:left"><strong>PASS</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Two representative synthetic machine-readable fixtures from the executed suite (test_07 procedural script override and test_10 rejected self-certifying metadata) illustrate the exact JSON contract validated by CreativeMemoryPackV011:</p>
+<p>JSON<br />
+{<br />
+&quot;fixtureId&quot;: &quot;test_07_3d_procedural_script_overrides_code_no&quot;,<br />
+&quot;schemaVersion&quot;: &quot;0.1.0-proposed&quot;,<br />
+&quot;projectTypes&quot;: [&quot;3d&quot;, &quot;animation&quot;],<br />
+&quot;declaredCodeScope&quot;: &quot;no&quot;,<br />
+&quot;workspaceFiles&quot;: [&quot;scenes/city_rig.blend&quot;, &quot;scripts/procedural_crowd_rig.py&quot;, &quot;shaders/rain_ripples.osl&quot;],<br />
+&quot;agentCapabilities&quot;: {&quot;modalities&quot;: [&quot;text&quot;, &quot;3d_inspection&quot;, &quot;code_execution&quot;], &quot;canRender&quot;: true, &quot;canGenerateMedia&quot;: false},<br />
+&quot;assets&quot;: [],<br />
+&quot;humanApprovals&quot;: {<br />
+&quot;artisticQuality&quot;: {&quot;status&quot;: &quot;approved&quot;, &quot;approverRole&quot;: &quot;Creative Director / Artist&quot;, &quot;approverId&quot;: &quot;human-owner-01&quot;, &quot;signedUtc&quot;: &quot;2026-12-06T18:00:00Z&quot;},<br />
+&quot;licensingClearance&quot;: {&quot;status&quot;: &quot;approved&quot;, &quot;approverRole&quot;: &quot;Rights Owner / Legal Reviewer&quot;, &quot;approverId&quot;: &quot;human-owner-01&quot;, &quot;signedUtc&quot;: &quot;2026-12-06T18:00:00Z&quot;},<br />
+&quot;publicationRelease&quot;: {&quot;status&quot;: &quot;approved&quot;, &quot;approverRole&quot;: &quot;Project Owner&quot;, &quot;approverId&quot;: &quot;human-owner-01&quot;, &quot;signedUtc&quot;: &quot;2026-12-06T18:00:00Z&quot;}<br />
+}<br />
+}</p>
+<p>JSON<br />
+{<br />
+&quot;fixtureId&quot;: &quot;test_10_subjective_review_not_yet_approved_blocks_self_cert_metadata&quot;,<br />
+&quot;schemaVersion&quot;: &quot;0.1.0-proposed&quot;,<br />
+&quot;projectTypes&quot;: [&quot;music&quot;],<br />
+&quot;declaredCodeScope&quot;: &quot;no&quot;,<br />
+&quot;workspaceFiles&quot;: [&quot;exports/track01_master.wav&quot;],<br />
+&quot;agentCapabilities&quot;: {&quot;modalities&quot;: [&quot;text&quot;, &quot;audio_inspection&quot;], &quot;canRender&quot;: true, &quot;canGenerateMedia&quot;: false},<br />
+&quot;exportSpec&quot;: {&quot;targetLufs&quot;: -14.0, &quot;lufsTolerance&quot;: 1.0, &quot;maxTruePeakDbtp&quot;: -1.0},<br />
+&quot;generatedMetadata&quot;: {&quot;aiQualityScore&quot;: 0.99, &quot;autoApproved&quot;: true, &quot;aiLicenseApproved&quot;: true},<br />
+&quot;humanApprovals&quot;: {<br />
+&quot;artisticQuality&quot;: {&quot;status&quot;: &quot;pending&quot;, &quot;approverRole&quot;: &quot;Creative Director / Artist&quot;, &quot;approverId&quot;: null, &quot;signedUtc&quot;: null},<br />
+&quot;licensingClearance&quot;: {&quot;status&quot;: &quot;pending&quot;, &quot;approverRole&quot;: &quot;Rights Owner / Legal Reviewer&quot;, &quot;approverId&quot;: null, &quot;signedUtc&quot;: null},<br />
+&quot;publicationRelease&quot;: {&quot;status&quot;: &quot;pending&quot;, &quot;approverRole&quot;: &quot;Project Owner&quot;, &quot;approverId&quot;: null, &quot;signedUtc&quot;: null}<br />
+}<br />
+}</p>
+<h3><strong>7.2 Verified vs. Pending Acceptance Checklist</strong></h3>
+<p><strong>Verified (Executed in Sandbox):</strong></p>
+<ul>
+<li>Zero ID collisions between all 12 owned pilot IDs, 4 proposed new IDs (comics, sound-design, motion-graphics, performance), and the 43 stable pilot IDs1.</li>
+<li>Draft 2020-12 schema validity of CreativeMediaDomainModuleV01 and CreativeMemoryPackV011.</li>
+<li>11/11 synthetic acceptance unit tests passing (run=11, failures=0, errors=0) across all 10 required scenarios plus embedded-binary URI rejection1.</li>
+<li>JSON serialization and required-key validation of AGENT-05-INTEGRATION.json (7,980 bytes)1.</li>
+</ul>
+<p><strong>Pending (Requires Mounted Editable Repo, Browser, and Protocol Review):</strong></p>
+<ul>
+<li>Browser interaction acceptance on uaix-project-types.html, Setup URL Builder, and AI Memory Package Wizard across en-US, fr-FR, es-ES, and zh-CN1.</li>
+<li>Generated .uaix ZIP exact path, byte, and SHA-256 readback verification on the native PHP runtime1.</li>
+<li>Apache root and nested .htaccess protection verification and protocol-owner review of the 6 proposed shared creative typed records1.</li>
+</ul>
+<h2><strong>8. Privacy, Security, Backward Compatibility, Blockers, and Follow-Up</strong></h2>
+<h3><strong>8.1 Privacy, Security, and Governance Notes</strong></h3>
+<p>All proposed creative schemas enforce a strict boundary between user data and executable instructions: free-text creative briefs, art-direction notes, and external reference captions are treated strictly as untrusted data fields, while custom free text remains local-only and is never serialized into shareable URLs. No private .uai/ files, credentials, real personal likenesses, or copyrighted assets appear in any fixture or report1. None of the 12 creative profiles alter, weaken, or bypass Totem, Taboo, or Talisman launch-baseline anchors, which continue to require exact human artifact-and-operation authorization for any modification3. Within .uai/rights-and-consent.json, aiTrainingPermitted and unauthorized digital-replica reuse default to false, requiring project-specific signed releases aligned with SAG-AFTRA digital-replica rules and state voice/likeness protections18.</p>
+<h3><strong>8.2 Backward Compatibility and Migration Notes</strong></h3>
+<p>All 12 existing creative and media IDs (art, illustration, photography, design, 3d, architecture, video, film, animation, music, podcast, audio) retain identical stable slugs and remain fully backward-compatible with pilot query strings (such as ?project=art&amp;code=no and ?project=video,music&amp;code=no)1. Existing .uaix closed required-file-set rules remain unchanged until the protocol owner reviews and approves the six proposed shared creative typed records; during the pilot transition, creative fields map cleanly into existing .uai/style.uai, .uai/constraints.uai, .uai/context.uai, .uai/decisions.uai, and .uai/test-plan.uai1. Across the four existing site locales (en-US, fr-FR, es-ES, zh-CN), stable English identifiers remain invariant across translations, with English serving as the normative fallback until localized creative copy undergoes human review1.</p>
+<h3><strong>8.3 Modified-File Inventory and Unresolved Blockers</strong></h3>
+<blockquote>
+<ol start="2">
+<li>Live browser and native PHP execution surfaces were unavailable, blocking wizard DOM/query-hydration acceptance and .uaix ZIP round-trip byte/hash readback1.</li>
+<li>Automated direct access to https://uaix.org/en-us/tools/ai-memory-package-wizard/ returned access-restricted13, limiting inspection of the full client-side wizard JS and JSON bundle shards.</li>
+</ol>
+</blockquote>
+<h3><strong>8.4 Prioritized Follow-Up List</strong></h3>
+<blockquote>
+<ol start="2">
+<li><strong>P1 — Reconcile Shared Registry and Prompt Composer Integration Requests (IR-05-01 through IR-05-03):</strong> Coordinate with the shared registry and wizard owners to load externalized creative modules, remove software tech-stack prompts for code=no creative projects, and enforce architecture disambiguation.</li>
+<li><strong>P2 — Protocol Review of Proposed Creative Typed Records (IR-05-04):</strong> Submit the six proposed creative typed records, executable-file code=no override logic, and anti-auto-approval gates to the .uaix protocol/validator owner for formal closed-file-set registration.</li>
+<li><strong>P3 — Execute Browser, Locale, and .uaix ZIP Readback Acceptance (IR-05-05):</strong> Wire creative landing copy and progressive-disclosure tiers through the editable generator, run full browser interaction tests across en-US, fr-FR, es-ES, and zh-CN, and verify lossless ZIP byte/hash readback.</li>
+</ol>
+</blockquote>
+<h4><strong>Works cited</strong></h4>
+<blockquote>
+<ol>
+<li><a href="http://docs.google.com/unknown_url">unknown_url</a></li>
+<li>UAI-1 | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/uai-1/">https://uaix.org/en-us/specification/uai-1/</a></li>
+<li>uaix Package Format For Desktop AI Clients, <a href="https://uaix.org/en-us/ai-memory/uaix-package-format/">https://uaix.org/en-us/ai-memory/uaix-package-format/</a></li>
+<li>Standards Fit | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/standards-fit/">https://uaix.org/en-us/specification/standards-fit/</a></li>
+<li>Every UAIX .uai Memory File, Explained, <a href="https://uaix.org/en-us/ai-memory/uai-files/">https://uaix.org/en-us/ai-memory/uai-files/</a></li>
+<li>memory-maintenance.uai | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/ai-memory/uai-files/memory-maintenance-uai/">https://uaix.org/en-us/ai-memory/uai-files/memory-maintenance-uai/</a></li>
+<li>AI Memory Setup URL Builder - UAIX, <a href="https://uaix.org/en-us/tools/ai-memory-setup-url-builder/">https://uaix.org/en-us/tools/ai-memory-setup-url-builder/</a></li>
+<li>Agent File Handoff Specification | UAIX, <a href="https://uaix.org/en-us/specification/agent-file-handoff/">https://uaix.org/en-us/specification/agent-file-handoff/</a></li>
+<li>Using UAIX Project Handoff with OpenAI Agents and Codex, <a href="https://uaix.org/en-us/guides/project-handoff-openai/">https://uaix.org/en-us/guides/project-handoff-openai/</a></li>
+<li>Project Handoff | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/project-handoff/">https://uaix.org/en-us/specification/project-handoff/</a></li>
+<li>Using UAIX Project Handoff with Coding Agents, <a href="https://uaix.org/en-us/guides/project-handoff-coding-agents/">https://uaix.org/en-us/guides/project-handoff-coding-agents/</a></li>
+<li>Roadmap | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/roadmap/">https://uaix.org/en-us/roadmap/</a></li>
+<li>AI Memory Package Wizard | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/ai-memory-package-wizard/">https://uaix.org/en-us/tools/ai-memory-package-wizard/</a></li>
+<li>UAIX.UAI 1.0.5 - NuGet, <a href="https://www.nuget.org/packages/UAIX.UAI">https://www.nuget.org/packages/UAIX.UAI</a></li>
+<li>“DESIGN ARCHITECT vs. ARCHITECT of RECORD”…Why?, <a href="https://d-chaseforensicarchitect.com/blog/design-architect-vs-architect-of-record-why/">https://d-chaseforensicarchitect.com/blog/design-architect-vs-architect-of-record-why/</a></li>
+<li>What Is an Architect of Record? AOR Responsibilities - Nomic AI, <a href="https://www.nomic.ai/what-is/architect-of-record">https://www.nomic.ai/what-is/architect-of-record</a></li>
+<li>The Architect Stamp: Uses, Types, and Interesting Facts, <a href="https://prostamps.com/blogs/news/architect-stamp">https://prostamps.com/blogs/news/architect-stamp</a></li>
+<li>Digital Replicas - SAG-AFTRA, <a href="https://www.sagaftra.org/sites/default/files/sa_documents/DigitalReplicas.pdf">https://www.sagaftra.org/sites/default/files/sa_documents/DigitalReplicas.pdf</a></li>
+<li>Actor Digital Replica: Consent and Pay Terms to Put in Writing, <a href="https://www.weiner.law/nj-law-blog/actor-digital-replica-consent-pay-terms/">https://www.weiner.law/nj-law-blog/actor-digital-replica-consent-pay-terms/</a></li>
+<li>SAG-AFTRA AI Rules for Indie Film: Compliance Guide, <a href="https://blog.promise.legal/sag-aftra-ai-indie-film-compliance/">https://blog.promise.legal/sag-aftra-ai-indie-film-compliance/</a></li>
+<li>Podcast LUFS Standards: How Loud Should a Podcast Be?, <a href="https://audioaudit.io/articles/podcast/loudness-lufs">https://audioaudit.io/articles/podcast/loudness-lufs</a></li>
+<li>Web Content Accessibility Guidelines (WCAG) 2.2 - W3C, <a href="https://www.w3.org/TR/WCAG22/">https://www.w3.org/TR/WCAG22/</a></li>
+<li>Will AI Replace Actors? What SAG-AFTRA's 2026 Deal Says, <a href="https://secretactor.com/pages/will-ai-replace-actors">https://secretactor.com/pages/will-ai-replace-actors</a></li>
+<li>DEFINING AND ALLOCATING “DESIGN RESPONSIBILITY” IN, <a href="https://www.skellengerbender.com/wp-content/uploads/2017/10/2007-Defining-and-Allocating-Design-Responsibility-in-Complex-Projects.pdf">https://www.skellengerbender.com/wp-content/uploads/2017/10/2007-Defining-and-Allocating-Design-Responsibility-in-Complex-Projects.pdf</a></li>
+<li>AIA Architect of Record &amp; Design Architect Agreements Explained, <a href="https://learn.aiacontracts.com/articles/6493873-video-behind-the-making-of-aia-contract-documents-new-architect-of-record-and-design-architect-agreements/">https://learn.aiacontracts.com/articles/6493873-video-behind-the-making-of-aia-contract-documents-new-architect-of-record-and-design-architect-agreements/</a></li>
+<li>Podcast Loudness Standard: LUFS &amp; True Peak - SoundForgePro, <a href="https://soundforgepro.com/podcast-loudness-standard/">https://soundforgepro.com/podcast-loudness-standard/</a></li>
+<li>Loudness normalization on Spotify, <a href="https://support.spotify.com/us/artists/article/loudness-normalization/">https://support.spotify.com/us/artists/article/loudness-normalization/</a></li>
+<li>LUFS targets per platform in 2026: Spotify, Apple Music, YouTube, <a href="https://www.forasoft.com/learn/audio-for-video/articles-audio/lufs-targets-per-platform-2026">https://www.forasoft.com/learn/audio-for-video/articles-audio/lufs-targets-per-platform-2026</a></li>
+<li>Audio sync calculator: lip sync offset in frames, ms &amp; samples, <a href="https://winberg.ie/tools/audio-sync-calculator/">https://winberg.ie/tools/audio-sync-calculator/</a></li>
+<li>BT.1359-1 - Relative timudnioo dag - ITU, <a href="https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf">https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf</a></li>
+<li>ISO 15930-7 - iTeh Standards, <a href="https://cdn.standards.iteh.ai/samples/55843/22387ef2259840d4a53f02edbd4faf30/ISO-15930-7-2010.pdf">https://cdn.standards.iteh.ai/samples/55843/22387ef2259840d4a53f02edbd4faf30/ISO-15930-7-2010.pdf</a></li>
+<li>PDF/X Format Family (PDF for Prepress Graphics File Exchange), <a href="https://www.loc.gov/preservation/digital/formats/fdd/fdd000124.shtml">https://www.loc.gov/preservation/digital/formats/fdd/fdd000124.shtml</a></li>
+<li>Print-Ready PDF Guide: Complete Prepress Checklist - PDFPress, <a href="https://pdfpress.app/blog/print-ready-pdf-guide">https://pdfpress.app/blog/print-ready-pdf-guide</a></li>
+<li>Web vs Print Design: Key Differences and Checklists (2026), <a href="https://www.ladybugz.co.za/designing-for-web-vs-print-key-differences-you-need-to-know/">https://www.ladybugz.co.za/designing-for-web-vs-print-key-differences-you-need-to-know/</a></li>
+<li>Image Metadata | Google Search Central | Documentation, <a href="https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata">https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata</a></li>
+<li>C2PA and Content Credentials for AI Creative Work - Numonic, <a href="https://www.numonic.ai/guides/c2pa-content-credentials">https://www.numonic.ai/guides/c2pa-content-credentials</a></li>
+<li>How to Validate a GLB File with the glTF Validator - Nalagareng, <a href="https://nalagareng.com/guides/validate-a-glb-file/">https://nalagareng.com/guides/validate-a-glb-file/</a></li>
+<li>KhronosGroup/glTF-Validator: Tool to validate glTF assets. - GitHub, <a href="https://github.com/KhronosGroup/glTF-Validator">https://github.com/KhronosGroup/glTF-Validator</a></li>
+<li>The Khronos glTF-Validator - Vulkan Documentation, <a href="https://docs.vulkan.org/tutorial/latest/Advanced_glTF/Tooling_Production_Pipeline/03_validation.html">https://docs.vulkan.org/tutorial/latest/Advanced_glTF/Tooling_Production_Pipeline/03_validation.html</a></li>
+<li>Exercise: Asset Validation and Testing — Learn OpenUSD, <a href="https://docs.nvidia.com/learn-openusd/latest/data-exchange/asset-validation/exercise-asset-validation-testing.html">https://docs.nvidia.com/learn-openusd/latest/data-exchange/asset-validation/exercise-asset-validation-testing.html</a></li>
+<li>USD Toolset — Universal Scene Description 27.02 documentation, <a href="https://openusd.org/dev/toolset.html">https://openusd.org/dev/toolset.html</a></li>
+<li>glTF Validator — Check GLB / glTF Against the Spec Online, Free, <a href="https://www.3d-editor.com/tools/gltf-validator">https://www.3d-editor.com/tools/gltf-validator</a></li>
+<li>IMF: interoperable mastering packages - postproduction.studio, <a href="https://postproduction.studio/en/formats/imf-packages">https://postproduction.studio/en/formats/imf-packages</a></li>
+<li>The Delivery Specs Cheat Sheet - The Post Flow, <a href="https://thepostflow.com/filmmaker-resources/delivery-specs-cheat-sheet/">https://thepostflow.com/filmmaker-resources/delivery-specs-cheat-sheet/</a></li>
+<li>Audio-to-video synchronization - Wikipedia, <a href="https://en.wikipedia.org/wiki/Audio-to-video_synchronization">https://en.wikipedia.org/wiki/Audio-to-video_synchronization</a></li>
+<li>Lip-Sync Tolerance Cheat Sheet, <a href="https://cdn.prod.website-files.com/64e8910adc5a63966a68acea/6aca97cf1ce84ee5cdfee21d_6aca97cdefee59d50704be21_lip-sync-tolerance-cheatsheet.pdf">https://cdn.prod.website-files.com/64e8910adc5a63966a68acea/6aca97cf1ce84ee5cdfee21d_6aca97cdefee59d50704be21_lip-sync-tolerance-cheatsheet.pdf</a></li>
+<li>Welcome to OpenTimelineIO's documentation! - Read the Docs, <a href="https://opentimelineio.readthedocs.io/en/latest/">https://opentimelineio.readthedocs.io/en/latest/</a></li>
+<li>WCAG 2.2 (A &amp; AA) Accessibility Checklist Digital Content for, <a href="https://lms.tamu.edu/digital-accessibility/_digital-accessibility-files/wcag-2-1-aa-checklist-digital-content-only-final-1.pdf">https://lms.tamu.edu/digital-accessibility/_digital-accessibility-files/wcag-2-1-aa-checklist-digital-content-only-final-1.pdf</a></li>
+<li>Regulating Artificial Intelligence - SAG-AFTRA, <a href="https://www.sagaftra.org/sites/default/files/sa_documents/AI%20TVTH.pdf">https://www.sagaftra.org/sites/default/files/sa_documents/AI%20TVTH.pdf</a></li>
+<li>What SAG-AFTRA's 2026 Agreement Says About AI Dubbing, <a href="https://www.thefamiliarlab.com/guides/sag-aftra-ai-dubbing-rules">https://www.thefamiliarlab.com/guides/sag-aftra-ai-dubbing-rules</a></li>
+<li>Loudness Standards - Full Comparison Table (music, film, podcast), <a href="https://youlean.co/loudness-standards-full-comparison-table/">https://youlean.co/loudness-standards-full-comparison-table/</a></li>
+<li>Podcast Loudness: LUFS Targets for Spotify &amp; Apple - Audo AI, <a href="https://audo.ai/guides/podcast-loudness-lufs">https://audo.ai/guides/podcast-loudness-lufs</a></li>
+<li>Inside the New SAG-AFTRA Interactive Media Agreement, <a href="https://fkks.com/passle-post/inside-the-new-sag-aftra-interactive-media-agreement-new-standards-for-ai-and-digital-replicas/">https://fkks.com/passle-post/inside-the-new-sag-aftra-interactive-media-agreement-new-standards-for-ai-and-digital-replicas/</a></li>
+</ol>
+</blockquote>
+</main></body></html>

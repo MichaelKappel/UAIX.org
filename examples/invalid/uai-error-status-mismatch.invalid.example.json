@@ -1,0 +1,86 @@
+{
+  "uai_version": "1.0",
+  "profile": "uai.error.v1",
+  "message_id": "msg-2026-06-10-invalid-error-status-mismatch",
+  "source": {
+    "type": "service",
+    "id": "uaix.validator",
+    "uri": "https://uaix.org/en-us/tools/validator/"
+  },
+  "target": {
+    "type": "agent",
+    "id": "agent.reference-client",
+    "uri": "https://example.invalid/agent"
+  },
+  "conversation": {
+    "conversation_id": "conv-2026-06-10-error-profile",
+    "turn_id": "turn-status-mismatch",
+    "correlation_id": "corr-2026-06-10-error-profile-status",
+    "sequence": 3
+  },
+  "delivery": {
+    "mode": "sync",
+    "priority": "interactive",
+    "expires_at": "2026-12-31T23:59:59Z",
+    "reply_requested": false,
+    "ack_required": false,
+    "idempotency_key": "idem-2026-06-10-error-status-mismatch",
+    "retry_count": 0,
+    "sequence": 3,
+    "lifecycle": "failed"
+  },
+  "trust": {
+    "channel": "public-web",
+    "auth_scheme": "https",
+    "principal": "https://uaix.org",
+    "credential_ref": "https://uaix.org/.well-known/uai.json",
+    "signature_ref": "https://uaix.org/signatures/reference-only.jws",
+    "replay_window_id": "rw-2026-06-10-error-profile"
+  },
+  "body": {
+    "type": "https://uaix.org/problems/unknown-profile",
+    "title": "Unknown profile",
+    "detail": "The registry default status for unknown_profile is 404, but this fixture declares 400.",
+    "status": 400,
+    "code": "unknown_profile",
+    "retryable": false,
+    "instance": "https://uaix.org/errors/msg-2026-06-10-invalid-error-status-mismatch",
+    "errors": [
+      {
+        "path": "$.body.status",
+        "code": "error_status_mismatch",
+        "message": "Match the registry default status for unknown_profile."
+      }
+    ],
+    "next_step": "Use HTTP-style status 404 for unknown_profile.",
+    "uaixCode": "UAIX_UNKNOWN_PROFILE",
+    "uaixCategory": "schema_mismatch",
+    "uaixSeverity": "error",
+    "bindingStatus": "profile-not-published",
+    "documentationUrl": "https://uaix.org/en-us/governance/changelog/",
+    "traceId": "trace-2026-06-10-error-status-mismatch",
+    "correlationId": "corr-2026-06-10-error-profile-status",
+    "evidenceRecommended": true,
+    "suspensionRecommended": false,
+    "redactionApplied": false
+  },
+  "provenance": {
+    "trace_id": "trace-2026-06-10-error-status-mismatch",
+    "issued_at": "2026-06-10T00:00:00Z",
+    "log_ref": "urn:uaix:validation-fixture:2026-06-10:error-status-mismatch",
+    "agent_id": "uaix.validator",
+    "model_id": "static-fixture",
+    "confidence": 1
+  },
+  "integrity": {
+    "version": 1,
+    "algorithm": "sha256",
+    "canonicalization": "jcs",
+    "checksum": "sha256:reference-invalid-fixture"
+  },
+  "extensions": [],
+  "expectedStatus": "fail",
+  "ruleId": "error_status_mismatch",
+  "expectedIssueCode": "error_status_mismatch",
+  "validation_expectation": "fail"
+}

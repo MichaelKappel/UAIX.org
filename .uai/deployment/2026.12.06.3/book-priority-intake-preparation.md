@@ -1,0 +1,5 @@
+# Book priority and report intake preparation
+
+This additive private patch is based on deployment 2026.12.06.3 and incorporates the previously authorized Taboo patch. It is not a new deployment release. No completed agent reports were available; no report was scrubbed or incorporated. The new public design brief contains only proposed guidance based on the user's expressed priority and prior discussion. Seven typed files receive bounded additions; four integrity exports are synchronized. Existing unrelated content is unchanged. Protected Totem and Talisman remain exact; Taboo uses the previously authorized update. Local hash and new documentation-fragment checks passed; native source tests and deployment are not performed. Existing deployment inventory is historical; regenerate at the next full release.
+
+Apply over the named baseline; do not overwrite newer independently edited memory without merging. Keep this ZIP private. The actual eight reports remain required for review and publication.

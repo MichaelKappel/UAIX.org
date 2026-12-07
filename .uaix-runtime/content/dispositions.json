@@ -1,0 +1,50 @@
+{
+  "schema": "uaix.native.content-disposition.v1",
+  "version": "1.0.0",
+  "generated_at": "2026-08-17T03:18:52Z",
+  "source": {
+    "authorities": [
+      "wordpress-sqlite:wp_posts",
+      "current-source:scripts/sync-uaix-site-content.php",
+      "current-source:theme canonical contact route"
+    ]
+  },
+  "records": [
+    {
+      "wp_id": 2,
+      "id": "page:sample-page",
+      "type": "page",
+      "slug": "sample-page",
+      "title": "Sample Page",
+      "route_templates": [
+        "/{locale}/sample-page/",
+        "/sample-page/",
+        "/?page_id=2"
+      ],
+      "disposition": "gone",
+      "status": 410,
+      "target": null,
+      "rationale": "Default WordPress sample content is outside the UAIX publication contract.",
+      "sitemap": false,
+      "search": false
+    },
+    {
+      "wp_id": 470,
+      "id": "page:contact",
+      "type": "page",
+      "slug": "contact",
+      "title": "Contact",
+      "route_templates": [
+        "/{locale}/contact/",
+        "/contact/",
+        "/?page_id=470"
+      ],
+      "disposition": "redirect",
+      "status": 301,
+      "target": "/{locale}/about/contact-and-review/",
+      "rationale": "The reviewed Contact and Review page supersedes the duplicate top-level contact page.",
+      "sitemap": false,
+      "search": false
+    }
+  ]
+}

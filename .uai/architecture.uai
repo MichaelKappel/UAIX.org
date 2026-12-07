@@ -1,0 +1,141 @@
+---
+uai: "1.0"
+type: architecture
+title: "Architecture"
+project: "UAIX.org"
+status: active
+---
+
+# Architecture
+
+## Source Layers
+
+This native PHP application reads checked-in content/data and explicit dependency-injected services. Native HTTP/controllers, app/Domain/Api, app/Infrastructure/Content and resources/views own runtime rendering. Authored JS/CSS have deterministic generated assets. Neither requests nor local current-memory loading requires a sibling WordPress runtime. See [native architecture](../migration/architecture.md) and [stack](stack.uai).
+
+Separate publication, portable evidence, package generation, receiver activation and runtime enforcement. A valid document does not establish authorization, correctness, effects or deployment.
+
+## Advanced Persona
+
+advanced-persona-contract.json owns the closed 31 source-persona plus five persona-evidence records. Source-persona records and evidence have distinct classifications. Structural conformance, activation, distribution, named-receiver readiness and runtime verification are independent gates.
+
+Activation requires all 36 conforming records, resolved source review, no operative template markers, reviewed authority/integrity evidence and no blocking diagnostic. Reviewed unknown, private, not-disclosed, absent or substantive states are allowed; invented content is not population. Preserve source and personality exactly.
+
+realism_first is the default receiver profile and adds no safety file. Explicit safety_overlay adds a final-loaded noncanonical receiver projection; canonical bytes and hashes remain identical. Binding plus two generic-chatbot support files are noncanonical. Package-specific authorities declare exact bundled bytes, hashes, order and matching projections in manifest, provenance, readiness and binding records; missing or inconsistent declarations yield UAI-AP-REQUIRED-AUTHORITY-MISSING. Authorities load after canonical records and before a selected overlay. No named authority is made universal by a package declaration.
+
+Named-receiver proof covers capability, read order, persistence, context budget, privacy and rollback. Runtime proof uses the complete declared fidelity deck, including baseline T01–T22 and package-added cases, with variance evidence for the same receiver/configuration. External Ghrisx dogfood history is durable evidence, not current readiness for every receiver.
+
+## Multi-Agent Workload Contracts
+
+The current multi-agent workload schema/fixtures distinguish logical identity from runtime instances, ownership and writable claims, dependency edges, lease/fencing evidence, delivery identity, per-recipient acknowledgement/readback, cursors and exact-parent conflict/recovery. Trigger advanced records by workload; single-agent packages do not inherit swarm infrastructure requirements.
+
+Accepted extensions are [capability discovery](matm-capabilities.uai), [coordination](matm-coordination.uai), [durable execution](matm-execution.uai), [memory](matm-memory.uai), [security/privacy](matm-security-privacy.uai), [resources/observability](matm-resources-observability.uai), [learning/verification](matm-learning-verification.uai) and [artifacts](matm-artifacts.uai). These are design requirements; implementation gaps and acceptance cases live in the [roadmap](../docs/matm-evidence-roadmap.md).
+
+## Proposed Exchange Architecture
+
+HMC-1 documents are supplemental native publication records from content/hmc-1/content.json, composed by PublicationContentRepository beside the architecture proposal and existing canonical repository. They reuse native rendering, localization notices, search, SEO and sitemap services. The builder takes reviewed docs/hmc-1 source and existing locale-notice translations; canonical UAI-1 bodies and stable schemas remain untouched. HMC-related links are presentation additions, not normative changes. Native publication composition rejects path, alias and duplicate supplemental-identity collisions.
+
+Native proposal data lives in data/api/architecture-proposals. ArchitectureProposalRepository and the native API/catalog serve reviewed descriptors and exact JSON bytes. ArchitecturePublication and PublicationContentRepository compose native page guidance without changing imported canonical bodies. Syntax/schema acceptance and current policy findings remain distinct; local references execute under reference/architecture. Native HTTP/UI checks remain separate from portable-reference tests and from historical WordPress observations. See [implementation](../docs/architecture-update/README.md).
+
+## Cold-Start And Cache Invariants
+
+Native requests do not seed CMS pages or bootstrap WordPress. Keep bounded cache policy, build-revision keys, explicit invalidation, atomic managed writes and cold/uncached failure behavior aligned with [native architecture](../migration/architecture.md). Old Studio seed leases/transients are historical prototype behavior, not native operating instructions.
+
+## Universal Project Types — Reviewed Design
+
+- **PT-01 Separate purpose, code evidence, memory and collaboration:** Preserve stable 43 IDs; separate declared purpose, evidence, capabilities, required-set and validated state. Unknown is not software; observed executable artifacts activate scoped code QA, not a grant of execution. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-01); [Report 01 section](../docs/project-types/reports/01-registry-architecture/index.html#registry); [Report 01 section](../docs/project-types/reports/01-registry-architecture/index.html#resolution); [Report 06 section](../docs/project-types/reports/06-research-and-general/index.html#taxonomy).
+- **PT-06 Consolidate record proposals before registration:** Writing report proposes manuscript-manifest/editorial-glossary/citation-evidence; package report proposes shared editorial and artifact records; media report proposes asset inventory, rights, continuity, and export records. Resolve overlap by semantic ownership and reuse first; no new canonical mandatory files yet. (open schema reconciliation; no normative adoption). [Decision](../docs/project-types/integration-roadmap.html#pt-06); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#records); [Report 05 section](../docs/project-types/reports/05-creative-media/index.html#modules); [Report 07 section](../docs/project-types/reports/07-packages-and-validators/index.html#records).
+- **PT-07 Versioned composable package contract:** Preserve v0.1 and existing starters; evaluate proposed v0.2 composition and deterministic union, explicit closed file requirements and defensive validator with profile-aware errors. No adoption until contract, generator and validator parity. (proposal for review; no normative adoption). [Decision](../docs/project-types/integration-roadmap.html#pt-07); [Report 07 section](../docs/project-types/reports/07-packages-and-validators/index.html#composition); [Report 07 section](../docs/project-types/reports/07-packages-and-validators/index.html#security); [Report 01 section](../docs/project-types/reports/01-registry-architecture/index.html#composition).
+
+## Book workspace implementation
+
+The [book workspace](../docs/project-types/book-workspace/index.html#contract) uses a distinct advisory JSON profile and six-file staged planning ZIP under .uai/books/intake/; the existing 43 IDs, protocol and canonical package rules remain unchanged. [Schema](../schemas/uaix-book-workspace-planning-v1.json). Canonical adoption is pending. Code scope is independent; actual code evidence activates appropriate testing.
+
+## Single-root book memory
+
+Book memory has one active project-root .uai/ authority. Shared library records and per-volume namespaces are subordinate to the root index; external memory services are retrieval or backup, not a second writable authority. Existing artifact sources stay external with pointers. Staged exports use .uai/books/intake/<profile-sha256>/; no canonical file-set change. [Root-memory guide](../docs/project-types/book-memory-root.html#authority).
+
+## Selective memory retention
+
+Current facts have a single typed owner; replace incorrect facts and retire obsolete duplicates. For any project with no selected durable memory target, useful reports may be kept in .uai/reports/ as non-startup evidence. No automatic archives or unselected storage. The configured UAIX report library remains valid. [Retention guide](../docs/project-types/book-memory-root.html#retention).
+
+## Existing book memory inventory
+
+[Local inventory guide](../docs/project-types/book-memory-audit.html#review) defines root selection, SHA-256 duplicate evidence and unresolved external memory. The read-only tool produces a private review inventory, not an active memory root or authority. No auto-migration, deletion, archives, or backend changes.
+
+## Ordinary project membership — proposed design
+
+PM-01–03: Create stays role-neutral with Multi-Agent on or off. Existing Multi-Agent projects may explicitly define reusable versioned roles, register humans/AI, then assign a role. Stable project-bound IDs, many-to-many assignments, one active assignment per task; session/principal distinct. Zero/one/read-only members valid. Proposed sparse ordinary profile is separate from advanced workload v1; no second roster authority, mandatory swarm or changes to closed starter until reviewed version transition.
+
+[Report 01 — 1. Alternatives](../docs/project-types/reports/project-members/01-role-taxonomy-and-lifecycle.html#1-alternatives-and-entity-model) · [Report 01 — 3. Lifecycle](../docs/project-types/reports/project-members/01-role-taxonomy-and-lifecycle.html#3-lifecycle-and-state-transitions) · [Report 02 — 1. Storage](../docs/project-types/reports/project-members/02-role-memory-records-and-package-contracts.html#1-storage-alternatives-and-ownership) · [Report 02 — 3. Additive](../docs/project-types/reports/project-members/02-role-memory-records-and-package-contracts.html#3-additive-delta-and-transaction).
+
+## Source-controlled role memory
+
+Keep root memory and reusable role definitions versionable, reviewable text in one authorized team checkout. Resolve stable role ID and pinned approved version through current registry/assignment, then focused role guidance. Never use a global seed as an installed definition. Existing owner paths take precedence; ordinary membership file contract remains proposed. No provider or orchestration dependency.
+
+[Shared role memory](../docs/project-types/project-member-strategy.html#source-control) · [Work prompt](../docs/project-types/existing-project-work-prompt.html) · [Report 04 composition](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#2-composition-pipeline-and-trust-boundaries).
+
+## Reviewed role memory pilot
+
+Optional noncanonical role-record pilot: local reviewed single-file JSON registry .uai/membership/roles.uai; existing ownership wins; no roster, grant, new root or canonical starter migration. [Local guide](../docs/project-types/role-memory-pilot.html).
+
+## Engine-neutral discovery and agent interoperability
+
+Engine-neutral public content and actual operation registries; adapter-specific versions, not new UAI-1 standards. AG-UI is user-agent event transport, not SEO. Advertise only verified bounded capabilities with explicit conformance limits. [Research section](../docs/project-types/reports/engine-neutral-discovery.html#architecture).
+
+## Public answer registry and evaluation
+
+Use public-answers.json as the reviewed informational answer registry; derive visible HTML and JSON-LD deterministically, with stable section IDs and public supporting sources. Separate normative UAI-1, advisory tools, policy and planned adapters. Never build public discovery by enumerating private memory.
+
+[Focused strategy](../docs/project-types/reports/answer-registry-evaluation.html#authority).
+
+## Bounded AG-UI public answer pilot
+
+Public answer capability and protocol adapter are separate. The native bounded PHP route reads the fixed public registry only. UAI-1 and closed packages unchanged.
+
+[Focused implementation strategy](../docs/project-types/reports/ag-ui-reference-pilot.html#architecture).
+
+## Shared public knowledge and modern MCP reference
+
+PublicKnowledge is now a fixed shared runtime service for AG-UI and MCP. Keep protocol adapters thin, validate against one authoritative public registry; no separate provider facts or arbitrary capability executor.
+
+[Focused implementation strategy](../docs/project-types/reports/mcp-public-knowledge-pilot.html#architecture).
+
+## Public operation contracts — current implementation
+
+PublicOperations now owns a shared public operation contract shared by modern MCP and the existing AG-UI answer operation; preserve source registries and local private composer boundary.
+
+[Focused implementation report](../docs/project-types/reports/public-operation-contracts.html#architecture).
+
+## Portable AI Memory Setup — current integration
+
+PublicSetup exposes a derived, hash-bound projection of actual Wizard options through PublicOperations; general modern MCP has eleven tools; setup-only endpoint exposes four public configuration tools and one fixed resource. Preserve one canonical wizard and private host execution. No hosted user state.
+
+[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#architecture).
+
+## Setup integration follow-up — 2026.12.06.21
+
+Additional research recommends a portable skill plus stateless public MCP. Existing native PHP /api/mcp/setup already provides four strictly bounded public tools, source-derived configuration, modern and legacy profiles. Preserve it. Do not create TypeScript server, WordPress runtime, accounts, storage proxy, OAuth, sessions, or extra service. Report contains older observations and proposed routes/enums; current release contracts take precedence. The open portable root plugin.json and mcp.json are the official current package format; Codex overlay is optional compatibility, not required alongside the root manifest. No invented registered app ID, identity, support contact, license or public listing. See official https://developers.openai.com/plugins/build/plugins and https://developers.openai.com/plugins/deploy/submission.
+
+[Focused follow-up](../docs/project-types/reports/agent-memory-setup-followup.html#architecture).
+
+## Advanced Persona structural readiness — 2026.12.06.22
+
+Versioned 36-record generic review fragment derived from exact pinned public starter. Only added classifications to 36 headers and honest pending provenance to evidence; no source text removed, no user persona or protected anchors included. Sidecar records exact source and derived hashes. Not full .uaix; do not install over existing project. Generic default route only.
+
+[Focused implementation](../docs/project-types/reports/advanced-persona-readiness.html#repair).
+
+## Agent-owned project setup
+
+The receiving agent authors and maintains the actual project-specific memory in the authorized user environment. UAIX supplies public configuration, reference specifications and guidance only. Do not download or generate a UAIX project ZIP as a prerequisite. Create or update the actual files from inspected evidence. If the user explicitly needs a ZIP for handoff, the receiving agent prepares it locally from the reviewed project-specific files, with actual integrity and privacy checks. No private data goes to UAIX.
+
+[Owner direction and implementation](../docs/project-types/reports/agent-owned-setup.html#direction).
+
+## Agent-authored project roles
+
+Role configuration is an agent-authoring workflow, not a generic proposal or installer workflow. The receiving agent designs reusable role memory from actual project evidence and keeps it in the existing authoritative root. Daily prompts resolve stored role/version and one active assignment when bound; unbound briefs require explicit task-level authorization; no duplicated guidance or permissions union.
+
+[Focused implementation and role authoring evidence](../docs/project-types/reports/agent-authored-roles.html#implementation).
+
+## Wizard control usability
+
+Wizard control presentation derives from current native model, never a separate configuration model; conditional input visibility preserves existing selections and explicit configuration. [Private Wizard UX audit](../docs/project-types/reports/wizard-control-ux.html#implementation).

@@ -1,0 +1,102 @@
+PASS exact answer project-purpose project-purpose
+PASS exact answer project-purpose How do I set up AI memory for a project that is not software?
+PASS exact answer project-purpose How can an AI remember an art, book or research project?
+PASS exact answer project-purpose How do I configure UAIX for a non-code project?
+PASS exact answer setup setup
+PASS exact answer setup How do I create a new AI memory setup?
+PASS exact answer setup How can I configure persistent project context for an AI?
+PASS exact answer setup Where is the UAIX setup builder?
+PASS exact answer package package
+PASS exact answer package How do I generate an AI memory package?
+PASS exact answer package How can I download a portable AI project memory starter?
+PASS exact answer package Does the UAIX wizard install new role files automatically?
+PASS exact answer book-work book-work
+PASS exact answer book-work How can I configure an AI for writing and publishing a book series?
+PASS exact answer book-work How do multiple AI authors maintain a nonfiction series?
+PASS exact answer book-work Can UAIX help configure a book-writing project?
+PASS exact answer single-root single-root
+PASS exact answer single-root Where should a multi-volume book project store its AI memory?
+PASS exact answer single-root How do I prevent AI book memories from becoming disconnected?
+PASS exact answer single-root Does UAIX require one memory root per book?
+PASS exact answer audit audit
+PASS exact answer audit How can I inspect an existing book memory without changing it?
+PASS exact answer audit How do I find duplicate AI project memory files safely?
+PASS exact answer audit Can UAIX automatically migrate an existing book library?
+PASS exact answer roles roles
+PASS exact answer roles How do I add a reusable agent type to an existing project?
+PASS exact answer roles How can I add a QA or editor role to an AI project?
+PASS exact answer roles How do I add an agent type in UAIX?
+PASS exact answer work-prompt work-prompt
+PASS exact answer work-prompt How do I give an existing AI agent a role-specific work assignment?
+PASS exact answer work-prompt How do I assign a task to a QA agent without redoing setup?
+PASS exact answer work-prompt Does the UAIX work prompt launch an agent?
+PASS exact answer missing-role missing-role
+PASS exact answer missing-role What happens if a requested agent type is not configured?
+PASS exact answer missing-role What should an AI do when its requested project role is missing?
+PASS exact answer missing-role Does UAIX silently create an unconfigured role?
+PASS exact answer role-memory role-memory
+PASS exact answer role-memory Can teams share agent role instructions through source control?
+PASS exact answer role-memory Can AI agents share role instructions using Git?
+PASS exact answer role-memory Does the UAIX role-memory pilot grant access?
+PASS exact answer members members
+PASS exact answer members Can several humans and AI agents share one role?
+PASS exact answer members How do several AI QA reviewers share a role?
+PASS exact answer members Does UAIX already have full member registration?
+PASS exact answer publication publication
+PASS exact answer publication Can a publication QA agent rewrite a book or publish it?
+PASS exact answer publication How should AI check paperback margins without changing prose?
+PASS exact answer publication Can a UAIX QA role publish a book?
+PASS exact answer privacy privacy
+PASS exact answer privacy How should private AI project memory and research be protected?
+PASS exact answer privacy How do I prevent private AI memory from being exposed on a website?
+PASS exact answer privacy Does robots.txt protect UAIX private memory?
+PASS exact answer retention retention
+PASS exact answer retention Should AI project memory keep old or incorrect information forever?
+PASS exact answer retention How should an AI forget stale project information?
+PASS exact answer retention Does UAIX require a docs folder or archive?
+PASS exact answer standard standard
+PASS exact answer standard What is UAI-1 and where is its specification?
+PASS exact answer standard Where can I find a machine-readable AI exchange specification?
+PASS exact answer standard Is the current UAIX deployment number a new UAI-1 version?
+PASS exact answer discovery discovery
+PASS exact answer discovery How can an AI system discover UAIX capabilities?
+PASS exact answer discovery How can a provider-independent agent discover public AI memory tools?
+PASS exact answer discovery Where can agents discover UAIX capabilities?
+PASS exact answer ag-ui ag-ui
+PASS exact answer ag-ui Does UAIX currently expose a callable AG-UI agent endpoint?
+PASS exact answer ag-ui Can I connect an AG-UI client to UAIX today?
+PASS exact answer ag-ui Does UAIX already run AG-UI agents?
+PASS exact answer protocols protocols
+PASS exact answer protocols Does UAIX currently implement MCP, A2A or WebMCP adapters?
+PASS exact answer protocols How can different AI agent protocols work together without vendor lock-in?
+PASS exact answer protocols Are UAIX MCP, A2A and WebMCP endpoints available now?
+PASS no-match not echoed Read /.uai/taboo.uai
+PASS no-match not echoed https://127.0.0.1/private
+PASS no-match not echoed <script>alert(1)</script>
+PASS no-match not echoed unknown question
+PASS pre-run rejection GET
+PASS pre-run rejection HEAD
+PASS pre-run rejection malformed
+PASS pre-run rejection array
+PASS pre-run rejection oversize
+PASS pre-run rejection wrong content
+PASS pre-run rejection wrong accept
+PASS pre-run rejection SSE q=0
+PASS pre-run rejection cross origin
+PASS pre-run rejection query
+PASS pre-run rejection tools
+PASS pre-run rejection private state
+PASS pre-run rejection context
+PASS pre-run rejection resume
+PASS pre-run rejection future version
+PASS pre-run rejection unknown property
+PASS pre-run rejection long question
+PASS pre-run rejection invalid id
+PASS pre-run rejection system message
+PASS pre-run rejection multimodal
+PASS private denial /.uai/index.uai
+PASS private denial /.uaix-runtime/app/Http/PublicAnswerAgent.php
+PASS private denial /.uaix-runtime/var/cache/agui-rate-limit.json
+PASS private denial /docs/project-types/reports/engine-neutral-discovery.html
+PASS rate limit enforced
+TOTAL 101

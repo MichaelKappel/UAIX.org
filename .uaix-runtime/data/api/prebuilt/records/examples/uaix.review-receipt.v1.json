@@ -1,0 +1,220 @@
+{
+  "profile_id": "uaix.review-receipt.v1",
+  "record_code": "UAIX-REVIEW-0101",
+  "title": "UAIX Review Receipt v1",
+  "summary": "Review receipt for inspected UAIX envelopes, checks, skipped checks, warnings, exceptions, trust decision, and local-policy result.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uaix.review-receipt.v1",
+    "message_id": "msg_uaix_review_receipt_0007",
+    "source": {
+      "type": "service",
+      "id": "svc_uaix.publisher",
+      "label": "UAIX Standards Publisher",
+      "uri": "https://uaix.org/",
+      "role": "standards-publisher",
+      "project": "uaix.org"
+    },
+    "target": {
+      "type": "project",
+      "id": "project_uaix.reader",
+      "label": "UAIX Standards Reader",
+      "uri": "https://uaix.org/standards/",
+      "role": "standards-consumer",
+      "project": "uaix.org"
+    },
+    "conversation": {
+      "conversation_id": "conv_20260602_standards",
+      "turn_id": "turn_007",
+      "parent_message_id": "none",
+      "correlation_id": "corr_20260602_standards_0001",
+      "traceparent": "00-22222222222222222222222222222222-0000000000000007-01",
+      "sequence": 7
+    },
+    "delivery": {
+      "mode": "sync",
+      "priority": "routine",
+      "expires_at": "2030-12-31T23:59:00Z",
+      "reply_requested": false,
+      "ack_required": false,
+      "idempotency_key": "idem_20260602_review_receipt_0007",
+      "retry_count": 0,
+      "sequence": 7,
+      "lifecycle": "validated",
+      "timeout_ms": 0,
+      "fallback_directive": "If capability, verifier evidence, or local policy is insufficient, return a blocker or downgrade to static/JSON review."
+    },
+    "trust": {
+      "channel": "public-web",
+      "auth_scheme": "https",
+      "principal": "https://uaix.org",
+      "signatureStatus": "unsigned",
+      "verification": {
+        "status": "not_verified",
+        "reason": "Reference example for review only; it is not a trusted identity assertion."
+      }
+    },
+    "body": {
+      "receiptId": "review_uaix_standards_example_0001",
+      "reviewedEnvelopeId": "env_uaix_spec01_0001",
+      "reviewedUtc": "2026-06-02T16:00:00Z",
+      "reviewer": "UAIX standards release reviewer",
+      "reviewResult": "accepted-for-reference",
+      "checksRun": [
+        "schema parse",
+        "example parse",
+        "reference-only boundary review"
+      ],
+      "checksSkipped": [],
+      "warnings": [
+        "Unsigned example is reviewable but not trusted identity."
+      ],
+      "exceptions": [],
+      "trustDecision": {
+        "signatureStatus": "unsigned",
+        "verification": "not_verified",
+        "localPolicyResult": "review-only"
+      },
+      "supportBoundary": "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+      "localPolicyWins": true
+    },
+    "provenance": {
+      "trace_id": "trace_20260602_standards",
+      "issued_at": "2026-06-02T16:00:00Z",
+      "log_ref": "urn:uaix:log:standards-release:20260602:review_receipt_0007",
+      "agent_id": "svc_uaix.publisher",
+      "model_id": "model.uaix.standards-publication",
+      "confidence": 1,
+      "lineage": [
+        {
+          "stage": "standards-release",
+          "actor_id": "svc_uaix.publisher",
+          "model_id": "model.uaix.standards-publication",
+          "note": "Generated as a safe public fixture for UAIX standards release 3.57.0."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 1,
+      "algorithm": "sha256",
+      "canonicalization": "jcs-compatible-sorted-json",
+      "checksum": "sha256:reference-example-review-only"
+    },
+    "extensions": [
+      {
+        "namespace": "urn:uaix:ext:standards-release",
+        "purpose": "Documents UAIX standards profile examples without executing runtime work.",
+        "critical": false
+      }
+    ]
+  },
+  "keyless_message": [
+    "1.0",
+    "uaix.review-receipt.v1",
+    "msg_uaix_review_receipt_0007",
+    [
+      "service",
+      "svc_uaix.publisher",
+      "UAIX Standards Publisher",
+      "https://uaix.org/",
+      null,
+      "standards-publisher",
+      null,
+      "uaix.org"
+    ],
+    [
+      "project",
+      "project_uaix.reader",
+      "UAIX Standards Reader",
+      "https://uaix.org/standards/",
+      null,
+      "standards-consumer",
+      null,
+      "uaix.org"
+    ],
+    [
+      "conv_20260602_standards",
+      "turn_007",
+      "none",
+      "00-22222222222222222222222222222222-0000000000000007-01",
+      7,
+      "corr_20260602_standards_0001"
+    ],
+    [
+      "sync",
+      "routine",
+      "2030-12-31T23:59:00Z",
+      false,
+      false,
+      null,
+      "idem_20260602_review_receipt_0007",
+      0,
+      7,
+      "validated",
+      0,
+      "If capability, verifier evidence, or local policy is insufficient, return a blocker or downgrade to static/JSON review."
+    ],
+    [
+      "public-web",
+      "https",
+      "https://uaix.org"
+    ],
+    [
+      "review_uaix_standards_example_0001",
+      "env_uaix_spec01_0001",
+      "2026-06-02T16:00:00Z",
+      "UAIX standards release reviewer",
+      "accepted-for-reference",
+      [
+        "schema parse",
+        "example parse",
+        "reference-only boundary review"
+      ],
+      [],
+      [
+        "Unsigned example is reviewable but not trusted identity."
+      ],
+      [],
+      {
+        "signatureStatus": "unsigned",
+        "verification": "not_verified",
+        "localPolicyResult": "review-only"
+      },
+      "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+      true
+    ],
+    [
+      "trace_20260602_standards",
+      null,
+      "2026-06-02T16:00:00Z",
+      "urn:uaix:log:standards-release:20260602:review_receipt_0007",
+      "svc_uaix.publisher",
+      "model.uaix.standards-publication",
+      1,
+      [
+        [
+          "standards-release",
+          "svc_uaix.publisher",
+          "model.uaix.standards-publication",
+          "Generated as a safe public fixture for UAIX standards release 3.57.0."
+        ]
+      ]
+    ],
+    [
+      1,
+      "sha256",
+      "jcs-compatible-sorted-json",
+      "sha256:reference-example-review-only"
+    ],
+    [
+      [
+        "urn:uaix:ext:standards-release",
+        "Documents UAIX standards profile examples without executing runtime work.",
+        false
+      ]
+    ]
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.review-receipt.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.review-receipt.v1"
+}

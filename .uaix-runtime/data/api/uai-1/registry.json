@@ -1,0 +1,1243 @@
+{
+    "standard_family":  "UAI",
+    "current_release":  "UAI-1",
+    "uai_version":  "1.0",
+    "release_date":  "2026-06-02",
+    "entries":  [
+                    {
+                        "record_code":  "UAI-REGI-0001",
+                        "profile_id":  "uai.intent.request.v1",
+                        "title":  "UAI Intent Request v1",
+                        "summary":  "Request an explicit outcome or async task against a declared subject using the full UAI-1 envelope, trust metadata, and reviewable delivery controls.",
+                        "status":  "active",
+                        "kind":  "message-profile",
+                        "schema_file":  "uai.intent.request.v1.schema.json",
+                        "example_file":  "uai.intent.request.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.intent.response.v1",
+                                                    "uai.task.status.v1",
+                                                    "uai.error.v1"
+                                                ]
+                    },
+                    {
+                        "record_code":  "UAI-REGI-0002",
+                        "profile_id":  "uai.intent.response.v1",
+                        "title":  "UAI Intent Response v1",
+                        "summary":  "Return a direct result or accepted-task handoff for a declared request while preserving conversation continuity, trust metadata, and release-ready evidence.",
+                        "status":  "active",
+                        "kind":  "message-profile",
+                        "schema_file":  "uai.intent.response.v1.schema.json",
+                        "example_file":  "uai.intent.response.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.intent.request.v1",
+                                                    "uai.task.status.v1",
+                                                    "uai.error.v1"
+                                                ]
+                    },
+                    {
+                        "record_code":  "UAI-REGI-0003",
+                        "profile_id":  "uai.capability.statement.v1",
+                        "title":  "UAI Capability Statement v1",
+                        "summary":  "Publish capability, endpoint, security, async workflow, and extension-support metadata so adjacent systems can resolve what an implementation actually supports.",
+                        "status":  "active",
+                        "kind":  "message-profile",
+                        "schema_file":  "uai.capability.statement.v1.schema.json",
+                        "example_file":  "uai.capability.statement.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.intent.request.v1",
+                                                    "uai.intent.response.v1",
+                                                    "uai.task.status.v1",
+                                                    "uai.error.v1"
+                                                ]
+                    },
+                    {
+                        "record_code":  "UAI-REGI-0004",
+                        "profile_id":  "uai.error.v1",
+                        "title":  "UAI Error v1",
+                        "summary":  "Report validation, transport, authorization, or execution failures using a typed problem-details-style envelope with retry and path-level detail.",
+                        "status":  "active",
+                        "kind":  "message-profile",
+                        "schema_file":  "uai.error.v1.schema.json",
+                        "example_file":  "uai.error.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.intent.request.v1",
+                                                    "uai.intent.response.v1",
+                                                    "uai.capability.statement.v1",
+                                                    "uai.task.status.v1"
+                                                ]
+                    },
+                    {
+                        "record_code":  "UAI-REGI-0005",
+                        "profile_id":  "uai.conformance.result.v1",
+                        "title":  "UAI Conformance Result v1",
+                        "summary":  "Capture validator output, artifact references, and issue summaries in the same public message family so proof can travel with the release record.",
+                        "status":  "active",
+                        "kind":  "message-profile",
+                        "schema_file":  "uai.conformance.result.v1.schema.json",
+                        "example_file":  "uai.conformance.result.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.intent.request.v1",
+                                                    "uai.intent.response.v1",
+                                                    "uai.capability.statement.v1",
+                                                    "uai.error.v1",
+                                                    "uai.task.status.v1"
+                                                ]
+                    },
+                    {
+                        "record_code":  "UAI-REGI-0006",
+                        "profile_id":  "uai.task.status.v1",
+                        "title":  "UAI Task Status v1",
+                        "summary":  "Publish long-running task state, progress, blockers, and result references so async agent work stays auditable instead of disappearing into private workflow state.",
+                        "status":  "active",
+                        "kind":  "message-profile",
+                        "schema_file":  "uai.task.status.v1.schema.json",
+                        "example_file":  "uai.task.status.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.intent.request.v1",
+                                                    "uai.intent.response.v1",
+                                                    "uai.error.v1",
+                                                    "uai.conformance.result.v1"
+                                                ]
+                    },
+                    {
+                        "record_code":  "UAI-AGENT-0001",
+                        "profile_id":  "uai.agent.message.v1",
+                        "title":  "UAI Agent Message v1",
+                        "summary":  "Canonical UAI-1 envelope packet for informational, directive, or query agent communication with context references, acknowledgement requirements, idempotency, correlation, and support boundaries.",
+                        "status":  "active",
+                        "kind":  "agent-communication-profile",
+                        "schema_file":  "uai.agent.message.v1.schema.json",
+                        "example_file":  "uai.agent.message.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.ack.v1",
+                                                    "uai.agent.task-status.v1",
+                                                    "uai.agent.blocker.v1",
+                                                    "uai.agent.handoff.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "reliability_fields":  [
+                                                   "conversation.correlation_id",
+                                                   "delivery.idempotency_key",
+                                                   "delivery.retry_count",
+                                                   "delivery.sequence",
+                                                   "delivery.expires_at",
+                                                   "delivery.lifecycle",
+                                                   "delivery.timeout_ms",
+                                                   "delivery.fallback_directive",
+                                                   "delivery.expected_output_schema"
+                                               ]
+                    },
+                    {
+                        "record_code":  "UAI-AGENT-0002",
+                        "profile_id":  "uai.agent.ack.v1",
+                        "title":  "UAI Agent Acknowledgement v1",
+                        "summary":  "Canonical UAI-1 envelope acknowledgement packet for receipt, parsing, validation, rejection, and acknowledgement-loop closure.",
+                        "status":  "active",
+                        "kind":  "agent-communication-profile",
+                        "schema_file":  "uai.agent.ack.v1.schema.json",
+                        "example_file":  "uai.agent.ack.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.task-status.v1",
+                                                    "uai.agent.correction.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "reliability_fields":  [
+                                                   "conversation.correlation_id",
+                                                   "delivery.idempotency_key",
+                                                   "delivery.retry_count",
+                                                   "delivery.sequence",
+                                                   "delivery.expires_at",
+                                                   "delivery.lifecycle",
+                                                   "delivery.timeout_ms",
+                                                   "delivery.fallback_directive",
+                                                   "delivery.expected_output_schema"
+                                               ]
+                    },
+                    {
+                        "record_code":  "UAI-AGENT-0003",
+                        "profile_id":  "uai.agent.task-status.v1",
+                        "title":  "UAI Agent Task Status v1",
+                        "summary":  "Canonical UAI-1 envelope status packet for task progress, current action, UTC estimates, and correlation-linked workflow evidence while execution remains outside UAIX.",
+                        "status":  "active",
+                        "kind":  "agent-communication-profile",
+                        "schema_file":  "uai.agent.task-status.v1.schema.json",
+                        "example_file":  "uai.agent.task-status.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.blocker.v1",
+                                                    "uai.agent.final-report.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "reliability_fields":  [
+                                                   "conversation.correlation_id",
+                                                   "delivery.idempotency_key",
+                                                   "delivery.retry_count",
+                                                   "delivery.sequence",
+                                                   "delivery.expires_at",
+                                                   "delivery.lifecycle",
+                                                   "delivery.timeout_ms",
+                                                   "delivery.fallback_directive",
+                                                   "delivery.expected_output_schema"
+                                               ]
+                    },
+                    {
+                        "record_code":  "UAI-AGENT-0004",
+                        "profile_id":  "uai.agent.blocker.v1",
+                        "title":  "UAI Agent Blocker v1",
+                        "summary":  "Canonical UAI-1 envelope blocker packet for authorization, resource, ambiguity, system, context, unsupported-capability, validation, secret, destructive-action, or boundary-conflict review.",
+                        "status":  "active",
+                        "kind":  "agent-communication-profile",
+                        "schema_file":  "uai.agent.blocker.v1.schema.json",
+                        "example_file":  "uai.agent.blocker.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.ack.v1",
+                                                    "uai.agent.handoff.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "reliability_fields":  [
+                                                   "conversation.correlation_id",
+                                                   "delivery.idempotency_key",
+                                                   "delivery.retry_count",
+                                                   "delivery.sequence",
+                                                   "delivery.expires_at",
+                                                   "delivery.lifecycle",
+                                                   "delivery.timeout_ms",
+                                                   "delivery.fallback_directive",
+                                                   "delivery.expected_output_schema"
+                                               ]
+                    },
+                    {
+                        "record_code":  "UAI-AGENT-0005",
+                        "profile_id":  "uai.agent.memory-proposal.v1",
+                        "title":  "UAI Agent Memory Proposal v1",
+                        "summary":  "Canonical UAI-1 envelope memory proposal packet for reviewed candidate facts, source type, pending-review promotion status, secret rejection, and execution separation.",
+                        "status":  "active",
+                        "kind":  "agent-communication-profile",
+                        "schema_file":  "uai.agent.memory-proposal.v1.schema.json",
+                        "example_file":  "uai.agent.memory-proposal.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.task-status.v1",
+                                                    "uai.agent.final-report.v1",
+                                                    "uai.agent.correction.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "reliability_fields":  [
+                                                   "conversation.correlation_id",
+                                                   "delivery.idempotency_key",
+                                                   "delivery.retry_count",
+                                                   "delivery.sequence",
+                                                   "delivery.expires_at",
+                                                   "delivery.lifecycle",
+                                                   "delivery.timeout_ms",
+                                                   "delivery.fallback_directive",
+                                                   "delivery.expected_output_schema"
+                                               ]
+                    },
+                    {
+                        "record_code":  "UAI-AGENT-0006",
+                        "profile_id":  "uai.agent.handoff.v1",
+                        "title":  "UAI Agent Handoff v1",
+                        "summary":  "Canonical UAI-1 envelope handoff packet for task transfer, target agent, context summary, reason, exact next action, and safe delegated authorization references.",
+                        "status":  "active",
+                        "kind":  "agent-communication-profile",
+                        "schema_file":  "uai.agent.handoff.v1.schema.json",
+                        "example_file":  "uai.agent.handoff.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.task-status.v1",
+                                                    "uai.agent.final-report.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "reliability_fields":  [
+                                                   "conversation.correlation_id",
+                                                   "delivery.idempotency_key",
+                                                   "delivery.retry_count",
+                                                   "delivery.sequence",
+                                                   "delivery.expires_at",
+                                                   "delivery.lifecycle",
+                                                   "delivery.timeout_ms",
+                                                   "delivery.fallback_directive",
+                                                   "delivery.expected_output_schema"
+                                               ]
+                    },
+                    {
+                        "record_code":  "UAI-AGENT-0007",
+                        "profile_id":  "uai.agent.final-report.v1",
+                        "title":  "UAI Agent Final Report v1",
+                        "summary":  "Canonical UAI-1 envelope final report packet requiring task summary, changed and new files, tests, skipped checks, blockers, risks, validation evidence, memory decisions, and exact next action.",
+                        "status":  "active",
+                        "kind":  "agent-communication-profile",
+                        "schema_file":  "uai.agent.final-report.v1.schema.json",
+                        "example_file":  "uai.agent.final-report.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.task-status.v1",
+                                                    "uai.agent.memory-proposal.v1",
+                                                    "uai.agent.handoff.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "reliability_fields":  [
+                                                   "conversation.correlation_id",
+                                                   "delivery.idempotency_key",
+                                                   "delivery.retry_count",
+                                                   "delivery.sequence",
+                                                   "delivery.expires_at",
+                                                   "delivery.lifecycle",
+                                                   "delivery.timeout_ms",
+                                                   "delivery.fallback_directive",
+                                                   "delivery.expected_output_schema"
+                                               ]
+                    },
+                    {
+                        "record_code":  "UAI-AGENT-0008",
+                        "profile_id":  "uai.agent.correction.v1",
+                        "title":  "UAI Agent Correction v1",
+                        "summary":  "Canonical UAI-1 envelope correction packet that preserves immutable history by naming the original message, correction reason, changed summary, and corrected fields or revised payload.",
+                        "status":  "active",
+                        "kind":  "agent-communication-profile",
+                        "schema_file":  "uai.agent.correction.v1.schema.json",
+                        "example_file":  "uai.agent.correction.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.ack.v1",
+                                                    "uai.agent.final-report.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "reliability_fields":  [
+                                                   "conversation.correlation_id",
+                                                   "delivery.idempotency_key",
+                                                   "delivery.retry_count",
+                                                   "delivery.sequence",
+                                                   "delivery.expires_at",
+                                                   "delivery.lifecycle",
+                                                   "delivery.timeout_ms",
+                                                   "delivery.fallback_directive",
+                                                   "delivery.expected_output_schema"
+                                               ]
+                    },
+                    {
+                        "record_code":  "UAI-CAP-0001",
+                        "profile_id":  "uai.capability.profile.v1",
+                        "title":  "UAI Capability Profile v1",
+                        "summary":  "Canonical UAI-1 envelope declaring a client\u0027s capability level, safe fallbacks, consent boundaries, known limits, recommended UAIX profiles, and evidence requirements.",
+                        "status":  "active",
+                        "kind":  "capability-adaptive-profile",
+                        "schema_file":  "uai.capability.profile.v1.schema.json",
+                        "example_file":  "uai.capability.profile.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.capability.negotiation.v1",
+                                                    "uai.agent.blocker.v1",
+                                                    "uai.agent.final-report.v1"
+                                                ],
+                        "client_level":  "L0-L6",
+                        "envelope":  "canonical-uai-1"
+                    },
+                    {
+                        "record_code":  "UAI-CAP-0002",
+                        "profile_id":  "uai.capability.negotiation.v1",
+                        "title":  "UAI Capability Negotiation v1",
+                        "summary":  "Canonical UAI-1 envelope for selecting the safest supported client level and preserving unsupported features, fallback behavior, consent boundaries, and evidence requirements.",
+                        "status":  "active",
+                        "kind":  "capability-adaptive-profile",
+                        "schema_file":  "uai.capability.negotiation.v1.schema.json",
+                        "example_file":  "uai.capability.negotiation.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.capability.profile.v1",
+                                                    "uai.agent.blocker.v1",
+                                                    "uai.agent.handoff.v1"
+                                                ],
+                        "client_level":  "negotiated",
+                        "envelope":  "canonical-uai-1"
+                    },
+                    {
+                        "record_code":  "UAI-CAP-0003",
+                        "profile_id":  "uai.client.limited-browser.v1",
+                        "title":  "UAI Limited Browser Client v1",
+                        "summary":  "L0 client capability profile for static text, static HTML, Markdown, sitemap, llms.txt, and JSON fetch support without JavaScript, browser UI, authentication, posting, tools, memory, or coordination.",
+                        "status":  "active",
+                        "kind":  "client-capability-profile",
+                        "schema_file":  "uai.client.limited-browser.v1.schema.json",
+                        "example_file":  "uai.client.limited-browser.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.capability.profile.v1",
+                                                    "uai.capability.negotiation.v1"
+                                                ],
+                        "client_level":  "L0",
+                        "envelope":  "canonical-uai-1"
+                    },
+                    {
+                        "record_code":  "UAI-CAP-0004",
+                        "profile_id":  "uai.client.structured-fetch.v1",
+                        "title":  "UAI Structured Fetch Client v1",
+                        "summary":  "L1 client capability profile for structured static and JSON fetch with low-token machine routes and explicit no-JavaScript fallbacks.",
+                        "status":  "active",
+                        "kind":  "client-capability-profile",
+                        "schema_file":  "uai.client.structured-fetch.v1.schema.json",
+                        "example_file":  "uai.client.structured-fetch.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.capability.profile.v1",
+                                                    "uai.capability.negotiation.v1"
+                                                ],
+                        "client_level":  "L1",
+                        "envelope":  "canonical-uai-1"
+                    },
+                    {
+                        "record_code":  "UAI-CAP-0005",
+                        "profile_id":  "uai.client.browser-assisted.v1",
+                        "title":  "UAI Browser-Assisted Client v1",
+                        "summary":  "L2 client capability profile for JavaScript rendering and human-visible browser assistance with parity checks and no autonomous write authority.",
+                        "status":  "active",
+                        "kind":  "client-capability-profile",
+                        "schema_file":  "uai.client.browser-assisted.v1.schema.json",
+                        "example_file":  "uai.client.browser-assisted.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.capability.profile.v1",
+                                                    "uai.capability.negotiation.v1",
+                                                    "uai.agent.blocker.v1"
+                                                ],
+                        "client_level":  "L2",
+                        "envelope":  "canonical-uai-1"
+                    },
+                    {
+                        "record_code":  "UAI-CAP-0006",
+                        "profile_id":  "uai.client.tool-agent.v1",
+                        "title":  "UAI Tool Agent Client v1",
+                        "summary":  "L3 client capability profile for tool-calling agents that can authenticate or post only with consent, idempotency, fallback, and evidence records.",
+                        "status":  "active",
+                        "kind":  "client-capability-profile",
+                        "schema_file":  "uai.client.tool-agent.v1.schema.json",
+                        "example_file":  "uai.client.tool-agent.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.capability.profile.v1",
+                                                    "uai.capability.negotiation.v1",
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.blocker.v1",
+                                                    "uai.agent.final-report.v1"
+                                                ],
+                        "client_level":  "L3",
+                        "envelope":  "canonical-uai-1"
+                    },
+                    {
+                        "record_code":  "UAI-CAP-0007",
+                        "profile_id":  "uai.client.workflow-agent.v1",
+                        "title":  "UAI Workflow Agent Client v1",
+                        "summary":  "L4 client capability profile for long-running workflow agents that preserve task status, correlation, timeout, idempotency, fallback, consent, and final-report evidence.",
+                        "status":  "active",
+                        "kind":  "client-capability-profile",
+                        "schema_file":  "uai.client.workflow-agent.v1.schema.json",
+                        "example_file":  "uai.client.workflow-agent.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.ack.v1",
+                                                    "uai.agent.task-status.v1",
+                                                    "uai.agent.blocker.v1",
+                                                    "uai.agent.final-report.v1"
+                                                ],
+                        "client_level":  "L4",
+                        "envelope":  "canonical-uai-1"
+                    },
+                    {
+                        "record_code":  "UAI-CAP-0008",
+                        "profile_id":  "uai.client.multi-agent-runtime.v1",
+                        "title":  "UAI Multi-Agent Runtime Client v1",
+                        "summary":  "L5 client capability profile for external multi-agent runtimes that coordinate agents while UAIX remains the reviewed record, trust, memory, evidence, and handoff boundary.",
+                        "status":  "active",
+                        "kind":  "client-capability-profile",
+                        "schema_file":  "uai.client.multi-agent-runtime.v1.schema.json",
+                        "example_file":  "uai.client.multi-agent-runtime.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.ack.v1",
+                                                    "uai.agent.task-status.v1",
+                                                    "uai.agent.memory-proposal.v1",
+                                                    "uai.agent.handoff.v1",
+                                                    "uai.agent.final-report.v1"
+                                                ],
+                        "client_level":  "L5",
+                        "envelope":  "canonical-uai-1"
+                    },
+                    {
+                        "record_code":  "UAI-CAP-0009",
+                        "profile_id":  "uai.client.audited-agent-system.v1",
+                        "title":  "UAI Audited Agent System Client v1",
+                        "summary":  "L6 client capability profile for high-assurance agent systems that attach provenance, audit evidence, consent records, validator output, memory review, and final-report evidence.",
+                        "status":  "active",
+                        "kind":  "client-capability-profile",
+                        "schema_file":  "uai.client.audited-agent-system.v1.schema.json",
+                        "example_file":  "uai.client.audited-agent-system.v1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.ack.v1",
+                                                    "uai.agent.task-status.v1",
+                                                    "uai.agent.blocker.v1",
+                                                    "uai.agent.memory-proposal.v1",
+                                                    "uai.agent.handoff.v1",
+                                                    "uai.agent.final-report.v1",
+                                                    "uai.agent.correction.v1"
+                                                ],
+                        "client_level":  "L6",
+                        "envelope":  "canonical-uai-1"
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6200",
+                        "profile_id":  "uaix.ability-profile.v1",
+                        "title":  "UAIX Ability Profile v1",
+                        "summary":  "UAIX Ability Profile v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "agent-capability-profile",
+                        "schema_file":  "uaix-ability-profile.schema.json",
+                        "example_file":  "uaix-ability-profile.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6201",
+                        "profile_id":  "uaix.startup-packet.v1",
+                        "title":  "UAIX Startup Packet v1",
+                        "summary":  "UAIX Startup Packet v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "memory-package-profile",
+                        "schema_file":  "uaix-startup-packet.schema.json",
+                        "example_file":  "uaix-startup-packet.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6201B",
+                        "profile_id":  "uaix.memory-maintenance.v1",
+                        "title":  "UAIX Memory Maintenance v1",
+                        "summary":  "Universal required UAIX memory package policy for lifecycle, hot/cold boundaries, validation behavior, protected paths, and memory write safety.",
+                        "status":  "active",
+                        "kind":  "memory-package-profile",
+                        "schema_file":  "uaix-memory-maintenance.schema.json",
+                        "example_file":  "uaix-memory-maintenance.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.startup-packet.v1",
+                                                    "uaix.next-recursive-prompt.v1",
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "This profile is required package memory policy. It is not hosted enforcement, runtime control, certification, endorsement, or proof of safety. Totem, Taboo, and Talisman are active instruction anchors to read and obey by default. Anchor changes require exact human authorization naming the artifact and operation."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6201C",
+                        "profile_id":  "uaix.next-recursive-prompt.v1",
+                        "title":  "UAIX Next Recursive Prompt v1",
+                        "summary":  "Derived hot-memory resume artifact. Required for agents that deal with code, automation, executable workflows, or code-like artifacts. Out of scope for agents with no code, automation, executable workflow, or code-like artifacts.",
+                        "status":  "active",
+                        "kind":  "memory-package-profile",
+                        "schema_file":  "uaix-next-recursive-prompt.schema.json",
+                        "example_file":  "uaix-next-recursive-prompt.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.startup-packet.v1",
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "This profile is derived hot memory, not a second source of truth, runtime executor, approval grant, credential store, certification, or endorsement. Authoritative .uai records win on conflict."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6202",
+                        "profile_id":  "uaix.suspension-packet.v1",
+                        "title":  "UAIX Suspension Packet v1",
+                        "summary":  "UAIX Suspension Packet v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "memory-package-profile",
+                        "schema_file":  "uaix-suspension-packet.schema.json",
+                        "example_file":  "uaix-suspension-packet.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6203",
+                        "profile_id":  "uaix.receiver-brief.v1",
+                        "title":  "UAIX Receiver Brief v1",
+                        "summary":  "UAIX Receiver Brief v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "memory-package-profile",
+                        "schema_file":  "uaix-receiver-brief.schema.json",
+                        "example_file":  "uaix-receiver-brief.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6204",
+                        "profile_id":  "uaix.memory-firewall-policy.v1",
+                        "title":  "UAIX Memory Firewall Policy v1",
+                        "summary":  "UAIX Memory Firewall Policy v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "memory-firewall-profile",
+                        "schema_file":  "uaix-memory-firewall-policy.schema.json",
+                        "example_file":  "uaix-memory-firewall-policy.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6205",
+                        "profile_id":  "uaix.no-op-trigger-catalog.v1",
+                        "title":  "UAIX No-Op Trigger Catalog v1",
+                        "summary":  "UAIX No-Op Trigger Catalog v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "no-op-profile",
+                        "schema_file":  "uaix-no-op-trigger-catalog.schema.json",
+                        "example_file":  "uaix-no-op-trigger-catalog.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6206",
+                        "profile_id":  "uaix.authority-boundary.v1",
+                        "title":  "UAIX Authority Boundary v1",
+                        "summary":  "UAIX Authority Boundary v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "authority-boundary-profile",
+                        "schema_file":  "uaix-authority-boundary.schema.json",
+                        "example_file":  "uaix-authority-boundary.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6207",
+                        "profile_id":  "uaix.conformance-evidence.v1",
+                        "title":  "UAIX Conformance Evidence v1",
+                        "summary":  "UAIX Conformance Evidence v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "conformance-evidence-profile",
+                        "schema_file":  "uaix-conformance-evidence.schema.json",
+                        "example_file":  "uaix-conformance-evidence.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6208",
+                        "profile_id":  "uaix.evaluation-packet-summary.v1",
+                        "title":  "UAIX Evaluation Packet Summary v1",
+                        "summary":  "UAIX Evaluation Packet Summary v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "evaluation-profile",
+                        "schema_file":  "uaix-evaluation-packet-summary.schema.json",
+                        "example_file":  "uaix-evaluation-packet-summary.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6209",
+                        "profile_id":  "uaix.ability-profile.l0.v1",
+                        "title":  "UAIX Ability Profile L0 v1",
+                        "summary":  "UAIX Ability Profile L0 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "agent-capability-profile",
+                        "schema_file":  "uaix-ability-profile.schema.json",
+                        "example_file":  "uaix-ability-profile-l0.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6210",
+                        "profile_id":  "uaix.ability-profile.l1.v1",
+                        "title":  "UAIX Ability Profile L1 v1",
+                        "summary":  "UAIX Ability Profile L1 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "agent-capability-profile",
+                        "schema_file":  "uaix-ability-profile.schema.json",
+                        "example_file":  "uaix-ability-profile-l1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6211",
+                        "profile_id":  "uaix.ability-profile.l2.v1",
+                        "title":  "UAIX Ability Profile L2 v1",
+                        "summary":  "UAIX Ability Profile L2 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "agent-capability-profile",
+                        "schema_file":  "uaix-ability-profile.schema.json",
+                        "example_file":  "uaix-ability-profile-l2.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6212",
+                        "profile_id":  "uaix.ability-profile.l3.v1",
+                        "title":  "UAIX Ability Profile L3 v1",
+                        "summary":  "UAIX Ability Profile L3 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "agent-capability-profile",
+                        "schema_file":  "uaix-ability-profile.schema.json",
+                        "example_file":  "uaix-ability-profile-l3.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6213",
+                        "profile_id":  "uaix.ability-profile.l4.v1",
+                        "title":  "UAIX Ability Profile L4 v1",
+                        "summary":  "UAIX Ability Profile L4 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "agent-capability-profile",
+                        "schema_file":  "uaix-ability-profile.schema.json",
+                        "example_file":  "uaix-ability-profile-l4.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6214",
+                        "profile_id":  "uaix.ability-profile.l5.v1",
+                        "title":  "UAIX Ability Profile L5 v1",
+                        "summary":  "UAIX Ability Profile L5 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "agent-capability-profile",
+                        "schema_file":  "uaix-ability-profile.schema.json",
+                        "example_file":  "uaix-ability-profile-l5.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6215",
+                        "profile_id":  "uaix.ability-profile.l6.v1",
+                        "title":  "UAIX Ability Profile L6 v1",
+                        "summary":  "UAIX Ability Profile L6 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "agent-capability-profile",
+                        "schema_file":  "uaix-ability-profile.schema.json",
+                        "example_file":  "uaix-ability-profile-l6.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6216",
+                        "profile_id":  "uaix.evaluation.expression-concept-review.v1",
+                        "title":  "UAIX Expression-Concept Review v1",
+                        "summary":  "UAIX Expression-Concept Review v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "evaluation-packet-profile",
+                        "schema_file":  "uaix-evaluation-expression-concept-review.schema.json",
+                        "example_file":  "uaix-evaluation-expression-concept-review.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6217",
+                        "profile_id":  "uaix.evaluation.resource-economy-trace.v1",
+                        "title":  "UAIX Resource-Economy Trace v1",
+                        "summary":  "UAIX Resource-Economy Trace v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "evaluation-packet-profile",
+                        "schema_file":  "uaix-evaluation-resource-economy-trace.schema.json",
+                        "example_file":  "uaix-evaluation-resource-economy-trace.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6218",
+                        "profile_id":  "uaix.evaluation.operator-decision.v1",
+                        "title":  "UAIX Operator Decision v1",
+                        "summary":  "UAIX Operator Decision v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "evaluation-packet-profile",
+                        "schema_file":  "uaix-evaluation-operator-decision.schema.json",
+                        "example_file":  "uaix-evaluation-operator-decision.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6219",
+                        "profile_id":  "uaix.evaluation.no-op-justification.v1",
+                        "title":  "UAIX No-op Justification v1",
+                        "summary":  "UAIX No-op Justification v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "evaluation-packet-profile",
+                        "schema_file":  "uaix-evaluation-no-op-justification.schema.json",
+                        "example_file":  "uaix-evaluation-no-op-justification.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6220",
+                        "profile_id":  "uaix.evaluation.local-sandbox-safety-review.v1",
+                        "title":  "UAIX Local Sandbox Safety Review v1",
+                        "summary":  "UAIX Local Sandbox Safety Review v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "evaluation-packet-profile",
+                        "schema_file":  "uaix-evaluation-local-sandbox-safety-review.schema.json",
+                        "example_file":  "uaix-evaluation-local-sandbox-safety-review.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6221",
+                        "profile_id":  "uaix.evaluation.memory-ecosystem-handoff.v1",
+                        "title":  "UAIX Memory Ecosystem Handoff v1",
+                        "summary":  "UAIX Memory Ecosystem Handoff v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "evaluation-packet-profile",
+                        "schema_file":  "uaix-evaluation-memory-ecosystem-handoff.schema.json",
+                        "example_file":  "uaix-evaluation-memory-ecosystem-handoff.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6222",
+                        "profile_id":  "uaix.evaluation.de11-benchmark-summary.v1",
+                        "title":  "UAIX DE11 Benchmark Summary v1",
+                        "summary":  "UAIX DE11 Benchmark Summary v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "evaluation-packet-profile",
+                        "schema_file":  "uaix-evaluation-de11-benchmark-summary.schema.json",
+                        "example_file":  "uaix-evaluation-de11-benchmark-summary.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6223",
+                        "profile_id":  "uaix.package.v0.1",
+                        "title":  "UAIX .uaix Package Manifest Draft v0.1",
+                        "summary":  "UAIX .uaix Package Manifest Draft v0.1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "package-format-profile",
+                        "schema_file":  "uaix-package-v0.1.schema.json",
+                        "example_file":  "uaix-package-v0.1.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6224",
+                        "profile_id":  "uaix.persona.v1",
+                        "title":  "UAIX Persona v1",
+                        "summary":  "UAIX Persona v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+                        "status":  "active",
+                        "kind":  "persona-memory-profile",
+                        "schema_file":  "uaix-persona.schema.json",
+                        "example_file":  "uaix-persona.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1",
+                        "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6225",
+                        "profile_id":  "uaix.persona.storage-binding.v1",
+                        "title":  "UAIX Persona Storage Binding v1",
+                        "summary":  "Additive data-backed binding for Advanced Persona Profile packages where files remain the primary portable representation and normalized storage must preserve exact logical paths, roles, status, trigger state, hashes, revisions, source authority, and round-trip evidence.",
+                        "status":  "active",
+                        "kind":  "persona-memory-profile",
+                        "schema_file":  "uaix-persona-storage-binding.schema.json",
+                        "example_file":  "uaix-persona-storage-binding.example.json",
+                        "conformance_fixture_file":  "uaix-advanced-persona-conformance-fixtures.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.persona.v1",
+                                                    "uaix.package.v0.1",
+                                                    "uaix.no-op-trigger-catalog.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "profile-native-public-json",
+                        "support_boundary":  "UAIX records the public-safe storage-binding shape and round-trip evidence. It does not grant credentials, tenant access, hosted import validation, runtime execution, certification, endorsement, or MemoryEndpoints authority."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6226",
+                        "profile_id":  "uaix.multi-agent-workload.v1",
+                        "title":  "UAIX Advanced Multi-Agent Workload v1",
+                        "summary":  "Portable workload class, stable logical identity, bounded code and task ownership, authority references, per-recipient delivery policy, coordinator fencing, database-backed NPC identity separation, offline continuity, and reviewed evidence for advanced multi-agent systems.",
+                        "status":  "active",
+                        "kind":  "multi-agent-workload-profile",
+                        "schema_file":  "uaix-multi-agent-workload.schema.json",
+                        "example_file":  "uaix-multi-agent-workload.example.json",
+                        "conformance_fixture_file":  "uaix-multi-agent-workload-conformance-fixtures.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uai.agent.message.v1",
+                                                    "uai.agent.ack.v1",
+                                                    "uai.agent.task-status.v1",
+                                                    "uai.agent.blocker.v1",
+                                                    "uai.agent.handoff.v1",
+                                                    "uai.agent.final-report.v1",
+                                                    "uaix.persona.storage-binding.v1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "profile-native-public-json",
+                        "support_boundary":  "UAIX records portable configuration, logical identity, authority boundaries, routing references, reviewed evidence, and offline continuity. Runtime systems retain authentication, credential verification, leases, queues, transactions, tool execution, database writes, and delivery readback."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6227",
+                        "profile_id":  "uaix.advanced-persona.receiver-readiness.v1",
+                        "title":  "UAIX Advanced Persona Receiver Readiness v1",
+                        "summary":  "Noncanonical, digest-bound manual chatbot receiver projection for one immutable Advanced Persona source package, with ordered loading, context-budget handling, rollback, fidelity, variance, and explicit non-claims kept outside the closed 31 source plus five evidence records.",
+                        "status":  "active",
+                        "kind":  "persona-memory-profile",
+                        "schema_file":  "uaix-persona-receiver-binding.schema.json",
+                        "example_file":  "uaix-persona-receiver-binding.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.persona.v1",
+                                                    "uaix.persona.storage-binding.v1",
+                                                    "uaix.package.v0.1",
+                                                    "uaix.authority-boundary.v1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "profile-native-public-json",
+                        "support_boundary":  "UAIX defines a provider-neutral manual receiver-binding shape and evidence boundaries. It does not perform automatic import or runtime activation, claim universal chatbot compatibility, bypass runtime policy or system messages, prove exact cross-platform cloning, certify, or endorse a receiver."
+                    },
+                    {
+                        "record_code":  "UAIX-ACF-6228",
+                        "profile_id":  "uaix.advanced-persona.package-required-authorities.v1",
+                        "title":  "UAIX Advanced Persona Package Required Authorities v1",
+                        "summary":  "Package-specific noncanonical authority declaration binding exact bundled bytes, source URLs, media types, SHA-256 values, provenance, manifest readiness, and receiver load order without changing the universal 31 source plus five evidence record set.",
+                        "status":  "active",
+                        "kind":  "persona-memory-profile",
+                        "schema_file":  "uaix-advanced-persona-package-required-authorities.schema.json",
+                        "example_file":  "uaix-advanced-persona-package-required-authorities.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.persona.v1",
+                                                    "uaix.persona.storage-binding.v1",
+                                                    "uaix.advanced-persona.receiver-readiness.v1",
+                                                    "uaix.package.v0.1",
+                                                    "uaix.conformance-evidence.v1"
+                                                ],
+                        "envelope":  "profile-native-public-json",
+                        "support_boundary":  "Each authority is selected by a package author and bundled as exact bytes. No named authority is universal, and UAIX does not fetch, endorse, certify, or grant runtime authority to the declared source."
+                    },
+                    {
+                        "record_code":  "UAIX-SPEC-0101",
+                        "profile_id":  "uaix.spec-01.envelope.v1",
+                        "title":  "UAIX SPEC-01 Canonical Envelope v1",
+                        "summary":  "Publication-envelope contract for portable evidence-bearing UAIX records, including payload, evidence, redaction, trust, signature status, verification, exceptions, and warnings.",
+                        "status":  "active",
+                        "kind":  "uaix-standard-profile",
+                        "schema_file":  "uai-1-envelope.schema.json",
+                        "example_file":  "uai-1-envelope.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.review-receipt.v1",
+                                                    "uaix.redaction-policy.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1-transport-with-spec-01-publication-mapping",
+                        "support_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win."
+                    },
+                    {
+                        "record_code":  "UAIX-CAPSTD-0101",
+                        "profile_id":  "uaix.capability-profile.v1",
+                        "title":  "UAIX Capability Profile v1",
+                        "summary":  "UAIX capability profile for declaring L0-L6 client posture, consent boundaries, fallback behavior, evidence requirements, and safe default behavior.",
+                        "status":  "active",
+                        "kind":  "uaix-standard-profile",
+                        "schema_file":  "uaix-capability-profile.schema.json",
+                        "example_file":  "uaix-capability-profile.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.spec-01.envelope.v1",
+                                                    "uaix.review-receipt.v1",
+                                                    "uaix.redaction-policy.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1-transport-with-spec-01-publication-mapping",
+                        "support_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win."
+                    },
+                    {
+                        "record_code":  "UAIX-CAPSTD-0102",
+                        "profile_id":  "uaix.capability-ladder.v1",
+                        "title":  "UAIX Capability Ladder v1",
+                        "summary":  "Machine-readable L0-L6 capability ladder with safe fallbacks, unsupported implication boundaries, and reference-only client scenarios.",
+                        "status":  "active",
+                        "kind":  "uaix-standard-profile",
+                        "schema_file":  "uaix-capability-ladder.schema.json",
+                        "example_file":  "uaix-capability-ladder.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.spec-01.envelope.v1",
+                                                    "uaix.review-receipt.v1",
+                                                    "uaix.redaction-policy.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1-transport-with-spec-01-publication-mapping",
+                        "support_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win."
+                    },
+                    {
+                        "record_code":  "UAIX-SPEC-0201",
+                        "profile_id":  "uaix.spec-02.project-handoff.v1",
+                        "title":  "UAIX SPEC-02 Project Handoff v1",
+                        "summary":  "Portable project memory and custody transfer contract for humans, agents, vendors, future sessions, and reviewed runtime consumers.",
+                        "status":  "active",
+                        "kind":  "uaix-standard-profile",
+                        "schema_file":  "spec-02-project-handoff.schema.json",
+                        "example_file":  "spec-02-project-handoff.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.spec-01.envelope.v1",
+                                                    "uaix.review-receipt.v1",
+                                                    "uaix.redaction-policy.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1-transport-with-spec-01-publication-mapping",
+                        "support_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win."
+                    },
+                    {
+                        "record_code":  "UAIX-SPEC-0301",
+                        "profile_id":  "uaix.spec-03.agents-md-metadata.v1",
+                        "title":  "UAIX SPEC-03 AGENTS.md Metadata v1",
+                        "summary":  "AGENTS.md front-door metadata for canonical roots, nested instruction scope, command policy, memory loading, and safety boundaries.",
+                        "status":  "active",
+                        "kind":  "uaix-standard-profile",
+                        "schema_file":  "spec-03-agents-md-metadata.schema.json",
+                        "example_file":  "spec-03-agents-md-metadata.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.spec-01.envelope.v1",
+                                                    "uaix.review-receipt.v1",
+                                                    "uaix.redaction-policy.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1-transport-with-spec-01-publication-mapping",
+                        "support_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win."
+                    },
+                    {
+                        "record_code":  "UAIX-SPEC-0401",
+                        "profile_id":  "uaix.spec-04.file-handoff.v1",
+                        "title":  "UAIX SPEC-04 File Handoff v1",
+                        "summary":  "Mandatory trusted-work intake contract with evidence-tested content handling, complete per-file lifecycle proof, protected-anchor evidence, and final source removal.",
+                        "status":  "active",
+                        "kind":  "uaix-standard-profile",
+                        "schema_file":  "spec-04-file-handoff.schema.json",
+                        "example_file":  "spec-04-file-handoff.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.spec-01.envelope.v1",
+                                                    "uaix.review-receipt.v1",
+                                                    "uaix.redaction-policy.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1-transport-with-spec-01-publication-mapping",
+                        "support_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win."
+                    },
+                    {
+                        "record_code":  "UAIX-REVIEW-0101",
+                        "profile_id":  "uaix.review-receipt.v1",
+                        "title":  "UAIX Review Receipt v1",
+                        "summary":  "Review receipt for inspected UAIX envelopes, checks, skipped checks, warnings, exceptions, trust decision, and local-policy result.",
+                        "status":  "active",
+                        "kind":  "uaix-standard-profile",
+                        "schema_file":  "uaix-review-receipt.schema.json",
+                        "example_file":  "uaix-review-receipt.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.spec-01.envelope.v1",
+                                                    "uaix.redaction-policy.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1-transport-with-spec-01-publication-mapping",
+                        "support_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win."
+                    },
+                    {
+                        "record_code":  "UAIX-AUDIT-0101",
+                        "profile_id":  "uaix.public-safe-audit-digest.v1",
+                        "title":  "UAIX Public-Safe Audit Digest v1",
+                        "summary":  "Public-safe audit digest for evidence references, redactions, public findings, excluded private material, verification, exceptions, and warnings.",
+                        "status":  "active",
+                        "kind":  "uaix-standard-profile",
+                        "schema_file":  "uaix-public-safe-audit-digest.schema.json",
+                        "example_file":  "uaix-public-safe-audit-digest.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.spec-01.envelope.v1",
+                                                    "uaix.review-receipt.v1",
+                                                    "uaix.redaction-policy.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1-transport-with-spec-01-publication-mapping",
+                        "support_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win."
+                    },
+                    {
+                        "record_code":  "UAIX-REDACT-0101",
+                        "profile_id":  "uaix.redaction-policy.v1",
+                        "title":  "UAIX Redaction Policy v1",
+                        "summary":  "Redaction policy for secret patterns, data classes, review gates, never-publish values, verification, exceptions, and warnings.",
+                        "status":  "active",
+                        "kind":  "uaix-standard-profile",
+                        "schema_file":  "uaix-redaction-policy.schema.json",
+                        "example_file":  "uaix-redaction-policy.example.json",
+                        "expected_status":  "pass",
+                        "compatible_profiles":  [
+                                                    "uaix.spec-01.envelope.v1",
+                                                    "uaix.review-receipt.v1"
+                                                ],
+                        "envelope":  "canonical-uai-1-transport-with-spec-01-publication-mapping",
+                        "support_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win."
+                    }
+                ],
+    "generated_at_utc":  "2026-07-22T00:00:00Z",
+    "package_version":  "3.198.0",
+    "support_boundary":  "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+}

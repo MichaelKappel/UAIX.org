@@ -1,0 +1,277 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:errors-recovery:0.1.0",
+  "binding": "uaix-lossless-keyless/0.1",
+  "examples": [
+    {
+      "id": "errors-recovery-1",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:errors-recovery:0.1.0",
+        "11111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "malformed_request",
+          "protocol",
+          400,
+          "isolated_noop",
+          true,
+          "",
+          "",
+          [
+            {
+              "action": "correct_field",
+              "preconditions": [
+                "Recheck resource authority and the operation contract."
+              ],
+              "delay_ms": 0
+            }
+          ],
+          []
+        ],
+        {}
+      ]
+    },
+    {
+      "id": "errors-recovery-2",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:errors-recovery:0.1.0",
+        "11111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "unsupported_format",
+          "endpoint",
+          415,
+          "isolated_noop",
+          true,
+          "",
+          "",
+          [
+            {
+              "action": "negotiate_representation",
+              "preconditions": [
+                "Recheck resource authority and the operation contract."
+              ],
+              "delay_ms": 0
+            }
+          ],
+          []
+        ],
+        {}
+      ]
+    },
+    {
+      "id": "errors-recovery-3",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:errors-recovery:0.1.0",
+        "11111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "unavailable_tool",
+          "endpoint",
+          503,
+          "isolated_noop",
+          true,
+          "",
+          "",
+          [
+            {
+              "action": "select_authorized_alternative",
+              "preconditions": [
+                "Recheck resource authority and the operation contract."
+              ],
+              "delay_ms": 0
+            }
+          ],
+          []
+        ],
+        {}
+      ]
+    },
+    {
+      "id": "errors-recovery-4",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:errors-recovery:0.1.0",
+        "11111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "missing_permission",
+          "endpoint",
+          403,
+          "isolated_noop",
+          false,
+          "",
+          "",
+          [
+            {
+              "action": "isolate_and_report",
+              "preconditions": [
+                "Recheck resource authority and the operation contract."
+              ],
+              "delay_ms": 0
+            }
+          ],
+          []
+        ],
+        {}
+      ]
+    },
+    {
+      "id": "errors-recovery-5",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:errors-recovery:0.1.0",
+        "11111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "expired_credential",
+          "endpoint",
+          401,
+          "isolated_noop",
+          true,
+          "",
+          "",
+          [
+            {
+              "action": "renew_grant",
+              "preconditions": [
+                "Recheck resource authority and the operation contract."
+              ],
+              "delay_ms": 0
+            }
+          ],
+          []
+        ],
+        {}
+      ]
+    },
+    {
+      "id": "errors-recovery-6",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:errors-recovery:0.1.0",
+        "11111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "stale_revision",
+          "endpoint",
+          412,
+          "isolated_noop",
+          true,
+          "",
+          "",
+          [
+            {
+              "action": "synchronize_revision",
+              "preconditions": [
+                "Recheck resource authority and the operation contract."
+              ],
+              "delay_ms": 0
+            }
+          ],
+          []
+        ],
+        {}
+      ]
+    },
+    {
+      "id": "errors-recovery-7",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:errors-recovery:0.1.0",
+        "11111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "exhausted_allocation",
+          "endpoint",
+          429,
+          "isolated_noop",
+          true,
+          "",
+          "",
+          [
+            {
+              "action": "wait_for_dependency",
+              "preconditions": [
+                "Recheck resource authority and the operation contract."
+              ],
+              "delay_ms": 0
+            }
+          ],
+          []
+        ],
+        {}
+      ]
+    },
+    {
+      "id": "errors-recovery-8",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:errors-recovery:0.1.0",
+        "11111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "dependency_failure",
+          "endpoint",
+          503,
+          "isolated_noop",
+          true,
+          "",
+          "",
+          [
+            {
+              "action": "wait_for_dependency",
+              "preconditions": [
+                "Recheck resource authority and the operation contract."
+              ],
+              "delay_ms": 0
+            }
+          ],
+          []
+        ],
+        {}
+      ]
+    },
+    {
+      "id": "errors-recovery-9",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:errors-recovery:0.1.0",
+        "11111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "unknown_outcome",
+          "host",
+          504,
+          "isolated_noop",
+          false,
+          "",
+          "",
+          [
+            {
+              "action": "readback",
+              "preconditions": [
+                "Recheck resource authority and the operation contract."
+              ],
+              "delay_ms": 0
+            }
+          ],
+          []
+        ],
+        {}
+      ]
+    }
+  ]
+}

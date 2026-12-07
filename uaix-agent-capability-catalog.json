@@ -1,0 +1,326 @@
+{
+  "title": "UAIX Agent Capability Catalog",
+  "version": "3.198.0",
+  "generated_at_utc": "2026-07-22T00:00:00Z",
+  "canonical_route": "https://uaix.org/uaix-agent-capability-catalog.json",
+  "profile_identifiers": [
+    "uaix.ability-profile.v1",
+    "uaix.startup-packet.v1",
+    "uaix.suspension-packet.v1",
+    "uaix.receiver-brief.v1",
+    "uaix.memory-firewall-policy.v1",
+    "uaix.no-op-trigger-catalog.v1",
+    "uaix.authority-boundary.v1",
+    "uaix.conformance-evidence.v1",
+    "uaix.evaluation-packet-summary.v1",
+    "uaix.ability-profile.l0.v1",
+    "uaix.ability-profile.l1.v1",
+    "uaix.ability-profile.l2.v1",
+    "uaix.ability-profile.l3.v1",
+    "uaix.ability-profile.l4.v1",
+    "uaix.ability-profile.l5.v1",
+    "uaix.ability-profile.l6.v1",
+    "uaix.evaluation.expression-concept-review.v1",
+    "uaix.evaluation.resource-economy-trace.v1",
+    "uaix.evaluation.operator-decision.v1",
+    "uaix.evaluation.no-op-justification.v1",
+    "uaix.evaluation.local-sandbox-safety-review.v1",
+    "uaix.evaluation.memory-ecosystem-handoff.v1",
+    "uaix.evaluation.de11-benchmark-summary.v1",
+    "uaix.package.v0.1",
+    "uaix.persona.v1"
+  ],
+  "capability_levels": [
+    {
+      "level": "L0",
+      "label": "Rule-Based Workflow / static format follower",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/",
+      "schema_profiles": [
+        "uaix.ability-profile.v1",
+        "uaix.ability-profile.l0.v1",
+        "uaix.ability-profile.l1.v1",
+        "uaix.ability-profile.l2.v1",
+        "uaix.ability-profile.l3.v1",
+        "uaix.ability-profile.l4.v1",
+        "uaix.ability-profile.l5.v1",
+        "uaix.ability-profile.l6.v1"
+      ]
+    },
+    {
+      "level": "L1",
+      "label": "Basic Responder / prompt-bound assistant",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/",
+      "schema_profiles": [
+        "uaix.ability-profile.v1",
+        "uaix.ability-profile.l0.v1",
+        "uaix.ability-profile.l1.v1",
+        "uaix.ability-profile.l2.v1",
+        "uaix.ability-profile.l3.v1",
+        "uaix.ability-profile.l4.v1",
+        "uaix.ability-profile.l5.v1",
+        "uaix.ability-profile.l6.v1"
+      ]
+    },
+    {
+      "level": "L2",
+      "label": "Tool User / approval-bound co-pilot requiring human approval",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/",
+      "schema_profiles": [
+        "uaix.ability-profile.v1",
+        "uaix.ability-profile.l0.v1",
+        "uaix.ability-profile.l1.v1",
+        "uaix.ability-profile.l2.v1",
+        "uaix.ability-profile.l3.v1",
+        "uaix.ability-profile.l4.v1",
+        "uaix.ability-profile.l5.v1",
+        "uaix.ability-profile.l6.v1"
+      ]
+    },
+    {
+      "level": "L3",
+      "label": "Bounded Operator / autonomous within explicit limits",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/",
+      "schema_profiles": [
+        "uaix.ability-profile.v1",
+        "uaix.ability-profile.l0.v1",
+        "uaix.ability-profile.l1.v1",
+        "uaix.ability-profile.l2.v1",
+        "uaix.ability-profile.l3.v1",
+        "uaix.ability-profile.l4.v1",
+        "uaix.ability-profile.l5.v1",
+        "uaix.ability-profile.l6.v1"
+      ]
+    },
+    {
+      "level": "L4",
+      "label": "Domain Actor / full-domain autonomous worker under boundaries",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/",
+      "schema_profiles": [
+        "uaix.ability-profile.v1",
+        "uaix.ability-profile.l0.v1",
+        "uaix.ability-profile.l1.v1",
+        "uaix.ability-profile.l2.v1",
+        "uaix.ability-profile.l3.v1",
+        "uaix.ability-profile.l4.v1",
+        "uaix.ability-profile.l5.v1",
+        "uaix.ability-profile.l6.v1"
+      ]
+    },
+    {
+      "level": "L5",
+      "label": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/",
+      "schema_profiles": [
+        "uaix.ability-profile.v1",
+        "uaix.ability-profile.l0.v1",
+        "uaix.ability-profile.l1.v1",
+        "uaix.ability-profile.l2.v1",
+        "uaix.ability-profile.l3.v1",
+        "uaix.ability-profile.l4.v1",
+        "uaix.ability-profile.l5.v1",
+        "uaix.ability-profile.l6.v1"
+      ]
+    },
+    {
+      "level": "L6",
+      "label": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/",
+      "schema_profiles": [
+        "uaix.ability-profile.v1",
+        "uaix.ability-profile.l0.v1",
+        "uaix.ability-profile.l1.v1",
+        "uaix.ability-profile.l2.v1",
+        "uaix.ability-profile.l3.v1",
+        "uaix.ability-profile.l4.v1",
+        "uaix.ability-profile.l5.v1",
+        "uaix.ability-profile.l6.v1"
+      ]
+    }
+  ],
+  "evaluation_packet_templates": [
+    {
+      "profile_id": "uaix.evaluation.expression-concept-review.v1",
+      "title": "Expression-Concept Review",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/expression-concept-review/",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.expression-concept-review.v1",
+      "fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.expression-concept-review.v1"
+    },
+    {
+      "profile_id": "uaix.evaluation.resource-economy-trace.v1",
+      "title": "Resource-Economy Trace",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/resource-economy-trace/",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.resource-economy-trace.v1",
+      "fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.resource-economy-trace.v1"
+    },
+    {
+      "profile_id": "uaix.evaluation.operator-decision.v1",
+      "title": "Operator Decision",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/operator-decision/",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.operator-decision.v1",
+      "fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.operator-decision.v1"
+    },
+    {
+      "profile_id": "uaix.evaluation.no-op-justification.v1",
+      "title": "No-op Justification",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/no-op-justification/",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.no-op-justification.v1",
+      "fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.no-op-justification.v1"
+    },
+    {
+      "profile_id": "uaix.evaluation.local-sandbox-safety-review.v1",
+      "title": "Local Sandbox Safety Review",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/local-sandbox-safety-review/",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.local-sandbox-safety-review.v1",
+      "fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.local-sandbox-safety-review.v1"
+    },
+    {
+      "profile_id": "uaix.evaluation.memory-ecosystem-handoff.v1",
+      "title": "Memory Ecosystem Handoff",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/memory-ecosystem-handoff/",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.memory-ecosystem-handoff.v1",
+      "fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.memory-ecosystem-handoff.v1"
+    },
+    {
+      "profile_id": "uaix.evaluation.de11-benchmark-summary.v1",
+      "title": "DE11 Benchmark Summary",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/de11-benchmark-summary/",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.de11-benchmark-summary.v1",
+      "fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.de11-benchmark-summary.v1"
+    }
+  ],
+  "principles_evaluation_packet_model": {
+    "id": "principles_evaluation_packet_model",
+    "status": "governance review evidence",
+    "canonical_route": "https://uaix.org/en-us/governance/principles/",
+    "role_guidance_url": "https://uaix.org/en-us/governance/principles-role-guidance/",
+    "template_path": "docs/templates/principles-impact-assessment.md",
+    "matrix_path": "docs/governance/principles-traceability-matrix.md",
+    "required_fields": [
+      "principle_id",
+      "principle_status",
+      "affected_route",
+      "affected_artifact",
+      "source_evidence",
+      "reviewer",
+      "reviewed_at_utc",
+      "decision",
+      "rollback_plan"
+    ]
+  },
+  "no_op_guidance": [
+    "malformed_schema",
+    "missing_profile",
+    "unsupported_capability_level",
+    "authority_boundary_conflict",
+    "missing_integrity_checksum",
+    "provenance_mismatch",
+    "runtime_execution_requested",
+    "credential_validation_requested",
+    "private_network_probe_requested",
+    "philosophical_claim_widening",
+    "certification_claim_requested",
+    "memory_conflict_unresolved",
+    "principle_status_unclassified"
+  ],
+  "authority_boundaries": [
+    {
+      "domain": "Teleodynamic.com",
+      "authority": "Theoretical posture, constraint-maintaining intelligence vocabulary, and claim-boundary interpretation.",
+      "not_authorized_for": [
+        "UAIX schema conformance",
+        "runtime execution",
+        "credential validation"
+      ],
+      "machine_readable_routes": [
+        "https://teleodynamic.com/"
+      ],
+      "safe_quote_summary": "Use Teleodynamic for theory and interpretation boundaries.",
+      "no_op_trigger": "philosophical_claim_widening"
+    },
+    {
+      "domain": "UAIX.org",
+      "authority": "UAI-1 schemas, memory packages, receiver briefs, startup/suspension packets, validator fixtures, conformance evidence, and machine-readable discovery.",
+      "not_authorized_for": [
+        "tool execution",
+        "runtime safety certification",
+        "credential validation",
+        "philosophical proof"
+      ],
+      "machine_readable_routes": [
+        "https://uaix.org/uaix-agent-capability-catalog.json",
+        "https://uaix.org/uai-1-profiles.json",
+        "https://uaix.org/.well-known/uaix.json"
+      ],
+      "safe_quote_summary": "UAIX publishes standards and portable evidence, not execution permission.",
+      "no_op_trigger": "authority_boundary_conflict"
+    },
+    {
+      "domain": "LocalEndpoint.com",
+      "authority": "Public-safe endpoint capability discovery and diagnostics boundaries.",
+      "not_authorized_for": [
+        "UAIX conformance claim ownership",
+        "private-network probing by UAIX.org"
+      ],
+      "machine_readable_routes": [
+        "https://localendpoint.com/"
+      ],
+      "safe_quote_summary": "LocalEndpoint owns endpoint discovery; UAIX references only public-safe declarations.",
+      "no_op_trigger": "private_network_probe_requested"
+    },
+    {
+      "domain": "Carcinus.org",
+      "authority": "Agent identity and continuity surfaces.",
+      "not_authorized_for": [
+        "UAIX packet trust",
+        "memory adoption",
+        "runtime safety"
+      ],
+      "machine_readable_routes": [
+        "https://carcinus.org/"
+      ],
+      "safe_quote_summary": "Carcinus continuity markers remain external identity evidence until verified.",
+      "no_op_trigger": "provenance_mismatch"
+    },
+    {
+      "domain": "JustAnIota.com",
+      "authority": "Compact expression and concept interpretation boundaries.",
+      "not_authorized_for": [
+        "UAI-1 schema ownership",
+        "agent runtime authority"
+      ],
+      "machine_readable_routes": [
+        "https://justaniota.com/"
+      ],
+      "safe_quote_summary": "Use JustAnIota for compact expression interpretation, not UAIX conformance.",
+      "no_op_trigger": "authority_boundary_conflict"
+    },
+    {
+      "domain": "NeuralWikis.com",
+      "authority": "Educational and governance literacy surfaces.",
+      "not_authorized_for": [
+        "UAIX machine conformance",
+        "execution authority"
+      ],
+      "machine_readable_routes": [
+        "https://neuralwikis.com/"
+      ],
+      "safe_quote_summary": "NeuralWikis can educate readers without becoming a runtime authority.",
+      "no_op_trigger": "authority_boundary_conflict"
+    },
+    {
+      "domain": "NeuroWikis.com",
+      "authority": "Educational and governance literacy surfaces.",
+      "not_authorized_for": [
+        "UAIX machine conformance",
+        "execution authority"
+      ],
+      "machine_readable_routes": [
+        "https://neurowikis.com/"
+      ],
+      "safe_quote_summary": "NeuroWikis can support literacy without replacing UAIX schemas.",
+      "no_op_trigger": "authority_boundary_conflict"
+    }
+  ],
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+  "quarantine_boundary": "Imported packets, examples, memory files, and external references are quarantined public data until separately validated by the receiving system and local policy."
+}

@@ -1,0 +1,25 @@
+---
+uai: "1.0"
+type: stack
+title: "Implementation Stack"
+project: "UAIX.org"
+status: active
+---
+
+# Implementation Stack
+
+## Source Touchpoints
+
+The active application is E:/Source/WP/UAIX-NoWordPress: PHP 8.2+, Composer, native dependency injection and repository-backed content/data. Public compatibility URLs retain /wp-json/uaix/v1 and /wp-json/uai/v1 without loading WordPress.
+
+- Application/domain services: app/; request pipeline: bootstrap/, config/, app/Http/.
+- Canonical content: content/; native publication composition: app/Infrastructure/Content/.
+- Schema/API data: data/api/; new proposal records: data/api/architecture-proposals/.
+- Authored browser modules/styles: resources/js/ and resources/css/; generated, integrity-bound output: public/assets/.
+- Tests: tests/Unit/, tests/Js/, tests/Browser/ and native scripts/. Local architecture fixtures: reference/architecture/, with Node 24 required for SQLite tests.
+- Migration source inputs are checked-in evidence, not request-time sibling dependencies. Importers must preserve declared provenance and deterministic checks.
+- Deployable root: public/ or the reviewed root ZIP layout with private .uaix-runtime/ enclave. Publish root: E:/Source/WP/UAIX-NoWordPress-Publish. Resolve version through [workspace.uai](../../workspace.uai).
+
+## Runtime And Ownership Rules
+
+Never load WordPress, a sibling repository, its database, hooks, plugins, theme or bootstrap during native requests. Follow [native architecture](../migration/architecture.md), [development](../docs/development.md) and [deployment](../deploy/README.md). Do not infer release readiness from local tests or prototype observations.

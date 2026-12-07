@@ -1,0 +1,56 @@
+PASS exact 36 canonical paths and two review-only files
+PASS no protected anchors or receiver/install bindings included
+PASS exact source archive pin and no activation claim
+PASS source preservation and inventory .uai/persona.uai
+PASS source preservation and inventory .uai/personality/identity.uai
+PASS source preservation and inventory .uai/personality/religion-worldview.uai
+PASS source preservation and inventory .uai/personality/political-leaning.uai
+PASS source preservation and inventory .uai/personality/sense-of-style.uai
+PASS source preservation and inventory .uai/personality/sense-of-winter.uai
+PASS source preservation and inventory .uai/personality/sense-of-spring-fall.uai
+PASS source preservation and inventory .uai/personality/super-fashion-style.uai
+PASS source preservation and inventory .uai/personality/jewelry-choices.uai
+PASS source preservation and inventory .uai/personality/physical-appearance.uai
+PASS source preservation and inventory .uai/personality/birth-age-generation.uai
+PASS source preservation and inventory .uai/personality/romantic-orientation.uai
+PASS source preservation and inventory .uai/personality/voice.uai
+PASS source preservation and inventory .uai/personality/values.uai
+PASS source preservation and inventory .uai/personality/temperament.uai
+PASS source preservation and inventory .uai/personality/reasoning-style.uai
+PASS source preservation and inventory .uai/personality/emotional-patterns.uai
+PASS source preservation and inventory .uai/personality/relationship-style.uai
+PASS source preservation and inventory .uai/personality/behavioral-patterns.uai
+PASS source preservation and inventory .uai/personality/boundaries.uai
+PASS source preservation and inventory .uai/personality/examples-dialogue.uai
+PASS source preservation and inventory .uai/personality/adaptation-rules.uai
+PASS source preservation and inventory .uai/personality/preservation-rules.uai
+PASS source preservation and inventory .uai/personality/anti-drift-rules.uai
+PASS source preservation and inventory .uai/personality/cadence.uai
+PASS source preservation and inventory .uai/personality/examples.uai
+PASS source preservation and inventory .uai/personality/fidelity-tests.uai
+PASS source preservation and inventory .uai/personality/interaction-style.uai
+PASS source preservation and inventory .uai/personality/symbols.uai
+PASS source preservation and inventory .uai/personality/trait-lens.uai
+PASS source preservation and inventory .uai/personality/worldview.uai
+PASS source preservation and inventory .uai/evidence/source-excerpts.uai
+PASS source preservation and inventory .uai/evidence/source-platform-profile.uai
+PASS source preservation and inventory .uai/evidence/persona-fidelity-test-deck.uai
+PASS source preservation and inventory .uai/evidence/variance-report-template.uai
+PASS source preservation and inventory .uai/evidence/provenance.uai
+PASS content-set digest
+PASS archive SHA256 sidecar
+PASS legacy has exactly 73 structural errors
+PASS new archive structurally passes only
+PASS unchanged pending source count and markers
+PASS useful blocker IDs without source text
+PASS canonical paths only
+PASS deterministic regeneration
+PASS missing canonical record blocked
+PASS wrong classification blocked
+PASS mixed route blocked
+PASS extra personality blocked and private path not echoed
+PASS scaffold CLI exit is not activation success
+PASS native validator unchanged in distribution
+PASS canonical contract unchanged in distribution
+PASS plugin and standalone skill byte parity
+TOTAL 55

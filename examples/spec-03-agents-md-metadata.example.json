@@ -1,0 +1,134 @@
+{
+    "uai_version":  "1.0",
+    "profile":  "uaix.spec-03.agents-md-metadata.v1",
+    "message_id":  "msg_uaix_spec03_agents_md_0005",
+    "source":  {
+                   "type":  "service",
+                   "id":  "svc_uaix.publisher",
+                   "label":  "UAIX Standards Publisher",
+                   "uri":  "https://uaix.org/",
+                   "role":  "standards-publisher",
+                   "project":  "uaix.org"
+               },
+    "target":  {
+                   "type":  "project",
+                   "id":  "project_uaix.reader",
+                   "label":  "UAIX Standards Reader",
+                   "uri":  "https://uaix.org/standards/",
+                   "role":  "standards-consumer",
+                   "project":  "uaix.org"
+               },
+    "conversation":  {
+                         "conversation_id":  "conv_20260602_standards",
+                         "turn_id":  "turn_005",
+                         "parent_message_id":  "none",
+                         "correlation_id":  "corr_20260602_standards_0001",
+                         "traceparent":  "00-22222222222222222222222222222222-0000000000000005-01",
+                         "sequence":  5
+                     },
+    "delivery":  {
+                     "mode":  "sync",
+                     "priority":  "routine",
+                     "expires_at":  "2030-12-31T23:59:00Z",
+                     "reply_requested":  false,
+                     "ack_required":  false,
+                     "idempotency_key":  "idem_20260602_spec03_agents_md_0005",
+                     "retry_count":  0,
+                     "sequence":  5,
+                     "lifecycle":  "validated",
+                     "timeout_ms":  0,
+                     "fallback_directive":  "If capability, verifier evidence, or local policy is insufficient, return a blocker or downgrade to static/JSON review."
+                 },
+    "trust":  {
+                  "channel":  "public-web",
+                  "auth_scheme":  "https",
+                  "principal":  "https://uaix.org",
+                  "signatureStatus":  "unsigned",
+                  "verification":  {
+                                       "status":  "not_verified",
+                                       "reason":  "Reference example for review only; it is not a trusted identity assertion."
+                                   }
+              },
+    "body":  {
+                 "repositoryId":  "uaix.org-wordpress",
+                 "canonicalRoot":  "PROJECT_ROOT",
+                 "agentsMdPath":  "AGENTS.md",
+                 "coordinatorPath":  "WORKSPACE_COORDINATOR",
+                 "localUaiRoot":  ".uai/",
+                 "nestedScopes":  [
+                                      {
+                                          "path":  "wp-content/themes/uaix-authority-theme/",
+                                          "owner":  "active public theme"
+                                      },
+                                      {
+                                          "path":  "wp-content/plugins/uaix-core/",
+                                          "owner":  "schemas, examples, registry, validator"
+                                      }
+                                  ],
+                 "requiredReads":  [
+                                       "AGENTS.md",
+                                       ".uai/readme.human",
+                                       ".uai/constraints.uai",
+                                       ".uai/test-plan.uai"
+                                   ],
+                 "commandPolicy":  {
+                                       "prefer":  [
+                                                      "rg",
+                                                      "PowerShell scripts in repo"
+                                                  ],
+                                       "buildFrom":  "E:\\Source\\WP"
+                                   },
+                 "forbiddenOperations":  [
+                                             "destructive git reset",
+                                             "untrusted file execution",
+                                             "secret publication",
+                                             "unsupported runtime claims"
+                                         ],
+                 "memoryPolicy":  {
+                                      "root":  ".uai/",
+                                      "noScatteredMemoryFolders":  true
+                                  },
+                 "securityBoundaries":  {
+                                            "noSecrets":  true,
+                                            "localPolicyWins":  true,
+                                            "noRuntimeAuthorization":  true
+                                        },
+                 "examples":  [
+                                  "WordPress theme/plugin workspace",
+                                  "Python service",
+                                  "ASP.NET Core service",
+                                  "multi-package repository"
+                              ],
+                 "supportBoundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+                 "localPolicyWins":  true
+             },
+    "provenance":  {
+                       "trace_id":  "trace_20260602_standards",
+                       "issued_at":  "2026-06-02T16:00:00Z",
+                       "log_ref":  "urn:uaix:log:standards-release:20260602:spec03_agents_md_0005",
+                       "agent_id":  "svc_uaix.publisher",
+                       "model_id":  "model.uaix.standards-publication",
+                       "confidence":  1,
+                       "lineage":  [
+                                       {
+                                           "stage":  "standards-release",
+                                           "actor_id":  "svc_uaix.publisher",
+                                           "model_id":  "model.uaix.standards-publication",
+                                           "note":  "Generated as a safe public fixture for UAIX standards release 3.57.0."
+                                       }
+                                   ]
+                   },
+    "integrity":  {
+                      "version":  1,
+                      "algorithm":  "sha256",
+                      "canonicalization":  "jcs-compatible-sorted-json",
+                      "checksum":  "sha256:reference-example-review-only"
+                  },
+    "extensions":  [
+                       {
+                           "namespace":  "urn:uaix:ext:standards-release",
+                           "purpose":  "Documents UAIX standards profile examples without executing runtime work.",
+                           "critical":  false
+                       }
+                   ]
+}

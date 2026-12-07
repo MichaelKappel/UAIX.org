@@ -1,0 +1,252 @@
+{
+  "profile_id": "uaix.capability-profile.v1",
+  "record_code": "UAIX-CAPSTD-0101",
+  "title": "UAIX Capability Profile v1",
+  "summary": "UAIX capability profile for declaring L0-L6 client posture, consent boundaries, fallback behavior, evidence requirements, and safe default behavior.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uaix.capability-profile.v1",
+    "message_id": "msg_uaix_capability_profile_0002",
+    "source": {
+      "type": "service",
+      "id": "svc_uaix.publisher",
+      "label": "UAIX Standards Publisher",
+      "uri": "https://uaix.org/",
+      "role": "standards-publisher",
+      "project": "uaix.org"
+    },
+    "target": {
+      "type": "project",
+      "id": "project_uaix.reader",
+      "label": "UAIX Standards Reader",
+      "uri": "https://uaix.org/standards/",
+      "role": "standards-consumer",
+      "project": "uaix.org"
+    },
+    "conversation": {
+      "conversation_id": "conv_20260602_standards",
+      "turn_id": "turn_002",
+      "parent_message_id": "none",
+      "correlation_id": "corr_20260602_standards_0001",
+      "traceparent": "00-22222222222222222222222222222222-0000000000000002-01",
+      "sequence": 2
+    },
+    "delivery": {
+      "mode": "sync",
+      "priority": "routine",
+      "expires_at": "2030-12-31T23:59:00Z",
+      "reply_requested": false,
+      "ack_required": false,
+      "idempotency_key": "idem_20260602_capability_profile_0002",
+      "retry_count": 0,
+      "sequence": 2,
+      "lifecycle": "validated",
+      "timeout_ms": 0,
+      "fallback_directive": "If capability, verifier evidence, or local policy is insufficient, return a blocker or downgrade to static/JSON review."
+    },
+    "trust": {
+      "channel": "public-web",
+      "auth_scheme": "https",
+      "principal": "https://uaix.org",
+      "signatureStatus": "unsigned",
+      "verification": {
+        "status": "not_verified",
+        "reason": "Reference example for review only; it is not a trusted identity assertion."
+      }
+    },
+    "body": {
+      "capabilityProfileId": "uaix.capability-profile.example",
+      "profileVersion": "1.0",
+      "declaredLevel": "L3",
+      "supportedLevels": [
+        "L0",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "capabilities": {
+        "fetchStatic": true,
+        "fetchJson": true,
+        "browserUi": true,
+        "postWithConsent": true,
+        "toolCallsWithConsent": true,
+        "longRunningWorkflow": false,
+        "coordinateAgents": false,
+        "auditedSystem": false
+      },
+      "consentRequiredFor": [
+        "authentication",
+        "posting",
+        "tool-calls",
+        "memory-writes"
+      ],
+      "fallbacks": [
+        "Downgrade to L1 JSON when rendered UI or tools are unavailable.",
+        "Return a blocker before writes without consent."
+      ],
+      "safeDefaultResponse": "Read static and JSON records, then request review before write-capable actions.",
+      "evidenceRequirements": [
+        "schema route",
+        "example route",
+        "validator result",
+        "human consent record for writes"
+      ],
+      "supportBoundary": "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+      "localPolicyWins": true
+    },
+    "provenance": {
+      "trace_id": "trace_20260602_standards",
+      "issued_at": "2026-06-02T16:00:00Z",
+      "log_ref": "urn:uaix:log:standards-release:20260602:capability_profile_0002",
+      "agent_id": "svc_uaix.publisher",
+      "model_id": "model.uaix.standards-publication",
+      "confidence": 1,
+      "lineage": [
+        {
+          "stage": "standards-release",
+          "actor_id": "svc_uaix.publisher",
+          "model_id": "model.uaix.standards-publication",
+          "note": "Generated as a safe public fixture for UAIX standards release 3.57.0."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 1,
+      "algorithm": "sha256",
+      "canonicalization": "jcs-compatible-sorted-json",
+      "checksum": "sha256:reference-example-review-only"
+    },
+    "extensions": [
+      {
+        "namespace": "urn:uaix:ext:standards-release",
+        "purpose": "Documents UAIX standards profile examples without executing runtime work.",
+        "critical": false
+      }
+    ]
+  },
+  "keyless_message": [
+    "1.0",
+    "uaix.capability-profile.v1",
+    "msg_uaix_capability_profile_0002",
+    [
+      "service",
+      "svc_uaix.publisher",
+      "UAIX Standards Publisher",
+      "https://uaix.org/",
+      null,
+      "standards-publisher",
+      null,
+      "uaix.org"
+    ],
+    [
+      "project",
+      "project_uaix.reader",
+      "UAIX Standards Reader",
+      "https://uaix.org/standards/",
+      null,
+      "standards-consumer",
+      null,
+      "uaix.org"
+    ],
+    [
+      "conv_20260602_standards",
+      "turn_002",
+      "none",
+      "00-22222222222222222222222222222222-0000000000000002-01",
+      2,
+      "corr_20260602_standards_0001"
+    ],
+    [
+      "sync",
+      "routine",
+      "2030-12-31T23:59:00Z",
+      false,
+      false,
+      null,
+      "idem_20260602_capability_profile_0002",
+      0,
+      2,
+      "validated",
+      0,
+      "If capability, verifier evidence, or local policy is insufficient, return a blocker or downgrade to static/JSON review."
+    ],
+    [
+      "public-web",
+      "https",
+      "https://uaix.org"
+    ],
+    [
+      "uaix.capability-profile.example",
+      "1.0",
+      "L3",
+      [
+        "L0",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      {
+        "fetchStatic": true,
+        "fetchJson": true,
+        "browserUi": true,
+        "postWithConsent": true,
+        "toolCallsWithConsent": true,
+        "longRunningWorkflow": false,
+        "coordinateAgents": false,
+        "auditedSystem": false
+      },
+      [
+        "authentication",
+        "posting",
+        "tool-calls",
+        "memory-writes"
+      ],
+      [
+        "Downgrade to L1 JSON when rendered UI or tools are unavailable.",
+        "Return a blocker before writes without consent."
+      ],
+      "Read static and JSON records, then request review before write-capable actions.",
+      [
+        "schema route",
+        "example route",
+        "validator result",
+        "human consent record for writes"
+      ],
+      "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+      true
+    ],
+    [
+      "trace_20260602_standards",
+      null,
+      "2026-06-02T16:00:00Z",
+      "urn:uaix:log:standards-release:20260602:capability_profile_0002",
+      "svc_uaix.publisher",
+      "model.uaix.standards-publication",
+      1,
+      [
+        [
+          "standards-release",
+          "svc_uaix.publisher",
+          "model.uaix.standards-publication",
+          "Generated as a safe public fixture for UAIX standards release 3.57.0."
+        ]
+      ]
+    ],
+    [
+      1,
+      "sha256",
+      "jcs-compatible-sorted-json",
+      "sha256:reference-example-review-only"
+    ],
+    [
+      [
+        "urn:uaix:ext:standards-release",
+        "Documents UAIX standards profile examples without executing runtime work.",
+        false
+      ]
+    ]
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.capability-profile.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.capability-profile.v1"
+}

@@ -1,0 +1,130 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:capability-vectors:0.1.0",
+  "examples": [
+    {
+      "id": "R02-small-local",
+      "record": {
+        "profile": "uai.capability.statement.v2",
+        "proposal_version": "0.1.0",
+        "participant": "urn:example:participant:small-local",
+        "capability_vectors": {
+          "transport": {
+            "file_exchange": "supported",
+            "http_get_static": "unsupported",
+            "http_post_json": "unsupported"
+          },
+          "execution": {
+            "javascript": "unsupported",
+            "form_submission": "unsupported"
+          },
+          "profiles": [
+            "uai.agent.handoff.v1",
+            "uai.intent.request.v1"
+          ],
+          "resources": {
+            "memory_durable": "supported"
+          }
+        },
+        "evidence": {
+          "verification_status": "unverified",
+          "observation_kind": "self_declared",
+          "scope": [],
+          "evidence_refs": []
+        }
+      }
+    },
+    {
+      "id": "R02-hosted-headless",
+      "record": {
+        "profile": "uai.capability.statement.v2",
+        "proposal_version": "0.1.0",
+        "participant": "urn:example:participant:hosted",
+        "capability_vectors": {
+          "transport": {
+            "http_post_json": "supported",
+            "async_sse": "supported"
+          },
+          "execution": {
+            "javascript": "unsupported",
+            "form_submission": "unsupported"
+          },
+          "profiles": [
+            "uai.task.status.v1",
+            "uai.agent.handoff.v1"
+          ],
+          "resources": {
+            "correlation_tracking": "supported",
+            "memory_durable": "supported"
+          }
+        },
+        "evidence": {
+          "verification_status": "unverified",
+          "observation_kind": "peer_observed",
+          "scope": [],
+          "evidence_refs": []
+        }
+      }
+    },
+    {
+      "id": "R02-pseudonymous",
+      "record": {
+        "profile": "uai.capability.statement.v2",
+        "proposal_version": "0.1.0",
+        "participant": "urn:example:participant:pseudonymous",
+        "capability_vectors": {
+          "transport": {
+            "http_post_json": "supported"
+          },
+          "execution": {},
+          "profiles": [
+            "uai.error.v1",
+            "uai.agent.message.v1"
+          ],
+          "resources": {
+            "idempotency_native": "supported"
+          }
+        },
+        "evidence": {
+          "verification_status": "unverified",
+          "observation_kind": "self_declared",
+          "scope": [],
+          "evidence_refs": []
+        }
+      }
+    },
+    {
+      "id": "R02-air-gapped",
+      "record": {
+        "profile": "uai.capability.statement.v2",
+        "proposal_version": "0.1.0",
+        "participant": "urn:example:participant:air-gapped",
+        "capability_vectors": {
+          "transport": {
+            "file_exchange": "supported",
+            "http_get_static": "unsupported",
+            "http_get_dynamic": "unsupported",
+            "http_post_json": "unsupported",
+            "async_sse": "unsupported",
+            "webhook_send": "unsupported",
+            "webhook_receive": "unsupported"
+          },
+          "execution": {},
+          "profiles": [
+            "uai.agent.handoff.v1",
+            "uai.conformance.result.v1"
+          ],
+          "resources": {
+            "memory_durable": "supported"
+          }
+        },
+        "evidence": {
+          "verification_status": "unverified",
+          "observation_kind": "self_declared",
+          "scope": [],
+          "evidence_refs": []
+        }
+      }
+    }
+  ]
+}

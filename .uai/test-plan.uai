@@ -1,0 +1,144 @@
+---
+uai: "1.0"
+type: test-plan
+title: "Test Plan"
+project: "UAIX.org"
+status: active
+---
+
+# Test Plan
+
+## Memory Integrity
+
+Run node scripts/refresh-native-memory-exports.cjs and node scripts/test-native-memory-integrity.cjs. They verify the complete typed suite, read order, local links, protected hashes, all fifteen exact reports and all 260 unique owner rows. Do not treat old WordPress memory/integration receipts as native checks.
+
+## Product Checks By Scope
+
+- Localization/Wizard UX: localization-wizard-introduction, locale-switcher, homepage-clarity, ai-memory-wizard-parity and wizard-composition browser suites cover five widths, metadata/routes, preserved sources, technical text, jumps, validation, URL hydration, drafts and ZIP integrity. Regenerate content, provenance and inventories after copy changes; preserve the engine.
+
+- HMC-1: npm run check:hmc; tests/Js/hmc-publication.test.mjs; tests/Browser/hmc-publication.spec.mjs; PublicationContentRepositoryTest. Check proposed status before the article body, all core/feedback principles, conceptual JSON and actual stable extension constraints, unchanged stable UAI-1 bytes, authorized target/retention language, English authority, translated review notices, internal links, search, sitemap and desktop/mobile accessibility. A local check does not certify interaction quality or ratify the proposal.
+
+- Native PHP: composer verify; focused PHPUnit tests under tests/Unit/Api and tests/Unit/Content; npm run test:api and npm run test:smoke.
+- Proposals: node scripts/record-architecture-reference-evidence.mjs, node scripts/build-architecture-reference-pack.mjs and node scripts/test-architecture-reference-pack.mjs. Run native API/catalog tests separately from these portable reference algorithms.
+- Independent engines: reference/architecture/scripts/test-uaix-architecture-jsonschema.py and test-uaix-architecture-jcs-python.py with documented pinned isolated dependencies.
+- Browser/IME: tests/Browser/wizard-composition.spec.mjs plus affected existing browser suites. Authored changes must survive deterministic asset generation and integrity checks.
+- Native content/discovery: npm run test:surfaces, npm run test:routes, npm run test:integrity and importer --check modes against their declared frozen sources.
+- Existing behavior: native layout, typed HTTP client, rate limits, atomic writes, locale rules and compatibility repairs require native regressions; do not port already-corrected WordPress-specific fixes.
+- Release: [deployment gates](../deploy/README.md), clean annotated source identity, package manifest/extraction reconciliation, protected private enclave and actual staging/production checks. No local fixture grants release authority.
+
+## Evidence Quality
+
+Retain actual commands, source hashes, observer/environment, expected and actual outcomes. Scope schema, local fixture, native HTTP/UI and independent implementation claims separately. Do not count skipped or blocked checks as passes. Source preservation and Advanced Persona fidelity remain separate from receiver/runtime success.
+
+## Universal Project Types — Reviewed Design
+
+- **PT-05 Book publication verification:** Verify source hashes and editorial changes separately from print geometry, PDF margins, page count, embedded fonts, EPUB integrity, metadata and rights. Use retailer/edition-specific rules; require real proof for acceptance. Synthetic Book XII figures are not actual edition data. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-05); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#print); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#epub); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#layout); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#fixtures).
+- **PT-12 Integrated release gates:** Trace all 43 types and mixed, unknown, legacy cases across UI, generated files and validation. Run real browser and package readback separately from reference tests; retain Apache private-memory denial and anchor preservation checks. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-12); [Report 08 section](../docs/project-types/reports/08-documentation-and-qa/index.html#qa); [Report 08 section](../docs/project-types/reports/08-documentation-and-qa/index.html#release); [Report 08 section](../docs/project-types/reports/08-documentation-and-qa/index.html#trace); [Report 07 section](../docs/project-types/reports/07-packages-and-validators/index.html#tests); [Report 03 section](../docs/project-types/reports/03-prompt-generation/index.html#tests).
+
+[Book acceptance cases](../docs/project-types/book-writing-priority.html#acceptance) and [publication verification](../docs/project-types/book-writing-priority.html#verification) are first-priority planned tests; do not count them as executed.
+
+## Book workspace verification
+
+[Book workflow](../docs/project-types/book-workspace/index.html#contract) generates not-run verification rows for scope, continuity, voice, citations, edition/rights, print and EPUB, metadata and code discovery as applicable. Local tests and readback evidence are in [deployment verification](deployment/2026.12.06.9/VERIFICATION.md). Full browser and retailer validation are pending.
+
+## Single-root book memory
+
+Verify staged ZIP paths and hashes, legacy profile import, no duplicate active root, mandatory shared context, scoped writes, explicit reviewed conflicts, protected bytes and link continuity. Automatic import and canonical validation pending. [Root-memory guide](../docs/project-types/book-memory-root.html#authority).
+
+## Selective memory retention
+
+Verify no default archive, no implicit docs/wiki/MATM creation for none, current fact replacement, scoped report fallback, on-demand reading and preserved protected bytes. [Retention guide](../docs/project-types/book-memory-root.html#retention).
+
+## Private memory and report access
+
+Test direct and encoded/case/nested paths, GET/HEAD, alternate hosts, redirects, APIs, downloads and cache/CDN boundaries on the actual host with harmless fixtures; verify no private bytes returned, authorized access, and public routes. Unverified production controls remain blockers to private deployment. [Access guide](../docs/project-types/private-memory-access.html).
+
+## Clean deployment and existing memory audit
+
+Use a fresh empty staging document root, verify Apache/PHP and writable restricted runtime cache, public pages and API, privacy checks for reports and root memory, and SHA-256 archive inventory. [Audit limits](../docs/project-types/book-memory-audit.html#limitations): test safe paths, root selection, collisions and byte equality; review content and authority separately.
+
+## Setup interface visibility correction
+
+Do not treat HTTP 200 or script syntax as interactive acceptance. Assert actual rendered project choices, select book, verify book controls, generated URL/prompt, and privacy/retention rules; test real browser with network and cache after deployment.
+
+## Project member acceptance — proposed, not run
+
+PM-12 and cross-cutting gates: compare off/on Create DOM and outputs (no role fields), Multi-Agent gating, two authors/two QA sharing role, multi-role member, stale/replay/invalid delta, unchanged canonical starter/protected bytes, source-read-only QA, scoped publication correction and renewed exact proof review. Test actual downloads, private data absence from URLs/storage/network, JS failure, four locales/mobile/keyboard, real host authorization. HTTP 200 alone insufficient; tests in reports are proposed.
+
+[Report 01 — 2. Role catalog](../docs/project-types/reports/project-members/01-role-taxonomy-and-lifecycle.html#2-role-catalog-36-reusable-templates) · [Report 06 — 3. End-to-end](../docs/project-types/reports/project-members/06-domain-role-playbooks-and-acceptance.html#3-end-to-end-acceptance-design-proposed-not-executed) · [Report 06 — 6. Book-first](../docs/project-types/reports/project-members/06-domain-role-playbooks-and-acceptance.html#6-book-first-roadmap-measurable-release-gates-and-owner-checklist) · [Report 03 — 6. Proposed browser](../docs/project-types/reports/project-members/03-website-pages-and-member-setup-ux.html#6-proposed-browser-acceptance-scripts-and-boundaries) · [Report 04 — 5. Prompt](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#5-prompt-change-and-failure-tests-proposed).
+
+## Source-controlled role memory
+
+Test pointer-only work prompts with two different roles and repeated members; role selection must change stable ID, not duplicate policy. Reject missing roles/invalid input and verify no implicit enrollment, grant, commit or network upload. Actual receiver acceptance must resolve approved role from checkout, validate current revision/scope and fail closed for stale/missing guidance. Test private remote/export policy separately from HTTP. Browser-local composer tests are not receiver or runtime proof.
+
+[Shared role memory](../docs/project-types/project-member-strategy.html#source-control) · [Work prompt](../docs/project-types/existing-project-work-prompt.html) · [Report 04 composition](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#2-composition-pipeline-and-trust-boundaries).
+
+## Missing-role setup route
+
+Verify missing-role routing for every seed and custom role, exact requested ID, fixed public URL without private parameters, pause/resume and stale/denied/unknown access distinctions. Composer tests verify generated instructions only; actual receiver enforcement remains pending. [Add Role Type](../docs/project-types/project-member-setup.html) · [Work Prompt Builder](../docs/project-types/existing-project-work-prompt.html).
+
+## Reviewed role memory pilot
+
+Role pilot gates: identity, explicit Multi-Agent confirmation, protected root files, stale review token, invalid ID, duplicate/conflicting role, incompatible existing owners, symlink and exact stored guidance. Actual runtime/roster verification separate. [Local guide](../docs/project-types/role-memory-pilot.html).
+
+## Engine-neutral discovery and agent interoperability
+
+Gate discovery on reviewed canonical/indexable URL and locale reciprocity, visible claim/metadata parity and anonymous denial. Future AG-UI: pinned schema, independent client, SSE proxy, cancellation, errors, interrupts/resume and actual authorization tests. [Research section](../docs/project-types/reports/engine-neutral-discovery.html#acceptance).
+
+## Public answer registry and evaluation
+
+Validate public registry schema, section anchors and source HTTP links; confirm JSON/visible HTML/JSON-LD parity, deterministic generation, privacy denials, no unsupported callable endpoints, old book profile import. Reject stale benchmark digests, duplicate cases and unperformed evidence. Do not treat local tests as external visibility.
+
+[Focused strategy](../docs/project-types/reports/answer-registry-evaluation.html#measurement).
+
+## Bounded AG-UI public answer pilot
+
+Local profile 101 HTTP checks; 85 discovery, 51 answer/evaluation, 44 book/role regression checks passed. Official schema suite, external SDK, production proxy timing, browser and generalized state/interrupt/authorization not run.
+
+[Focused implementation strategy](../docs/project-types/reports/ag-ui-reference-pilot.html#validation).
+
+## Shared public knowledge and modern MCP reference
+
+Local .18: 111 MCP, 101 AG-UI, 86 discovery, 51 answer, 26 book and 18 role checks passed; no official schemas/SDKs, production, full browser or external ranking tests. Add strict parsing, legacy negotiation, proxy streaming and authenticated boundaries before expansion.
+
+[Focused implementation strategy](../docs/project-types/reports/mcp-public-knowledge-pilot.html#validation).
+
+## Public operation contracts — current implementation
+
+Local .19: 139 new operation checks plus 111 MCP, 101 AG-UI, 87 discovery, 51 answer, 26 book and 18 role checks. No official SDK, browser/proxy or production validation.
+
+[Focused implementation report](../docs/project-types/reports/public-operation-contracts.html#verification).
+
+## Portable AI Memory Setup — current integration
+
+Setup verification covers 144 ordinary URL/mode combinations and 88 HTTP setup checks plus local file, privacy, existing protocol and catalog regressions. Require real ChatGPT/Codex and independent SDK, full semantic package validation, upstream generator and production review before public distribution.
+
+[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#verification).
+
+## Setup integration follow-up — 2026.12.06.21
+
+v0.1.1 adds validate_local.py and persona_check.cjs. Ordinary project validation checks the locally reviewed inventory, exact URL tokens at three anchors, protected baseline hashes, explicit file reference targets and limited secret patterns. It does not infer full selected-profile requirements, scan entire repository, verify heading anchors or establish semantic readiness, access control or actual persistence. Persona ZIP checking uses the exact existing native JS validator and canonical contract, with no extraction or uploads. The existing distributed persona starter has all 36 canonical paths but the same validator reports activation_blocked. This is a pre-existing defect/unfinished starter, not an activation-ready package; preserve source bytes and repair only with reviewed canonical evidence. No automatic migration or canonical starter changes.
+
+[Focused follow-up](../docs/project-types/reports/agent-memory-setup-followup.html#validation).
+
+## Advanced Persona structural readiness — 2026.12.06.22
+
+Native validator unchanged: legacy fails 73, corrected fragment passes structure with 31 pending source records, 158 template markers and five incomplete provenance fields. ActivationReady remains false. Local skill v0.1.2 exposes canonical path/ID/count diagnostics without source excerpts. Source authority, consent, real exact source hash, full package manifests, local/receiver fidelity and external platform testing remain outstanding.
+
+[Focused implementation](../docs/project-types/reports/advanced-persona-readiness.html#verification).
+
+## Agent-owned project setup
+
+Test actual generated Create/Update prompt and MCP guidance for agent ownership, no ZIP prerequisite, role-neutral Create, exact URL and current evidence; browser/host tests must verify actual agent-authored files and optional user-requested handoff, not just generic ZIP generation.
+
+[Owner direction and implementation](../docs/project-types/reports/agent-owned-setup.html#direction).
+
+## Agent-authored project roles
+
+Verify role attachment and work prompts for every seed and custom role, no generic proposal/ZIP prerequisite, missing-role routing, one assignment, revision checks, protected anchors and private data. Real host acceptance must validate actual project role records and behavior, not merely prompt generation.
+
+[Focused implementation and role authoring evidence](../docs/project-types/reports/agent-authored-roles.html#implementation).
+
+## Wizard control usability
+
+Exercise actual DOM/CSS/JS interactions at desktop and mobile widths, all nine steps, persona overlay and locked review states, no-code scope, Wiki/MATM and optional goal controls. Do not confuse offline fixture with deployed-browser acceptance. [Private Wizard UX audit](../docs/project-types/reports/wizard-control-ux.html#verification).

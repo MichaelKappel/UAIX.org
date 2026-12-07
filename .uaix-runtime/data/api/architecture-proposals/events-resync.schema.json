@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:events-resync:0.1.0",
+  "title": "Durable cursor and snapshot recovery contract",
+  "description": "Durable cursor and snapshot recovery contract",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R08"
+  ],
+  "x-uaix-support-boundary": "PROPOSED portable records and EXPERIMENTAL/REFERENCE local fixtures. No hosted runtime, cryptographic verification service, identity service, broker, or independent interoperability claim.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "proposal_version": {
+      "const": "0.1.0",
+      "type": "string"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "binding": {
+      "type": "string",
+      "enum": [
+        "polling",
+        "sse",
+        "websocket",
+        "webhook",
+        "file"
+      ]
+    },
+    "event_identity": {
+      "const": "source_plus_event_id",
+      "type": "string"
+    },
+    "ordering": {
+      "const": "per_stream_cursor_and_exact_parent_revision",
+      "type": "string"
+    },
+    "cursor": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "replay_floor": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reference": {
+          "type": "string",
+          "format": "uri"
+        },
+        "watermark": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "reference",
+        "watermark",
+        "sha256"
+      ]
+    },
+    "subscription_start": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "buffered_through": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "max_buffer_events": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "synchronizing",
+        "ready",
+        "cursor_expired",
+        "revision_conflict"
+      ]
+    },
+    "acknowledgement_stage": {
+      "type": "string",
+      "enum": [
+        "transport_received",
+        "durably_stored",
+        "parsed",
+        "validated"
+      ]
+    },
+    "effect_precondition": {
+      "const": "current_authority_and_current_revision_at_effect_boundary",
+      "type": "string"
+    },
+    "encryption_binding": {
+      "type": "string",
+      "enum": [
+        "none_selected",
+        "proposed_hpke_relay"
+      ]
+    },
+    "visible_metadata": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "proposal_version",
+    "scope",
+    "binding",
+    "event_identity",
+    "ordering",
+    "cursor",
+    "replay_floor",
+    "snapshot",
+    "subscription_start",
+    "buffered_through",
+    "max_buffer_events",
+    "state",
+    "acknowledgement_stage",
+    "effect_precondition",
+    "encryption_binding",
+    "visible_metadata"
+  ]
+}

@@ -1,0 +1,95 @@
+PASS tool discovery exactly matches canonical descriptors
+PASS input/output schema uaix_list_public_answers
+PASS input/output schema uaix_lookup_public_answer
+PASS input/output schema uaix_list_project_types
+PASS input/output schema uaix_describe_project_type
+PASS input/output schema uaix_list_member_types
+PASS input/output schema uaix_describe_member_type
+PASS input/output schema uaix_get_work_prompt_template
+PASS answer output schema uaix_list_public_answers{}
+PASS answer output schema uaix_lookup_public_answer{'question': 'role-memory'}
+PASS answer output schema uaix_lookup_public_answer{'question': 'not a reviewed question'}
+PASS project list equals browser registry
+PASS project book
+PASS project publishing
+PASS project fiction
+PASS project article
+PASS project documentation
+PASS project journalism
+PASS project translation
+PASS project art
+PASS project illustration
+PASS project photography
+PASS project design
+PASS project 3d
+PASS project architecture
+PASS project video
+PASS project film
+PASS project animation
+PASS project music
+PASS project podcast
+PASS project audio
+PASS project research
+PASS project philosophy
+PASS project math
+PASS project history
+PASS project data
+PASS project invention
+PASS project education
+PASS project library
+PASS project wiki
+PASS project training
+PASS project business
+PASS project management
+PASS project marketing
+PASS project policy
+PASS project community
+PASS project personal
+PASS project software
+PASS project website
+PASS project engineering
+PASS project automation
+PASS project ai
+PASS project game
+PASS project general
+PASS project custom
+PASS role list equals browser registry
+PASS role book.author
+PASS role book.continuity
+PASS role book.copyeditor
+PASS role book.developmental_editor
+PASS role book.illustrator
+PASS role book.librarian
+PASS role book.production
+PASS role book.proofreader
+PASS role book.publication_qa
+PASS role book.researcher
+PASS role book.translator
+PASS role business.analyst
+PASS role business.operations
+PASS role common.accessibility
+PASS role common.architect
+PASS role common.coordinator
+PASS role common.qa
+PASS role common.researcher
+PASS role common.steward
+PASS role education.curriculum
+PASS role education.instructor
+PASS role engineering.designer
+PASS role media.artist
+PASS role media.audio
+PASS role media.director
+PASS role media.editor
+PASS role media.rights
+PASS role research.evidence_reviewer
+PASS role research.investigator
+PASS role research.methodologist
+PASS role research.replication
+PASS role software.architect
+PASS role software.developer
+PASS role software.qa
+PASS role software.release
+PASS role software.security
+PASS fixed MCP contract equals published file
+PASS public HTTP contract exact bytes
+TOTAL 94

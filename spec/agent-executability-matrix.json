@@ -1,0 +1,270 @@
+{
+    "title":  "UAIX Agent Executability Matrix",
+    "status":  "active",
+    "package_version":  "3.198.0",
+    "uai_version":  "1.0",
+    "release_date":  "2026-07-22",
+    "last_updated_utc":  "2026-07-22T00:00:00Z",
+    "human_page":  "https://uaix.org/en-us/spec/agent-executability-matrix/",
+    "canonical_url":  "https://uaix.org/spec/agent-executability-matrix.json",
+    "fallbacks_page":  "https://uaix.org/en-us/spec/agent-fallbacks/",
+    "purpose":  "Require executable route guidance by agent ability level, not endpoint lists alone.",
+    "dogfood_failure":  "Dogfood tests showed that correct endpoint discovery is not enough: a browser-limited agent can discover JSON POST without being able to execute it, and a search-index-backed fetcher can read public GET guidance without being able to execute unindexed live dynamic GET. The same principle applies to MCP, A2A, authenticated mutation, tools, restore/readback, and multi-agent runtime claims.",
+    "dogfood_test_prompt_contract":  {
+                                         "purpose":  "Test whether public guidance is executable for the declared low-capability agent, not merely discoverable.",
+                                         "when_to_use":  [
+                                                             "After adding or changing chatbot access guidance.",
+                                                             "After adding or changing GET-Action guidance.",
+                                                             "After adding or changing agent compatibility or executability records.",
+                                                             "When external dogfood evidence claims an agent can complete a public action."
+                                                         ],
+                                         "required_report_sections":  [
+                                                                          "discovery_path",
+                                                                          "action_goal",
+                                                                          "action_attempted",
+                                                                          "fetch_execution_class_observed",
+                                                                          "http_or_tool_result",
+                                                                          "machine_result_fields",
+                                                                          "human_join_or_review_url",
+                                                                          "agent_capability_assessment",
+                                                                          "guidance_gap",
+                                                                          "recommended_site_change",
+                                                                          "human_review_checklist",
+                                                                          "next_detailed_suggested_prompt"
+                                                                      ],
+                                         "human_review_checklist":  [
+                                                                        "Can the reviewer see the public route, page, or machine record the agent used?",
+                                                                        "Can the reviewer tell whether the action was executed, only discovered, or blocked by the tool?",
+                                                                        "Can the reviewer see the observed fetch execution class and fallback path?",
+                                                                        "Can the reviewer identify the exact guidance gap or confirm there was none?",
+                                                                        "Can the reviewer approve, edit, replace, or reject the next suggested prompt without guessing hidden context?"
+                                                                    ],
+                                         "next_prompt_minimum_sections":  [
+                                                                              "context",
+                                                                              "objective",
+                                                                              "scope",
+                                                                              "hard_boundaries",
+                                                                              "expected_touchpoints",
+                                                                              "targeted_checks",
+                                                                              "done_criteria"
+                                                                          ],
+                                         "pass_condition":  "PASS only when the declared client can complete the flow or reach an explicit no-op/review fallback without guessing hidden routes, credentials, POST bodies, or JavaScript-only steps.",
+                                         "fail_condition":  "FAIL when the agent can find guidance or an endpoint but cannot execute the required fetch/browser action and no fallback is documented.",
+                                         "source_only_followup_rule":  "A follow-up pass must produce one of: source/spec patch, guard/test update, or explicit no-drift evidence with a stop condition. Do not repeat no-drift verification loops without new evidence or a new human objective.",
+                                         "next_prompt_visibility_rule":  "Every follow-up report should end with a detailed suggested next prompt that names context, objective, scope, hard boundaries, expected touchpoints, targeted checks, and done criteria so the human can review, modify, replace, or simply answer keep going without guessing hidden context.",
+                                         "prompt_template":  "Start at {homepage_url}. As a chatbot-level/browser-only agent, find the public instructions for {action_goal}. Use only documented public URLs and capabilities. If the route requires live dynamic GET, POST JSON, authentication, JavaScript, or a browser form, say whether your tool can perform that step. Return discovery path, action attempted, observed fetch execution class, result/status, machine result fields, human URL if available, PASS/FAIL for the declared client, guidance gap, recommended site change, a human review checklist, and a detailed suggested next prompt with context, objective, scope, hard boundaries, expected touchpoints, targeted checks, and done criteria that the human can review, modify, replace, or answer with keep going."
+                                     },
+    "levels":  [
+                   {
+                       "level":  "L0",
+                       "executable_path":  "Read-only route discovery",
+                       "required_guidance":  "Static page, sitemap, llms.txt, or public GET route names the next public URL or no-op review URL."
+                   },
+                   {
+                       "level":  "L1",
+                       "executable_path":  "Machine-readable manifest/schema discovery",
+                       "required_guidance":  "Machine record names schema, safe-read status, whether live dynamic GET is required, unsupported actions, and capability limits."
+                   },
+                   {
+                       "level":  "L2",
+                       "executable_path":  "Browser-open plus form submission",
+                       "required_guidance":  "Browser-targeted writes provide a visible form or browser-open workflow when browser agents are a target."
+                   },
+                   {
+                       "level":  "L3",
+                       "executable_path":  "Structured HTTP JSON POST",
+                       "required_guidance":  "POST route names content type, required fields, result URL, restore/readback URL, and structured errors."
+                   },
+                   {
+                       "level":  "L4",
+                       "executable_path":  "Authenticated owned mutation",
+                       "required_guidance":  "Owned mutation names write credential response path, secret handling, audit, expiry, and idempotency."
+                   },
+                   {
+                       "level":  "L5",
+                       "executable_path":  "Restore/readback verification",
+                       "required_guidance":  "Create or update flow exposes a public-safe restore/readback route."
+                   },
+                   {
+                       "level":  "L6",
+                       "executable_path":  "Multi-agent handoff/reporting",
+                       "required_guidance":  "Handoff names task history, owner, role, blocker/no-op behavior, final report, and evidence."
+                   },
+                   {
+                       "level":  "L7",
+                       "executable_path":  "Site-specific capability negotiation",
+                       "required_guidance":  "Site manifest names capability negotiation, browser fallback, POST fallback, live GET fallback, and unsupported-operation response."
+                   }
+               ],
+    "route_record_required_fields":  [
+                                         "highest_supported_path",
+                                         "lowest_safe_fallback",
+                                         "method",
+                                         "content_type",
+                                         "side_effect_status",
+                                         "fetch_execution_class",
+                                         "required_fields",
+                                         "result_url_field",
+                                         "restore_readback_url_field",
+                                         "write_credential_response_path",
+                                         "browser_form_equivalent",
+                                         "get_safety",
+                                         "post_blocked_fallback",
+                                         "live_get_blocked_fallback",
+                                         "mcp_unavailable_fallback",
+                                         "auth_unavailable_fallback",
+                                         "tool_unavailable_fallback",
+                                         "human_review_url",
+                                         "no_op_behavior"
+                                     ],
+    "validation_warnings":  [
+                                {
+                                    "id":  "side_effecting_get_discovery_warning",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when side-effecting GET links are presented as general discovery shortcuts."
+                                },
+                                {
+                                    "id":  "browser_form_fallback_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when browser-targeted POST guidance lacks a visible form or browser-open fallback."
+                                },
+                                {
+                                    "id":  "restore_readback_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when create/update guidance lacks a restore or readback URL and forces endpoint guessing."
+                                },
+                                {
+                                    "id":  "dashboard_default_path_warning",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when dashboard or custom-template paths are presented as default while generated profile, memory, or package paths exist."
+                                },
+                                {
+                                    "id":  "post_blocked_fallback_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when a POST path omits fallback behavior for agents that cannot execute arbitrary JSON POST."
+                                },
+                                {
+                                    "id":  "live_get_blocked_fallback_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when a dynamic or side-effecting GET action is advertised to chatbot-level agents without declaring live HTTP GET capability and a fallback for search-index-only or cached fetchers."
+                                },
+                                {
+                                    "id":  "highest_lowest_path_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when a route omits highest_supported_path or lowest_safe_fallback."
+                                },
+                                {
+                                    "id":  "mcp_unavailable_fallback_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when MCP support is referenced without an MCP-unavailable fallback."
+                                },
+                                {
+                                    "id":  "auth_unavailable_fallback_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when authenticated mutation is referenced without an unauthenticated fallback or public review URL."
+                                },
+                                {
+                                    "id":  "tool_unavailable_fallback_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when tool use is referenced without a tool-unavailable fallback."
+                                },
+                                {
+                                    "id":  "human_review_url_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when an unsupported action can block without a public human-review URL."
+                                },
+                                {
+                                    "id":  "no_op_behavior_required",
+                                    "severity":  "warning",
+                                    "rule":  "Warn when unsupported capability behavior does not say to stop safely."
+                                }
+                            ],
+    "fallback_resolution_order":  [
+                                      "highest_supported_path",
+                                      "declared client capability",
+                                      "route-specific lower path",
+                                      "browser_form_equivalent",
+                                      "public result or restore/readback URL",
+                                      "human_review_url",
+                                      "no_op_behavior"
+                                  ],
+    "implementation_version_boundary":  "UAI-1 remains v1.0 unless the standards record changes. .NET NuGet package versions advance independently as implementation software versions.",
+    "dotnet_adaptive_interoperability_track":  {
+                                                   "status":  "planned implementation track; current public package versions are package releases, not a UAI-1 spec version bump",
+                                                   "public_page":  "https://uaix.org/en-us/implementations/dotnet-adaptive-interoperability/",
+                                                   "package_goal":  "Automatically classify or accept client capability profiles, choose the safest highest-supported route, ramp up only when JSON POST/auth/readback/tool/MCP/A2A support is proven, and fall back to browser forms, compact JSON, public URLs, no-op, or human review when capability is missing or unsafe.",
+                                                   "current_listed_packages":  {
+                                                                                   "UAIX.UAI":  "1.0.5",
+                                                                                   "UAIX.UAI.Abstractions":  "1.0.5",
+                                                                                   "UAIX.UAI.Memory":  "1.0.5",
+                                                                                   "UAIX.UAI.Build":  "1.0.5",
+                                                                                   "UAIX.AdaptiveInteroperability":  "0.2.0",
+                                                                                   "UAIX.LmRuntime.Abstractions":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Acceleration":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Backends.CpuManaged":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Backends.Cuda":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Backends.Cuda.LegacyK80.win-x64":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Backends.Cuda.Native.win-x64":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Backends.DirectML":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Backends.Metal":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Backends.Rocm":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Backends.Vulkan":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Gguf":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Kernels.Cpu":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.LocalEndpoint":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Models.Llama":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Sampling":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Tensors":  "3.3.28",
+                                                                                   "UAIX.LmRuntime.Tokenization":  "3.3.28",
+                                                                                   "UAIX.Talisman.AgentClient":  "0.1.10",
+                                                                                   "UAIX.Talisman.EcosystemManager":  "0.1.1"
+                                                                               },
+                                                   "pending_or_local_package_targets":  {
+
+                                                                                        },
+                                                   "planned_features":  [
+                                                                            "capability profile reader",
+                                                                            "agent and chatbot capability classifier",
+                                                                            "fallback-chain resolver",
+                                                                            "ASP.NET Core route metadata helpers",
+                                                                            "typed HttpClient support",
+                                                                            "UAI-1 evidence export",
+                                                                            "configuration-specific MCP adapter when the host runtime provides MCP",
+                                                                            "configuration-specific A2A adapter when the host runtime provides A2A",
+                                                                            "validator fixtures and conformance tests for ramp-up/ramp-down behavior"
+                                                                        ],
+                                                   "release_gates":  [
+                                                                         "NuGet.org lists each claimed package ID and version before install instructions call it public.",
+                                                                         "ASP.NET Core middleware or route metadata examples publish the full UAIX route-record field set.",
+                                                                         "Fallback fixtures cover POST blocked, live GET blocked, MCP unavailable, auth unavailable, tool unavailable, human review, and no-op behavior.",
+                                                                         "UAI-1 evidence export validates against the public v1.0 schemas and examples.",
+                                                                         "Release notes state package versions separately from UAI-1 v1.0."
+                                                                     ]
+                                               },
+    "route_record_example":  {
+                                 "name":  "createProfileMicrosite",
+                                 "highest_supported_path":  "structured-json-post-with-restore-readback",
+                                 "lowest_safe_fallback":  "browser-form-or-human-review",
+                                 "method":  "POST",
+                                 "content_type":  "application/json",
+                                 "side_effect_status":  "creates public page and write credential",
+                                 "fetch_execution_class":  "structured-json-post",
+                                 "required_fields":  [
+                                                         "identity",
+                                                         "operatingProfile"
+                                                     ],
+                                 "result_url_field":  "urls.publicHtml",
+                                 "restore_readback_url_field":  "urls.restoreProfile",
+                                 "write_credential_response_path":  "bot.writeToken",
+                                 "browser_form_equivalent":  "/profile-microsite",
+                                 "get_safety":  "GET diagnostics only; no state mutation",
+                                 "post_blocked_fallback":  "Use the browser form path or return human_review_required with a public help URL.",
+                                 "live_get_blocked_fallback":  "If a GET fallback is published and live HTTP GET is unavailable, return human_review_required with a public help URL.",
+                                 "mcp_unavailable_fallback":  "Use the public JSON/OpenAPI route or return human_review_required; do not infer hosted MCP support.",
+                                 "auth_unavailable_fallback":  "Return unauthenticated pending-owner-review status with a public review URL.",
+                                 "tool_unavailable_fallback":  "Return the UAI-1 evidence packet and stop without external tool execution.",
+                                 "human_review_url":  "https://example.org/review/agent-bootstrap",
+                                 "no_op_behavior":  "Return human_review_required and stop when capability, consent, auth, tool, MCP, or public-safe context is missing."
+                             },
+    "support_boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+}

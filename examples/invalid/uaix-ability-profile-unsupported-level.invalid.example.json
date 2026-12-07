@@ -1,0 +1,71 @@
+{
+  "uai_version": "1.0",
+  "profile": "uaix.ability-profile.v1",
+  "message_id": "msg-2026-06-04-invalid-unsupported_capability_level",
+  "source": {
+    "type": "site",
+    "id": "uaix.org",
+    "uri": "https://uaix.org/"
+  },
+  "target": {
+    "type": "public-reviewer",
+    "id": "agent-or-human-reviewer",
+    "uri": "https://uaix.org/en-us/tools/validator/"
+  },
+  "conversation": {
+    "conversation_id": "conv-2026-06-04-agent-capability-alignment",
+    "turn_id": "invalid-unsupported_capability_level",
+    "traceparent": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+    "sequence": 1,
+    "correlation_id": "uaix-invalid-unsupported_capability_level"
+  },
+  "delivery": {
+    "mode": "async",
+    "priority": "review",
+    "expires_at": "2026-12-31T23:59:59Z",
+    "reply_requested": false,
+    "ack_required": false,
+    "lifecycle": "review",
+    "fallback_directive": "no-op-plus-human-review"
+  },
+  "trust": {
+    "channel": "public-web",
+    "auth_scheme": "none",
+    "principal": "https://uaix.org/",
+    "credential_ref": "",
+    "signature_ref": "",
+    "replay_window_id": "public-review"
+  },
+  "body": {
+    "ability_profile_id": "invalid-unsupported-level",
+    "declared_level": "L7",
+    "label": "Unsupported level",
+    "validation_expectation": "fail"
+  },
+  "provenance": {
+    "trace_id": "trace-invalid-unsupported_capability_level",
+    "issued_at": "2026-07-22T00:00:00Z",
+    "log_ref": "urn:uaix:release:2026-06-04:agent-capability-alignment",
+    "agent_id": "uaix-publication-generator",
+    "model_id": "static-artifact-generator",
+    "confidence": 0.98,
+    "lineage": [
+      {
+        "stage": "intake-review",
+        "actor_id": "codex",
+        "model_id": "gpt-5-codex",
+        "note": "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+      }
+    ]
+  },
+  "integrity": {
+    "version": 1,
+    "algorithm": "sha256",
+    "canonicalization": "jcs",
+    "checksum": "sha256:uaix-invalid-unsupported_capability_level-placeholder-review-checksum"
+  },
+  "extensions": [],
+  "expectedStatus": "fail",
+  "ruleId": "unsupported_capability_level",
+  "validation_expectation": "fail"
+}

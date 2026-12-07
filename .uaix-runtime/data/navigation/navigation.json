@@ -1,0 +1,767 @@
+{
+  "schema": "uaix.native.navigation.v1",
+  "version": "1.0.0",
+  "generated_at": "2026-08-17T03:18:52Z",
+  "source": {
+    "authority": "current-source",
+    "file": "../UAIX/wp-content/themes/uaix-authority-theme/functions.php",
+    "function": "uaix_authority_menu_blueprints",
+    "helpers": [
+      "uaix_authority_primary_agent_access_dropdown_items",
+      "uaix_authority_primary_agent_compatibility_dropdown_items",
+      "uaix_authority_primary_implementation_dropdown_items"
+    ]
+  },
+  "utility": [
+    {
+      "label": "About",
+      "path": "about",
+      "children": []
+    },
+    {
+      "label": "References",
+      "path": "about/references",
+      "children": []
+    },
+    {
+      "label": "Related Links",
+      "path": "about/related-links",
+      "children": []
+    },
+    {
+      "label": "Contact",
+      "path": "about/contact-and-review",
+      "children": []
+    },
+    {
+      "label": "News",
+      "path": "news",
+      "children": []
+    },
+    {
+      "label": "Roadmap",
+      "path": "roadmap",
+      "children": []
+    },
+    {
+      "label": "Press",
+      "path": "press",
+      "children": []
+    }
+  ],
+  "primary": [
+    {
+      "label": "Get Started",
+      "path": "get-started",
+      "children": []
+    },
+    {
+      "label": "AI-Ready Web",
+      "path": "ai-ready-web",
+      "children": [
+        {
+          "label": "Search Engine Optimization (SEO)",
+          "path": "ai-ready-web/search-engine-optimization",
+          "children": []
+        },
+        {
+          "label": "Answer Engine Optimization (AEO)",
+          "path": "ai-ready-web/answer-engine-optimization",
+          "children": []
+        },
+        {
+          "label": "Generative Engine Optimization (GEO)",
+          "path": "ai-ready-web/generative-engine-optimization",
+          "children": []
+        },
+        {
+          "label": "Executive Audit",
+          "path": "ai-ready-web/executive-audit",
+          "children": []
+        },
+        {
+          "label": "Architecture",
+          "path": "ai-ready-web/architecture",
+          "children": []
+        },
+        {
+          "label": "Specification",
+          "path": "ai-ready-web/specification",
+          "children": []
+        },
+        {
+          "label": "Implementation",
+          "path": "ai-ready-web/implementation",
+          "children": []
+        },
+        {
+          "label": "Schemas and Examples",
+          "path": "ai-ready-web/schemas-examples",
+          "children": []
+        },
+        {
+          "label": "Validator and Testing",
+          "path": "ai-ready-web/validator-testing",
+          "children": []
+        },
+        {
+          "label": "Roadmap and Governance",
+          "path": "ai-ready-web/roadmap-governance",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "AI Memory",
+      "path": "ai-memory",
+      "children": [
+        {
+          "label": "Agent Communication",
+          "path": "guides/agent-communication-operating-model",
+          "children": []
+        },
+        {
+          "label": "Capability Ladder",
+          "path": "guides/capability-adaptive-web-interaction",
+          "children": []
+        },
+        {
+          "label": "Project Handoff",
+          "path": "specification/project-handoff",
+          "children": []
+        },
+        {
+          "label": "Agentic Harness Guide",
+          "path": "guides/agentic-harnesses-uai",
+          "children": []
+        },
+        {
+          "label": "Research Harnesses",
+          "path": "guides/research-harnesses-self-learning",
+          "children": []
+        },
+        {
+          "label": "OpenAI Guide",
+          "path": "guides/project-handoff-openai",
+          "children": []
+        },
+        {
+          "label": "Follow Goals Guide",
+          "path": "guides/project-handoff-openai-follow-goals",
+          "children": []
+        },
+        {
+          "label": "Coding Agents Guide",
+          "path": "guides/project-handoff-coding-agents",
+          "children": []
+        },
+        {
+          "label": "Context Budget Guide",
+          "path": "guides/project-handoff-context-budget",
+          "children": []
+        },
+        {
+          "label": "Knowledge Graph Guide",
+          "path": "guides/project-handoff-knowledge-graphs",
+          "children": []
+        },
+        {
+          "label": ".uai File Guide",
+          "path": "ai-memory/uai-files",
+          "children": []
+        },
+        {
+          "label": "File Handoff",
+          "path": "specification/agent-file-handoff",
+          "children": []
+        },
+        {
+          "label": "AGENTS.md Spec",
+          "path": "specification/agents-md",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Guides",
+      "path": "guides",
+      "children": [
+        {
+          "label": "Chatbot Access",
+          "path": "guides/chatbot-access",
+          "children": []
+        },
+        {
+          "label": "Minimal Access Tier",
+          "path": "guides/minimal-access-tier",
+          "children": []
+        },
+        {
+          "label": "GET-Action Pattern",
+          "path": "guides/get-action-pattern",
+          "children": []
+        },
+        {
+          "label": "Agent Communication",
+          "path": "guides/agent-communication-operating-model",
+          "children": []
+        },
+        {
+          "label": "Capability Ladder",
+          "path": "guides/agent-capability-ladder",
+          "children": []
+        },
+        {
+          "label": "Limited Browser Support",
+          "path": "guides/limited-browser-support",
+          "children": []
+        },
+        {
+          "label": "Progressive Access",
+          "path": "guides/progressive-agent-access",
+          "children": []
+        },
+        {
+          "label": "GET-Action Security",
+          "path": "guides/get-action-security",
+          "children": []
+        },
+        {
+          "label": "Agent Consent",
+          "path": "guides/agent-consent-boundaries",
+          "children": []
+        },
+        {
+          "label": "Agentic Harness Guide",
+          "path": "guides/agentic-harnesses-uai",
+          "children": []
+        },
+        {
+          "label": "Research Harnesses",
+          "path": "guides/research-harnesses-self-learning",
+          "children": []
+        },
+        {
+          "label": "OpenAI Guide",
+          "path": "guides/project-handoff-openai",
+          "children": []
+        },
+        {
+          "label": "Follow Goals Guide",
+          "path": "guides/project-handoff-openai-follow-goals",
+          "children": []
+        },
+        {
+          "label": "Coding Agents Guide",
+          "path": "guides/project-handoff-coding-agents",
+          "children": []
+        },
+        {
+          "label": "Context Budget Guide",
+          "path": "guides/project-handoff-context-budget",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Agent Access",
+      "path": "guides/chatbot-access",
+      "children": [
+        {
+          "label": "Chatbot Access",
+          "path": "guides/chatbot-access",
+          "children": []
+        },
+        {
+          "label": "Minimal Access Tier",
+          "path": "guides/minimal-access-tier",
+          "children": []
+        },
+        {
+          "label": "GET-Action Pattern",
+          "path": "guides/get-action-pattern",
+          "children": []
+        },
+        {
+          "label": "Capability Ladder",
+          "path": "guides/agent-capability-ladder",
+          "children": []
+        },
+        {
+          "label": "Progressive Access",
+          "path": "guides/progressive-agent-access",
+          "children": []
+        },
+        {
+          "label": "GET-Action Security",
+          "path": "guides/get-action-security",
+          "children": []
+        },
+        {
+          "label": "Advanced Agent Support",
+          "path": "guides/advanced-agent-support",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Agent Compatibility",
+      "path": "spec",
+      "children": [
+        {
+          "label": "Agent Capability Framework",
+          "path": "agent-capability-framework",
+          "children": []
+        },
+        {
+          "label": "Memory Firewall",
+          "path": "memory-firewall",
+          "children": []
+        },
+        {
+          "label": "Evaluation Packets",
+          "path": "evaluation-packet-scaffolding",
+          "children": []
+        },
+        {
+          "label": "Capability-Adaptive Interoperability",
+          "path": "spec/capability-adaptive-agent-interoperability",
+          "children": []
+        },
+        {
+          "label": "GET-Action Pattern",
+          "path": "spec/get-action-pattern",
+          "children": []
+        },
+        {
+          "label": "GET-Action Security",
+          "path": "spec/get-action-security-boundaries",
+          "children": []
+        },
+        {
+          "label": "No-Op Protocol",
+          "path": "spec/no-op-protocol",
+          "children": []
+        },
+        {
+          "label": "Capability Surface Matrix",
+          "path": "spec/capability-surface-matrix",
+          "children": []
+        },
+        {
+          "label": "Agent Executability Matrix",
+          "path": "spec/agent-executability-matrix",
+          "children": []
+        },
+        {
+          "label": "Validator Rules",
+          "path": "spec/validator-rules",
+          "children": []
+        },
+        {
+          "label": "Implementation Examples",
+          "path": "spec/implementation-examples",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Specification",
+      "path": "specification",
+      "children": [
+        {
+          "label": "UAI-1",
+          "path": "specification/uai-1",
+          "children": []
+        },
+        {
+          "label": "Human–Machine Communication (HMC-1, English draft)",
+          "path": "human-machine-communication",
+          "children": []
+        },
+        {
+          "label": "Schemas",
+          "path": "schemas",
+          "children": []
+        },
+        {
+          "label": "Registry",
+          "path": "registry",
+          "children": []
+        },
+        {
+          "label": "Examples",
+          "path": "examples",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Implementations",
+      "path": "implementations",
+      "children": [
+        {
+          "label": ".NET Bridge Track",
+          "path": "implementations/dotnet-bridge",
+          "children": []
+        },
+        {
+          "label": ".NET NuGet Package",
+          "path": "implementations/dotnet-nuget",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Governance",
+      "path": "governance",
+      "children": [
+        {
+          "label": "Changelog",
+          "path": "governance/changelog",
+          "children": []
+        },
+        {
+          "label": "Roadmap",
+          "path": "roadmap",
+          "children": []
+        },
+        {
+          "label": "Policy",
+          "path": "governance/policy-and-security",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Tools",
+      "path": "tools",
+      "children": [
+        {
+          "label": "Validator",
+          "path": "tools/validator",
+          "children": []
+        },
+        {
+          "label": "AI Memory Wizard",
+          "path": "tools/ai-memory-package-wizard",
+          "children": []
+        },
+        {
+          "label": "AI Memory Setup URL Builder",
+          "path": "tools/ai-memory-setup-url-builder",
+          "children": []
+        },
+        {
+          "label": "API Reference",
+          "path": "tools/api-reference",
+          "children": []
+        },
+        {
+          "label": "Adoption Kit",
+          "path": "tools/adoption-kit",
+          "children": []
+        },
+        {
+          "label": "Conformance Pack",
+          "path": "tools/conformance-pack",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "footer": [
+    {
+      "label": "About",
+      "path": "about",
+      "children": []
+    },
+    {
+      "label": "References",
+      "path": "about/references",
+      "children": []
+    },
+    {
+      "label": "Related Links",
+      "path": "about/related-links",
+      "children": []
+    },
+    {
+      "label": "API Reference",
+      "path": "tools/api-reference",
+      "children": []
+    },
+    {
+      "label": "Standards Fit",
+      "path": "specification/standards-fit",
+      "children": []
+    },
+    {
+      "label": "AI Memory",
+      "path": "ai-memory",
+      "children": []
+    },
+    {
+      "label": ".uai File Guide",
+      "path": "ai-memory/uai-files",
+      "children": []
+    },
+    {
+      "label": "Project Handoff",
+      "path": "specification/project-handoff",
+      "children": []
+    },
+    {
+      "label": "Agentic Harness Guide",
+      "path": "guides/agentic-harnesses-uai",
+      "children": []
+    },
+    {
+      "label": "Agent Communication",
+      "path": "guides/agent-communication-operating-model",
+      "children": []
+    },
+    {
+      "label": "Capability Ladder",
+      "path": "guides/agent-capability-ladder",
+      "children": []
+    },
+    {
+      "label": "Chatbot Access",
+      "path": "guides/chatbot-access",
+      "children": []
+    },
+    {
+      "label": "Minimal Access Tier",
+      "path": "guides/minimal-access-tier",
+      "children": []
+    },
+    {
+      "label": "GET-Action Pattern",
+      "path": "guides/get-action-pattern",
+      "children": []
+    },
+    {
+      "label": "OpenAI Handoff Guide",
+      "path": "guides/project-handoff-openai",
+      "children": []
+    },
+    {
+      "label": "Follow Goals Guide",
+      "path": "guides/project-handoff-openai-follow-goals",
+      "children": []
+    },
+    {
+      "label": "Coding Agents Guide",
+      "path": "guides/project-handoff-coding-agents",
+      "children": []
+    },
+    {
+      "label": "Context Budget Guide",
+      "path": "guides/project-handoff-context-budget",
+      "children": []
+    },
+    {
+      "label": "Knowledge Graph Guide",
+      "path": "guides/project-handoff-knowledge-graphs",
+      "children": []
+    },
+    {
+      "label": "File Handoff",
+      "path": "specification/agent-file-handoff",
+      "children": []
+    },
+    {
+      "label": "Adoption Kit",
+      "path": "tools/adoption-kit",
+      "children": []
+    },
+    {
+      "label": "Governance",
+      "path": "governance",
+      "children": []
+    },
+    {
+      "label": "Policy and Security",
+      "path": "governance/policy-and-security",
+      "children": []
+    },
+    {
+      "label": "Roadmap",
+      "path": "roadmap",
+      "children": []
+    },
+    {
+      "label": "Reports",
+      "path": "reports",
+      "children": []
+    },
+    {
+      "label": "News",
+      "path": "news",
+      "children": []
+    },
+    {
+      "label": "Press",
+      "path": "press",
+      "children": []
+    }
+  ],
+  "sidebar": [
+    {
+      "label": "Overview",
+      "path": "get-started",
+      "children": []
+    },
+    {
+      "label": "AI Memory",
+      "path": "ai-memory",
+      "children": []
+    },
+    {
+      "label": ".uai File Guide",
+      "path": "ai-memory/uai-files",
+      "children": []
+    },
+    {
+      "label": "UAI-1 Specification",
+      "path": "specification/uai-1",
+      "children": []
+    },
+    {
+      "label": "Standards Fit",
+      "path": "specification/standards-fit",
+      "children": []
+    },
+    {
+      "label": "Project Handoff",
+      "path": "specification/project-handoff",
+      "children": []
+    },
+    {
+      "label": "Agentic Harness Guide",
+      "path": "guides/agentic-harnesses-uai",
+      "children": []
+    },
+    {
+      "label": "Capability Ladder",
+      "path": "guides/agent-capability-ladder",
+      "children": []
+    },
+    {
+      "label": "Chatbot Access",
+      "path": "guides/chatbot-access",
+      "children": []
+    },
+    {
+      "label": "Minimal Access Tier",
+      "path": "guides/minimal-access-tier",
+      "children": []
+    },
+    {
+      "label": "GET-Action Pattern",
+      "path": "guides/get-action-pattern",
+      "children": []
+    },
+    {
+      "label": "OpenAI Handoff Guide",
+      "path": "guides/project-handoff-openai",
+      "children": []
+    },
+    {
+      "label": "Follow Goals Guide",
+      "path": "guides/project-handoff-openai-follow-goals",
+      "children": []
+    },
+    {
+      "label": "Coding Agents Guide",
+      "path": "guides/project-handoff-coding-agents",
+      "children": []
+    },
+    {
+      "label": "Context Budget Guide",
+      "path": "guides/project-handoff-context-budget",
+      "children": []
+    },
+    {
+      "label": "Knowledge Graph Guide",
+      "path": "guides/project-handoff-knowledge-graphs",
+      "children": []
+    },
+    {
+      "label": "Agent File Handoff",
+      "path": "specification/agent-file-handoff",
+      "children": []
+    },
+    {
+      "label": "AGENTS.md Specification",
+      "path": "specification/agents-md",
+      "children": []
+    },
+    {
+      "label": "Schemas",
+      "path": "schemas",
+      "children": []
+    },
+    {
+      "label": "Examples",
+      "path": "examples",
+      "children": []
+    },
+    {
+      "label": "Implementation Tracks",
+      "path": "implementations",
+      "children": []
+    },
+    {
+      "label": "API Reference",
+      "path": "tools/api-reference",
+      "children": []
+    },
+    {
+      "label": "Adoption Kit",
+      "path": "tools/adoption-kit",
+      "children": []
+    },
+    {
+      "label": "Conformance Pack",
+      "path": "tools/conformance-pack",
+      "children": []
+    },
+    {
+      "label": "Policy and Security",
+      "path": "governance/policy-and-security",
+      "children": []
+    },
+    {
+      "label": "Roadmap",
+      "path": "roadmap",
+      "children": []
+    },
+    {
+      "label": "Governance",
+      "path": "governance",
+      "children": []
+    },
+    {
+      "label": "References",
+      "path": "about/references",
+      "children": []
+    },
+    {
+      "label": "Reports",
+      "path": "reports",
+      "children": []
+    },
+    {
+      "label": "Contact and Review",
+      "path": "about/contact-and-review",
+      "children": []
+    },
+    {
+      "label": "News",
+      "path": "news",
+      "children": []
+    }
+  ]
+}

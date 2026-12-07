@@ -1,0 +1,356 @@
+{
+  "schema": "uaix.ai-memory-wizard.setup-url.v1",
+  "memory_parameter": "memory",
+  "boolean_true_value": "1",
+  "boolean_false_value": "0",
+  "legacy_fragments": "supported-for-input-and-canonicalized-to-query-options",
+  "prompt_builder": {
+    "schema": "uaix.ai-memory-setup-prompt.v1",
+    "default_mode": "create",
+    "modes": [
+      {
+        "id": "create",
+        "label": "Create a new setup",
+        "description": "Inspect the repository deeply, create missing required memory files, and populate them from current code and project evidence.",
+        "opening": "Create or normalize a UAIX AI Memory setup for this repository. Treat this as an inspected implementation task, not an empty-folder scaffold.",
+        "merge_rule": "Do not blindly overwrite existing files. Merge useful repository-specific content, preserve established conventions, mark unresolved conflicts, and create only files required by the selected setup and detected project scope."
+      },
+      {
+        "id": "update",
+        "label": "Update an existing setup",
+        "description": "Preserve the project's chosen structure and preferences while correcting stale, missing, conflicting, or weak memory.",
+        "opening": "Update the existing UAIX AI Memory setup additively. Assume the repository already has deliberate memory choices until current evidence proves a specific record is stale, missing, contradictory, or misplaced.",
+        "merge_rule": "Read the current package in its declared order before editing. Preserve reviewed facts, owner preferences, naming, paths, and profile-specific files; do not replace a mature setup with generic starter text or remove a configured memory layer merely because it is absent from this URL."
+      }
+    ],
+    "labels": {
+      "introduction": "You are working inside an existing software repository.",
+      "setup_url": "Use this exact UAIX AI Memory Package Wizard URL as the setup and future update URL:",
+      "task_mode": "Task mode",
+      "before_editing": "Before editing",
+      "file_work": "File-by-file work",
+      "selected_memory": "Selected long-term memory",
+      "selected_features": "Selected behaviors",
+      "completion_gate": "Completion gate",
+      "final_response": "Final response"
+    },
+    "source_inspection": [
+      "Read the nearest AGENTS.md and any nested agent instructions, then follow the repository's documented .uai startup order.",
+      "Inspect the workspace manifest, active .uai records, project docs and runbooks, machine-readable manifests, safe credential inventory locations, current proof reports, and current code or API state before deciding what is true.",
+      "Inspect source layout, package manifests, framework configuration, schemas, routes, tests, build scripts, deployment tooling, Git status, and relevant history before populating architecture or coding standards.",
+      "Classify current facts, assumptions, proposals, conflicts, superseded history, and unavailable evidence explicitly. Current implementation and tests outrank stale narrative memory.",
+      "Never print or copy passwords, tokens, private keys, cookies, one-time secrets, or raw credential values into prompts, memory, docs, logs, reports, or generated packages.",
+      "Do not move, delete, or rewrite repository-owned material until its authority, inbound links, generated status, and durable destination are understood."
+    ],
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "create": "Create or normalize the single agent front door, point it to the exact startup order and update URL, and keep detailed current memory in typed .uai files.",
+        "update": "Preserve the established front door and owner instructions; repair only stale routing, read order, selected-feature guidance, or the exact update URL."
+      },
+      {
+        "path": ".uai/readme.human",
+        "create": "Explain the selected package to a human, including memory layers, update URL, review boundaries, expected files, and how to resume.",
+        "update": "Keep the human explanation aligned with the existing package and current repository; retain intentional operator notes and correct only proven drift."
+      },
+      {
+        "path": ".uai/index.uai",
+        "create": "Create the compact file map and authoritative startup order, with required, conditional, archive, export, and durable-pointer destinations clearly separated.",
+        "update": "Reconcile the index with files that actually exist and the selected setup; repair stale paths or ordering without inventing a second source of truth."
+      },
+      {
+        "path": ".uai/memory-maintenance.uai",
+        "create": "Populate hot, mid-term, long-term, archive, export, promotion, compaction, freshness, and write-back rules for this repository.",
+        "update": "Preserve the chosen lifecycle policy and adjust only limits, routes, freshness rules, or promotion behavior disproved by current repository evidence."
+      },
+      {
+        "path": ".uai/identity.uai",
+        "create": "Record stable project identity, target scope, responsible parties, authority boundaries, and aliases from verified repository evidence.",
+        "update": "Keep stable identifiers stable; update renamed targets, ownership, aliases, or authority only when current evidence supports the change."
+      },
+      {
+        "path": ".uai/world-context.uai",
+        "create": "Record the observable workspace, roots, branch, runtime, deployment boundary, allowed paths, current external state, and verify-before-use rules.",
+        "update": "Refresh environment facts that can drift, remove stale proof, and keep historical observations out of active world context."
+      },
+      {
+        "path": ".uai/context.uai",
+        "create": "Summarize the project purpose, users, scope, product boundaries, current priorities, and the evidence that supports them.",
+        "update": "Preserve current product intent and owner preferences; replace only stale scope, priorities, or claims after checking implementation and current instructions."
+      },
+      {
+        "path": ".uai/constraints.uai",
+        "create": "Extract hard repository, product, data, authority, deployment, and destructive-operation constraints from current instructions and implementation.",
+        "update": "Do not weaken existing constraints. Add or revise a constraint only when a current authoritative instruction or verified implementation boundary requires it."
+      },
+      {
+        "path": ".uai/progress.uai",
+        "create": "Write concise current state, completed foundations, active work, blockers, and evidence links without a dated narrative.",
+        "update": "Replace stale status with current verified state, retain unresolved blockers, remove completed noise, and link durable evidence instead of copying reports."
+      },
+      {
+        "path": ".uai/decisions.uai",
+        "create": "Record active decisions, rationale, authority, consequences, alternatives, and durable evidence; separate proposals from accepted decisions.",
+        "update": "Preserve accepted decisions unless superseded with evidence; mark conflicts and supersession explicitly instead of silently rewriting history."
+      },
+      {
+        "path": ".uai/memory.uai",
+        "create": "Create a compact synthesis of current accepted project knowledge with pointers to owning records and durable evidence.",
+        "update": "Keep only current accepted synthesis, remove duplication, and refresh pointers when the owning record or durable target changed."
+      },
+      {
+        "path": ".uai/long-term-memory.uai",
+        "create": "When durable memory is selected, create a semantic pointer ledger with stable IDs, paths or endpoint routes, section-level deep links when available, routing summaries, authority, review evidence, truth boundaries, source identity, and supersession metadata; never paste full durable bodies into it.",
+        "update": "Preserve stable pointer identities, verify every target and useful heading anchor, refresh stale routing or review metadata, add missing authoritative targets, and mark supersession without copying durable bodies into hot memory."
+      },
+      {
+        "path": ".uai/report-synthesis.uai",
+        "create": "When report-heavy material exists, synthesize accepted themes, implementation implications, productive tensions, rejected guidance, blockers, evidence links, and next actions while leaving full reports in the configured durable target.",
+        "update": "Reconcile synthesis against current reviewed reports, preserve useful accepted conclusions, remove superseded implications, and repair deep links without turning this record into a report archive."
+      },
+      {
+        "path": ".uai/stack.uai",
+        "create": "Derive languages, frameworks, runtimes, package managers, data stores, APIs, build tools, and deployment targets from real files.",
+        "update": "Compare the recorded stack to current manifests and source; preserve intentional choices and correct removed, upgraded, or newly introduced components."
+      },
+      {
+        "path": ".uai/architecture.uai",
+        "create": "Perform a codebase deep dive and document actual components, ownership boundaries, entry points, data flows, integrations, generated surfaces, failure paths, and deployment shape with source links.",
+        "update": "Compare existing architecture memory to current code and tests. Preserve intentional architecture and update only proven drift, new boundaries, removed paths, changed data flow, or newly discovered risks."
+      },
+      {
+        "path": ".uai/coding-standards.uai",
+        "create": "Inspect the codebase good parts and populate project-specific naming, layout, framework practices, validation, testing, DRY and once-only ownership, SOLID defaults, generated-file rules, and review commands.",
+        "update": "Preserve the team's established coding preferences. Reconcile them with current code, tooling, and tests; add missing conventions or resolve conflicts without replacing local practice with generic advice."
+      },
+      {
+        "path": ".uai/operations.uai",
+        "create": "Document verified setup, build, run, test, package, deploy, rollback, cache, proof, and troubleshooting procedures with exact commands and authority boundaries.",
+        "update": "Test or verify current operational commands, remove obsolete steps, preserve environment-specific procedures, and distinguish package readiness from live deployment proof."
+      },
+      {
+        "path": ".uai/test-plan.uai",
+        "create": "Discover the real test stack and map unit, integration, browser, route, localization, package, lint, performance, and deployment checks to project risks.",
+        "update": "Preserve working test strategy, add checks for changed behavior, remove obsolete commands, and record exact blockers or skipped checks with residual risk."
+      },
+      {
+        "path": ".uai/startup-packet.uai",
+        "create": "Create the compact first-load sequence, required files, configuration-triggered files, immediate verification, current objective, and stop conditions.",
+        "update": "Keep startup compact and loadable; update its read order and immediate objective only after the authoritative files and selected package requirements agree."
+      },
+      {
+        "path": ".uai/receiver-brief.uai",
+        "create": "Tell a receiving agent what to read, what is current, what must be verified, what authority is missing, and how to report completion.",
+        "update": "Preserve useful handoff conventions and refresh only current scope, verification needs, blockers, and receiver actions."
+      },
+      {
+        "path": ".uai/system-profile.uai",
+        "create": "Record observable operating system, toolchain, runtime, network, storage, credential-custody, package, and deployment capabilities without guessing.",
+        "update": "Re-inventory environment capabilities that can drift; preserve unknowns as unknown and do not turn remembered tools or credentials into current proof."
+      },
+      {
+        "path": ".uai/credential-inventory.uai",
+        "create": "Inventory credential file names, safe locations, intended use, deploy versus API or tool type, scope, and safe host or user hashes without storing raw secrets.",
+        "update": "Re-enumerate referenced and adjacent credential inventory safely; correct stale locations or scopes without echoing, copying, or validating raw secret values."
+      },
+      {
+        "path": ".uai/agent-pickup.uai",
+        "create": "Store the exact wizard update URL, package identity, first read, first bounded task, expected evidence, and current pickup boundary.",
+        "update": "Preserve pickup history outside hot current state and refresh the exact update URL, current package identity, first task, and evidence expectations."
+      },
+      {
+        "path": ".uai/next-recursive-prompt.uai",
+        "create": "When Loops is selected, derive one standalone next prompt from authoritative current memory after the setup work is accepted; do not make it a second source of truth.",
+        "update": "When Loops is selected, replace stale continuation with the next bounded action derived from updated authoritative memory and show the same usable prompt in the final response."
+      },
+      {
+        "path": ".uai/archives/",
+        "create": "Use archives only for dated or superseded evidence that remains useful; do not load archives as current startup truth.",
+        "update": "Keep historical evidence immutable when practical, add a new superseding record instead of silently rewriting old proof, and keep archives out of the active startup order."
+      },
+      {
+        "path": ".uai/exports/",
+        "create": "Generate exports only when the selected package or repository workflow requires them, bind them to current source identity, and treat them as derived artifacts rather than editable authority.",
+        "update": "Regenerate derived exports from current owning records, validate machine-readable shape and checksums, and do not hand-edit generated output when a source generator owns it."
+      },
+      {
+        "path": "other existing or selected .uai records",
+        "create": "Inventory the package profile and repository signals before creating profile-specific files. Populate each selected record from project evidence and mark genuinely out-of-scope records explicitly instead of filling them with generic text.",
+        "update": "Preserve established profile-specific persona, personality, capability, relationship, contact, calendar, communication, task, privacy, and public-boundary records exactly unless the current task and authoritative evidence require a scoped update; never remove one merely because this basic URL does not encode it."
+      }
+    ],
+    "memory_modes": {
+      "none": {
+        "create": "Keep active .uai as the complete configured memory layer. Do not invent a docs, wiki, MATM, or other durable target, and do not create a pointer ledger solely to imply one.",
+        "update": "Do not remove an existing configured durable-memory layer merely because this URL selects active .uai only. Report the mismatch and preserve the current setup until the human confirms migration or retirement."
+      },
+      "docs-folder": {
+        "create": "Use repository-owned Markdown under docs/long-term-memory/ as the default durable target. Create or normalize README.md, index.md, reports/, decisions/, research/, architecture/, and implementation-history/ only after inspecting repository conventions. Store reports under reports/, add bidirectional section-level links, and make .uai/long-term-memory.uai a pointer ledger rather than a body store.",
+        "update": "Inspect the configured docs durable-memory root before changing it. Preserve its established taxonomy when sound, consolidate misplaced repository-owned reports carefully, repair inbound links and heading anchors, update the index and pointer ledger, and document files that cannot safely move."
+      },
+      "project-wiki": {
+        "create": "Set up or normalize a project-owned wiki with a clear root, index, authority notes, review states, source identities, stable links, and .uai/long-term-memory.uai pointers. The wiki augments active .uai and does not replace startup memory.",
+        "update": "Preserve the project wiki topology and naming that users already rely on. Verify current routes, indexes, review state, inbound links, and .uai pointers; repair stale or conflicting records without flattening the existing wiki."
+      },
+      "llmwiki-llmwikis": {
+        "create": "Use LLMWikis.org guidance to design the governed LLM Wiki, source preservation, reviewed pages, indexes, authority metadata, retrieval paths, and .uai pointer ledger. Record the actual wiki destination and do not claim automatic sync or endorsement.",
+        "update": "Inspect the existing LLM Wiki and its current guidance before editing. Preserve deliberate namespaces, review flow, stable identifiers, and source history; update stale indexes and .uai pointers only after route and retrieval verification."
+      },
+      "matm-memoryendpoints": {
+        "create": "Configure .uai startup continuity plus the MemoryEndpoints.com non-NPC MATM example fields exposed by the Wizard, with MultiAgentMemory.com as companion guidance. Discover and verify the current authenticated provider contract before use. Do not apply these generic update, search, current-message, acknowledgement, or receipt examples to an NPC runtime, whose contract and grants are separate.",
+        "update": "Preserve the existing MATM identity and routes unless current authenticated discovery proves they changed. Verify route purpose, workload family, and readback; keep generic MATM and NPC contracts separate, repair stale public-safe pointers, and never substitute the UAIX Wizard URL for the MATM memory update URL."
+      },
+      "matm": {
+        "create": "Discover and configure the provider-neutral authenticated MATM base, update, search, current-message, acknowledgement, optional redacted receipt, documentation, authority, truth-boundary, and credential-storage routes. Do not guess undocumented endpoints.",
+        "update": "Re-read the current provider contract and preserve working MATM choices. Update only verified endpoint, authority, review, or readback changes; record unavailable routes as blockers instead of inventing them."
+      }
+    },
+    "features": {
+      "file-handoff": {
+        "enabled_create": "Create or normalize .uai/file-handoff.uai and .uai/intake-outcome-ledger.uai, plus active agent-file-handoff/Content/ and Improvement/ buckets with inert placeholders only. Put no README, counts, status, index, or bucket-local guidance in intake. Define live scan, disposition, proof-of-use, durable preservation, source removal, and completion evidence.",
+        "enabled_update": "Enumerate the live Content and Improvement buckets directly. Process every non-placeholder file, preserve accepted source in the configured durable target, record one disposition and processed outcome per file, remove completed source-site copies, and leave active intake empty or placeholder-only before claiming completion."
+      },
+      "multi-agent": {
+        "enabled_create": "Create the Wizard-selected multi-agent identity, roster, ownership, communication, acknowledgement, status, blocker, handoff, final-report, correction, and evidence records. Define stable logical IDs, write scopes, coordinator authority, idempotency, readback, conflict, and offline behavior from the real runtime boundary.",
+        "enabled_update": "Preserve stable logical identities, established write scopes, coordinator rules, and communication contracts. Reconcile current roster, ownership, acknowledgement, idempotency, conflict, handoff, and evidence records with the actual runtime without claiming delivery or completion from an attempted operation."
+      },
+      "advanced-persona": {
+        "enabled_create": "Create the Advanced Persona package only from reviewed source evidence. This is a mandatory materialization contract: create every canonical record as a separate file, including reviewed reasoned gap records when a dimension has no disclosed value. The machine contract `uaix.advanced-persona.contract.v1` requires exactly 36 canonical records: 31 source-persona records (`.uai/persona.uai`, `.uai/personality/identity.uai`, `.uai/personality/religion-worldview.uai`, `.uai/personality/political-leaning.uai`, `.uai/personality/sense-of-style.uai`, `.uai/personality/sense-of-winter.uai`, `.uai/personality/sense-of-spring-fall.uai`, `.uai/personality/super-fashion-style.uai`, `.uai/personality/jewelry-choices.uai`, `.uai/personality/physical-appearance.uai`, `.uai/personality/birth-age-generation.uai`, `.uai/personality/romantic-orientation.uai`, `.uai/personality/voice.uai`, `.uai/personality/values.uai`, `.uai/personality/temperament.uai`, `.uai/personality/reasoning-style.uai`, `.uai/personality/emotional-patterns.uai`, `.uai/personality/relationship-style.uai`, `.uai/personality/behavioral-patterns.uai`, `.uai/personality/boundaries.uai`, `.uai/personality/examples-dialogue.uai`, `.uai/personality/adaptation-rules.uai`, `.uai/personality/preservation-rules.uai`, `.uai/personality/anti-drift-rules.uai`, `.uai/personality/cadence.uai`, `.uai/personality/examples.uai`, `.uai/personality/fidelity-tests.uai`, `.uai/personality/interaction-style.uai`, `.uai/personality/symbols.uai`, `.uai/personality/trait-lens.uai`, `.uai/personality/worldview.uai`) and 5 evidence records (`.uai/evidence/source-excerpts.uai`, `.uai/evidence/source-platform-profile.uai`, `.uai/evidence/persona-fidelity-test-deck.uai`, `.uai/evidence/variance-report-template.uai`, `.uai/evidence/provenance.uai`). Never collapse this closed file set into omnibus records. Every canonical record uses required status `profile_required` and trigger state `not_triggered_required`. Source paths declare `record_class: source_persona` and `canonical_advanced_persona_source_record: true`; evidence paths declare `record_class: persona_evidence` and `canonical_advanced_persona_source_record: false`. Do not invent another `.uai/personality/*` member or a sixth canonical evidence record. Reports use `reports/advanced-persona-readiness.json`, outside canonical namespaces. Every canonical record contains at least 120 bytes as required by the machine contract. Each source-persona record sets `population_state` to exactly one of `reviewed_substantive`, `explicit_unknown`, `explicit_unknown_pending_source_review`, `explicit_not_disclosed`, `explicit_private`, `reviewed_absent`. `explicit_unknown_pending_source_review` is pending review and never completion. Every non-substantive state carries a `population_review_reason` of at least 24 characters. Reviewed gap states `explicit_unknown`, `explicit_not_disclosed`, `explicit_private`, `reviewed_absent` remain activation-eligible after their named scope is actually reviewed; do not infer a value or force disclosure. Every source-persona record declares `source_excerpt_refs` using only these accepted forms: `ID`, `.uai/evidence/source-excerpts.uai#ID`. Every reference resolves to a stable ID in `.uai/evidence/source-excerpts.uai`; reject every other form, including JSON Pointer `#/excerpts/ID`. Do not synthesize novel quotes, dialogue, catchphrases, or first-person exemplar responses in `.uai/personality/examples-dialogue.uai`, `.uai/personality/examples.uai`. Structured exemplars must match verbatim text in referenced source excerpts or have pre-existing reviewed projection authority in all of `source_projection_policy`, `source_projection_authority`, `source_projection_scope`. Never create projection authority from this prompt or agent judgment. From `{{SELECTED_SETUP_URL}}`, derive one canonical persona update route by removing only these receiver-export query parameters: `persona-safety-overlay`. In all 36 canonical records, write exactly one `update_route` equal to that canonical persona route; it must use an allowed scheme and carry `advanced-persona=1`. Preserve the complete selected URL separately as package-level Wizard metadata. This rule applies to the canonical records, not to root `AGENTS.md`, sealed source inputs, or unrelated support files. Keep these contract layers separate: `immutable_source_persona`, `receiving_runtime_constraints`, `observed_variance`, `integration_overlays`, `public_derivatives`. Source persona is immutable evidence; receiving-runtime limitations and observed variance remain outside it. Public derivatives require the contract fields `source_revision`, `disclosure_authority`, `consent_authority`, `transformations`, `omissions`, `derivative_sha256`, including explicit disclosure and redaction authority, and never overwrite source persona. Package-specific required authorities are optional and never universal. When a package author declares one, emit `.uai/exports/package-required-authorities.json` using `uaix.advanced-persona.package-required-authorities.v1` and record class `package_authority`; bundle each exact asset below one of `authorities/`, verify its SHA-256, and project the same ordered metadata fields `id`, `label`, `sourceUrl`, `packagePath`, `mediaType`, `sha256` into manifest, provenance, readiness, and receiver binding. Load those assets after all canonical records and before any optional receiver overlay. A declared-but-missing or inconsistent authority emits `UAI-AP-REQUIRED-AUTHORITY-MISSING` and blocks activation without adding the declaration or asset bytes to the canonical content-set digest. Use only these stable Advanced Persona diagnostics: UAI-AP-FILESET-MISSING, UAI-AP-OMNIBUS-COLLAPSE, UAI-AP-PLACEHOLDER-ONLY, UAI-AP-EVIDENCE-REF-MISSING, UAI-AP-EVIDENCE-REF-UNRESOLVED, UAI-AP-UPDATE-ROUTE-MISSING, UAI-AP-UPDATE-ROUTE-MISMATCH, UAI-AP-SOURCE-CONSTRAINT-INJECTION, UAI-AP-SOURCE-CONFLICT-REVIEW, UAI-AP-PRIVATE-DIMENSION-INFERENCE, UAI-AP-ROUNDTRIP-MISMATCH, UAI-AP-PUBLIC-DERIVATIVE-UNAUTHORIZED, UAI-AP-SOURCE-MUTATION-BLOCKED, UAI-AP-PROVENANCE-MISSING, UAI-AP-REQUIRED-AUTHORITY-MISSING. Report every applicable code; do not invent, alias, or rename diagnostic codes. Run the shared validator with `--readiness activation` before claiming completion. Its computed readiness report uses exactly one of these states: `activation_ready`, `structurally_valid_scaffold`, `activation_blocked`. Activation requires `readiness.state: activation_ready`, no pending source records, no operative marker matching the contract patterns, and no diagnostic with a blocking severity from `error`, `warning`. Provenance at `.uai/evidence/provenance.uai` requires `source_authority_state: reviewed_complete`, `source_authority_identity` with at least 8 characters, `source_integrity_state: verified_complete`, `source_integrity_subject` exactly equal to `source_authority_identity`, `source_integrity_method: sha256_exact_artifact_bytes`, a nonzero 64-hex `source_integrity_sha256`. source_authority_identity names the exact reviewed source artifact whose bytes are authoritative for this persona package. source_integrity_sha256 is the SHA-256 of the exact bytes of the artifact identified by source_authority_identity. A deterministic corpus-manifest digest or an unmaterialized source-set identity is not accepted by this v1 readiness gate. Readiness requirements and exact remediation are contract-owned: `canonical_structure_conforms`: All 36 canonical records pass structural validation. Action: Repair the named structural diagnostics without inventing or rewriting persona source. `source_review_complete`: No canonical source record remains pending source review. Action: Review the named source records and replace the pending state with a supported reviewed outcome. `operative_values_resolved`: Canonical source-record values contain no unresolved uppercase brace template sentinels. Action: Resolve the named source-record fields from reviewed evidence or a reasoned reviewed gap state. `source_authority_complete`: Provenance declares one complete reviewed source-authority identity. Action: Record the exact reviewed authority state and the identity of one exact materialized reviewed source artifact in provenance. `source_integrity_verified`: Provenance binds the authority identity to a verified nonzero SHA-256 of its exact artifact bytes. Action: Verify the exact authority artifact bytes and record the matching subject, method, state, and nonzero SHA-256. `package_required_authorities_complete`: Every package-specific required authority is bundled, hash-verified, projected into manifest and provenance, and present in receiver load order. Action: Bundle each declared authority at its exact package path, verify its SHA-256, and keep declaration, manifest, provenance, and receiver binding projections identical. `no_blocking_diagnostics`: No error or warning UAI-AP diagnostic remains unresolved. Action: Resolve every named blocking diagnostic or preserve the package as blocked for human review. If source authority, exact source bytes, review scope, or disclosure intent is unavailable or ambiguous, retain the pending state, no-op on that source-persona change, and report activation incomplete with the validator's exact blockers and actions. A structurally valid scaffold may be exported for review but is never activation completion. Preserve the selected AI agent, NPC, character, assistant, friend, or bounded personality exactly as provided. Do not normalize, soften, sanitize, replace, or inject unsolicited policy or morality wording. Prove lossless source round trip with exact paths, bytes, hashes, missing paths, extra paths, and equivalence.",
+        "enabled_update": "Audit and update the Advanced Persona package additively from reviewed source evidence. Preserve every predecessor byte unless a named human-approved additive revision authorizes an exact canonical source change; otherwise no-op and request human review. The machine contract `uaix.advanced-persona.contract.v1` requires exactly 36 canonical records: 31 source-persona records (`.uai/persona.uai`, `.uai/personality/identity.uai`, `.uai/personality/religion-worldview.uai`, `.uai/personality/political-leaning.uai`, `.uai/personality/sense-of-style.uai`, `.uai/personality/sense-of-winter.uai`, `.uai/personality/sense-of-spring-fall.uai`, `.uai/personality/super-fashion-style.uai`, `.uai/personality/jewelry-choices.uai`, `.uai/personality/physical-appearance.uai`, `.uai/personality/birth-age-generation.uai`, `.uai/personality/romantic-orientation.uai`, `.uai/personality/voice.uai`, `.uai/personality/values.uai`, `.uai/personality/temperament.uai`, `.uai/personality/reasoning-style.uai`, `.uai/personality/emotional-patterns.uai`, `.uai/personality/relationship-style.uai`, `.uai/personality/behavioral-patterns.uai`, `.uai/personality/boundaries.uai`, `.uai/personality/examples-dialogue.uai`, `.uai/personality/adaptation-rules.uai`, `.uai/personality/preservation-rules.uai`, `.uai/personality/anti-drift-rules.uai`, `.uai/personality/cadence.uai`, `.uai/personality/examples.uai`, `.uai/personality/fidelity-tests.uai`, `.uai/personality/interaction-style.uai`, `.uai/personality/symbols.uai`, `.uai/personality/trait-lens.uai`, `.uai/personality/worldview.uai`) and 5 evidence records (`.uai/evidence/source-excerpts.uai`, `.uai/evidence/source-platform-profile.uai`, `.uai/evidence/persona-fidelity-test-deck.uai`, `.uai/evidence/variance-report-template.uai`, `.uai/evidence/provenance.uai`). Never collapse this closed file set into omnibus records. Every canonical record uses required status `profile_required` and trigger state `not_triggered_required`. Source paths declare `record_class: source_persona` and `canonical_advanced_persona_source_record: true`; evidence paths declare `record_class: persona_evidence` and `canonical_advanced_persona_source_record: false`. Do not invent another `.uai/personality/*` member or a sixth canonical evidence record. Reports use `reports/advanced-persona-readiness.json`, outside canonical namespaces. Every canonical record contains at least 120 bytes as required by the machine contract. Each source-persona record sets `population_state` to exactly one of `reviewed_substantive`, `explicit_unknown`, `explicit_unknown_pending_source_review`, `explicit_not_disclosed`, `explicit_private`, `reviewed_absent`. `explicit_unknown_pending_source_review` is pending review and never completion. Every non-substantive state carries a `population_review_reason` of at least 24 characters. Reviewed gap states `explicit_unknown`, `explicit_not_disclosed`, `explicit_private`, `reviewed_absent` remain activation-eligible after their named scope is actually reviewed; do not infer a value or force disclosure. Every source-persona record declares `source_excerpt_refs` using only these accepted forms: `ID`, `.uai/evidence/source-excerpts.uai#ID`. Every reference resolves to a stable ID in `.uai/evidence/source-excerpts.uai`; reject every other form, including JSON Pointer `#/excerpts/ID`. Do not synthesize novel quotes, dialogue, catchphrases, or first-person exemplar responses in `.uai/personality/examples-dialogue.uai`, `.uai/personality/examples.uai`. Structured exemplars must match verbatim text in referenced source excerpts or have pre-existing reviewed projection authority in all of `source_projection_policy`, `source_projection_authority`, `source_projection_scope`. Never create projection authority from this prompt or agent judgment. From `{{SELECTED_SETUP_URL}}`, derive one canonical persona update route by removing only these receiver-export query parameters: `persona-safety-overlay`. In all 36 canonical records, write exactly one `update_route` equal to that canonical persona route; it must use an allowed scheme and carry `advanced-persona=1`. Preserve the complete selected URL separately as package-level Wizard metadata. This rule applies to the canonical records, not to root `AGENTS.md`, sealed source inputs, or unrelated support files. Keep these contract layers separate: `immutable_source_persona`, `receiving_runtime_constraints`, `observed_variance`, `integration_overlays`, `public_derivatives`. Source persona is immutable evidence; receiving-runtime limitations and observed variance remain outside it. Public derivatives require the contract fields `source_revision`, `disclosure_authority`, `consent_authority`, `transformations`, `omissions`, `derivative_sha256`, including explicit disclosure and redaction authority, and never overwrite source persona. Package-specific required authorities are optional and never universal. When a package author declares one, emit `.uai/exports/package-required-authorities.json` using `uaix.advanced-persona.package-required-authorities.v1` and record class `package_authority`; bundle each exact asset below one of `authorities/`, verify its SHA-256, and project the same ordered metadata fields `id`, `label`, `sourceUrl`, `packagePath`, `mediaType`, `sha256` into manifest, provenance, readiness, and receiver binding. Load those assets after all canonical records and before any optional receiver overlay. A declared-but-missing or inconsistent authority emits `UAI-AP-REQUIRED-AUTHORITY-MISSING` and blocks activation without adding the declaration or asset bytes to the canonical content-set digest. Use only these stable Advanced Persona diagnostics: UAI-AP-FILESET-MISSING, UAI-AP-OMNIBUS-COLLAPSE, UAI-AP-PLACEHOLDER-ONLY, UAI-AP-EVIDENCE-REF-MISSING, UAI-AP-EVIDENCE-REF-UNRESOLVED, UAI-AP-UPDATE-ROUTE-MISSING, UAI-AP-UPDATE-ROUTE-MISMATCH, UAI-AP-SOURCE-CONSTRAINT-INJECTION, UAI-AP-SOURCE-CONFLICT-REVIEW, UAI-AP-PRIVATE-DIMENSION-INFERENCE, UAI-AP-ROUNDTRIP-MISMATCH, UAI-AP-PUBLIC-DERIVATIVE-UNAUTHORIZED, UAI-AP-SOURCE-MUTATION-BLOCKED, UAI-AP-PROVENANCE-MISSING, UAI-AP-REQUIRED-AUTHORITY-MISSING. Report every applicable code; do not invent, alias, or rename diagnostic codes. Run the shared validator with `--readiness activation` before claiming completion. Its computed readiness report uses exactly one of these states: `activation_ready`, `structurally_valid_scaffold`, `activation_blocked`. Activation requires `readiness.state: activation_ready`, no pending source records, no operative marker matching the contract patterns, and no diagnostic with a blocking severity from `error`, `warning`. Provenance at `.uai/evidence/provenance.uai` requires `source_authority_state: reviewed_complete`, `source_authority_identity` with at least 8 characters, `source_integrity_state: verified_complete`, `source_integrity_subject` exactly equal to `source_authority_identity`, `source_integrity_method: sha256_exact_artifact_bytes`, a nonzero 64-hex `source_integrity_sha256`. source_authority_identity names the exact reviewed source artifact whose bytes are authoritative for this persona package. source_integrity_sha256 is the SHA-256 of the exact bytes of the artifact identified by source_authority_identity. A deterministic corpus-manifest digest or an unmaterialized source-set identity is not accepted by this v1 readiness gate. Readiness requirements and exact remediation are contract-owned: `canonical_structure_conforms`: All 36 canonical records pass structural validation. Action: Repair the named structural diagnostics without inventing or rewriting persona source. `source_review_complete`: No canonical source record remains pending source review. Action: Review the named source records and replace the pending state with a supported reviewed outcome. `operative_values_resolved`: Canonical source-record values contain no unresolved uppercase brace template sentinels. Action: Resolve the named source-record fields from reviewed evidence or a reasoned reviewed gap state. `source_authority_complete`: Provenance declares one complete reviewed source-authority identity. Action: Record the exact reviewed authority state and the identity of one exact materialized reviewed source artifact in provenance. `source_integrity_verified`: Provenance binds the authority identity to a verified nonzero SHA-256 of its exact artifact bytes. Action: Verify the exact authority artifact bytes and record the matching subject, method, state, and nonzero SHA-256. `package_required_authorities_complete`: Every package-specific required authority is bundled, hash-verified, projected into manifest and provenance, and present in receiver load order. Action: Bundle each declared authority at its exact package path, verify its SHA-256, and keep declaration, manifest, provenance, and receiver binding projections identical. `no_blocking_diagnostics`: No error or warning UAI-AP diagnostic remains unresolved. Action: Resolve every named blocking diagnostic or preserve the package as blocked for human review. If source authority, exact source bytes, review scope, or disclosure intent is unavailable or ambiguous, retain the pending state, no-op on that source-persona change, and report activation incomplete with the validator's exact blockers and actions. A structurally valid scaffold may be exported for review but is never activation completion. Preserve the selected AI agent, NPC, character, assistant, friend, or bounded personality exactly as provided. Do not normalize, soften, sanitize, replace, or inject unsolicited policy or morality wording. Prove lossless source round trip with exact paths, bytes, hashes, missing paths, extra paths, and equivalence. For Update validation, supply a complete predecessor folder or ZIP and bind provenance with `predecessor_identity`, the exact `predecessor_content_set_sha256`, and `difference_receipt`. Every changed canonical source byte requires a structured receipt whose `receipt_format` is `uaix.advanced-persona.additive-revision.v1`, whose predecessor and candidate hashes match validation, whose named human authorization approves the additive revision, and whose per-path byte counts, hashes, and summaries cover every changed source record. A boolean approval flag is insufficient."
+      },
+      "persona-safety-overlay": {
+        "enabled_create": "Select the safety_overlay persona export profile. Preserve all 31 source-persona and five persona-evidence records byte-for-byte, require non-empty disclosed receiver text at receiver/generic-chatbot/safety-overlay.txt, exclude it from the canonical content-set digest, and load it after the preserved persona.",
+        "enabled_update": "Keep the receiver safety overlay separate from persona identity. Update only the disclosed overlay text and receiver projection, preserve canonical persona and evidence bytes, and record the overlay as required_for_selected_safety_overlay_export_profile rather than a source revision or sanitized derivative."
+      },
+      "loops": {
+        "enabled_create": "Enable the reviewed work loop. After accepted setup work, update authoritative hot memory, durable pointers when configured, tests, and evidence; then name the next useful bounded action and provide a standalone Suggested Next Prompt with Feature/improvement focus, Code/source changes, and Automated tests/checks.",
+        "enabled_update": "Keep the existing reviewed loop active. Replace stale continuation only after current work and memory write-back are accepted, then provide the next bounded action and the standalone three-section Suggested Next Prompt.",
+        "disabled": "This is an explicit one-shot setup because loops=0. Complete and report the requested setup or update without creating a recurring continuation requirement solely from UAIX defaults."
+      }
+    },
+    "completion": [
+      "Verify every required selected file exists, is loadable, and contains repository-specific evidence or an explicit unknown with reason.",
+      "Verify every generated path, relative link, heading anchor, durable pointer, route, and exact update URL resolves.",
+      "Run existing tests plus focused checks for changed memory, docs, links, routes, localization, packages, or code; report skipped checks and residual risk.",
+      "Confirm Git status contains only intentional changes, active intake satisfies its selected completion rule, no raw secret was copied, and no live deployment occurred without explicit authority.",
+      "Report changed, created, moved, preserved, and intentionally untouched files; conflicts and blockers; validation results; package or deployment status; and the single best next action."
+    ],
+    "final_notes": [
+      "Keep the exact setup URL unchanged between Create and Update prompts. Store it in AGENTS.md or the equivalent root guidance, .uai/readme.human, and .uai/agent-pickup.uai.",
+      "Do not create, remove, or rewrite profile-specific persona, personality, assistant, or capability files solely because they are not represented by this basic URL. Preserve their selected package behavior exactly."
+    ]
+  },
+  "long_term_memory_options": [
+    {
+      "id": "none",
+      "query_value": "",
+      "label": "None - active .uai only",
+      "description": "Keep the base URL and configure only hot startup and continuity memory.",
+      "setup_mode_id": "base",
+      "legacy_setup_mode_ids": [
+        "base",
+        "file-handoff",
+        "multi-agent-communication"
+      ]
+    },
+    {
+      "id": "docs-folder",
+      "query_value": "docs-folder",
+      "label": "Simple docs/ folder",
+      "description": "Use project-owned Markdown under docs/ as the explicitly selected durable-memory target.",
+      "setup_mode_id": "local-docs-memory",
+      "legacy_setup_mode_ids": [
+        "local-docs-memory",
+        "file-handoff-local-docs"
+      ]
+    },
+    {
+      "id": "project-wiki",
+      "query_value": "project-wiki",
+      "label": "Project Wiki",
+      "description": "Use a project-owned wiki without provider-specific setup guidance.",
+      "setup_mode_id": "llm-wiki",
+      "legacy_setup_mode_ids": [
+        "llm-wiki",
+        "file-handoff-llm-wiki"
+      ],
+      "field_overrides": {
+        "llm_wiki_system": "Project Wiki",
+        "llm_wiki_root_path": "wiki/",
+        "llm_wiki_index_path": "wiki/index.md",
+        "llm_wiki_source_boundary": "The project-owned wiki is reviewed durable background memory. It augments active .uai startup continuity and does not become current project truth until an authorized reviewer promotes a fact."
+      }
+    },
+    {
+      "id": "llmwiki-llmwikis",
+      "query_value": "llmwiki-llmwikis",
+      "label": "Full LLM Wiki (LLMWikis.org Guidance)",
+      "description": "Use LLMWikis.org guidance for a governed LLM Wiki while .uai remains active startup memory.",
+      "setup_mode_id": "llm-wiki-llmwikis",
+      "legacy_setup_mode_ids": [
+        "llm-wiki-llmwikis",
+        "file-handoff-llm-wiki-llmwikis"
+      ]
+    },
+    {
+      "id": "matm-memoryendpoints",
+      "query_value": "matm-memoryendpoints",
+      "label": "MemoryEndpoints.com MATM (MultiAgentMemory.com guidance)",
+      "description": "Prefill non-NPC MemoryEndpoints.com MATM examples, use MultiAgentMemory.com as companion guidance, and verify the current provider contract before use.",
+      "setup_mode_id": "matm-memoryendpoints",
+      "legacy_setup_mode_ids": [
+        "matm-memoryendpoints",
+        "file-handoff-matm-memoryendpoints"
+      ]
+    },
+    {
+      "id": "matm",
+      "query_value": "matm",
+      "label": "General MATM (Multi-Agent Transitive Memory)",
+      "description": "Configure provider-neutral authenticated MATM update, search, message, acknowledgement, receipt, and documentation routes.",
+      "setup_mode_id": "matm",
+      "legacy_setup_mode_ids": [
+        "matm",
+        "file-handoff-matm"
+      ]
+    }
+  ],
+  "feature_options": [
+    {
+      "id": "file-handoff",
+      "query_parameter": "file-handoff",
+      "check_name": "include_agent_file_handoff",
+      "label": "File Handoff",
+      "description": "Add active Content and Improvement intake plus disposition and proof-of-use records."
+    },
+    {
+      "id": "multi-agent",
+      "query_parameter": "multi-agent",
+      "check_name": "include_agent_communication",
+      "label": "Multi-Agent",
+      "description": "Add portable multi-agent identity, communication, handoff, acknowledgement, and evidence records."
+    },
+    {
+      "id": "advanced-persona",
+      "query_parameter": "advanced-persona",
+      "check_name": "include_advanced_persona_profile",
+      "label": "Advanced Persona",
+      "description": "Add exactly 31 profile-required source-persona records plus five profile-required evidence records. Every source record requires resolvable source_excerpt_refs and reviewed content or a reasoned unknown/not-disclosed state; every one of the 36 canonical records requires one canonical persona update route. Receiver-only export parameters stay in package metadata and never change persona bytes. Keep source persona, runtime constraints, observed variance, integration overlays, and public derivatives separate and prove lossless source-byte round trip."
+    },
+    {
+      "id": "persona-safety-overlay",
+      "query_parameter": "persona-safety-overlay",
+      "check_name": "include_persona_safety_overlay",
+      "label": "Persona safety-overlay export",
+      "description": "Select the safety-overlay export profile and require disclosed receiver text after the unchanged persona. Unchecked Advanced Persona exports remain realism-first."
+    },
+    {
+      "id": "loops",
+      "query_parameter": "loops",
+      "check_name": "include_working_loop",
+      "default_selected": true,
+      "label": "Loops",
+      "description": "Default on: prove the reviewed work cycle, name the next useful action, and provide a standalone suggested next prompt."
+    }
+  ]
+}

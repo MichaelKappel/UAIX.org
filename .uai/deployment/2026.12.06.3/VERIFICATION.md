@@ -1,0 +1,43 @@
+# Local verification — 2026.12.06.3
+
+- GET /.uai: 403
+- HEAD /.uai: 403
+- GET /.uai/identity.uai: 403
+- HEAD /.uai/identity.uai: 403
+- GET /.uai/exports/manifest.json: 403
+- HEAD /.uai/exports/manifest.json: 403
+- GET /.UAI/exports/manifest.json: 403
+- HEAD /.UAI/exports/manifest.json: 403
+- GET /%2euai/exports/manifest.json: 403
+- HEAD /%2euai/exports/manifest.json: 403
+- GET /.uai/readme.human: 403
+- HEAD /.uai/readme.human: 403
+- GET /examples/.uai/fixture.json: 403
+- HEAD /examples/.uai/fixture.json: 403
+- GET /privacy-fixture.uai: 403
+- HEAD /privacy-fixture.uai: 403
+- GET /privacy-fixture%2euai: 403
+- HEAD /privacy-fixture%2euai: 403
+- GET /privacy-fixture.uai/extra: 403
+- HEAD /privacy-fixture.uai/extra: 403
+- GET /.uaix-runtime/DEPLOYMENT-MANIFEST.json: 403
+- HEAD /.uaix-runtime/DEPLOYMENT-MANIFEST.json: 403
+- GET /UAIX.org-v2026.12.06.3-root-deployment-PRIVATE.zip: 403
+- HEAD /UAIX.org-v2026.12.06.3-root-deployment-PRIVATE.zip: 403
+- GET /: 200
+- GET /.well-known/uai.json: 200
+- GET /uaix-release.json: 200
+- GET /uaix-project-types.html: 200
+- GET /assets/project-types/project-types.json: 200
+- GET /en-us/tools/ai-memory-setup-url-builder/: 200
+- GET /en-us/tools/ai-memory-package-wizard/: 200
+- GET /fr-fr/tools/ai-memory-setup-url-builder/: 200
+- GET /fr-fr/tools/ai-memory-package-wizard/: 200
+- GET /es-es/tools/ai-memory-setup-url-builder/: 200
+- GET /es-es/tools/ai-memory-package-wizard/: 200
+- GET /zh-cn/tools/ai-memory-setup-url-builder/: 200
+- GET /zh-cn/tools/ai-memory-package-wizard/: 200
+- GET /wp-content/themes/uaix-authority-theme/assets/js/ai-memory-wizard.js: 301
+- GET /wp-json/uaix/v1/ai-memory-package-wizard: 200
+
+39 HTTP checks passed on an isolated Apache 2.4/PHP 8.4 server. All 11 loader asset SRI/hash records and all physical module hashes checked. Modified PHP and JavaScript syntax passed. 43 registry profiles and 8 mixed/legacy cases passed Node tests. All 51 original memory files match the supplied ZIP byte-for-byte. Browser navigation failed with ERR_BLOCKED_BY_ADMINISTRATOR before page execution; full interaction and generated-package acceptance are unverified. No live deployment. Canonical starter bundles and source-generated required-file schemas unchanged.

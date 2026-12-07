@@ -1,0 +1,29 @@
+{
+  "count": 3,
+  "modules": [
+    {
+      "slug": "artifact-catalog",
+      "name": "Artifact Catalog",
+      "version": "3.198.0",
+      "portable": true,
+      "wordpressGlue": false,
+      "description": "Serves prebuilt UAI-1 registries, schemas, examples, and discovery records."
+    },
+    {
+      "slug": "validator",
+      "name": "Validator",
+      "version": "3.198.0",
+      "portable": true,
+      "wordpressGlue": false,
+      "description": "Runs the published legacy-compatible UAI-1 validation subset without executing input."
+    },
+    {
+      "slug": "mock-exchange",
+      "name": "Mock Exchange",
+      "version": "3.198.0",
+      "portable": true,
+      "wordpressGlue": false,
+      "description": "Builds deterministic reference messages from an injected clock and identifier source."
+    }
+  ]
+}

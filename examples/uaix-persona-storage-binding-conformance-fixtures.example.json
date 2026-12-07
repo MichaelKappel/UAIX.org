@@ -1,0 +1,100 @@
+{
+  "profileId": "uaix.persona.storage-binding.conformance-fixtures.v1",
+  "targetProfileId": "uaix.persona.storage-binding.v1",
+  "description": "Public-safe fixture index for Advanced Persona file-first and data-backed storage-binding validation.",
+  "fixtures": [
+    {
+      "id": "minimal-valid-file-first-advanced-persona-package",
+      "expectedStatus": "pass",
+      "rule": "All 31 profile-required source-persona records and five evidence records are present."
+    },
+    {
+      "id": "full-valid-package-all-style-records-profile-required",
+      "expectedStatus": "pass",
+      "rule": "Winter, spring/fall, super-fashion/style, and jewelry records are materialized with profile_required and not_triggered_required like every other personality record."
+    },
+    {
+      "id": "valid-normalized-data-projection-exact-export",
+      "expectedStatus": "pass",
+      "rule": "Logical paths, sort order, hashes, and digest roles produce an exact export receipt."
+    },
+    {
+      "id": "missing-required-source-persona-record",
+      "expectedStatus": "fail",
+      "rule": "A missing profile_required source_persona record fails before import commit."
+    },
+    {
+      "id": "missing-profile-required-style-record",
+      "expectedStatus": "fail",
+      "expectedDiagnostic": "UAI-AP-FILESET-MISSING",
+      "rule": "An absent Advanced Persona style record remains invalid; materialize an explicit evidence-backed unknown or not-disclosed profile-required record."
+    },
+    {
+      "id": "misclassified-profile-required-style-record",
+      "expectedStatus": "fail",
+      "expectedDiagnostic": "UAI-AP-FILESET-MISSING",
+      "rule": "A required Advanced Persona style record cannot be classified outside the profile-required source-persona set."
+    },
+    {
+      "id": "duplicate-logical-path",
+      "expectedStatus": "fail",
+      "rule": "Duplicate normalized logical_path values fail validation."
+    },
+    {
+      "id": "unknown-path-and-path-traversal",
+      "expectedStatus": "fail",
+      "rule": "Unknown paths, absolute paths, drive roots, backslashes, and traversal fail validation."
+    },
+    {
+      "id": "content-hash-and-package-hash-mismatch",
+      "expectedStatus": "fail",
+      "rule": "Per-record content hash mismatch and package digest mismatch fail validation."
+    },
+    {
+      "id": "invalid-depth-values",
+      "expectedStatus": "fail",
+      "rule": "Depth below 0, above 10, or non-integer fails validation."
+    },
+    {
+      "id": "private-not-disclosed-no-inferred-replacement",
+      "expectedStatus": "pass",
+      "rule": "Private and not_disclosed identity dimensions remain explicit and are not filled by inference."
+    },
+    {
+      "id": "concurrent-stale-expected-revision",
+      "expectedStatus": "fail",
+      "rule": "A stale expected revision conflicts without mutating the immutable source revision."
+    },
+    {
+      "id": "idempotent-replay-and-changed-body-conflict",
+      "expectedStatus": "pass",
+      "rule": "Exact replay returns the prior receipt; changed body with the same idempotency key returns conflict."
+    },
+    {
+      "id": "file-data-file-exact-round-trip",
+      "expectedStatus": "pass",
+      "rule": "File -> data -> file returns exact_equivalence true with no missing or extra paths."
+    },
+    {
+      "id": "source-persona-isolated-from-learned-memory-search",
+      "expectedStatus": "pass",
+      "rule": "Source persona records are excluded from learned episodic and semantic search unless source_persona is selected."
+    },
+    {
+      "id": "cross-scope-denial",
+      "expectedStatus": "fail",
+      "rule": "Cross-NPC, cross-player, cross-game, cross-session, and cross-tenant access is denied."
+    },
+    {
+      "id": "variance-linked-no-source-mutation",
+      "expectedStatus": "pass",
+      "rule": "Runtime variance can link to a source revision but cannot replace, rewrite, or mutate it."
+    },
+    {
+      "id": "evidence-preserved-excluded-from-normal-runtime",
+      "expectedStatus": "pass",
+      "rule": "Evidence records are preserved and round-trippable but excluded from the normal runtime prompt unless explicitly selected."
+    }
+  ],
+  "supportBoundary": "Fixture descriptors are public validation evidence only. They do not contain private source excerpts, credentials, tokens, tenant identifiers, hidden prompts, or MemoryEndpoints authority."
+}

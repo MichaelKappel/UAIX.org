@@ -1,0 +1,699 @@
+{
+    "version":  "3.198.0",
+    "lastUpdatedUtc":  "2026-07-22T00:00:00Z",
+    "canonicalUrl":  "https://uaix.org/examples/index.json",
+    "routeUrl":  "https://uaix.org/wp-json/uaix/v1/examples",
+    "standards":  {
+                      "index":  "https://uaix.org/standards/",
+                      "uai1":  "https://uaix.org/standards/uai-1/",
+                      "spec01":  "https://uaix.org/standards/spec-01/",
+                      "spec02":  "https://uaix.org/standards/spec-02-project-handoff/",
+                      "spec03":  "https://uaix.org/standards/spec-03-agents-md/",
+                      "spec04":  "https://uaix.org/standards/spec-04-file-handoff/",
+                      "capabilityLadder":  "https://uaix.org/standards/capability-ladder/",
+                      "lowCapabilityAgents":  "https://uaix.org/standards/low-capability-agents/",
+                      "advancedAgents":  "https://uaix.org/standards/advanced-agents/"
+                  },
+    "capabilitySummary":  {
+                              "levels":  [
+                                             "L0",
+                                             "L1",
+                                             "L2",
+                                             "L3",
+                                             "L4",
+                                             "L5",
+                                             "L6"
+                                         ],
+                              "defaultWhenUnknown":  "Downgrade to L0/L1 static or JSON fallback."
+                          },
+    "safetyBoundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win.",
+    "examples":  [
+                     {
+                         "profileId":  "uai.intent.request.v1",
+                         "title":  "UAI Intent Request v1",
+                         "exampleFile":  "uai.intent.request.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.intent.request.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.intent.request.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.intent.response.v1",
+                         "title":  "UAI Intent Response v1",
+                         "exampleFile":  "uai.intent.response.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.intent.response.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.intent.response.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.capability.statement.v1",
+                         "title":  "UAI Capability Statement v1",
+                         "exampleFile":  "uai.capability.statement.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.capability.statement.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.capability.statement.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.error.v1",
+                         "title":  "UAI Error v1",
+                         "exampleFile":  "uai.error.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.error.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.error.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.conformance.result.v1",
+                         "title":  "UAI Conformance Result v1",
+                         "exampleFile":  "uai.conformance.result.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.conformance.result.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.conformance.result.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.task.status.v1",
+                         "title":  "UAI Task Status v1",
+                         "exampleFile":  "uai.task.status.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.task.status.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.task.status.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.agent.message.v1",
+                         "title":  "UAI Agent Message v1",
+                         "exampleFile":  "uai.agent.message.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.message.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.message.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.agent.ack.v1",
+                         "title":  "UAI Agent Acknowledgement v1",
+                         "exampleFile":  "uai.agent.ack.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.ack.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.ack.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.agent.task-status.v1",
+                         "title":  "UAI Agent Task Status v1",
+                         "exampleFile":  "uai.agent.task-status.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.task-status.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.task-status.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.agent.blocker.v1",
+                         "title":  "UAI Agent Blocker v1",
+                         "exampleFile":  "uai.agent.blocker.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.blocker.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.blocker.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.agent.memory-proposal.v1",
+                         "title":  "UAI Agent Memory Proposal v1",
+                         "exampleFile":  "uai.agent.memory-proposal.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.memory-proposal.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.memory-proposal.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.agent.handoff.v1",
+                         "title":  "UAI Agent Handoff v1",
+                         "exampleFile":  "uai.agent.handoff.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.handoff.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.handoff.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.agent.final-report.v1",
+                         "title":  "UAI Agent Final Report v1",
+                         "exampleFile":  "uai.agent.final-report.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.final-report.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.final-report.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.agent.correction.v1",
+                         "title":  "UAI Agent Correction v1",
+                         "exampleFile":  "uai.agent.correction.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.correction.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.correction.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.capability.profile.v1",
+                         "title":  "UAI Capability Profile v1",
+                         "exampleFile":  "uai.capability.profile.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.capability.profile.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.capability.profile.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.capability.negotiation.v1",
+                         "title":  "UAI Capability Negotiation v1",
+                         "exampleFile":  "uai.capability.negotiation.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.capability.negotiation.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.capability.negotiation.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.client.limited-browser.v1",
+                         "title":  "UAI Limited Browser Client v1",
+                         "exampleFile":  "uai.client.limited-browser.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.client.limited-browser.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.limited-browser.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.client.structured-fetch.v1",
+                         "title":  "UAI Structured Fetch Client v1",
+                         "exampleFile":  "uai.client.structured-fetch.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.client.structured-fetch.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.structured-fetch.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.client.browser-assisted.v1",
+                         "title":  "UAI Browser-Assisted Client v1",
+                         "exampleFile":  "uai.client.browser-assisted.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.client.browser-assisted.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.browser-assisted.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.client.tool-agent.v1",
+                         "title":  "UAI Tool Agent Client v1",
+                         "exampleFile":  "uai.client.tool-agent.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.client.tool-agent.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.tool-agent.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.client.workflow-agent.v1",
+                         "title":  "UAI Workflow Agent Client v1",
+                         "exampleFile":  "uai.client.workflow-agent.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.client.workflow-agent.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.workflow-agent.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.client.multi-agent-runtime.v1",
+                         "title":  "UAI Multi-Agent Runtime Client v1",
+                         "exampleFile":  "uai.client.multi-agent-runtime.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.client.multi-agent-runtime.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.multi-agent-runtime.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uai.client.audited-agent-system.v1",
+                         "title":  "UAI Audited Agent System Client v1",
+                         "exampleFile":  "uai.client.audited-agent-system.v1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uai.client.audited-agent-system.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.audited-agent-system.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.ability-profile.v1",
+                         "title":  "UAIX Ability Profile v1",
+                         "exampleFile":  "uaix-ability-profile.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.startup-packet.v1",
+                         "title":  "UAIX Startup Packet v1",
+                         "exampleFile":  "uaix-startup-packet.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.startup-packet.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.startup-packet.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.memory-maintenance.v1",
+                         "title":  "UAIX Memory Maintenance v1",
+                         "exampleFile":  "uaix-memory-maintenance.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.memory-maintenance.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.memory-maintenance.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.next-recursive-prompt.v1",
+                         "title":  "UAIX Next Recursive Prompt v1",
+                         "exampleFile":  "uaix-next-recursive-prompt.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.next-recursive-prompt.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.next-recursive-prompt.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.suspension-packet.v1",
+                         "title":  "UAIX Suspension Packet v1",
+                         "exampleFile":  "uaix-suspension-packet.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.suspension-packet.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.suspension-packet.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.receiver-brief.v1",
+                         "title":  "UAIX Receiver Brief v1",
+                         "exampleFile":  "uaix-receiver-brief.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.receiver-brief.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.receiver-brief.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.memory-firewall-policy.v1",
+                         "title":  "UAIX Memory Firewall Policy v1",
+                         "exampleFile":  "uaix-memory-firewall-policy.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.memory-firewall-policy.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.memory-firewall-policy.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.no-op-trigger-catalog.v1",
+                         "title":  "UAIX No-Op Trigger Catalog v1",
+                         "exampleFile":  "uaix-no-op-trigger-catalog.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.no-op-trigger-catalog.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.no-op-trigger-catalog.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.authority-boundary.v1",
+                         "title":  "UAIX Authority Boundary v1",
+                         "exampleFile":  "uaix-authority-boundary.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.authority-boundary.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.authority-boundary.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.conformance-evidence.v1",
+                         "title":  "UAIX Conformance Evidence v1",
+                         "exampleFile":  "uaix-conformance-evidence.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.conformance-evidence.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.conformance-evidence.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.evaluation-packet-summary.v1",
+                         "title":  "UAIX Evaluation Packet Summary v1",
+                         "exampleFile":  "uaix-evaluation-packet-summary.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation-packet-summary.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation-packet-summary.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.ability-profile.l0.v1",
+                         "title":  "UAIX Ability Profile L0 v1",
+                         "exampleFile":  "uaix-ability-profile-l0.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l0.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l0.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.ability-profile.l1.v1",
+                         "title":  "UAIX Ability Profile L1 v1",
+                         "exampleFile":  "uaix-ability-profile-l1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l1.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l1.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.ability-profile.l2.v1",
+                         "title":  "UAIX Ability Profile L2 v1",
+                         "exampleFile":  "uaix-ability-profile-l2.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l2.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l2.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.ability-profile.l3.v1",
+                         "title":  "UAIX Ability Profile L3 v1",
+                         "exampleFile":  "uaix-ability-profile-l3.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l3.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l3.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.ability-profile.l4.v1",
+                         "title":  "UAIX Ability Profile L4 v1",
+                         "exampleFile":  "uaix-ability-profile-l4.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l4.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l4.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.ability-profile.l5.v1",
+                         "title":  "UAIX Ability Profile L5 v1",
+                         "exampleFile":  "uaix-ability-profile-l5.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l5.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l5.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.ability-profile.l6.v1",
+                         "title":  "UAIX Ability Profile L6 v1",
+                         "exampleFile":  "uaix-ability-profile-l6.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l6.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l6.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.evaluation.expression-concept-review.v1",
+                         "title":  "UAIX Expression-Concept Review v1",
+                         "exampleFile":  "uaix-evaluation-expression-concept-review.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.expression-concept-review.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.expression-concept-review.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.evaluation.resource-economy-trace.v1",
+                         "title":  "UAIX Resource-Economy Trace v1",
+                         "exampleFile":  "uaix-evaluation-resource-economy-trace.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.resource-economy-trace.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.resource-economy-trace.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.evaluation.operator-decision.v1",
+                         "title":  "UAIX Operator Decision v1",
+                         "exampleFile":  "uaix-evaluation-operator-decision.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.operator-decision.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.operator-decision.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.evaluation.no-op-justification.v1",
+                         "title":  "UAIX No-op Justification v1",
+                         "exampleFile":  "uaix-evaluation-no-op-justification.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.no-op-justification.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.no-op-justification.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.evaluation.local-sandbox-safety-review.v1",
+                         "title":  "UAIX Local Sandbox Safety Review v1",
+                         "exampleFile":  "uaix-evaluation-local-sandbox-safety-review.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.local-sandbox-safety-review.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.local-sandbox-safety-review.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.evaluation.memory-ecosystem-handoff.v1",
+                         "title":  "UAIX Memory Ecosystem Handoff v1",
+                         "exampleFile":  "uaix-evaluation-memory-ecosystem-handoff.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.memory-ecosystem-handoff.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.memory-ecosystem-handoff.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.evaluation.de11-benchmark-summary.v1",
+                         "title":  "UAIX DE11 Benchmark Summary v1",
+                         "exampleFile":  "uaix-evaluation-de11-benchmark-summary.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.de11-benchmark-summary.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.de11-benchmark-summary.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.package.v0.1",
+                         "title":  "UAIX .uaix Package Manifest Draft v0.1",
+                         "exampleFile":  "uaix-package-v0.1.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.package.v0.1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.package.v0.1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.persona.v1",
+                         "title":  "UAIX Persona v1",
+                         "exampleFile":  "uaix-persona.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.persona.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.persona.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.persona.storage-binding.v1",
+                         "title":  "UAIX Persona Storage Binding v1",
+                         "exampleFile":  "uaix-persona-storage-binding.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.persona.storage-binding.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.persona.storage-binding.v1",
+                         "expectedStatus":  "pass",
+                         "conformanceFixtureFile":  "uaix-advanced-persona-conformance-fixtures.example.json"
+                     },
+                     {
+                         "profileId":  "uaix.advanced-persona.receiver-readiness.v1",
+                         "title":  "UAIX Advanced Persona Receiver Readiness v1",
+                         "exampleFile":  "uaix-persona-receiver-binding.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.advanced-persona.receiver-readiness.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.advanced-persona.receiver-readiness.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.advanced-persona.package-required-authorities.v1",
+                         "title":  "UAIX Advanced Persona Package Required Authorities v1",
+                         "exampleFile":  "uaix-advanced-persona-package-required-authorities.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.advanced-persona.package-required-authorities.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.advanced-persona.package-required-authorities.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.multi-agent-workload.v1",
+                         "title":  "UAIX Advanced Multi-Agent Workload v1",
+                         "exampleFile":  "uaix-multi-agent-workload.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.multi-agent-workload.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.multi-agent-workload.v1",
+                         "expectedStatus":  "pass",
+                         "conformanceFixtureFile":  "uaix-multi-agent-workload-conformance-fixtures.example.json"
+                     },
+                     {
+                         "profileId":  "uaix.spec-01.envelope.v1",
+                         "title":  "UAIX SPEC-01 Canonical Envelope v1",
+                         "exampleFile":  "uai-1-envelope.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.spec-01.envelope.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-01.envelope.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.capability-profile.v1",
+                         "title":  "UAIX Capability Profile v1",
+                         "exampleFile":  "uaix-capability-profile.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.capability-profile.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.capability-profile.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.capability-ladder.v1",
+                         "title":  "UAIX Capability Ladder v1",
+                         "exampleFile":  "uaix-capability-ladder.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.capability-ladder.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.capability-ladder.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.spec-02.project-handoff.v1",
+                         "title":  "UAIX SPEC-02 Project Handoff v1",
+                         "exampleFile":  "spec-02-project-handoff.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.spec-02.project-handoff.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-02.project-handoff.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.spec-03.agents-md-metadata.v1",
+                         "title":  "UAIX SPEC-03 AGENTS.md Metadata v1",
+                         "exampleFile":  "spec-03-agents-md-metadata.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.spec-03.agents-md-metadata.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-03.agents-md-metadata.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.spec-04.file-handoff.v1",
+                         "title":  "UAIX SPEC-04 File Handoff v1",
+                         "exampleFile":  "spec-04-file-handoff.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.spec-04.file-handoff.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-04.file-handoff.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.review-receipt.v1",
+                         "title":  "UAIX Review Receipt v1",
+                         "exampleFile":  "uaix-review-receipt.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.review-receipt.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.review-receipt.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.public-safe-audit-digest.v1",
+                         "title":  "UAIX Public-Safe Audit Digest v1",
+                         "exampleFile":  "uaix-public-safe-audit-digest.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.public-safe-audit-digest.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.public-safe-audit-digest.v1",
+                         "expectedStatus":  "pass"
+                     },
+                     {
+                         "profileId":  "uaix.redaction-policy.v1",
+                         "title":  "UAIX Redaction Policy v1",
+                         "exampleFile":  "uaix-redaction-policy.example.json",
+                         "canonicalUrl":  "https://uaix.org/wp-json/uaix/v1/examples/uaix.redaction-policy.v1",
+                         "schemaUrl":  "https://uaix.org/wp-json/uaix/v1/schemas/uaix.redaction-policy.v1",
+                         "expectedStatus":  "pass"
+                     }
+                 ],
+    "package_version":  "3.198.0",
+    "release_date":  "2026-07-22",
+    "last_updated_utc":  "2026-07-22T00:00:00Z",
+    "generated_at":  "2026-07-22T00:00:00Z",
+    "agentCompatibilityValidatorRules":  [
+                                             {
+                                                 "id":  "get_action_fallback_required",
+                                                 "severity":  "error",
+                                                 "rule":  "L0/L1 compatibility fails when a core writable action is POST-only and no documented GET fallback or no-op URL exists."
+                                             },
+                                             {
+                                                 "id":  "get_action_idempotency_required",
+                                                 "severity":  "error",
+                                                 "rule":  "Write-capable GET-Action examples fail when they lack idempotency_key or nonce."
+                                             },
+                                             {
+                                                 "id":  "get_action_query_secret",
+                                                 "severity":  "error",
+                                                 "rule":  "GET-Action examples fail when query strings contain secrets, tokens, passwords, account identifiers, medical identifiers, payment data, private messages, or regulated identifiers."
+                                             },
+                                             {
+                                                 "id":  "get_action_js_only_discovery",
+                                                 "severity":  "error",
+                                                 "rule":  "GET-Action discovery fails when the only action path is hidden behind JavaScript-only UI."
+                                             },
+                                             {
+                                                 "id":  "llms_minimal_instruction_required",
+                                                 "severity":  "error",
+                                                 "rule":  "L0/L1 discovery fails when llms.txt links only to complex OpenAPI or tool specs and omits direct minimal instructions."
+                                             },
+                                             {
+                                                 "id":  "executable_matrix_required",
+                                                 "severity":  "error",
+                                                 "rule":  "Agent-facing create, update, restore, handoff, or negotiation routes must declare executable guidance by ability level."
+                                             },
+                                             {
+                                                 "id":  "retry_loop_no_op_violation",
+                                                 "severity":  "error",
+                                                 "rule":  "No-op handling fails when unsupported agents are told to keep retrying, guessing, or inventing hidden steps."
+                                             },
+                                             {
+                                                 "id":  "post_equivalent_recommended",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when a GET-Action has no POST or OpenAPI equivalent for capable clients."
+                                             },
+                                             {
+                                                 "id":  "get_action_security_order_warning",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when examples appear before consent and security boundaries."
+                                             },
+                                             {
+                                                 "id":  "side_effecting_get_discovery_warning",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when side-effecting GET links are presented as general discovery shortcuts."
+                                             },
+                                             {
+                                                 "id":  "browser_form_fallback_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when browser-targeted POST guidance lacks a visible form or browser-open fallback."
+                                             },
+                                             {
+                                                 "id":  "restore_readback_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when create/update guidance lacks a restore or readback URL and forces endpoint guessing."
+                                             },
+                                             {
+                                                 "id":  "dashboard_default_path_warning",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when dashboard or custom-template paths are presented as default while generated profile, memory, or package paths exist."
+                                             },
+                                             {
+                                                 "id":  "post_blocked_fallback_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when a POST path omits fallback behavior for agents that cannot execute arbitrary JSON POST."
+                                             },
+                                             {
+                                                 "id":  "live_get_blocked_fallback_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when a dynamic or side-effecting GET action is advertised to chatbot-level agents without declaring live HTTP GET capability and a fallback for search-index-only or cached fetchers."
+                                             },
+                                             {
+                                                 "id":  "highest_lowest_path_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when a route omits highest_supported_path or lowest_safe_fallback."
+                                             },
+                                             {
+                                                 "id":  "mcp_unavailable_fallback_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when MCP support is referenced without an MCP-unavailable fallback."
+                                             },
+                                             {
+                                                 "id":  "auth_unavailable_fallback_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when authenticated mutation is referenced without an unauthenticated fallback or public review URL."
+                                             },
+                                             {
+                                                 "id":  "tool_unavailable_fallback_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when tool use is referenced without a tool-unavailable fallback."
+                                             },
+                                             {
+                                                 "id":  "human_review_url_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when an unsupported action can block without a public human-review URL."
+                                             },
+                                             {
+                                                 "id":  "no_op_behavior_required",
+                                                 "severity":  "warning",
+                                                 "rule":  "Warn when unsupported capability behavior does not say to stop safely."
+                                             }
+                                         ],
+    "agentCompatibilityExamples":  [
+                                       {
+                                           "profileId":  "uaix.agent-compatibility.get-action-example.v1",
+                                           "title":  "UAIX GET-Action Dual GET and POST Example",
+                                           "exampleFile":  "uaix-get-action-dual-get-post.valid.example.json",
+                                           "expectedStatus":  "pass"
+                                       },
+                                       {
+                                           "profileId":  "uaix.agent-compatibility.invalid.post-only.v1",
+                                           "title":  "UAIX Invalid POST-only L0/L1 Action",
+                                           "exampleFile":  "invalid/uaix-get-action-l0-post-only.invalid.example.json",
+                                           "expectedStatus":  "fail",
+                                           "ruleId":  "get_action_fallback_required"
+                                       },
+                                       {
+                                           "profileId":  "uaix.agent-compatibility.invalid.missing-idempotency.v1",
+                                           "title":  "UAIX Invalid Missing Idempotency",
+                                           "exampleFile":  "invalid/uaix-get-action-missing-idempotency.invalid.example.json",
+                                           "expectedStatus":  "fail",
+                                           "ruleId":  "get_action_idempotency_required"
+                                       },
+                                       {
+                                           "profileId":  "uaix.agent-compatibility.invalid.secret-query.v1",
+                                           "title":  "UAIX Invalid Secret Query",
+                                           "exampleFile":  "invalid/uaix-get-action-secret-query.invalid.example.json",
+                                           "expectedStatus":  "fail",
+                                           "ruleId":  "get_action_query_secret"
+                                       },
+                                       {
+                                           "profileId":  "uaix.agent-compatibility.invalid.js-only.v1",
+                                           "title":  "UAIX Invalid JavaScript-only Discovery",
+                                           "exampleFile":  "invalid/uaix-get-action-javascript-only-discovery.invalid.example.json",
+                                           "expectedStatus":  "fail",
+                                           "ruleId":  "get_action_js_only_discovery"
+                                       },
+                                       {
+                                           "profileId":  "uaix.agent-compatibility.invalid.llms-openapi-only.v1",
+                                           "title":  "UAIX Invalid OpenAPI-only llms Discovery",
+                                           "exampleFile":  "invalid/uaix-get-action-llms-openapi-only.invalid.example.json",
+                                           "expectedStatus":  "fail",
+                                           "ruleId":  "llms_minimal_instruction_required"
+                                       },
+                                       {
+                                           "profileId":  "uaix.agent-compatibility.invalid.retry-loop.v1",
+                                           "title":  "UAIX Invalid Retry-loop No-Op",
+                                           "exampleFile":  "invalid/uaix-get-action-retry-loop.invalid.example.json",
+                                           "expectedStatus":  "fail",
+                                           "ruleId":  "retry_loop_no_op_violation"
+                                       }
+                                   ]
+}

@@ -1,0 +1,229 @@
+{
+  "openapi": "3.1.0",
+  "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
+  "info": {
+    "title": "UAIX Well-Known OpenAPI Discovery",
+    "version": "1.0",
+    "summary": "Well-known OpenAPI entry for the UAIX / UAI-1 V1.0 public machine surface.",
+    "description": "This document is a stable low-hop discovery document. The canonical generated OpenAPI export remains https://uaix.org/wp-json/uaix/v1/openapi.json.",
+    "contact": {
+      "name": "UAIX",
+      "url": "https://uaix.org/en-us/about/contact-and-review/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://uaix.org/wp-json/uaix/v1",
+      "description": "Canonical UAIX REST base."
+    }
+  ],
+  "externalDocs": {
+    "description": "Canonical generated OpenAPI export",
+    "url": "https://uaix.org/wp-json/uaix/v1/openapi.json"
+  },
+  "x-uaix-current-release": "UAI-1",
+  "x-uaix-uai-version": "1.0",
+  "x-uaix-generated-at-utc": "2026-06-10T00:00:00Z",
+  "x-uaix-low-capability-fallbacks": {
+    "llms_txt": "https://uaix.org/llms.txt",
+    "llms_full_txt": "https://uaix.org/llms-full.txt",
+    "uaix_json": "https://uaix.org/.well-known/uaix.json",
+    "schema_index": "https://uaix.org/schemas/index.json",
+    "example_index": "https://uaix.org/examples/index.json"
+  },
+  "x-uaix-problem-details": {
+    "json_media_type": "application/problem+json",
+    "schema_profile": "uai.error.v1",
+    "error_registry_url": "https://uaix.org/wp-json/uaix/v1/error-registry",
+    "safe_harbor_url": "https://uaix.org/en-us/about/contact-and-review/"
+  },
+  "paths": {
+    "/catalog": {
+      "get": {
+        "summary": "Resolve the current UAIX standards catalog.",
+        "responses": {
+          "200": {
+            "description": "Catalog response."
+          },
+          "default": {
+            "description": "RFC 9457 UAIX problem detail.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UAIXProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/discovery": {
+      "get": {
+        "summary": "Resolve the machine-readable discovery manifest.",
+        "responses": {
+          "200": {
+            "description": "Discovery manifest response."
+          }
+        }
+      }
+    },
+    "/schemas": {
+      "get": {
+        "summary": "List published schemas.",
+        "responses": {
+          "200": {
+            "description": "Schema collection."
+          }
+        }
+      }
+    },
+    "/field-registry": {
+      "get": {
+        "summary": "Resolve the published field registry and compact/keyless field order maps.",
+        "responses": {
+          "200": {
+            "description": "Field registry response."
+          }
+        }
+      }
+    },
+    "/transport-bindings": {
+      "get": {
+        "summary": "Resolve published transport bindings.",
+        "responses": {
+          "200": {
+            "description": "Transport binding guidance."
+          }
+        }
+      }
+    },
+    "/trust-channels": {
+      "get": {
+        "summary": "Resolve published trust channels and optional trust metadata guidance.",
+        "responses": {
+          "200": {
+            "description": "Trust-channel guidance, metadata field descriptors, status values, and support boundary."
+          }
+        }
+      }
+    },
+    "/examples": {
+      "get": {
+        "summary": "List published examples.",
+        "responses": {
+          "200": {
+            "description": "Example collection."
+          }
+        }
+      }
+    },
+    "/validate": {
+      "post": {
+        "summary": "Validate a candidate UAI message.",
+        "responses": {
+          "200": {
+            "description": "Validation result."
+          },
+          "default": {
+            "description": "RFC 9457 UAIX problem detail.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UAIXProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/conformance-levels": {
+      "get": {
+        "summary": "Resolve UAIX conformance levels and declaration schema.",
+        "responses": {
+          "200": {
+            "description": "Conformance level and declaration model."
+          }
+        }
+      }
+    },
+    "/error-registry": {
+      "get": {
+        "summary": "Resolve UAIX problem-detail and validator error taxonomy.",
+        "responses": {
+          "200": {
+            "description": "Error registry."
+          }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "summary": "Resolve the canonical generated OpenAPI export.",
+        "responses": {
+          "200": {
+            "description": "Generated OpenAPI 3.1 document."
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "UAIXProblemDetails": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "type",
+          "title",
+          "status",
+          "detail",
+          "instance",
+          "uaixCode",
+          "uaixCategory",
+          "uaixSeverity",
+          "retryable",
+          "documentationUrl",
+          "traceId",
+          "correlationId",
+          "evidenceRecommended",
+          "suspensionRecommended",
+          "redactionApplied"
+        ],
+        "properties": {
+          "type": { "type": "string", "format": "uri" },
+          "title": { "type": "string" },
+          "status": { "type": "integer" },
+          "detail": { "type": "string" },
+          "instance": { "type": "string", "format": "uri" },
+          "uaixCode": { "type": "string" },
+          "uaixCategory": { "type": "string" },
+          "uaixSeverity": { "type": "string" },
+          "retryable": { "type": "boolean" },
+          "retryAfterUtc": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+          "rateLimit": { "type": "object", "additionalProperties": true },
+          "blockedByPolicy": { "type": "boolean" },
+          "blockedByNetwork": { "type": "boolean" },
+          "constraintViolation": { "type": "string" },
+          "schemaPointer": { "type": "string" },
+          "payloadPointer": { "type": "string" },
+          "field": { "type": "string" },
+          "line": { "type": "integer" },
+          "column": { "type": "integer" },
+          "expected": { "type": "string" },
+          "actual": { "type": "string" },
+          "allowedValues": { "type": "array", "items": { "type": "string" } },
+          "documentationUrl": { "type": "string", "format": "uri" },
+          "safeHarborUrl": { "type": "string", "format": "uri" },
+          "supportReference": { "type": "string" },
+          "traceId": { "type": "string" },
+          "correlationId": { "type": "string" },
+          "evidenceRecommended": { "type": "boolean" },
+          "suspensionRecommended": { "type": "boolean" },
+          "redactionApplied": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

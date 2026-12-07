@@ -1,0 +1,30 @@
+PASS en-us ai-memory-package-wizard agent guidance
+PASS en-us no project or canonical ZIP action
+PASS en-us ai-memory-setup-url-builder agent guidance
+PASS en-us still has prompt copy
+PASS es-es ai-memory-package-wizard agent guidance
+PASS es-es no project or canonical ZIP action
+PASS es-es ai-memory-setup-url-builder agent guidance
+PASS es-es still has prompt copy
+PASS fr-fr ai-memory-package-wizard agent guidance
+PASS fr-fr no project or canonical ZIP action
+PASS fr-fr ai-memory-setup-url-builder agent guidance
+PASS fr-fr still has prompt copy
+PASS zh-cn ai-memory-package-wizard agent guidance
+PASS zh-cn no project or canonical ZIP action
+PASS zh-cn ai-memory-setup-url-builder agent guidance
+PASS zh-cn still has prompt copy
+PASS GET denied /.uai/decisions.uai
+PASS HEAD denied /.uai/decisions.uai
+PASS GET denied /docs/project-types/reports/agent-owned-setup.html
+PASS HEAD denied /docs/project-types/reports/agent-owned-setup.html
+PASS GET denied /docs/project-types/reports/agent-first-evidence/test-setup-http.py
+PASS HEAD denied /docs/project-types/reports/agent-first-evidence/test-setup-http.py
+PASS distribution points to v0.1.4
+PASS download hash
+PASS skill contains no package apply/intake tools
+PASS offline validators retained
+PASS skill mandates agent-authored project files
+PASS actual MCP create guidance agent ownership
+PASS actual MCP update guidance agent ownership
+TOTAL 29

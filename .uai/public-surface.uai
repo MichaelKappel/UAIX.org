@@ -1,0 +1,155 @@
+---
+uai: "1.0"
+type: public-surface
+title: "Public Surface"
+project: "UAIX.org"
+status: active
+---
+
+# Public Surface
+
+## Routing And Discovery
+
+Use clean locale-prefixed public routes. Active locale families are /en-us/, /zh-cn/, /fr-fr/ and /es-es/. Keep path/query-preserving typo-host redirects for anonymous public traffic; use the native explicit retirement policy for legacy admin/login/control paths. Never publish query-string WordPress permalinks or repository instruction files.
+
+The header language selector navigates to its server-rendered locale option while preserving the current page path, query and fragment. Its external navigation script uses a content digest as the cache key, resolved from the configured public directory in both source and root deployment layouts. [Browser regressions](../tests/Browser/locale-switcher.spec.mjs) cover all four localized URLs and rendered headings, deep links, keyboard selection and served script bytes. Keep authored behavior in the deterministic public asset importer.
+
+Canonical source owns route inventory, locale support, sitemap/hreflang, search metadata, llms surfaces, .well-known discovery, compatibility matrix and OpenAPI. Read their source manifests for exact route lists rather than duplicating an inventory in hot memory. Human and machine renderers must expose equivalent supported operations and explicit unavailable reasons.
+
+## Access Contracts
+
+Minimal Access is URL-only, read-only GET without body, authentication, custom headers, JavaScript dependency or mutation; its response keys are code and url. GET-Action is a separate bounded L0/L1 fallback profile with consent, idempotency/nonce, quotas, auditing, crawler safeguards, no query-string secrets, and POST JSON equivalents for capable clients. Do not extend its exceptional write semantics to ordinary HTTP discovery.
+
+Keep Setup URL Builder and Package Wizard navigation/prompt parity as described in [context](context.uai#current-product-decisions). Advanced Persona source preservation and all readiness distinctions follow [architecture](architecture.uai#advanced-persona).
+
+## Claim Boundaries
+
+HMC-1 is a first-class proposed human communication publication, not stable UAI-1 conformance. The five English documents and review roadmap are owned by [the publication manifest](../docs/hmc-1/publication.json) and its adjacent HTML sources. [The deterministic builder](../scripts/build-hmc-publication.mjs) materializes native content and existing translated review notices; it adds no translated normative text. Navigation, a subordinate English homepage band, related specification links, search and sitemaps expose the documents. The tentative uai.feedback.v1 identifier is future work, not a registered profile, schema or feedback endpoint.
+
+The generic envelope and intent-request profile have different extension constraints. The current intent-request extension object permits only namespace, purpose and critical; experimental feedback can fit an agreed body.parameters structure, with a noncritical metadata marker. Schema acceptance alone proves neither semantic support nor authorization. Preserve stable schemas, examples and validator behavior.
+
+All four homepages share the plain-language handoff hero and localized Wizard/specification/validator routes. English output, missions, technical resources and governance are preserved; French, Spanish and Simplified Chinese introductions/metadata are updated. HMC-1 stays an English draft. CSS uses content-derived cache keys in both deployment layouts.
+
+The English Wizard opens with plain language, native jump links and a three-part overview; its nine-step controls and engine are unchanged. Original technical content follows under Technical Capabilities. Page-owned intro_paragraphs separates display from SEO. Browser assembly/drafts/ZIPs still use UAIX templates/downloads; presets, payloads and generated forms remain unchanged.
+
+The architecture-proposals route and read-only catalog distinguish proposed designs and local reference evidence from the current contract. New safe HTTP guidance is a proposed binding; it does not silently change the existing GET-Action profile or adopted package anchors. English proposal text owns normative interpretation; localized interface summaries disclose translation scope.
+
+Do not infer installed/live service support from research, a draft, a guide, a schema, a credential, a hash, a benchmark or a past release report. Capability declarations, authorization, verified skill, operational availability and business completion are separate. UAIX defines portable memory, communication, trust and evidence; runtimes execute and services enforce access.
+
+Current release inventory and previous checks belong in publish manifests and [durable evidence](long-term-memory.uai). Public support expansion requires matching implementation and fresh checks for the affected human/machine and locale surfaces. Publishing is separate from local source/memory maintenance.
+
+The [charter source](../docs/governance/cognitive-liberty-charter-v0.2.html) and deterministic builder own UAIX-GOVR-3098 Draft v0.2, proposed for review. The June draft is recoverable through its history route and exact source record. Charter/Mission locale overrides use reviewed-notice copy pending translations. [Traceability](../docs/governance/traceability.json) separates 24 retained safeguards from 20 current source articles. No new UAI-1 requirement, persona contract or HMC normative rule is adopted.
+
+The shared explainer component loads YouTube only on request on four-language home/Get Started pages, with related overview links. Config owns UI copy; resources/native source bundles through the asset importer. The poster badge reads FULL VIDEO; the original is archived. Audio/caption availability is YouTube-dependent; no autoplay or pre-click third-party request.
+
+## Universal Project Types — Reviewed Design
+
+- **PT-02 Project-first site and wizard:** Use shared selector in Step 1 and URL Builder; create data-driven locale-aware directory and per-type pages; preserve nine-step navigation, existing URL semantics, draft restore and accessibility. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-02); [Report 02 section](../docs/project-types/reports/02-website-experience/index.html#wizard); [Report 02 section](../docs/project-types/reports/02-website-experience/index.html#pages); [Report 02 section](../docs/project-types/reports/02-website-experience/index.html#state); [Report 02 section](../docs/project-types/reports/02-website-experience/index.html#accessibility).
+- **PT-08 Book landing and guided setups:** Feature book writing and publishing as first end-to-end project guide; distinguish creating a manuscript, editing, translation, cover design, print/EPUB release. Provide shareable non-sensitive setup link and clear planning-pilot limitation. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-08); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#pages); [Report 02 section](../docs/project-types/reports/02-website-experience/index.html#pages); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#publishing).
+- **PT-11 Human and machine discovery parity:** Publish matching page guides, prompts, digests, API discovery and localization notices; stable identifiers across locales. No confidential details in shareable URLs, logs or public discovery. Candidate translations not certified. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-11); [Report 08 section](../docs/project-types/reports/08-documentation-and-qa/index.html#docs); [Report 08 section](../docs/project-types/reports/08-documentation-and-qa/index.html#discovery); [Report 08 section](../docs/project-types/reports/08-documentation-and-qa/index.html#locale); [Report 03 section](../docs/project-types/reports/03-prompt-generation/index.html#parity).
+
+[Research library](../docs/project-types/index.html) · [Book landing brief](../docs/project-types/book-writing-priority.html#workflow).
+
+## Book workspace public entry
+
+The public [book workspace](../docs/project-types/book-workspace/index.html) is linked from home, setup tools and the research library. English planning pilot; no private free text in public discovery or setup URLs. Import saved profile locally on another setup page; native setup mode remains separate from subsequent book work.
+
+## Single-root book memory
+
+Publish the generic root-memory guide with current deployment version and support boundary; never expose private example libraries or .uai files. [Root-memory guide](../docs/project-types/book-memory-root.html#authority).
+
+## Selective memory retention
+
+The setup guidance applies selective retention across project profiles; no new default archive. Respect the chosen durable target; if none, useful reference reports go in .uai/reports/. This is guidance, not an automated deletion or migration tool. [Retention guide](../docs/project-types/book-memory-root.html#retention).
+
+## Private memory and report access
+
+The eight reviewed report editions at docs/project-types/reports/ and report-index.json are now private local references. Public book/workspace guides and summarized design decisions remain public. Preserve local deep links; do not promise anonymous report access. [Access guide](../docs/project-types/private-memory-access.html).
+
+Existing book memory audit: [public guide](../docs/project-types/book-memory-audit.html) and generic local utility ZIP. No private project input or generated inventory is published.
+
+## Setup interface visibility correction
+
+Both setup routes render the 43 project choices in PHP before JS loads; browser binding must finish and clear the warning.
+
+## Existing-project member tools — proposed pages
+
+PM-07: retain ordinary setup, role-neutral Create. Existing-project hub links general Update, role catalog (public templates only), member setup (define/register/assign distinct), dedicated read-only Work Prompt Builder. Existing Multi-Agent off/unknown gates bound member setup; snapshots advisory, explicit preview/export. Server-render controls, visible init failure, four locales/accessibility; no private roster publication. Routes are proposed, not present in this release.
+
+[Report 03 — 1. Information](../docs/project-types/reports/project-members/03-website-pages-and-member-setup-ux.html#1-information-architecture-and-alternatives) · [Report 03 — 2. State](../docs/project-types/reports/project-members/03-website-pages-and-member-setup-ux.html#2-state-and-visibility-matrix) · [Report 03 — 4. Dedicated](../docs/project-types/reports/project-members/03-website-pages-and-member-setup-ux.html#4-dedicated-work-prompt-page).
+
+## Source-controlled role memory
+
+English advisory role attachment and work prompt pages now exist under docs/project-types/. Public role seed catalog lists 36 proposed IDs; does not expose installed project membership. Inputs stay in browser memory, explicit copy, no network submission or local persistence. Native setup links to separate existing-project tools without role controls in Create. Actual apply, binding validation and runtime launch pending.
+
+[Shared role memory](../docs/project-types/project-member-strategy.html#source-control) · [Work prompt](../docs/project-types/existing-project-work-prompt.html) · [Report 04 composition](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#2-composition-pipeline-and-trust-boundaries).
+
+## Missing-role setup route
+
+Both existing-project role tools now provide a missing-role setup/return path; generated work prompts include the public Add Role Type URL and explicit Update Setup route for disabled Multi-Agent. No private data in links. [Add Role Type](../docs/project-types/project-member-setup.html) · [Work Prompt Builder](../docs/project-types/existing-project-work-prompt.html).
+
+## Reviewed role memory pilot
+
+Role setup page now exports private JSON and links the public local-tool guide and ZIP. No user data in distribution. [Local guide](../docs/project-types/role-memory-pilot.html).
+
+## Engine-neutral discovery and agent interoperability
+
+Reviewed canonical HTML, matching metadata, explicit sitemap and public capability allowlist; no invented translations or private paths in new discovery. Keep engine-specific policy replaceable; use public summaries, not private reports. [Research section](../docs/project-types/reports/engine-neutral-discovery.html#seo).
+
+## Public answer registry and evaluation
+
+Public answer hub /docs/project-types/authoritative-answers.html and /public-answers.json expose 18 reviewed answers, stable source pointers, and delivery boundaries. Keep HTML, JSON-LD and JSON in parity. Add public-only discovery links and canonical sitemap entries; no private report indexing or special ranking claims.
+
+[Focused strategy](../docs/project-types/reports/answer-registry-evaluation.html#authority).
+
+## Bounded AG-UI public answer pilot
+
+Public AG-UI pilot guide /docs/project-types/ag-ui-public-answer.html and POST /api/ag-ui/v1/run are advertised in public discovery as bounded, locally tested deployment-candidate capabilities, not general agent execution. The input profile schema is separate from official AG-UI schema. Keep answer registry, visible metadata, discovery and sitemap aligned.
+
+[Focused implementation strategy](../docs/project-types/reports/ag-ui-reference-pilot.html#profile).
+
+## Shared public knowledge and modern MCP reference
+
+Public MCP guide /docs/project-types/mcp-public-knowledge.html and POST /api/mcp are available in .18 candidate; public catalog, answer registry, semantic HTML, sitemap and text discovery reflect bounded modern MCP. No legacy, production or official conformance claim.
+
+[Focused implementation strategy](../docs/project-types/reports/mcp-public-knowledge-pilot.html#protocol).
+
+## Public operation contracts — current implementation
+
+Public contract /public-operations.json and /docs/project-types/public-operations.html expose current schema-backed tool discovery and public generic role templates.
+
+[Focused implementation report](../docs/project-types/reports/public-operation-contracts.html#contracts).
+
+## Portable AI Memory Setup — current integration
+
+Public memory-setup-contract.json, memory-setup-distribution.json, /api/mcp/setup and /docs/project-types/agent-memory-setup.html provide agent setup guidance and public skill download. Plugin review candidate is not registered or approved.
+
+[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#operations).
+
+## Setup integration follow-up — 2026.12.06.21
+
+Portable plugin v0.1.1 explicitly declares anonymous MCP auth in the current documented extension. Standalone skill contains identical skill bytes and is published in this deployment candidate only; plugin archive remains outside website. Local registration and external publication require owner authorization. Include remote MCP in initial public submission. No free-form search or fetch added to setup-only endpoint; public general discovery exists, and client-side enum-only validation minimizes disclosure. No new routes or duplicated canonical config. Do not assume arbitrary Dropbox/Drive/GitHub write permissions; detect actual host capabilities.
+
+[Focused follow-up](../docs/project-types/reports/agent-memory-setup-followup.html#distribution).
+
+## Advanced Persona structural readiness — 2026.12.06.22
+
+Versioned 36-record generic review fragment derived from exact pinned public starter. Only added classifications to 36 headers and honest pending provenance to evidence; no source text removed, no user persona or protected anchors included. Sidecar records exact source and derived hashes. Not full .uaix; do not install over existing project. Generic default route only.
+
+[Focused implementation](../docs/project-types/reports/advanced-persona-readiness.html#repair).
+
+## Agent-owned project setup
+
+Normal Wizard no longer offers generated project ZIP or canonical ZIP action controls. Public reference bundles remain accessible; use Setup URL Builder, setup MCP guidance and skill v0.1.4 as primary path.
+
+[Owner direction and implementation](../docs/project-types/reports/agent-owned-setup.html#direction).
+
+## Agent-authored project roles
+
+Add Agent Type is prompt-first with no generated proposal action; the old role pilot is an optional historical reference. Public role authoring guide and portable skill cover all 36 seeds and 11 book roles. General MCP generic work template remains public-ID-only; setup-only MCP does not take private work context.
+
+[Focused implementation and role authoring evidence](../docs/project-types/reports/agent-authored-roles.html#implementation).
+
+## Wizard control usability
+
+Native Wizard: compact choice controls, mandatory rules as text, persona and durable-memory fields scoped to selected features, responsive progress, locale-aware hints. Actual production acceptance still pending. [Private Wizard UX audit](../docs/project-types/reports/wizard-control-ux.html#implementation).

@@ -1,0 +1,38 @@
+STATE None catalog-ready []
+PASS renderer UX applied
+target memory-only-starter persona visible False
+PASS ordinary project hides persona checkbox
+PASS ordinary project hides persona text
+PASS ordinary project hides persona authorities
+PASS explicit persona target shows overlay
+PASS unchecked persona hides overlay textarea
+PASS click row toggles native checkbox
+PASS selected overlay reveals text
+PASS checkbox is compact, not full width
+PASS keyboard Space toggles checkbox
+PASS unchecked hides overlay textarea
+PASS explicit no-code hides stack profiles
+PASS code scope reveals stack profiles
+PASS stack checkbox toggles
+PASS operations step reachable
+PASS three mandatory credential statements rendered as rules
+PASS restricted configuration locks human review
+PASS restricted configuration locks redaction review
+PASS unselected MATM hidden
+PASS unselected Wiki hidden
+PASS disabled structured output hides boundary text
+PASS enabled structured output reveals boundary text
+PASS disabled Follow Goals hides details
+PASS enabled Follow Goals reveals details
+PASS unpaused hides pause reason
+PASS paused reveals reason
+PASS disabling Follow Goals hides details again
+PASS disabled hierarchical goal memory hides details
+PASS selected hierarchical goal memory reveals details
+PASS step navigation preserves selection
+PASS mobile checkbox compact
+PASS no uncaught browser errors
+PASS step 9 review reached with exact local bundle fixture
+PASS no generated project ZIP action
+PASS no uncaught browser errors through review
+TOTAL 35

@@ -1,0 +1,538 @@
+{
+  "status": "PROPOSED",
+  "version": "0.1.0",
+  "source_reports": [
+    "R11",
+    "R12",
+    "R13",
+    "R15"
+  ],
+  "profiles": [
+    {
+      "profile": "epistemic-memory",
+      "schema_id": "urn:uaix:proposal:epistemic-memory:0.1.0",
+      "encoding": "keyed-json",
+      "compactEncoding": "unsupported",
+      "unknown_fields": "rejected by closed schema except branch names in heads",
+      "fields": [
+        {
+          "field": "$.profile",
+          "schema_pointer": "#/properties/profile",
+          "required": true,
+          "meaning": "Separately versioned proposal profile; never a stable UAI-1 profile alias.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.version",
+          "schema_pointer": "#/properties/version",
+          "required": true,
+          "meaning": "Proposal document/schema version, independent of protocol/package/deployment versions.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes",
+          "schema_pointer": "#/properties/nodes",
+          "required": true,
+          "meaning": "Recorded nodes in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].node_id",
+          "schema_pointer": "#/properties/nodes/items/properties/node_id",
+          "required": true,
+          "meaning": "Immutable node identity within the selected source store.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].epistemic_type",
+          "schema_pointer": "#/properties/nodes/items/properties/epistemic_type",
+          "required": true,
+          "meaning": "Epistemic role; a DECISION or CONSTRAINT does not grant execution authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].review_state",
+          "schema_pointer": "#/properties/nodes/items/properties/review_state",
+          "required": true,
+          "meaning": "Recorded review disposition; not inferred from confidence, rank or recency.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].content",
+          "schema_pointer": "#/properties/nodes/items/properties/content",
+          "required": true,
+          "meaning": "Interpreted node text; original source bytes remain separately preserved.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].access",
+          "schema_pointer": "#/properties/nodes/items/properties/access",
+          "required": true,
+          "meaning": "Disclosure scope; untrusted input is not automatically public.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].provenance",
+          "schema_pointer": "#/properties/nodes/items/properties/provenance",
+          "required": true,
+          "meaning": "Recorded provenance in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].provenance.source_id",
+          "schema_pointer": "#/properties/nodes/items/properties/provenance/properties/source_id",
+          "required": true,
+          "meaning": "Recorded source id in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].provenance.source_revision",
+          "schema_pointer": "#/properties/nodes/items/properties/provenance/properties/source_revision",
+          "required": true,
+          "meaning": "Recorded source revision in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].provenance.author",
+          "schema_pointer": "#/properties/nodes/items/properties/provenance/properties/author",
+          "required": true,
+          "meaning": "Recorded author in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].provenance.original_sha256",
+          "schema_pointer": "#/properties/nodes/items/properties/provenance/properties/original_sha256",
+          "required": true,
+          "meaning": "SHA-256 over exact original bytes, not canonical JSON, rendered text or ciphertext.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.nodes[].constraint_scope",
+          "schema_pointer": "#/properties/nodes/items/properties/constraint_scope",
+          "required": false,
+          "meaning": "Separates local operating instructions from references to external permissions.",
+          "absence_semantics": "No value inferred; apply the selected conditional requirement when relevant."
+        },
+        {
+          "field": "$.relations",
+          "schema_pointer": "#/properties/relations",
+          "required": true,
+          "meaning": "Explicit typed links; contradictions coexist without deleting either node.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.relations[].from",
+          "schema_pointer": "#/properties/relations/items/properties/from",
+          "required": true,
+          "meaning": "Recorded from in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.relations[].to",
+          "schema_pointer": "#/properties/relations/items/properties/to",
+          "required": true,
+          "meaning": "Recorded to in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.relations[].kind",
+          "schema_pointer": "#/properties/relations/items/properties/kind",
+          "required": true,
+          "meaning": "Recorded kind in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.relations[].sign",
+          "schema_pointer": "#/properties/relations/items/properties/sign",
+          "required": true,
+          "meaning": "Negative one denotes contradiction; positive one denotes the other relation kinds.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.heads",
+          "schema_pointer": "#/properties/heads",
+          "required": true,
+          "meaning": "Current participant-selected node per working branch; does not replace immutable originals.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.history",
+          "schema_pointer": "#/properties/history",
+          "required": true,
+          "meaning": "Append-only branch-selection and rollback evidence in this reference.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.history[].branch",
+          "schema_pointer": "#/properties/history/items/properties/branch",
+          "required": true,
+          "meaning": "Recorded branch in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.history[].previous",
+          "schema_pointer": "#/properties/history/items/properties/previous",
+          "required": true,
+          "meaning": "Recorded previous in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.history[].selected",
+          "schema_pointer": "#/properties/history/items/properties/selected",
+          "required": true,
+          "meaning": "Recorded selected in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.history[].actor",
+          "schema_pointer": "#/properties/history/items/properties/actor",
+          "required": true,
+          "meaning": "Recorded actor in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.history[].reason",
+          "schema_pointer": "#/properties/history/items/properties/reason",
+          "required": true,
+          "meaning": "Recorded reason in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        }
+      ]
+    },
+    {
+      "profile": "resource-ledger",
+      "schema_id": "urn:uaix:proposal:resource-ledger:0.1.0",
+      "encoding": "keyed-json",
+      "compactEncoding": "unsupported",
+      "unknown_fields": "rejected by closed schema except branch names in heads",
+      "fields": [
+        {
+          "field": "$.profile",
+          "schema_pointer": "#/properties/profile",
+          "required": true,
+          "meaning": "Separately versioned proposal profile; never a stable UAI-1 profile alias.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.version",
+          "schema_pointer": "#/properties/version",
+          "required": true,
+          "meaning": "Proposal document/schema version, independent of protocol/package/deployment versions.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.revision",
+          "schema_pointer": "#/properties/revision",
+          "required": true,
+          "meaning": "Local optimistic-concurrency revision; no cross-process transaction guarantee.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.unit",
+          "schema_pointer": "#/properties/unit",
+          "required": true,
+          "meaning": "Exact named accounting unit; conversion and pricing require a separate contract.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.total",
+          "schema_pointer": "#/properties/total",
+          "required": true,
+          "meaning": "Allocated envelope in integer minor units represented as a decimal string.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.available",
+          "schema_pointer": "#/properties/available",
+          "required": true,
+          "meaning": "Unallocated amount; an unknown provider outcome does not release held funds.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.spent",
+          "schema_pointer": "#/properties/spent",
+          "required": true,
+          "meaning": "Final settled charges minus applied refunds, in the exact declared unit.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.allocations",
+          "schema_pointer": "#/properties/allocations",
+          "required": true,
+          "meaning": "Recorded allocations in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.allocations[].allocation_id",
+          "schema_pointer": "#/properties/allocations/items/properties/allocation_id",
+          "required": true,
+          "meaning": "Recorded allocation id in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.allocations[].state",
+          "schema_pointer": "#/properties/allocations/items/properties/state",
+          "required": true,
+          "meaning": "Recorded state in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.allocations[].ceiling",
+          "schema_pointer": "#/properties/allocations/items/properties/ceiling",
+          "required": true,
+          "meaning": "Held allocation including any contractually tolerated overage reserve.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.allocations[].charge",
+          "schema_pointer": "#/properties/allocations/items/properties/charge",
+          "required": true,
+          "meaning": "Recorded charge in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.allocations[].refunded",
+          "schema_pointer": "#/properties/allocations/items/properties/refunded",
+          "required": true,
+          "meaning": "Recorded refunded in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.allocations[].commitment_ref",
+          "schema_pointer": "#/properties/allocations/items/properties/commitment_ref",
+          "required": true,
+          "meaning": "External reservation evidence reference; presence alone is not verification.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.allocations[].capacity_ref",
+          "schema_pointer": "#/properties/allocations/items/properties/capacity_ref",
+          "required": true,
+          "meaning": "Separate physical-capacity commitment reference; null means none recorded.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.allocations[].settlement_ref",
+          "schema_pointer": "#/properties/allocations/items/properties/settlement_ref",
+          "required": true,
+          "meaning": "Recorded settlement ref in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        }
+      ]
+    },
+    {
+      "profile": "diagnostic-evidence",
+      "schema_id": "urn:uaix:proposal:diagnostic-evidence:0.1.0",
+      "encoding": "keyed-json",
+      "compactEncoding": "unsupported",
+      "unknown_fields": "rejected by closed schema except branch names in heads",
+      "fields": [
+        {
+          "field": "$.profile",
+          "schema_pointer": "#/properties/profile",
+          "required": true,
+          "meaning": "Separately versioned proposal profile; never a stable UAI-1 profile alias.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.version",
+          "schema_pointer": "#/properties/version",
+          "required": true,
+          "meaning": "Proposal document/schema version, independent of protocol/package/deployment versions.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records",
+          "schema_pointer": "#/properties/records",
+          "required": true,
+          "meaning": "Recorded records in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].evidence_id",
+          "schema_pointer": "#/properties/records/items/properties/evidence_id",
+          "required": true,
+          "meaning": "Recorded evidence id in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].domain",
+          "schema_pointer": "#/properties/records/items/properties/domain",
+          "required": true,
+          "meaning": "One of eight independent health/outcome diagnostic domains.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].observation_time",
+          "schema_pointer": "#/properties/records/items/properties/observation_time",
+          "required": true,
+          "meaning": "Recorded observation time in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].implementation",
+          "schema_pointer": "#/properties/records/items/properties/implementation",
+          "required": true,
+          "meaning": "Recorded implementation in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].observer",
+          "schema_pointer": "#/properties/records/items/properties/observer",
+          "required": true,
+          "meaning": "Recorded observer in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].method",
+          "schema_pointer": "#/properties/records/items/properties/method",
+          "required": true,
+          "meaning": "Self-report, local synthetic, peer-observed or independent reproduction; not interchangeable.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].scope",
+          "schema_pointer": "#/properties/records/items/properties/scope",
+          "required": true,
+          "meaning": "Recorded scope in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].result",
+          "schema_pointer": "#/properties/records/items/properties/result",
+          "required": true,
+          "meaning": "Actual scoped assertion outcome: PASS, FAIL, BLOCKED or NOT TESTED.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].reason",
+          "schema_pointer": "#/properties/records/items/properties/reason",
+          "required": true,
+          "meaning": "Recorded reason in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].limitations",
+          "schema_pointer": "#/properties/records/items/properties/limitations",
+          "required": true,
+          "meaning": "Recorded limitations in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].evidence_refs",
+          "schema_pointer": "#/properties/records/items/properties/evidence_refs",
+          "required": true,
+          "meaning": "Participant-selected evidence references, reviewed within their disclosure boundary.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.records[].retention",
+          "schema_pointer": "#/properties/records/items/properties/retention",
+          "required": true,
+          "meaning": "Recorded retention in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        }
+      ]
+    },
+    {
+      "profile": "adapter-evidence",
+      "schema_id": "urn:uaix:proposal:adapter-evidence:0.1.0",
+      "encoding": "keyed-json",
+      "compactEncoding": "unsupported",
+      "unknown_fields": "rejected by closed schema except branch names in heads",
+      "fields": [
+        {
+          "field": "$.profile",
+          "schema_pointer": "#/properties/profile",
+          "required": true,
+          "meaning": "Separately versioned proposal profile; never a stable UAI-1 profile alias.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.version",
+          "schema_pointer": "#/properties/version",
+          "required": true,
+          "meaning": "Proposal document/schema version, independent of protocol/package/deployment versions.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.native_protocol",
+          "schema_pointer": "#/properties/native_protocol",
+          "required": true,
+          "meaning": "Recorded native protocol in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.native_revision",
+          "schema_pointer": "#/properties/native_revision",
+          "required": true,
+          "meaning": "Recorded native revision in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.session_id",
+          "schema_pointer": "#/properties/session_id",
+          "required": true,
+          "meaning": "Recorded session id in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.message_id",
+          "schema_pointer": "#/properties/message_id",
+          "required": true,
+          "meaning": "Recorded message id in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.native_id",
+          "schema_pointer": "#/properties/native_id",
+          "required": true,
+          "meaning": "Native numeric/string ID preserved with session scope; null when absent.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.native_request_id",
+          "schema_pointer": "#/properties/native_request_id",
+          "required": true,
+          "meaning": "Native cancellation target ID, separate from portable message identity.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.mapping_fidelity",
+          "schema_pointer": "#/properties/mapping_fidelity",
+          "required": true,
+          "meaning": "Recorded mapping fidelity in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.outcome",
+          "schema_pointer": "#/properties/outcome",
+          "required": true,
+          "meaning": "Recorded outcome in the selected proposal scope; no inferred capability or authority.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.cancellation",
+          "schema_pointer": "#/properties/cancellation",
+          "required": true,
+          "meaning": "Requested cancellation is not proof that native execution terminated.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.native_error_code",
+          "schema_pointer": "#/properties/native_error_code",
+          "required": true,
+          "meaning": "Original JSON-RPC numeric error code, never an HTTP status or tool-error boolean.",
+          "absence_semantics": "Schema failure when absent."
+        },
+        {
+          "field": "$.export_selected",
+          "schema_pointer": "#/properties/export_selected",
+          "required": true,
+          "meaning": "Explicit participant evidence selection; false by default.",
+          "absence_semantics": "Schema failure when absent."
+        }
+      ]
+    }
+  ]
+}

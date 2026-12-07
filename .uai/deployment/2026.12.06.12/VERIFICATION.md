@@ -1,0 +1,8 @@
+# Verification — 2026.12.06.12
+
+Implemented an English browser-local advisory role attachment and work prompt composer with 36 role seed IDs and custom role entry, server-delivered static form controls, visible initialization warning, scoped role ID/task/revision envelope, no private data upload or persistence in composer. No membership records created or applied by website. No actual agent instantiation, receiver-side role validation, canonical schema or orchestration implemented. Existing Create remains role-neutral; native tools link to separate member pages.
+
+- 13 Node role prompt test groups passed (including all 36 seed IDs, custom role, missing/traversal ID, role/assignment boundaries and input escaping). 26 existing book tests passed. PHP and JS syntax checks passed.
+- 33 HTTP checks passed, including both new pages and scripts, four locales for each setup route, protected .uai and selected private reports. Both pages passed offline Chromium DOM interaction using actual HTML retrieved from Apache plus exact local script. Direct network-loaded browser/CSP/clipboard and production deployment not verified.
+- 11 typed memory owners updated; 35 relevant link occurrences validated. Four integrity exports refreshed; 43 typed file hashes verified. Root access rules, protected anchors, all existing private research bytes and canonical downloads unchanged. No Eviulon changes.
+- Public seed labels are advisory, not installed role records or grants. Source control sharing and receiver role activation must be verified in actual authorized project. Full localization, repository migration, actual membership contracts and apply tooling pending.

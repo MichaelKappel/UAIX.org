@@ -1,0 +1,129 @@
+{
+  "title": "UAI-1 Agent Capability Conformance Targets",
+  "version": "3.198.0",
+  "generated_at_utc": "2026-07-22T00:00:00Z",
+  "canonical_route": "https://uaix.org/en-us/tools/validator/",
+  "targets": [
+    {
+      "target": "Ability Profile",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    },
+    {
+      "target": "Capability Level Declaration",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    },
+    {
+      "target": "Startup Packet",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    },
+    {
+      "target": "Suspension Packet",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    },
+    {
+      "target": "Receiver Brief",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    },
+    {
+      "target": "Memory Firewall Policy",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    },
+    {
+      "target": "Evaluation Packet",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    },
+    {
+      "target": "No-op Justification",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    },
+    {
+      "target": "Authority Boundary Matrix",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    },
+    {
+      "target": "Conformance Evidence Pack",
+      "static_browser_safe": true,
+      "execution_authority": false,
+      "required_evidence": [
+        "schema",
+        "fixture",
+        "provenance",
+        "integrity",
+        "no-op rule"
+      ]
+    }
+  ],
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+}

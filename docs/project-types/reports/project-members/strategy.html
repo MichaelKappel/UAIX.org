@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Project member expansion strategy</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><p><a href="index.html">Private research index</a></p><h1 id="project-member-expansion-integrated-research-strategy">Project member expansion — integrated research strategy</h1>
+<p>Deployment 2026.12.06.11 • proposed design and ordered implementation plan. No member setup, role-aware work composer or membership validator implemented in this research-intake release.</p>
+<h2 id="core-strategy">Core strategy</h2>
+<p>Establish shared project memory first. Then, for an existing Multi-Agent project, define reusable roles, register humans or AI participants, bind roles to members and create separate work prompts. All persistent authority stays in the one root <code>.uai/</code>; role instructions are reusable guidance, not permissions.</p>
+<h2 id="reconciled-recommendations">Reconciled recommendations</h2>
+<h3 id="pm-01-role-neutral-create-explicit-existing-project-membership">PM-01 — Role-neutral Create; explicit existing-project membership</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/architecture.uai</code>.</p>
+<p>Create establishes shared project memory only, even with Multi-Agent enabled. Update does not enroll implicitly. Only an existing project with explicitly enabled Multi-Agent can define a role, register a member or assign a role. Off/unknown requires separate enablement or unbound advisory help; no silent change.</p>
+<p>Acceptance: Compare Create off/on DOM, output and starter inventories; test explicit enablement/cancel and unchanged protected state.</p>
+<p>Evidence: <a href="01-role-taxonomy-and-lifecycle.html#3-lifecycle-and-state-transitions">source 1</a>, <a href="03-website-pages-and-member-setup-ux.html#2-state-and-visibility-matrix">source 2</a>, <a href="06-domain-role-playbooks-and-acceptance.html#3-end-to-end-acceptance-design-proposed-not-executed">source 3</a>.</p>
+<h3 id="pm-02-ordinary-membership-is-not-an-advanced-workload">PM-02 — Ordinary membership is not an advanced workload</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/architecture.uai</code>.</p>
+<p>Introduce a sparse optional ordinary membership profile, separate from advanced workload v1 and existing swarm allocation. Zero or one member and source-read-only QA are valid. Future adapter only on explicit selection, with one authoritative roster and no fabricated write scope.</p>
+<p>Acceptance: Old canonical starter and advanced workload fixtures byte/semantic stable; ordinary workflow requires no swarm, service, Git or two-member minimum.</p>
+<p>Evidence: <a href="01-role-taxonomy-and-lifecycle.html#1-alternatives-and-entity-model">source 1</a>, <a href="02-role-memory-records-and-package-contracts.html#1-storage-alternatives-and-ownership">source 2</a>, <a href="05-human-ai-coordination-and-authority.html#6-mode-comparison-and-implementation-roadmap">source 3</a>.</p>
+<h3 id="pm-03-reusable-roles-stable-members-versioned-assignments">PM-03 — Reusable roles, stable members, versioned assignments</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/architecture.uai</code>.</p>
+<p>Separate role definition/version, human or AI member, many-to-many assignment, session, principal and task. One active assignment per task, not unioned privileges. Repeated roles share one definition; never recycle member IDs; retire/suspend only targeted bindings with task revalidation.</p>
+<p>Acceptance: Two authors and two QA reuse role versions; one person can hold two roles; duplicate labels valid; stale assignment rejected.</p>
+<p>Evidence: <a href="01-role-taxonomy-and-lifecycle.html#1-alternatives-and-entity-model">source 1</a>, <a href="01-role-taxonomy-and-lifecycle.html#3-lifecycle-and-state-transitions">source 2</a>, <a href="02-role-memory-records-and-package-contracts.html#2-records-and-schema-sketches">source 3</a>.</p>
+<h3 id="pm-04-sparse-root-memory-and-authoritative-shared-continuity">PM-04 — Sparse root memory and authoritative shared continuity</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/context.uai</code>.</p>
+<p>Reuse root typed owners. Proposed .uai/membership/{profile,roles,roster}.uai plus task-specific pickup/evidence/receipt only as needed. Shared .uai/books/ catalog/canon/terminology and volume/chapter namespaces stay authoritative, not copied into member notes. Retain relevant current knowledge, no automatic archives.</p>
+<p>Acceptance: Second QA adds no duplicate guidance/canon; only scoped pickup is loaded; shared canon updated once after review; accepted work survives replacement.</p>
+<p>Evidence: <a href="02-role-memory-records-and-package-contracts.html#1-storage-alternatives-and-ownership">source 1</a>, <a href="05-human-ai-coordination-and-authority.html#3-concurrency-revision-conflicts-and-failure-behavior">source 2</a>, <a href="04-role-aware-prompt-composer.html#4-role-domain-template-and-structured-input-output">source 3</a>.</p>
+<h3 id="pm-05-additive-revision-bound-membership-changes">PM-05 — Additive, revision-bound membership changes</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/file-handoff.uai</code>.</p>
+<p>Advisory JSON plan with project/base revision/digest, semantic operations, changed/unchanged records and review. Real apply needs authorization, safe path/hash/ref validation, current-base recheck, preview, serialized or transactional commit and receipt. Same operation/digest replay no-op; conflicts repreview; no cross-file atomicity claim for manual files.</p>
+<p>Acceptance: Wrong project/stale/replayed/conflicting operation and crash cases; hashes unchanged on reject; no implicit grants or reset.</p>
+<p>Evidence: <a href="02-role-memory-records-and-package-contracts.html#3-additive-delta-and-transaction">source 1</a>, <a href="03-website-pages-and-member-setup-ux.html#3-member-setup-flow-wireframe-and-fields">source 2</a>, <a href="02-role-memory-records-and-package-contracts.html#5-worked-scenarios-and-changed-file-sets">source 3</a>.</p>
+<h3 id="pm-06-private-access-and-hostile-input-rejection">PM-06 — Private access and hostile-input rejection</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/matm-security-privacy.uai</code>.</p>
+<p>Protect root memory, role/member data, reports, task/evidence, exports and backups using actual hosting authorization. Validate paths, bounded parsing, duplicate keys, archive limits and digests; never execute imported text or export secrets. No private URL, telemetry, browser persistence by default; verify unauthenticated/cross-project access and CDN.</p>
+<p>Acceptance: Reject hostile fixtures before write; actual GET/HEAD and API/alternate path/cache tests; approved public control remains accessible.</p>
+<p>Evidence: <a href="02-role-memory-records-and-package-contracts.html#4-validation-and-threat-model">source 1</a>, <a href="03-website-pages-and-member-setup-ux.html#3-member-setup-flow-wireframe-and-fields">source 2</a>, <a href="06-domain-role-playbooks-and-acceptance.html#5-security-browser-and-package-acceptance">source 3</a>.</p>
+<h3 id="pm-07-separate-role-catalog-member-setup-and-everyday-work">PM-07 — Separate role catalog, member setup and everyday work</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/public-surface.uai</code>.</p>
+<p>Public role catalog contains reusable templates only. Existing-project hub links Update, member setup and dedicated work prompt page. Define role, register member and assign role are distinct actions; imported snapshots are advisory. Public shell server-rendered, visible failure state, review/export explicit.</p>
+<p>Acceptance: Actual browser changes controls and downloaded content, role-neutral Create preserved, work generation changes no project records.</p>
+<p>Evidence: <a href="03-website-pages-and-member-setup-ux.html#1-information-architecture-and-alternatives">source 1</a>, <a href="03-website-pages-and-member-setup-ux.html#4-dedicated-work-prompt-page">source 2</a>, <a href="03-website-pages-and-member-setup-ux.html#6-proposed-browser-acceptance-scripts-and-boundaries">source 3</a>.</p>
+<h3 id="pm-08-deterministic-role-domain-task-prompt-composition">PM-08 — Deterministic role/domain/task prompt composition</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/handoff-pattern.uai</code>.</p>
+<p>Distinct intents Create, Update, membership define/register/assign, work, resume, review, handoff and independent report. Compose concise active-role scope, focused read order, deliverables, evidence, allowed/forbidden actions and handoff. No hidden setup, enrollment or privilege; independent reports fully self-contained.</p>
+<p>Acceptance: Same task yields distinct author/editor/QA/production guidance; stale/unknown authority proposal-only; independent report has no private dependencies.</p>
+<p>Evidence: <a href="04-role-aware-prompt-composer.html#1-intent-contract-and-alternatives">source 1</a>, <a href="04-role-aware-prompt-composer.html#2-composition-pipeline-and-trust-boundaries">source 2</a>, <a href="04-role-aware-prompt-composer.html#3-copy-ready-prompt-exemplars-synthetic">source 3</a>, <a href="04-role-aware-prompt-composer.html#3-12-independent-research-report-fully-self-contained">source 4</a>, <a href="04-role-aware-prompt-composer.html#5-prompt-change-and-failure-tests-proposed">source 5</a>.</p>
+<h3 id="pm-09-authority-and-independent-review-are-separate-from-role">PM-09 — Authority and independent review are separate from role</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/constraints.uai</code>.</p>
+<p>Actual authenticated grant intersects project policy, active assignment, task, revision and separation of duties; default deny unknown. Role, prompt, ID, hash or label is not a grant. Review, owner acceptance, application and publication distinct. Same contributor cannot self-certify independent QA by switching roles.</p>
+<p>Acceptance: QA cannot alter source or publish by role; same member/principal independence fails; authorized approval tied to exact candidate.</p>
+<p>Evidence: <a href="01-role-taxonomy-and-lifecycle.html#4-authority-model">source 1</a>, <a href="05-human-ai-coordination-and-authority.html#4-authority-oversight-and-privacy">source 2</a>, <a href="06-domain-role-playbooks-and-acceptance.html#1-book-and-publishing-playbooks">source 3</a>.</p>
+<h3 id="pm-10-file-first-coordination-and-revision-bound-handoff">PM-10 — File-first coordination and revision-bound handoff</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/matm-coordination.uai</code>.</p>
+<p>Human-assigned or reviewed claims; optional coordinator. One accountable task owner and explicit artifact base, generation, candidate, criteria, evidence and receipt. Disjoint work may proceed; overlapping/stale work requires reconciliation. No advisory lock, queue, lease or exactly-once claim; use advanced runtime only when chosen and enforced.</p>
+<p>Acceptance: Two chapters disjoint; overlapping edits stop; stale proof invalidated; replay/reassignment checked; partial results not completion.</p>
+<p>Evidence: <a href="05-human-ai-coordination-and-authority.html#1-collaboration-alternatives-and-separation-of-concerns">source 1</a>, <a href="05-human-ai-coordination-and-authority.html#2-task-lifecycle-and-handoff-protocol">source 2</a>, <a href="05-human-ai-coordination-and-authority.html#3-concurrency-revision-conflicts-and-failure-behavior">source 3</a>.</p>
+<h3 id="pm-11-book-first-complete-role-playbooks-and-actual-proof-qa">PM-11 — Book-first complete role playbooks and actual proof QA</h3>
+<p>P0 · recommended design / pending implementation and acceptance. Owner: <code>.uai/context.uai</code>.</p>
+<p>Begin with the 11 book roles in report 06, shared library continuity first. Author drafts; researcher supplies cited evidence; editor proposes; continuity reviewer routes cross-volume conflicts; production corrects approved layout; publication QA inspects exact candidate read-only, records current edition spec and observed findings. Preserve frozen text and require new QA after correction. No automatic publish or fixed example dimensions.</p>
+<p>Acceptance: Book team with two authors/two QA and shared canon; layout-only M9 unchanged; new proof independently checked; no retailer acceptance inferred.</p>
+<p>Evidence: <a href="06-domain-role-playbooks-and-acceptance.html#1-book-and-publishing-playbooks">source 1</a>, <a href="06-domain-role-playbooks-and-acceptance.html#4-eviulon-like-book-series-walkthrough-synthetic">source 2</a>, <a href="04-role-aware-prompt-composer.html#3-7-independent-paperback-qa">source 3</a>, <a href="04-role-aware-prompt-composer.html#3-8-layout-only-correction-separate-production-authority">source 4</a>.</p>
+<h3 id="pm-12-extensible-catalog-localization-and-end-to-end-release-gates">PM-12 — Extensible catalog, localization and end-to-end release gates</h3>
+<p>P1 · recommended design / pending implementation and acceptance. Owner: <code>.uai/test-plan.uai</code>.</p>
+<p>Use 36 proposed reusable role seeds from report 01, 11 book roles first; custom or specialized roles with stable IDs, not mandatory team. Four-locale accessible server shell and actual browser acceptance; expand media, research, education, business and software after book MVP, with code checks only for executable work.</p>
+<p>Acceptance: Actual locale/mobile/keyboard/JS-failure tests and semantic downloads; book acceptance before expansion; no software defaults for prose.</p>
+<p>Evidence: <a href="01-role-taxonomy-and-lifecycle.html#2-role-catalog-36-reusable-templates">source 1</a>, <a href="06-domain-role-playbooks-and-acceptance.html#2-additional-domain-playbooks">source 2</a>, <a href="06-domain-role-playbooks-and-acceptance.html#6-book-first-roadmap-measurable-release-gates-and-owner-checklist">source 3</a>, <a href="03-website-pages-and-member-setup-ux.html#6-proposed-browser-acceptance-scripts-and-boundaries">source 4</a>.</p>
+<h2 id="reconciliation-and-boundaries">Reconciliation and boundaries</h2>
+<ul>
+<li>The reports are independent research, not source patches. Their public-source observations are report-time claims; synthetic examples, IDs, schema names, tests and acceptance states are not verified production facts. No new role or membership record becomes canonical solely through this intake.</li>
+<li>Preserve existing 43 project type IDs. Report 02's illustrative <code>books</code> compatibility token is normalized to the actual <code>book</code> project type when implementing; <code>book.*</code> role IDs remain proposed role identifiers, not project-type IDs. Use the 36 report 01 seeds; report 06's optional education reviewer is initially a <code>common.qa</code> specialization, not an automatic 37th seed.</li>
+<li>Reuse existing <code>.uai/books/</code> ownership and paths, not report 02's illustrative <code>.uai/library/</code> tree. No second root or copied canon. The suggested <code>membership/</code> namespace is a proposal; reconcile with the existing ordinary/advanced roster contracts before implementation.</li>
+<li>Multi-Agent may be set during ordinary Create, but no role fields, member files or identities are required or generated then. Role/member setup is an existing-project action only when Multi-Agent is explicitly enabled; an unbound public template is guidance, not a bound member or permission. General single-agent work remains separate.</li>
+<li>An advisory snapshot or plan is not a verified project state or actual authorization. One person may hold multiple roles; review independence derives from actual contribution/identity, not role labels. No credentials in exports. Do not require a hosted runtime for ordinary collaboration.</li>
+<li>Retention: preserve useful current reports, necessary attribution and evidence, protected source and accepted work; forget obsolete duplicates and superseded facts after review. Do not create archives, another wiki, or a new backend automatically. UAIX already uses the protected docs area; no-backend projects use private <code>.uai/reports/</code> on demand.</li>
+<li>Book examples are synthetic, including C7/M9/P2/P3 and Volume XVI. Never import example canon, manuscript metadata, names, edition dimensions or role assignments into Eviulon. No Eviulon modifications.</li>
+<li>Future canonical file contracts, naming, ID/version rules, JSON canonicalization, apply/recovery semantics, authorization adapter, role catalog localization and scope granularity require explicit review and testing. Current UAI-1, closed starter archives and advanced workload v1 stay unchanged.</li>
+</ul>
+<h2 id="ordered-implementation-roadmap">Ordered implementation roadmap</h2>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Deliverable</th>
+<th>Gate before next stage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Inspect native source and existing workload/memory schemas; agree ordinary role/member/assignment contract and owner mapping.</td>
+<td>Role-neutral Create and unchanged existing canonical contracts; no ambiguous authorities.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Public role catalog, existing-project hub and server-rendered member action shell.</td>
+<td>Existing Multi-Agent gating, no role picker on Create, zero/one/repeated member cases.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Local advisory member delta preview/export and deterministic role-aware Work Prompt Builder.</td>
+<td>Explicit base binding, preview, no hidden writes/grants, private fields excluded from public URLs/storage.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Reviewed receiver apply/validator and manual coordination; task ownership and revision-bound receipts.</td>
+<td>Safe paths, replay/stale/failed apply, authorization and recovery tests; no invented transaction guarantee.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Book vertical: author, editor, continuity, research, proofreading, translation, illustration, library, production and independent publication QA.</td>
+<td>Two authors/two QA, shared canon once, exact proof verification and unchanged manuscript on layout-only work.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Real browser/security/locale acceptance, documentation and discovery, then other domain playbooks.</td>
+<td>Four locales, mobile/accessibility, real downloads, production/CDN access checks. Canonical format changes only after reviewed version transition.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="owner-routing">Owner routing</h2>
+<p>Open the relevant typed memory owner first; open only required report sections afterward. All full reports and their derived HTML reading views are private under this directory. The exact Markdown source is authoritative as research evidence; the register is the current integrated design, not a grant or executable policy.</p>
+</main></body></html>

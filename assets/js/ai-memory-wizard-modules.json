@@ -1,0 +1,3104 @@
+{
+  "schema": "uaix.native-memory-wizard-module-map.v2",
+  "generated_by": "scripts/import-public-assets.mjs",
+  "source_sha256": "91f341a9e2544a884d89359a199ddafff61ec536a819e92c144a93aaa25d79c9",
+  "native_script_bytes": 855064,
+  "physical_function_count": 472,
+  "modules": [
+    {
+      "id": "controller",
+      "delivery": "initial-module",
+      "asset": "/assets/js/memory-wizard/controller.js",
+      "bytes": 40575,
+      "gzip_bytes": 7168,
+      "sha256": "8d8354766c2b99aeeba4ade88e7ab89a41b5b4afea71415dee7c994aac4bbb6d",
+      "functions": [
+        {
+          "name": "downloadText",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 444,
+          "sha256": "f0d55b41c358def010fe94c8f86d775952586e9abc67dcff7f27ef634b035e50"
+        },
+        {
+          "name": "writeClipboard",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 342,
+          "sha256": "a9935ff7a46d3a8792a4cc1dfa53245d67cc2caa419d8e3ce855ac0e32075014"
+        },
+        {
+          "name": "fallbackCopy",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 478,
+          "sha256": "fca78b3a6331df015f239cfcaa152602d52319a36449ac99dfa6ae87cf3977e9"
+        },
+        {
+          "name": "populateWizardCatalogOptions",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 787,
+          "sha256": "e7523b5ff70e9d90f72bbf2d083fb4fe6fb2602115bd62d5b52e1679cb08d1c0"
+        },
+        {
+          "name": "applyWizardInitialLocation",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 1005,
+          "sha256": "44f90770bfdd6ac9dc444c4d2f86cfc7aae4b9a805c4b519371bfd2e0c40852d"
+        },
+        {
+          "name": "bindWizardStateControls",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 6259,
+          "sha256": "0076104f124e9ed828c23b6099e4a3c1bc27e3352aca42d6292b9ffee16905f2"
+        },
+        {
+          "name": "bindWizardArtifactControls",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 11805,
+          "sha256": "d5947ebc8a4dd5d820e4c0419a4b52f7a3070a3a56b442141279cfe252a35770"
+        },
+        {
+          "name": "bindWizardMemoryDownloads",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 4879,
+          "sha256": "b0d813bc324abb2d08c554fed1aecb3a860599bf112771cfd302118c2f0f28fc"
+        },
+        {
+          "name": "bindWizardPlanDownloads",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 2446,
+          "sha256": "b7cc99141f4378555bdd5c82619a115cca481dd3da5b37c20658920b5746f3e3"
+        },
+        {
+          "name": "uiStringMap",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 154,
+          "sha256": "be84a1e2c52f614690f816c959638f804f6ada57ce097b85f7f89bf08cc3be15"
+        },
+        {
+          "name": "uiText",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 188,
+          "sha256": "ed78658fe66565dae9fc278693d13ce7dbd21be847117af68cfa98b3b1bcf724"
+        },
+        {
+          "name": "uiPhrase",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 533,
+          "sha256": "b2da5bd06723dc3a7055fdd66f82cc34cc0f48f2e2c338dc4d91155daa40bb83"
+        },
+        {
+          "name": "uiFormat",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 247,
+          "sha256": "a35fe9944be9901d3ce4878a2153aa0826e1a37805df831de589c82524d7e6b7"
+        },
+        {
+          "name": "displayTitle",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 88,
+          "sha256": "9f3f3a700ad6f70db5df12de18d36b526c017a4f2979602957461a8c6764c295"
+        },
+        {
+          "name": "storedAnalytics",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 189,
+          "sha256": "4a8a5ef638b4d65b8c290004b598696381e91a2baa6eeff6393e0ee3c89020a5"
+        },
+        {
+          "name": "trackEvent",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 780,
+          "sha256": "b19f9261617039f0cfe23ed5ef882d12e878497ee7c3719f59b6415d213d9316"
+        },
+        {
+          "name": "invalidateReview",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 199,
+          "sha256": "2c9e41517f2742b57885e661699d7d77d1a46726687c7e30a9f1d8cde3cfb5bd"
+        },
+        {
+          "name": "bundlePayloadKey",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 181,
+          "sha256": "800fa5db6426e111932d6134fedc9e9d838709e8bbbb52641429b9719ddd7363"
+        },
+        {
+          "name": "bundlePayloadReady",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 318,
+          "sha256": "ca2321620b099e6ab46e6876c17c36e52ef777fcb75b822a1a55061cf1aad345"
+        },
+        {
+          "name": "checkedClientPayload",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 1957,
+          "sha256": "2587928b3cd732802191df7075a00b877e8e855881b2123d8a753f3610922338"
+        },
+        {
+          "name": "setPayload",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 577,
+          "sha256": "75be12d6f7fbd36db6564795d99b6ae7fc435d0cef28a4e503515364bb727764"
+        },
+        {
+          "name": "checkedBundlePayload",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 1297,
+          "sha256": "18dbaf9b5d469201c8d9079bedce3fb70fa5c5e42bfafcb47b6a5b8420f20426"
+        },
+        {
+          "name": "loadBundlePayload",
+          "asset": "/assets/js/memory-wizard/controller.js",
+          "bytes": 2452,
+          "sha256": "70919ae8986f484721af573ac076975525a64aa9ce52369271d2b2dd2dffca97"
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "delivery": "initial-module",
+      "asset": "/assets/js/memory-wizard/model.js",
+      "bytes": 201460,
+      "gzip_bytes": 38620,
+      "sha256": "92bcc2e6775ab05768fa2d6d132923a356453bf477d619d8096d3004c5ae7949",
+      "functions": [
+        {
+          "name": "slugify",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 180,
+          "sha256": "fa5a390e5b7c26859dce32f6ba4f8f86f6aa6b4dfc0b1ac9ae710fd78aab872b"
+        },
+        {
+          "name": "byteLength",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 222,
+          "sha256": "b5542ce1d2d995a519f9258960fc1fc13ea65a00725d131511a9fe9491a6cb6c"
+        },
+        {
+          "name": "titleFromValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 203,
+          "sha256": "75af0464f51a032adb6a4b12c44da30f387e0c42c25ee916e4f4dba2f09da946"
+        },
+        {
+          "name": "isWikiArchitecture",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 188,
+          "sha256": "e02e76e17bb4da25c515a71c3fb04acc50ef6f4f05f87d6e6c4f09ad8ed07e48"
+        },
+        {
+          "name": "isMatmArchitecture",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 96,
+          "sha256": "8a5b72084b582c0a561126c35b1940c85a3d89cb68cbaf4236095f24f206cd8f"
+        },
+        {
+          "name": "isLocalDocsArchitecture",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 107,
+          "sha256": "720e1d9689b7d2875e22c88982035d605b347dfee4b23980f2a043cba66c7bf3"
+        },
+        {
+          "name": "packageTargetLabel",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 176,
+          "sha256": "a50ac166c34ed8d3fc3f0d292c1943d6db247962a26703802c15c48647685c03"
+        },
+        {
+          "name": "defaultPackageTargetForEnvironment",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 360,
+          "sha256": "22493eb8fcd7faa8900dc4f7f52057b04952ea8216bce38a76771d5aa011d19a"
+        },
+        {
+          "name": "packageTargetValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 263,
+          "sha256": "d0a2fae5ab3470f2372c7c9528aa7c1143fc53e9d6bcd757ab56862583fa2a18"
+        },
+        {
+          "name": "packageTargetRequiresPlatformEvidence",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 242,
+          "sha256": "3cd543c793d3c301c44407d3c552ff424df5cca42f4a25cc0e403e22b6bc3ad9"
+        },
+        {
+          "name": "packageTargetInstallabilityChecks",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1206,
+          "sha256": "5ba784a5017d079bc018451010b60674be7a8473f22099c7e4f6e9da4b639ef6"
+        },
+        {
+          "name": "packageTargetGuidance",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 593,
+          "sha256": "5c4793733827ce1b058bbd2e1f6782c789680a0a232f3e61509344beb28cfa3e"
+        },
+        {
+          "name": "platformValidationEvidenceValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 231,
+          "sha256": "f6a753f17cfdc7485d06107eeae5455bdacd1893bad5b49aaa4447655a2479f4"
+        },
+        {
+          "name": "normalizeLongTermStorageMode",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 203,
+          "sha256": "8b30aa871c6726ce1704c21c3efe542f086b247df79ac470a6d1f4b919387bf3"
+        },
+        {
+          "name": "longTermStorageModeLabel",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 131,
+          "sha256": "723cfaa81a2f69cfda0e139ae90d5ce7dcc679fcb45caf1fc10493561432ae18"
+        },
+        {
+          "name": "longTermStorageModeFolders",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 760,
+          "sha256": "8727dfdefbd0f1163417521bff0ce1138dcbf6fb8c1a7973d89e5e4733c26295"
+        },
+        {
+          "name": "activeMemoryReorganizationSteps",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 304,
+          "sha256": "e9888465b7123e14ab9f18e9e811effb866317c51e439a123aa1f08411534905"
+        },
+        {
+          "name": "isMultisiteWorkspace",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 104,
+          "sha256": "53a3011a2bafba3bb234d4c33052bae804b0abf726f84016751f39b4f6c626c6"
+        },
+        {
+          "name": "isVisualStudioSolution",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 109,
+          "sha256": "ea91b45f49147cb8fdd1051d296782480eb6a0d95077d60c0f8bf99b2cd8783a"
+        },
+        {
+          "name": "workspaceSetupGuidance",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 428,
+          "sha256": "97c1a399b61021f654fe84f08db0e255c1d78c1aff2470ce0fe2d6c88a9b5036"
+        },
+        {
+          "name": "principlesTraceabilityGuidance",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 83,
+          "sha256": "41d25e34b199b589d19a8f61d2a3f7e1228c30691c4c68832903b17f0df885bc"
+        },
+        {
+          "name": "visualStudioSolutionMembershipGuidance",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 91,
+          "sha256": "b4a6a10dd0acd3bf05cae7973c298483e75b98916da79ea933d4b0dae6c8602f"
+        },
+        {
+          "name": "visualStudioSlnSolutionItemsExample",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 579,
+          "sha256": "72dbcbea80fef7e00befb6a109cdea0a6dd5dc09b9ce9bd93ddf1d4f5a1ba3e8"
+        },
+        {
+          "name": "workspaceTargetPolicyGuidance",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 273,
+          "sha256": "e75e11083fcf5e9daa07171db046bd74c0d9a3de131fc1067f8992cee3401c67"
+        },
+        {
+          "name": "llmWikiWorkspaceStrategyGuidance",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 293,
+          "sha256": "6a18e3ea74861d3e183fe0c08b11077fb1a7f6850c598de47c4fccf0508d6b07"
+        },
+        {
+          "name": "isMultisiteIndexTopology",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 107,
+          "sha256": "51b7a9fdddf3dfdc73dc7bb5c4e1df4cef6c66283d1a73667cc3d1901d93c7c4"
+        },
+        {
+          "name": "llmWikiIndexTopologyGuidance",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 176,
+          "sha256": "2cd8561951d56d89be9651627dccf30f141b521af27dc7baeedae15a47fabd97"
+        },
+        {
+          "name": "oneLine",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 165,
+          "sha256": "a193bdddbd4584151706f18060cce4f93b33e0f5606a12c5b116b6bec6767311"
+        },
+        {
+          "name": "paragraphValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 240,
+          "sha256": "1e93a703310881372b168e64c47949b37eeaf37ef9a68cada511f9975f4971d6"
+        },
+        {
+          "name": "placeholderOwner",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 245,
+          "sha256": "b71e35cb9c25e88b935f0dc1f9a83755201734be11f355ff3cd4ba24a43e01af"
+        },
+        {
+          "name": "isWizardState",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 386,
+          "sha256": "3b048fab7dc42818b5ea23aff01bd826fcd9f3325dafdc902eec24069c6f5392"
+        },
+        {
+          "name": "createWizardState",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1095,
+          "sha256": "4bba322f6696138a1aae288d2c0ae6fd07ef55efef982a1f20abeb4f25dfa8c4"
+        },
+        {
+          "name": "captureWizardControl",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 500,
+          "sha256": "1baa3053e0b2feb880ab3a0d236bfc763484b5c83657cc9d439da2b5f0c11222"
+        },
+        {
+          "name": "setPresetValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 323,
+          "sha256": "d9da1573b23adeab9c44d8104e3083a5b4ff1810b10130181947b8346c032ccb"
+        },
+        {
+          "name": "loadCompletePayload",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 2726,
+          "sha256": "30c68a47783ad3e8b3950816e3f09eb6fcc9dce6668fcaa43882b3e0c3c9640b"
+        },
+        {
+          "name": "multiAgentWorkloads",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 224,
+          "sha256": "f934354e6cd561d5145a143c00c59e32e0a50068b8f968223cea712c851f2d89"
+        },
+        {
+          "name": "multiAgentWorkloadById",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 171,
+          "sha256": "c127af41b50877ee2f011b8b3d7982662d786b11be1f6011938a3a261df7ab29"
+        },
+        {
+          "name": "multiAgentWorkloadClass",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 110,
+          "sha256": "18630cbcfe8cbfca4d05bebe7c16dd9b32e3c67eeb5938e3ba44dde4c473e6db"
+        },
+        {
+          "name": "multiAgentWorkloadEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 114,
+          "sha256": "249da9a69033887a42fea93b7710a1b0900ebebced17eccf96526caaa1268444"
+        },
+        {
+          "name": "npcWorkloadEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 161,
+          "sha256": "4a3582b780853b52c7b8c35401c719b50cc1370fd2087ec5af50742611420b16"
+        },
+        {
+          "name": "swarmRuntimeEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 189,
+          "sha256": "dfa3d05adf71d31a7e24c9c60418b0928faea28c49025b1d5eb75a5fd2b60f41"
+        },
+        {
+          "name": "requiredSurfacesForWorkload",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 321,
+          "sha256": "a3843e671413c86b504ce485896b1c6ea7aa34baca09d3919027670fc8fada1f"
+        },
+        {
+          "name": "surfaceLabel",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 244,
+          "sha256": "50176cd11583a3c1988332a84459d29e25c2adea1ffa7f94833700424f833d06"
+        },
+        {
+          "name": "parseJsonArray",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 241,
+          "sha256": "8a62c7c8d8bc15fb0b3bf41ca59cb0e116cb59b6527a4aefd7b4593965d128ce"
+        },
+        {
+          "name": "jsonArrayField",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 88,
+          "sha256": "3f334d628a8b398cd90b64234bd43a4a6c1d6c5cbee69e097f72a035ac631d99"
+        },
+        {
+          "name": "setJsonArrayField",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 132,
+          "sha256": "e197c91a793d94dc5d62a03202eda2513cbe1b9cc62ab89991d402a186177c2a"
+        },
+        {
+          "name": "splitConfiguredValues",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 181,
+          "sha256": "132cdece6489a2c08a57516154d2c30184a41e33e45d8d2def3b5642e1c9faaa"
+        },
+        {
+          "name": "normalizeAgentRecord",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 832,
+          "sha256": "559b0ce95a9b671f54f54dfa84316a9ae6be90c3170d8d119b2071d0370c0158"
+        },
+        {
+          "name": "normalizeTaskRecord",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 592,
+          "sha256": "b9550ac3225789e8d2214c79f3aa9a7e521a01bd27591a38c4b90c29e3460e60"
+        },
+        {
+          "name": "agentRoster",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 116,
+          "sha256": "3243d37969d443becb30fe85a828ed34b0078c563db5ded72ee86f512123743c"
+        },
+        {
+          "name": "workAllocation",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 121,
+          "sha256": "2ccdf7ab7385a6750e6ad65c165e799e6399132595544736944a3d8437797a8f"
+        },
+        {
+          "name": "blankAgentRecord",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 463,
+          "sha256": "33d87b861bbd5f3c21937f61fb6a68e4ee410e4f3cab2777e22fd57ff06e6b5e"
+        },
+        {
+          "name": "blankTaskRecord",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 304,
+          "sha256": "2a95304636db27ab9f68b258fdf271b0f790cd2962cca4e2c5ff620760bb79d6"
+        },
+        {
+          "name": "seedMultiAgentDefaults",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 549,
+          "sha256": "ed85c07844d15fd10eac23a3a82f25d0af2024a195c5da6c763c4b2c20f6ce65"
+        },
+        {
+          "name": "updateAgentRecord",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 434,
+          "sha256": "f8977cd8d27f6b62c4112c11e5b1573baadc9e2342ee766d34f600033df3144a"
+        },
+        {
+          "name": "updateTaskRecord",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 445,
+          "sha256": "df7b43e7af5387aaa648293180356e4309d7ae34542666e97704a1a0a80a123e"
+        },
+        {
+          "name": "mutateRepeater",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1332,
+          "sha256": "7f2cdd7497018162f6d3528048dd84690de6e2d91206a62860d28c9050a7c4e0"
+        },
+        {
+          "name": "currentBundle",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 271,
+          "sha256": "54d510422911c68e9228e96f8dc9360756d3ed1ed8ec4047026dc9d1440f1721"
+        },
+        {
+          "name": "fieldValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 202,
+          "sha256": "66ef44561e576320ffaad7dd326ccff51e0af6a10a3198a166aff761692396d7"
+        },
+        {
+          "name": "checkValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 222,
+          "sha256": "1f607f7f7636c2fe18f47adbdb3bac351cc8b202dd8f64f251905133c092941e"
+        },
+        {
+          "name": "codingStandardProfiles",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 247,
+          "sha256": "bf3fab811a884596873ae492cc93ddf449b121555de3568b872730e2ee88d121"
+        },
+        {
+          "name": "codingStandardCheckName",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 144,
+          "sha256": "dd911520a28266f12edcd61df247279eeb757ebdc8680bb3cda9c5fd0cb3d58c"
+        },
+        {
+          "name": "selectedCodingStandardProfiles",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 640,
+          "sha256": "02e8bf38901c06762070c0d66f4fd57e45e1a8c3ebdf8a936874b1911753253f"
+        },
+        {
+          "name": "packageFamilyId",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 157,
+          "sha256": "a31d0dba4d333ce3adfc1d8389e550eeb2ef7052a7e9d360f67871fef80310b2"
+        },
+        {
+          "name": "packageFamilyName",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 165,
+          "sha256": "0ac580482c264fb6a3f348b0ca7cdc891fb721a7bff4bf84987feb1beb579d37"
+        },
+        {
+          "name": "isNonProjectBundle",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 120,
+          "sha256": "ab3c53640eb88ce112a1de367910d5f22b6b068bbcaa06cbc44fed13d74b0af1"
+        },
+        {
+          "name": "nonProjectUniversalRequiredFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1643,
+          "sha256": "97b7585f90e428ee3fab9313bba730333e967b28ef1b2b3ba3da0613bf368ad4"
+        },
+        {
+          "name": "requirementRules",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 6094,
+          "sha256": "a0dc49facba43d84418981800bb37a217821b3443068b5f7573b66bdda521f81"
+        },
+        {
+          "name": "requirementSignalCheckMap",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1275,
+          "sha256": "aab1511fe22622da2a852eed3b8b6e6cb01f638a85ad2a03942da57d12174ab0"
+        },
+        {
+          "name": "pushUniqueSignal",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 387,
+          "sha256": "b545eeabef787158c008ef5c3b7b15f5e2cf9c5428e611f580659ddb476d6643"
+        },
+        {
+          "name": "textImpliesCodeLikeArtifacts",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 284,
+          "sha256": "45b5104e1ff6a3db8de1faa095d2a149ce18a3a4408d025a48e43dd961ba96d5"
+        },
+        {
+          "name": "detectedRequirementSignals",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 2740,
+          "sha256": "6e3a2637cacc6c7e701eb609e3126f25cc45ba543846afc45d23f25f40b0980d"
+        },
+        {
+          "name": "signalIds",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 207,
+          "sha256": "10ee11993577feade52afd4ac99403a044d9af043e92ede6af2c281babc344bb"
+        },
+        {
+          "name": "codingStandardsRequiredForBundle",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 272,
+          "sha256": "09d8e5e8a16c568af58dc9a0afdb3481a77cbe3e4c599bec0c6512df520129ea"
+        },
+        {
+          "name": "nextRecursivePromptPath",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 93,
+          "sha256": "a70e4b4559a55788d96be0e158da122c701637d2f70e69b098b5bcaa1e46343f"
+        },
+        {
+          "name": "nextRecursivePromptProfileId",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 97,
+          "sha256": "a58db918a1102c6616cc2a907974faf4e535e75cfb251e9897f91f45ce42bd4a"
+        },
+        {
+          "name": "nextRecursivePromptRequirementRule",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 92,
+          "sha256": "36a445faabf66f707bb6857cc19a6b166aa5821124fb3f26166baf9e05dcfd10"
+        },
+        {
+          "name": "nextRecursivePromptOutOfScopeRule",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 91,
+          "sha256": "cb0d4e4c13749d4736cb98b25f611f38dc468ff01431d57aa271ce1005fab39b"
+        },
+        {
+          "name": "nextRecursivePromptRequiredForBundle",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 138,
+          "sha256": "5046a8131e68868a3306f43309fbbea72ece5a5cbae694f8a09419f64efb3dd9"
+        },
+        {
+          "name": "personaProfileRequiredForBundle",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 378,
+          "sha256": "0b0a56b7a249a14769017453a53149d4502aff90f3677843ac2797d4f16fc7d1"
+        },
+        {
+          "name": "advancedPersonaContract",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 231,
+          "sha256": "c804f6eefb387d9aa21e28ce27b4e95b0e2523fa615a4e72b270a7cd8d7898ff"
+        },
+        {
+          "name": "advancedPersonaContractArray",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 185,
+          "sha256": "c466da011923223a74101396cfd564cd1b567c59d18a792cf67c471d239bd14d"
+        },
+        {
+          "name": "advancedPersonaPackageAuthorityPolicy",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 203,
+          "sha256": "40062e421fdc5fa5d6e30a40731008b69041a1e5ae062da8eea46f896090c86a"
+        },
+        {
+          "name": "packageRequiredAuthorityInputs",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 381,
+          "sha256": "c5a15075b3424ba0c7bb556936e5438b17b61dd7f01bc6fb37d5cdffbbdeab8f"
+        },
+        {
+          "name": "packageRequiredAuthorityInputError",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1478,
+          "sha256": "f9f5ba3ad3e149784378985c53f6c9e8083419f16c7c734c495aac385b63bcc9"
+        },
+        {
+          "name": "packageRequiredAuthorityRecords",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 924,
+          "sha256": "e171c34925a4a1688997fde2f54a49b03ff1d56ca4318813a978b987359e581e"
+        },
+        {
+          "name": "packageRequiredAuthorityMetadata",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 172,
+          "sha256": "67893748564e5a8c9a4a3332f5164240fefa1e0064a5610a6a2d9d4d79e7aa8a"
+        },
+        {
+          "name": "packageRequiredAuthorityDeclarationText",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 533,
+          "sha256": "8ef0041d70fc99b929ce20393aa98da6b46a0f0a60452253c8297678f31ba237"
+        },
+        {
+          "name": "advancedPersonaRequiredFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 120,
+          "sha256": "bb8d0e61025d63386b53508a14416735ea622422b5ee241548fe158850246c62"
+        },
+        {
+          "name": "advancedPersonaProfileRequiredFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 111,
+          "sha256": "956043a320b336776e2dd0e0387ff1bf3267e415899a992d7621b3ea3eec90c3"
+        },
+        {
+          "name": "advancedPersonaEvidenceFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 115,
+          "sha256": "69c73cf28b634b856e82cecb4436e0916b8518ad4c4702e19f797fc54691ba7d"
+        },
+        {
+          "name": "advancedPersonaPopulationStates",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 117,
+          "sha256": "fd088d6bc90fb9db83c31691bd71111dc570d0a0ab2fdc54f4c95e204093b972"
+        },
+        {
+          "name": "advancedPersonaPopulationStateContract",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 186,
+          "sha256": "e72eed19ef2f7e70f82073679c389f1abc8f523ca9cc3842cc3d10d05136b519"
+        },
+        {
+          "name": "advancedPersonaSourceExcerptRefContract",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 370,
+          "sha256": "d2b5a05e7835c96aca29611cda8a33c189e47060ed3b065e514b0ea6cfb9955b"
+        },
+        {
+          "name": "advancedPersonaDepthDimensionKeys",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 398,
+          "sha256": "1e2e80038afee170306a4c307c858798466bdb198596a455d53c5733865fd86e"
+        },
+        {
+          "name": "advancedPersonaIdentityDimensions",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 2559,
+          "sha256": "719ca383e6bfdea55632b6c90dc92c56dd3c754527ceb2cdb287aa19bf966b40"
+        },
+        {
+          "name": "personaDepthValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 305,
+          "sha256": "754cf6088ecae9ca4b08fabe6604fc4fdda6bba37803eb7d86b188b7237eb388"
+        },
+        {
+          "name": "advancedPersonaDimensionForPath",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 202,
+          "sha256": "523d7d3ef52c9a1e47eec8612b20b05d84b7e40124905a1f32a8b00a65e87d69"
+        },
+        {
+          "name": "advancedPersonaIdentityDimensionValues",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 751,
+          "sha256": "aefd69f9cca9eec2bf44d7bf94fa10e394b5db000a219aa5b60c0b5ca34e4795"
+        },
+        {
+          "name": "advancedPersonaPathRegistry",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 4975,
+          "sha256": "e2d8fffd9fbdb570b3ae640087e6a9363f9264d0b340059d10db1144eaecf42a"
+        },
+        {
+          "name": "generatedFilePolicyPathFields",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 2640,
+          "sha256": "ab869e3d85f5f0e91b849cb5b17edf0974282fabc42821d1ce5e46b4b780be2b"
+        },
+        {
+          "name": "codingStandardProfileLabels",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 238,
+          "sha256": "1e03e7c179e3648ff749d3231394483395b7675891263d4fde52f8b58170cce9"
+        },
+        {
+          "name": "codingStandardProfileSummary",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 193,
+          "sha256": "1eb90668e694c0044dce3ea8982d3e1b819323f5edbdce77b2024ca09b803120"
+        },
+        {
+          "name": "codingStandardProfileRequirementLines",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 588,
+          "sha256": "63aff2faa4951edaf963e61231ace4abc2a6cebe73567c922a4414e21fa352fd"
+        },
+        {
+          "name": "llmWikiEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 336,
+          "sha256": "9ad00a82f7831f28a0faf624a327411309ef56c0db82d57913b59916cbc2f25c"
+        },
+        {
+          "name": "longTermMemoryStorageMode",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 703,
+          "sha256": "88fbfa0a531a2c016fa3068bb5ebffe25bfaa51facf59438648f905cb54b5489"
+        },
+        {
+          "name": "longTermPointerLedgerEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 160,
+          "sha256": "a6d4ce96d63959b0a6093843c0a52eaa824abaa22bb32b4346005847eb53eb12"
+        },
+        {
+          "name": "longTermPointerLedgerRequirement",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 90,
+          "sha256": "51a21beb4f1a4e99a5593566e2505a309d5177afebb0782696f48aad32c1eb30"
+        },
+        {
+          "name": "longTermPointerLedgerOutOfScope",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 89,
+          "sha256": "75140b62c92215d2b1ae849f98282e863a318dd6ee126eb5ee7031b39e1e4d20"
+        },
+        {
+          "name": "agentFileHandoffEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 101,
+          "sha256": "b4f96589f9735157559798736cd766f41f22a3b52c4ced20b5eabd94181a4d49"
+        },
+        {
+          "name": "workingLoopEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 90,
+          "sha256": "9b878b56cd9d7382da900448500b08e365038ecfd35711f8b30cd372962f9be6"
+        },
+        {
+          "name": "followGoalsEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 90,
+          "sha256": "70dd4c2ef233d14869349e152950734ad8fa11fd9fe809b20e4d2b05ba056c39"
+        },
+        {
+          "name": "followGoalExportJsonEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 85,
+          "sha256": "0c19a08c7dd1fb2a5541ce1b429d7a9256eae37a1f7a252fc27bda2e83ad3c30"
+        },
+        {
+          "name": "visibleNextPromptUsesGoalMode",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 567,
+          "sha256": "c7f97de2a28d57a422b03c2b9a77f199b17111b0ef87a9de47added92678a758"
+        },
+        {
+          "name": "followGoalMode",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 257,
+          "sha256": "f107c6c29c3056fe11c7d8ee3a3e5982e0026c6425233d880b7030c2894d202e"
+        },
+        {
+          "name": "followGoalModeLabel",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 326,
+          "sha256": "d133625b8cfb0ac748041f7fc8dc52ea2b2705fa5d3824a6adce43067bd16c1c"
+        },
+        {
+          "name": "splitLines",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 270,
+          "sha256": "961c6ec9fa4ba050638e0ed1b3157b5ffcdc6a8982058a600abb11c805b1000c"
+        },
+        {
+          "name": "followGoalReferences",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 728,
+          "sha256": "afb47e359f223d53ce33552eb676aad7368579b6e524deeb02ed39f38f65e564"
+        },
+        {
+          "name": "followGoalReferenceReason",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 702,
+          "sha256": "65e6c28a319b47f78b188a37f7cc0baa93ff6903ff30df8be432c5d4af20499c"
+        },
+        {
+          "name": "followGoalGoalText",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 106,
+          "sha256": "72c25711f25ede9e4f6cbad6781c6032bfbefe8f209a475f99bedc8bae766dbc"
+        },
+        {
+          "name": "followGoalSuccessCriteria",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 277,
+          "sha256": "d7d2c958a177631c7d440f697ad689c6b88aea87b0f785c35ddf2bd60958c203"
+        },
+        {
+          "name": "followGoalConstraints",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 461,
+          "sha256": "34eb447e0e9611ffbf22606d319dc223c8ed75f94b4a2189222e0a71b2dffa39"
+        },
+        {
+          "name": "followGoalVerification",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 347,
+          "sha256": "a039a70c6be3ca487d51d93a8650f2211a8d76520913eeab5394a5bb3b2556f6"
+        },
+        {
+          "name": "followGoalCodexCommand",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 148,
+          "sha256": "7fe60e730adc816eef1142639338cc10baf56327c1925c5d492a271bd8d0cdcd"
+        },
+        {
+          "name": "followGoalResponsesPrompt",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1123,
+          "sha256": "7717cf6ec9688a351e50d33137794aea14f8dc13f42d03c840bc807c9c487c7e"
+        },
+        {
+          "name": "followGoalSuggestedNextGoalTemplate",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1080,
+          "sha256": "c318c21827a8ff9d3467ed660e9337dfba998585d2b075b949dd9c540e2fedc2"
+        },
+        {
+          "name": "buildFollowGoalOverlay",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 3182,
+          "sha256": "237e270bee5659fe5db4d05af2909cc2c6b8e8fdc244d4697c75b8c6e98ae23e"
+        },
+        {
+          "name": "hierarchicalGoalMemoryEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 113,
+          "sha256": "57ee5cfb910643f300740777746765920784395d0de2b8a851cb4931c3bb589c"
+        },
+        {
+          "name": "hierarchicalGoalMemoryFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 182,
+          "sha256": "02e962c0e5b002ec0f84c7dedc89b61aef511614ee4de4e005391cec41332c7d"
+        },
+        {
+          "name": "hierarchicalGoalMemorySourceFiles",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 497,
+          "sha256": "80a8bbc144d9584c9cd54edefe9fbe9c9ea4004d82731dd57fba55bf9cfc2c1d"
+        },
+        {
+          "name": "hierarchicalGoalMemoryReviewPolicy",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 155,
+          "sha256": "79179a8f474207fed6ca9c8d8d811e273acd5c908aeeea8eec9a8c796d854f57"
+        },
+        {
+          "name": "hierarchicalGoalMemoryContextPackTarget",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 171,
+          "sha256": "c8c1ea771b2d0a62610efcc00424373e1ae4b684cac3c2c01997f52390f67349"
+        },
+        {
+          "name": "buildHierarchicalGoalMemoryOverlay",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 3226,
+          "sha256": "bce5352463fe678254eb1ac86dc6588c2d54e3a4c528cd4757580aae61944bca"
+        },
+        {
+          "name": "agentCommunicationEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 267,
+          "sha256": "ed2de37d6d180359e6febc90568e21f85c3715bd8db3db1f9c7f296850c83505"
+        },
+        {
+          "name": "capabilityAdaptiveEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 167,
+          "sha256": "51f35435c24ba8effda4c25b0c87c2868a3e0564fae1099c6a7d915dff96e322"
+        },
+        {
+          "name": "agentCommunicationDisclaimer",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 124,
+          "sha256": "8c9c8332b63e8326b682763c6e63cb7df152bc7611e9d29b4da6f55c0c6aca49"
+        },
+        {
+          "name": "agentCommunicationSupportBoundary",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 91,
+          "sha256": "7efc6c8f74f9b2d63ca5b365200b4eeb1c2a24ed25250d1ebb57a42af0f25bd6"
+        },
+        {
+          "name": "capabilityAdaptiveCarcinusBoundary",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 92,
+          "sha256": "f427d84d13d64902cc9f6349fe2ad3bb89574ac1703e5eb3c3571af01e98f375"
+        },
+        {
+          "name": "capabilityAdaptiveLocalEndPointBoundary",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 97,
+          "sha256": "3f4e41c1e0df8a214b347676789d832bbde057ea73544084e248f2d278256da9"
+        },
+        {
+          "name": "agentCommunicationFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 555,
+          "sha256": "d33099196443b9930f1a11db34d76fc149cd20f71b3901e478b0e2f62d286aeb"
+        },
+        {
+          "name": "agentCommunicationProfileIds",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 364,
+          "sha256": "88515c72423c6e36a92158ce985c68957f9b179b05838f28d80635df29713097"
+        },
+        {
+          "name": "capabilityAdaptiveProfileIds",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 807,
+          "sha256": "d27ccc06c9fb3ce9c10f02039179f2bdaf48a8bde09ebade44862a1a0a047a1d"
+        },
+        {
+          "name": "capabilityAdaptivePack",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 208,
+          "sha256": "0171d1e43b0b3b5438b21c94d508eb0abc6949af6782be9dbf6c7839a16b6592"
+        },
+        {
+          "name": "capabilityAdaptiveLevel",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 192,
+          "sha256": "9406bb74b338f0b6f613840f3acd857536bd3d0584b7e909327108c1d6ed274c"
+        },
+        {
+          "name": "capabilityAdaptiveFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 514,
+          "sha256": "4fcb6f48bf12cf839b88c2be503fd0dfa20da7c8c5a8d413f718278fe7a173a5"
+        },
+        {
+          "name": "agentExecutabilityMatrix",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 2110,
+          "sha256": "0ed92686ad6213767cde717d9d6226a3e58e18278b417b4772b3cf191fb58f54"
+        },
+        {
+          "name": "safetyAnchorSpecLabel",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 101,
+          "sha256": "e7d8fc1d02e652a2d901992ef42933a2e3024136e196a9ce846f94b56d17782d"
+        },
+        {
+          "name": "memoryMaintenancePath",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 88,
+          "sha256": "b94051d671e68d2b45a1a5b5ecc5744acb76f55ae2dda666c52f3412a3bf9200"
+        },
+        {
+          "name": "identityFilePath",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 73,
+          "sha256": "2a7a128f7a28f35a3da83bf9fbf790eea506f4b633f796e687c0ca243768addd"
+        },
+        {
+          "name": "worldContextFilePath",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 82,
+          "sha256": "344266282bdb819361c695db7755ed0510649b7547d271eceaaee41f6b8efe53"
+        },
+        {
+          "name": "safetyAnchorTotemPath",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 75,
+          "sha256": "72c5dc38d1489d4b46d8491dfcccb76e23f00087442701e83970a553f860a3ef"
+        },
+        {
+          "name": "safetyAnchorTabooPath",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 75,
+          "sha256": "ce0c3ae7fc05d14ea3024330b90acb41f96332d8b912fab88e51c61f7db35e36"
+        },
+        {
+          "name": "safetyAnchorTalismanPath",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 81,
+          "sha256": "fef51d72228a04a79e823724d473acb1cb767153715b765e5b609079350447d7"
+        },
+        {
+          "name": "safetyAnchorFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 408,
+          "sha256": "36093be30fd4cc14f9316bbe905dd280a96c4f180a8629cf23bb4d29bd913b36"
+        },
+        {
+          "name": "protectedPathGuards",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 59,
+          "sha256": "b6f2c5164fe5cf665c145bb25cd53d21b70ad17df9410c170fe89cf1641b2098"
+        },
+        {
+          "name": "guardrailAnchorPaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1390,
+          "sha256": "ce20211fb86f8acd1b4ca560f8c2c8b1c60e6e8b8852b664d9738ed547ef6fd3"
+        },
+        {
+          "name": "launchBaselineFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 517,
+          "sha256": "261914857c8712d3c9be7be59f01afbaee2b358f7d31489f136136c8b672e48c"
+        },
+        {
+          "name": "safetyAnchorBoundaryNote",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 199,
+          "sha256": "827230e8a455997a235c8adc4da08c8a4dc47075aa2254a3d95c51462eeb6701"
+        },
+        {
+          "name": "safetyAnchorNoOpRule",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 78,
+          "sha256": "216071285c219f57ee115d36bfef5f0c8f62d06a34a99b701ca66519c59b26b9"
+        },
+        {
+          "name": "safetyAnchorReadOrder",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1619,
+          "sha256": "6feaff0c31e0fe222c9ed4490adcbd415b618e7951deaf3ffa9e7e7d0389a26c"
+        },
+        {
+          "name": "safetyAnchorReadOrderLines",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 214,
+          "sha256": "7c1b113bc4a1d8e6f30bdc97935cd8b788eb98eb4bed23c094e16d3adc21b64b"
+        },
+        {
+          "name": "universalRequiredFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 120,
+          "sha256": "54b90387bc27759150787449561cb233091550b7e7305430ae287ccab4b2488c"
+        },
+        {
+          "name": "packageFileSetPolicy",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 8426,
+          "sha256": "de8e6bf66cc7b72862961e223ced60a8df7abe4f7b443658bc8f57d6583b4e7e"
+        },
+        {
+          "name": "packageFileRequirement",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1227,
+          "sha256": "39168314fc3c938c4edcf6998cc783a8b78163d6c8a675293b09eee452e833cd"
+        },
+        {
+          "name": "isPackageFileEnabled",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 93,
+          "sha256": "a3eed0259847e809dedfa965e6b4917e89ad4b48075a31fa32dde2a31e1a1c8f"
+        },
+        {
+          "name": "agentCommunicationLoopSteps",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 373,
+          "sha256": "6febe47cccd96de23e9190e55892f841c27b02ded46df24cc5cbbeb8edd1faf1"
+        },
+        {
+          "name": "setCheckValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 299,
+          "sha256": "f02349103a545a64ce64035dc3dae381e4f71dcd5e5a2eb7060b8844174b2861"
+        },
+        {
+          "name": "setRequirementSignalChecks",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 385,
+          "sha256": "32587661c0067f8587445bcde81704fc31dc80f46a1eb3eb6161a50c6f01b28b"
+        },
+        {
+          "name": "setFieldValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 328,
+          "sha256": "a6d3bd826e05f6368d18825f3d1337231e173ad07894cf24711024998d84cf80"
+        },
+        {
+          "name": "outputMode",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 113,
+          "sha256": "293ff78f977f06647c61afc9213c799b2711cda8ba1f930b3c96bb834ddbb00d"
+        },
+        {
+          "name": "setOutputMode",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 320,
+          "sha256": "66d6b8ce94b86a45da9e407b5dbc91f575d1d94fad7d625bb12e411872bf07aa"
+        },
+        {
+          "name": "fieldHelpText",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1671,
+          "sha256": "c90ec203816b136d782d65042649b3a49d70aa56f5db508cec83280b40b10494"
+        },
+        {
+          "name": "nudgeSuggestions",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 2069,
+          "sha256": "af305835744b169602a59552f28c9f36dd817324c6a2da4f8710d4a09989cdcd"
+        },
+        {
+          "name": "exportBundle",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 359,
+          "sha256": "67992a38f9441e7490d048e0667e84fbd4165c8338c2adb03a708026d1218df3"
+        },
+        {
+          "name": "reviewSignatureValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 688,
+          "sha256": "c494791b327f0ae07dcfa740b4629a3006df4e39e253317d162c5e81f0e020f8"
+        },
+        {
+          "name": "reviewIsStale",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 329,
+          "sha256": "bb8822dc544832be2c3981237f51e30ebc13368443f9ac5a61e2af45366d06d2"
+        },
+        {
+          "name": "markReviewCurrent",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 235,
+          "sha256": "44200716f6dc67d69b7a525d7cc554f23482c1b13cd391883ca597f9b68b113e"
+        },
+        {
+          "name": "requireFreshReview",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 409,
+          "sha256": "ac8fd84a246019880737a9145fc14fc0204d82033535cdacde157fcc87cf840f"
+        },
+        {
+          "name": "enforceChosenSetupModeExtras",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1578,
+          "sha256": "f2a529e33e980bf3e753a67553c789e7361db844a969bfec9a144003a9a3393f"
+        },
+        {
+          "name": "applySetupMode",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 4391,
+          "sha256": "9c3b82ab3152ce61ab0e0ac6136f0f842e45f48d32a21e61c5d986c9e931e15f"
+        },
+        {
+          "name": "maybeClearSetupMode",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 929,
+          "sha256": "6579fde7a677a6aa7fd146dde3643bb40f216c161627487fd91134192cb24f1a"
+        },
+        {
+          "name": "prepareMultiAgentFieldChange",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 340,
+          "sha256": "f4917bf3801a756f923417415e9b67cfd49edadd67fbb11ff1fef1f40b575852"
+        },
+        {
+          "name": "syncPackageTargetForEnvironment",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 456,
+          "sha256": "862675fae087b40bd1b69a5e8d03ef6472c7eb0a30463e05d64a0b7a96b2376b"
+        },
+        {
+          "name": "syncChatbotTargetAdvancedPersona",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 310,
+          "sha256": "d3c49755d7102c99e37d1f3f6cc01cf3ed858d30b3716096f4f7a769a80bd365"
+        },
+        {
+          "name": "syncPersonaSafetyOverlaySelection",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 416,
+          "sha256": "618c9609066011532c0b360f8cd371c4383c6145ff130ca78fa245a5ebdb7ac4"
+        },
+        {
+          "name": "packageSlug",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 178,
+          "sha256": "6b3917a5ae208929dbd87a722db12b0bdf9d82f993a24fa0faa68b31a823b9cc"
+        },
+        {
+          "name": "deckScope",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 80,
+          "sha256": "d8409822d18c2fe6ba24e2ed33a243b236d19360bc2819f7f9b1d32c139b56a7"
+        },
+        {
+          "name": "fileMatchesDeckScope",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 2118,
+          "sha256": "589b8ddeebaf9140b441cc1d077f07ed4d2e3218cb42cff661c1e95ca2225b0d"
+        },
+        {
+          "name": "selectedCanonicalFiles",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 181,
+          "sha256": "2d52a9e0a9692f17fc645dc853ed490b0039f14c32d22e8742367e56e3e20019"
+        },
+        {
+          "name": "selectedCanonicalFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 175,
+          "sha256": "7b0982fcf6df4ab18617135b87471eb992c5d775e646e8ef593abd9ea0e43f85"
+        },
+        {
+          "name": "pushUniquePath",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 134,
+          "sha256": "22ac1c20a1c0795378199066d30f098ec3a302d4ae910266c665baf6644fc9f8"
+        },
+        {
+          "name": "generatedFileNames",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 6356,
+          "sha256": "569622d41630ebb578e774cff17f64e857c402f62d915289e89fd7bacaf39e5e"
+        },
+        {
+          "name": "matmFieldValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 132,
+          "sha256": "3f8f0f05650f18c8708d8dc599f94407216dcfe3a0d86b1207724623c2475f17"
+        },
+        {
+          "name": "matmEndpointOverlay",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 2378,
+          "sha256": "6e53930350f1bfd5b1b73b50d7e1ac4d3a3acd732b52fb3673d8c2ccb3a4e7c6"
+        },
+        {
+          "name": "decoratePackageFileForExport",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 1175,
+          "sha256": "2192c1364a25902407392e97b3649ae7e6d9a14174baed3980ec9e9ea0ce06b7"
+        },
+        {
+          "name": "decoratedCanonicalFiles",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 223,
+          "sha256": "68c545cbce1d36319f70772bc518301006004056e1d559479927e1b565fd31d2"
+        },
+        {
+          "name": "publicSafeAdvancedValue",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 165,
+          "sha256": "cd71d0ece0b11b8a5627d4e229af315b17c607c93f67af7bcc0937abd8663ac0"
+        },
+        {
+          "name": "safeAgentPathSegment",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 167,
+          "sha256": "53feae64c4e74f1907a0a676219a7ffdff84283b26ecd29099628d39ac3c21cd"
+        },
+        {
+          "name": "multiAgentGeneratedFilePaths",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 603,
+          "sha256": "f200a396a533fa565ed4917fea75f1368f138d5be8dcccf01ba2e33fa4e32dc0"
+        },
+        {
+          "name": "multiAgentWorkloadOverlay",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 7087,
+          "sha256": "4ea21ba9c07215b9ffe41017e02517b8b518bc176de86a47be124d96586f9d37"
+        },
+        {
+          "name": "buildOverlay",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 408,
+          "sha256": "d15fce47a0132ac9849e6bfeacafc987da17844bb82a13584b73497893177026"
+        },
+        {
+          "name": "buildOverlayIdentitySection",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 9018,
+          "sha256": "a1f2ad32b9635ac44cbe5ec8516483b058de055d288b08219998df13ca362462"
+        },
+        {
+          "name": "buildOverlayWorkspaceMemorySection",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 6201,
+          "sha256": "ab180dbb9b740d7a2b52e0d1f5597f6b9d6d8792a5fea954c4d6cf228e01ed28"
+        },
+        {
+          "name": "buildOverlayRuntimePolicySection",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 12812,
+          "sha256": "b04618c531026d4881f052bc463f552f0293808f1f1422180f1a31e95bc7f369"
+        },
+        {
+          "name": "buildOverlayReadinessRouteSection",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 4383,
+          "sha256": "7279017a940fe00beb02598b5469a9866d7f8e04fb6337563b20aefbf2b3d57f"
+        },
+        {
+          "name": "buildOverlayGeneratedFileSection",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 7120,
+          "sha256": "8c2b20b0751e48bc6435c37582bed09715e26753519bde7b3be9358333ab6af4"
+        },
+        {
+          "name": "buildOverlayLongTermQualitySection",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 7562,
+          "sha256": "c2a249be0b387af638efc220c9cfccf1d58f7b28b9a45cf2a8e8717b9a8da6e4"
+        },
+        {
+          "name": "buildOverlayWikiHandoffSupportSection",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 9112,
+          "sha256": "cb0fab4eaf553f6aabdafd0320f54abd528b9651f7d87dcb517b4193a9f4904d"
+        },
+        {
+          "name": "buildOverlayUncached",
+          "asset": "/assets/js/memory-wizard/model.js",
+          "bytes": 3676,
+          "sha256": "95492efc35658431135368107dffe38bf6b8fb52af41e1c86ec1a6c90e14be6c"
+        }
+      ],
+      "deployment_patch": "2026.12.06.3"
+    },
+    {
+      "id": "rendering",
+      "delivery": "initial-module",
+      "asset": "/assets/js/memory-wizard/renderer.js",
+      "bytes": 103981,
+      "gzip_bytes": 20118,
+      "sha256": "60c750e4879b41198e09679f144a11f3dfed0d80e7d08d7098bbdaf5b1cf30e6",
+      "functions": [
+        {
+          "name": "status",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 130,
+          "sha256": "cdff00fa7efa9b285304392bb22f5d6c55d5613f58a18e6f35218bce1cf076c0"
+        },
+        {
+          "name": "renderAnalyticsSummary",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 598,
+          "sha256": "b71455b0b596be60999ef366702b459ba23151b96d231af964cad04db545554d"
+        },
+        {
+          "name": "setReviewExportsDisabled",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 290,
+          "sha256": "ffeee669690e57c7c69f2e149697b9f095203bfaa598036ef8c83d1d70c18908"
+        },
+        {
+          "name": "setBundlePayloadState",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 297,
+          "sha256": "d49ccb44dbf7e953c8b529ca57774d3f4a55b35468f271e18a4dddd750899650"
+        },
+        {
+          "name": "starterFallbackStatus",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 616,
+          "sha256": "a719e88d9a339bce5b4a2d9f43735fab3796f3eda60acfb9beef25099f78cda7"
+        },
+        {
+          "name": "createRepeaterField",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 665,
+          "sha256": "547396c40f08752a913ed7f8fbee825476396da16eb5cdebb9007b77c3b13c7e"
+        },
+        {
+          "name": "createRepeaterAction",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 420,
+          "sha256": "464b8bacf57398aa49e5149a978079f0d2d005912358b08e94ca21e18104b93b"
+        },
+        {
+          "name": "bindRepeaterInput",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 252,
+          "sha256": "9173f1a65ca53a7c830c9c8c6d743ea7631cfa181659451d612131f86f676349"
+        },
+        {
+          "name": "renderAgentRoster",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 2619,
+          "sha256": "70f40d0466b40a44c00c0e5385d74f368f6a6e1c4561be69fd472f90c5bf367a"
+        },
+        {
+          "name": "renderWorkAllocation",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 2392,
+          "sha256": "83c41707626760530dae5cb70a6d865e69baafd43afcdf90fa1ce5670915778d"
+        },
+        {
+          "name": "renderMultiAgentConfiguration",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 1053,
+          "sha256": "57d90c006b685f19041d9d25417a9109dc13b3fd2e828756c3644a20da123e58"
+        },
+        {
+          "name": "currentStepPanel",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 139,
+          "sha256": "ab28253e615a1bdfbcf7ebf82a4afd193752968a7b233231893c8242bd6daa13"
+        },
+        {
+          "name": "fieldLabel",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 439,
+          "sha256": "f0ab5647d19be03f0c8e30dde35a82c50dec4024af43b82c71e80ea6cdcc71cf"
+        },
+        {
+          "name": "fieldError",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 1134,
+          "sha256": "70666ea46b6bc183a8ffd6acb304a2069f1568c6474858c90c4020d5369f7617"
+        },
+        {
+          "name": "clearErrors",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 327,
+          "sha256": "7652a0dcf6cece86652f6306196729f96af69c057acfe71121cd90d888ecb58b"
+        },
+        {
+          "name": "showErrors",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 892,
+          "sha256": "4a91120a6da8e857070c48c699716d4cb811674fe2784e8ce63c482e95e33ff8"
+        },
+        {
+          "name": "updateStepShell",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 1647,
+          "sha256": "19b3fcf5230bec9594b6a69d0ad536eaed5a793b5df5b97d81c16301aaa8b648"
+        },
+        {
+          "name": "finishReviewStep",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 942,
+          "sha256": "b42f03018ae3aa1ee4c31e7d42871cbae245ae5c209ca408ca9097f4e24f3e95"
+        },
+        {
+          "name": "requestReviewStep",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 2179,
+          "sha256": "25a19bdd5447c4c9ee48a79bdae4eae065ceeb1485f490c1b5911d6bedf50aee"
+        },
+        {
+          "name": "warmReviewBundle",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 301,
+          "sha256": "cbf6023cedec2d2707a213c5fcfc83db497ffe8a88146f38b811658fd0a11a33"
+        },
+        {
+          "name": "goToStep",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 1319,
+          "sha256": "6450c998b5e8be09322fb1cf32d2471d98a8430815bf98ed7d6d388b0c253b43"
+        },
+        {
+          "name": "renderSetupUrlComposer",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 288,
+          "sha256": "7b6e22bb22974acbec8ca7a41aa8b5d46e847dd5f1080dbd607ed8e6f6c1f407"
+        },
+        {
+          "name": "renderPickupStatus",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 152,
+          "sha256": "859d9becd6b219e7e60a64cb167b83037f481ede4597c94982291a530ba67ee5"
+        },
+        {
+          "name": "attachFieldHelp",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 960,
+          "sha256": "507ab8e5ede5eb97922d05b0646c713f48aa7cef5a3a387069a076b9a58a4925"
+        },
+        {
+          "name": "renderNudges",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 1651,
+          "sha256": "1bb1a6aaaaf83ab4a1023a73cf4be67beffac696f6d31f19aff089306f22cdb2"
+        },
+        {
+          "name": "renderReviewState",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 897,
+          "sha256": "64efe4d70c1974421daae0ab36bcf21d6e6947ae951fe174b70f968390296121"
+        },
+        {
+          "name": "renderSetupModes",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 1298,
+          "sha256": "acf1290c53936d7364c4cb260e2db83b1b996365f6d9d22d552ef2af1f97277c"
+        },
+        {
+          "name": "updateSetupModeState",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 470,
+          "sha256": "dfd8bf47aadb5c65c63fb04b0fb79688b58211a15f20c45cfcdebad328397a7d"
+        },
+        {
+          "name": "renderGoals",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 5976,
+          "sha256": "316c3590368d165bd43f5ff4eb12277377facfa56ea5bd494016593977cd48e1"
+        },
+        {
+          "name": "updateGoalState",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 433,
+          "sha256": "f3ee806e8c13151b9868ac15cdf4366d32ae06b30daee362115191ee94e3b43d"
+        },
+        {
+          "name": "buildLivePreviewContent",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 8088,
+          "sha256": "88454925106a71b177d93ff9700faa73cff98d3f3c62f278a25d8f0e6d41825b"
+        },
+        {
+          "name": "buildLivePreviewCoreOptions",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 5815,
+          "sha256": "58e05e75aa1f7dee826ef073cb009201493e217a9199863de7e412c968ef99a8"
+        },
+        {
+          "name": "buildLivePreviewCollaborationOptions",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 5445,
+          "sha256": "4b2c261c64323ee9cea0c510486d22186fb1b4fd688fb0ab8dd68f40964c3fe7"
+        },
+        {
+          "name": "buildLivePreviewCapabilityOptions",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 3873,
+          "sha256": "4457495c8761b051c17fc9bc880ef7badb56965b189d08e710980b16a6b751cf"
+        },
+        {
+          "name": "buildLivePreviewExportOptions",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 2792,
+          "sha256": "700a0ea4c27233fdf5d26d36375880d9eae7ad73b27ffb8fa83acb4c8a5c5854"
+        },
+        {
+          "name": "livePreviewOptions",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 898,
+          "sha256": "3b5c3a54890b762195149e38bb06b0654da1c485c18979693223735c4614906d"
+        },
+        {
+          "name": "addMetric",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 548,
+          "sha256": "9edb9af16636648f175f0019fbbd9b5a79e094cf9c3953e65cdc66b2a3ddc68d"
+        },
+        {
+          "name": "renderLivePreview",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 3157,
+          "sha256": "36fc0b4e194c66c0a75fd979abbc20ffb9d4867f2c30b125213a1f05e49ac962"
+        },
+        {
+          "name": "renderSummary",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 7623,
+          "sha256": "7e890d846bf914fd1c7a34cbeaf7adfec8536cf8063ff15d9abd3ac301356fbd"
+        },
+        {
+          "name": "renderRecommendation",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 5471,
+          "sha256": "3d613cfaeb262cda4c654a1bed6913dc22596952a56f980f4ddf289e485f4001"
+        },
+        {
+          "name": "renderReadiness",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 1464,
+          "sha256": "6c71bbf116ef213fa51bf5b79933141a81065424f57af70405a4b605e11e8fef"
+        },
+        {
+          "name": "renderNextPromptSummary",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 4880,
+          "sha256": "22338d53e590512e5753ea8b77b28a1b52f1f00205812560e85dfedad91b0176"
+        },
+        {
+          "name": "renderAgentPickup",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 245,
+          "sha256": "26e977ba5c6e5090338de038cb4fff8bf2c953e4bb233754d14ab17d25afc4ef"
+        },
+        {
+          "name": "renderLLMWikiState",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 1319,
+          "sha256": "5000e370f2f058b5b12c12ebb322d67369b708afd62af0ef4f52c1971cf9b329"
+        },
+        {
+          "name": "renderAgentFileHandoffState",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 411,
+          "sha256": "09ef47f89bc5ab9076b1b3fdbe7394c060d9958c4ae95302c62f720a45101e3d"
+        },
+        {
+          "name": "renderSafetyAnchorState",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 702,
+          "sha256": "756eb66ed065fad0f9c376e5addc81db2d6a8415552da73c5987480a0364d496"
+        },
+        {
+          "name": "renderFiles",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 2870,
+          "sha256": "86086d7d97a5a6d734e20c5a1b073b68bed5ebd4eace7252ff4b098d810e65c8"
+        },
+        {
+          "name": "renderMode",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 279,
+          "sha256": "5b6ca3554ffa6c022c1f018f12ec7d789c05a7880ab17bd979eb4e3315cffcb5"
+        },
+        {
+          "name": "renderRangeOutputs",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 466,
+          "sha256": "e83d18dbfdcf41159d5b681a3285b8b533c6564db08fe890ed40853dec38e2b4"
+        },
+        {
+          "name": "renderAdvancedPersonaDepthControls",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 465,
+          "sha256": "32bcdbf74c43ac54f670a239ee192992b978dc9b76b6d1a7db8de700458ddd59"
+        },
+        {
+          "name": "renderLightweight",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 781,
+          "sha256": "7bde6619af8d5a5cb4e3c0d172f9acbf65fdd68f39e667a59d15a96cd7a5bfff"
+        },
+        {
+          "name": "renderReview",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 1061,
+          "sha256": "b3e5ffebcd71082cd592e3059ab36a30bef3e51bd24859560c5e9e8fa6752b24"
+        },
+        {
+          "name": "render",
+          "asset": "/assets/js/memory-wizard/renderer.js",
+          "bytes": 630,
+          "sha256": "50d1f81bb761b8b04c7f96ba36af86238ca99f6e64b610faf5ec22d0e83b94d2"
+        }
+      ],
+      "native_overlay_note": "Native deployment UX overlay; upstream function inventory is historical, not a new source-generator build."
+    },
+    {
+      "id": "validation",
+      "delivery": "initial-module",
+      "asset": "/assets/js/memory-wizard/validation.js",
+      "bytes": 42874,
+      "gzip_bytes": 8785,
+      "sha256": "442cc2b55203e4733f10dcff49cd86352bcf8a9effe5b9963954066db4dd51f0",
+      "functions": [
+        {
+          "name": "advancedValidationNode",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 282,
+          "sha256": "ae6a6afec82735a43719ba3313e1173efa10c35633034a22fc7e9e6114ee0743"
+        },
+        {
+          "name": "addAdvancedError",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 331,
+          "sha256": "a1f1e49bd655f7a861ccc22027f824d70975df7521f99d30825a1d56f89b320c"
+        },
+        {
+          "name": "normalizedScope",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 223,
+          "sha256": "2c44f44bc5a012157c6eb035e9d867d4430ff6a4f7a2b49fbf3ebbd39ff9b281"
+        },
+        {
+          "name": "scopesOverlap",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 268,
+          "sha256": "1cf4d7f1dd0177fdcfe86546822a9d7931866c517b4600e3a7aa4f389343fc3d"
+        },
+        {
+          "name": "rosterWriteScopeOverlaps",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 795,
+          "sha256": "d99fc320bdb0a9cbdc88da4daf754e8e56b0e7cd20993e49353442205d8b61d9"
+        },
+        {
+          "name": "taskDependencyCycle",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 825,
+          "sha256": "5a38cb0ce25a8b44789e1885afff1cc6e1d095ee6298336746c942bb268019ff"
+        },
+        {
+          "name": "containsSecretMaterial",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 519,
+          "sha256": "3d2d9354b32ad0a125b31cd0cf7b4c5af54029b7c884f09a752681f416faf274"
+        },
+        {
+          "name": "advancedSecretMaterialDetected",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 505,
+          "sha256": "011ec7917a25d29384f6ed846df0b67f8e581632de80d5786360a652985ae43d"
+        },
+        {
+          "name": "multiAgentValidationErrors",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 7347,
+          "sha256": "72b42a0e4c627a81928493d349f9dbdaa60acb8bfc3dc873ff959660207875ff"
+        },
+        {
+          "name": "validateStep",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 4874,
+          "sha256": "bc5008e4b9970d6d6af585bcc12959f091107827b3acd9f76d3fd1f62209842e"
+        },
+        {
+          "name": "validateBeforeReview",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 330,
+          "sha256": "7127a8c64a548c5b47bb4362e8833b89687498c0526f24ab7774f1d5a9973de6"
+        },
+        {
+          "name": "enforceReviewGates",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 707,
+          "sha256": "8e4c2f909888329ad1147a257d555384af0bff48817e14e6ebd2230f9017a42f"
+        },
+        {
+          "name": "advancedPersonaFailureResult",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 299,
+          "sha256": "d537a0d3285a1ccfb39667585d559b6592342fe00c8a577d53e63c1d39aecd70"
+        },
+        {
+          "name": "advancedPersonaConformanceError",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 741,
+          "sha256": "320a3d0cc22e7acfa17dc06d8d0520286df84e4df69db855ea8991a58f6dc5cc"
+        },
+        {
+          "name": "advancedPersonaValidationSnapshot",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 1860,
+          "sha256": "424d4965f7ebd0d89e940bb522d90a08672101d30b131fbca86cb33d966bbdd9"
+        },
+        {
+          "name": "advancedPersonaReadinessActions",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 1210,
+          "sha256": "d3e5fbb5f97ed99e0dc1058adc79f3434d0cafa897b5c299ec8347d7b6eb5a93"
+        },
+        {
+          "name": "advancedPersonaReadinessDetail",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 868,
+          "sha256": "e26da319d8f46018ceae2e65fc2fa551bb0c5e60454b4e526a113cc86d8a83fc"
+        },
+        {
+          "name": "advancedPersonaReadinessLabel",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 643,
+          "sha256": "79d158c98935e4202169508cef8d140487dbcf3b4855dd9d261b5e0c1f69f7e5"
+        },
+        {
+          "name": "advancedPersonaReadinessItemState",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 431,
+          "sha256": "abaa9fd823067923cf900d0d315e7fc4493061de7536b4b632d0ba16d444121c"
+        },
+        {
+          "name": "advancedPersonaReadinessReportText",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 676,
+          "sha256": "44ecf1cf2836a120f08d5aae89d3174114124206c52131610204f03c61642983"
+        },
+        {
+          "name": "currentAdvancedPersonaValidation",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 696,
+          "sha256": "1a5823bebe082f8f566c448b4cc90707b9bbe122edeb4d1eca34aec29e58b5a1"
+        },
+        {
+          "name": "buildReadinessItems",
+          "asset": "/assets/js/memory-wizard/validation.js",
+          "bytes": 16398,
+          "sha256": "e4fce54045ee54142e5ca05531b60ef2a63c5fdbdd42511e58e2a7231cce916e"
+        }
+      ],
+      "native_overlay_note": "Native deployment UX overlay; upstream function inventory is historical, not a new source-generator build."
+    },
+    {
+      "id": "persistence",
+      "delivery": "initial-module",
+      "asset": "/assets/js/memory-wizard/persistence.js",
+      "bytes": 7686,
+      "gzip_bytes": 2048,
+      "sha256": "2a31131266d3629a7da888399270c5a7e93fda896ca52e4129142abcd2547d91",
+      "functions": [
+        {
+          "name": "redactSecretValues",
+          "asset": "/assets/js/memory-wizard/persistence.js",
+          "bytes": 526,
+          "sha256": "25fba243baf92a7b3b00fa6b7ed1880bdf79953f2763171073250fe1a3271805"
+        },
+        {
+          "name": "draftSafeFieldValue",
+          "asset": "/assets/js/memory-wizard/persistence.js",
+          "bytes": 476,
+          "sha256": "a91c887b756079b4299dc5b43949daf427e7b3f5d594d43a4407373fbbc37a7e"
+        },
+        {
+          "name": "collectDraft",
+          "asset": "/assets/js/memory-wizard/persistence.js",
+          "bytes": 1124,
+          "sha256": "166e18b3811670c50a98a7ece98903f22e10bfb79026ee7f8121c4858d57ba44"
+        },
+        {
+          "name": "migrateDraft",
+          "asset": "/assets/js/memory-wizard/persistence.js",
+          "bytes": 1850,
+          "sha256": "50bf8b1fd6b4113888afd178d84bfac6c9536d4314ce812252612a4f09b477b7"
+        },
+        {
+          "name": "savedDraft",
+          "asset": "/assets/js/memory-wizard/persistence.js",
+          "bytes": 666,
+          "sha256": "3d603b92e46d5db6eb5f5019fb1f4696370e5ac464d1b04231ea834faf3d571b"
+        },
+        {
+          "name": "applyDraft",
+          "asset": "/assets/js/memory-wizard/persistence.js",
+          "bytes": 1529,
+          "sha256": "1d6633c88b73dc1eddecc08c6a43aa5d7d89fd673ad12ec4ed70d504ce232f4e"
+        },
+        {
+          "name": "saveDraft",
+          "asset": "/assets/js/memory-wizard/persistence.js",
+          "bytes": 421,
+          "sha256": "dccba4634cff459939578ae200d64370150c85ca7504b24c1d210db2f618e3df"
+        },
+        {
+          "name": "scheduleDraftSave",
+          "asset": "/assets/js/memory-wizard/persistence.js",
+          "bytes": 137,
+          "sha256": "10ae1e738363e750306e241465811f2e4df802ec4305bffda855bdb120dc1049"
+        }
+      ]
+    },
+    {
+      "id": "url-serialization",
+      "delivery": "initial-module",
+      "asset": "/assets/js/memory-wizard/url-state.js",
+      "bytes": 21394,
+      "gzip_bytes": 4459,
+      "sha256": "c513bae4bf05bf9f2321c35e525bfeec9a63ca8f210e820ca820468b97c8b7e6",
+      "functions": [
+        {
+          "name": "base64UrlEncode",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 201,
+          "sha256": "4290dd31f0fa5995316b649122219be8530945a3096305060bc6920237d5af2d"
+        },
+        {
+          "name": "base64UrlDecode",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 240,
+          "sha256": "7be1363c70b12aee09f7bb14e38d8aa0f70c5759026f793d597cbde8fc655ba8"
+        },
+        {
+          "name": "stepFromValue",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 196,
+          "sha256": "9555883a4f24f92cf6c5d397800896ad2231832da7535fd4408a3f8a4a52511d"
+        },
+        {
+          "name": "stepSlug",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 351,
+          "sha256": "f4f117a35cf79c335b6305850ca72688fe327d39a2f13a74c6a64f9dafb19c96"
+        },
+        {
+          "name": "stepTitle",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 450,
+          "sha256": "a52109793d2a12ca11f8b9556b2d59383b5e9ca292a07d4aaf18be0728e521f1"
+        },
+        {
+          "name": "stepFromHash",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 595,
+          "sha256": "269d14f4decb9ccebb35eb67bb848fd291ba77a6224eff79fae2f9df6b628d52"
+        },
+        {
+          "name": "setupModeFromHash",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 500,
+          "sha256": "65fab893c189773cb7a9f5bbd6e84a4a477c0eec2299d011bdc327027f9d9647"
+        },
+        {
+          "name": "defaultSetupMode",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 268,
+          "sha256": "46bdbf5c98daffa2ac2b6baec9bd8596068dd2ac1369415d6f8c03787e4c5a9d"
+        },
+        {
+          "name": "setupModeById",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 246,
+          "sha256": "96ffdf1c628f2c9c1b7157cb0bd38d6e4d7b68f572f4f93c06b08bd18391f828"
+        },
+        {
+          "name": "setupUrlOptionContract",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 173,
+          "sha256": "59255cec421e36d54250d749f56360967e921ce270836f0dfb77fa88c0c8c659"
+        },
+        {
+          "name": "setupUrlMemoryOptions",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 248,
+          "sha256": "3768cdd2b6e59dfb88e8e0d3c36ded9e5992cc16878e4a6aaff26a8200ae4a65"
+        },
+        {
+          "name": "setupUrlFeatureOptions",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 266,
+          "sha256": "78c7ebf2d9182d06b8c301a9a6c60b50c6405bfa8530e3aedb3a153cdf3ff3f7"
+        },
+        {
+          "name": "setupUrlFeatureOptionById",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 173,
+          "sha256": "6eb798f1c88788ff9b4160d0e8b5a9b1da216eb8207cd1842e42f9e65b14f27d"
+        },
+        {
+          "name": "setupUrlFeatureDefaultSelected",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 162,
+          "sha256": "c99cc2d04362a76e3e641b3251d4919ccfe5cb0f5d5eff88f4f94b901c21adc2"
+        },
+        {
+          "name": "setupUrlMemoryOptionByQueryValue",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 397,
+          "sha256": "29a55f80ca96e512f87bbf00a339105ba65577b67dc379af0f564b1a71e646d0"
+        },
+        {
+          "name": "setupUrlMemoryOptionForMode",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 406,
+          "sha256": "f51a1b1c2f3e216fcd72891f485a9dcfa8b747ba5590ae5523eafdee841348cb"
+        },
+        {
+          "name": "isComposableSetupMode",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 98,
+          "sha256": "d8b982af4a8235b8c1736ec22f013f595381ed0f5cad8519946a7074b805ef0a"
+        },
+        {
+          "name": "setupUrlMemoryInput",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 295,
+          "sha256": "502d81f0f9607b9a6988277a26c50f0cae2e5408d5e3230c5ba579e761e1479d"
+        },
+        {
+          "name": "selectedSetupUrlMemoryValue",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 220,
+          "sha256": "5a2f513c4d909ffb186ee3c71216952eb60dc64cf164527f6cfa8f3cd32bfcf8"
+        },
+        {
+          "name": "setSetupUrlMemoryValue",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 271,
+          "sha256": "8772554fb5346473940037ae8a95b3489c5e76ed8ef37d40d53e9723daad2045"
+        },
+        {
+          "name": "setupUrlFeatureInput",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 122,
+          "sha256": "73fdff050444fb279438bbe6caa94bfa317d48ae4ade0fd84e35984368d017f0"
+        },
+        {
+          "name": "setupUrlFeatureSelected",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 295,
+          "sha256": "5584e1170ceb7076c2de1dfebe86519105b39e3daf6d775fb677e936c52993dc"
+        },
+        {
+          "name": "setSetupUrlFeatureSelected",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 172,
+          "sha256": "5f0c633e8f3e2cd336b081ead3fc21ee3f4d88e9341ba6930a096eac30a53d24"
+        },
+        {
+          "name": "trueQueryValue",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 133,
+          "sha256": "92f72428508b5af51daa3a3f4302a6b8726772788b16354f3cb9d7ebad7bd0e9"
+        },
+        {
+          "name": "setupUrlSelectionFromLocation",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 1000,
+          "sha256": "b0976a17d2bb61790ca9f808c92ee25d31aa85b1852b18b518ed77dc5fe2734d"
+        },
+        {
+          "name": "setupUrlSelectionFromControls",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 465,
+          "sha256": "c94a45b740100b3f2feaee7320cf7791f60b493f24a244800f1ed639f589198c"
+        },
+        {
+          "name": "compactPickupState",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 705,
+          "sha256": "b06b6bb9411dcfd6011bbee4e8e440457d175cee6bb435a9ffbfd336512def12"
+        },
+        {
+          "name": "draftFromPickupState",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 829,
+          "sha256": "3e79797c0cf046dedb92b181f7f1e8cbbb33ee912a09d2a89970e65a5f6e7635"
+        },
+        {
+          "name": "pickupStateFromHash",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 933,
+          "sha256": "5c89e55b73cbb700d935d5058969870cfa2172a55d8ad33c8304f222ccd4ac55"
+        },
+        {
+          "name": "currentPageUrlWithoutHash",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 336,
+          "sha256": "8f2fb025101755e453b02ebcfae92b139b99a61fe35daf12b799d5ab1d0fa700"
+        },
+        {
+          "name": "inferredSetupUrlMemoryValue",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 1184,
+          "sha256": "e100388022cd67edfc0cd34e212e9f975d242581c68ac02ff0392cfa434ec976"
+        },
+        {
+          "name": "syncSetupUrlControlsFromWizard",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 613,
+          "sha256": "294d2fe63451c389c1049b4604bd30f3ac978ef3fd8b298ec89ae1b0cecd87d5"
+        },
+        {
+          "name": "setupUrlFromControls",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 897,
+          "sha256": "ace2685b3e80a90e8f94a085a2241ef386107ab9524de3ffea970d4081a40d0c"
+        },
+        {
+          "name": "advancedPersonaUpdateUrl",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 570,
+          "sha256": "6cbd309a5bfa36edb479f544bad2a17e2ce0746a73e8c9953d1ab985d2369372"
+        },
+        {
+          "name": "advancedPersonaCanonicalUpdateUrl",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 628,
+          "sha256": "0723c4217dfacc1356ebdd40ae1da8e3e1a71beebf0732aecd39ef37bceb584a"
+        },
+        {
+          "name": "setupModeForUrlSelection",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 837,
+          "sha256": "833bbbdc75001b04e67329a01ea27ba7ae19c4c91ff873743dbe5a253064e9a4"
+        },
+        {
+          "name": "applySetupUrlSelection",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 1947,
+          "sha256": "cc38e0d762fd4cbd46e2d8b4ef66a5f2f88a4974e72c684b47589de557555da9"
+        },
+        {
+          "name": "agentPickupPath",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 76,
+          "sha256": "ac3805d728268e54c4a338ac96d6ffd80eb2bb9fa266e7075fb8ab0ae0e66647"
+        },
+        {
+          "name": "setupModeUpdateUrl",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 534,
+          "sha256": "726293d09bfddd920a196dd6554480112f8526c86587253fd8a4c8c082f110ad"
+        },
+        {
+          "name": "wizardStepUrl",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 261,
+          "sha256": "4ecae7d030077f2980d9c1d9ef456ef0a63d6cf0c8f9e4d58558b81ab2492946"
+        },
+        {
+          "name": "agentPickupUrl",
+          "asset": "/assets/js/memory-wizard/url-state.js",
+          "bytes": 154,
+          "sha256": "9ba5643f7c71fb5eca7840854c2978412d94f3c3a0b496b543f3faa276416420"
+        }
+      ],
+      "deployment_patch": "2026.12.06.3"
+    },
+    {
+      "id": "export-documents",
+      "delivery": "initial-module",
+      "asset": "/assets/js/memory-wizard/exporters.js",
+      "bytes": 150244,
+      "gzip_bytes": 25664,
+      "sha256": "7889e48060697a14af0dbf7bf680bb2fbf15bd2071aad136cdaf5a89eb53b7bb",
+      "functions": [
+        {
+          "name": "collaborationGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 473,
+          "sha256": "062527c3078525bb617e0c91ebc006ee01d3b50edacdbad548a47b7350b77058"
+        },
+        {
+          "name": "projectScopeGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 388,
+          "sha256": "0180bfad127f48796984652058a013136c78cee36bd8822632eaaf8493baa4d3"
+        },
+        {
+          "name": "testPolicyGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 730,
+          "sha256": "1da5bd66343eb16ae0129072dd394b29019f31c1a8eb1d56da84072b11f5cf13"
+        },
+        {
+          "name": "deploymentGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 537,
+          "sha256": "bdaa2ef1d5ebb1d033ebefa3621231385bb6ca500d716ee29b53de0c2419f93d"
+        },
+        {
+          "name": "reviewGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 548,
+          "sha256": "1b36a10bf55fccc9a2ce9f7b87dad31cd73ab006a176620670660189805bb489"
+        },
+        {
+          "name": "memoryUpdateGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 660,
+          "sha256": "b6ab87989b13df04896d0161de3d09dcf18fe28253d8090bbbccf6cc84e160f3"
+        },
+        {
+          "name": "sourceAuthorityGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 480,
+          "sha256": "e50d9f974bebb93f20a8386168991286058d3b162d39d2ee9d851dcaac5242a9"
+        },
+        {
+          "name": "conflictGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 471,
+          "sha256": "3ee850bebd40260423037cfc9b06ff80149cb33b86266b27aec1173855b28b0a"
+        },
+        {
+          "name": "riskGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 474,
+          "sha256": "f6bed144a0c29d96a99ae5c6e942a5e1c7bb919bd0e36ffcce0633236044d940"
+        },
+        {
+          "name": "rollbackGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 478,
+          "sha256": "e8d5f475f3cdc4456f8d36a7393b28f346627ddb9511bd02e808d6620249c318"
+        },
+        {
+          "name": "projectScopePopulationGuidance",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 398,
+          "sha256": "c97e1c674ec08398cd4f8acd35a818c51aa0e70c3ee5c7de3a5d6b977edbe594"
+        },
+        {
+          "name": "environmentPopulationPolicyText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 406,
+          "sha256": "933a50e16e319815252b184fa05a80b141451758d6d5ca66d67000725718da56"
+        },
+        {
+          "name": "updatePopulationPolicyText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 178,
+          "sha256": "dcaac585900e7de3bd880bfa030f23bc308b8957a14bbbfa3b374fcf7a4239b7"
+        },
+        {
+          "name": "nextPromptPlan",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 9482,
+          "sha256": "b7fd98d34b247c0beafca7aec6694d223f7a98a5be4c615844e5621a4606c3f1"
+        },
+        {
+          "name": "operatingProfileText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 14689,
+          "sha256": "3ce439acbfd94709d6d1b5d5a5f274bc8beabc2bb60accea0423360fe8fcce4b"
+        },
+        {
+          "name": "agentFileHandoffPlanText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 7053,
+          "sha256": "8f050d420e144089c4c349830648b226402cc45a00b40c6ecaf638f128ea2594"
+        },
+        {
+          "name": "llmWikiPlanText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 10241,
+          "sha256": "05faea66e94d6115bd0fd5f317385d8783c2710b7b47fda9a0ecda9a8d2d0855"
+        },
+        {
+          "name": "startupPacketText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 11072,
+          "sha256": "44cf79f4554639b12454f9cbb2c0869587f19d3997caa401e2e38664497f846f"
+        },
+        {
+          "name": "receiverBriefText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 11856,
+          "sha256": "f6976ce3819bf88e82941310fe803aefd22bb4331d49035f77a7e59748470478"
+        },
+        {
+          "name": "intakeOutcomeLedgerText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 786,
+          "sha256": "b71efee8255b1e6eaf288eeb03b3e08fc7aa5e392ce1737cb3a20fd166cb9f11"
+        },
+        {
+          "name": "intakeOutcomeLedgerPreview",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 113,
+          "sha256": "e3e0bb1f9330ba01449fb96a30e573daa8449400a1b9a85168398a193a1c7c6e"
+        },
+        {
+          "name": "progressText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 2025,
+          "sha256": "093fc79a84b423357e7d6865e8a15334eca8c254d4972241437945cdc2b869f7"
+        },
+        {
+          "name": "memoryIndexText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 3980,
+          "sha256": "74d8d5715e537ecd8e3771d4dbea070f3f8373a40e1289d4aa21b50307ca86eb"
+        },
+        {
+          "name": "codingStandardsText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 3680,
+          "sha256": "be9760b17114f700b7ce92ec37a2a282f033c223e7c431c3bbe2bb13375cbff9"
+        },
+        {
+          "name": "architectureText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 3556,
+          "sha256": "fd17ccc2e7799d5b7100248c2784aab16330fb12cd6c650feacb5eed96843b2f"
+        },
+        {
+          "name": "nextRecursivePromptObject",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 9996,
+          "sha256": "afbbca51607308c1f83b6465248d0dca20a36ae5df4c1384d163b239a08dcbc3"
+        },
+        {
+          "name": "nextRecursivePromptText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 150,
+          "sha256": "816e948f6cbb10be376cfd7bb6fea0e763d8395b7b49e32e55e0e91c309bc4c0"
+        },
+        {
+          "name": "sessionLogText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 735,
+          "sha256": "e933e2b7edc0736eda189113f2c03c291b4984094188ec8ae76b0f871629c561"
+        },
+        {
+          "name": "dtmiPolicyText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 886,
+          "sha256": "b51137ee75c4a06e4472af97249b023b3694c466bc940fc2b894227b99b357a2"
+        },
+        {
+          "name": "jsonLdGraphObject",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1608,
+          "sha256": "270c2dfd9856e46fed536e14e143210bfd6f969d6c7b0eb316f57f9a2ecaf389"
+        },
+        {
+          "name": "jsonLdGraphText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 134,
+          "sha256": "c4646ade7648da66afedee4f08f51eb46ce1f106a1f793d557084f4253863255"
+        },
+        {
+          "name": "manifestText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 4787,
+          "sha256": "d7df7d578e78c41a33a96ebe277291327d5db2806f4d3bed7ee89ce00803ebc2"
+        },
+        {
+          "name": "llmsText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 3081,
+          "sha256": "243c0c776e163904f54ffd1d859e095c5af9dc14f2e30d4fd868d8e1b3144f42"
+        },
+        {
+          "name": "llmsFullText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 2120,
+          "sha256": "022b9c07d881fb1e3b01e52462cd10e2957a4c70acbcfc57a3eea2e140d100c6"
+        },
+        {
+          "name": "glyphStructuredOutputText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 653,
+          "sha256": "0c771f3c04b41dac0b976ee875fcaa35b32b4831ed99cc7e6c02afbb1da1fd9a"
+        },
+        {
+          "name": "followGoalJsonText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 195,
+          "sha256": "73561ae3efdd5fb94cf118a96ee7c79930299df2d774ab4d8b368026dd1ce6d7"
+        },
+        {
+          "name": "hierarchicalGoalMemoryJsonText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 236,
+          "sha256": "fddf0256e03c040aa8996ca22e697927354f3a46f915b6d7bdc00d3a0eb21a37"
+        },
+        {
+          "name": "hierarchicalGoalMemoryText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 2070,
+          "sha256": "8cdbbc397b91878875d821de48df18a8c7b45d4d9f48629d17dd0288b6a3531a"
+        },
+        {
+          "name": "followGoalSummaryLines",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1641,
+          "sha256": "b544ef4621211bc7b553d3bbd50aaf2851adf60b473d11646d7e9b41fc816eac"
+        },
+        {
+          "name": "followGoalCodexBlock",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 885,
+          "sha256": "02673beb6351bdb4de2b1672b3a3e873fd9371a2d6948e7c17966c478775763d"
+        },
+        {
+          "name": "agentUseBlock",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 2105,
+          "sha256": "13a1ae0e0f5d0d66798c7e61e98079137fb06f4f5cd454ff2721aec84eff31fb"
+        },
+        {
+          "name": "selectedFeatureSummary",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1922,
+          "sha256": "3c4910d9caf48e03302283b33cf53e21cbb179c8bc627eff22e098015ab09d3e"
+        },
+        {
+          "name": "agentPickupText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 2203,
+          "sha256": "bc0b3063e6fa0e830d58fa5ad5feb723ccdf47618d440e0eadadafba86abffb0"
+        },
+        {
+          "name": "agentIdentityText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1289,
+          "sha256": "f1aea538c0b17eb7727214467994a5f8d53a62e81a4b979f68e27d43d909e9e2"
+        },
+        {
+          "name": "communicationRulesText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1687,
+          "sha256": "7f5ec3a0514dbfb2342e6b61980b5a101d5a62ab2f5d9637a41282917113507c"
+        },
+        {
+          "name": "meetingPacketText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 2568,
+          "sha256": "fa630ef5e61ecfae3177743dac630dbe373912d18be1f9f0b17267b5487d64de"
+        },
+        {
+          "name": "relayPacketText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 928,
+          "sha256": "ca3457ffafb7d78db046b3a1b518340d6daaca6a23c1fcd28edd882ab43a24d4"
+        },
+        {
+          "name": "memoryProposalRulesText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 915,
+          "sha256": "51d85cfec66b1108de26126daf7a4da1c2de59f795c38ccc0afff700b2efac5c"
+        },
+        {
+          "name": "finalReportTemplateText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1756,
+          "sha256": "6ce84ee98917a50d76669663b31544795994808011228627502ef6f4c0e7ed09"
+        },
+        {
+          "name": "capabilityStatementText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 635,
+          "sha256": "f4f3e7629a60c7b229c83498c464a3af513e2158cf98a834fbd91de34f9c9855"
+        },
+        {
+          "name": "idempotencyPolicyText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 403,
+          "sha256": "3862c3976e68487e21b57d787a7ecc570e855e19ce90225875283370815c4359"
+        },
+        {
+          "name": "correlationPolicyText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 370,
+          "sha256": "f370028184f5aee3283cdf3d8b40746d86d07211f8c5b2d38349be454e56c384"
+        },
+        {
+          "name": "handoffPolicyText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 405,
+          "sha256": "3dcd98b427e46373f14b3373a29389bcb48d95369d40d5bd3b235bb0021befc7"
+        },
+        {
+          "name": "blockerPolicyText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 405,
+          "sha256": "b9174d3232b1e20ee1c6e944a30856b2ed6575d4c50b3b48f9a4803cfd30fb81"
+        },
+        {
+          "name": "conformanceSummaryText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 456,
+          "sha256": "0b5b7e8218b25e00b347b46ce04a699a1be2bd677eacc12f288dcc8dc524abd3"
+        },
+        {
+          "name": "capabilityAdaptiveProfileLines",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 343,
+          "sha256": "686daf6cf4032ea2f01dc59823f4659460256686b024668ec6894cfb49067687"
+        },
+        {
+          "name": "uaixCapabilitiesText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1727,
+          "sha256": "483fe3107d60304b632b568176d5dbc36da58ea24af0fcf9aec9e0c2478b2ca8"
+        },
+        {
+          "name": "uaixDiscoveryText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 2787,
+          "sha256": "547899ce307a0c2be640af9ee5218fe5b14bb3bea344e87e94f8ca972fbf43ab"
+        },
+        {
+          "name": "agentExecutabilityMatrixText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1830,
+          "sha256": "b96090435e8a3b04cdd54281e3603b2bc0fb2b3db28d0c24be9c47671e627287"
+        },
+        {
+          "name": "capabilityProfileText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1892,
+          "sha256": "1e767cef2485a68f2ea1564850a800b8cf5c5eb1797093dcab1f4803adff5541"
+        },
+        {
+          "name": "fallbackNotesText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 1141,
+          "sha256": "d64ca83c2d58f6ab4fac68c85e6925734d1d63e41d0e2824243c4ea9d56c23ee"
+        },
+        {
+          "name": "trustEvidencePolicyText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 564,
+          "sha256": "784df93db72e2b97562463fe998bc01766d088dae9d927d48b88922f9088106f"
+        },
+        {
+          "name": "agentConsentBoundariesText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 682,
+          "sha256": "a1a2d09be0531a21db15d025a6a6097bcae15d61a1ca25bf994f4e3f776a5ca8"
+        },
+        {
+          "name": "capabilityHandoffTemplateText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 749,
+          "sha256": "c42a52f623e77b557eb69ca1bbc4f9ec6e579f9e549c232ad4c4646734e15dc5"
+        },
+        {
+          "name": "capabilityMemoryProposalTemplateText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 782,
+          "sha256": "0832c97962991c0ef481908ae540c2546f31e68e1f522394a6eec16abd4859d2"
+        },
+        {
+          "name": "capabilityFinalReportTemplateText",
+          "asset": "/assets/js/memory-wizard/exporters.js",
+          "bytes": 821,
+          "sha256": "1ee05b61933d1b481bda8109862a6e07419f7aa78173dcf91e967f1dd561c8fe"
+        }
+      ],
+      "deployment_patch": "2026.12.06.8",
+      "function_inventory_note": "Upstream function inventory retained; patched delivery module hash and bytes reflect this deployment."
+    },
+    {
+      "id": "export-persona",
+      "delivery": "initial-module",
+      "asset": "/assets/js/memory-wizard/persona-exporters.js",
+      "bytes": 87643,
+      "gzip_bytes": 14512,
+      "sha256": "4ec5bb66547b6ab16e6bdbc00d1c488ac0b4d955bb70196238c0acd66b6d2513",
+      "functions": [
+        {
+          "name": "identityText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 2505,
+          "sha256": "315c933dc7c2f11bac765b52830bec05e83816e02beab2e2157adb34994f4e13"
+        },
+        {
+          "name": "worldContextText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 2483,
+          "sha256": "a8d2c33edea8db32ecbf6af50acb9506c93a9cc2856f0ca35b227040e34b1e4d"
+        },
+        {
+          "name": "totemText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 2104,
+          "sha256": "f904cb96c40c4362d04c6bb099d136ed20a10967d8346834a92a6a1620472a62"
+        },
+        {
+          "name": "tabooText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 1716,
+          "sha256": "a32cb50085422b87c480a4e7c43480f0854b273b9b9c582717218239ca305669"
+        },
+        {
+          "name": "talismanText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 1305,
+          "sha256": "1897f3a7dee62891de4833df0178eb0fc78b7d97c139e1325ad90780ec42ae39"
+        },
+        {
+          "name": "memoryMaintenanceText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 1988,
+          "sha256": "28bd5cc47741a0fbef34b8c399205cf937b38b879baabcbfa38a1fa3ac04d037"
+        },
+        {
+          "name": "credentialInventoryText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 2620,
+          "sha256": "21eb55686bb4fdabaa048ddc34ebc3e8ae8eb53ffe77ad329ae95fb947c73165"
+        },
+        {
+          "name": "assistantMemoryFileText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 3882,
+          "sha256": "4f2502e937cdf523054668a8de4bd2a82431b37ca63b3d10ca06a73cf8c4b559"
+        },
+        {
+          "name": "advancedPersonaFileTitle",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 2901,
+          "sha256": "70fd7fe449d41063258b4db692f03a5e92d1e09bb4f0e3fe0e491b9a6de211b8"
+        },
+        {
+          "name": "advancedPersonaEvidenceRefForPath",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 277,
+          "sha256": "3b117eda4a3c17abfad461c1a38ad1c7ff1d22fa26a47967bb373192d21a9eaa"
+        },
+        {
+          "name": "advancedPersonaFileText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 12900,
+          "sha256": "f15a250b380848b6797dfad08452be4b545c06748a92feeb863e6f9b8b5eedde"
+        },
+        {
+          "name": "multiAgentRecordText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 703,
+          "sha256": "8c1b1c7ef544f8fc94761f2a8eeffc1c474355ed892a35f391ba40fc3b57f509"
+        },
+        {
+          "name": "swarmProfileText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 1279,
+          "sha256": "ba05180c9082d0ffe000c6c9abb1d893ff4862335f43872809288576c6fd3435"
+        },
+        {
+          "name": "agentRosterText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 540,
+          "sha256": "907abd71a6ec5a679a186a299277b2d8bce8ef714e990f8a4f354e90a3cabd32"
+        },
+        {
+          "name": "workAllocationText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 786,
+          "sha256": "e2e9b89a4cc600d496aaea2dabece92e107aa51919cfeb1d0d75be47fb1f3eb5"
+        },
+        {
+          "name": "sharedStatePolicyText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 1142,
+          "sha256": "4e0aef8de850b68cc686b26a8d3092855842bc9eca1bd395cb33ad6e8edf1788"
+        },
+        {
+          "name": "swarmRecoveryText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 927,
+          "sha256": "18aaba9debd36d958271704b5bf2224528f5a6a75fecd0a9a31988cceeb81b6f"
+        },
+        {
+          "name": "perAgentReceiverBriefText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 1654,
+          "sha256": "cab8a8045fa4739ac9a7c41728430faf951d9de0ef338ea871eac3afd08268fa"
+        },
+        {
+          "name": "advancedPersonaReceiverPolicy",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 195,
+          "sha256": "e4d2693dbe58f57ff3adaa5e11a9e7d29b2791ae6b772083ff17d89864e97ba3"
+        },
+        {
+          "name": "advancedPersonaExportPolicy",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 183,
+          "sha256": "4e8eccc96a03033b193016c5a9bb531153853833ac9d8a7dfeb73b75a31821ed"
+        },
+        {
+          "name": "personaSafetyOverlaySelected",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 112,
+          "sha256": "477824db757fe3e6c32d34fa26470e7e8eae9990a1a7c6a6abc3e78bdae0b654"
+        },
+        {
+          "name": "personaExportProfileId",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 127,
+          "sha256": "2c3fe5e2ec426144bee4d36f1e64027a3b25ea2e01cfcc6cc914c75cc8a84942"
+        },
+        {
+          "name": "personaSafetyOverlayPath",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 372,
+          "sha256": "56d0044a6c1f8931d7196c2e32b7e5c03ab8bc4ea25836ed6ab06b205028fd82"
+        },
+        {
+          "name": "personaSafetyOverlayInputText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 177,
+          "sha256": "ae1eeb2ffbe386659111af3ebd1f780f737a0462c1ca3d71fad5d81ad62e9167"
+        },
+        {
+          "name": "advancedPersonaSafetyOverlayText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 413,
+          "sha256": "633ad9464c0a5e57ee9e9e2ee967cc491cb1e38364aeede21b9198b732ef48ff"
+        },
+        {
+          "name": "chatbotPersonalityTargetEnabled",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 274,
+          "sha256": "923428b0ad884d7992f102f445295c00f845126b57f984f00753a03c226693b3"
+        },
+        {
+          "name": "advancedPersonaReceiverContentSetSha256",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 575,
+          "sha256": "eafe82e479ac5ea9f0f74d55b9ec36fd3e224bf6ab9162c409269a60fc72cd89"
+        },
+        {
+          "name": "advancedPersonaReceiverBindingText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 3142,
+          "sha256": "d191e1cc8721c0ed55e7dabc491abb1ffe2f3c0f67fd58558f82e9cb8f2d63fb"
+        },
+        {
+          "name": "advancedPersonaReceiverInstructionText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 745,
+          "sha256": "18f8c46d096531a1b83f4e9ec10b991b4ddecb8f0a4f00405c42b8a0a6372dc6"
+        },
+        {
+          "name": "advancedPersonaReceiverInstallText",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 865,
+          "sha256": "af51e6e819d64977deabee7f1516aad73e550c8956cd5b5d6f113f2d505be6a1"
+        },
+        {
+          "name": "buildGeneratedFileContentContext",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 14239,
+          "sha256": "e422b33ca3a2dadeb7c52aac82377241a1aac0ef87751313aa28de5519a3890a"
+        },
+        {
+          "name": "buildBaseGeneratedFileEntries",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 7966,
+          "sha256": "91829fabddcb8c34759a31015243937234d65c41ee9bf6d02e07e73287af1d75"
+        },
+        {
+          "name": "appendPackageAuthorityFiles",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 946,
+          "sha256": "d078c6d851dde54cd1c74ee2b48a252aee25ddf5786e4d3270103864c70c8df5"
+        },
+        {
+          "name": "appendAssistantMemoryFiles",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 1070,
+          "sha256": "86cb5bfd4cc80c481d47d91db80d99c4624a5d55e8569c82d85af3c266961064"
+        },
+        {
+          "name": "appendAdvancedPersonaFiles",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 614,
+          "sha256": "67281bf178c4e691cedb2f1627df5600d358443dc20c452a11447a657c80b0f3"
+        },
+        {
+          "name": "appendLongTermMemoryFile",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 461,
+          "sha256": "f3f6e2eb3e2f40c2f6ebd4fa93e16503cadb4f49b42ba52e40cf636bdaa6c882"
+        },
+        {
+          "name": "appendMultiAgentFiles",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 1926,
+          "sha256": "8c00d8ea85e533c94966707fabb6f1c1fa3350cfe9e657198b081437d156a6c8"
+        },
+        {
+          "name": "appendCommunicationFiles",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 3209,
+          "sha256": "56f87c74bd3772bd08b9d5e352a3056706052e861cacf36a9551936f3a62e80a"
+        },
+        {
+          "name": "appendCapabilityFiles",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 2917,
+          "sha256": "1b074349df6b279f309a5de1273ea574f942642e5be4255282e1130236d34a36"
+        },
+        {
+          "name": "appendFileHandoffFiles",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 761,
+          "sha256": "cfc358e3d272b888ac4175e195ccc222e13d093158eea5b1eb6e4943af869efc"
+        },
+        {
+          "name": "generatedFiles",
+          "asset": "/assets/js/memory-wizard/persona-exporters.js",
+          "bytes": 1553,
+          "sha256": "91c21b8763ea506426b39bd384b469947a307b5e28150244fe4d8e5debcf28b0"
+        }
+      ]
+    },
+    {
+      "id": "package-handling",
+      "delivery": "initial-module-plus-intent-lazy-zip",
+      "asset": "/assets/js/memory-wizard/package.js",
+      "bytes": 10171,
+      "gzip_bytes": 2348,
+      "sha256": "1d38bf9a1713412740cc5a93c8bdd1482084de31fd01df21f197ac917c5f61d5",
+      "functions": [
+        {
+          "name": "buildModel",
+          "asset": "/assets/js/memory-wizard/package.js",
+          "bytes": 1137,
+          "sha256": "0f950a279984a2ba0574f1c75ad90a4741f1eb512e911c8557d516d5868247a0"
+        },
+        {
+          "name": "overlayText",
+          "asset": "/assets/js/memory-wizard/package.js",
+          "bytes": 109,
+          "sha256": "a0a91a1aee44af497af173dc4fbf14a5649697f37b9adfadca6c0b587548397f"
+        },
+        {
+          "name": "modelText",
+          "asset": "/assets/js/memory-wizard/package.js",
+          "bytes": 103,
+          "sha256": "a11e7509215920b828d968e5aae4e7804f6422b7029e388fedf48e626b4b3fd3"
+        },
+        {
+          "name": "advancedPersonaValidatorApi",
+          "asset": "/assets/js/memory-wizard/package.js",
+          "bytes": 224,
+          "sha256": "7762a4f491699e33233ea537be8b021503d74a04ea6d1a8cb4f3e5cc3c84a3ad"
+        },
+        {
+          "name": "packageFileEntries",
+          "asset": "/assets/js/memory-wizard/package.js",
+          "bytes": 287,
+          "sha256": "8ac3ba6a85da920f5b6097bd9115a0285204079061addf5c2ac4edc491717660"
+        },
+        {
+          "name": "duplicatePackagePaths",
+          "asset": "/assets/js/memory-wizard/package.js",
+          "bytes": 393,
+          "sha256": "9acaae0b7c49991c0730ab2fed7015fd390deadd80fa3f2dd9687fccffe01dc2"
+        },
+        {
+          "name": "preferGeneratedPackageFiles",
+          "asset": "/assets/js/memory-wizard/package.js",
+          "bytes": 763,
+          "sha256": "b0247a0d9fafd3f183d7749a6ca70bbd24bc290f108fc3f96a97d0f7cd4941ae"
+        },
+        {
+          "name": "advancedPersonaReadinessReportPath",
+          "asset": "/assets/js/memory-wizard/package.js",
+          "bytes": 218,
+          "sha256": "970ef1dddc8978042399b57d9ea51d596a46977112f83b917dc8906f99f40a15"
+        },
+        {
+          "name": "downloadPackageZip",
+          "asset": "/assets/js/memory-wizard/package.js",
+          "bytes": 5814,
+          "sha256": "52488c06f037a5684ba942238a840a2e23542a2d5d6112577ec975b8c0942de7"
+        }
+      ]
+    },
+    {
+      "id": "zip",
+      "delivery": "intent-lazy-module",
+      "asset": "/assets/js/ai-memory-wizard-package.js",
+      "bytes": 9942,
+      "gzip_bytes": 2708,
+      "sha256": "caa4123cfb8554f52892136884ad3c2456b9591f444e8a918c5af2a0c841e7d1",
+      "functions": [
+        {
+          "name": "createZipBlob",
+          "asset": "/assets/js/ai-memory-wizard-package.js",
+          "bytes": 3701,
+          "sha256": "133a8ac6d06f5335e1e71aec079963c7d907bb41bc20ae5203157a5825265597"
+        }
+      ]
+    }
+  ],
+  "delivery_contract": {
+    "ordinary_route_wizard_requests": 0,
+    "wizard_initial_requests": 13,
+    "intent_lazy_requests": 1,
+    "primary_string_pool_delivery": "deterministic-gzip-data-with-readable-json-fallback",
+    "intent_lazy_trigger": "ZIP export button focus, pointer intent, or activation",
+    "module_execution": "external same-origin type=module scripts with SHA-384 integrity"
+  },
+  "reviewed_budgets": {
+    "ordinary_route_requests_max": 0,
+    "wizard_initial_requests_max": 13,
+    "loader_raw_bytes_max": 12000,
+    "core_raw_bytes_max": 150000,
+    "largest_module_raw_bytes_max": 240000,
+    "initial_executable_raw_bytes_max": 735000,
+    "initial_route_raw_bytes_max": 835000,
+    "fallback_route_raw_bytes_max": 1050000,
+    "initial_route_gzip_bytes_max": 235000,
+    "readable_string_pool_raw_bytes_max": 322000,
+    "shared_http_raw_bytes_max": 9216,
+    "lazy_package_raw_bytes_max": 12288,
+    "lazy_package_gzip_bytes_max": 5120
+  },
+  "actual": {
+    "loader_raw_bytes": 7053,
+    "shared_http_raw_bytes": 9061,
+    "core_raw_bytes": 44990,
+    "physical_module_count": 9,
+    "physical_module_raw_bytes": 666028,
+    "largest_module_raw_bytes": 201460,
+    "initial_executable_raw_bytes": 727132,
+    "initial_route_raw_bytes": 816081,
+    "fallback_route_raw_bytes": 1047699,
+    "initial_route_gzip_bytes": 227123,
+    "readable_string_pool_raw_bytes": 320567,
+    "lazy_package_raw_bytes": 9942,
+    "lazy_package_gzip_bytes": 2708
+  },
+  "assets": {
+    "loader": {
+      "public_url": "/assets/js/ai-memory-wizard.js",
+      "bytes": 7053,
+      "gzip_bytes": 2630,
+      "sha256": "52d7f1f44b52c1bfd93c8dd86050b9fb3b49a6d6394523a2ecaad10c13f8b84e"
+    },
+    "shared_http": {
+      "public_url": "/assets/js/core/http.js",
+      "bytes": 9061,
+      "gzip_bytes": 2593,
+      "sha256": "52141e7035c0aeb3f8d4474bf92030a1b60a5759abf8482d24243e87ee0b1764"
+    },
+    "core": {
+      "public_url": "/assets/js/ai-memory-wizard-core.js",
+      "bytes": 44990,
+      "gzip_bytes": 9208,
+      "sha256": "ab141ba77a73f355aa7341bec7d32d85590ca4eedaa0300b7e560099d5049617"
+    },
+    "strings_readable": {
+      "public_url": "/assets/js/ai-memory-wizard-strings.json",
+      "bytes": 320567,
+      "gzip_bytes": 89061,
+      "sha256": "12f274b73b9f4b4769696864ec4f43ce73a592406941ab7ad4b9cd9c1440603f"
+    },
+    "strings_transfer": {
+      "public_url": "/assets/js/ai-memory-wizard-strings.bin",
+      "bytes": 88949,
+      "gzip_bytes": 88949,
+      "sha256": "14f986555051a0a07e0a2922468181351c08167bb9bbae15bcc323e0fb5207c1"
+    },
+    "package": {
+      "public_url": "/assets/js/ai-memory-wizard-package.js",
+      "bytes": 9942,
+      "gzip_bytes": 2718,
+      "sha256": "caa4123cfb8554f52892136884ad3c2456b9591f444e8a918c5af2a0c841e7d1"
+    },
+    "physical_modules": {
+      "controller": {
+        "public_url": "/assets/js/memory-wizard/controller.js",
+        "bytes": 40575,
+        "gzip_bytes": 7176,
+        "sha256": "8d8354766c2b99aeeba4ade88e7ab89a41b5b4afea71415dee7c994aac4bbb6d"
+      },
+      "model": {
+        "public_url": "/assets/js/memory-wizard/model.js",
+        "bytes": 201460,
+        "gzip_bytes": 38620,
+        "sha256": "92bcc2e6775ab05768fa2d6d132923a356453bf477d619d8096d3004c5ae7949"
+      },
+      "rendering": {
+        "public_url": "/assets/js/memory-wizard/renderer.js",
+        "bytes": 103981,
+        "gzip_bytes": 20118,
+        "sha256": "60c750e4879b41198e09679f144a11f3dfed0d80e7d08d7098bbdaf5b1cf30e6"
+      },
+      "validation": {
+        "public_url": "/assets/js/memory-wizard/validation.js",
+        "bytes": 42874,
+        "gzip_bytes": 8785,
+        "sha256": "442cc2b55203e4733f10dcff49cd86352bcf8a9effe5b9963954066db4dd51f0"
+      },
+      "persistence": {
+        "public_url": "/assets/js/memory-wizard/persistence.js",
+        "bytes": 7686,
+        "gzip_bytes": 2053,
+        "sha256": "2a31131266d3629a7da888399270c5a7e93fda896ca52e4129142abcd2547d91"
+      },
+      "url-serialization": {
+        "public_url": "/assets/js/memory-wizard/url-state.js",
+        "bytes": 21394,
+        "gzip_bytes": 4459,
+        "sha256": "c513bae4bf05bf9f2321c35e525bfeec9a63ca8f210e820ca820468b97c8b7e6"
+      },
+      "export-documents": {
+        "public_url": "/assets/js/memory-wizard/exporters.js",
+        "bytes": 150244,
+        "gzip_bytes": 25664,
+        "sha256": "7889e48060697a14af0dbf7bf680bb2fbf15bd2071aad136cdaf5a89eb53b7bb"
+      },
+      "export-persona": {
+        "public_url": "/assets/js/memory-wizard/persona-exporters.js",
+        "bytes": 87643,
+        "gzip_bytes": 14513,
+        "sha256": "4ec5bb66547b6ab16e6bdbc00d1c488ac0b4d955bb70196238c0acd66b6d2513"
+      },
+      "package-handling": {
+        "public_url": "/assets/js/memory-wizard/package.js",
+        "bytes": 10171,
+        "gzip_bytes": 2355,
+        "sha256": "1d38bf9a1713412740cc5a93c8bdd1482084de31fd01df21f197ac917c5f61d5"
+      }
+    }
+  },
+  "residual_boundary": "The core retains only payload/bootstrap functions, the intent-lazy package loader, event orchestration, immutable shared rule data, and the legacy hot-memory compatibility API. All other function declarations are generated into physical controller, normalized-model, validation, rendering, persistence, URL-state, export, persona-export, and package modules. Cross-module mutable bindings use an explicit per-instance accessor scope; no eval, new Function, or inline executable code is used.",
+  "residual_functions": [
+    "classifyHotMemoryDateLine",
+    "firstHotMemoryDateViolationText",
+    "hotMemoryDateRepairReport",
+    "hotMemoryRepairActionFor",
+    "initAllWizards",
+    "initWizard",
+    "instantiateMemoryWizardModules",
+    "isDocumentedHotDateException",
+    "isHotUaiMemoryPath",
+    "loadPackageModule",
+    "normalizeMemoryFilePath",
+    "parsePayload",
+    "scanHotMemoryDateFiles"
+  ],
+  "state_boundary": "Wizard fields, checks, preset, and output mode use uaix.memory-wizard.state.v1 as the normalized authority. DOM controls are synchronized views and event inputs; draft and URL serializers consume model accessors.",
+  "deployment_patch": "2026.12.06.26",
+  "function_hash_scope": "upstream generator snapshot; module-level hashes reflect deployed bytes"
+}

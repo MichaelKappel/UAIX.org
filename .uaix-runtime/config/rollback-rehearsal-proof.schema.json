@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/rollback-rehearsal-proof.schema.json",
+  "title": "UAIX rollback rehearsal proof",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "generatedAt",
+    "status",
+    "releaseId",
+    "sourceRevision",
+    "imageDigest",
+    "stagingOrigin",
+    "policy",
+    "fromRelease",
+    "toRelease",
+    "timing",
+    "restoredImageDigest",
+    "smokeProof",
+    "smokeVerificationAttestation",
+    "stateIntegrity",
+    "verificationAttestation"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "kind": {
+      "const": "uaix.rollback-rehearsal-proof.v2"
+    },
+    "generatedAt": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "status": {
+      "const": "passed"
+    },
+    "releaseId": {
+      "$ref": "#/$defs/releaseId"
+    },
+    "sourceRevision": {
+      "$ref": "#/$defs/sourceRevision"
+    },
+    "imageDigest": {
+      "$ref": "#/$defs/imageDigest"
+    },
+    "stagingOrigin": {
+      "$ref": "#/$defs/httpsOrigin"
+    },
+    "policy": {
+      "$ref": "#/$defs/policy"
+    },
+    "fromRelease": {
+      "$ref": "#/$defs/release"
+    },
+    "toRelease": {
+      "$ref": "#/$defs/release"
+    },
+    "timing": {
+      "$ref": "#/$defs/timing"
+    },
+    "restoredImageDigest": {
+      "$ref": "#/$defs/imageDigest"
+    },
+    "smokeProof": {
+      "$ref": "#/$defs/smokeProof"
+    },
+    "smokeVerificationAttestation": {
+      "$ref": "#/$defs/artifact"
+    },
+    "stateIntegrity": {
+      "$ref": "#/$defs/stateIntegrity"
+    },
+    "verificationAttestation": {
+      "$ref": "#/$defs/artifact"
+    }
+  },
+  "$defs": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "sourceRevision": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "imageDigest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "releaseId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]{2,127}$"
+    },
+    "applicationVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[A-Za-z0-9.-]+)?$"
+    },
+    "runtimeType": {
+      "enum": ["native-php", "wordpress-php"]
+    },
+    "httpsOrigin": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[A-Za-z0-9.-]+(?::[1-9][0-9]{0,4})?/$"
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "environment",
+        "productionWritesAllowed",
+        "maximumRollbackDurationMs",
+        "maximumRtoMs",
+        "maximumRpoSeconds",
+        "exactStateIntegrityRequired",
+        "postRollbackSmokeRequired",
+        "requiredTargetRuntimeType"
+      ],
+      "properties": {
+        "environment": {
+          "const": "staging"
+        },
+        "productionWritesAllowed": {
+          "const": false
+        },
+        "maximumRollbackDurationMs": {
+          "const": 300000
+        },
+        "maximumRtoMs": {
+          "const": 300000
+        },
+        "maximumRpoSeconds": {
+          "const": 0
+        },
+        "exactStateIntegrityRequired": {
+          "const": true
+        },
+        "postRollbackSmokeRequired": {
+          "const": true
+        },
+        "requiredTargetRuntimeType": {
+          "const": "wordpress-php"
+        }
+      }
+    },
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "releaseId",
+        "sourceRevision",
+        "imageDigest",
+        "applicationVersion",
+        "runtimeType"
+      ],
+      "properties": {
+        "releaseId": {
+          "$ref": "#/$defs/releaseId"
+        },
+        "sourceRevision": {
+          "$ref": "#/$defs/sourceRevision"
+        },
+        "imageDigest": {
+          "$ref": "#/$defs/imageDigest"
+        },
+        "applicationVersion": {
+          "$ref": "#/$defs/applicationVersion"
+        },
+        "runtimeType": {
+          "$ref": "#/$defs/runtimeType"
+        }
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["startedAt", "completedAt", "durationMs", "rtoMs", "rpoSeconds"],
+      "properties": {
+        "startedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "completedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "durationMs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 300000
+        },
+        "rtoMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 300000
+        },
+        "rpoSeconds": {
+          "const": 0
+        }
+      }
+    },
+    "smokeProof": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "generatedAt",
+        "bytes",
+        "sha256",
+        "releaseId",
+        "status",
+        "checks",
+        "failed"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048,
+          "pattern": "^(?!/)(?!.*\\\\)(?!.*(?:^|/)\\.\\.?(?:/|$))[^/]+(?:/[^/]+)*$"
+        },
+        "generatedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "releaseId": {
+          "$ref": "#/$defs/releaseId"
+        },
+        "status": {
+          "const": "passed"
+        },
+        "checks": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "failed": {
+          "const": 0
+        }
+      }
+    },
+    "stateIntegrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "beforeSha256",
+        "afterSha256",
+        "beforeManifest",
+        "afterManifest",
+        "beforeEntries",
+        "afterEntries",
+        "transitionEntries",
+        "invariantEntries",
+        "unexpectedDifferences",
+        "invariantsExactMatch",
+        "productionWrites"
+      ],
+      "properties": {
+        "beforeSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "afterSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "beforeManifest": {
+          "$ref": "#/$defs/artifact"
+        },
+        "afterManifest": {
+          "$ref": "#/$defs/artifact"
+        },
+        "beforeEntries": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "afterEntries": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "transitionEntries": {
+          "const": 2
+        },
+        "invariantEntries": {
+          "type": "integer",
+          "minimum": 3
+        },
+        "unexpectedDifferences": {
+          "const": 0
+        },
+        "invariantsExactMatch": {
+          "const": true
+        },
+        "productionWrites": {
+          "const": 0
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "createdAt", "bytes", "sha256"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048,
+          "pattern": "^(?!/)(?!.*\\\\)(?!.*(?:^|/)\\.\\.?(?:/|$))[^/]+(?:/[^/]+)*$"
+        },
+        "createdAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    }
+  }
+}

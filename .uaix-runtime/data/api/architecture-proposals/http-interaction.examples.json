@@ -1,0 +1,121 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:http-interaction:0.1.0",
+  "examples": [
+    {
+      "id": "R03-meeting-create",
+      "record": {
+        "contract": "urn:uaix:proposal:http-interaction:0.1.0",
+        "operation_id": "meeting-create",
+        "resource": "urn:example:resource:meeting-create",
+        "method": "POST",
+        "path": "/meetings",
+        "discovery_path": "/meetings/capabilities",
+        "readback_path": "/meetings/status",
+        "authentication": "application-defined-grant",
+        "required_scope": "meetings:create",
+        "request_schema": "urn:example:schema:operation-body",
+        "content_type": "application/json",
+        "idempotency": "endpoint-defined-key-and-fingerprint",
+        "revision_precondition": false,
+        "success_status": 201,
+        "error_representation": "application/problem+json",
+        "retention": "Local fixture lifetime only; production retention and expired-key reconciliation must be declared by the endpoint.",
+        "cancellation": "Cancellation is a separate operation; withdrawal of an active record does not erase history or recipient copies.",
+        "preview": "application-convention-when-implemented"
+      }
+    },
+    {
+      "id": "R03-registration-create",
+      "record": {
+        "contract": "urn:uaix:proposal:http-interaction:0.1.0",
+        "operation_id": "registration-create",
+        "resource": "urn:example:resource:registration-create",
+        "method": "POST",
+        "path": "/registrations",
+        "discovery_path": "/registrations/capabilities",
+        "readback_path": "/registrations/status",
+        "authentication": "application-defined-grant",
+        "required_scope": "registrations:create",
+        "request_schema": "urn:example:schema:operation-body",
+        "content_type": "application/json",
+        "idempotency": "endpoint-defined-key-and-fingerprint",
+        "revision_precondition": false,
+        "success_status": 201,
+        "error_representation": "application/problem+json",
+        "retention": "Local fixture lifetime only; production retention and expired-key reconciliation must be declared by the endpoint.",
+        "cancellation": "Cancellation is a separate operation; withdrawal of an active record does not erase history or recipient copies.",
+        "preview": "application-convention-when-implemented"
+      }
+    },
+    {
+      "id": "R03-draft-publish",
+      "record": {
+        "contract": "urn:uaix:proposal:http-interaction:0.1.0",
+        "operation_id": "draft-publish",
+        "resource": "urn:example:resource:draft-publish",
+        "method": "PATCH",
+        "path": "/drafts/example",
+        "discovery_path": "/drafts/example/capabilities",
+        "readback_path": "/drafts/example/status",
+        "authentication": "application-defined-grant",
+        "required_scope": "publications:write",
+        "request_schema": "urn:example:schema:operation-body",
+        "content_type": "application/json",
+        "idempotency": "endpoint-defined-key-and-fingerprint",
+        "revision_precondition": true,
+        "success_status": 200,
+        "error_representation": "application/problem+json",
+        "retention": "Local fixture lifetime only; production retention and expired-key reconciliation must be declared by the endpoint.",
+        "cancellation": "Cancellation is a separate operation; withdrawal of an active record does not erase history or recipient copies.",
+        "preview": "application-convention-when-implemented"
+      }
+    },
+    {
+      "id": "R03-correction-append",
+      "record": {
+        "contract": "urn:uaix:proposal:http-interaction:0.1.0",
+        "operation_id": "correction-append",
+        "resource": "urn:example:resource:correction-append",
+        "method": "POST",
+        "path": "/records/example/corrections",
+        "discovery_path": "/records/example/corrections/capabilities",
+        "readback_path": "/records/example/corrections/status",
+        "authentication": "application-defined-grant",
+        "required_scope": "records:correct",
+        "request_schema": "urn:example:schema:operation-body",
+        "content_type": "application/json",
+        "idempotency": "endpoint-defined-key-and-fingerprint",
+        "revision_precondition": true,
+        "success_status": 201,
+        "error_representation": "application/problem+json",
+        "retention": "Local fixture lifetime only; production retention and expired-key reconciliation must be declared by the endpoint.",
+        "cancellation": "Cancellation is a separate operation; withdrawal of an active record does not erase history or recipient copies.",
+        "preview": "application-convention-when-implemented"
+      }
+    },
+    {
+      "id": "R03-record-withdraw",
+      "record": {
+        "contract": "urn:uaix:proposal:http-interaction:0.1.0",
+        "operation_id": "record-withdraw",
+        "resource": "urn:example:resource:record-withdraw",
+        "method": "DELETE",
+        "path": "/records/example/active",
+        "discovery_path": "/records/example/active/capabilities",
+        "readback_path": "/records/example/active/status",
+        "authentication": "application-defined-grant",
+        "required_scope": "records:withdraw",
+        "request_schema": "urn:example:schema:operation-body",
+        "content_type": "application/json",
+        "idempotency": "endpoint-defined-key-and-fingerprint",
+        "revision_precondition": true,
+        "success_status": 204,
+        "error_representation": "application/problem+json",
+        "retention": "Local fixture lifetime only; production retention and expired-key reconciliation must be declared by the endpoint.",
+        "cancellation": "Cancellation is a separate operation; withdrawal of an active record does not erase history or recipient copies.",
+        "preview": "application-convention-when-implemented"
+      }
+    }
+  ]
+}

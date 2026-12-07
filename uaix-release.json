@@ -1,0 +1,242 @@
+{
+  "deployment_version": "2026.12.06.26",
+  "base_package_version": "4.51.0",
+  "application_version": "3.198.0",
+  "project_profile_status": "book writing planning workspace and native setup fields implemented; canonical package expansion pending",
+  "registry": "/assets/project-types/project-types.json",
+  "documentation": "/uaix-project-types.html",
+  "canonical_packages": "unchanged",
+  "private_memory": "server-denied; production validation required",
+  "legacy_asset_copies_removed": 55,
+  "canonical_starters_unchanged": true,
+  "source_regeneration_pending": true,
+  "research_documentation": "/docs/project-types/index.html",
+  "book_priority": "/docs/project-types/book-writing-priority.html",
+  "recommendation_register": "/docs/project-types/recommendation-register.json",
+  "pilot_registry_revision": "2026.12.06.3",
+  "book_workspace": "/docs/project-types/book-workspace/index.html",
+  "book_workspace_schema": "/schemas/uaix-book-workspace-planning-v1.json",
+  "book_workspace_bundle": "advisory SHA-256 staged root .uai/books/intake/ ZIP; not canonical .uaix",
+  "book_workspace_localization": "English pilot",
+  "book_memory_root": {
+    "release": "2026.12.06.25",
+    "guide": "/docs/project-types/book-memory-root.html",
+    "active_root": ".uai/",
+    "shared_namespace": ".uai/books/shared/",
+    "intake_namespace": ".uai/books/intake/",
+    "status": "root-memory guidance and staged planning ZIP implemented; canonical hierarchical import/validation pending"
+  },
+  "memory_retention": {
+    "policy": "current-relevant-only",
+    "automatic_archive": false,
+    "no_long_term_memory_report_fallback": ".uai/reports/",
+    "reference_loading": "on-demand",
+    "guide": "/docs/project-types/book-memory-root.html#retention",
+    "status": "generated guidance only; no automatic deletion or migration"
+  },
+  "private_memory_access": {
+    "default": "deny unauthorized access",
+    "guide": "/docs/project-types/private-memory-access.html",
+    "report_access": "private local references; public summary guides remain accessible",
+    "enforcement": "Apache root and nested deny rules; production verification required",
+    "canonical_starter_status": "unchanged"
+  },
+  "deployment_archive": "UAIX.org-v2026.12.06.26-root-deployment.zip",
+  "deployment_layout": "complete document-root replacement; requires Apache/PHP and writable runtime cache; archive itself not public",
+  "book_memory_audit": {
+    "guide": "/docs/project-types/book-memory-audit.html",
+    "download": "/downloads/uaix-book-memory-audit-v1.zip",
+    "status": "local read-only inventory; no automatic migration or canonical package changes"
+  },
+  "setup_interface": {
+    "status": "server-rendered project choices on both native setup routes; interactive composer binds existing controls",
+    "project_count": 43,
+    "canonical_packages": "unchanged",
+    "initialization_marker": "data-project-controls-state=ready",
+    "previous_release_issue": "old client-only rendering and stale builder cache key; live deployment cause not established"
+  },
+  "project_member_expansion": {
+    "status": "Role attachment proposal export and optional local reviewed role registry pilot; member binding and runtime activation pending",
+    "guide": "/docs/project-types/project-member-strategy.html",
+    "reports_reviewed": 6,
+    "source_recommendations": 30,
+    "reconciled_recommendations": 12,
+    "book_first": true,
+    "create_role_neutral": true,
+    "canonical_packages_unchanged": true,
+    "private_full_reports": true,
+    "work_prompt": "/docs/project-types/existing-project-work-prompt.html",
+    "role_setup": "/docs/project-types/project-member-setup.html",
+    "role_seed_catalog": "/assets/project-types/member-role-seeds.json",
+    "source_control": "share reviewed .uai role guidance in authorized team source control; no credentials or automatic push; prompts reference authoritative memory",
+    "missing_role_setup": "Work prompts include public Add Role Type URL; explicit reviewed setup and current checkout revalidation before role-dependent work; no auto-install or grants",
+    "role_memory_pilot": "/docs/project-types/role-memory-pilot.html"
+  },
+  "engine_neutral_discovery": {
+    "release": "2026.12.06.25",
+    "catalog": "/agent-discovery.json",
+    "guide": "/docs/project-types/agent-discovery.html",
+    "sitemap": "/sitemap-project-tools.xml",
+    "status": "public discovery and bounded AG-UI and MCP pilots; production unverified; A2A and WebMCP not implemented"
+  },
+  "public_answers": {
+    "format": "uaix.public-answers.v1",
+    "page": "/docs/project-types/authoritative-answers.html",
+    "registry": "/public-answers.json",
+    "schema": "/schemas/uaix-public-answers-v1.json",
+    "answers": 18,
+    "status": "informational; deployment candidate; external performance not measured"
+  },
+  "ag_ui_public_answer": {
+    "protocol": "AG-UI 1.0",
+    "status": "bounded reference pilot in deployment candidate; production unverified; not full conformance",
+    "callable_endpoint": "https://uaix.org/api/ag-ui/v1/run",
+    "purpose": "public answer lookup over HTTP/SSE",
+    "method": "POST",
+    "request_content_type": "application/json",
+    "response_content_type": "text/event-stream",
+    "profile": "uaix.agui.public-answer.v1",
+    "guide": "https://uaix.org/docs/project-types/ag-ui-public-answer.html",
+    "supports": [
+      "single user text message",
+      "exact answer ID or reviewed question/alias",
+      "run lifecycle",
+      "text events",
+      "state snapshot"
+    ],
+    "excludes": [
+      "tools",
+      "private memory",
+      "multimodal input",
+      "conversation history",
+      "resume",
+      "subagents",
+      "project writes",
+      "model calls"
+    ],
+    "limits": {
+      "request_bytes": 16384,
+      "question_bytes": 512,
+      "requests_per_minute_per_peer_ip": 120
+    },
+    "verification": "local HTTP and independent event-sequence checks; official schema suite and SDK integration pending",
+    "input_profile_schema": "https://uaix.org/schemas/uaix-agui-public-answer-input-v1.json",
+    "official_specification": "https://docs.ag-ui.com/spec/1.0/"
+  },
+  "mcp_public_knowledge": {
+    "protocol": "MCP 2026-07-28",
+    "status": "bounded reference pilot in deployment candidate; production and SDK conformance unverified",
+    "callable_endpoint": "https://uaix.org/api/mcp",
+    "purpose": "public answers, project/role catalog, work templates and public setup configuration",
+    "method": "POST",
+    "transport": "Streamable HTTP JSON response",
+    "profile": "uaix.mcp.public-knowledge.v1",
+    "guide": "https://uaix.org/docs/project-types/mcp-public-knowledge.html",
+    "specification": "https://modelcontextprotocol.io/specification/2026-07-28",
+    "operations": [
+      "server/discover",
+      "tools/list",
+      "tools/call",
+      "resources/list",
+      "resources/read",
+      "resources/templates/list"
+    ],
+    "tools": [
+      "uaix_list_public_answers",
+      "uaix_lookup_public_answer",
+      "uaix_list_project_types",
+      "uaix_describe_project_type",
+      "uaix_list_member_types",
+      "uaix_describe_member_type",
+      "uaix_get_work_prompt_template",
+      "uaix_get_memory_configuration",
+      "uaix_resolve_memory_setup",
+      "uaix_get_memory_bundle",
+      "uaix_get_setup_guidance"
+    ],
+    "resources": [
+      "https://uaix.org/public-answers.json",
+      "https://uaix.org/public-operations.json"
+    ],
+    "excludes": [
+      "legacy handshake",
+      "sessions",
+      "private memory",
+      "project writes",
+      "external tools",
+      "model calls",
+      "subscriptions",
+      "elicitation",
+      "sampling"
+    ],
+    "limits": {
+      "request_bytes": 16384,
+      "question_bytes": 512,
+      "requests_per_minute_per_peer_ip": 120
+    },
+    "operation_contract": "https://uaix.org/public-operations.json"
+  },
+  "public_operations": "https://uaix.org/public-operations.json",
+  "memory_setup_integration": {
+    "endpoint": "https://uaix.org/api/mcp/setup",
+    "protocols": [
+      "2026-07-28",
+      "2025-11-25"
+    ],
+    "status": "bounded local reference candidate; host and directory approval unverified",
+    "tools": [
+      "uaix_get_memory_configuration",
+      "uaix_resolve_memory_setup",
+      "uaix_get_memory_bundle",
+      "uaix_get_setup_guidance"
+    ],
+    "resource": "https://uaix.org/memory-setup-contract.json",
+    "guide": "https://uaix.org/docs/project-types/agent-memory-setup.html",
+    "distribution": "https://uaix.org/memory-setup-distribution.json",
+    "privateInputs": false,
+    "remoteWrites": false,
+    "pluginDirectoryApproved": false,
+    "portableSkillVersion": "0.1.5",
+    "offlineValidation": "reviewed ordinary inventory plus pinned Advanced Persona ZIP validator; no claim of full installation"
+  },
+  "advanced_persona_review": {
+    "guide": "https://uaix.org/docs/project-types/advanced-persona-readiness.html",
+    "download": "https://uaix.org/downloads/uaix-advanced-persona-review-scaffold-v1.zip",
+    "sha256": "bf23a03ddfa7255ce8d2297750cf2b70cc36468b0307e9b984eb00e756a9b5af",
+    "bytes": 122499,
+    "legacyStarter": "activation_blocked; preserved unchanged",
+    "reviewScaffold": "structurally_valid_scaffold",
+    "activationReady": false,
+    "scope": "36 generic review records only, not a complete .uaix or project setup"
+  },
+  "agent_owned_setup": {
+    "guide": "https://uaix.org/docs/project-types/agent-memory-setup.html",
+    "skillVersion": "0.1.5",
+    "projectFileAuthor": "receiving agent",
+    "projectZip": "optional; authored by receiving agent from reviewed project files",
+    "uaixPrivateFileProcessing": false,
+    "productionDeployed": false
+  },
+  "role_authoring": {
+    "guide": "https://uaix.org/docs/project-types/role-authoring.html",
+    "roleSetup": "agent-authored role records; prompt-first",
+    "workPrompt": "resolve approved role and active assignment",
+    "roleSeedCount": 36,
+    "bookRoleCount": 11,
+    "privateInputsToUaix": false,
+    "runtimeActivationTested": false
+  },
+  "wizard_control_ux": {
+    "status": "native control layout and conditional presentation correction",
+    "route": "/en-us/tools/ai-memory-package-wizard/",
+    "locales": [
+      "en-US",
+      "fr-FR",
+      "es-ES",
+      "zh-CN"
+    ],
+    "checks": 75,
+    "browser_scope": "offline Chromium with Apache HTML, actual JS/CSS and local catalog/bundle fixtures; not live browser networking",
+    "canonical_payloads_unchanged": true
+  }
+}

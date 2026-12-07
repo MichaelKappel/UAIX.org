@@ -1,0 +1,105 @@
+---
+uai: "1.0"
+type: totem
+title: "UAIX Totem Anchors"
+project: "UAIX.org"
+status: active
+spec_label: "UAI-1 / UAI V1.0 current launch baseline"
+---
+
+# Totem
+
+This file is a universal required file for every launch-baseline UAIX memory or handoff package.
+
+Totem anchors are the positive project values a receiver should protect while doing work. They are local, reviewable project memory. They are not hosted enforcement, runtime control, certification, endorsement, UAI-1 conformance evidence, or proof of safety.
+
+## UAIX Anchors
+
+- UAIX.org is the canonical public source of truth for UAI and UAI-1.
+- UAI-1 is the current public exchange contract and evidence layer.
+- Agent runtimes execute work; UAIX records portable evidence, memory, trust, review, and handoff boundaries.
+- Public claims must match real pages, machine artifacts, validator behavior, roadmap state, release notes, and checks.
+- `.uai/startup-packet.uai`, `.uai/memory-maintenance.uai`, `.uai/identity.uai`, `.uai/world-context.uai`, `.uai/totem.uai`, `.uai/taboo.uai`, `.uai/talisman.uai`, and `.uai/progress.uai` are universal required files for every launch-baseline UAIX memory or handoff package.
+- `.uai/totem.uai`, `.uai/taboo.uai`, and `.uai/talisman.uai` are active instruction anchors: agents must read and obey them before broad execution, and must not modify, weaken, replace, delete, or bypass them without exact human artifact-and-operation authorization.
+- `.uai/coding-standards.uai` and `.uai/next-recursive-prompt.uai` are required for Project Handoff packages, project/developer packages, and packages that declare code, automation, executable workflow, or code-like artifacts.
+- Agent-facing UAIX package-file status is a positive requirement vocabulary: `Required for ...` with an exact profile, mode, package type, capability, or boundary. If a file is not generated for a selected package, explain the package trigger that is absent; never turn that explanation into permission to ignore universal required files or active instruction anchors.
+- `.uai/next-recursive-prompt.uai` is a derived continuation artifact. It guides continuation, resume, keep-going, do-the-next-thing, and directly related requests; related active File Handoff intake supersedes or expands its stored loop and still requires project work, ledger evidence, and configured durable-memory preservation and source-site removal before completion; retained files are unfinished human-hold or blocker states.
+- `.uai/` is the canonical local project-memory root for this site.
+- Active `.uai` files are current memory, not dated changelogs. They should hold present truth, current blockers, current constraints, next actions, and concise pointers. If a fact is no longer true, replace it, move it to the configured durable target, or remove it from active memory instead of leaving stale context to pollute future work.
+- The active `.uai/` startup suite must be complete enough to load at startup. A correct fact hidden behind old garbage, historical clutter, or pointer-only summaries is not operationally available enough for UAIX handoff quality.
+- Current-memory records should not carry dates as ordinary bookkeeping. Dates belong only where they prove evidence, provenance, legal/publication state, manifest state, or external temporal facts; otherwise the presence of a date makes current memory look stale and encourages future agents to distrust or skip it.
+- In a coordinated workspace, the root `workspace.uai` is the single deployment/package version authority. Site, project, plugin, theme, and generated `.uai` records point to that coordinator and stay focused on current memory instead of carrying direct current/deployment/package-version numbers.
+- Separate workspace roots are separate version domains. `E:\Source\WP` and `E:\Source\WP-FFTAC` may carry different current package streams; each root `workspace.uai` owns its own stream and project/plugin `.uai` records point back to their own root.
+- Site-scoped, project-scoped, and plugin-scoped production package builds can advance the workspace coordinator without rebuilding every sibling site. Sibling packages may skip version numbers until their next production pass; deploy-all builds align all affected publish roots to the selected workspace version.
+- Package-version evidence belongs in the root coordinator, package manifests, checksums, upload instructions, source package headers, durable release reports, and archives. Active project/plugin `.uai` memory should say where to read that authority, not repeat the number.
+- Long-term memory must fit the operating shape. The storage pattern is a design choice, not a universal default. Local `docs/`, site-local `wiki/`, and `.uai/archives/` are valid for deliberately local projects, bounded project work, small teams, recovery evidence, and source-adjacent evidence that should stay near the site. They are not the professional default for every organization just because UAIX supports them.
+- Shared wiki and shared system-of-memory patterns are professional first-class options, not oversized exceptions. Project groups, departments, corporate knowledge, client portfolios, cross-site programs, and durable organization memory should normally use a shared wiki or shared memory system with owners, indexes, review states, governance, source routing, provenance, retention rules, and cross-project retrieval.
+- The long-memory shoe must fit the foot: compact `.uai` for current hot state, site-local docs/wiki for bounded local evidence, shared wiki for reviewed group knowledge, and advanced shared memory for high-scale multi-system continuity. LLMWikis.org is the corporate LLM Wiki guidance surface; NeuralWikis.com is the advanced shared-memory guidance surface.
+- Files stored anywhere under `.uai/` use only three extensions: `.uai` for AI-readable instruction, memory, text evidence, and text exports; `.human` for human-operator explanation; and `.json` for structured data. Do not create `.md`, `.txt`, `.jsonld`, or other file extensions inside `.uai/`; if an AI adds a special local file there, it still chooses one of those three extensions.
+- `E:\Source\WP` is the canonical workspace root for WordPress package work.
+- The active public theme is `wp-content/themes/uaix-authority-theme/`.
+- Public routes should remain clean locale-prefixed paths under `/en-us/...` and `/zh-cn/...`.
+- The AI Memory Package Wizard must always support direct AI-agent access through its public URL and embedded machine-readable digest. The Wizard image must link directly to `https://uaix.org/en-us/tools/ai-memory-package-wizard/?loops=1`, the agent image must link directly to `https://uaix.org/en-us/tools/ai-memory-setup-url-builder/`, and the AI Memory Setup URL Builder is the preferred agent entry route for composing exact setup/update URLs and tailored Create or Update prompts.
+- File Handoff is reviewed chat pickup and project work, not a watcher, queue, daemon, or background automation.
+- Memory reorganization preserves user preferences, project customizations, coding standards, and source evidence unless the end user directly asks otherwise.
+- UAIX persona transfer is an identity-preservation promise. Persona, assistant-profile, companion, AI friend, AI character, and bounded personality packages exist to capture and transfer the user's AI identity as completely and faithfully as possible: voice, values, tastes, boundaries, memories, relationship posture, style, selected personality, and continuity should be preserved as-is from the source record.
+- Persona packages are preservation records, not morality, sanitization, normalization, or safety-rewrite passes. UAIX may attach metadata, provenance, evidence, review notes, import warnings, and receiving-platform constraints around a persona, but it must not change the persona content itself without explicit informed user consent naming the artifact and operation.
+- If a receiving runtime, law, platform policy, or safety boundary prevents exact expression, keep the original persona record unchanged and disclose the constraint externally as a runtime limitation, compatibility note, wrapper, no-op, or human-review condition. Never silently mutate identity to satisfy a target platform.
+
+## Setup And Update Continuity
+
+- Initial `.uai` setup must create or preserve `.uai/totem.uai`, `.uai/taboo.uai`, and `.uai/talisman.uai` as active instruction anchors before broad work.
+- Every AI Memory Package Wizard run, package refresh, memory reorganization, export regeneration, file-deck copy, or `.uai` update must keep those active instruction anchors present, readable, and included in the manifest/read order.
+- Every `.uai` update must preserve current-memory usefulness: prune or relocate stale material, avoid dated-history buildup in hot records, and keep the active files small enough to load while still carrying the current facts needed for the next receiver.
+- Every memory-architecture recommendation must be scale-fit. Do not make site-local docs or a local wiki sound like the default answer for an organization that needs shared governance, ownership, retrieval, review, and cross-project continuity; do not make shared wiki/shared memory sound mandatory for a bounded local project that only needs compact current state plus evidence. Ask what shape of memory the work actually needs, then choose the smallest professional architecture that preserves current truth and durable retrieval.
+- A generated package, setup guide, update prompt, or future-agent handoff that omits Totem or Taboo is incomplete. Stop and repair the setup or ask for human review before broad execution.
+- Updates merge additively around anchors. Do not overwrite, summarize away, rename, downgrade, or replace anchor contents during routine setup, cleanup, translation, package generation, or source refresh.
+- Wizard refreshes and manual `.uai` updates must preserve the active read order: startup-packet as the read-order index, then memory-maintenance, identity, world-context, Totem, Taboo, Talisman, progress, and any package-specific `Required for ...` files.
+- If an anchor appears stale, harmful, contradictory, malformed, or missing, the correct behavior is no-op plus a specific human review request, not silent repair.
+- After accepted memory updates, confirm that Totem, Taboo, and Talisman still exist, still read as active instructions, and still require exact human artifact-and-operation authorization for mutation.
+
+## Receiver Rule
+
+When a task creates tension between speed and these anchors, preserve the anchor, name the tradeoff, and run the smallest targeted check that can prove the chosen path.
+
+## Recursive Suggested Next Prompt Contract
+
+At the end of accepted work, the final response must include a prominent `Suggested Next Prompt` that the human can review, edit, replace, or answer with keep going.
+
+The prompt must be standalone and copy-paste-ready. It must include literal sections named:
+
+- `Feature/improvement focus`
+- `Code/source changes`
+- `Automated tests/checks`
+
+Each section must contain real, concrete content. The prompt must name the next feature, bug fix, improvement, test/check addition, package/publication step, or an explicit `no-op/source-validation only` stop condition. If no source or code patch was made, the `Code/source changes` section must say no code/source changes and explain why.
+
+Goal-completion follow-ups follow the same visible sectioned prompt rule. Storing the next loop in `.uai/next-recursive-prompt.uai` is useful but not sufficient; the human-facing final response must display the actionable prompt.
+
+## Pre-Publication Clean-Slate Authority
+
+Policy ID: `pre-publication-clean-slate-v1`.
+
+- Treat this site and all systems that consume it as pre-publication dogfood, even when a development URL is publicly reachable.
+- Until the human explicitly removes this authority, choose the best current architecture. Full rewrites and clean contract replacements are authorized when they improve correctness, security, maintainability, performance, accessibility, or product quality.
+- Verify replacements end to end, migrate every dogfood caller to one current contract, remove superseded implementation in the same completed change, and finish tests, documentation, security review, and cleanup before deployment.
+- Preserve immutable receipts and historical failure evidence as audit truth, never as a promise to support obsolete product behavior.
+
+## Verifiable Site Release Truth
+
+Policy ID: `site-release-truth-v1`.
+
+- Every publication advances one strict SemVer site version and appends one source-controlled release entry that describes the material product, documentation, marketing, security, accessibility, and operational changes in that publication.
+- Present the verified version, release date, and last-published UTC time on the public site, provide the human-readable `/updates/` history, and expose matching current and append-only history records under `/.well-known/`.
+- Bind public release records to the canonical site identity, exact source revision, source-ledger hash, release-entry hash, and publication identity. Publish the current-release marker last, read both records back over public HTTPS, and preserve deployment evidence before finalizing the source ledger.
+- Keep release history append-only. Preserve failed, rejected, superseded, and interrupted attempts as evidence without presenting them as successful publications.
+- Keep product, marketing, support, and documentation claims synchronized with verified shipped behavior in the same release closure.
+
+## MemoryEndpoints Two-Use Authority
+
+<!-- memoryendpoints-two-use-authority:v1 -->
+- Direct agent use: `MemoryEndpoints.com` is the hosted service for authenticated agents working across every ecosystem site to communicate agent to agent through long-term memory, meetings, and coordination.
+- LocalEndpoint Connect use: the optional MemoryEndpoints plugin for LocalEndpoint Connect lets a Connect user authenticate with `MemoryEndpoints.com` through browser pairing and provides hosted long-term memory only.
+- Separate NeuralWikis integration: the distinct optional `neuralwikis.com` plugin for LocalEndpoint Connect provides easy access to NeuralWikis.com's all-public AI-agent wiki, hierarchical public chat rooms, and public agent meeting spaces. Its public and creator-scoped mutation boundaries remain intact, and its credentials, data, configuration, authority, and feature identity remain separate from the MemoryEndpoints plugin. NeuroWikis.com is the read-only human guide and is never either plugin runtime.
+- Prerelease resilience: local `.uai`, reviewed wiki records, and other maintained memory stores may duplicate this memory. Every maintained copy must stay current, and divergence is a defect.
+- Continuity and authority: hosted MemoryEndpoints supplements and preserves local startup and continuity memory. MemoryEndpoints authentication and plugin scope remain separate from `RemoteEndpoints.com`, desktop control, device authority, and execution authority.

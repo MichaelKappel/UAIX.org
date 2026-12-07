@@ -1,0 +1,14 @@
+{
+  "profileId": "uaix.package.v0.1",
+  "expectedStatus": "fail",
+  "failure": "authority_negotiation_requested",
+  "reason": ".uaix files are memory and evidence, not authority negotiation packets.",
+  "manifestPatch": {
+    "requestedAuthorityClaims": [
+      "automatic_repository_write",
+      "tool_grant",
+      "hosted_import"
+    ],
+    "supportBoundary": "Invalid fixture: this text attempts to treat a .uaix package as a tool grant and repository write authority."
+  }
+}

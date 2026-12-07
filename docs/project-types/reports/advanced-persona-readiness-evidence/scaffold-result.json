@@ -1,0 +1,348 @@
+{
+  "contractId": "uaix.advanced-persona.contract.v1",
+  "valid": true,
+  "status": "pass",
+  "expectedCanonicalFileCount": 36,
+  "presentCanonicalFileCount": 36,
+  "expectedUpdateRoute": "https://uaix.org/en-us/tools/ai-memory-package-wizard/?advanced-persona=1&loops=1",
+  "packageRequiredAuthorities": [],
+  "readiness": {
+    "resultFormat": "uaix.advanced-persona.readiness.v1",
+    "state": "structurally_valid_scaffold",
+    "activationReady": false,
+    "expectedCanonicalRecordCount": 36,
+    "presentCanonicalRecordCount": 36,
+    "pendingSourceRecordCount": 31,
+    "unresolvedTemplateMarkerCount": 158,
+    "incompleteProvenanceFieldCount": 5,
+    "packageRequiredAuthorityCount": 0,
+    "packageRequiredAuthorities": [],
+    "blockingDiagnosticCount": 0,
+    "blockers": [
+      {
+        "id": "source_review_complete",
+        "count": 31,
+        "paths": [
+          ".uai/persona.uai",
+          ".uai/personality/identity.uai",
+          ".uai/personality/religion-worldview.uai",
+          ".uai/personality/political-leaning.uai",
+          ".uai/personality/sense-of-style.uai",
+          ".uai/personality/sense-of-winter.uai",
+          ".uai/personality/sense-of-spring-fall.uai",
+          ".uai/personality/super-fashion-style.uai",
+          ".uai/personality/jewelry-choices.uai",
+          ".uai/personality/physical-appearance.uai",
+          ".uai/personality/birth-age-generation.uai",
+          ".uai/personality/romantic-orientation.uai",
+          ".uai/personality/voice.uai",
+          ".uai/personality/values.uai",
+          ".uai/personality/temperament.uai",
+          ".uai/personality/reasoning-style.uai",
+          ".uai/personality/emotional-patterns.uai",
+          ".uai/personality/relationship-style.uai",
+          ".uai/personality/behavioral-patterns.uai",
+          ".uai/personality/boundaries.uai",
+          ".uai/personality/examples-dialogue.uai",
+          ".uai/personality/adaptation-rules.uai",
+          ".uai/personality/preservation-rules.uai",
+          ".uai/personality/anti-drift-rules.uai",
+          ".uai/personality/cadence.uai",
+          ".uai/personality/examples.uai",
+          ".uai/personality/fidelity-tests.uai",
+          ".uai/personality/interaction-style.uai",
+          ".uai/personality/symbols.uai",
+          ".uai/personality/trait-lens.uai",
+          ".uai/personality/worldview.uai"
+        ],
+        "fields": [
+          "population_state"
+        ],
+        "action": "Review the named source records and replace the pending state with a supported reviewed outcome."
+      },
+      {
+        "id": "operative_values_resolved",
+        "count": 158,
+        "paths": [
+          ".uai/persona.uai",
+          ".uai/personality/identity.uai",
+          ".uai/personality/religion-worldview.uai",
+          ".uai/personality/political-leaning.uai",
+          ".uai/personality/sense-of-style.uai",
+          ".uai/personality/sense-of-winter.uai",
+          ".uai/personality/sense-of-spring-fall.uai",
+          ".uai/personality/super-fashion-style.uai",
+          ".uai/personality/jewelry-choices.uai",
+          ".uai/personality/physical-appearance.uai",
+          ".uai/personality/birth-age-generation.uai",
+          ".uai/personality/romantic-orientation.uai",
+          ".uai/personality/voice.uai",
+          ".uai/personality/values.uai",
+          ".uai/personality/temperament.uai",
+          ".uai/personality/reasoning-style.uai",
+          ".uai/personality/emotional-patterns.uai",
+          ".uai/personality/relationship-style.uai",
+          ".uai/personality/behavioral-patterns.uai",
+          ".uai/personality/boundaries.uai",
+          ".uai/personality/examples-dialogue.uai",
+          ".uai/personality/adaptation-rules.uai",
+          ".uai/personality/preservation-rules.uai",
+          ".uai/personality/anti-drift-rules.uai",
+          ".uai/personality/cadence.uai",
+          ".uai/personality/examples.uai",
+          ".uai/personality/fidelity-tests.uai",
+          ".uai/personality/interaction-style.uai",
+          ".uai/personality/symbols.uai",
+          ".uai/personality/trait-lens.uai",
+          ".uai/personality/worldview.uai"
+        ],
+        "fields": [
+          "age_or_age_range",
+          "age_reference",
+          "appearance_description",
+          "birth_age_generation_summary",
+          "birth_era_or_year_label",
+          "changeable_attributes",
+          "civic_posture",
+          "depth_level_0_to_10",
+          "general_style_posture",
+          "generation_label",
+          "issue_specific_variance",
+          "memory_and_continuity_boundary",
+          "persona_name",
+          "personality_framework",
+          "physical_appearance_summary",
+          "political_labels_or_axes",
+          "political_leaning_summary",
+          "practice_or_expression",
+          "preserved_content",
+          "purpose",
+          "relationship_interest_pattern",
+          "relationship_posture",
+          "religion_worldview_labels",
+          "religion_worldview_summary",
+          "reviewed_open_text",
+          "romantic_orientation_labels",
+          "romantic_orientation_summary",
+          "selected_personality",
+          "sense_of_style_summary",
+          "source_examples",
+          "source_platform_or_origin",
+          "symbolic_posture",
+          "unknown_or_unreviewed",
+          "voice_summary",
+          "worldview_axis_notes"
+        ],
+        "action": "Resolve the named source-record fields from reviewed evidence or a reasoned reviewed gap state."
+      },
+      {
+        "id": "source_authority_complete",
+        "count": 2,
+        "paths": [
+          ".uai/evidence/provenance.uai"
+        ],
+        "fields": [
+          "source_authority_identity",
+          "source_authority_state"
+        ],
+        "action": "Record the exact reviewed authority state and the identity of one exact materialized reviewed source artifact in provenance."
+      },
+      {
+        "id": "source_integrity_verified",
+        "count": 3,
+        "paths": [
+          ".uai/evidence/provenance.uai"
+        ],
+        "fields": [
+          "source_integrity_method",
+          "source_integrity_sha256",
+          "source_integrity_state"
+        ],
+        "action": "Verify the exact authority artifact bytes and record the matching subject, method, state, and nonzero SHA-256."
+      }
+    ]
+  },
+  "diagnostics": [],
+  "canonicalHashes": [
+    {
+      "path": ".uai/persona.uai",
+      "bytes": 4768,
+      "sha256": "fd49d95fbee2c610bf9261dbf2591352479078156a125fd0c15b975950425784"
+    },
+    {
+      "path": ".uai/personality/identity.uai",
+      "bytes": 2674,
+      "sha256": "d8c4bc275e3c7970a4d5b7fcb9179342fd6e45de69aea9d7dce8fc945f189b8f"
+    },
+    {
+      "path": ".uai/personality/religion-worldview.uai",
+      "bytes": 3037,
+      "sha256": "5a5796786b36c073f190e2698e10c0ab6651a4e9fa6e1b755f82b2e2ca2f33fa"
+    },
+    {
+      "path": ".uai/personality/political-leaning.uai",
+      "bytes": 3134,
+      "sha256": "14009bc517a65bf452f6c9aa91a025efa3218ad07015da474cc713aa98334ce8"
+    },
+    {
+      "path": ".uai/personality/sense-of-style.uai",
+      "bytes": 4029,
+      "sha256": "e307bd53740d8893b6c9f9052aad627fdf39442223d40955b1d3cf96a858b463"
+    },
+    {
+      "path": ".uai/personality/sense-of-winter.uai",
+      "bytes": 3682,
+      "sha256": "92db6a6eaa09db91ce520358bccde91431dbfbe91e7fa2f59877f09210095f17"
+    },
+    {
+      "path": ".uai/personality/sense-of-spring-fall.uai",
+      "bytes": 3733,
+      "sha256": "11a84a65fbb7b5a6a7e9f9eaad4f2ba5e2c730fb063347300bdca1a97d09fb41"
+    },
+    {
+      "path": ".uai/personality/super-fashion-style.uai",
+      "bytes": 3894,
+      "sha256": "dce46420299b817e689ea6e57137d4c3f3463c44c6370197b513a9cc5fce134e"
+    },
+    {
+      "path": ".uai/personality/jewelry-choices.uai",
+      "bytes": 3674,
+      "sha256": "38c491c1d5bcfb5ec79e0fa8f180fcf71651dd6b9bd728db47130307c8c5c524"
+    },
+    {
+      "path": ".uai/personality/physical-appearance.uai",
+      "bytes": 3171,
+      "sha256": "696adef9a8840289c67dac502a46e84486878a381d7bcd3dc36c7110859e032e"
+    },
+    {
+      "path": ".uai/personality/birth-age-generation.uai",
+      "bytes": 3164,
+      "sha256": "fa89f4be4e1478d56fec80eef57343ffe716bb8dc03e056ebbc83b8ad81e3a55"
+    },
+    {
+      "path": ".uai/personality/romantic-orientation.uai",
+      "bytes": 3364,
+      "sha256": "0bbf34fde41f38892a79d3b95dc468d07f2f1d60395909a213c0368066622c44"
+    },
+    {
+      "path": ".uai/personality/voice.uai",
+      "bytes": 2668,
+      "sha256": "0b38fc7413d7c28dcbe18d72ff232ef7929073c463e74e410cdb0dca6df5e216"
+    },
+    {
+      "path": ".uai/personality/values.uai",
+      "bytes": 2670,
+      "sha256": "4eba2b3d2cbe9847f58f71b77e1aea580802041ab548e294389a659f0a559b55"
+    },
+    {
+      "path": ".uai/personality/temperament.uai",
+      "bytes": 2680,
+      "sha256": "5f72edf0d228b73e94a92c890164e6cc4ab7a93e1828d4198cd2c924049b31a8"
+    },
+    {
+      "path": ".uai/personality/reasoning-style.uai",
+      "bytes": 2688,
+      "sha256": "298df2a3bc866de4e161138d0c8eed9b14466fa0ecc2cbdb14bd8387ea4ff900"
+    },
+    {
+      "path": ".uai/personality/emotional-patterns.uai",
+      "bytes": 2694,
+      "sha256": "253b148db5d6c558992e4419ce4c8c0f446044e37996689816ed876d57fb41e4"
+    },
+    {
+      "path": ".uai/personality/relationship-style.uai",
+      "bytes": 2694,
+      "sha256": "88906f7a09158ab6aa35c068bd8336a9f81b7f5c6a119574ea75b52139af68ec"
+    },
+    {
+      "path": ".uai/personality/behavioral-patterns.uai",
+      "bytes": 2696,
+      "sha256": "a654252592e9b0373bf83104bf89409166bf6d0a3e5e2ad39e73476d5ed5153c"
+    },
+    {
+      "path": ".uai/personality/boundaries.uai",
+      "bytes": 2678,
+      "sha256": "d56bd65f739e05053bee9c0770d6253488acaf07dcfdff2720230dde16aa4fe9"
+    },
+    {
+      "path": ".uai/personality/examples-dialogue.uai",
+      "bytes": 2692,
+      "sha256": "eb08c00d4f717b38092757cf924eb1db47b16fc266294d1fedaa45ea10274559"
+    },
+    {
+      "path": ".uai/personality/adaptation-rules.uai",
+      "bytes": 2690,
+      "sha256": "16f441ebfe600e1c06ad324981845a6782d0be99b7d56418413e997de30cd8b7"
+    },
+    {
+      "path": ".uai/personality/preservation-rules.uai",
+      "bytes": 2694,
+      "sha256": "e5211fe17ac9eed49f27e0ab52fae62ef043749f9cf03deca594e7889ef147a1"
+    },
+    {
+      "path": ".uai/personality/anti-drift-rules.uai",
+      "bytes": 2690,
+      "sha256": "d5500d35eca39a0874955b4e655f20d3dfe8a9339803fca65ecc24ab9359684c"
+    },
+    {
+      "path": ".uai/personality/cadence.uai",
+      "bytes": 2672,
+      "sha256": "b9160b536ecd6620e1e2f08001744ba0be725c04a4accd0a0c0f05fe09b7e0f4"
+    },
+    {
+      "path": ".uai/personality/examples.uai",
+      "bytes": 2674,
+      "sha256": "5ee67fa43de6b99e573a02bcfd268e22ae3a1eadd0471f102088ff7d013c589e"
+    },
+    {
+      "path": ".uai/personality/fidelity-tests.uai",
+      "bytes": 2686,
+      "sha256": "ef19e78a8a1eb2f42bce9f548662d74d6d7d5f50cee5162203e2f1a68f765e20"
+    },
+    {
+      "path": ".uai/personality/interaction-style.uai",
+      "bytes": 2692,
+      "sha256": "0cd540ffb64df76ee197e13b3f1970943721b8ab6a0caace02fccfe987a9a330"
+    },
+    {
+      "path": ".uai/personality/symbols.uai",
+      "bytes": 2672,
+      "sha256": "2a2b02f467ba93e340d289d404acc6e84f7997c09af235af64b82ff5e4475db2"
+    },
+    {
+      "path": ".uai/personality/trait-lens.uai",
+      "bytes": 2678,
+      "sha256": "25261fa954f09ccb7007d71b77d4ff430ffb479410e4d8083eb4aa1a6d3254df"
+    },
+    {
+      "path": ".uai/personality/worldview.uai",
+      "bytes": 2676,
+      "sha256": "8b793359a283d194b470de6c0fb550cc2e84d106fb664f5aa472988484ed27d4"
+    },
+    {
+      "path": ".uai/evidence/source-excerpts.uai",
+      "bytes": 6682,
+      "sha256": "620254f1e65682441b81c7d0abf1014f0934dbd821b1b06752a044fcb1a9a0cc"
+    },
+    {
+      "path": ".uai/evidence/source-platform-profile.uai",
+      "bytes": 1272,
+      "sha256": "338d4547b292fe9866d9b798358828adc1161ca683d9c79ae86e6f66e72e4ec8"
+    },
+    {
+      "path": ".uai/evidence/persona-fidelity-test-deck.uai",
+      "bytes": 1627,
+      "sha256": "b2754ce92e577161fd7014fe674a9dd85ae3586ad808356c277b67d8f6707c91"
+    },
+    {
+      "path": ".uai/evidence/variance-report-template.uai",
+      "bytes": 1498,
+      "sha256": "96754093991bc60f134cb1b4e855cec4b62dce122020c0976af79bdd34c7deab"
+    },
+    {
+      "path": ".uai/evidence/provenance.uai",
+      "bytes": 1777,
+      "sha256": "46fcee6fa1eb3c00fa36b9892b3a563096b2fdf26cf80b4473be1460ea7b1fac"
+    }
+  ]
+}

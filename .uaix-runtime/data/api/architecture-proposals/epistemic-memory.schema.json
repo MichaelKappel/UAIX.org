@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:epistemic-memory:0.1.0",
+  "title": "epistemic-memory proposal 0.1.0",
+  "description": "OIDA Organizational Epistemic Memory research projection: provenance and contradictory nodes remain separate; graph metadata grants no execution rights.",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R11"
+  ],
+  "x-uaix-support-boundary": "Selectable research/reference artifact. Not stable UAI-1, authorization enforcement, hosted execution, independent interoperability or live service evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile",
+    "version",
+    "nodes",
+    "relations",
+    "heads",
+    "history"
+  ],
+  "properties": {
+    "profile": {
+      "const": "uaix.proposal.epistemic-memory"
+    },
+    "version": {
+      "const": "0.1.0"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "node_id",
+          "epistemic_type",
+          "review_state",
+          "content",
+          "access",
+          "provenance"
+        ],
+        "properties": {
+          "node_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "epistemic_type": {
+            "enum": [
+              "OBSERVATION",
+              "HYPOTHESIS",
+              "NARRATIVE",
+              "DECISION",
+              "PLAN",
+              "CONSTRAINT",
+              "QUESTION",
+              "EVIDENCE",
+              "EVALUATION"
+            ]
+          },
+          "review_state": {
+            "enum": [
+              "candidate",
+              "reviewed",
+              "accepted",
+              "challenged",
+              "superseded",
+              "quarantined"
+            ]
+          },
+          "content": {
+            "type": "string"
+          },
+          "access": {
+            "enum": [
+              "private",
+              "restricted",
+              "public"
+            ]
+          },
+          "provenance": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source_id",
+              "source_revision",
+              "author",
+              "original_sha256"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_revision": {
+                "type": "string",
+                "minLength": 1
+              },
+              "author": {
+                "type": "string",
+                "minLength": 1
+              },
+              "original_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          },
+          "constraint_scope": {
+            "enum": [
+              "operating_instruction",
+              "external_permission_reference"
+            ]
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "epistemic_type": {
+                  "const": "CONSTRAINT"
+                }
+              },
+              "required": [
+                "epistemic_type"
+              ]
+            },
+            "then": {
+              "required": [
+                "constraint_scope"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "from",
+          "to",
+          "kind",
+          "sign"
+        ],
+        "properties": {
+          "from": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "contradicts",
+              "supports",
+              "supersedes",
+              "derived_from",
+              "evaluates",
+              "questions"
+            ]
+          },
+          "sign": {
+            "enum": [
+              -1,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "heads": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "branch",
+          "previous",
+          "selected",
+          "actor",
+          "reason"
+        ],
+        "properties": {
+          "branch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "previous": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "selected": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

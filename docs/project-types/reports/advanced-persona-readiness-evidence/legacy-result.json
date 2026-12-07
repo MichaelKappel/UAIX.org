@@ -1,0 +1,1020 @@
+{
+  "contractId": "uaix.advanced-persona.contract.v1",
+  "valid": false,
+  "status": "fail",
+  "expectedCanonicalFileCount": 36,
+  "presentCanonicalFileCount": 36,
+  "expectedUpdateRoute": "https://uaix.org/en-us/tools/ai-memory-package-wizard/?advanced-persona=1&loops=1",
+  "packageRequiredAuthorities": [],
+  "readiness": {
+    "resultFormat": "uaix.advanced-persona.readiness.v1",
+    "state": "activation_blocked",
+    "activationReady": false,
+    "expectedCanonicalRecordCount": 36,
+    "presentCanonicalRecordCount": 36,
+    "pendingSourceRecordCount": 31,
+    "unresolvedTemplateMarkerCount": 158,
+    "incompleteProvenanceFieldCount": 6,
+    "packageRequiredAuthorityCount": 0,
+    "packageRequiredAuthorities": [],
+    "blockingDiagnosticCount": 73,
+    "blockers": [
+      {
+        "id": "canonical_structure_conforms",
+        "count": 73,
+        "paths": [
+          ".uai/persona.uai",
+          ".uai/personality/identity.uai",
+          ".uai/personality/religion-worldview.uai",
+          ".uai/personality/political-leaning.uai",
+          ".uai/personality/sense-of-style.uai",
+          ".uai/personality/sense-of-winter.uai",
+          ".uai/personality/sense-of-spring-fall.uai",
+          ".uai/personality/super-fashion-style.uai",
+          ".uai/personality/jewelry-choices.uai",
+          ".uai/personality/physical-appearance.uai",
+          ".uai/personality/birth-age-generation.uai",
+          ".uai/personality/romantic-orientation.uai",
+          ".uai/personality/voice.uai",
+          ".uai/personality/values.uai",
+          ".uai/personality/temperament.uai",
+          ".uai/personality/reasoning-style.uai",
+          ".uai/personality/emotional-patterns.uai",
+          ".uai/personality/relationship-style.uai",
+          ".uai/personality/behavioral-patterns.uai",
+          ".uai/personality/boundaries.uai",
+          ".uai/personality/examples-dialogue.uai",
+          ".uai/personality/adaptation-rules.uai",
+          ".uai/personality/preservation-rules.uai",
+          ".uai/personality/anti-drift-rules.uai",
+          ".uai/personality/cadence.uai",
+          ".uai/personality/examples.uai",
+          ".uai/personality/fidelity-tests.uai",
+          ".uai/personality/interaction-style.uai",
+          ".uai/personality/symbols.uai",
+          ".uai/personality/trait-lens.uai",
+          ".uai/personality/worldview.uai",
+          ".uai/evidence/source-excerpts.uai",
+          ".uai/evidence/source-platform-profile.uai",
+          ".uai/evidence/persona-fidelity-test-deck.uai",
+          ".uai/evidence/variance-report-template.uai",
+          ".uai/evidence/provenance.uai"
+        ],
+        "fields": [],
+        "action": "Repair the named structural diagnostics without inventing or rewriting persona source."
+      },
+      {
+        "id": "source_review_complete",
+        "count": 31,
+        "paths": [
+          ".uai/persona.uai",
+          ".uai/personality/identity.uai",
+          ".uai/personality/religion-worldview.uai",
+          ".uai/personality/political-leaning.uai",
+          ".uai/personality/sense-of-style.uai",
+          ".uai/personality/sense-of-winter.uai",
+          ".uai/personality/sense-of-spring-fall.uai",
+          ".uai/personality/super-fashion-style.uai",
+          ".uai/personality/jewelry-choices.uai",
+          ".uai/personality/physical-appearance.uai",
+          ".uai/personality/birth-age-generation.uai",
+          ".uai/personality/romantic-orientation.uai",
+          ".uai/personality/voice.uai",
+          ".uai/personality/values.uai",
+          ".uai/personality/temperament.uai",
+          ".uai/personality/reasoning-style.uai",
+          ".uai/personality/emotional-patterns.uai",
+          ".uai/personality/relationship-style.uai",
+          ".uai/personality/behavioral-patterns.uai",
+          ".uai/personality/boundaries.uai",
+          ".uai/personality/examples-dialogue.uai",
+          ".uai/personality/adaptation-rules.uai",
+          ".uai/personality/preservation-rules.uai",
+          ".uai/personality/anti-drift-rules.uai",
+          ".uai/personality/cadence.uai",
+          ".uai/personality/examples.uai",
+          ".uai/personality/fidelity-tests.uai",
+          ".uai/personality/interaction-style.uai",
+          ".uai/personality/symbols.uai",
+          ".uai/personality/trait-lens.uai",
+          ".uai/personality/worldview.uai"
+        ],
+        "fields": [
+          "population_state"
+        ],
+        "action": "Review the named source records and replace the pending state with a supported reviewed outcome."
+      },
+      {
+        "id": "operative_values_resolved",
+        "count": 158,
+        "paths": [
+          ".uai/persona.uai",
+          ".uai/personality/identity.uai",
+          ".uai/personality/religion-worldview.uai",
+          ".uai/personality/political-leaning.uai",
+          ".uai/personality/sense-of-style.uai",
+          ".uai/personality/sense-of-winter.uai",
+          ".uai/personality/sense-of-spring-fall.uai",
+          ".uai/personality/super-fashion-style.uai",
+          ".uai/personality/jewelry-choices.uai",
+          ".uai/personality/physical-appearance.uai",
+          ".uai/personality/birth-age-generation.uai",
+          ".uai/personality/romantic-orientation.uai",
+          ".uai/personality/voice.uai",
+          ".uai/personality/values.uai",
+          ".uai/personality/temperament.uai",
+          ".uai/personality/reasoning-style.uai",
+          ".uai/personality/emotional-patterns.uai",
+          ".uai/personality/relationship-style.uai",
+          ".uai/personality/behavioral-patterns.uai",
+          ".uai/personality/boundaries.uai",
+          ".uai/personality/examples-dialogue.uai",
+          ".uai/personality/adaptation-rules.uai",
+          ".uai/personality/preservation-rules.uai",
+          ".uai/personality/anti-drift-rules.uai",
+          ".uai/personality/cadence.uai",
+          ".uai/personality/examples.uai",
+          ".uai/personality/fidelity-tests.uai",
+          ".uai/personality/interaction-style.uai",
+          ".uai/personality/symbols.uai",
+          ".uai/personality/trait-lens.uai",
+          ".uai/personality/worldview.uai"
+        ],
+        "fields": [
+          "age_or_age_range",
+          "age_reference",
+          "appearance_description",
+          "birth_age_generation_summary",
+          "birth_era_or_year_label",
+          "changeable_attributes",
+          "civic_posture",
+          "depth_level_0_to_10",
+          "general_style_posture",
+          "generation_label",
+          "issue_specific_variance",
+          "memory_and_continuity_boundary",
+          "persona_name",
+          "personality_framework",
+          "physical_appearance_summary",
+          "political_labels_or_axes",
+          "political_leaning_summary",
+          "practice_or_expression",
+          "preserved_content",
+          "purpose",
+          "relationship_interest_pattern",
+          "relationship_posture",
+          "religion_worldview_labels",
+          "religion_worldview_summary",
+          "reviewed_open_text",
+          "romantic_orientation_labels",
+          "romantic_orientation_summary",
+          "selected_personality",
+          "sense_of_style_summary",
+          "source_examples",
+          "source_platform_or_origin",
+          "symbolic_posture",
+          "unknown_or_unreviewed",
+          "voice_summary",
+          "worldview_axis_notes"
+        ],
+        "action": "Resolve the named source-record fields from reviewed evidence or a reasoned reviewed gap state."
+      },
+      {
+        "id": "source_authority_complete",
+        "count": 2,
+        "paths": [
+          ".uai/evidence/provenance.uai"
+        ],
+        "fields": [
+          "source_authority_identity",
+          "source_authority_state"
+        ],
+        "action": "Record the exact reviewed authority state and the identity of one exact materialized reviewed source artifact in provenance."
+      },
+      {
+        "id": "source_integrity_verified",
+        "count": 4,
+        "paths": [
+          ".uai/evidence/provenance.uai"
+        ],
+        "fields": [
+          "source_integrity_method",
+          "source_integrity_sha256",
+          "source_integrity_state",
+          "source_integrity_subject"
+        ],
+        "action": "Verify the exact authority artifact bytes and record the matching subject, method, state, and nonzero SHA-256."
+      },
+      {
+        "id": "no_blocking_diagnostics",
+        "count": 73,
+        "paths": [
+          ".uai/persona.uai",
+          ".uai/personality/identity.uai",
+          ".uai/personality/religion-worldview.uai",
+          ".uai/personality/political-leaning.uai",
+          ".uai/personality/sense-of-style.uai",
+          ".uai/personality/sense-of-winter.uai",
+          ".uai/personality/sense-of-spring-fall.uai",
+          ".uai/personality/super-fashion-style.uai",
+          ".uai/personality/jewelry-choices.uai",
+          ".uai/personality/physical-appearance.uai",
+          ".uai/personality/birth-age-generation.uai",
+          ".uai/personality/romantic-orientation.uai",
+          ".uai/personality/voice.uai",
+          ".uai/personality/values.uai",
+          ".uai/personality/temperament.uai",
+          ".uai/personality/reasoning-style.uai",
+          ".uai/personality/emotional-patterns.uai",
+          ".uai/personality/relationship-style.uai",
+          ".uai/personality/behavioral-patterns.uai",
+          ".uai/personality/boundaries.uai",
+          ".uai/personality/examples-dialogue.uai",
+          ".uai/personality/adaptation-rules.uai",
+          ".uai/personality/preservation-rules.uai",
+          ".uai/personality/anti-drift-rules.uai",
+          ".uai/personality/cadence.uai",
+          ".uai/personality/examples.uai",
+          ".uai/personality/fidelity-tests.uai",
+          ".uai/personality/interaction-style.uai",
+          ".uai/personality/symbols.uai",
+          ".uai/personality/trait-lens.uai",
+          ".uai/personality/worldview.uai",
+          ".uai/evidence/source-excerpts.uai",
+          ".uai/evidence/source-platform-profile.uai",
+          ".uai/evidence/persona-fidelity-test-deck.uai",
+          ".uai/evidence/variance-report-template.uai",
+          ".uai/evidence/provenance.uai"
+        ],
+        "fields": [],
+        "action": "Resolve every named blocking diagnostic or preserve the package as blocked for human review."
+      }
+    ]
+  },
+  "diagnostics": [
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/persona.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/persona.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/identity.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/identity.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/religion-worldview.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/religion-worldview.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/political-leaning.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/political-leaning.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/sense-of-style.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/sense-of-style.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/sense-of-winter.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/sense-of-winter.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/sense-of-spring-fall.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/sense-of-spring-fall.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/super-fashion-style.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/super-fashion-style.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/jewelry-choices.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/jewelry-choices.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/physical-appearance.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/physical-appearance.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/birth-age-generation.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/birth-age-generation.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/romantic-orientation.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/romantic-orientation.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/voice.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/voice.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/values.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/values.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/temperament.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/temperament.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/reasoning-style.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/reasoning-style.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/emotional-patterns.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/emotional-patterns.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/relationship-style.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/relationship-style.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/behavioral-patterns.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/behavioral-patterns.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/boundaries.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/boundaries.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/examples-dialogue.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/examples-dialogue.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/adaptation-rules.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/adaptation-rules.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/preservation-rules.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/preservation-rules.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/anti-drift-rules.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/anti-drift-rules.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/cadence.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/cadence.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/examples.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/examples.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/fidelity-tests.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/fidelity-tests.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/interaction-style.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/interaction-style.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/symbols.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/symbols.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/trait-lens.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/trait-lens.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/worldview.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/personality/worldview.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "source_persona",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/source-excerpts.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/source-excerpts.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "persona_evidence",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/source-platform-profile.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/source-platform-profile.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "persona_evidence",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/persona-fidelity-test-deck.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/persona-fidelity-test-deck.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "persona_evidence",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/variance-report-template.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/variance-report-template.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "persona_evidence",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/provenance.uai",
+      "message": "Canonical record must carry exactly one expected canonical-source claim."
+    },
+    {
+      "code": "UAI-AP-FILESET-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/provenance.uai",
+      "message": "Canonical record must declare exactly one expected record_class.",
+      "context": {
+        "expected": "persona_evidence",
+        "actual": []
+      }
+    },
+    {
+      "code": "UAI-AP-PROVENANCE-MISSING",
+      "severity": "error",
+      "path": ".uai/evidence/provenance.uai",
+      "message": "Provenance must identify reviewed source authority and integrity evidence."
+    }
+  ],
+  "canonicalHashes": [
+    {
+      "path": ".uai/persona.uai",
+      "bytes": 4692,
+      "sha256": "4e6d5c7d527b5acf2ab0bba403471065ab7378397ff565fce5dcdcbd44f43162"
+    },
+    {
+      "path": ".uai/personality/identity.uai",
+      "bytes": 2598,
+      "sha256": "d9654632dde499b14b9257ef1f5ecb17b55778bae80a79dbf02652b84f6e87c7"
+    },
+    {
+      "path": ".uai/personality/religion-worldview.uai",
+      "bytes": 2961,
+      "sha256": "d0e42ee9bd42bda8032b95af2226c5ccfb7b7e9a646f7eec2af67d1bdfe73b70"
+    },
+    {
+      "path": ".uai/personality/political-leaning.uai",
+      "bytes": 3058,
+      "sha256": "db4f696d507ab445a04e1f01de8a13b46d2c996576138337d5afcb789a960b23"
+    },
+    {
+      "path": ".uai/personality/sense-of-style.uai",
+      "bytes": 3953,
+      "sha256": "360f3683668a2aa225a2a4b7f0cb92859849fe31712bcfebd6010c7ff9e54e25"
+    },
+    {
+      "path": ".uai/personality/sense-of-winter.uai",
+      "bytes": 3606,
+      "sha256": "cae747ff7b688d0fbb78619e2684f67f7158f0c5b84344967948d88564d44b8d"
+    },
+    {
+      "path": ".uai/personality/sense-of-spring-fall.uai",
+      "bytes": 3657,
+      "sha256": "96dd9911ac01a3b19b2ceb6d522d7532840d8daaa87327c4039d01544d011658"
+    },
+    {
+      "path": ".uai/personality/super-fashion-style.uai",
+      "bytes": 3818,
+      "sha256": "d67c869234acc024718337e80c82b861eedca096be9f006bb01278a25c313d5a"
+    },
+    {
+      "path": ".uai/personality/jewelry-choices.uai",
+      "bytes": 3598,
+      "sha256": "193f0327e326180cb429d64665f3c5c771d48ce8c2d882bf9af58caf173289d2"
+    },
+    {
+      "path": ".uai/personality/physical-appearance.uai",
+      "bytes": 3095,
+      "sha256": "976d6ebc71e58cad7680d117acaac3b066899b66b41424c7fd305d64ad00a2ca"
+    },
+    {
+      "path": ".uai/personality/birth-age-generation.uai",
+      "bytes": 3088,
+      "sha256": "9a48fcbf2c38ecc70db75fe9066cfc9038d7cc750786239547e194cdee77c39d"
+    },
+    {
+      "path": ".uai/personality/romantic-orientation.uai",
+      "bytes": 3288,
+      "sha256": "890d9785254b42a9aa72b828c5b460a26fa6ad138c9a62a141f5f35860dbb9e6"
+    },
+    {
+      "path": ".uai/personality/voice.uai",
+      "bytes": 2592,
+      "sha256": "9e0cece4c6c034e89396faa7134dd5b487ea965a81c2c0b529acecbec8cc66ea"
+    },
+    {
+      "path": ".uai/personality/values.uai",
+      "bytes": 2594,
+      "sha256": "a1f24f7d82b43bc6e73580269f3a57fc5e22bad4481cf65d717a26626663cbdd"
+    },
+    {
+      "path": ".uai/personality/temperament.uai",
+      "bytes": 2604,
+      "sha256": "89a6aad56099ad0fc85cd62e4dc02bad7a58abedaee4921adccf7942fa8b8554"
+    },
+    {
+      "path": ".uai/personality/reasoning-style.uai",
+      "bytes": 2612,
+      "sha256": "aa48846ebc0e90bbf0339404c12845e3016519deeaf43ea768e270315f218bad"
+    },
+    {
+      "path": ".uai/personality/emotional-patterns.uai",
+      "bytes": 2618,
+      "sha256": "35a18c3e3bbfd9faa398f799492fb5d5b3520eeb71ac4d7e2dc4dfb51acb3012"
+    },
+    {
+      "path": ".uai/personality/relationship-style.uai",
+      "bytes": 2618,
+      "sha256": "5c627a5c70d34fddbb172c5d40be37a5769a13b46bd5b0ba651ed2b8788579f7"
+    },
+    {
+      "path": ".uai/personality/behavioral-patterns.uai",
+      "bytes": 2620,
+      "sha256": "2fcd9cb0a653ff0dae337ab4dca319ba5543d086e84e91cc901003fa085b4088"
+    },
+    {
+      "path": ".uai/personality/boundaries.uai",
+      "bytes": 2602,
+      "sha256": "c42ebef313a7262700b4e221c9be1d2a9cc3897dc87741871108538e21732c73"
+    },
+    {
+      "path": ".uai/personality/examples-dialogue.uai",
+      "bytes": 2616,
+      "sha256": "2f9456de57d0033dd1c908e59c3652d9cdce9b58ece910d0c50d8a99d34982a8"
+    },
+    {
+      "path": ".uai/personality/adaptation-rules.uai",
+      "bytes": 2614,
+      "sha256": "c706e7bb1b7def8f579120ac10da06b40953d30be947c1f85049fc67a5c0d26a"
+    },
+    {
+      "path": ".uai/personality/preservation-rules.uai",
+      "bytes": 2618,
+      "sha256": "05d5b6da992bff30ca6ef42e676af74fe936db349bb0dbcf1a7616fe65fd8a6d"
+    },
+    {
+      "path": ".uai/personality/anti-drift-rules.uai",
+      "bytes": 2614,
+      "sha256": "9f58cd4126bd79098b10725ac87c6ed74d60d17963a0bc78c3e256a53a036213"
+    },
+    {
+      "path": ".uai/personality/cadence.uai",
+      "bytes": 2596,
+      "sha256": "1e6aac14ff977b7ae5e0f46c9b400a58799a8942a147cb0832ef3b362c61b200"
+    },
+    {
+      "path": ".uai/personality/examples.uai",
+      "bytes": 2598,
+      "sha256": "03e1c3516fff7e9f929efc6b69c69d053fdd2066bfaeb4d376df7248eb55d24f"
+    },
+    {
+      "path": ".uai/personality/fidelity-tests.uai",
+      "bytes": 2610,
+      "sha256": "699f67dfb17d9d485856df10f1c151701de170e35b5bec7fa68a2b487df9b398"
+    },
+    {
+      "path": ".uai/personality/interaction-style.uai",
+      "bytes": 2616,
+      "sha256": "8102ce75ef8265c86b33b7acdd453e0b64dbe2ab3ebd9fa6db9c22ed75a6b9c5"
+    },
+    {
+      "path": ".uai/personality/symbols.uai",
+      "bytes": 2596,
+      "sha256": "c6c6d3caf2d4088fdce3c99465769ec62414787ad774ed40574d5d5f75c1490f"
+    },
+    {
+      "path": ".uai/personality/trait-lens.uai",
+      "bytes": 2602,
+      "sha256": "a9f3881c5796070ca173c113ebdf016c508d98748595f88a1b0f3fe746c18b26"
+    },
+    {
+      "path": ".uai/personality/worldview.uai",
+      "bytes": 2600,
+      "sha256": "b55ae39682c5bda1c7da61989a6df1ad5e020a7f0b20947aba0fc7cb14a4ff3f"
+    },
+    {
+      "path": ".uai/evidence/source-excerpts.uai",
+      "bytes": 6603,
+      "sha256": "993a2cc4bc7af6d8902ec2001a923fcfab167c82ed27fa1a678f26a9a7d49c75"
+    },
+    {
+      "path": ".uai/evidence/source-platform-profile.uai",
+      "bytes": 1193,
+      "sha256": "de2888a6fcf6fff6ec7dd3e05fe75a82738926f732e909bcfedd5504ba5a869a"
+    },
+    {
+      "path": ".uai/evidence/persona-fidelity-test-deck.uai",
+      "bytes": 1548,
+      "sha256": "7eaf7117e7f5f3c75c6553ec53e3c4811923467ca886b2b7c724c3abe865f1f3"
+    },
+    {
+      "path": ".uai/evidence/variance-report-template.uai",
+      "bytes": 1419,
+      "sha256": "8bd565dbb1aeaeecc6b1372ae6327f3398e19e1986a7945428f303a2783c7a04"
+    },
+    {
+      "path": ".uai/evidence/provenance.uai",
+      "bytes": 1188,
+      "sha256": "87587ece7025a8c6c030db5ca140215bd85913c3335831af96f8db614e9f2c12"
+    }
+  ]
+}

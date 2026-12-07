@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:adapter-evidence:0.1.0",
+  "title": "adapter-evidence proposal 0.1.0",
+  "description": "Historical MCP 2024-11-05 metadata mapping. Native session IDs and error categories survive; payloads/credentials are excluded. Cancellation requested does not mean remote termination. This is not an MCP server or A2A adapter.",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R15"
+  ],
+  "x-uaix-support-boundary": "Selectable research/reference artifact. Not stable UAI-1, authorization enforcement, hosted execution, independent interoperability or live service evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile",
+    "version",
+    "native_protocol",
+    "native_revision",
+    "session_id",
+    "message_id",
+    "native_id",
+    "native_request_id",
+    "mapping_fidelity",
+    "outcome",
+    "cancellation",
+    "native_error_code",
+    "export_selected"
+  ],
+  "properties": {
+    "profile": {
+      "const": "uaix.proposal.adapter-evidence"
+    },
+    "version": {
+      "const": "0.1.0"
+    },
+    "native_protocol": {
+      "const": "MCP"
+    },
+    "native_revision": {
+      "const": "2024-11-05"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "message_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "native_id": {
+      "type": [
+        "string",
+        "number",
+        "null"
+      ]
+    },
+    "native_request_id": {
+      "type": [
+        "string",
+        "number",
+        "null"
+      ]
+    },
+    "mapping_fidelity": {
+      "const": "conditional"
+    },
+    "outcome": {
+      "enum": [
+        "request",
+        "notification",
+        "protocol_error",
+        "tool_error",
+        "native_result"
+      ]
+    },
+    "cancellation": {
+      "enum": [
+        "not_requested",
+        "requested"
+      ]
+    },
+    "native_error_code": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "export_selected": {
+      "type": "boolean"
+    }
+  }
+}

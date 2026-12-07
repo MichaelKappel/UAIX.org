@@ -1,0 +1,27 @@
+---
+uai: "1.0"
+type: operations
+title: "Operations"
+project: "UAIX.org"
+status: active
+---
+
+# Operations
+
+## Session Work
+
+Work only in the active native target. Load [startup memory](startup-packet.uai), inspect current source and preserve unrelated changes. Directly enumerate active intake at startup and loop boundaries; [File Handoff](file-handoff.uai) governs any newly dropped inputs. Reports already owned under docs/architecture-update/reports are research source, not pending inbox files.
+
+## Local Checks
+
+Use native commands from this root: node scripts/refresh-native-memory-exports.cjs, node scripts/test-native-memory-integrity.cjs, npm test, npm run test:api, composer verify, and the focused [test plan](test-plan.uai). Use per-command git -c safe.directory=E:/Source/WP/UAIX-NoWordPress when ownership requires it; never change a global Git trust setting for this task.
+
+Use Node 24 for reference/architecture SQLite fixtures. Native PHP requests remain independent of these development-only references. Import/check/build commands must use frozen, hash-bound source inputs after legacy-folder retirement. Do not restore sibling-runtime dependencies to make a drift check pass.
+
+## Release And Maintenance
+
+Follow [deployment](../deploy/README.md), root package-version authority and source-control identity gates. Local source permission does not publish, tag, upload, switch DNS or activate production. Missing external release evidence limits release claims; it does not stop approved local implementation.
+
+## Memory Maintenance
+
+Preserve accepted typed knowledge and customization while adapting actual runtime paths. Regenerate current exports after edits and verify source/anchor/corpus hashes. Historical prototype or release results remain cold evidence. Native completion must be demonstrated by native source and fresh native check receipts.

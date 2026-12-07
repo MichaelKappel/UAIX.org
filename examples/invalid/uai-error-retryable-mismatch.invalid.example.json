@@ -1,0 +1,86 @@
+{
+  "uai_version": "1.0",
+  "profile": "uai.error.v1",
+  "message_id": "msg-2026-06-10-invalid-error-retryable-mismatch",
+  "source": {
+    "type": "service",
+    "id": "uaix.validator",
+    "uri": "https://uaix.org/en-us/tools/validator/"
+  },
+  "target": {
+    "type": "agent",
+    "id": "agent.reference-client",
+    "uri": "https://example.invalid/agent"
+  },
+  "conversation": {
+    "conversation_id": "conv-2026-06-10-error-profile",
+    "turn_id": "turn-retryable-mismatch",
+    "correlation_id": "corr-2026-06-10-error-profile-retryable",
+    "sequence": 2
+  },
+  "delivery": {
+    "mode": "sync",
+    "priority": "interactive",
+    "expires_at": "2026-12-31T23:59:59Z",
+    "reply_requested": false,
+    "ack_required": false,
+    "idempotency_key": "idem-2026-06-10-error-retryable-mismatch",
+    "retry_count": 0,
+    "sequence": 2,
+    "lifecycle": "failed"
+  },
+  "trust": {
+    "channel": "public-web",
+    "auth_scheme": "https",
+    "principal": "https://uaix.org",
+    "credential_ref": "https://uaix.org/.well-known/uai.json",
+    "signature_ref": "https://uaix.org/signatures/reference-only.jws",
+    "replay_window_id": "rw-2026-06-10-error-profile"
+  },
+  "body": {
+    "type": "https://uaix.org/problems/rate-limited",
+    "title": "Rate limited",
+    "detail": "The registry marks rate_limited as retryable, but this fixture declares the opposite.",
+    "status": 429,
+    "code": "rate_limited",
+    "retryable": false,
+    "instance": "https://uaix.org/errors/msg-2026-06-10-invalid-error-retryable-mismatch",
+    "errors": [
+      {
+        "path": "$.body.retryable",
+        "code": "error_retryable_mismatch",
+        "message": "Match the registry retryable default for rate_limited."
+      }
+    ],
+    "next_step": "Use retryable true and provide retry guidance.",
+    "uaixCode": "UAIX_RATE_LIMITED",
+    "uaixCategory": "transport",
+    "uaixSeverity": "warning",
+    "retryAfterMs": 5000,
+    "documentationUrl": "https://uaix.org/en-us/governance/changelog/",
+    "traceId": "trace-2026-06-10-error-retryable-mismatch",
+    "correlationId": "corr-2026-06-10-error-profile-retryable",
+    "evidenceRecommended": true,
+    "suspensionRecommended": false,
+    "redactionApplied": false
+  },
+  "provenance": {
+    "trace_id": "trace-2026-06-10-error-retryable-mismatch",
+    "issued_at": "2026-06-10T00:00:00Z",
+    "log_ref": "urn:uaix:validation-fixture:2026-06-10:error-retryable-mismatch",
+    "agent_id": "uaix.validator",
+    "model_id": "static-fixture",
+    "confidence": 1
+  },
+  "integrity": {
+    "version": 1,
+    "algorithm": "sha256",
+    "canonicalization": "jcs",
+    "checksum": "sha256:reference-invalid-fixture"
+  },
+  "extensions": [],
+  "expectedStatus": "fail",
+  "ruleId": "error_retryable_mismatch",
+  "expectedIssueCode": "error_retryable_mismatch",
+  "validation_expectation": "fail"
+}

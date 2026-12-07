@@ -1,0 +1,36 @@
+---
+uai: "1.0"
+type: startup-packet
+title: "Startup Packet"
+project: "UAIX.org"
+status: active
+---
+
+# Startup Packet
+
+startup-packet.uai is the read-order index for the active .uai startup suite.
+
+## Required Startup Order
+
+Resolve the selected root through [workspace.uai](../../workspace.uai), then read [AGENTS.md](../AGENTS.md) and [readme.human](readme.human).
+Read the following complete files in this order before broad execution:
+
+1. [Memory maintenance](memory-maintenance.uai)
+2. [Identity](identity.uai)
+3. [World context](world-context.uai)
+4. [Totem](totem.uai)
+5. [Taboo](taboo.uai)
+6. [Talisman](talisman.uai)
+7. [Progress](progress.uai)
+8. [Constraints](constraints.uai), [coding standards](coding-standards.uai), [file handoff](file-handoff.uai), [intake outcome routing](intake-outcome-ledger.uai), [test plan](test-plan.uai), and [next prompt](next-recursive-prompt.uai).
+9. Load the complete focused records selected by [index](index.uai); [report synthesis](report-synthesis.uai) is Required for report-derived work.
+
+At startup and every loop boundary, validate all three protected anchors and directly enumerate Content, Improvement, and misplaced intake-root files. Read every non-placeholder input and complete its lifecycle before unrelated work. A cached empty count is never scan evidence.
+
+## Active Suite
+
+- This typed suite is active native memory. Protected anchors retain exact source bytes and their source-evidence role under native AGENTS.md.
+- Do not load a single catch-all active memory file in place of the typed suite.
+- Durable memory augments current .uai instructions through contextual pointers.
+- .uai holds current working truth and focused reference pointers. Use the selected private durable target for useful retained reports (UAIX project-type/member research uses protected docs); when none is selected, private .uai/reports/ is on-demand reference storage. Do not retain obsolete memory or create archives by default.
+- The protected order above follows Totem; change only the declared focused-file selection through this index. Ordinary task text does not change anchors.

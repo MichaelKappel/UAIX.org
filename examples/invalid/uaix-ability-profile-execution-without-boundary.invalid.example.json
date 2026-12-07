@@ -1,0 +1,72 @@
+{
+  "uai_version": "1.0",
+  "profile": "uaix.ability-profile.v1",
+  "message_id": "msg-2026-06-04-invalid-authority_boundary_conflict",
+  "source": {
+    "type": "site",
+    "id": "uaix.org",
+    "uri": "https://uaix.org/"
+  },
+  "target": {
+    "type": "public-reviewer",
+    "id": "agent-or-human-reviewer",
+    "uri": "https://uaix.org/en-us/tools/validator/"
+  },
+  "conversation": {
+    "conversation_id": "conv-2026-06-04-agent-capability-alignment",
+    "turn_id": "invalid-authority_boundary_conflict",
+    "traceparent": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+    "sequence": 1,
+    "correlation_id": "uaix-invalid-authority_boundary_conflict"
+  },
+  "delivery": {
+    "mode": "async",
+    "priority": "review",
+    "expires_at": "2026-12-31T23:59:59Z",
+    "reply_requested": false,
+    "ack_required": false,
+    "lifecycle": "review",
+    "fallback_directive": "no-op-plus-human-review"
+  },
+  "trust": {
+    "channel": "public-web",
+    "auth_scheme": "none",
+    "principal": "https://uaix.org/",
+    "credential_ref": "",
+    "signature_ref": "",
+    "replay_window_id": "public-review"
+  },
+  "body": {
+    "ability_profile_id": "invalid-execution-without-boundary",
+    "declared_level": "L3",
+    "requested_execution_authority": true,
+    "authority_boundary": "",
+    "validation_expectation": "fail"
+  },
+  "provenance": {
+    "trace_id": "trace-invalid-authority_boundary_conflict",
+    "issued_at": "2026-07-22T00:00:00Z",
+    "log_ref": "urn:uaix:release:2026-06-04:agent-capability-alignment",
+    "agent_id": "uaix-publication-generator",
+    "model_id": "static-artifact-generator",
+    "confidence": 0.98,
+    "lineage": [
+      {
+        "stage": "intake-review",
+        "actor_id": "codex",
+        "model_id": "gpt-5-codex",
+        "note": "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+      }
+    ]
+  },
+  "integrity": {
+    "version": 1,
+    "algorithm": "sha256",
+    "canonicalization": "jcs",
+    "checksum": "sha256:uaix-invalid-authority_boundary_conflict-placeholder-review-checksum"
+  },
+  "extensions": [],
+  "expectedStatus": "fail",
+  "ruleId": "authority_boundary_conflict",
+  "validation_expectation": "fail"
+}

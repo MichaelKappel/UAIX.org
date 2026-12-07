@@ -1,0 +1,4029 @@
+{
+  "schema": "uaix.native.locale-record-status.v1",
+  "version": "1.0.0",
+  "generated_at": "2026-08-17T03:18:52Z",
+  "source": {
+    "locale_packs": "../UAIX/wp-content/themes/uaix-authority-theme/locales/{locale}.json",
+    "runtime_policy": "../UAIX/wp-content/themes/uaix-authority-theme/inc/localization.php",
+    "zh_cn_overrides": "../UAIX/wp-content/themes/uaix-authority-theme/functions.php"
+  },
+  "policy": {
+    "english": "Authoritative WordPress snapshot body after development-origin normalization.",
+    "reviewed": "Serve the reviewed locale-pack or explicit current-release override body.",
+    "availability_notice": "Do not silently substitute the English normative body; render the localized notice and authoritative English link."
+  },
+  "alignment": {
+    "pack_page_records": 145,
+    "database_page_records": 182,
+    "exact_english_pack_records": 138,
+    "changed_english_pack_records": 7,
+    "missing_english_pack_records": 37,
+    "changed_english_pack_record_ids": [
+      "page:about/contact-and-review",
+      "page:ai-memory/uaix-package-format",
+      "page:governance/cognitive-liberty-charter",
+      "page:guides/hierarchical-goal-memory",
+      "page:registry/uai-agent-message-v1",
+      "page:tools/ai-memory-package-wizard",
+      "page:tools/ai-memory-setup-url-builder"
+    ],
+    "missing_english_pack_record_ids": [
+      "page:ai-memory/uai-files",
+      "page:ai-memory/uai-files/agent-instructions-uai",
+      "page:ai-memory/uai-files/architecture-uai",
+      "page:ai-memory/uai-files/changelog-uai",
+      "page:ai-memory/uai-files/coding-standards-uai",
+      "page:ai-memory/uai-files/constraints-uai",
+      "page:ai-memory/uai-files/context-uai",
+      "page:ai-memory/uai-files/current-state-uai",
+      "page:ai-memory/uai-files/decisions-uai",
+      "page:ai-memory/uai-files/deployment-memory-and-test-report-uai",
+      "page:ai-memory/uai-files/file-handoff-uai",
+      "page:ai-memory/uai-files/identity-uai",
+      "page:ai-memory/uai-files/intake-outcome-ledger-uai",
+      "page:ai-memory/uai-files/long-term-memory-uai",
+      "page:ai-memory/uai-files/memory-maintenance-uai",
+      "page:ai-memory/uai-files/memory-uai",
+      "page:ai-memory/uai-files/next-actions-uai",
+      "page:ai-memory/uai-files/next-recursive-prompt-uai",
+      "page:ai-memory/uai-files/open-questions-uai",
+      "page:ai-memory/uai-files/operations-uai",
+      "page:ai-memory/uai-files/overview-uai",
+      "page:ai-memory/uai-files/owners-uai",
+      "page:ai-memory/uai-files/persona-uai",
+      "page:ai-memory/uai-files/persona-uai/personality-packs",
+      "page:ai-memory/uai-files/progress-uai",
+      "page:ai-memory/uai-files/receiver-brief-uai",
+      "page:ai-memory/uai-files/risk-register-uai",
+      "page:ai-memory/uai-files/short-term-memory-uai",
+      "page:ai-memory/uai-files/stack-uai",
+      "page:ai-memory/uai-files/startup-packet-uai",
+      "page:ai-memory/uai-files/style-uai",
+      "page:ai-memory/uai-files/system-profile-uai",
+      "page:ai-memory/uai-files/taboo-uai",
+      "page:ai-memory/uai-files/talisman-uai",
+      "page:ai-memory/uai-files/test-plan-uai",
+      "page:ai-memory/uai-files/totem-uai",
+      "page:ai-memory/uai-files/world-context-uai"
+    ],
+    "note": "The WordPress snapshot remains English authority; locale packs are preserved independently so reviewed localized bodies and notices are not overwritten by newer English-only changes."
+  },
+  "locales": {
+    "en-US": {
+      "locale": "en-US",
+      "urlTag": "en-us",
+      "name": "English (United States)"
+    },
+    "zh-CN": {
+      "locale": "zh-CN",
+      "urlTag": "zh-cn",
+      "name": "Chinese (Simplified)"
+    },
+    "fr-FR": {
+      "locale": "fr-FR",
+      "urlTag": "fr-fr",
+      "name": "French (France)"
+    },
+    "es-ES": {
+      "locale": "es-ES",
+      "urlTag": "es-es",
+      "name": "Spanish (Spain)"
+    }
+  },
+  "notice_copy": {
+    "en-US": {
+      "title": "Localized version in review",
+      "body": "This page is not yet available as a reviewed localized standard. Use the authoritative English source for normative language, schema interpretation, implementation obligations, and support boundaries.",
+      "link": "Open authoritative English source"
+    },
+    "zh-CN": {
+      "title": "本地化版本正在审查",
+      "body": "此页面尚未作为经过审查的本地化标准提供。请使用权威英文来源查看规范性语言、模式解释、实现义务和支持边界。",
+      "link": "打开权威英文来源"
+    },
+    "fr-FR": {
+      "title": "Version localisee en cours de revue",
+      "body": "Cette page n est pas encore disponible comme norme localisee revue. Utilisez la source anglaise faisant autorite pour le langage normatif, l interpretation des schemas, les obligations d implementation et les limites de support.",
+      "link": "Ouvrir la source anglaise faisant autorite"
+    },
+    "es-ES": {
+      "title": "Version localizada en revision",
+      "body": "Esta pagina aun no esta disponible como norma localizada revisada. Use la fuente inglesa autoritativa para lenguaje normativo, interpretacion de esquemas, obligaciones de implementacion y limites de soporte.",
+      "link": "Abrir la fuente inglesa autoritativa"
+    }
+  },
+  "materialized_overrides": {
+    "zh-CN": {
+      "content_file": "content/locales/zh-CN.json",
+      "count": 34,
+      "record_ids": [
+        "page:ai-memory/uai-files",
+        "page:ai-memory/uai-files/agent-instructions-uai",
+        "page:ai-memory/uai-files/architecture-uai",
+        "page:ai-memory/uai-files/changelog-uai",
+        "page:ai-memory/uai-files/coding-standards-uai",
+        "page:ai-memory/uai-files/constraints-uai",
+        "page:ai-memory/uai-files/context-uai",
+        "page:ai-memory/uai-files/decisions-uai",
+        "page:ai-memory/uai-files/deployment-memory-and-test-report-uai",
+        "page:ai-memory/uai-files/file-handoff-uai",
+        "page:ai-memory/uai-files/identity-uai",
+        "page:ai-memory/uai-files/intake-outcome-ledger-uai",
+        "page:ai-memory/uai-files/long-term-memory-uai",
+        "page:ai-memory/uai-files/memory-maintenance-uai",
+        "page:ai-memory/uai-files/memory-uai",
+        "page:ai-memory/uai-files/next-actions-uai",
+        "page:ai-memory/uai-files/next-recursive-prompt-uai",
+        "page:ai-memory/uai-files/open-questions-uai",
+        "page:ai-memory/uai-files/operations-uai",
+        "page:ai-memory/uai-files/overview-uai",
+        "page:ai-memory/uai-files/owners-uai",
+        "page:ai-memory/uai-files/persona-uai",
+        "page:ai-memory/uai-files/progress-uai",
+        "page:ai-memory/uai-files/receiver-brief-uai",
+        "page:ai-memory/uai-files/risk-register-uai",
+        "page:ai-memory/uai-files/stack-uai",
+        "page:ai-memory/uai-files/startup-packet-uai",
+        "page:ai-memory/uai-files/style-uai",
+        "page:ai-memory/uai-files/system-profile-uai",
+        "page:ai-memory/uai-files/taboo-uai",
+        "page:ai-memory/uai-files/talisman-uai",
+        "page:ai-memory/uai-files/test-plan-uai",
+        "page:ai-memory/uai-files/totem-uai",
+        "page:ai-memory/uai-files/world-context-uai"
+      ]
+    }
+  },
+  "counts": {
+    "en-US": {
+      "authoritative": 210,
+      "reviewed": 0,
+      "availability_notice": 0
+    },
+    "zh-CN": {
+      "authoritative": 0,
+      "reviewed": 174,
+      "availability_notice": 36
+    },
+    "fr-FR": {
+      "authoritative": 0,
+      "reviewed": 140,
+      "availability_notice": 70
+    },
+    "es-ES": {
+      "authoritative": 0,
+      "reviewed": 140,
+      "availability_notice": 70
+    }
+  },
+  "records": {
+    "page:home": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:about": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:about/contact-and-review": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:about/mission": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:about/references": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:about/related-links": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:agent-capability-framework": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory/canonical-ai-memory": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory/llm-wiki": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory/multi-agent-workloads": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory/multi-agent-workloads/database-backed-npcs": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory/multi-agent-workloads/durable-memory": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory/multi-agent-workloads/same-codebase": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory/multi-agent-workloads/swarm-compatibility": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory/talisman-system": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-memory/uai-files": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/agent-instructions-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/agent-instructions-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/architecture-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/architecture-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/changelog-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/changelog-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/coding-standards-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/coding-standards-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/constraints-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/constraints-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/context-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/context-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/current-state-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/decisions-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/decisions-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/deployment-memory-and-test-report-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/deployment-memory-and-test-report-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/file-handoff-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/file-handoff-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/identity-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/identity-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/intake-outcome-ledger-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/intake-outcome-ledger-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/long-term-memory-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/long-term-memory-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/memory-maintenance-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/memory-maintenance-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/memory-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/memory-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/next-actions-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/next-actions-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/next-recursive-prompt-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/next-recursive-prompt-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/open-questions-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/open-questions-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/operations-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/operations-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/overview-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/overview-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/owners-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/owners-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/persona-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/persona-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/persona-uai/personality-packs": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/progress-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/progress-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/receiver-brief-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/receiver-brief-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/risk-register-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/risk-register-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/short-term-memory-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/stack-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/stack-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/startup-packet-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/startup-packet-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/style-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/style-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/system-profile-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/system-profile-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/taboo-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/taboo-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/talisman-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/talisman-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/test-plan-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/test-plan-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/totem-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/totem-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uai-files/world-context-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "theme-current-release-zh-cn-override",
+        "content_file": "content/locales/zh-CN.json",
+        "content_key": "page:ai-memory/uai-files/world-context-uai"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "page:ai-memory/uaix-package-format": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/answer-engine-optimization": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/architecture": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/executive-audit": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/generative-engine-optimization": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/implementation": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/roadmap-governance": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/schemas-examples": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/search-engine-optimization": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/specification": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ai-ready-web/validator-testing": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:ecosystem-authority-boundaries": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:evaluation-packet-scaffolding": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:evaluation-packets": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:evaluation-packets/de11-benchmark-summary": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:evaluation-packets/expression-concept-review": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:evaluation-packets/local-sandbox-safety-review": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:evaluation-packets/memory-ecosystem-handoff": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:evaluation-packets/no-op-justification": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:evaluation-packets/operator-decision": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:evaluation-packets/resource-economy-trace": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:examples": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      }
+    },
+    "page:get-action-compatibility": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:get-started": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance/accessibility": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance/analytics": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance/changelog": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance/cognitive-liberty-charter": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance/launch-readiness": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance/policy-and-security": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance/principles": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance/principles-role-guidance": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:governance/privacy-and-data": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/advanced-agent-support": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/agent-capability-ladder": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/agent-communication-operating-model": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/agent-consent-boundaries": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/agentic-harnesses-uai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/browser-and-agent-parity": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/capability-adaptive-web-interaction": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/chatbot-access": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/get-action-pattern": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/get-action-security": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/hierarchical-goal-memory": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/limited-browser-support": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/long-running-goal-execution": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/minimal-access-tier": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/multi-agent-code-ownership": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/multi-agent-workload-wizard": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/progressive-agent-access": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/project-handoff-coding-agents": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/project-handoff-context-budget": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/project-handoff-knowledge-graphs": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/project-handoff-openai": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/project-handoff-openai-follow-goals": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/research-harnesses-self-learning": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/swarm-failure-and-recovery": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/uaix-talisman-client": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/uaix-uai-1-agent-skill": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:guides/uaix-vs-mcp-vs-webhooks": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:implementations": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:implementations/dotnet-adaptive-interoperability": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:implementations/dotnet-bridge": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:implementations/dotnet-nuget": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:implementations/wordpress-reference": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:limited-agent-access": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:memory-firewall": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:news": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:press": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:quarantine-first-import": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:registry": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      }
+    },
+    "page:registry/uai-agent-ack-v1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:registry/uai-agent-blocker-v1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:registry/uai-agent-correction-v1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:registry/uai-agent-final-report-v1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:registry/uai-agent-handoff-v1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:registry/uai-agent-memory-proposal-v1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:registry/uai-agent-message-v1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:registry/uai-agent-task-status-v1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:reports": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:reports/llm-wiki-and-uaix-project-handoff": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:reports/llm-wiki-vs-uaix-project-handoff": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:reports/refining-uai-protocol-agent-communication": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:reports/relationship-audit-aiwikis-llmwikis-uaix": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:roadmap": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:schemas": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      }
+    },
+    "page:spec": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:spec/agent-executability-matrix": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:spec/agent-fallbacks": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:spec/capability-adaptive-agent-interoperability": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:spec/capability-surface-matrix": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:spec/get-action-pattern": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:spec/get-action-security-boundaries": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:spec/implementation-examples": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:spec/no-op-protocol": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:spec/validator-rules": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:specification": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      }
+    },
+    "page:specification/agent-file-handoff": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:specification/agents-md": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:specification/project-handoff": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:specification/standards-fit": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:specification/uai-1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "locale-pack-embedded-notice"
+      }
+    },
+    "page:standards": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:standards/advanced-agents": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:standards/capability-ladder": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:standards/low-capability-agents": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:standards/spec-01": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:standards/spec-02-project-handoff": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:standards/spec-03-agents-md": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:standards/spec-04-file-handoff": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:standards/uai-1": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools/adoption-kit": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools/ai-memory-package-wizard": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools/ai-memory-setup-url-builder": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools/api-reference": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools/conformance-pack": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools/swarm-readiness": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools/uai-memory-management": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools/uaix-agents-protocol": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:tools/validator": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:uai-1-capability-ladder": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:uai-1-disambiguation": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:uaix-disambiguation": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:uaix-teleodynamic-alignment": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "page:visitor-ai-digest": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "locale-pack"
+      }
+    },
+    "post:uaix-adoption-kit-route-and-page-release": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-adoption-packet-and-sitemap-surface-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-agent-communication-operating-model-release": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-api-reference-conformance-pack-and-policy-surface-release": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-conformance-fixture-pack-release": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-conformance-packet-and-regression-guidance-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-developer-onramp-and-protocol-fit-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-endpoint-and-package-surface-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-evaluation-and-maturity-guidance-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-governance-and-validator-workflow-clarity-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-homepage-orientation-and-trust-surface-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-implementation-evidence-checklist-release": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-implementation-scope-and-release-archive-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-implementer-workflow-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-operating-layer-and-ownership-clarity-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-policy-and-trust-surface-posture-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-program-model-and-adoption-kit-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-proof-packet-and-roadmap-signals-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-protocol-contract-and-field-registry-release": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-public-publication-surface-launch": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-public-security-header-and-trust-hardening-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-release-readiness-and-support-claim-guidance-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-role-paths-and-policy-posture-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-standards-conformance-safety-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-technical-record-map-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-terminology-and-track-alignment-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-transport-trust-and-conformance-surface-release": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    },
+    "post:uaix-use-cases-and-positioning-guidance-update": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "wordpress-sqlite"
+      },
+      "zh-CN": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "fr-FR": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      },
+      "es-ES": {
+        "status": "availability_notice",
+        "source": "generated-availability-notice"
+      }
+    }
+  }
+}

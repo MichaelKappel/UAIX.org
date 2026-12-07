@@ -1,0 +1,122 @@
+{
+  "profile_id": "uaix.memory-maintenance.v1",
+  "record_code": "UAIX-ACF-6201B",
+  "title": "UAIX Memory Maintenance v1",
+  "summary": "Universal required UAIX memory package policy for lifecycle, hot/cold boundaries, validation behavior, protected paths, and memory write safety.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uaix.memory-maintenance.v1",
+    "schema_version": 1,
+    "requirement": {
+      "path": ".uai/memory-maintenance.uai",
+      "level": "universal_required",
+      "universal_statement": "Every UAIX memory package MUST contain `.uai/memory-maintenance.uai`. No exceptions. Missing or invalid `.uai/memory-maintenance.uai` makes the package non-compliant.",
+      "missing_behavior": "package_non_compliant"
+    },
+    "governance": {
+      "governance_statement": "`.uai/memory-maintenance.uai` governs memory lifecycle, hot/cold boundaries, compaction cadence, archival policy, promotion and demotion rules, access controls, protected paths, review gates, validation behavior, and memory write safety.",
+      "governs": [
+        "memory lifecycle",
+        "hot/cold boundaries",
+        "compaction cadence",
+        "archival policy",
+        "promotion and demotion rules",
+        "access controls",
+        "protected paths",
+        "review gates",
+        "validation behavior",
+        "memory write safety"
+      ]
+    },
+    "protected_paths": [
+      {
+        "path": ".uai/taboo.uai",
+        "protected_when_present": true,
+        "access": "operator_explicit_only",
+        "agent_default": "forbidden",
+        "infer_from_absence": false,
+        "operations": {
+          "read": false,
+          "open": false,
+          "validate": false,
+          "lint": false,
+          "create": false,
+          "modify": false,
+          "package": false,
+          "export": false,
+          "index": false,
+          "inspect": false
+        }
+      },
+      {
+        "path": ".uai/totem.uai",
+        "protected_when_present": true,
+        "access": "operator_explicit_only",
+        "agent_default": "forbidden",
+        "infer_from_absence": false,
+        "operations": {
+          "read": false,
+          "open": false,
+          "validate": false,
+          "lint": false,
+          "create": false,
+          "modify": false,
+          "package": false,
+          "export": false,
+          "index": false,
+          "inspect": false
+        }
+      },
+      {
+        "path": ".uai/talisman.uai",
+        "protected_when_present": true,
+        "access": "operator_explicit_only",
+        "agent_default": "forbidden",
+        "infer_from_absence": false,
+        "operations": {
+          "read": false,
+          "open": false,
+          "validate": false,
+          "lint": false,
+          "create": false,
+          "modify": false,
+          "package": false,
+          "export": false,
+          "index": false,
+          "inspect": false
+        }
+      }
+    ],
+    "validation": {
+      "package_requires_memory_maintenance": true,
+      "package_including_protected_artifact_is_non_compliant": true,
+      "validator_must_not_scan_protected_artifacts": true
+    },
+    "recommendation_boundary": {
+      "suggestions_allowed": true,
+      "action_requires_exact_human_authorization": true,
+      "general_permission_is_not_authorization": true,
+      "rule": "Agents may recommend or request permission for an active-anchor mutation, but must not perform it without a human naming the exact artifact and exact operation."
+    },
+    "provenance": {
+      "created_at_utc": "2026-06-10T00:00:00Z",
+      "source": "UAIX AI Memory Package Wizard",
+      "support_boundary": "This record governs package memory policy. It is not hosted enforcement, runtime control, certification, endorsement, or proof of safety."
+    }
+  },
+  "keyless_message": [
+    "1.0",
+    "uaix.memory-maintenance.v1",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    []
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.memory-maintenance.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.memory-maintenance.v1"
+}

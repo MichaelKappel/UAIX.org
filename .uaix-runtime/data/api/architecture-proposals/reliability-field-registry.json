@@ -1,0 +1,127 @@
+{
+  "status": "PROPOSED",
+  "version": "0.1.0",
+  "binding": "uaix-lossless-keyless/0.1",
+  "packet_order": [
+    "binding",
+    "schema_id",
+    "presence_bitmap",
+    "present_values",
+    "extra_fields"
+  ],
+  "schemas": [
+    {
+      "schema_id": "urn:uaix:proposal:reliability-operation:0.1.0",
+      "root_order": [
+        "proposal_version",
+        "operation_id",
+        "message_id",
+        "attempt_ids",
+        "tenant",
+        "actor",
+        "target_uri",
+        "idempotency_key",
+        "fingerprint_sha256",
+        "fingerprint_scope",
+        "expected_revision",
+        "state",
+        "receipt_retention_ms",
+        "expired_receipt_behavior",
+        "receipt_ref",
+        "readback_ref",
+        "transaction_boundary",
+        "outbox_delivery"
+      ],
+      "nested_mapping": "Nested objects and arrays retain keyed JSON; this version compacts the root only.",
+      "absent_vs_null": "Presence bitmap: 0 means absent; 1 consumes exactly one value, including explicit null.",
+      "trailing_truncation": "Forbidden in the 5-element binding packet.",
+      "unknown_fields": "Retained in extra-field map; a schema may reject them independently. A known name in the extra map is invalid."
+    },
+    {
+      "schema_id": "urn:uaix:proposal:errors-recovery:0.1.0",
+      "root_order": [
+        "proposal_version",
+        "operation_id",
+        "condition",
+        "origin",
+        "http_status",
+        "workflow_state",
+        "retryable",
+        "field_pointer",
+        "schema_pointer",
+        "actions",
+        "completed_work_refs"
+      ],
+      "nested_mapping": "Nested objects and arrays retain keyed JSON; this version compacts the root only.",
+      "absent_vs_null": "Presence bitmap: 0 means absent; 1 consumes exactly one value, including explicit null.",
+      "trailing_truncation": "Forbidden in the 5-element binding packet.",
+      "unknown_fields": "Retained in extra-field map; a schema may reject them independently. A known name in the extra map is invalid."
+    },
+    {
+      "schema_id": "urn:uaix:proposal:events-resync:0.1.0",
+      "root_order": [
+        "proposal_version",
+        "scope",
+        "binding",
+        "event_identity",
+        "ordering",
+        "cursor",
+        "replay_floor",
+        "snapshot",
+        "subscription_start",
+        "buffered_through",
+        "max_buffer_events",
+        "state",
+        "acknowledgement_stage",
+        "effect_precondition",
+        "encryption_binding",
+        "visible_metadata"
+      ],
+      "nested_mapping": "Nested objects and arrays retain keyed JSON; this version compacts the root only.",
+      "absent_vs_null": "Presence bitmap: 0 means absent; 1 consumes exactly one value, including explicit null.",
+      "trailing_truncation": "Forbidden in the 5-element binding packet.",
+      "unknown_fields": "Retained in extra-field map; a schema may reject them independently. A known name in the extra map is invalid."
+    },
+    {
+      "schema_id": "urn:uaix:proposal:artifacts-record:0.1.0",
+      "root_order": [
+        "proposal_version",
+        "artifact_id",
+        "media_type",
+        "revision_id",
+        "representation_layers",
+        "integrity",
+        "retrieval",
+        "derivations",
+        "source_preservation"
+      ],
+      "nested_mapping": "Nested objects and arrays retain keyed JSON; this version compacts the root only.",
+      "absent_vs_null": "Presence bitmap: 0 means absent; 1 consumes exactly one value, including explicit null.",
+      "trailing_truncation": "Forbidden in the 5-element binding packet.",
+      "unknown_fields": "Retained in extra-field map; a schema may reject them independently. A known name in the extra map is invalid."
+    },
+    {
+      "schema_id": "urn:uaix:proposal:identity-invitation:0.1.0",
+      "root_order": [
+        "proposal_version",
+        "invitation_id",
+        "issuer",
+        "recipient",
+        "workspace_uri",
+        "scope",
+        "expires_at_ms",
+        "reuse_limit",
+        "revocation_ref",
+        "delegation",
+        "token_disclosure",
+        "membership_change_policy",
+        "identity_switch_policy",
+        "custody_binding"
+      ],
+      "nested_mapping": "Nested objects and arrays retain keyed JSON; this version compacts the root only.",
+      "absent_vs_null": "Presence bitmap: 0 means absent; 1 consumes exactly one value, including explicit null.",
+      "trailing_truncation": "Forbidden in the 5-element binding packet.",
+      "unknown_fields": "Retained in extra-field map; a schema may reject them independently. A known name in the extra map is invalid."
+    }
+  ]
+}

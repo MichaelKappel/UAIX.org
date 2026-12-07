@@ -1,0 +1,289 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/rollback-target-smoke-proof.schema.json",
+  "title": "UAIX rollback-target smoke proof",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "generatedAt",
+    "status",
+    "rollbackTarget",
+    "deploymentIdentity",
+    "baselineBinding",
+    "requestPolicy",
+    "checks",
+    "summary"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "kind": { "const": "uaix.rollback-target-smoke-proof.v1" },
+    "generatedAt": { "$ref": "#/$defs/timestamp" },
+    "status": { "const": "passed" },
+    "rollbackTarget": { "$ref": "#/$defs/rollbackTarget" },
+    "deploymentIdentity": { "$ref": "#/$defs/deploymentIdentity" },
+    "baselineBinding": { "$ref": "#/$defs/baselineBinding" },
+    "requestPolicy": { "$ref": "#/$defs/requestPolicy" },
+    "checks": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 128,
+      "items": { "$ref": "#/$defs/check" }
+    },
+    "summary": { "$ref": "#/$defs/summary" }
+  },
+  "$defs": {
+    "timestamp": { "type": "string", "format": "date-time" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "sourceRevision": { "type": "string", "pattern": "^[a-f0-9]{40}$" },
+    "imageDigest": { "type": "string", "pattern": "^sha256:[a-f0-9]{64}$" },
+    "releaseId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]{2,127}$"
+    },
+    "applicationVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[A-Za-z0-9.-]+)?$"
+    },
+    "httpsOrigin": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[A-Za-z0-9.-]+(?::[1-9][0-9]{0,4})?/$"
+    },
+    "route": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048,
+      "pattern": "^/"
+    },
+    "rollbackTarget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "runtimeType",
+        "applicationVersion",
+        "releaseId",
+        "sourceRevision",
+        "imageDigest",
+        "stagingOrigin"
+      ],
+      "properties": {
+        "runtimeType": { "enum": ["native-php", "wordpress-php"] },
+        "applicationVersion": { "$ref": "#/$defs/applicationVersion" },
+        "releaseId": { "$ref": "#/$defs/releaseId" },
+        "sourceRevision": { "$ref": "#/$defs/sourceRevision" },
+        "imageDigest": { "$ref": "#/$defs/imageDigest" },
+        "stagingOrigin": { "$ref": "#/$defs/httpsOrigin" }
+      }
+    },
+    "deploymentIdentity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "inspectedAt",
+        "environment",
+        "origin",
+        "resourceId",
+        "runningImageDigest",
+        "registryImageDigest",
+        "ociSourceRevision",
+        "ociReleaseId",
+        "verification",
+        "attestation"
+      ],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]{1,63}$"
+        },
+        "inspectedAt": { "$ref": "#/$defs/timestamp" },
+        "environment": { "const": "staging" },
+        "origin": { "$ref": "#/$defs/httpsOrigin" },
+        "resourceId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 256,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]+$"
+        },
+        "runningImageDigest": { "$ref": "#/$defs/imageDigest" },
+        "registryImageDigest": { "$ref": "#/$defs/imageDigest" },
+        "ociSourceRevision": { "$ref": "#/$defs/sourceRevision" },
+        "ociReleaseId": { "$ref": "#/$defs/releaseId" },
+        "verification": { "$ref": "#/$defs/externalVerification" },
+        "attestation": { "$ref": "#/$defs/attestationArtifact" }
+      }
+    },
+    "externalVerification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "verifier",
+        "signerIdentity",
+        "trustPolicySha256",
+        "bundleSha256",
+        "signatureVerified",
+        "provenanceVerified"
+      ],
+      "properties": {
+        "method": { "const": "external-platform-verification" },
+        "verifier": { "type": "string", "minLength": 2, "maxLength": 128 },
+        "signerIdentity": { "type": "string", "minLength": 2, "maxLength": 512 },
+        "trustPolicySha256": { "$ref": "#/$defs/sha256" },
+        "bundleSha256": { "$ref": "#/$defs/sha256" },
+        "signatureVerified": { "const": true },
+        "provenanceVerified": { "const": true }
+      }
+    },
+    "attestationArtifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "createdAt", "bytes", "sha256"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048,
+          "pattern": "^(?!/)(?!.*\\\\)(?!.*(?:^|/)\\.\\.?(?:/|$))[^/]+(?:/[^/]+)*$"
+        },
+        "createdAt": { "$ref": "#/$defs/timestamp" },
+        "bytes": { "type": "integer", "minimum": 1, "maximum": 524288 },
+        "sha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "baselineRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resourceId", "path", "bytes", "sha256"],
+      "properties": {
+        "resourceId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 256,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]+$"
+        },
+        "path": { "$ref": "#/$defs/route" },
+        "bytes": { "type": "integer", "minimum": 1, "maximum": 8388608 },
+        "sha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "baselineResources": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["download-zip", "download-starter", "download-schema", "download-openapi"],
+      "properties": {
+        "download-zip": { "$ref": "#/$defs/baselineRecord" },
+        "download-starter": { "$ref": "#/$defs/baselineRecord" },
+        "download-schema": { "$ref": "#/$defs/baselineRecord" },
+        "download-openapi": { "$ref": "#/$defs/baselineRecord" }
+      }
+    },
+    "baselineBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authority", "manifestSha256", "resources"],
+      "properties": {
+        "authority": { "const": "verified-production-blue-baseline" },
+        "manifestSha256": { "$ref": "#/$defs/sha256" },
+        "resources": { "$ref": "#/$defs/baselineResources" }
+      }
+    },
+    "requestPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "environment",
+        "validationMode",
+        "productionWritesAllowed",
+        "mutatingRequests",
+        "requiredChecks",
+        "maximumResponseBytes"
+      ],
+      "properties": {
+        "environment": { "const": "staging" },
+        "validationMode": { "const": "offline" },
+        "productionWritesAllowed": { "const": false },
+        "mutatingRequests": { "const": 0 },
+        "requiredChecks": { "type": "integer", "minimum": 1, "maximum": 128 },
+        "maximumResponseBytes": { "const": 8388608 }
+      }
+    },
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "mediaType", "bytes", "sha256", "mutating"],
+      "properties": {
+        "method": { "enum": ["GET", "POST"] },
+        "mediaType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 128,
+              "pattern": "^[a-z0-9!#$&^_.+-]+/[a-z0-9!#$&^_.+-]+$"
+            },
+            { "type": "null" }
+          ]
+        },
+        "bytes": { "type": "integer", "minimum": 0, "maximum": 8388608 },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "mutating": { "const": false }
+      }
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "mediaType", "location", "bytes", "sha256"],
+      "properties": {
+        "status": { "type": "integer", "minimum": 100, "maximum": 599 },
+        "mediaType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 128,
+              "pattern": "^[a-z0-9!#$&^_.+-]+/[a-z0-9!#$&^_.+-]+$"
+            },
+            { "type": "null" }
+          ]
+        },
+        "location": {
+          "oneOf": [{ "$ref": "#/$defs/route" }, { "type": "null" }]
+        },
+        "bytes": { "type": "integer", "minimum": 0, "maximum": 8388608 },
+        "sha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "route", "immutable", "request", "response", "passed"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "route": { "$ref": "#/$defs/route" },
+        "immutable": { "type": "boolean" },
+        "request": { "$ref": "#/$defs/request" },
+        "response": { "$ref": "#/$defs/response" },
+        "passed": { "const": true }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total", "passed", "failed", "mutatingRequests"],
+      "properties": {
+        "total": { "type": "integer", "minimum": 1, "maximum": 128 },
+        "passed": { "type": "integer", "minimum": 1, "maximum": 128 },
+        "failed": { "const": 0 },
+        "mutatingRequests": { "const": 0 }
+      }
+    }
+  }
+}

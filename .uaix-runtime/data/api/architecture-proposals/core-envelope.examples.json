@@ -1,0 +1,19 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:core-envelope:0.1.0",
+  "examples": [
+    {
+      "id": "R01-minimal-independent",
+      "record": {
+        "contract": "urn:uaix:proposal:core-envelope:0.1.0",
+        "profile": "urn:example:profile:free-text",
+        "message_id": "urn:example:message:independent",
+        "source": "urn:example:agent:local",
+        "target": "urn:example:agent:peer",
+        "body": {
+          "content": "A hypothesis may remain unresolved."
+        }
+      }
+    }
+  ]
+}

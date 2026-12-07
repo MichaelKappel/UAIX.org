@@ -1,0 +1,36 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:reliability-operation:0.1.0",
+  "examples": [
+    {
+      "id": "reliability-operation-1",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "message_id": "message-example",
+        "attempt_ids": [
+          "attempt-original",
+          "attempt-renewed"
+        ],
+        "tenant": "tenant-example",
+        "actor": "actor-example",
+        "target_uri": "https://peer.example/resources/example",
+        "idempotency_key": "synthetic-operation-example",
+        "fingerprint_sha256": "b7fa20b091048658186dee1178b3977e92f9f8ad97ee029f0a31e369ddf61ffd",
+        "fingerprint_scope": "SHA-256 of RFC 8785 JSON {action,parameters,target}; identity, tenant and operation contract scope the key separately. A deployment must pin its complete preimage.",
+        "expected_revision": 0,
+        "state": "unknown",
+        "receipt_retention_ms": 60000,
+        "expired_receipt_behavior": "reconcile_before_replay",
+        "receipt_ref": null,
+        "readback_ref": "https://peer.example/operations/example",
+        "transaction_boundary": [
+          "local resource",
+          "local receipt",
+          "local outbox insertion"
+        ],
+        "outbox_delivery": "at_least_once"
+      }
+    }
+  ]
+}

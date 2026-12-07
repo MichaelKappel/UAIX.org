@@ -1,0 +1,162 @@
+{
+  "profile_id": "uaix.evaluation.memory-ecosystem-handoff.v1",
+  "title": "UAIX Memory Ecosystem Handoff v1",
+  "summary": "UAIX Memory Ecosystem Handoff v1 profile for UAI-1 review packets. UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+  "current_release": "UAI-1",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://uaix.org/schemas/uaix.evaluation.memory-ecosystem-handoff.v1.schema.json",
+    "title": "UAIX Memory Ecosystem Handoff v1",
+    "description": "UAIX Memory Ecosystem Handoff v1 profile for UAI-1 review packets. UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+    "type": "object",
+    "additionalProperties": true,
+    "required": [
+      "uai_version",
+      "profile",
+      "message_id",
+      "source",
+      "target",
+      "conversation",
+      "delivery",
+      "trust",
+      "body",
+      "provenance",
+      "integrity",
+      "extensions"
+    ],
+    "properties": {
+      "uai_version": {
+        "const": "1.0"
+      },
+      "profile": {
+        "const": "uaix.evaluation.memory-ecosystem-handoff.v1"
+      },
+      "message_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "object"
+      },
+      "target": {
+        "type": "object"
+      },
+      "conversation": {
+        "type": "object"
+      },
+      "delivery": {
+        "type": "object"
+      },
+      "trust": {
+        "type": "object"
+      },
+      "body": {
+        "type": "object",
+        "required": [
+          "source_memory",
+          "quarantine_status",
+          "promotion_targets",
+          "conflicts",
+          "receiver_brief"
+        ],
+        "properties": {
+          "source_memory": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "source_memory value for UAIX Memory Ecosystem Handoff v1."
+          },
+          "quarantine_status": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "quarantine_status value for UAIX Memory Ecosystem Handoff v1."
+          },
+          "promotion_targets": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "promotion_targets value for UAIX Memory Ecosystem Handoff v1."
+          },
+          "conflicts": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "conflicts value for UAIX Memory Ecosystem Handoff v1."
+          },
+          "receiver_brief": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "receiver_brief value for UAIX Memory Ecosystem Handoff v1."
+          }
+        },
+        "additionalProperties": true
+      },
+      "provenance": {
+        "type": "object"
+      },
+      "integrity": {
+        "type": "object",
+        "required": [
+          "algorithm",
+          "canonicalization",
+          "checksum"
+        ],
+        "properties": {
+          "algorithm": {
+            "type": "string"
+          },
+          "canonicalization": {
+            "type": "string"
+          },
+          "checksum": {
+            "type": "string",
+            "pattern": "^sha256:"
+          }
+        },
+        "additionalProperties": true
+      },
+      "extensions": {
+        "type": "array"
+      }
+    },
+    "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+    "quarantine_boundary": "Imported packets, examples, memory files, and external references are quarantined public data until separately validated by the receiving system and local policy."
+  },
+  "body_required": [
+    "source_memory",
+    "quarantine_status",
+    "promotion_targets",
+    "conflicts",
+    "receiver_brief"
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.memory-ecosystem-handoff.v1",
+  "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.memory-ecosystem-handoff.v1",
+  "registry_route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.evaluation.memory-ecosystem-handoff.v1"
+}

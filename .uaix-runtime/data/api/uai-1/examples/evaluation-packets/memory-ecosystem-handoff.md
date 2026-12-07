@@ -1,0 +1,11 @@
+# Memory Ecosystem Handoff
+
+Profile: uaix.evaluation.memory-ecosystem-handoff.v1
+
+Purpose: portable review evidence for UAI-1 conformance packets.
+
+Required fields: source_memory, quarantine_status, promotion_targets, conflicts, receiver_brief
+
+Forbidden fields: execution permission, credential validation result, certification claim, consciousness claim.
+
+UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.

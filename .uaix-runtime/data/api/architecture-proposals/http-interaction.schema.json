@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:http-interaction:0.1.0",
+  "title": "http interaction",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R03"
+  ],
+  "x-uaix-support-boundary": "PROPOSED contract and isolated local reference only. No hosted execution, verified identity, independent interoperability, certification, or publication is established.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "operation_id",
+    "resource",
+    "method",
+    "path",
+    "discovery_path",
+    "readback_path",
+    "authentication",
+    "required_scope",
+    "request_schema",
+    "content_type",
+    "idempotency",
+    "revision_precondition",
+    "success_status",
+    "error_representation",
+    "retention",
+    "cancellation",
+    "preview"
+  ],
+  "properties": {
+    "contract": {
+      "const": "urn:uaix:proposal:http-interaction:0.1.0"
+    },
+    "operation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resource": {
+      "type": "string",
+      "format": "uri"
+    },
+    "method": {
+      "enum": [
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ]
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^/[^?#]*$"
+    },
+    "discovery_path": {
+      "type": "string",
+      "pattern": "^/[^?#]*$"
+    },
+    "readback_path": {
+      "type": "string",
+      "pattern": "^/[^?#]*$"
+    },
+    "authentication": {
+      "const": "application-defined-grant"
+    },
+    "required_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "request_schema": {
+      "type": "string",
+      "format": "uri"
+    },
+    "content_type": {
+      "const": "application/json"
+    },
+    "idempotency": {
+      "const": "endpoint-defined-key-and-fingerprint"
+    },
+    "revision_precondition": {
+      "type": "boolean"
+    },
+    "success_status": {
+      "type": "integer",
+      "enum": [
+        200,
+        201,
+        202,
+        204
+      ]
+    },
+    "error_representation": {
+      "const": "application/problem+json"
+    },
+    "retention": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cancellation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "preview": {
+      "const": "application-convention-when-implemented"
+    }
+  }
+}

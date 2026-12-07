@@ -1,0 +1,136 @@
+{
+    "title":  "UAIX Agent Compatibility Validator Rules",
+    "version":  "3.198.0",
+    "uaiVersion":  "1.0",
+    "lastUpdatedUtc":  "2026-07-22T00:00:00Z",
+    "rules":  [
+                  {
+                      "id":  "get_action_fallback_required",
+                      "severity":  "error",
+                      "rule":  "L0/L1 compatibility fails when a core writable action is POST-only and no documented GET fallback or no-op URL exists."
+                  },
+                  {
+                      "id":  "get_action_idempotency_required",
+                      "severity":  "error",
+                      "rule":  "Write-capable GET-Action examples fail when they lack idempotency_key or nonce."
+                  },
+                  {
+                      "id":  "get_action_query_secret",
+                      "severity":  "error",
+                      "rule":  "GET-Action examples fail when query strings contain secrets, tokens, passwords, account identifiers, medical identifiers, payment data, private messages, or regulated identifiers."
+                  },
+                  {
+                      "id":  "get_action_js_only_discovery",
+                      "severity":  "error",
+                      "rule":  "GET-Action discovery fails when the only action path is hidden behind JavaScript-only UI."
+                  },
+                  {
+                      "id":  "llms_minimal_instruction_required",
+                      "severity":  "error",
+                      "rule":  "L0/L1 discovery fails when llms.txt links only to complex OpenAPI or tool specs and omits direct minimal instructions."
+                  },
+                  {
+                      "id":  "executable_matrix_required",
+                      "severity":  "error",
+                      "rule":  "Agent-facing create, update, restore, handoff, or negotiation routes must declare executable guidance by ability level."
+                  },
+                  {
+                      "id":  "retry_loop_no_op_violation",
+                      "severity":  "error",
+                      "rule":  "No-op handling fails when unsupported agents are told to keep retrying, guessing, or inventing hidden steps."
+                  },
+                  {
+                      "id":  "post_equivalent_recommended",
+                      "severity":  "warning",
+                      "rule":  "Warn when a GET-Action has no POST or OpenAPI equivalent for capable clients."
+                  },
+                  {
+                      "id":  "get_action_security_order_warning",
+                      "severity":  "warning",
+                      "rule":  "Warn when examples appear before consent and security boundaries."
+                  },
+                  {
+                      "id":  "side_effecting_get_discovery_warning",
+                      "severity":  "warning",
+                      "rule":  "Warn when side-effecting GET links are presented as general discovery shortcuts."
+                  },
+                  {
+                      "id":  "browser_form_fallback_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when browser-targeted POST guidance lacks a visible form or browser-open fallback."
+                  },
+                  {
+                      "id":  "restore_readback_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when create/update guidance lacks a restore or readback URL and forces endpoint guessing."
+                  },
+                  {
+                      "id":  "dashboard_default_path_warning",
+                      "severity":  "warning",
+                      "rule":  "Warn when dashboard or custom-template paths are presented as default while generated profile, memory, or package paths exist."
+                  },
+                  {
+                      "id":  "post_blocked_fallback_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when a POST path omits fallback behavior for agents that cannot execute arbitrary JSON POST."
+                  },
+                  {
+                      "id":  "live_get_blocked_fallback_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when a dynamic or side-effecting GET action is advertised to chatbot-level agents without declaring live HTTP GET capability and a fallback for search-index-only or cached fetchers."
+                  },
+                  {
+                      "id":  "highest_lowest_path_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when a route omits highest_supported_path or lowest_safe_fallback."
+                  },
+                  {
+                      "id":  "mcp_unavailable_fallback_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when MCP support is referenced without an MCP-unavailable fallback."
+                  },
+                  {
+                      "id":  "auth_unavailable_fallback_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when authenticated mutation is referenced without an unauthenticated fallback or public review URL."
+                  },
+                  {
+                      "id":  "tool_unavailable_fallback_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when tool use is referenced without a tool-unavailable fallback."
+                  },
+                  {
+                      "id":  "human_review_url_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when an unsupported action can block without a public human-review URL."
+                  },
+                  {
+                      "id":  "no_op_behavior_required",
+                      "severity":  "warning",
+                      "rule":  "Warn when unsupported capability behavior does not say to stop safely."
+                  }
+              ],
+    "supportBoundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+    "agent_executability_matrix":  "https://uaix.org/spec/agent-executability-matrix.json",
+    "route_record_required_fields":  [
+                                         "highest_supported_path",
+                                         "lowest_safe_fallback",
+                                         "method",
+                                         "content_type",
+                                         "side_effect_status",
+                                         "fetch_execution_class",
+                                         "required_fields",
+                                         "result_url_field",
+                                         "restore_readback_url_field",
+                                         "write_credential_response_path",
+                                         "browser_form_equivalent",
+                                         "get_safety",
+                                         "post_blocked_fallback",
+                                         "live_get_blocked_fallback",
+                                         "mcp_unavailable_fallback",
+                                         "auth_unavailable_fallback",
+                                         "tool_unavailable_fallback",
+                                         "human_review_url",
+                                         "no_op_behavior"
+                                     ]
+}

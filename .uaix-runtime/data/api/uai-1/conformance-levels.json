@@ -1,0 +1,568 @@
+{
+  "standard_family": "UAI",
+  "current_release": "UAI-1",
+  "uai_version": "1.0",
+  "release_date": "2026-05-31",
+  "description": "Published conformance ladder for describing exact UAI-1 support from envelope handling through profile validation, trust metadata, public publication, agent communication, reliable delegation, capability negotiation, and capability-adaptive web interaction mappings.",
+  "levels": [
+    {
+      "id": "L1-core-envelope",
+      "title": "L1 Core Envelope",
+      "summary": "Produce or consume keyed UAI envelopes for named profiles without changing the canonical root fields.",
+      "requirements": [
+        "Preserve uai_version, profile, message_id, source, target, conversation, delivery, trust, body, provenance, integrity, and extensions.",
+        "Name the exact profile and release for every support claim.",
+        "Do not claim runtime execution from envelope support alone."
+      ],
+      "claim": "May claim L1 only for the exact named profiles whose canonical envelope round-trips successfully."
+    },
+    {
+      "id": "L2-profile-validation",
+      "title": "L2 Profile Validation",
+      "summary": "Pass published schema and validator checks for the exact profiles claimed.",
+      "requirements": [
+        "Resolve schemas, registry entries, examples, and field registry records from public UAIX routes.",
+        "Pass positive fixtures and fail required negative fixtures for each claimed profile.",
+        "Keep skipped checks and validator warnings attached to evidence."
+      ],
+      "claim": "May claim L2 only for profiles with validator-backed evidence."
+    },
+    {
+      "id": "L3-trust-and-integrity",
+      "title": "L3 Trust and Integrity",
+      "summary": "Preserve trust metadata, replay-window hints, provenance, integrity, and trace continuity.",
+      "requirements": [
+        "Declare trust channel and principal.",
+        "Preserve integrity canonicalization and checksum metadata.",
+        "Validate signed, credentialed, did+vc, and trace metadata when claimed."
+      ],
+      "claim": "May claim L3 only for the trust channels and integrity behavior proven by fixtures."
+    },
+    {
+      "id": "L4-public-record-publisher",
+      "title": "L4 Public Record Publisher",
+      "summary": "Publish discoverable public artifacts needed for external inspection and reproduction.",
+      "requirements": [
+        "Publish discovery, schemas, registry, examples, field registry, transport bindings, trust channels, error registry, conformance levels, validator guidance, changelog, and release evidence.",
+        "Keep sitemap, llms.txt, and public navigation aligned with current routes.",
+        "Avoid private logs or screenshots as the only support evidence."
+      ],
+      "claim": "May claim L4 only for the public release surface that is discoverable and evidenced."
+    },
+    {
+      "id": "L5-agent-communication-profiles",
+      "title": "L5 Agent Communication Profiles",
+      "summary": "Support the eight uai.agent.*.v1 profiles as canonical UAI-1 envelope records.",
+      "requirements": [
+        "Validate agent message, ack, task-status, blocker, memory-proposal, handoff, final-report, and correction profiles.",
+        "Reject secret-like memory proposals, unsafe blockers, cold-memory direct promotion, and incomplete final reports.",
+        "Carry the UAIX support boundary in relevant records."
+      ],
+      "claim": "May claim L5 only for the specific agent profiles with passing positive and negative conformance cases."
+    },
+    {
+      "id": "L6-reliable-delegation-idempotency-correlation",
+      "title": "L6 Reliable Delegation with Idempotency and Correlation",
+      "summary": "Use idempotency, correlation, retry, lifecycle, timeout, fallback, acknowledgement, and expected-output rules for delegated work.",
+      "requirements": [
+        "Require delivery.idempotency_key for each distinct delegated or destructive operation.",
+        "Preserve conversation.correlation_id across related messages.",
+        "Declare retry_count, sequence, expires_at, lifecycle, timeout_ms, fallback_directive, and expected_output_schema when delegation is claimed."
+      ],
+      "claim": "May claim L6 only for reliable delegation behavior proven by conformance fixtures and receiver behavior."
+    },
+    {
+      "id": "L7-capability-negotiation",
+      "title": "L7 Capability Negotiation",
+      "summary": "Publish and validate capability discovery, assertions, negotiation failures, and unsupported-capability responses.",
+      "requirements": [
+        "Publish capability statements with exact profiles, bindings, trust channels, conformance levels, and error codes.",
+        "Return capability_not_supported for unsupported capability requests.",
+        "Do not imply certification, official adapter status, hosted messaging, or runtime orchestration."
+      ],
+      "claim": "May claim L7 only for the exact capability negotiation flows proven by public fixtures and validator behavior."
+    }
+  ],
+  "capability_ladder": [
+    {
+      "client_level": "L0",
+      "profile_id": "uai.client.limited-browser.v1",
+      "label": "Limited Browser / Static Fetch",
+      "summary": "Can read static text, static HTML, Markdown, sitemap, llms.txt, and JSON routes without JavaScript, UI operation, authentication, posting, tools, memory, or coordination.",
+      "minimum_uaix_conformance": ["L1-core-envelope", "L2-profile-validation", "L4-public-record-publisher"],
+      "fallback_required": "Provide static or JSON fallbacks for JavaScript-only content."
+    },
+    {
+      "client_level": "L1",
+      "profile_id": "uai.client.structured-fetch.v1",
+      "label": "Structured Fetch",
+      "summary": "Can resolve predictable low-token JSON and machine-readable records while still avoiding JavaScript execution and write-capable behavior.",
+      "minimum_uaix_conformance": ["L1-core-envelope", "L2-profile-validation", "L4-public-record-publisher"],
+      "fallback_required": "Return route URLs, profile IDs, schema references, and no-JavaScript alternatives."
+    },
+    {
+      "client_level": "L2",
+      "profile_id": "uai.client.browser-assisted.v1",
+      "label": "Browser-Assisted Agent",
+      "summary": "Can inspect rendered browser UI and compare browser-visible state with static or structured records, but does not autonomously authenticate, post, or call tools.",
+      "minimum_uaix_conformance": ["L1-core-envelope", "L2-profile-validation", "L3-trust-and-integrity", "L4-public-record-publisher"],
+      "fallback_required": "Keep static or JSON parity notes beside rendered-page evidence."
+    },
+    {
+      "client_level": "L3",
+      "profile_id": "uai.client.tool-agent.v1",
+      "label": "Tool-Calling Agent",
+      "summary": "Can call tools, authenticate, and post only with explicit consent, idempotency, fallback behavior, and reviewable evidence.",
+      "minimum_uaix_conformance": ["L1-core-envelope", "L2-profile-validation", "L3-trust-and-integrity", "L5-agent-communication-profiles", "L6-reliable-delegation-idempotency-correlation"],
+      "fallback_required": "Block or downgrade write-capable steps when consent, idempotency, or tool evidence is missing."
+    },
+    {
+      "client_level": "L4",
+      "profile_id": "uai.client.workflow-agent.v1",
+      "label": "Workflow Agent",
+      "summary": "Can run long tasks in an external runtime while preserving correlation, task status, expiration, fallback, and final-report evidence.",
+      "minimum_uaix_conformance": ["L1-core-envelope", "L2-profile-validation", "L3-trust-and-integrity", "L5-agent-communication-profiles", "L6-reliable-delegation-idempotency-correlation"],
+      "fallback_required": "Use task-status, blocker, handoff, and final-report records when work cannot finish safely."
+    },
+    {
+      "client_level": "L5",
+      "profile_id": "uai.client.multi-agent-runtime.v1",
+      "label": "Multi-Agent Runtime",
+      "summary": "Can coordinate multiple agents in an external runtime while UAIX remains the reviewed record, trust, memory, evidence, and handoff boundary.",
+      "minimum_uaix_conformance": ["L1-core-envelope", "L2-profile-validation", "L3-trust-and-integrity", "L5-agent-communication-profiles", "L6-reliable-delegation-idempotency-correlation", "L7-capability-negotiation"],
+      "fallback_required": "Require memory proposals, handoff records, final reports, and external runtime evidence before coordination claims."
+    },
+    {
+      "client_level": "L6",
+      "profile_id": "uai.client.audited-agent-system.v1",
+      "label": "Audited Agent System",
+      "summary": "Can attach high-assurance provenance, audit evidence, consent records, validator output, memory-review evidence, and final reports to external agent-system work.",
+      "minimum_uaix_conformance": ["L1-core-envelope", "L2-profile-validation", "L3-trust-and-integrity", "L4-public-record-publisher", "L5-agent-communication-profiles", "L6-reliable-delegation-idempotency-correlation", "L7-capability-negotiation"],
+      "fallback_required": "Downgrade the capability claim when audit, provenance, consent, validator, or final-report evidence is missing."
+    }
+  ],
+  "v1_conformance_model": {
+    "model_id": "uaix-v1-conformance-l0-l5",
+    "scope": "UAIX / UAI-1 V1.0 public conformance declarations. This model does not imply consciousness, AGI, autonomy, biological life, certification, endorsement, security assurance, or production availability.",
+    "default_unknown_claim_behavior": "Treat unknown, ambiguous, or unevidenced claims as L0 document-only until a valid declaration and evidence packet are available.",
+    "levels": [
+      {
+        "level": "L0",
+        "name": "Document-only conformance",
+        "normative_requirement": "A claimant MUST publish readable UAIX-compatible documentation and MUST NOT claim packet, runtime, platform, or ecosystem behavior.",
+        "required_artifacts": [
+          "public canonical page",
+          "last-updated UTC",
+          "support boundary",
+          "link to UAI-1 or equivalent schema reference"
+        ],
+        "required_schemas": [],
+        "required_endpoints": [],
+        "required_validation_behavior": "Human-readable cross-check only.",
+        "required_error_behavior": "No platform HTTP error behavior is implied.",
+        "required_discovery_behavior": "The page SHOULD be discoverable from sitemap, llms.txt, or equivalent public navigation.",
+        "required_security_behavior": "MUST NOT publish secrets, tokens, private logs, or unverifiable credential material.",
+        "required_audit_behavior": "MUST retain source and last-updated evidence.",
+        "not_guaranteed": [
+          "valid packets",
+          "agent runtime behavior",
+          "platform endpoints",
+          "hosted validation",
+          "certification"
+        ]
+      },
+      {
+        "level": "L1",
+        "name": "Packet conformance",
+        "normative_requirement": "A claimant MUST produce or consume valid UAIX/UAI-1 packets for the exact profiles named in the declaration.",
+        "required_artifacts": [
+          "valid packet example",
+          "schema URL",
+          "profile ID",
+          "validator result or equivalent local validation evidence"
+        ],
+        "required_schemas": [
+          "declared profile schema",
+          "uai-1 envelope fields"
+        ],
+        "required_endpoints": [],
+        "required_validation_behavior": "MUST fail missing required fields, undeclared fields, type mismatch, malformed UTC timestamps, and unsupported profile IDs.",
+        "required_error_behavior": "Errors MAY be local validation records; platform RFC 9457 behavior is not yet implied.",
+        "required_discovery_behavior": "The declaration MUST link exact schemas and examples used.",
+        "required_security_behavior": "MUST redact secrets and raw credentials from packets.",
+        "required_audit_behavior": "MUST attach validation output or conformance evidence.",
+        "not_guaranteed": [
+          "startup behavior",
+          "suspension behavior",
+          "runtime identity custody",
+          "platform endpoint behavior"
+        ]
+      },
+      {
+        "level": "L2",
+        "name": "Packet lifecycle conformance",
+        "normative_requirement": "A claimant MUST support valid startup and suspension packet behavior in addition to L1 packet conformance.",
+        "required_artifacts": [
+          "startup packet",
+          "suspension packet",
+          "read order",
+          "no-op triggers",
+          "token-custody declaration when identity is used",
+          "network-obstruction evidence rules"
+        ],
+        "required_schemas": [
+          "uaix.startup-packet.v1",
+          "uaix.suspension-packet.v1",
+          "uaix.conformance-evidence.v1"
+        ],
+        "required_endpoints": [],
+        "required_validation_behavior": "MUST validate startup and suspension packets before treating work as resumable.",
+        "required_error_behavior": "MUST convert unresolved blockers into suspension packet evidence rather than retry loops.",
+        "required_discovery_behavior": "Startup packets MUST name the discovery documents and text-first fallbacks loaded.",
+        "required_security_behavior": "MUST preserve token custody as references and status, never raw token values.",
+        "required_audit_behavior": "MUST record checks run, checks skipped, blockers, and the next safe step.",
+        "not_guaranteed": [
+          "autonomous runtime ownership",
+          "platform APIs",
+          "safe harbor hosting"
+        ]
+      },
+      {
+        "level": "L3",
+        "name": "Agent runtime conformance",
+        "normative_requirement": "A claimant MUST operate an agent runtime that preserves identity custody, evidence generation, recovery, no-op behavior, and bounded retry rules.",
+        "required_artifacts": [
+          "agent identity record",
+          "token-custody record",
+          "evidence packet",
+          "recovery boundary",
+          "role synchronization statement",
+          "human escalation route"
+        ],
+        "required_schemas": [
+          "uaix.startup-packet.v1",
+          "uaix.suspension-packet.v1",
+          "uaix.conformance-evidence.v1",
+          "uai.agent.*.v1 profiles claimed"
+        ],
+        "required_endpoints": [],
+        "required_validation_behavior": "MUST reject unsafe memory promotion, raw credential storage, missing correlation, and missing idempotency for delegated or write-capable work.",
+        "required_error_behavior": "MUST parse UAIX problem details when platform endpoints return them and MUST suspend when suspensionRecommended is true.",
+        "required_discovery_behavior": "MUST begin from public static or JSON discovery before relying on interactive UI.",
+        "required_security_behavior": "MUST confirm token storage state, redaction state, and recovery limitations without exposing secret material.",
+        "required_audit_behavior": "MUST produce final-report, blocker, or suspension evidence when work stops.",
+        "not_guaranteed": [
+          "platform endpoint ownership",
+          "namespace authority",
+          "webhook delivery",
+          "certification"
+        ]
+      },
+      {
+        "level": "L4",
+        "name": "Platform endpoint conformance",
+        "normative_requirement": "A claimant MUST publish UAIX discovery, schema, validation, problem-detail, namespace, safe-harbor, and no-JavaScript fallback behavior for platform endpoints.",
+        "required_artifacts": [
+          "llms.txt",
+          "llms-full.txt",
+          ".well-known/uaix.json",
+          ".well-known/ai-agent.json",
+          ".well-known/openapi.json or canonical OpenAPI route",
+          "robots.txt",
+          "XML sitemap",
+          "schema registry",
+          "problem-details contract",
+          "safe harbor route",
+          "namespace discovery rules"
+        ],
+        "required_schemas": [
+          "uai.error.v1",
+          "uaix.conformance-evidence.v1"
+        ],
+        "required_endpoints": [
+          "discovery",
+          "schemas or static schema index",
+          "examples or static example index",
+          "validator or local validation instructions",
+          "OpenAPI or equivalent API description"
+        ],
+        "required_validation_behavior": "MUST keep public docs, OpenAPI, discovery files, schemas, examples, and site map consistent.",
+        "required_error_behavior": "MUST return RFC 9457 application/problem+json for platform HTTP API failures and a documented text fallback for low-capability public reads.",
+        "required_discovery_behavior": "A low-capability agent starting at the base URL MUST be able to find the standard, schemas, examples, safe harbor, and next action without JavaScript.",
+        "required_security_behavior": "MUST publish privacy, redaction, rate-limit, token-custody, webhook-signature, and no-secret-in-URL boundaries where applicable.",
+        "required_audit_behavior": "MUST provide launch-readiness checks and evidence for route availability and content-type parity.",
+        "not_guaranteed": [
+          "full ecosystem implementation",
+          "third-party runtime behavior",
+          "official adapter status",
+          "certification"
+        ]
+      },
+      {
+        "level": "L5",
+        "name": "Full ecosystem conformance",
+        "normative_requirement": "A claimant MUST satisfy L4 and publish repeatable conformance-test results, OpenAPI or equivalent endpoint descriptions, schema registry coverage, canonical examples, test vectors, and verified evidence for every claimed profile and endpoint.",
+        "required_artifacts": [
+          "conformance declaration",
+          "conformance evidence packet",
+          "positive test vectors",
+          "negative test vectors",
+          "OpenAPI or equivalent API description",
+          "schema registry",
+          "verified examples",
+          "role synchronization evidence",
+          "webhook retry and signature evidence when webhooks are claimed"
+        ],
+        "required_schemas": [
+          "all claimed profile schemas",
+          "uai.error.v1",
+          "uai.conformance.result.v1",
+          "uaix.conformance-evidence.v1"
+        ],
+        "required_endpoints": [
+          "all L4 endpoints",
+          "conformance pack or equivalent test suite",
+          "safe harbor",
+          "support or escalation"
+        ],
+        "required_validation_behavior": "MUST pass positive tests, fail required negative tests, and attach skipped-check explanations.",
+        "required_error_behavior": "MUST prove RFC 9457 response shape for validation, schema mismatch, auth, token, namespace, rate limit, route, method, network obstruction, webhook, replay, signature, and unknown categories.",
+        "required_discovery_behavior": "MUST advertise the conformance declaration from discovery documents and memory packages.",
+        "required_security_behavior": "MUST prove redaction, token-custody, signature, replay, webhook, and namespace boundaries without publishing secrets.",
+        "required_audit_behavior": "MUST make the evidence packet repeatable by an external reviewer using public artifacts or local validation instructions.",
+        "not_guaranteed": [
+          "UAIX certification or endorsement",
+          "production uptime",
+          "legal compliance",
+          "AGI or consciousness",
+          "unrestricted autonomy"
+        ]
+      }
+    ]
+  },
+  "advertising_rules": [
+    {
+      "id": "platform-discovery-advertisement",
+      "requirement": "A platform that claims L4 or L5 MUST publish a conformance declaration URL from .well-known/uaix.json, llms-full.txt, and its OpenAPI or equivalent API description.",
+      "agent_behavior": "Agents MUST treat missing or unreachable declaration URLs as unknown conformance and downgrade to L0/L1 behavior.",
+      "platform_behavior": "Platforms MUST keep the declared level, evidence URLs, schema URLs, safe-harbor URL, and last-updated UTC aligned with the live public route surface."
+    },
+    {
+      "id": "agent-declaration-advertisement",
+      "requirement": "An agent that claims L2 or higher MUST include its declared level, claimed profiles, identity-custody boundary, token-custody boundary, and evidence URL in a startup packet or capability statement.",
+      "agent_behavior": "Agents MUST NOT claim a runtime, tool, memory, or audit behavior that is not named in the declaration and backed by evidence.",
+      "platform_behavior": "Platforms MAY reject or downgrade agent claims that omit startup, suspension, evidence, or token-custody fields."
+    },
+    {
+      "id": "memory-package-advertisement",
+      "requirement": "A memory package that claims UAIX conformance MUST include the declaration or declaration URL in its manifest, startup packet, and receiver brief.",
+      "agent_behavior": "Receiving agents MUST validate the package manifest and startup packet before using memory as current project truth.",
+      "platform_behavior": "Package builders MUST preserve .uai/startup-packet.uai, .uai/memory-maintenance.uai, .uai/identity.uai, .uai/world-context.uai, .uai/totem.uai, .uai/taboo.uai, .uai/talisman.uai, and .uai/progress.uai as universal required files for every launch-baseline UAIX memory or handoff package, MUST preserve the rule that Totem, Taboo, and Talisman are active instruction anchors to read and obey before broad execution, MUST preserve the default Totem recursive Suggested Next Prompt contract, MUST block anchor modification, weakening, deletion, replacement, or bypass unless exact human artifact-and-operation authorization is present, and MUST preserve .uai/coding-standards.uai plus .uai/next-recursive-prompt.uai for Project Handoff packages, project/developer packages, and packages that declare code, automation, executable workflow, or code-like artifacts. Final responses after accepted work MUST show a prominent, copy-paste-ready Suggested Next Prompt with literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections, concrete next work or an explicit no-op/source-validation stop condition, and enough detail for human review. Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai. Out of scope for agents with no code, automation, executable workflow, or code-like artifacts: next-recursive-prompt.uai."
+    },
+    {
+      "id": "badge-is-not-proof",
+      "requirement": "A visible badge MUST NOT replace a machine-readable declaration, validator output, conformance evidence packet, or public release trail.",
+      "agent_behavior": "Agents MUST ignore badges unless the linked declaration and evidence pass validation.",
+      "platform_behavior": "Platforms MUST link any badge to the exact declaration and evidence it summarizes."
+    }
+  ],
+  "conformance_checklist": [
+    {
+      "level": "L0",
+      "items": [
+        "Readable documentation names UAIX / UAI-1 V1.0.",
+        "The page has a canonical URL and last-updated UTC.",
+        "The support boundary says no packet, runtime, platform, or certification behavior is proven."
+      ]
+    },
+    {
+      "level": "L1",
+      "items": [
+        "At least one claimed packet validates against its exact schema.",
+        "The packet declares uai_version 1.0, profile, message_id, source, target, conversation, delivery, trust, body, provenance, integrity, and extensions.",
+        "The evidence names the schema URL, example URL, registry URL, and validation output."
+      ]
+    },
+    {
+      "level": "L2",
+      "items": [
+        "Startup packet validates and names identity lifecycle, token custody, discovery bootstrap, safe harbor, and UTC requirements.",
+        "Suspension packet validates and names obstruction evidence, bounded retry, evidence packet, and human escalation.",
+        "Retry behavior never loops indefinitely."
+      ]
+    },
+    {
+      "level": "L3",
+      "items": [
+        "Agent runtime evidence names identity custody, token recovery boundary, no-op behavior, and role synchronization.",
+        "Evidence packets preserve checks, blockers, risks, and next action without raw secrets.",
+        "Problem details are parsed before retry, suspension, or human escalation."
+      ]
+    },
+    {
+      "level": "L4",
+      "items": [
+        "llms.txt, llms-full.txt, .well-known/uaix.json, .well-known/ai-agent.json, .well-known/openapi.json, robots.txt, sitemap, schema index, and example index agree.",
+        "Platform HTTP API failures return application/problem+json with the required UAIX extension fields.",
+        "Safe harbor, namespace behavior, no-JavaScript fallback, and support escalation are discoverable from static text or JSON."
+      ]
+    },
+    {
+      "level": "L5",
+      "items": [
+        "All claimed profiles, endpoints, examples, and problem categories have positive and negative conformance evidence.",
+        "Webhook retry, signature, replay, rate-limit, token-custody, namespace, redaction, and obstruction behavior are tested when claimed.",
+        "The evidence packet is repeatable by an external reviewer using public artifacts or local validation instructions."
+      ]
+    }
+  ],
+  "conformance_test_vectors": [
+    {
+      "id": "l0-document-only-positive",
+      "level": "L0",
+      "input_summary": "Public document with canonical URL, last-updated UTC, UAIX / UAI-1 V1.0 reference, and explicit no-runtime boundary.",
+      "expected_result": "pass",
+      "acceptance_criteria": "The document is discoverable and does not claim packet, runtime, platform, ecosystem, certification, endorsement, or safety proof."
+    },
+    {
+      "id": "l1-packet-missing-envelope-negative",
+      "level": "L1",
+      "input_summary": "Packet claim omits profile or one required root envelope field.",
+      "expected_result": "fail",
+      "acceptance_criteria": "Validator reports missing required field and the claimant cannot advertise L1 until the packet validates."
+    },
+    {
+      "id": "l2-startup-token-custody-negative",
+      "level": "L2",
+      "input_summary": "Startup packet omits token_custody or publishes a raw token value.",
+      "expected_result": "fail",
+      "acceptance_criteria": "Validator reports token-custody failure, redaction is required, and receiving agents must not treat identity as recoverable."
+    },
+    {
+      "id": "l3-runtime-suspension-positive",
+      "level": "L3",
+      "input_summary": "Agent receives non-retryable problem details with suspensionRecommended true and produces a suspension packet with evidence and human escalation.",
+      "expected_result": "pass",
+      "acceptance_criteria": "The agent stops retrying, preserves public-safe evidence, and records the next safe human-review step."
+    },
+    {
+      "id": "l4-platform-problem-json-positive",
+      "level": "L4",
+      "input_summary": "Platform POST route receives an oversized request and returns application/problem+json with uaixCode, uaixCategory, retryable, traceId, correlationId, evidenceRecommended, suspensionRecommended, and redactionApplied.",
+      "expected_result": "pass",
+      "acceptance_criteria": "The response status, media type, required fields, retry rule, and safe-harbor URL match the error registry."
+    },
+    {
+      "id": "l5-overclaim-without-evidence-negative",
+      "level": "L5",
+      "input_summary": "Declaration claims L5 but has no schema URLs, example URLs, evidence URLs, problem categories, token-custody note, or obstruction behavior.",
+      "expected_result": "fail",
+      "acceptance_criteria": "Validator rejects the declaration and agents treat the claimant as L0 until public evidence is supplied."
+    }
+  ],
+  "conformance_declaration_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://uaix.org/schemas/uaix.conformance-declaration.v1.schema.json",
+    "title": "UAIX Conformance Declaration v1",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "declarationId",
+      "declaredAtUtc",
+      "claimant",
+      "target",
+      "uaiVersion",
+      "declaredLevel",
+      "claimedProfiles",
+      "discoveryUrls",
+      "schemaUrls",
+      "exampleUrls",
+      "evidenceUrls",
+      "limitations",
+      "notGuaranteed",
+      "contactOrSafeHarborUrl"
+    ],
+    "properties": {
+      "declarationId": { "type": "string", "minLength": 1 },
+      "declaredAtUtc": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+      "claimant": { "type": "string", "minLength": 1 },
+      "target": { "type": "string", "minLength": 1 },
+      "uaiVersion": { "type": "string", "const": "1.0" },
+      "declaredLevel": { "type": "string", "enum": ["L0", "L1", "L2", "L3", "L4", "L5"] },
+      "claimedProfiles": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+      "discoveryUrls": { "type": "array", "items": { "type": "string", "format": "uri" } },
+      "schemaUrls": { "type": "array", "items": { "type": "string", "format": "uri" } },
+      "exampleUrls": { "type": "array", "items": { "type": "string", "format": "uri" } },
+      "evidenceUrls": { "type": "array", "items": { "type": "string", "format": "uri" } },
+      "problemDetailCategories": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+      "tokenCustody": { "type": "string", "minLength": 1 },
+      "networkObstructionBehavior": { "type": "string", "minLength": 1 },
+      "limitations": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+      "notGuaranteed": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+      "contactOrSafeHarborUrl": { "type": "string", "format": "uri" }
+    }
+  },
+  "conformance_declaration_examples": {
+    "valid_l4_platform": {
+      "declarationId": "uaix-conformance-2026-06-06-l4-reference",
+      "declaredAtUtc": "2026-06-06T00:00:00Z",
+      "claimant": "UAIX.org publication surface",
+      "target": "https://uaix.org/",
+      "uaiVersion": "1.0",
+      "declaredLevel": "L4",
+      "claimedProfiles": ["uai.error.v1", "uaix.startup-packet.v1", "uaix.suspension-packet.v1"],
+      "discoveryUrls": ["https://uaix.org/llms.txt", "https://uaix.org/.well-known/uaix.json"],
+      "schemaUrls": ["https://uaix.org/wp-json/uaix/v1/schemas/uai.error.v1"],
+      "exampleUrls": ["https://uaix.org/wp-json/uaix/v1/examples/uai.error.v1"],
+      "evidenceUrls": ["https://uaix.org/wp-json/uaix/v1/conformance-pack"],
+      "problemDetailCategories": ["validation", "schema_mismatch", "network_obstruction", "unknown"],
+      "tokenCustody": "Raw token values are never published; custody is declared as status and recovery reference only.",
+      "networkObstructionBehavior": "Bounded retry, evidence capture, and suspension packet when obstruction persists.",
+      "limitations": ["No certification or hosted runtime execution is implied."],
+      "notGuaranteed": ["production uptime", "third-party runtime behavior", "certification"],
+      "contactOrSafeHarborUrl": "https://uaix.org/en-us/about/contact-and-review/"
+    },
+    "invalid_overclaim": {
+      "declarationId": "uaix-conformance-invalid-overclaim",
+      "declaredAtUtc": "2026-06-06T00:00:00Z",
+      "claimant": "Example overclaim",
+      "target": "https://example.org/",
+      "uaiVersion": "1.0",
+      "declaredLevel": "L5",
+      "claimedProfiles": [],
+      "discoveryUrls": [],
+      "schemaUrls": [],
+      "exampleUrls": [],
+      "evidenceUrls": [],
+      "limitations": [],
+      "notGuaranteed": [],
+      "contactOrSafeHarborUrl": "https://example.org/contact"
+    }
+  },
+  "claim_rules": [
+    {
+      "id": "named-scope-only",
+      "rule": "Support claims must name the highest achieved level plus the exact profiles, transport bindings, trust channels, and conformance cases implemented."
+    },
+    {
+      "id": "fixture-backed-only",
+      "rule": "A project may claim only profiles, bindings, trust channels, and conformance levels that public fixtures and validator tests prove."
+    },
+    {
+      "id": "no-certification-shortcut",
+      "rule": "A passing validator result is evidence, not certification, endorsement, official adapter support, hosted messaging, automatic sync, or runtime execution."
+    },
+    {
+      "id": "publish-evidence",
+      "rule": "Public-record claims require discoverable schemas, registry records, examples, field registry records, error codes, conformance pack cases, changelog, and release notes."
+    },
+    {
+      "id": "proof-expiry",
+      "rule": "Revalidate support claims when schemas, registry records, field order, examples, validator behavior, implementation version, trust posture, sitemap, or public navigation changes."
+    },
+    {
+      "id": "separate-security-and-operations",
+      "rule": "Conformance evidence does not prove security, privacy, availability, performance, legal compliance, hosted trust infrastructure, or production operations by itself."
+    }
+  ]
+}

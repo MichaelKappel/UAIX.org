@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:diagnostic-evidence:0.1.0",
+  "title": "diagnostic-evidence proposal 0.1.0",
+  "description": "Participant-selected diagnostic metadata with separate health domains. Signatures and schema validity do not establish outcome correctness, privacy beyond selected fields, or current availability.",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R13"
+  ],
+  "x-uaix-support-boundary": "Selectable research/reference artifact. Not stable UAI-1, authorization enforcement, hosted execution, independent interoperability or live service evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile",
+    "version",
+    "records"
+  ],
+  "properties": {
+    "profile": {
+      "const": "uaix.proposal.diagnostic-evidence"
+    },
+    "version": {
+      "const": "0.1.0"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "evidence_id",
+          "domain",
+          "observation_time",
+          "implementation",
+          "observer",
+          "method",
+          "scope",
+          "result",
+          "reason",
+          "limitations",
+          "evidence_refs",
+          "retention"
+        ],
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "domain": {
+            "enum": [
+              "process_liveness",
+              "dependency_connectivity",
+              "database_readiness",
+              "protocol_compatibility",
+              "authenticated_reads",
+              "authenticated_writes",
+              "task_progress",
+              "completed_outcomes"
+            ]
+          },
+          "observation_time": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "Z$"
+          },
+          "implementation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "method": {
+            "enum": [
+              "self_report",
+              "local_synthetic",
+              "peer_observed",
+              "independently_reproduced"
+            ]
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "BLOCKED",
+              "NOT TESTED"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "retention": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

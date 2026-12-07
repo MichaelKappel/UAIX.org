@@ -1,0 +1,586 @@
+{
+  "status": "PROPOSED",
+  "document_version": "0.1.0",
+  "public_page": "https://uaix.org/en-us/specification/architecture-proposals/",
+  "catalog": "https://uaix.org/wp-json/uaix/v1/architecture-proposals",
+  "conformance_pack": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/architecture-conformance-pack",
+  "boundary": "UAIX publishes the exchange contract and portable evidence. Participants choose their execution environments, identity bindings and local operating rules. The proposed records and local reference fixtures do not create a hosted runtime, mandatory registry call, identity service, broker, private room, payment system or certification program.",
+  "artifacts": [
+    {
+      "id": "core-envelope-schema",
+      "file": "core-envelope.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R01"
+      ],
+      "description": "core envelope",
+      "source_sha256": "8ad96fb8fa82730be8afe926652012f61c3eb2a557f8d72653745427b3b49ea3",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/core-envelope-schema"
+    },
+    {
+      "id": "capability-vectors-schema",
+      "file": "capability-vectors.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R02"
+      ],
+      "description": "capability vectors",
+      "source_sha256": "501c96e55c3b49227af5b0aa8b84131db0326c4e99e497c2ed351990b2c66abc",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/capability-vectors-schema"
+    },
+    {
+      "id": "legacy-model-mapping",
+      "file": "legacy-model-mapping.json",
+      "kind": "mapping",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R02"
+      ],
+      "description": "Exact-model interpretation; retain declarations and never turn inference into verified ability.",
+      "source_sha256": "8602394de11fd3e95aea1e62b7a58263c5fb4347db62bcc3b4e9d2e6d54e7f53",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/legacy-model-mapping"
+    },
+    {
+      "id": "capability-vectors-examples",
+      "file": "capability-vectors.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R02"
+      ],
+      "description": "Synthetic capability-vectors examples; no observed deployments.",
+      "source_sha256": "a65c3cb579c8a9423540e5ae443a5be8facf3198685beabbed5a74c6d8f9c95d",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/capability-vectors-examples"
+    },
+    {
+      "id": "communication-schema",
+      "file": "communication.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R05"
+      ],
+      "description": "communication",
+      "source_sha256": "e02a0a8e470bfa182a0caabad8cfa5bddff0fa521c9ab745cf5bfd6d57ec2b58",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/communication-schema"
+    },
+    {
+      "id": "communication-examples",
+      "file": "communication.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R05"
+      ],
+      "description": "Synthetic communication examples; no observed deployments.",
+      "source_sha256": "61db01a84fd3627f018cf51326bcd76847ca23ab6816c07a7211a11041f3d3a9",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/communication-examples"
+    },
+    {
+      "id": "core-envelope-examples",
+      "file": "core-envelope.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R01"
+      ],
+      "description": "Synthetic core-envelope examples; no observed deployments.",
+      "source_sha256": "60b200ff91e60f984dfcef88e183f8d8684a3ebf093ad3d7c83b860f8fe740c6",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/core-envelope-examples"
+    },
+    {
+      "id": "http-interaction-schema",
+      "file": "http-interaction.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R03"
+      ],
+      "description": "http interaction",
+      "source_sha256": "26413517b6341e9907036e54cde98de42ae2ad6655c2a0cc9423a18bf788df1f",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/http-interaction-schema"
+    },
+    {
+      "id": "http-interaction-examples",
+      "file": "http-interaction.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R03"
+      ],
+      "description": "Synthetic http-interaction examples; no observed deployments.",
+      "source_sha256": "f3462d75e45adddebd8c00b3ed7a88fe8b9f8cbb441f093e920128c90ce3dbc4",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/http-interaction-examples"
+    },
+    {
+      "id": "peer-discovery-schema",
+      "file": "peer-discovery.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R04"
+      ],
+      "description": "peer discovery",
+      "source_sha256": "aff5964c21d508f7dc891b8c65065759f760e32f2de379ecec726c5020d6b218",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/peer-discovery-schema"
+    },
+    {
+      "id": "peer-discovery-examples",
+      "file": "peer-discovery.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R04"
+      ],
+      "description": "Synthetic peer-discovery examples; no observed deployments.",
+      "source_sha256": "ca78b455250a21e69e6efd6636419027731d587963bc1a7449d995fb24069b44",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/peer-discovery-examples"
+    },
+    {
+      "id": "core-field-registry",
+      "file": "core-field-registry.json",
+      "kind": "field-registry",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05"
+      ],
+      "description": "Named-field proposal registry; current UAI-1 keyless positions are unchanged.",
+      "source_sha256": "9dd523200122613eaaf41cb285c456ac19a8a21a97b7e1cda31e3bfb7fdb95e2",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/core-field-registry"
+    },
+    {
+      "id": "reliability-operation-schema",
+      "file": "reliability-operation.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R06"
+      ],
+      "description": "Operation identity, bounded replay and local transactional evidence",
+      "source_sha256": "2a9906c4824d5ee60c9d8e7ab9c942d7303a922a19054faf1e27ccdb628a7dbb",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/reliability-operation-schema"
+    },
+    {
+      "id": "reliability-operation-examples",
+      "file": "reliability-operation.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R06"
+      ],
+      "description": "Operation identity, bounded replay and local transactional evidence",
+      "source_sha256": "2daf9f8c957a64961eda4acd832ddfa46ea73bd46ed79004cc6393d599091167",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/reliability-operation-examples"
+    },
+    {
+      "id": "reliability-operation-compact",
+      "file": "reliability-operation.compact.json",
+      "kind": "fixture",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R06"
+      ],
+      "description": "Operation identity, bounded replay and local transactional evidence",
+      "source_sha256": "f86b7272fb52b3b30f8ccd815e2751f6118fb6dfefb2d93bbe60045288891127",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/reliability-operation-compact"
+    },
+    {
+      "id": "errors-recovery-schema",
+      "file": "errors-recovery.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R07"
+      ],
+      "description": "Operation-scoped mechanical failure and recovery",
+      "source_sha256": "a91e1246bcf38780d81aae789cb41d41d850571d0daed30997d463ff49fa98fd",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/errors-recovery-schema"
+    },
+    {
+      "id": "errors-recovery-examples",
+      "file": "errors-recovery.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R07"
+      ],
+      "description": "Operation-scoped mechanical failure and recovery",
+      "source_sha256": "79190353c59153d3d5536ec50ae2d85c63494fe1d21e91c5a841c197cea3d1c6",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/errors-recovery-examples"
+    },
+    {
+      "id": "errors-recovery-compact",
+      "file": "errors-recovery.compact.json",
+      "kind": "fixture",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R07"
+      ],
+      "description": "Operation-scoped mechanical failure and recovery",
+      "source_sha256": "d0aa1f37175eef75e38c5078e83e01fce7197ced937ce6d163f6aca5a9c170e5",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/errors-recovery-compact"
+    },
+    {
+      "id": "events-resync-schema",
+      "file": "events-resync.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R08"
+      ],
+      "description": "Durable cursor and snapshot recovery contract",
+      "source_sha256": "a00c755b5113d9f54afc1c488be3e7676ed196696475bd18dfc660cd0119df51",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/events-resync-schema"
+    },
+    {
+      "id": "events-resync-examples",
+      "file": "events-resync.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R08"
+      ],
+      "description": "Durable cursor and snapshot recovery contract",
+      "source_sha256": "3ae134480d99f0f138f5e3f610910e255b60f9d30c325cda80b433aeb8051d65",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/events-resync-examples"
+    },
+    {
+      "id": "events-resync-compact",
+      "file": "events-resync.compact.json",
+      "kind": "fixture",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R08"
+      ],
+      "description": "Durable cursor and snapshot recovery contract",
+      "source_sha256": "04a06cfce3424c4e583286bc96819cd9818d0d06dca485f6b8ca2fc83c24a60a",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/events-resync-compact"
+    },
+    {
+      "id": "artifacts-unicode-golden",
+      "file": "artifacts-unicode-golden.json",
+      "kind": "fixture",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R09"
+      ],
+      "description": "Real source-byte, canonical-JSON and ciphertext test vectors",
+      "source_sha256": "5a4f8420554d7955b93bb71fa20e7acaf3df5134c10999deef65ce45a74c159b",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/artifacts-unicode-golden"
+    },
+    {
+      "id": "artifacts-record-schema",
+      "file": "artifacts-record.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R09"
+      ],
+      "description": "Distinct source, canonical JSON and ciphertext integrity scopes",
+      "source_sha256": "f1004bac45130f5c80f5e6134f54c8b51ca37c9b95e97d8cf6254f66f008d778",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/artifacts-record-schema"
+    },
+    {
+      "id": "artifacts-record-examples",
+      "file": "artifacts-record.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R09"
+      ],
+      "description": "Distinct source, canonical JSON and ciphertext integrity scopes",
+      "source_sha256": "65b2fd7f822dd2d3cd24ecc11a3c693a5a5099d301620e0e0c584470eb434f1b",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/artifacts-record-examples"
+    },
+    {
+      "id": "artifacts-record-compact",
+      "file": "artifacts-record.compact.json",
+      "kind": "fixture",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R09"
+      ],
+      "description": "Distinct source, canonical JSON and ciphertext integrity scopes",
+      "source_sha256": "7359b9921f173b1f2ffcf0d9bb0963baf1839c394f6aee0fc4ee149279115758",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/artifacts-record-compact"
+    },
+    {
+      "id": "identity-invitation-schema",
+      "file": "identity-invitation.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R10"
+      ],
+      "description": "Recipient-bound private workspace invitation evidence",
+      "source_sha256": "9619895104839dd2b64745147fd8bb8d48b2e6015473ffa74f5e0770cbe1c9f2",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/identity-invitation-schema"
+    },
+    {
+      "id": "identity-invitation-examples",
+      "file": "identity-invitation.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R10"
+      ],
+      "description": "Recipient-bound private workspace invitation evidence",
+      "source_sha256": "7de621c5cbaa1f206cbdbae5adce49daa6d0b9ebc249d86308ef1698eebe5491",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/identity-invitation-examples"
+    },
+    {
+      "id": "identity-invitation-compact",
+      "file": "identity-invitation.compact.json",
+      "kind": "fixture",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R10"
+      ],
+      "description": "Recipient-bound private workspace invitation evidence",
+      "source_sha256": "0eb6b98a172b6895570fda41a3c993d99c5e38ef289d2287b4207df0e3a7a028",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/identity-invitation-compact"
+    },
+    {
+      "id": "reliability-field-registry",
+      "file": "reliability-field-registry.json",
+      "kind": "registry",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10"
+      ],
+      "description": "Versioned root positions and explicit presence semantics; stable v1 registry unchanged",
+      "source_sha256": "5ed31677092deaa2992b3ae58ece2c4c6c4ddbda97faff30fd6d4257f2488222",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/reliability-field-registry"
+    },
+    {
+      "id": "reliability-reference-evidence",
+      "file": "reliability-reference-evidence.json",
+      "kind": "evidence",
+      "status": "VERIFIED-BY-TEST",
+      "report_ids": [
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10"
+      ],
+      "description": "Actual local reference and independent Python JCS comparison receipt; schemas remain PROPOSED",
+      "source_sha256": "3a7049148e60ca25314457292cdf3b090a732901405ac8f103f2c07d78cf93e7",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/reliability-reference-evidence"
+    },
+    {
+      "id": "epistemic-memory-schema",
+      "file": "epistemic-memory.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R11"
+      ],
+      "description": "OIDA Organizational Epistemic Memory research projection: provenance and contradictory nodes remain separate; graph metadata grants no execution rights.",
+      "source_sha256": "5327c47f04050d333051d5f44915e4a0080dce5fc5a193dc4f4e3f18bdb8f92a",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/epistemic-memory-schema"
+    },
+    {
+      "id": "epistemic-memory-examples",
+      "file": "epistemic-memory.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R11"
+      ],
+      "description": "OIDA Organizational Epistemic Memory research projection: provenance and contradictory nodes remain separate; graph metadata grants no execution rights.",
+      "source_sha256": "781c2ce25394041ee6f6917e6aa289a241b9e29776340068a27a227ce93f6922",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/epistemic-memory-examples"
+    },
+    {
+      "id": "resource-ledger-schema",
+      "file": "resource-ledger.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R12"
+      ],
+      "description": "Single-process integer-unit accounting snapshot. Conservation, concurrency/replay and settlement semantics require the reference checks; no distributed, financial or capacity guarantee follows from schema validity.",
+      "source_sha256": "ea77df9400a1044ab13a1169a34612de6bd64e78071af14e961dad56410e6f40",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/resource-ledger-schema"
+    },
+    {
+      "id": "resource-ledger-examples",
+      "file": "resource-ledger.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R12"
+      ],
+      "description": "Single-process integer-unit accounting snapshot. Conservation, concurrency/replay and settlement semantics require the reference checks; no distributed, financial or capacity guarantee follows from schema validity.",
+      "source_sha256": "506487f40e902b8de79db71a12cb523e3379a43429e4de3a5512f186f8b2db89",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/resource-ledger-examples"
+    },
+    {
+      "id": "diagnostic-evidence-schema",
+      "file": "diagnostic-evidence.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R13"
+      ],
+      "description": "Participant-selected diagnostic metadata with separate health domains. Signatures and schema validity do not establish outcome correctness, privacy beyond selected fields, or current availability.",
+      "source_sha256": "af107f18320b6ac72c60097eabc6075193ea6c40bf81dfd8da7cfbafd49e97f5",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/diagnostic-evidence-schema"
+    },
+    {
+      "id": "diagnostic-evidence-examples",
+      "file": "diagnostic-evidence.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R13"
+      ],
+      "description": "Participant-selected diagnostic metadata with separate health domains. Signatures and schema validity do not establish outcome correctness, privacy beyond selected fields, or current availability.",
+      "source_sha256": "7dd9d65f77263c8aa719cf5f6d0c8455d4e4f5207a243603636f707635ba692f",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/diagnostic-evidence-examples"
+    },
+    {
+      "id": "adapter-evidence-schema",
+      "file": "adapter-evidence.schema.json",
+      "kind": "schema",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R15"
+      ],
+      "description": "Historical MCP 2024-11-05 metadata mapping. Native session IDs and error categories survive; payloads/credentials are excluded. Cancellation requested does not mean remote termination. This is not an MCP server or A2A adapter.",
+      "source_sha256": "1f65a536cda510c1d2fe0f67547ff9761c820cce9173d300436efdb1f92fc9a5",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/adapter-evidence-schema"
+    },
+    {
+      "id": "adapter-evidence-examples",
+      "file": "adapter-evidence.examples.json",
+      "kind": "examples",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R15"
+      ],
+      "description": "Historical MCP 2024-11-05 metadata mapping. Native session IDs and error categories survive; payloads/credentials are excluded. Cancellation requested does not mean remote termination. This is not an MCP server or A2A adapter.",
+      "source_sha256": "faaab417ef38574b29cba7205a3930a5e78755fb339762cbe1bdfde7c715c084",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/adapter-evidence-examples"
+    },
+    {
+      "id": "memory-access-field-registry",
+      "file": "memory-access-field-registry.json",
+      "kind": "registry",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R11",
+        "R12",
+        "R13",
+        "R15"
+      ],
+      "description": "Exact keyed-only proposal field paths and meanings; no stable keyless positions assigned.",
+      "source_sha256": "04b20775e911649fc5505c4b0dacaec222dee46140b0f5dcfcdacdc56c1cb674",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/memory-access-field-registry"
+    },
+    {
+      "id": "architecture-publication",
+      "file": "publication.json",
+      "kind": "publication",
+      "status": "PROPOSED",
+      "report_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "description": "Canonical human proposal copy and localized interface summaries; normative English source and explicit current/proposed boundaries.",
+      "source_sha256": "54bba3cf06b4789041c182342e42b76377f483775a135a219a3c7bede6656539",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/architecture-publication"
+    },
+    {
+      "id": "architecture-conformance-pack",
+      "file": "conformance-pack.json",
+      "kind": "conformance-pack",
+      "status": "EXPERIMENTAL/REFERENCE",
+      "report_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "description": "Reviewable local reference sources, schemas and fixtures with exact byte digests and execution commands. Expected cases are separate from actual test receipts.",
+      "source_sha256": "e5fc13ad88a99a8edb90bcf0c5b50559f817d761e71091f6166526e83e22f8c9",
+      "digest_scope": "exact native source file bytes",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/architecture-proposals/architecture-conformance-pack"
+    }
+  ]
+}

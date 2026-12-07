@@ -1,0 +1,228 @@
+{
+  "profile_id": "uaix.suspension-packet.v1",
+  "record_code": "UAIX-ACF-6202",
+  "title": "UAIX Suspension Packet v1",
+  "summary": "UAIX Suspension Packet v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uaix.suspension-packet.v1",
+    "message_id": "msg-2026-06-04-uaix-suspension-packet-v1",
+    "source": {
+      "type": "site",
+      "id": "uaix.org",
+      "uri": "https://uaix.org/"
+    },
+    "target": {
+      "type": "public-reviewer",
+      "id": "agent-or-human-reviewer",
+      "uri": "https://uaix.org/en-us/tools/validator/"
+    },
+    "conversation": {
+      "conversation_id": "conv-2026-06-04-agent-capability-alignment",
+      "turn_id": "uaix-suspension-packet-v1",
+      "traceparent": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+      "sequence": 1,
+      "correlation_id": "uaix-uaix-suspension-packet-v1"
+    },
+    "delivery": {
+      "mode": "async",
+      "priority": "review",
+      "expires_at": "2026-12-31T23:59:59Z",
+      "reply_requested": false,
+      "ack_required": false,
+      "lifecycle": "review",
+      "fallback_directive": "no-op-plus-human-review"
+    },
+    "trust": {
+      "channel": "public-web",
+      "auth_scheme": "none",
+      "principal": "https://uaix.org/",
+      "credential_ref": "",
+      "signature_ref": "",
+      "replay_window_id": "public-review"
+    },
+    "body": {
+      "suspension_packet_id": "suspension-2026-06-04-reference",
+      "state_summary": "Work paused after static validation; no runtime authority transferred.",
+      "checks_run": [
+        "schema parse",
+        "fixture parse",
+        "claim boundary scan"
+      ],
+      "checks_skipped": [
+        "credential validation",
+        "private endpoint probing"
+      ],
+      "blockers": [],
+      "next_safe_step": "Human review or validator rerun before deployment.",
+      "network_obstruction": {
+        "observed": false,
+        "taxonomy": [],
+        "observations": [
+          {
+            "checked_at_utc": "2026-06-04T20:00:00Z",
+            "target": "https://uaix.org/llms.txt",
+            "result": "static discovery reachable in the reference packet context"
+          }
+        ],
+        "blocked_by_network": false,
+        "blocked_by_policy": false
+      },
+      "retry_policy": {
+        "max_attempts": 2,
+        "retry_after_utc": "2026-06-04T20:05:00Z",
+        "indefinite_retry_allowed": false
+      },
+      "evidence_packet": {
+        "evidence_recommended": true,
+        "evidence_profile": "uaix.conformance-evidence.v1",
+        "redaction_applied": true
+      },
+      "human_escalation": {
+        "required": false,
+        "safe_harbor_url": "https://uaix.org/en-us/about/contact-and-review/",
+        "reason": "No unresolved blocker is present in this reference fixture."
+      }
+    },
+    "provenance": {
+      "trace_id": "trace-uaix-suspension-packet-v1",
+      "issued_at": "2026-07-22T00:00:00Z",
+      "log_ref": "urn:uaix:release:2026-06-04:agent-capability-alignment",
+      "agent_id": "uaix-publication-generator",
+      "model_id": "static-artifact-generator",
+      "confidence": 0.98,
+      "lineage": [
+        {
+          "stage": "intake-review",
+          "actor_id": "codex",
+          "model_id": "gpt-5-codex",
+          "note": "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 1,
+      "algorithm": "sha256",
+      "canonicalization": "jcs",
+      "checksum": "sha256:uaix-uaix-suspension-packet-v1-placeholder-review-checksum"
+    },
+    "extensions": []
+  },
+  "keyless_message": [
+    "1.0",
+    "uaix.suspension-packet.v1",
+    "msg-2026-06-04-uaix-suspension-packet-v1",
+    [
+      "site",
+      "uaix.org",
+      null,
+      "https://uaix.org/"
+    ],
+    [
+      "public-reviewer",
+      "agent-or-human-reviewer",
+      null,
+      "https://uaix.org/en-us/tools/validator/"
+    ],
+    [
+      "conv-2026-06-04-agent-capability-alignment",
+      "uaix-suspension-packet-v1",
+      null,
+      "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+      1,
+      "uaix-uaix-suspension-packet-v1"
+    ],
+    [
+      "async",
+      "review",
+      "2026-12-31T23:59:59Z",
+      false,
+      false,
+      null,
+      null,
+      null,
+      null,
+      "review",
+      null,
+      "no-op-plus-human-review"
+    ],
+    [
+      "public-web",
+      "none",
+      "https://uaix.org/",
+      "",
+      "",
+      "public-review"
+    ],
+    [
+      "suspension-2026-06-04-reference",
+      "Work paused after static validation; no runtime authority transferred.",
+      [
+        "schema parse",
+        "fixture parse",
+        "claim boundary scan"
+      ],
+      [
+        "credential validation",
+        "private endpoint probing"
+      ],
+      [],
+      "Human review or validator rerun before deployment.",
+      {
+        "observed": false,
+        "taxonomy": [],
+        "observations": [
+          {
+            "checked_at_utc": "2026-06-04T20:00:00Z",
+            "target": "https://uaix.org/llms.txt",
+            "result": "static discovery reachable in the reference packet context"
+          }
+        ],
+        "blocked_by_network": false,
+        "blocked_by_policy": false
+      },
+      {
+        "max_attempts": 2,
+        "retry_after_utc": "2026-06-04T20:05:00Z",
+        "indefinite_retry_allowed": false
+      },
+      {
+        "evidence_recommended": true,
+        "evidence_profile": "uaix.conformance-evidence.v1",
+        "redaction_applied": true
+      },
+      {
+        "required": false,
+        "safe_harbor_url": "https://uaix.org/en-us/about/contact-and-review/",
+        "reason": "No unresolved blocker is present in this reference fixture."
+      }
+    ],
+    [
+      "trace-uaix-suspension-packet-v1",
+      null,
+      "2026-07-22T00:00:00Z",
+      "urn:uaix:release:2026-06-04:agent-capability-alignment",
+      "uaix-publication-generator",
+      "static-artifact-generator",
+      0.98,
+      [
+        [
+          "intake-review",
+          "codex",
+          "gpt-5-codex",
+          "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+        ]
+      ]
+    ],
+    [
+      1,
+      "sha256",
+      "jcs",
+      "sha256:uaix-uaix-suspension-packet-v1-placeholder-review-checksum"
+    ],
+    []
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.suspension-packet.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.suspension-packet.v1"
+}

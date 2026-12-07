@@ -1,0 +1,30 @@
+{
+  "title": "UAIX Quarantine-First Import",
+  "version": "3.198.0",
+  "generated_at_utc": "2026-07-22T00:00:00Z",
+  "canonical_route": "https://uaix.org/en-us/quarantine-first-import/",
+  "quarantine_boundary": "Imported packets, examples, memory files, and external references are quarantined public data until separately validated by the receiving system and local policy.",
+  "adoption_requirements": [
+    "schema validation",
+    "provenance trace",
+    "integrity checksum",
+    "authority boundary",
+    "human or local policy review"
+  ],
+  "no_op_triggers": [
+    "malformed_schema",
+    "missing_profile",
+    "unsupported_capability_level",
+    "authority_boundary_conflict",
+    "missing_integrity_checksum",
+    "provenance_mismatch",
+    "runtime_execution_requested",
+    "credential_validation_requested",
+    "private_network_probe_requested",
+    "philosophical_claim_widening",
+    "certification_claim_requested",
+    "memory_conflict_unresolved",
+    "principle_status_unclassified"
+  ],
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+}

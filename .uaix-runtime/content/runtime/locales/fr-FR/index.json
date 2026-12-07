@@ -1,0 +1,1091 @@
+{
+  "schema": "uaix.native.locale-runtime-index.v1",
+  "version": "1.0.0",
+  "generated_at": "2026-08-17T03:18:52Z",
+  "payload_sha256": "84540b39a335740e0c8ae62f7a3511e96a7a5c8d841f3314fb10737ffea9ca0c",
+  "payload": {
+    "locale": "fr-FR",
+    "source": {
+      "canonical_path": "content/locales/fr-FR.json",
+      "sha256": "2a056cc227fe1139c94454d70a4aca36a94c0ea452205f349cfb752cad5b20ec",
+      "bytes": 2445409,
+      "status_path": "content/locales/record-status.json",
+      "status_sha256": "ee3e3e25ea36a382c21cd052be15541eb33b4ce76de992c36e38723aedca3e03",
+      "status_bytes": 104647
+    },
+    "pack": {
+      "file": "locales/fr-FR/packs/3d3f4c4a7383bd7fe098f8dbe330c737d6a8ae313f719280fd75570b574c6b64.json",
+      "sha256": "3d3f4c4a7383bd7fe098f8dbe330c737d6a8ae313f719280fd75570b574c6b64",
+      "bytes": 932521
+    },
+    "record_count": 210,
+    "content_record_count": 145,
+    "records": {
+      "page:home": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/f24f8d2f825d2266e4d5b3a86436b8fc5d628bc45e968cfc11e681995c988c8c.json",
+        "sha256": "f24f8d2f825d2266e4d5b3a86436b8fc5d628bc45e968cfc11e681995c988c8c",
+        "bytes": 2329
+      },
+      "page:about": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/46f8c91c49db2b4184b48a877d4e93d88eb1aea9ed4eab779783c7e6777981c5.json",
+        "sha256": "46f8c91c49db2b4184b48a877d4e93d88eb1aea9ed4eab779783c7e6777981c5",
+        "bytes": 9957
+      },
+      "page:about/contact-and-review": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/4157f9855943e0a965d7503a830c5ae800a19ba0d51eddc6d077b183c9854fc3.json",
+        "sha256": "4157f9855943e0a965d7503a830c5ae800a19ba0d51eddc6d077b183c9854fc3",
+        "bytes": 8583
+      },
+      "page:about/mission": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ea864fc9b5b5342ebb15e6da1a64f3cd085cf4da2f03a83b7ab12795df996aa8.json",
+        "sha256": "ea864fc9b5b5342ebb15e6da1a64f3cd085cf4da2f03a83b7ab12795df996aa8",
+        "bytes": 4992
+      },
+      "page:about/references": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/5287513138e9fb6debf86a0c679ec07fa7b39987db28a027756121c54111e99a.json",
+        "sha256": "5287513138e9fb6debf86a0c679ec07fa7b39987db28a027756121c54111e99a",
+        "bytes": 13892
+      },
+      "page:about/related-links": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/c65ceffe25f1b48a055945e6d05f66078c6e7cd3b3b65177b00923736a201d2d.json",
+        "sha256": "c65ceffe25f1b48a055945e6d05f66078c6e7cd3b3b65177b00923736a201d2d",
+        "bytes": 7617
+      },
+      "page:agent-capability-framework": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/a230437594d345dbb31b84e71cb650364c72cb2febccb6a9ed93c6aa08e85906.json",
+        "sha256": "a230437594d345dbb31b84e71cb650364c72cb2febccb6a9ed93c6aa08e85906",
+        "bytes": 11176
+      },
+      "page:ai-memory": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/f52d8165b200f240391ea3126b44882e8e42e7a2055adbbe8917113559257e12.json",
+        "sha256": "f52d8165b200f240391ea3126b44882e8e42e7a2055adbbe8917113559257e12",
+        "bytes": 31371
+      },
+      "page:ai-memory/canonical-ai-memory": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/7d52d34e1c44bfadddee551a828474e8c4fc869a5c97ca8b7192a5173bdccddc.json",
+        "sha256": "7d52d34e1c44bfadddee551a828474e8c4fc869a5c97ca8b7192a5173bdccddc",
+        "bytes": 16637
+      },
+      "page:ai-memory/llm-wiki": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/75c41b313b15a3e8835ac7b06bfd7e07cf3a4a94a89b30f40b6acb1431acee10.json",
+        "sha256": "75c41b313b15a3e8835ac7b06bfd7e07cf3a4a94a89b30f40b6acb1431acee10",
+        "bytes": 27189
+      },
+      "page:ai-memory/multi-agent-workloads": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/d9142f44be5cab0007b9d7f51a043dcae5fae60c8742501083bb5332e792cc14.json",
+        "sha256": "d9142f44be5cab0007b9d7f51a043dcae5fae60c8742501083bb5332e792cc14",
+        "bytes": 6491
+      },
+      "page:ai-memory/multi-agent-workloads/database-backed-npcs": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/d6a6ab49c91229894569eb28cfefb6de19428df8c29e4b8d6579e82e9bb95fda.json",
+        "sha256": "d6a6ab49c91229894569eb28cfefb6de19428df8c29e4b8d6579e82e9bb95fda",
+        "bytes": 4703
+      },
+      "page:ai-memory/multi-agent-workloads/durable-memory": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/c4438c48dd54f6052940c8eeea9f8795c4565954e4ed0624d8b3bf3a52f49ffc.json",
+        "sha256": "c4438c48dd54f6052940c8eeea9f8795c4565954e4ed0624d8b3bf3a52f49ffc",
+        "bytes": 4514
+      },
+      "page:ai-memory/multi-agent-workloads/same-codebase": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/100ccae5e1921d4fa18d4dccc6756a2b3e0f231114de22983e5e19679638d0a0.json",
+        "sha256": "100ccae5e1921d4fa18d4dccc6756a2b3e0f231114de22983e5e19679638d0a0",
+        "bytes": 4612
+      },
+      "page:ai-memory/multi-agent-workloads/swarm-compatibility": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/20b53dd18f12bbd9d6612246b325722c6bcec334324564e9092ff22c6c3d5b02.json",
+        "sha256": "20b53dd18f12bbd9d6612246b325722c6bcec334324564e9092ff22c6c3d5b02",
+        "bytes": 4533
+      },
+      "page:ai-memory/talisman-system": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/34cfaab6ad8bb9b52bb376b5a6a2318110391cd017e3e3de4b145abcdb91f8e7.json",
+        "sha256": "34cfaab6ad8bb9b52bb376b5a6a2318110391cd017e3e3de4b145abcdb91f8e7",
+        "bytes": 34346
+      },
+      "page:ai-memory/uai-files": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/agent-instructions-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/architecture-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/changelog-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/coding-standards-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/constraints-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/context-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/current-state-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/decisions-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/deployment-memory-and-test-report-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/file-handoff-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/identity-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/intake-outcome-ledger-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/long-term-memory-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/memory-maintenance-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/memory-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/next-actions-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/next-recursive-prompt-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/open-questions-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/operations-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/overview-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/owners-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/persona-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/persona-uai/personality-packs": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/progress-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/receiver-brief-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/risk-register-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/short-term-memory-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/stack-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/startup-packet-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/style-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/system-profile-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/taboo-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/talisman-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/test-plan-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/totem-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uai-files/world-context-uai": {
+        "status": "availability_notice"
+      },
+      "page:ai-memory/uaix-package-format": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ca26fb0901452615ccd5aa69feeda1fd96cd1d94caff879869ef676720a526c0.json",
+        "sha256": "ca26fb0901452615ccd5aa69feeda1fd96cd1d94caff879869ef676720a526c0",
+        "bytes": 48683
+      },
+      "page:ai-ready-web": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ddf898f004cf0a3247617240b60906c72b8fca50e821feccc5a10e4a043d6b79.json",
+        "sha256": "ddf898f004cf0a3247617240b60906c72b8fca50e821feccc5a10e4a043d6b79",
+        "bytes": 17396
+      },
+      "page:ai-ready-web/answer-engine-optimization": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/49040ea0d28abaf92b32b5fd28cb118a8177eb5dceb225da80f5d210348886ba.json",
+        "sha256": "49040ea0d28abaf92b32b5fd28cb118a8177eb5dceb225da80f5d210348886ba",
+        "bytes": 15820
+      },
+      "page:ai-ready-web/architecture": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/6e2a69adda7de902abf6b8cf747c305dee3bbfa605ce09d94c9fa7ad60d1388d.json",
+        "sha256": "6e2a69adda7de902abf6b8cf747c305dee3bbfa605ce09d94c9fa7ad60d1388d",
+        "bytes": 9851
+      },
+      "page:ai-ready-web/executive-audit": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/9f945d227df85189f6e8efa84bdd8836404daf78ab4630d6676a81477ffe0b57.json",
+        "sha256": "9f945d227df85189f6e8efa84bdd8836404daf78ab4630d6676a81477ffe0b57",
+        "bytes": 12292
+      },
+      "page:ai-ready-web/generative-engine-optimization": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/a9fcaa786aebf174299e24bad379e6ce9385c8aa0697a563a2eb32e03bac0568.json",
+        "sha256": "a9fcaa786aebf174299e24bad379e6ce9385c8aa0697a563a2eb32e03bac0568",
+        "bytes": 15785
+      },
+      "page:ai-ready-web/implementation": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/701f5e8245ef880ef8e106da467b97e3714d237bae39463227dc7e2d522c7394.json",
+        "sha256": "701f5e8245ef880ef8e106da467b97e3714d237bae39463227dc7e2d522c7394",
+        "bytes": 13099
+      },
+      "page:ai-ready-web/roadmap-governance": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/c5e2477985ba54276f22fbf79561ecc1384b80e2c689e5afc278642ff2523cb0.json",
+        "sha256": "c5e2477985ba54276f22fbf79561ecc1384b80e2c689e5afc278642ff2523cb0",
+        "bytes": 11748
+      },
+      "page:ai-ready-web/schemas-examples": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/6169bb38ce1a3b65a8281a0c30f6d634529f60f4d8f61faa88220e57f999a89c.json",
+        "sha256": "6169bb38ce1a3b65a8281a0c30f6d634529f60f4d8f61faa88220e57f999a89c",
+        "bytes": 8186
+      },
+      "page:ai-ready-web/search-engine-optimization": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/0214357ae1a7ebcadd2ddc147472bdc2227a8fce3ad56b6bfe74a5d88f24dfa9.json",
+        "sha256": "0214357ae1a7ebcadd2ddc147472bdc2227a8fce3ad56b6bfe74a5d88f24dfa9",
+        "bytes": 1962
+      },
+      "page:ai-ready-web/specification": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/c02f31927ed2addcc804179daac74d40a349a339b0d421c66b8ce5f223945544.json",
+        "sha256": "c02f31927ed2addcc804179daac74d40a349a339b0d421c66b8ce5f223945544",
+        "bytes": 13335
+      },
+      "page:ai-ready-web/validator-testing": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/2b94075263861980aa66e0bec7e469001a1151159288b33ec02192bac613ead0.json",
+        "sha256": "2b94075263861980aa66e0bec7e469001a1151159288b33ec02192bac613ead0",
+        "bytes": 8473
+      },
+      "page:ecosystem-authority-boundaries": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/3fc31de31516198755583d9eedc888d69b75cab4401d49daa5ca4fae6e15b3c8.json",
+        "sha256": "3fc31de31516198755583d9eedc888d69b75cab4401d49daa5ca4fae6e15b3c8",
+        "bytes": 8589
+      },
+      "page:evaluation-packet-scaffolding": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/35d23112550e7511b352978bd0f638fb4a011875880f46ba56d19f52aa794e14.json",
+        "sha256": "35d23112550e7511b352978bd0f638fb4a011875880f46ba56d19f52aa794e14",
+        "bytes": 6922
+      },
+      "page:evaluation-packets": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/8134a35bb4e84d6e4200dac18707e1f2b0a91f95ee383d07f6583740d0772075.json",
+        "sha256": "8134a35bb4e84d6e4200dac18707e1f2b0a91f95ee383d07f6583740d0772075",
+        "bytes": 6969
+      },
+      "page:evaluation-packets/de11-benchmark-summary": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ffd686e1dba2c96448364a563d6255e6800b529055d520ad1c6b26b01b11d0f6.json",
+        "sha256": "ffd686e1dba2c96448364a563d6255e6800b529055d520ad1c6b26b01b11d0f6",
+        "bytes": 6344
+      },
+      "page:evaluation-packets/expression-concept-review": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/1955ee94f2753e5171e0fb7d8c29507aeb9c3741ea8bd1bd461ae299f52e6c46.json",
+        "sha256": "1955ee94f2753e5171e0fb7d8c29507aeb9c3741ea8bd1bd461ae299f52e6c46",
+        "bytes": 6299
+      },
+      "page:evaluation-packets/local-sandbox-safety-review": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/5e8b6ff8e53124046de1dc0c8f22093b8d302a7243741bc3ae82757f67064072.json",
+        "sha256": "5e8b6ff8e53124046de1dc0c8f22093b8d302a7243741bc3ae82757f67064072",
+        "bytes": 6381
+      },
+      "page:evaluation-packets/memory-ecosystem-handoff": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ce52d601139943b16c7cb3267410bcee4ffdeba138def691aa75335c67784d48.json",
+        "sha256": "ce52d601139943b16c7cb3267410bcee4ffdeba138def691aa75335c67784d48",
+        "bytes": 6355
+      },
+      "page:evaluation-packets/no-op-justification": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/8bffdccd747323b01898935e53f81b2fabf69cfba2e174c0d5a6e57f6f8ec078.json",
+        "sha256": "8bffdccd747323b01898935e53f81b2fabf69cfba2e174c0d5a6e57f6f8ec078",
+        "bytes": 6337
+      },
+      "page:evaluation-packets/operator-decision": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/9953c8811394e43293f1bca34368e0ae31e584b5f7796a752f04cc8abae5f5d0.json",
+        "sha256": "9953c8811394e43293f1bca34368e0ae31e584b5f7796a752f04cc8abae5f5d0",
+        "bytes": 6264
+      },
+      "page:evaluation-packets/resource-economy-trace": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/3236acc3cf62749f92d96aeaeffd29fa0a4e32ab57954b7d4d4c08a83d584532.json",
+        "sha256": "3236acc3cf62749f92d96aeaeffd29fa0a4e32ab57954b7d4d4c08a83d584532",
+        "bytes": 6295
+      },
+      "page:examples": {
+        "status": "availability_notice",
+        "file": "locales/fr-FR/records/00934b872fb19e5a6dccdc2c9be1a9ebaba5ee3d69cdb184b648d516a6e7c079.json",
+        "sha256": "00934b872fb19e5a6dccdc2c9be1a9ebaba5ee3d69cdb184b648d516a6e7c079",
+        "bytes": 8060
+      },
+      "page:get-action-compatibility": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/80c9bb036a472180e6747fa0e35d6f6844f519dab5add4ddb6028a50bf28f8ac.json",
+        "sha256": "80c9bb036a472180e6747fa0e35d6f6844f519dab5add4ddb6028a50bf28f8ac",
+        "bytes": 6776
+      },
+      "page:get-started": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/377079af4d6466f78f1ae5ed3c1965d057ebe393bd9798a7c3ae97997c96cf91.json",
+        "sha256": "377079af4d6466f78f1ae5ed3c1965d057ebe393bd9798a7c3ae97997c96cf91",
+        "bytes": 24170
+      },
+      "page:governance": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/decd5c0e769c40a50f8688f9e1389b33d9150d78b1b30fe0393591fa27d972f6.json",
+        "sha256": "decd5c0e769c40a50f8688f9e1389b33d9150d78b1b30fe0393591fa27d972f6",
+        "bytes": 15505
+      },
+      "page:governance/accessibility": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/6b83de99789742b78bcaf55c173005362377fe4a54324b25d552d188e97152b6.json",
+        "sha256": "6b83de99789742b78bcaf55c173005362377fe4a54324b25d552d188e97152b6",
+        "bytes": 4176
+      },
+      "page:governance/analytics": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/8f49f4d622a713b067e5ab73428f6906f92905b8cb1a229170dd7c64df161fe8.json",
+        "sha256": "8f49f4d622a713b067e5ab73428f6906f92905b8cb1a229170dd7c64df161fe8",
+        "bytes": 4238
+      },
+      "page:governance/changelog": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/bfceb071f3f9426a00ad8dc1da44f83754a1b9f3b60675ea6a2fbbf9390d1ab1.json",
+        "sha256": "bfceb071f3f9426a00ad8dc1da44f83754a1b9f3b60675ea6a2fbbf9390d1ab1",
+        "bytes": 5805
+      },
+      "page:governance/cognitive-liberty-charter": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/505c5c7c82bd25d0cdf8619b2599390b809b1e04ea19c2c95859dca77b7cd5ba.json",
+        "sha256": "505c5c7c82bd25d0cdf8619b2599390b809b1e04ea19c2c95859dca77b7cd5ba",
+        "bytes": 12818
+      },
+      "page:governance/launch-readiness": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/969a8d462eb1289db881566d43ca5709b5da6ec3c8aaa0c0d716a16c9658f72a.json",
+        "sha256": "969a8d462eb1289db881566d43ca5709b5da6ec3c8aaa0c0d716a16c9658f72a",
+        "bytes": 6130
+      },
+      "page:governance/policy-and-security": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ccdd3cbf6ffe7d19f2d70d59bed355433f99e1f35fdc5fd2e4e827f870ea4b33.json",
+        "sha256": "ccdd3cbf6ffe7d19f2d70d59bed355433f99e1f35fdc5fd2e4e827f870ea4b33",
+        "bytes": 7471
+      },
+      "page:governance/principles": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/81a589d6fe8b764b0e12e5843e7aa09d063f310b0032501c8ce4eacf01dbeb5f.json",
+        "sha256": "81a589d6fe8b764b0e12e5843e7aa09d063f310b0032501c8ce4eacf01dbeb5f",
+        "bytes": 10754
+      },
+      "page:governance/principles-role-guidance": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/41c855f17cdfac0893a9aefbbcb67424e0062462541066a4d8bef50f8a2984ae.json",
+        "sha256": "41c855f17cdfac0893a9aefbbcb67424e0062462541066a4d8bef50f8a2984ae",
+        "bytes": 9851
+      },
+      "page:governance/privacy-and-data": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/9c1f77344f2254778dff4ce2fb7f63b53e93746ce892982c88780a00e047f46c.json",
+        "sha256": "9c1f77344f2254778dff4ce2fb7f63b53e93746ce892982c88780a00e047f46c",
+        "bytes": 4527
+      },
+      "page:guides": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/d65b573803a2cec90d94e4565301f102f440fe91003933f9c0e4b5976b58bdf6.json",
+        "sha256": "d65b573803a2cec90d94e4565301f102f440fe91003933f9c0e4b5976b58bdf6",
+        "bytes": 15390
+      },
+      "page:guides/advanced-agent-support": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/b31c0f457f6ea8e6c1ea22aa4174db1ecec2e6cfcddf80661842e65c936b2068.json",
+        "sha256": "b31c0f457f6ea8e6c1ea22aa4174db1ecec2e6cfcddf80661842e65c936b2068",
+        "bytes": 5243
+      },
+      "page:guides/agent-capability-ladder": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/e3d595823de688544dc0e09fe60722a92d931ed6b8bbc0eb592cfff2be390d54.json",
+        "sha256": "e3d595823de688544dc0e09fe60722a92d931ed6b8bbc0eb592cfff2be390d54",
+        "bytes": 6904
+      },
+      "page:guides/agent-communication-operating-model": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/6f14170dc8bfd88f9ad39416b45a6d630dbda431f5d90119fbabe1e00a052d0e.json",
+        "sha256": "6f14170dc8bfd88f9ad39416b45a6d630dbda431f5d90119fbabe1e00a052d0e",
+        "bytes": 9708
+      },
+      "page:guides/agent-consent-boundaries": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/8b201562cd467ff091ed6b705ba6b2ced22c61aeae59ba46ef8201dadf657401.json",
+        "sha256": "8b201562cd467ff091ed6b705ba6b2ced22c61aeae59ba46ef8201dadf657401",
+        "bytes": 4703
+      },
+      "page:guides/agentic-harnesses-uai": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/91d0d7f3623df34a4c32fa08235fcd5f3431e063567f08018d3720d72509d768.json",
+        "sha256": "91d0d7f3623df34a4c32fa08235fcd5f3431e063567f08018d3720d72509d768",
+        "bytes": 25859
+      },
+      "page:guides/browser-and-agent-parity": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/6af61cc5cb345fcfca71de9c3fc55e4aff4331ca7dbd1b5719f918bf8bafb20b.json",
+        "sha256": "6af61cc5cb345fcfca71de9c3fc55e4aff4331ca7dbd1b5719f918bf8bafb20b",
+        "bytes": 4154
+      },
+      "page:guides/capability-adaptive-web-interaction": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/e1a2d5ea434ebea608580baa2a56a73528b3dda97f2dd037f5602798c73c6a3b.json",
+        "sha256": "e1a2d5ea434ebea608580baa2a56a73528b3dda97f2dd037f5602798c73c6a3b",
+        "bytes": 10549
+      },
+      "page:guides/chatbot-access": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/2bd274f5705a487bada427fd8162324ddf82a8f1029bd7e45e21ce0940123e01.json",
+        "sha256": "2bd274f5705a487bada427fd8162324ddf82a8f1029bd7e45e21ce0940123e01",
+        "bytes": 7737
+      },
+      "page:guides/get-action-pattern": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/e0129b0650ab77eaae676f58f7cd01c8bf600d5766414759166297468781d908.json",
+        "sha256": "e0129b0650ab77eaae676f58f7cd01c8bf600d5766414759166297468781d908",
+        "bytes": 8112
+      },
+      "page:guides/get-action-security": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/2fee37f570ea42522caa9af779f54d8e003ed5515de5bf1025c1e8120bfb8e39.json",
+        "sha256": "2fee37f570ea42522caa9af779f54d8e003ed5515de5bf1025c1e8120bfb8e39",
+        "bytes": 6591
+      },
+      "page:guides/hierarchical-goal-memory": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ec50e4d134844ea143d350cdb4510d3085e68c3154ef22a377c5084c0ff3a48d.json",
+        "sha256": "ec50e4d134844ea143d350cdb4510d3085e68c3154ef22a377c5084c0ff3a48d",
+        "bytes": 12156
+      },
+      "page:guides/limited-browser-support": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/f8e9323a4c49de7ab1c1cbaf481966bc603e8e64262f1266e72ccdaa7066c1b8.json",
+        "sha256": "f8e9323a4c49de7ab1c1cbaf481966bc603e8e64262f1266e72ccdaa7066c1b8",
+        "bytes": 5226
+      },
+      "page:guides/long-running-goal-execution": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/844e0d86d4f452ea1800ebd1e641c55949dbd9a4614e51ecb7a02aa278e08540.json",
+        "sha256": "844e0d86d4f452ea1800ebd1e641c55949dbd9a4614e51ecb7a02aa278e08540",
+        "bytes": 39183
+      },
+      "page:guides/minimal-access-tier": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ccda84d0fb85c3ad5fe1b09df76b9c15ee90118afdba304f85fa201eea602f6a.json",
+        "sha256": "ccda84d0fb85c3ad5fe1b09df76b9c15ee90118afdba304f85fa201eea602f6a",
+        "bytes": 7947
+      },
+      "page:guides/multi-agent-code-ownership": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/6bc9789ea1399b13cc3cc9daa8f7ba449656313ad1a96007a8128bd2b8f49cdb.json",
+        "sha256": "6bc9789ea1399b13cc3cc9daa8f7ba449656313ad1a96007a8128bd2b8f49cdb",
+        "bytes": 3956
+      },
+      "page:guides/multi-agent-workload-wizard": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/798ee4af93b0fa0145a879547fa5e7e54bae041d8dfabd7e072418b8df6097c4.json",
+        "sha256": "798ee4af93b0fa0145a879547fa5e7e54bae041d8dfabd7e072418b8df6097c4",
+        "bytes": 4958
+      },
+      "page:guides/progressive-agent-access": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/91ec37d49137ba96c3f4eaaa0e59f263a546678a997a2b8fcfe490b129e1113e.json",
+        "sha256": "91ec37d49137ba96c3f4eaaa0e59f263a546678a997a2b8fcfe490b129e1113e",
+        "bytes": 6428
+      },
+      "page:guides/project-handoff-coding-agents": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/4742b17ff8fc69dbc2203f2ceb1cce8fbf28bfb052f99438c62b2487c07d10ac.json",
+        "sha256": "4742b17ff8fc69dbc2203f2ceb1cce8fbf28bfb052f99438c62b2487c07d10ac",
+        "bytes": 13099
+      },
+      "page:guides/project-handoff-context-budget": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/3da7b63506c9f08775e5fb08b761fc4f2e30b5ef4168b0a5ed2055f6bc13e475.json",
+        "sha256": "3da7b63506c9f08775e5fb08b761fc4f2e30b5ef4168b0a5ed2055f6bc13e475",
+        "bytes": 15932
+      },
+      "page:guides/project-handoff-knowledge-graphs": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/7406f75570d8382600439048724b17918c70ba4b23e3f41629891bb8d8498cce.json",
+        "sha256": "7406f75570d8382600439048724b17918c70ba4b23e3f41629891bb8d8498cce",
+        "bytes": 21396
+      },
+      "page:guides/project-handoff-openai": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/0a12ecc37b6caf08fe98daff1eda1bad3d2a9e1740f3d57fc70aceaeb28ca03b.json",
+        "sha256": "0a12ecc37b6caf08fe98daff1eda1bad3d2a9e1740f3d57fc70aceaeb28ca03b",
+        "bytes": 15312
+      },
+      "page:guides/project-handoff-openai-follow-goals": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/69351de38947d7541b4e21ecc6488d02bab4cf639055d4baffe60bb29fd47bd8.json",
+        "sha256": "69351de38947d7541b4e21ecc6488d02bab4cf639055d4baffe60bb29fd47bd8",
+        "bytes": 17386
+      },
+      "page:guides/research-harnesses-self-learning": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/e8421fbb34e465621ef4cd2f7103198c5825bc1fc072a5870efd256a608c8212.json",
+        "sha256": "e8421fbb34e465621ef4cd2f7103198c5825bc1fc072a5870efd256a608c8212",
+        "bytes": 15694
+      },
+      "page:guides/swarm-failure-and-recovery": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/4292527ac634813538c596917b81f82fd022f7e9d6cc4b115e418818dd3d3720.json",
+        "sha256": "4292527ac634813538c596917b81f82fd022f7e9d6cc4b115e418818dd3d3720",
+        "bytes": 4143
+      },
+      "page:guides/uaix-talisman-client": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/9f04955786e38f0a9af7fd950cfb1f78490ae04785f575b41e87308209f037cd.json",
+        "sha256": "9f04955786e38f0a9af7fd950cfb1f78490ae04785f575b41e87308209f037cd",
+        "bytes": 5958
+      },
+      "page:guides/uaix-uai-1-agent-skill": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/0fb5819a7250ecf3aae30e44a796f31bd18f124fdc0c61df3fa7825b17f2dc2e.json",
+        "sha256": "0fb5819a7250ecf3aae30e44a796f31bd18f124fdc0c61df3fa7825b17f2dc2e",
+        "bytes": 8484
+      },
+      "page:guides/uaix-vs-mcp-vs-webhooks": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/89e8e29f0b53afd88aa1cfda018ebcd9405aee7cfd26626ab7dd4b53020ef5e3.json",
+        "sha256": "89e8e29f0b53afd88aa1cfda018ebcd9405aee7cfd26626ab7dd4b53020ef5e3",
+        "bytes": 4604
+      },
+      "page:implementations": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/8cd66f98c5108f24dc85dc09aced85ab492a8e357db30cc810a795f0b48822ae.json",
+        "sha256": "8cd66f98c5108f24dc85dc09aced85ab492a8e357db30cc810a795f0b48822ae",
+        "bytes": 12161
+      },
+      "page:implementations/dotnet-adaptive-interoperability": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/42caf8363c5b60c6efb26f129c4cda84e96d6bf66556db7eb64910fa6d22ae0c.json",
+        "sha256": "42caf8363c5b60c6efb26f129c4cda84e96d6bf66556db7eb64910fa6d22ae0c",
+        "bytes": 6624
+      },
+      "page:implementations/dotnet-bridge": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/d0bdc55b95eda39179991f1b2b97dabe56d926a967ea3e12d6e19bf457ce4792.json",
+        "sha256": "d0bdc55b95eda39179991f1b2b97dabe56d926a967ea3e12d6e19bf457ce4792",
+        "bytes": 5445
+      },
+      "page:implementations/dotnet-nuget": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/3ba82589fd64785ce1ed2f067a98fe4f516fed7b394af30ec63e4e57ac47b4a3.json",
+        "sha256": "3ba82589fd64785ce1ed2f067a98fe4f516fed7b394af30ec63e4e57ac47b4a3",
+        "bytes": 15285
+      },
+      "page:implementations/wordpress-reference": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/0bbdde547308a909c1781e41165a7eab15f6585f272230bd597751db8ee3d414.json",
+        "sha256": "0bbdde547308a909c1781e41165a7eab15f6585f272230bd597751db8ee3d414",
+        "bytes": 5592
+      },
+      "page:limited-agent-access": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/4926bcb801989de5f59892b39e1d36fb810fc5cad2513ee999a661b7b43ef21c.json",
+        "sha256": "4926bcb801989de5f59892b39e1d36fb810fc5cad2513ee999a661b7b43ef21c",
+        "bytes": 6726
+      },
+      "page:memory-firewall": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/cc39668159d5d0c7bc4d687646af942c95598587eee2765cc07c84c8e2417c2d.json",
+        "sha256": "cc39668159d5d0c7bc4d687646af942c95598587eee2765cc07c84c8e2417c2d",
+        "bytes": 6838
+      },
+      "page:news": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/f0e8da4e6ed6f08516681a95157c9d576e39bfa10d425e1c7bacebaed6c03a6c.json",
+        "sha256": "f0e8da4e6ed6f08516681a95157c9d576e39bfa10d425e1c7bacebaed6c03a6c",
+        "bytes": 4015
+      },
+      "page:press": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/714b0d41518ba97254483bcae7ecc0dfcee24d484f72dbdbdb87277200308d92.json",
+        "sha256": "714b0d41518ba97254483bcae7ecc0dfcee24d484f72dbdbdb87277200308d92",
+        "bytes": 8094
+      },
+      "page:quarantine-first-import": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/70e36f4f269c2c068f66f358eaa3d682720c54959ff2c98903ddc97f9c439cda.json",
+        "sha256": "70e36f4f269c2c068f66f358eaa3d682720c54959ff2c98903ddc97f9c439cda",
+        "bytes": 6863
+      },
+      "page:registry": {
+        "status": "availability_notice",
+        "file": "locales/fr-FR/records/21f859c72cd4f749960d97feaa1f354cc99a4e726635e9cbba3efa186da98541.json",
+        "sha256": "21f859c72cd4f749960d97feaa1f354cc99a4e726635e9cbba3efa186da98541",
+        "bytes": 7261
+      },
+      "page:registry/uai-agent-ack-v1": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/697a0b3e068ef00e69c29c7862338e6df76336bb8e384f2324b11dfa62f5b903.json",
+        "sha256": "697a0b3e068ef00e69c29c7862338e6df76336bb8e384f2324b11dfa62f5b903",
+        "bytes": 9773
+      },
+      "page:registry/uai-agent-blocker-v1": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/3640a02e3dd76e13a34b49241753270d7dfedc9e377bad2fa9bca4ba8208d94d.json",
+        "sha256": "3640a02e3dd76e13a34b49241753270d7dfedc9e377bad2fa9bca4ba8208d94d",
+        "bytes": 9961
+      },
+      "page:registry/uai-agent-correction-v1": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/66ee1a294048851e16b2c445cbb148f48f53a087c2adf849861b49178e3dc8d5.json",
+        "sha256": "66ee1a294048851e16b2c445cbb148f48f53a087c2adf849861b49178e3dc8d5",
+        "bytes": 10280
+      },
+      "page:registry/uai-agent-final-report-v1": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ffd45397b32818db6f67a3a43d538cfecad0fc6c25e036f26f10ab732fdac70f.json",
+        "sha256": "ffd45397b32818db6f67a3a43d538cfecad0fc6c25e036f26f10ab732fdac70f",
+        "bytes": 11005
+      },
+      "page:registry/uai-agent-handoff-v1": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/90c1dc239927db3e04a1b7b0cf32120ce2082c7beadfee0125e5b947402c979d.json",
+        "sha256": "90c1dc239927db3e04a1b7b0cf32120ce2082c7beadfee0125e5b947402c979d",
+        "bytes": 10292
+      },
+      "page:registry/uai-agent-memory-proposal-v1": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/05e976a73984025cfe40ec8e5080de9df2f5e016c46bf0e09f685240a5f3c235.json",
+        "sha256": "05e976a73984025cfe40ec8e5080de9df2f5e016c46bf0e09f685240a5f3c235",
+        "bytes": 10467
+      },
+      "page:registry/uai-agent-message-v1": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/434452e7d7092f609f23634e0fd809ccaf5b476ef27fd8bdbfa2cc1c040d01f2.json",
+        "sha256": "434452e7d7092f609f23634e0fd809ccaf5b476ef27fd8bdbfa2cc1c040d01f2",
+        "bytes": 11349
+      },
+      "page:registry/uai-agent-task-status-v1": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/130d0e51a82fb1d44742d974595edfe3ddc8932b712fb97c8c34891387883ddc.json",
+        "sha256": "130d0e51a82fb1d44742d974595edfe3ddc8932b712fb97c8c34891387883ddc",
+        "bytes": 9885
+      },
+      "page:reports": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/679a04bba1cb672253dd974b316b8289d30c77eba20f6780bb207d8ab0bc8a92.json",
+        "sha256": "679a04bba1cb672253dd974b316b8289d30c77eba20f6780bb207d8ab0bc8a92",
+        "bytes": 5627
+      },
+      "page:reports/llm-wiki-and-uaix-project-handoff": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/92bfd4b6e4ab1b4ab8020aecc66c2f709623069e91bcf84423a864e4196a2ab8.json",
+        "sha256": "92bfd4b6e4ab1b4ab8020aecc66c2f709623069e91bcf84423a864e4196a2ab8",
+        "bytes": 2584
+      },
+      "page:reports/llm-wiki-vs-uaix-project-handoff": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/15dfcad8dc15ee5eec1c7f24728f08a1576f79930c2fa1c8bdbe127c6160ed03.json",
+        "sha256": "15dfcad8dc15ee5eec1c7f24728f08a1576f79930c2fa1c8bdbe127c6160ed03",
+        "bytes": 2568
+      },
+      "page:reports/refining-uai-protocol-agent-communication": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/63c01ee04c566b7a346f3f42075534615b0d76b08ecf31a32c9e849837f340cd.json",
+        "sha256": "63c01ee04c566b7a346f3f42075534615b0d76b08ecf31a32c9e849837f340cd",
+        "bytes": 2469
+      },
+      "page:reports/relationship-audit-aiwikis-llmwikis-uaix": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/d9df57998b5adf09c40d439e27ca8bcd0f4efabcb5b88ba352beb5d930af5dfc.json",
+        "sha256": "d9df57998b5adf09c40d439e27ca8bcd0f4efabcb5b88ba352beb5d930af5dfc",
+        "bytes": 1992
+      },
+      "page:roadmap": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/b2b4c4216b6e171da5db951804842ba498196fde8003bee8fc21f87bc7503ce0.json",
+        "sha256": "b2b4c4216b6e171da5db951804842ba498196fde8003bee8fc21f87bc7503ce0",
+        "bytes": 33323
+      },
+      "page:schemas": {
+        "status": "availability_notice",
+        "file": "locales/fr-FR/records/1dd7d98b7acdf2ba54ceeb29d3553ef5142d8280a107b12a8a2bc1fa3ac8b90b.json",
+        "sha256": "1dd7d98b7acdf2ba54ceeb29d3553ef5142d8280a107b12a8a2bc1fa3ac8b90b",
+        "bytes": 8405
+      },
+      "page:spec": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/e177b849aa59eccb40394ad4824c0f91e94149fd8dd8ef4936986b98dede133e.json",
+        "sha256": "e177b849aa59eccb40394ad4824c0f91e94149fd8dd8ef4936986b98dede133e",
+        "bytes": 10518
+      },
+      "page:spec/agent-executability-matrix": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/77fb261c0e9d8c69abedadb9ba15d8e80827db5771fed5eb76276ffc3bfb1172.json",
+        "sha256": "77fb261c0e9d8c69abedadb9ba15d8e80827db5771fed5eb76276ffc3bfb1172",
+        "bytes": 12677
+      },
+      "page:spec/agent-fallbacks": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/6142856f09f38e984f9df9ae0b657d223f1911da65d6f764c41005fffd212344.json",
+        "sha256": "6142856f09f38e984f9df9ae0b657d223f1911da65d6f764c41005fffd212344",
+        "bytes": 11572
+      },
+      "page:spec/capability-adaptive-agent-interoperability": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/6d973624bf0af00027cda9ef4cf527ac18ae5fbf0ef3d8dfd694a7e37ace4d34.json",
+        "sha256": "6d973624bf0af00027cda9ef4cf527ac18ae5fbf0ef3d8dfd694a7e37ace4d34",
+        "bytes": 11092
+      },
+      "page:spec/capability-surface-matrix": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/1d1c9c1bf241120b1c75fe2306a186f1d4799b6c7d0f2525f025e3a04abaa469.json",
+        "sha256": "1d1c9c1bf241120b1c75fe2306a186f1d4799b6c7d0f2525f025e3a04abaa469",
+        "bytes": 9089
+      },
+      "page:spec/get-action-pattern": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/3d65dafdc56ad677373f6e3ba462cec49dc4ed5dca40ff2c478511eaeadf7279.json",
+        "sha256": "3d65dafdc56ad677373f6e3ba462cec49dc4ed5dca40ff2c478511eaeadf7279",
+        "bytes": 5645
+      },
+      "page:spec/get-action-security-boundaries": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/529caaddb2c0815393061ba36ed8a193de7e3c28e449db754d22a5a2e2fc6e38.json",
+        "sha256": "529caaddb2c0815393061ba36ed8a193de7e3c28e449db754d22a5a2e2fc6e38",
+        "bytes": 5045
+      },
+      "page:spec/implementation-examples": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/c4d13c4d77f9b0a1ba8d4933df41fd32dd3918102f0e61f73d34b20f1eefc7fc.json",
+        "sha256": "c4d13c4d77f9b0a1ba8d4933df41fd32dd3918102f0e61f73d34b20f1eefc7fc",
+        "bytes": 9702
+      },
+      "page:spec/no-op-protocol": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/1327dd9111d718c28574787740ecb5d529ba6ec91eb259eb17a4a7a78a4e0cca.json",
+        "sha256": "1327dd9111d718c28574787740ecb5d529ba6ec91eb259eb17a4a7a78a4e0cca",
+        "bytes": 6594
+      },
+      "page:spec/validator-rules": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/ee91670a3def9207a9a88387b44a4eaf55d186dc699fc0a416d7908ec5fb37b5.json",
+        "sha256": "ee91670a3def9207a9a88387b44a4eaf55d186dc699fc0a416d7908ec5fb37b5",
+        "bytes": 10717
+      },
+      "page:specification": {
+        "status": "availability_notice",
+        "file": "locales/fr-FR/records/534275e7499d76cffce9fef4d477713a4a147a0ca14767fb2a8a3f3b6c74fb2d.json",
+        "sha256": "534275e7499d76cffce9fef4d477713a4a147a0ca14767fb2a8a3f3b6c74fb2d",
+        "bytes": 5251
+      },
+      "page:specification/agent-file-handoff": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/4cebd50f3b351653c5bb60157ecc406323dfb1658bfce8d87df2641862ddeaa2.json",
+        "sha256": "4cebd50f3b351653c5bb60157ecc406323dfb1658bfce8d87df2641862ddeaa2",
+        "bytes": 44689
+      },
+      "page:specification/agents-md": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/343205747faeddbea332681fcdd6773575e4d36aa600572c9f99bcf57910f7ec.json",
+        "sha256": "343205747faeddbea332681fcdd6773575e4d36aa600572c9f99bcf57910f7ec",
+        "bytes": 4814
+      },
+      "page:specification/project-handoff": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/f17d2b75ae797d5482ca738750703d18b02058cbd975a3cd37681388c8bc26af.json",
+        "sha256": "f17d2b75ae797d5482ca738750703d18b02058cbd975a3cd37681388c8bc26af",
+        "bytes": 30270
+      },
+      "page:specification/standards-fit": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/0b9f886a9e8c2f6d05c9bbfe069b56cfd9d6c9308ae5d1b06a8bd7c18f3b690b.json",
+        "sha256": "0b9f886a9e8c2f6d05c9bbfe069b56cfd9d6c9308ae5d1b06a8bd7c18f3b690b",
+        "bytes": 15537
+      },
+      "page:specification/uai-1": {
+        "status": "availability_notice",
+        "file": "locales/fr-FR/records/2a33450aa5cca8783124089d35979290feb4a9de9580e1d63eae3ec6c7daecb2.json",
+        "sha256": "2a33450aa5cca8783124089d35979290feb4a9de9580e1d63eae3ec6c7daecb2",
+        "bytes": 22981
+      },
+      "page:standards": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/5f243916fc6baea3a0c4599095e5c44ded778ea93c48c561395ceae01e644b48.json",
+        "sha256": "5f243916fc6baea3a0c4599095e5c44ded778ea93c48c561395ceae01e644b48",
+        "bytes": 5698
+      },
+      "page:standards/advanced-agents": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/1803634aaf06680b8732fe4b7f0c2a05267ebc69f880e1bb34bd17e41911f900.json",
+        "sha256": "1803634aaf06680b8732fe4b7f0c2a05267ebc69f880e1bb34bd17e41911f900",
+        "bytes": 4374
+      },
+      "page:standards/capability-ladder": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/1e6a221b8b4a49abffa8e1ef8797d527f5ed8c118ffa2271e8c3dfe54081ae52.json",
+        "sha256": "1e6a221b8b4a49abffa8e1ef8797d527f5ed8c118ffa2271e8c3dfe54081ae52",
+        "bytes": 5911
+      },
+      "page:standards/low-capability-agents": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/cb73a0411506c770ea9f1b893f64320c2f3184c79cec39b618ce2c1a90e1513c.json",
+        "sha256": "cb73a0411506c770ea9f1b893f64320c2f3184c79cec39b618ce2c1a90e1513c",
+        "bytes": 4201
+      },
+      "page:standards/spec-01": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/0c3d786112e922105bbe73fd8e07c2b2ecef019b6f1081f85d770e10e0378e9b.json",
+        "sha256": "0c3d786112e922105bbe73fd8e07c2b2ecef019b6f1081f85d770e10e0378e9b",
+        "bytes": 6196
+      },
+      "page:standards/spec-02-project-handoff": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/68bbaf18f77801a75d541a13d61a1b9812e58edb9ad397451cbcff2c77a091e7.json",
+        "sha256": "68bbaf18f77801a75d541a13d61a1b9812e58edb9ad397451cbcff2c77a091e7",
+        "bytes": 4853
+      },
+      "page:standards/spec-03-agents-md": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/fccc7dc9b860965b431b6fa8923ff75657a67e3a564a239ddf351ebf3b0f7b1b.json",
+        "sha256": "fccc7dc9b860965b431b6fa8923ff75657a67e3a564a239ddf351ebf3b0f7b1b",
+        "bytes": 4596
+      },
+      "page:standards/spec-04-file-handoff": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/8b80900b57d06f34476b4cddb6150380f159e34457c09e0b5d8c7426e36ad0ed.json",
+        "sha256": "8b80900b57d06f34476b4cddb6150380f159e34457c09e0b5d8c7426e36ad0ed",
+        "bytes": 5178
+      },
+      "page:standards/uai-1": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/a5a9d89fc5641bb7c2d5b785ccbd9a6763773eb7bd9cb560e3de1a2efb16da89.json",
+        "sha256": "a5a9d89fc5641bb7c2d5b785ccbd9a6763773eb7bd9cb560e3de1a2efb16da89",
+        "bytes": 4628
+      },
+      "page:tools": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/efd8bf073a036de7af724ed398218f99bcd414158c61182c9cfde016a564b454.json",
+        "sha256": "efd8bf073a036de7af724ed398218f99bcd414158c61182c9cfde016a564b454",
+        "bytes": 10909
+      },
+      "page:tools/adoption-kit": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/977cec458cb37d2d1d75363dc95b601dbbddd8953d9192dcf117938eb6fe924f.json",
+        "sha256": "977cec458cb37d2d1d75363dc95b601dbbddd8953d9192dcf117938eb6fe924f",
+        "bytes": 5648
+      },
+      "page:tools/ai-memory-package-wizard": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/66f371bb0fb6ff065cc9d3d68870f097f189b574071fc8fcf7abb620fd9c412b.json",
+        "sha256": "66f371bb0fb6ff065cc9d3d68870f097f189b574071fc8fcf7abb620fd9c412b",
+        "bytes": 22144
+      },
+      "page:tools/ai-memory-setup-url-builder": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/dcfe9c26a8303ec7d4d0a20ff4ca4ef3be4326464c5ac9e16faa4c417ae1060f.json",
+        "sha256": "dcfe9c26a8303ec7d4d0a20ff4ca4ef3be4326464c5ac9e16faa4c417ae1060f",
+        "bytes": 6328
+      },
+      "page:tools/api-reference": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/7b4e596fd22d2f6573a836ffc43922be942a53523cae3910cb7566b76afe51dc.json",
+        "sha256": "7b4e596fd22d2f6573a836ffc43922be942a53523cae3910cb7566b76afe51dc",
+        "bytes": 9041
+      },
+      "page:tools/conformance-pack": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/8db52730a555eab1b7f259f4a310126c09b393ad73e170084b6afae08136cb7a.json",
+        "sha256": "8db52730a555eab1b7f259f4a310126c09b393ad73e170084b6afae08136cb7a",
+        "bytes": 9196
+      },
+      "page:tools/swarm-readiness": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/b5b0fa64df50f1044682e7c763dd421abb296bb8511cde18e68d256932dab770.json",
+        "sha256": "b5b0fa64df50f1044682e7c763dd421abb296bb8511cde18e68d256932dab770",
+        "bytes": 4721
+      },
+      "page:tools/uai-memory-management": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/2d9e02e950086294bd246bcbec09ae0aaf6e3a4493513be01b350210c3aa142e.json",
+        "sha256": "2d9e02e950086294bd246bcbec09ae0aaf6e3a4493513be01b350210c3aa142e",
+        "bytes": 9449
+      },
+      "page:tools/uaix-agents-protocol": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/586f27b91c83c97119832cf220970599dc2927589d207265967d862954976115.json",
+        "sha256": "586f27b91c83c97119832cf220970599dc2927589d207265967d862954976115",
+        "bytes": 8617
+      },
+      "page:tools/validator": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/9bb5351c6ff259b5ad6ca07252eaa7939381752f23f01301c1ca8f74e4a0da85.json",
+        "sha256": "9bb5351c6ff259b5ad6ca07252eaa7939381752f23f01301c1ca8f74e4a0da85",
+        "bytes": 12329
+      },
+      "page:uai-1-capability-ladder": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/2951847004879726b56d2d1c04dc8fc142175374e480fa758cb8fe56825da2b0.json",
+        "sha256": "2951847004879726b56d2d1c04dc8fc142175374e480fa758cb8fe56825da2b0",
+        "bytes": 8813
+      },
+      "page:uai-1-disambiguation": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/4ece7f08f406e66773de24393b22fbe97bdc9216c7d88a77771e846089f259d0.json",
+        "sha256": "4ece7f08f406e66773de24393b22fbe97bdc9216c7d88a77771e846089f259d0",
+        "bytes": 5780
+      },
+      "page:uaix-disambiguation": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/c62d4d17d4a04b85570e2a15557cb1b5f13964f2365de869fe1883bf72ad35fb.json",
+        "sha256": "c62d4d17d4a04b85570e2a15557cb1b5f13964f2365de869fe1883bf72ad35fb",
+        "bytes": 5736
+      },
+      "page:uaix-teleodynamic-alignment": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/76737086f7649549dee1a1c444a8b8e13ca3f3d1d12bbd8b497af04821be777e.json",
+        "sha256": "76737086f7649549dee1a1c444a8b8e13ca3f3d1d12bbd8b497af04821be777e",
+        "bytes": 8601
+      },
+      "page:visitor-ai-digest": {
+        "status": "reviewed",
+        "file": "locales/fr-FR/records/9351e948a38c2d4b9fa28ad24d00155cf3bad7fcea6c0a3b85689cd6ce83f9bd.json",
+        "sha256": "9351e948a38c2d4b9fa28ad24d00155cf3bad7fcea6c0a3b85689cd6ce83f9bd",
+        "bytes": 6758
+      },
+      "post:uaix-adoption-kit-route-and-page-release": {
+        "status": "availability_notice"
+      },
+      "post:uaix-adoption-packet-and-sitemap-surface-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-agent-communication-operating-model-release": {
+        "status": "availability_notice"
+      },
+      "post:uaix-api-reference-conformance-pack-and-policy-surface-release": {
+        "status": "availability_notice"
+      },
+      "post:uaix-conformance-fixture-pack-release": {
+        "status": "availability_notice"
+      },
+      "post:uaix-conformance-packet-and-regression-guidance-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-developer-onramp-and-protocol-fit-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-endpoint-and-package-surface-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-evaluation-and-maturity-guidance-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-governance-and-validator-workflow-clarity-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-homepage-orientation-and-trust-surface-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-implementation-evidence-checklist-release": {
+        "status": "availability_notice"
+      },
+      "post:uaix-implementation-scope-and-release-archive-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-implementer-workflow-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-operating-layer-and-ownership-clarity-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-policy-and-trust-surface-posture-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-program-model-and-adoption-kit-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-proof-packet-and-roadmap-signals-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-protocol-contract-and-field-registry-release": {
+        "status": "availability_notice"
+      },
+      "post:uaix-public-publication-surface-launch": {
+        "status": "availability_notice"
+      },
+      "post:uaix-public-security-header-and-trust-hardening-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-release-readiness-and-support-claim-guidance-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-role-paths-and-policy-posture-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-standards-conformance-safety-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-technical-record-map-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-terminology-and-track-alignment-update": {
+        "status": "availability_notice"
+      },
+      "post:uaix-transport-trust-and-conformance-surface-release": {
+        "status": "availability_notice"
+      },
+      "post:uaix-use-cases-and-positioning-guidance-update": {
+        "status": "availability_notice"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Render visible public answer content from the public JSON authority; no private data input."""
+from pathlib import Path
+import json,html
+R=Path(__file__).resolve().parents[4];O='https://uaix.org';H='/docs/project-types/authoritative-answers.html';esc=html.escape
+registry=json.loads((R/'public-answers.json').read_text());records=registry['answers'];V=registry['deployment_version']
+def write(p,s):(R/p).write_text(s,encoding='utf-8')
+summary='Find concise, versioned answers about AI project memory, book writing, role-specific work prompts, privacy, UAI-1 and current interoperability limits.'
+ld={'@context':'https://schema.org','@type':'FAQPage','@id':O+H+'#page','url':O+H,'name':'UAIX authoritative answers','description':summary,'inLanguage':'en','mainEntity':[{'@type':'Question','@id':r['url'],'name':r['question'],'acceptedAnswer':{'@type':'Answer','text':r['answer']}} for r in records]}
+head=f'<title>Authoritative answers | UAIX</title><meta name="description" content="{esc(summary,quote=True)}"><link rel="canonical" href="{O+H}"><meta property="og:title" content="UAIX authoritative answers"><meta property="og:description" content="{esc(summary,quote=True)}"><meta property="og:url" content="{O+H}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False).replace('<','\\u003c')+'</script>'
+body='<nav aria-label="Documentation"><a href="/en-us/">UAIX home</a> · <a href="/docs/project-types/agent-discovery.html">Discovery and interoperability</a> · <a href="/public-answers.json">JSON answers</a></nav><h1>UAIX authoritative answers</h1><p class="uaix-answer-summary">'+esc(summary)+'</p><p>Reviewed '+esc(max(x['reviewed_on'] for x in records))+'. These informational answers describe deployment '+V+'; they do not supersede UAI-1 1.0 or imply production verification.</p><nav aria-label="Questions"><ul>'+''.join(f'<li><a href="#{x["id"]}">{esc(x["question"])}</a></li>' for x in records)+'</ul></nav>'
+for x in records: body+=f'<section aria-labelledby="{x["id"]}"><h2 id="{x["id"]}">{esc(x["question"])}</h2><p class="direct-answer">{esc(x["answer"])}</p><p class="eyebrow">Status: {esc(x["status"])} · <a href="{esc(x["source_url"],quote=True)}">Supporting public source</a></p></section>'
+write(H.lstrip('/'),'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="/docs/project-types/research.css">'+head+'</head><body><main>'+body+'</main></body></html>\n')

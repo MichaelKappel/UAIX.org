@@ -1,0 +1,16 @@
+{
+  "format": "uaix.advanced-persona.package-required-authorities.v1",
+  "recordClass": "package_authority",
+  "canonicalContentSetExcluded": true,
+  "requiredStatus": "configuration_specific_required",
+  "packageRequiredAuthorities": [
+    {
+      "id": "generic-reviewed-authority",
+      "label": "Generic reviewed authority",
+      "sourceUrl": "https://example.org/authorities/generic-reviewed-authority",
+      "packagePath": "authorities/generic-reviewed-authority.txt",
+      "mediaType": "text/plain",
+      "sha256": "46392c7869b35145b20433981f898da55c09752d9d3808411baf3ba700df5b27"
+    }
+  ]
+}

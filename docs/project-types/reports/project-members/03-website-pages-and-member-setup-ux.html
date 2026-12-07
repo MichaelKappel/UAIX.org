@@ -1,0 +1,436 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>UAIX research 03 — Website information architecture, member setup UX and work prompt page</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><p>Private reference • report-time research, not implementation or authorization. Source SHA-256: <code>59889fbdb9801dff1f4d5dde2492f0b070407be8bdbb71685162469fa1e35572</code>. Rendering is derived from the exact Markdown; examples and tests are proposed.</p><nav aria-label="Report sections"><p><a href="index.html">Private member research index</a> · <a href="03-website-pages-and-member-setup-ux.md">Exact Markdown source</a></p><ul><li><a href="#decision-summary">Decision summary</a></li><li><a href="#1-information-architecture-and-alternatives">1. Information architecture and alternatives</a></li><li><a href="#2-state-and-visibility-matrix">2. State and visibility matrix</a></li><li><a href="#3-member-setup-flow-wireframe-and-fields">3. Member setup flow (wireframe and fields)</a></li><li><a href="#4-dedicated-work-prompt-page">4. Dedicated Work Prompt page</a></li><li><a href="#5-walkthroughs">5. Walkthroughs</a></li><li><a href="#6-proposed-browser-acceptance-scripts-and-boundaries">6. Proposed browser acceptance scripts and boundaries</a></li><li><a href="#7-phased-release-and-decisions">7. Phased release and decisions</a></li><li><a href="#recommendation-register">Recommendation register</a></li><li><a href="#sources">Sources</a></li></ul></nav><h1 id="uaix-research-03-website-information-architecture-member-setup-ux-and-work-prompt-page">UAIX research 03 — Website information architecture, member setup UX and work prompt page</h1>
+<h2 id="decision-summary">Decision summary</h2>
+<p>Keep initial Create exactly role-neutral. Add a discoverable existing-project hub with three distinct actions: <strong>Add role type</strong> (reusable guidance), <strong>Add project member</strong> (human or AI identity), and <strong>Assign role</strong> (link identity to guidance). Place the everyday <strong>Work prompt for an existing project</strong> on its own page. Present locally supplied context as unverified until the receiving project validates it. Generate a private advisory delta preview, not a new project package or a grant. A public catalog can explain roles and link to templates without ever listing private project members.</p>
+<p>[B] supplied brief/baseline; [E] public evidence retrieved 2026-12-06; [P] proposed route, UI and test. No actual UI, source or deployment tested. The current native PHP baseline and existing tools are as supplied. Routes below are illustrative, not claimed deployed. All owner requirements retained.</p>
+<h2 id="1-information-architecture-and-alternatives">1. Information architecture and alternatives</h2>
+<table>
+<thead>
+<tr>
+<th>Alternative</th>
+<th>Benefit</th>
+<th>Drawback / recommendation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Put role picker in initial Setup URL Builder</td>
+<td>One page, early visibility</td>
+<td>Violates role-neutral Create; reject</td>
+</tr>
+<tr>
+<td>One mega wizard for setup, roster, work</td>
+<td>Fewer links</td>
+<td>Ambiguous write effects, re-entry friction, private data leakage; reject</td>
+</tr>
+<tr>
+<td>Existing-project hub + focused flows</td>
+<td>Clear intent, deep-linkable public help, stable navigation</td>
+<td>More routes, shared state component needed; preferred</td>
+</tr>
+<tr>
+<td>Role catalog alone with downloadable instructions</td>
+<td>Low implementation cost</td>
+<td>No member binding, scope or targeted update; acceptable discovery only</td>
+</tr>
+</tbody>
+</table>
+<p>Proposed locale-aware navigation (<code>/{locale}/tools/…</code>, preserve existing slug conventions; translated titles, stable intent IDs):</p>
+<table>
+<thead>
+<tr>
+<th>Page / proposed slug</th>
+<th>Public title and description</th>
+<th>Links/breadcrumbs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Existing <code>ai-memory-setup-url-builder/</code> [B]</td>
+<td>AI Memory Setup URL Builder — plan new setup or existing update</td>
+<td>Home &gt; Tools &gt; Setup; link existing-project hub below Create output, not in role fields</td>
+</tr>
+<tr>
+<td>Existing <code>ai-memory-package-wizard/</code> [B]</td>
+<td>AI Memory Package Wizard — generate setup planning package</td>
+<td>Link to targeted membership delta, never add unreviewed files to closed starter</td>
+</tr>
+<tr>
+<td><code>existing-project/</code></td>
+<td>Existing project tools — continue a project without starting over</td>
+<td>Home &gt; Tools &gt; Existing project; cards for update, members, work prompts</td>
+</tr>
+<tr>
+<td><code>project-member-types/</code></td>
+<td>Project roles — reusable guidance for people and AI agents</td>
+<td>Home &gt; Tools &gt; Project roles; public role examples and filters, no private roster</td>
+</tr>
+<tr>
+<td><code>project-member-setup/</code></td>
+<td>Set up project members — add role, register member, assign role</td>
+<td>Existing project &gt; Members; action-specific stepper and preview</td>
+</tr>
+<tr>
+<td><code>project-member-update/</code> (or same form explicit intent)</td>
+<td>Update a role or member — review changes to existing setup</td>
+<td>Existing project &gt; Members &gt; Update; link from general Update</td>
+</tr>
+<tr>
+<td><code>existing-project-work-prompt/</code></td>
+<td>Work prompt for an existing project — scope today's task</td>
+<td>Existing project &gt; Work prompt; link from hub and member setup success</td>
+</tr>
+<tr>
+<td><code>independent-research-prompt/</code> or explicit separate mode</td>
+<td>Independent research report — self-contained brief</td>
+<td>Tools &gt; Research prompt; no project binding prerequisite</td>
+</tr>
+</tbody>
+</table>
+<p>Prefer one member setup page with explicit action routes or intent selector, not five different components. Public link text: “Already set up a project? Manage members or create a work prompt.” After initial Create success: “Project setup is ready. If you enabled Multi-Agent, you can add people or AI agents later.” Do not show member roles during initial setup even if Multi-Agent checked. Existing general Update may offer a link “Update a project member or role instead”; never auto-select it. Name “Project role” for catalog, “Add role type (Agent Type)” as legacy discoverability alias; “member” encompasses human and AI; avoid persona/agent/provider confusion. Catalog landing uses domain filters and plain role cards, e.g. Publication QA: inspect proof, return findings, does not publish. Public URL may carry only non-sensitive locale/intent/public role seed, not private ID/name/path/task.</p>
+<h2 id="2-state-and-visibility-matrix">2. State and visibility matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Intent / context</th>
+<th>Visible</th>
+<th>Block / output</th>
+<th>Writes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Create, Multi-Agent off</td>
+<td>Existing purpose/backend/behavior fields</td>
+<td>Setup plan</td>
+<td>No role or roster</td>
+</tr>
+<tr>
+<td>Create, Multi-Agent on</td>
+<td>Same controls, Multi-Agent summary</td>
+<td>Ordinary setup plan; later link after completion</td>
+<td>No role or invented member</td>
+</tr>
+<tr>
+<td>Update, state off</td>
+<td>Current settings summary, explicit enable control</td>
+<td>If member path selected: enable first</td>
+<td>Only explicitly confirmed settings</td>
+</tr>
+<tr>
+<td>Update, state on</td>
+<td>General update, link targeted member update</td>
+<td>Scoped review of intended changes</td>
+<td>No implicit role changes</td>
+</tr>
+<tr>
+<td>Update, state unknown</td>
+<td>Import/enter context or generic advisory</td>
+<td>“Collaboration setting is not verified”</td>
+<td>No claimed update</td>
+</tr>
+<tr>
+<td>Add role type, on</td>
+<td>Role picker/custom, scope/guidance, preview</td>
+<td>Advisory role definition delta</td>
+<td>No member unless separate action</td>
+</tr>
+<tr>
+<td>Add member, on</td>
+<td>Identity kind/label/ID, optional role</td>
+<td>Member delta, optional separate assignment</td>
+<td>No shared reset</td>
+</tr>
+<tr>
+<td>Assign role, on</td>
+<td>Existing member + role version + scope</td>
+<td>Binding delta</td>
+<td>No new identity</td>
+</tr>
+<tr>
+<td>Change/suspend/remove</td>
+<td>Member/assignment, active task/evidence impacts</td>
+<td>Confirmation + targeted delta</td>
+<td>No accepted artifact deletion</td>
+</tr>
+<tr>
+<td>Any member operation, off</td>
+<td>“Enable Multi-Agent for this existing project first”</td>
+<td>Explicit enablement plan then continue after actual state checked</td>
+<td>No silent enable</td>
+</tr>
+<tr>
+<td>Any member operation, unknown/stale</td>
+<td>Context picker, refresh/reimport, advisory template option</td>
+<td>Bound apply disabled</td>
+<td>No claimed enrollment</td>
+</tr>
+<tr>
+<td>Work prompt, on + valid member</td>
+<td>Context, role/member, task, scope, checks</td>
+<td>Bound receiving brief</td>
+<td>No config/roster writes</td>
+</tr>
+<tr>
+<td>Work prompt, on + empty roster</td>
+<td>Template-only or link add member</td>
+<td>Explicit unbound advisory prompt</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Work prompt, off/unknown</td>
+<td>Generic unbound role guidance or ordinary work prompt; enable link only for enrollment</td>
+<td>No claim of bound role/member</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Independent research</td>
+<td>Public/synthetic brief, question, deliverables, source policy</td>
+<td>Fully self-contained report prompt</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<p>Browser-only context cannot prove local directory existence or actual authorization. Context statuses: <code>none</code>, <code>manual_advisory</code>, <code>imported_snapshot</code>, <code>stale</code>, <code>receiver_verified</code> (only when actual authorized validation is available; imported file alone is not proof). Display “Imported snapshot, revision 13. The receiving project must confirm it is current.” A setup URL is a configuration recipe, not proof of project creation. No automatic local filesystem inspection, no fictional access to a user's directory. Manual project ID/description may enable advisory plans labeled unverified. For a mismatched ID, stop and offer reimport, not silently replace. If user explicitly chooses independent report, no private input fields required.</p>
+<h2 id="3-member-setup-flow-wireframe-and-fields">3. Member setup flow (wireframe and fields)</h2>
+<pre><code class="language-text">Existing project &gt; Members
+[Choose project context]     Imported snapshot • revision 13 (unverified)
+[Define role type] [Register member] [Assign role] [Update/remove]
+Step 1 Context  &gt;  2 Role/member  &gt;  3 Scope  &gt;  4 Review &amp; export
+
+Role type: Publication QA (book.publication_qa v1) [Change]
+Member: ( ) Human  ( ) AI agent   Label [Reviewer B]
+Stable member ID: [generated, copyable]   Existing role? [reuse v1]
+Intended read: [Volume XVI paperback proof / manuscript reference]
+Intended source write: [None]   Evidence output: [Task findings]
+Approval owner: [Authorized project owner / unknown]
+[Continue to review]
+
+Review proposed changes (advisory, not applied)
+ + member m-q2; + assignment as-q2; reuse Publication QA v1
+ ~ membership roster/profile; unchanged shared library, backend, protected anchors
+ No credentials or permission grants. [Change scope] [Copy plan] [Download JSON]
+ [Open Work prompt]   [Register another member]
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Required / default</th>
+<th>Validation and rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Context source</td>
+<td>Required for bound plan, manual/import/local explicit pick</td>
+<td>Show project ID, revision, Multi-Agent, backend, behavior, source status; mismatch error “This plan belongs to a different project.”</td>
+</tr>
+<tr>
+<td>Action</td>
+<td>Required explicit</td>
+<td>Define/attach role ≠ register person/agent ≠ assign to existing. Default none in member hub</td>
+</tr>
+<tr>
+<td>Existing role</td>
+<td>Required for binding, not identity-only registration</td>
+<td>Search domain-compatible seeds then all; select stable ID/version, not translated label</td>
+</tr>
+<tr>
+<td>Custom role</td>
+<td>Optional</td>
+<td>Name + purpose, responsibilities, inputs/outputs, boundaries, checks; generated <code>custom.&lt;id&gt;</code>; reject conflicting stable ID; no authority from description</td>
+</tr>
+<tr>
+<td>Member kind</td>
+<td>Required for registration</td>
+<td>Human or AI agent, no provider/account/model required</td>
+</tr>
+<tr>
+<td>Display label</td>
+<td>Required plain text, reasonable max length</td>
+<td>Duplicate label allowed with disambiguating ID; “A member with this name exists. Create another or select existing?”</td>
+</tr>
+<tr>
+<td>Stable ID</td>
+<td>Generated once, read-only normally</td>
+<td>Existing select uses ID; duplicate operation replay no-op; same ID differing member error</td>
+</tr>
+<tr>
+<td>Multiple assignments</td>
+<td>Optional, add one at time</td>
+<td>Separate scope/version per role; no blanket union; show affected active tasks</td>
+</tr>
+<tr>
+<td>Responsibilities</td>
+<td>Prefill role guidance; optional narrowing</td>
+<td>Text cannot authorize actions; flag contradictions; custom notes untrusted</td>
+</tr>
+<tr>
+<td>Read scope</td>
+<td>Explicit logical resource refs; none/unknown safe</td>
+<td>Validate project, volume/chapter/module, artifact availability; unknown → advisory</td>
+</tr>
+<tr>
+<td>Source write</td>
+<td>Default none</td>
+<td>Separate evidence-write selector; review-only roles prevent source write without distinct authorized task/role</td>
+</tr>
+<tr>
+<td>Review/approval owner</td>
+<td>Required disposition for protected/external actions, otherwise unknown</td>
+<td>“Role does not authorize approval. Confirm actual approver in receiving project.” No automatic owner/coordinator assignment</td>
+</tr>
+<tr>
+<td>Preview</td>
+<td>Required before export</td>
+<td>Changed records, unchanged protected settings, warnings, base revision; no private URL</td>
+</tr>
+<tr>
+<td>Export</td>
+<td>Explicit click</td>
+<td>Copy/download advisory JSON or text; after user review. “Downloaded is not applied.” No silent upload</td>
+</tr>
+</tbody>
+</table>
+<p>Use server-rendered accessible native controls for public shell and ordinary setup. Private context parsing and preview can be local JS; if JS unavailable, render a usable generic text template and explicit “Local import/preview needs JavaScript; no data was sent.” Do not fake working controls. If server submission is necessary, authenticated POST + CSRF, minimal fields, server validation, no-store, opt-in with clear data handling, no secrets. Never persist private data in query strings, browser history, analytics, localStorage, sessionStorage, cookies or telemetry by default; in-memory draft lost on refresh, clear warning before reload/locale change if possible. Offer explicit “Save private draft locally” download and “Import draft” with preview; export warns that recipient controls storage. Browser storage is not a security boundary. Copy is intentional; no silent clipboard changes. Display a visible initialization failure and safe retry without duplicating records.</p>
+<p>[E] GOV.UK check answers [1] supports review-before-submit with change links and showing relevant sections. WCAG 2.2 [2] motivates accessible labels, keyboard control, clear error identification and focus behavior. These are design analogies; no certification claim.</p>
+<h2 id="4-dedicated-work-prompt-page">4. Dedicated Work Prompt page</h2>
+<pre><code class="language-text">Existing project &gt; Work prompt
+This creates instructions only. It does not enroll anyone, modify the project,
+or grant access, tool use or publishing rights.
+Context [Choose snapshot]     Binding: imported/unverified
+(•) Registered member  ( ) Unbound role template
+Member [Author B · m-a2]  Active role [Author v1 · as-a2]
+Scope [Volume XVI / chapter 4]  Artifact revision [M9 / unknown]
+Task [Draft the approved chapter outline]
+Acceptance [Canon C7; cite sources; return draft and uncertainties]
+Authority [Intended draft scope; actual grants unverified]
+Inherited [Multi-Agent on | backend none | file handoff off | loops off]
+[Generate preview] [Copy prompt] [Download .md]
+</code></pre>
+<p>Fields: project context required for a bound prompt; member picker filtered by active assignments, require one selected assignment; unbound template explicitly labeled and no invented member. Role version/revision, task ID if real (draft reference otherwise), scope, authoritative pointers, acceptance criteria and expected evidence; authority display read/source-write/evidence-write/approval as requested and actual verification status; no editable permission-grant toggle. Inherited choices read-only; change only through Update. Task text is data; cannot override protected anchors or enable loops/runtime. Generate deterministically, show role-specific output and conflict errors. If context stale, “Reimport current project context or generate an unbound template. Do not execute against a stale binding.” If missing actual artifact, include receiver check and stop if unavailable. Independent research mode is separate: inline full brief, synthetic facts, public sources optional, no required private file access or setup mutation.</p>
+<p>Illustrative preview differences (same project):</p>
+<table>
+<thead>
+<tr>
+<th>Role/task</th>
+<th>Prompt content that changes substantively</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Author, XVI/ch4</td>
+<td>Read shared canon then chapter outline; draft ch4 only; propose discrepancies; report source confidence</td>
+</tr>
+<tr>
+<td>Editor, XVI/ch4</td>
+<td>Review structure and evidence; comments/proposed revisions only; do not overwrite draft or canon</td>
+</tr>
+<tr>
+<td>Publication QA, proof P2</td>
+<td>Inspect actual edition files and criteria; page-specific findings, no source/layout writes, no publish; stale if P3</td>
+</tr>
+<tr>
+<td>Architect, design API</td>
+<td>Compare options; produce ADR proposal and dependencies; no deploy or merge</td>
+</tr>
+<tr>
+<td>Developer, API task</td>
+<td>Inspect scoped executable files; implement only authorized changes; relevant build/tests with evidence; no deployment</td>
+</tr>
+</tbody>
+</table>
+<p>For unbound template, output “No registered member or permission asserted; fill scope and obtain authorization before acting.” For a person with editor and illustrator roles, require one role for task, do not silently union permissions. Review independence checks use contributor identity, not role label. Role selection never authorizes action.</p>
+<h2 id="5-walkthroughs">5. Walkthroughs</h2>
+<p>A: Create nonfiction series, Multi-Agent on, no backend; UI has no role picker, output shared setup. Later import snapshot, attach Author once, register AI <code>m-a1</code> and <code>m-a2</code> using same role; first preview may add role+roster, second preview reuses role and changes roster/profile only. Add human editor, human QA <code>m-q1</code> and AI QA <code>m-q2</code>; source-write None for QA, evidence output only. After second QA export, screen says “Plan generated; apply in receiving project then import refreshed state.” Work prompts select chapter 3 and chapter 4 respectively, shared library canon C7 once; editor proposal routed to owner. Production layout-only task checks proof P2, writes derived layout/proof P3, no manuscript change. QA rechecks P3. Useful report private <code>.uai/reports/</code>, on-demand. No Git/code controls for non-code.</p>
+<p>B: Import existing software project, on; show 3 developers, 2 QA, architect, no default coordinator. Register replacement developer after suspension of old one; preview impacted tasks and external access revocation reminder; accepted design/code unchanged. Read-only QA work prompt verifies candidate build, architect prompt writes proposal, developer scoped code prompt includes appropriate tests. Worktree field optional only when actual code workflow supports it. A general Update cannot accidentally change backend or assign role.</p>
+<p>C: Media project director, two illustrators, editor, rights reviewer; editor also artist. Select member and active assignment explicitly. Custom role “Color continuity reviewer” derives from common QA, no new global type. New illustrator reuses style references, no root clone. Remove one assignment: other remains, no accepted assets deleted, rights evidence not clearance. Later automation script enables technical checks only in task executable scope. On mobile, single-column stepper, summary cards with expand/change, sticky controls must not obscure focus, native select/search, no horizontal dependency on table; preview scrolls with clear download. No private roster on public catalog.</p>
+<p>Locale plan: use existing English, French, Spanish, Chinese locale routes (actual locale codes to be confirmed by integrator). Stable role/intent/error IDs independent of translated strings; maintain glossary for project/member/role/assignment/authority, human-review translations and fallback visibly, no English-only error path. Example labels: Project role / Rôle du projet / Rol del proyecto / 项目角色; Project member / Membre du projet / Miembro del proyecto / 项目成员. Validate accented/CJK labels with unchanged IDs, no mixed-direction assumptions. Language switch must not send private context in URL; confirm if unsaved local draft will be lost. Accessibility: fieldset/legend, explicit labels, error summary focus + field errors, live status for preview, native keyboard actions, visible focus, contrast/reflow/target size WCAG 2.2 AA, screen-reader accessible change links. No reliance on color, placeholder or icon alone.</p>
+<h2 id="6-proposed-browser-acceptance-scripts-and-boundaries">6. Proposed browser acceptance scripts and boundaries</h2>
+<p>Run in all four locales at desktop and mobile, server-rendered and after hydration, with JS disabled/failure case separately. Evidence includes DOM controls/screenshots, keyboard and screen reader observations, actual downloaded text/JSON diff, network/storage/URL inspection, no claim of execution here.</p>
+<table>
+<thead>
+<tr>
+<th>ID / steps</th>
+<th>Expected result / evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UX01 open Create, toggle Multi-Agent off/on</td>
+<td>No role/member controls in DOM or output; only existing settings; compare starter inventory</td>
+</tr>
+<tr>
+<td>UX02 open Update with off, choose Add member</td>
+<td>explicit enable confirmation; cancel returns unchanged; after reviewed enable import new state; no automatic role</td>
+</tr>
+<tr>
+<td>UX03 import malformed/unknown/stale project</td>
+<td>accessible error, no bound output; manual template marked advisory; no claim local files read</td>
+</tr>
+<tr>
+<td>UX04 attach role then register two QA with same label</td>
+<td>one role definition, distinct IDs; repeat same operation no duplicate; explicit “select existing” path</td>
+</tr>
+<tr>
+<td>UX05 source-write none; add evidence scope</td>
+<td>valid review plan; unauthorized source-write/publish request blocked or marked proposal-only; no credential fields</td>
+</tr>
+<tr>
+<td>UX06 choose one person two roles, switch active assignment</td>
+<td>preview purpose, scope, allowed/forbidden operations and checks change; independence unchanged</td>
+</tr>
+<tr>
+<td>UX07 generate work prompt; compare editor/author/QA same task</td>
+<td>outputs semantically differ, not just label; no membership/config change; download content matches preview</td>
+</tr>
+<tr>
+<td>UX08 existing update preview, cancel, refresh</td>
+<td>diff limited to intended paths; cancel no mutation; unsaved draft clears with warning; explicit save/import works</td>
+</tr>
+<tr>
+<td>UX09 use private marker in label/task/path</td>
+<td>absent from URL/history/referrer/network/analytics/storage by default; inspect export only after explicit action</td>
+</tr>
+<tr>
+<td>UX10 keyboard tab, errors, language, narrow viewport</td>
+<td>focus logical, errors spoken, no clipping; localized strings; accessible file chooser/copy/download</td>
+</tr>
+<tr>
+<td>UX11 forced JS/init error</td>
+<td>meaningful server shell and visible error, safe retry; HTTP 200 alone not success</td>
+</tr>
+<tr>
+<td>UX12 inspect actual server/API/cache/private exports/backups and named public control</td>
+<td>unauthorized requests fail without body leak; encoded aliases and cross-project denied; public control only named approved artifact</td>
+</tr>
+<tr>
+<td>UX13 custom role / remove last assignment</td>
+<td>stable custom ID, no role grants, accepted artifacts intact; Multi-Agent stays on</td>
+</tr>
+<tr>
+<td>UX14 independent research mode</td>
+<td>complete standalone prompt with no private prerequisites; no setup or role enrollment</td>
+</tr>
+</tbody>
+</table>
+<p>Data boundaries: public catalog/versioned translations read-only, no project data. Local context parser validates schema and labels; deterministic composer consumes normalized typed inputs, never executes imported text. Advisory exporter exact preview. If later authenticated receiver service is added, explicit apply operation with project binding/base digest, actual permission checks, conflict preview, receipt; no invented API endpoints. Closed starter v0.1 remains intact; advanced workload v1 separate (its two-entry/required-write constraints unsuitable for ordinary membership). Separate package version only after reviewed validation transition.</p>
+<h2 id="7-phased-release-and-decisions">7. Phased release and decisions</h2>
+<p>MVP: public role catalog + role-neutral Create, existing-project hub, local import/manual advisory context, three action types, book-first role seeds, private preview/export and standalone work page, four-locale server baseline/accessible controls. Then targeted receiver apply/recovery and role version migrations, richer domain filters, task/approval evidence and optional advanced adapter. Prioritize no silent writes and privacy over polished member dashboard. Open decisions: exact localized slugs, local-only vs authenticated receiver integration, canonical snapshot and delta format/version, how to prove current project state, persistence opt-in policy, translated custom role handling and supported browser matrix. Do not treat a preview/download as live application.</p>
+<h3 id="recommendation-register">Recommendation register</h3>
+<pre><code class="language-json">[
+ {&quot;id&quot;:&quot;UAIX-R03-01&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Separate Create from role/member setup&quot;,&quot;rationale&quot;:&quot;Preserve role-neutral project creation&quot;,&quot;affected_surfaces&quot;:[&quot;Setup URL Builder&quot;,&quot;Package Wizard&quot;,&quot;navigation&quot;],&quot;risk&quot;:&quot;Hidden role defaults&quot;,&quot;verification_criteria&quot;:&quot;UX01 and UX02 pass in four locales&quot;},
+ {&quot;id&quot;:&quot;UAIX-R03-02&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Context status and explicit additive review&quot;,&quot;rationale&quot;:&quot;Browser snapshot is not verified project state&quot;,&quot;affected_surfaces&quot;:[&quot;member setup&quot;,&quot;update preview&quot;],&quot;risk&quot;:&quot;False application or destructive update&quot;,&quot;verification_criteria&quot;:&quot;UX03, UX04, UX08; changed paths scoped&quot;},
+ {&quot;id&quot;:&quot;UAIX-R03-03&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Dedicated read-only work prompt page&quot;,&quot;rationale&quot;:&quot;Daily work does not enroll or grant&quot;,&quot;affected_surfaces&quot;:[&quot;composer&quot;,&quot;existing-project hub&quot;],&quot;risk&quot;:&quot;Semantic role labels only&quot;,&quot;verification_criteria&quot;:&quot;UX06, UX07, UX14 compare actual downloads&quot;},
+ {&quot;id&quot;:&quot;UAIX-R03-04&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Private local context and verified access controls&quot;,&quot;rationale&quot;:&quot;Avoid URL, cache and export disclosure&quot;,&quot;affected_surfaces&quot;:[&quot;browser storage&quot;,&quot;HTTP&quot;,&quot;download&quot;],&quot;risk&quot;:&quot;Sensitive telemetry or alternate path leak&quot;,&quot;verification_criteria&quot;:&quot;UX09 and UX12 no disclosure&quot;},
+ {&quot;id&quot;:&quot;UAIX-R03-05&quot;,&quot;priority&quot;:&quot;P1&quot;,&quot;recommendation&quot;:&quot;Accessible localized catalog and forms&quot;,&quot;rationale&quot;:&quot;Human and AI users need discoverable usable tools&quot;,&quot;affected_surfaces&quot;:[&quot;PHP rendering&quot;,&quot;translations&quot;,&quot;mobile&quot;],&quot;risk&quot;:&quot;Hydration-only invisible controls&quot;,&quot;verification_criteria&quot;:&quot;UX10 and UX11 in all locales and viewport classes&quot;}
+]
+</code></pre>
+<h2 id="sources">Sources</h2>
+<ol>
+<li>[E] GOV.UK Design System <a href="https://design-system.service.gov.uk/patterns/check-answers/">Check answers</a>: review and change pattern.</li>
+<li>[E] W3C <a href="https://www.w3.org/TR/2023/REC-WCAG22-20231005/">WCAG 2.2</a>: keyboard, focus, labels, errors and reflow requirements; target AA, not asserted compliance.</li>
+<li>[E] OWASP <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html">Authorization Cheat Sheet</a>: deny by default and check all requests.</li>
+<li>[B] Supplied UAIX brief 03, existing Setup URL Builder/Package Wizard, advanced workload/closed package facts and acceptance scenarios. Routes above are proposals, not observed live pages.</li>
+</ol>
+</main></body></html>

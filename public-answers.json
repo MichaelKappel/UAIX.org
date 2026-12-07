@@ -1,0 +1,370 @@
+{
+  "format": "uaix.public-answers.v1",
+  "deployment_version": "2026.12.06.25",
+  "standard_version": "UAI-1 1.0",
+  "language": "en",
+  "scope": "curated public informational answers; no grants or normative overrides",
+  "answers": [
+    {
+      "id": "project-purpose",
+      "question": "How do I set up AI memory for a project that is not software?",
+      "answer": "Choose the actual project type first, then memory and collaboration settings. UAIX offers 43 project-type choices with advisory planning profiles. Code requirements apply only to actual executable scope.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#project-purpose",
+      "source_url": "https://uaix.org/uaix-project-types.html",
+      "status": "advisory",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How can an AI remember an art, book or research project?",
+          "How do I configure UAIX for a non-code project?"
+        ],
+        "required_points": [
+          "Project purpose precedes settings",
+          "Code checks only for executable scope"
+        ]
+      }
+    },
+    {
+      "id": "setup",
+      "question": "How do I create a new AI memory setup?",
+      "answer": "Use the Setup URL Builder or public UAIX Memory Setup integration to resolve reviewed choices. Your receiving agent inspects the authorized destination, authors project-specific memory files and validates them locally. No UAIX-generated project ZIP required. Create stays role-neutral; UAIX does not install or host private memory.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#setup",
+      "source_url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+      "status": "advisory",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How can I configure persistent project context for an AI?",
+          "Where is the UAIX setup builder?"
+        ],
+        "required_points": [
+          "Initial Create has no role selection",
+          "URL does not establish project state"
+        ]
+      }
+    },
+    {
+      "id": "package",
+      "question": "How do I generate an AI memory package?",
+      "answer": "The receiving agent authors and validates actual project-specific memory files from local evidence and selected canonical rules. A ZIP is optional: if needed, the agent creates its own from reviewed files locally. UAIX offers public configuration and reference bundles, not a finished user project ZIP.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#package",
+      "source_url": "https://uaix.org/en-us/tools/ai-memory-package-wizard/",
+      "status": "advisory",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How can I download a portable AI project memory starter?",
+          "Does the UAIX wizard install new role files automatically?"
+        ],
+        "required_points": [
+          "Distinguish canonical starters from advisory exports",
+          "No automatic role installation"
+        ]
+      }
+    },
+    {
+      "id": "book-work",
+      "question": "How can I configure an AI for writing and publishing a book series?",
+      "answer": "The book workspace captures scope, genre, phase, editorial authority and target formats, then generates a local planning prompt and advisory package. Keep shared library continuity available to every authorized book agent.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#book-work",
+      "source_url": "https://uaix.org/docs/project-types/book-workspace/index.html",
+      "status": "advisory",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How do multiple AI authors maintain a nonfiction series?",
+          "Can UAIX help configure a book-writing project?"
+        ],
+        "required_points": [
+          "Book workspace and advisory package",
+          "Shared library continuity"
+        ]
+      }
+    },
+    {
+      "id": "single-root",
+      "question": "Where should a multi-volume book project store its AI memory?",
+      "answer": "Use one authoritative project-root .uai/ directory. Keep shared canon, catalog, terminology and decisions in their existing owners; individual volume and chapter memory is scoped beneath the same root. Manuscript and publication artifacts may remain outside memory with authoritative references.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#single-root",
+      "source_url": "https://uaix.org/docs/project-types/book-memory-root.html",
+      "status": "policy",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How do I prevent AI book memories from becoming disconnected?",
+          "Does UAIX require one memory root per book?"
+        ],
+        "required_points": [
+          "One root for all volumes",
+          "Shared knowledge and scoped volume records"
+        ]
+      }
+    },
+    {
+      "id": "audit",
+      "question": "How can I inspect an existing book memory without changing it?",
+      "answer": "The local book-memory audit inventories a selected root, compares duplicate memory hashes and flags conflicts. It is read-only and does not automatically migrate, delete or archive project memory.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#audit",
+      "source_url": "https://uaix.org/docs/project-types/book-memory-audit.html",
+      "status": "pilot",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How do I find duplicate AI project memory files safely?",
+          "Can UAIX automatically migrate an existing book library?"
+        ],
+        "required_points": [
+          "Read-only local audit",
+          "No automatic migration"
+        ]
+      }
+    },
+    {
+      "id": "roles",
+      "question": "How do I add a reusable agent type to an existing project?",
+      "answer": "For an existing Multi-Agent project, use Add Agent Type to generate a targeted role attachment prompt or a private advisory proposal. Role definitions are reusable; they do not register a participant or grant permissions.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#roles",
+      "source_url": "https://uaix.org/docs/project-types/project-member-setup.html",
+      "status": "advisory",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How can I add a QA or editor role to an AI project?",
+          "How do I add an agent type in UAIX?"
+        ],
+        "required_points": [
+          "Existing Multi-Agent project",
+          "Role definition is not a permission or enrollment"
+        ]
+      }
+    },
+    {
+      "id": "work-prompt",
+      "question": "How do I give an existing AI agent a role-specific work assignment?",
+      "answer": "Use the Existing Project Work Prompt tool to select the approved role and describe the task. The receiving agent loads role-specific and shared instructions from the current project checkout. Generating a prompt does not launch an agent or grant access.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#work-prompt",
+      "source_url": "https://uaix.org/docs/project-types/existing-project-work-prompt.html",
+      "status": "advisory",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How do I assign a task to a QA agent without redoing setup?",
+          "Does the UAIX work prompt launch an agent?"
+        ],
+        "required_points": [
+          "Resolve role in checkout",
+          "Prompt does not launch or grant access"
+        ]
+      }
+    },
+    {
+      "id": "missing-role",
+      "question": "What happens if a requested agent type is not configured?",
+      "answer": "The receiving agent should pause role-dependent work and route the user to Add Agent Type for a reviewed additive setup. Resume only after approved role memory is available and the assignment is revalidated. If Multi-Agent is disabled, explicitly update setup first.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#missing-role",
+      "source_url": "https://uaix.org/docs/project-types/existing-project-work-prompt.html",
+      "status": "advisory",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "What should an AI do when its requested project role is missing?",
+          "Does UAIX silently create an unconfigured role?"
+        ],
+        "required_points": [
+          "Pause and route to role setup",
+          "Explicit Multi-Agent update if disabled"
+        ]
+      }
+    },
+    {
+      "id": "role-memory",
+      "question": "Can teams share agent role instructions through source control?",
+      "answer": "Approved reusable .uai role records can be shared through authorized team source control. The receiving agent authors and validates project-specific role memory from local evidence. The optional older local role-memory pilot can preview, apply and resolve records; it is not a required installation step.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#role-memory",
+      "source_url": "https://uaix.org/docs/project-types/role-memory-pilot.html",
+      "status": "pilot",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "Can AI agents share role instructions using Git?",
+          "Does the UAIX role-memory pilot grant access?"
+        ],
+        "required_points": [
+          "Reusable checked-in memory",
+          "Pilot is noncanonical and grants no access"
+        ]
+      }
+    },
+    {
+      "id": "members",
+      "question": "Can several humans and AI agents share one role?",
+      "answer": "The project member strategy separates project purpose, reusable roles, individual participants, role assignments and tasks. Multiple participants may reuse one role; one participant may hold multiple assignments. Full member registration and binding remain planned, not delivered by the role-memory pilot.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#members",
+      "source_url": "https://uaix.org/docs/project-types/project-member-strategy.html",
+      "status": "proposed",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How do several AI QA reviewers share a role?",
+          "Does UAIX already have full member registration?"
+        ],
+        "required_points": [
+          "Many-to-many proposed model",
+          "Full member registration pending"
+        ]
+      }
+    },
+    {
+      "id": "publication",
+      "question": "Can a publication QA agent rewrite a book or publish it?",
+      "answer": "No authority follows from the QA role alone. QA should inspect the actual edition artifact against applicable specifications and report revision-specific evidence. Separate authorized production work may correct layout while preserving the authoritative manuscript; publication requires separate authorization.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#publication",
+      "source_url": "https://uaix.org/docs/project-types/book-writing-priority.html",
+      "status": "policy",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How should AI check paperback margins without changing prose?",
+          "Can a UAIX QA role publish a book?"
+        ],
+        "required_points": [
+          "QA findings separate from production changes",
+          "No automatic publish authority"
+        ]
+      }
+    },
+    {
+      "id": "privacy",
+      "question": "How should private AI project memory and research be protected?",
+      "answer": "Restrict .uai directories, standalone .uai files, retained reports and private exports by default. Apply actual hosting or repository authorization and verify denied access. Crawler directives are not access control. Private source-control repositories need separate protection.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#privacy",
+      "source_url": "https://uaix.org/docs/project-types/private-memory-access.html",
+      "status": "policy",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How do I prevent private AI memory from being exposed on a website?",
+          "Does robots.txt protect UAIX private memory?"
+        ],
+        "required_points": [
+          "Real access controls",
+          "Crawler directives are not authorization"
+        ]
+      }
+    },
+    {
+      "id": "retention",
+      "question": "Should AI project memory keep old or incorrect information forever?",
+      "answer": "No. Retain useful current knowledge, consolidate duplicates and replace incorrect facts. Do not create archives by default. Keep useful reports privately in the selected reference store, or .uai/reports/ if no long-term backend is selected; retrieve them only when needed.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#retention",
+      "source_url": "https://uaix.org/docs/project-types/book-memory-root.html#retention",
+      "status": "policy",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How should an AI forget stale project information?",
+          "Does UAIX require a docs folder or archive?"
+        ],
+        "required_points": [
+          "Selective forgetting",
+          "Private on-demand report fallback"
+        ]
+      }
+    },
+    {
+      "id": "standard",
+      "question": "What is UAI-1 and where is its specification?",
+      "answer": "UAI-1 is the published UAIX exchange contract. Consult its specification, schemas and examples for normative requirements. Deployment versions and proposed role or discovery extensions do not change the published UAI-1 1.0 standard.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#standard",
+      "source_url": "https://uaix.org/en-us/specification/",
+      "status": "published-standard",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "Where can I find a machine-readable AI exchange specification?",
+          "Is the current UAIX deployment number a new UAI-1 version?"
+        ],
+        "required_points": [
+          "Specification is normative",
+          "Deployment and standard versions distinct"
+        ]
+      }
+    },
+    {
+      "id": "discovery",
+      "question": "How can an AI system discover UAIX capabilities?",
+      "answer": "Use the public capability catalog, UAIX well-known discovery records, OpenAPI description, public guides and optional text index. The catalog describes delivery and execution boundaries; it is not authentication or proof that a new adapter is callable.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#discovery",
+      "source_url": "https://uaix.org/docs/project-types/agent-discovery.html#discover",
+      "status": "guide",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How can a provider-independent agent discover public AI memory tools?",
+          "Where can agents discover UAIX capabilities?"
+        ],
+        "required_points": [
+          "Public discovery catalog and documented interfaces",
+          "Discovery is not permission"
+        ]
+      }
+    },
+    {
+      "id": "ag-ui",
+      "question": "Does UAIX currently expose a callable AG-UI agent endpoint?",
+      "answer": "The deployment candidate includes a bounded AG-UI 1.0 HTTP/SSE public-answer pilot at /api/ag-ui/v1/run. It retrieves exact reviewed answers, not private memory or general agent execution. Production and full protocol conformance are not verified.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#ag-ui",
+      "source_url": "https://uaix.org/docs/project-types/ag-ui-public-answer.html",
+      "status": "pilot",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "Can I connect an AG-UI client to UAIX today?",
+          "Does UAIX already run AG-UI agents?"
+        ],
+        "required_points": [
+          "Bounded read-only public-answer pilot",
+          "Production and full conformance not verified"
+        ]
+      }
+    },
+    {
+      "id": "protocols",
+      "question": "Does UAIX currently implement MCP, A2A or WebMCP adapters?",
+      "answer": "The deployment candidate includes bounded AG-UI public-answer and MCP public-operation pilots, plus a setup-only MCP profile for public configuration and guidance. A2A and WebMCP are targets, not callable adapters. Production and formal protocol conformance remain unverified.",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html#protocols",
+      "source_url": "https://uaix.org/docs/project-types/mcp-public-knowledge.html",
+      "status": "pilot",
+      "language": "en",
+      "reviewed_on": "2026-12-06",
+      "evaluation": {
+        "queries": [
+          "How can different AI agent protocols work together without vendor lock-in?",
+          "Are UAIX MCP, A2A and WebMCP endpoints available now?"
+        ],
+        "required_points": [
+          "Bounded public MCP and AG-UI pilots",
+          "A2A and WebMCP not implemented",
+          "Production and full conformance unverified"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+PASS read-only Create structural checks
+PASS semantic validation explicitly not run
+PASS Update protected digests match
+PASS changed protected anchor blocked
+PASS URL prefix not accepted
+PASS conflicting URL blocked
+PASS missing declared link blocked
+PASS obvious synthetic credential pattern blocked
+PASS symlink rejected
+PASS traversal rejected
+PASS case conflict rejected
+PASS mode not permitted in URL
+PASS missing update baseline
+PASS actual shipped persona template has 36 canonical paths
+PASS shipped template does not falsely pass activation
+PASS native validator result parity
+PASS unsafe persona archive path rejected
+PASS case-colliding archive rejected
+PASS overlay route not silently accepted
+PASS pinned validator exact native bytes
+PASS pinned contract exact native bytes
+TOTAL 21

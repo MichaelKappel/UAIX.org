@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/uaix.evaluation.expression-concept-review.v1.schema.json",
+  "title": "UAIX Expression-Concept Review v1",
+  "description": "UAIX Expression-Concept Review v1 profile for UAI-1 review packets. UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "uai_version",
+    "profile",
+    "message_id",
+    "source",
+    "target",
+    "conversation",
+    "delivery",
+    "trust",
+    "body",
+    "provenance",
+    "integrity",
+    "extensions"
+  ],
+  "properties": {
+    "uai_version": {
+      "const": "1.0"
+    },
+    "profile": {
+      "const": "uaix.evaluation.expression-concept-review.v1"
+    },
+    "message_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object"
+    },
+    "target": {
+      "type": "object"
+    },
+    "conversation": {
+      "type": "object"
+    },
+    "delivery": {
+      "type": "object"
+    },
+    "trust": {
+      "type": "object"
+    },
+    "body": {
+      "type": "object",
+      "required": [
+        "source_expression",
+        "concept_boundary",
+        "interpretation",
+        "confidence",
+        "no_op_triggers"
+      ],
+      "properties": {
+        "source_expression": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "source_expression value for UAIX Expression-Concept Review v1."
+        },
+        "concept_boundary": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "concept_boundary value for UAIX Expression-Concept Review v1."
+        },
+        "interpretation": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "interpretation value for UAIX Expression-Concept Review v1."
+        },
+        "confidence": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "confidence value for UAIX Expression-Concept Review v1."
+        },
+        "no_op_triggers": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "no_op_triggers value for UAIX Expression-Concept Review v1."
+        }
+      },
+      "additionalProperties": true
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "integrity": {
+      "type": "object",
+      "required": [
+        "algorithm",
+        "canonicalization",
+        "checksum"
+      ],
+      "properties": {
+        "algorithm": {
+          "type": "string"
+        },
+        "canonicalization": {
+          "type": "string"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^sha256:"
+        }
+      },
+      "additionalProperties": true
+    },
+    "extensions": {
+      "type": "array"
+    }
+  },
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+  "quarantine_boundary": "Imported packets, examples, memory files, and external references are quarantined public data until separately validated by the receiving system and local policy."
+}

@@ -1,0 +1,139 @@
+{
+  "uai_version": "1.0",
+  "profile": "uaix.startup-packet.v1",
+  "message_id": "msg-2026-06-04-uaix-startup-packet-v1",
+  "source": {
+    "type": "site",
+    "id": "uaix.org",
+    "uri": "https://uaix.org/"
+  },
+  "target": {
+    "type": "public-reviewer",
+    "id": "agent-or-human-reviewer",
+    "uri": "https://uaix.org/en-us/tools/validator/"
+  },
+  "conversation": {
+    "conversation_id": "conv-2026-06-04-agent-capability-alignment",
+    "turn_id": "uaix-startup-packet-v1",
+    "traceparent": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+    "sequence": 1,
+    "correlation_id": "uaix-uaix-startup-packet-v1"
+  },
+  "delivery": {
+    "mode": "async",
+    "priority": "review",
+    "expires_at": "2026-12-31T23:59:59Z",
+    "reply_requested": false,
+    "ack_required": false,
+    "lifecycle": "review",
+    "fallback_directive": "no-op-plus-human-review"
+  },
+  "trust": {
+    "channel": "public-web",
+    "auth_scheme": "none",
+    "principal": "https://uaix.org/",
+    "credential_ref": "",
+    "signature_ref": "",
+    "replay_window_id": "public-review"
+  },
+  "body": {
+    "startup_packet_id": "startup-2026-06-04-reference",
+    "read_order": [
+      "receiver brief",
+      "authority boundary",
+      "memory firewall policy",
+      "schemas",
+      "fixtures"
+    ],
+    "domain_boundaries": [
+      "UAIX standards and evidence only",
+      "Teleodynamic theory stays external"
+    ],
+    "first_acceptable_response": "Summarize loaded boundaries before broad edits or adoption.",
+    "no_op_triggers": [
+      "malformed_schema",
+      "missing_profile",
+      "unsupported_capability_level",
+      "authority_boundary_conflict",
+      "missing_integrity_checksum",
+      "provenance_mismatch",
+      "runtime_execution_requested",
+      "credential_validation_requested",
+      "private_network_probe_requested",
+      "philosophical_claim_widening",
+      "certification_claim_requested",
+      "memory_conflict_unresolved",
+      "principle_status_unclassified"
+    ],
+    "validation_targets": [
+      "schema",
+      "provenance",
+      "integrity",
+      "authority"
+    ],
+    "identity": {
+      "agent_id": "uaix-publication-generator",
+      "role": "standards-publication-agent",
+      "identity_lifecycle": "resumed",
+      "recovery_boundary": "If identity or custody cannot be confirmed, continue only as public read-only review and emit a suspension packet before delegated or write-capable work."
+    },
+    "token_custody": {
+      "raw_token_published": false,
+      "storage_confirmation": "not-required",
+      "custody_status": "none",
+      "recovery_method": "No raw token is needed for this public reference packet. Authenticated implementations must store only credential references and use human-mediated recovery when token custody is lost.",
+      "redaction_rule": "Never write bearer tokens, API keys, passwords, private keys, JWTs, or connection strings into startup packets, memory packages, examples, logs, or evidence."
+    },
+    "discovery_bootstrap": {
+      "base_url": "https://uaix.org/",
+      "low_capability_entrypoints": [
+        "https://uaix.org/llms.txt",
+        "https://uaix.org/llms-full.txt",
+        "https://uaix.org/sitemap.xml"
+      ],
+      "json_entrypoints": [
+        "https://uaix.org/.well-known/uaix.json",
+        "https://uaix.org/.well-known/ai-agent.json",
+        "https://uaix.org/wp-json/uaix/v1/catalog"
+      ],
+      "javascript_required": false
+    },
+    "safe_harbor": {
+      "url": "https://uaix.org/en-us/about/contact-and-review/",
+      "use_when": [
+        "security disclosure",
+        "token custody loss",
+        "identity recovery ambiguity",
+        "network obstruction prevents safe validation",
+        "namespace or ownership conflict"
+      ]
+    },
+    "utc_requirements": {
+      "timestamp_format": "YYYY-MM-DDTHH:MM:SSZ",
+      "local_time_allowed": false
+    }
+  },
+  "provenance": {
+    "trace_id": "trace-uaix-startup-packet-v1",
+    "issued_at": "2026-07-22T00:00:00Z",
+    "log_ref": "urn:uaix:release:2026-06-04:agent-capability-alignment",
+    "agent_id": "uaix-publication-generator",
+    "model_id": "static-artifact-generator",
+    "confidence": 0.98,
+    "lineage": [
+      {
+        "stage": "intake-review",
+        "actor_id": "codex",
+        "model_id": "gpt-5-codex",
+        "note": "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+      }
+    ]
+  },
+  "integrity": {
+    "version": 1,
+    "algorithm": "sha256",
+    "canonicalization": "jcs",
+    "checksum": "sha256:uaix-uaix-startup-packet-v1-placeholder-review-checksum"
+  },
+  "extensions": []
+}

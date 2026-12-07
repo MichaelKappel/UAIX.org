@@ -1,0 +1,55 @@
+{
+  "profile": "uaix.local-hot-memory.overlay.v1",
+  "scope": "local-hot-memory",
+  "authority": "UAIX current local source and human instructions",
+  "path_base": "UAIX workspace root",
+  "version_authority": "../workspace.uai",
+  "entrypoints": [
+    "AGENTS.md",
+    ".uai/readme.human",
+    ".uai/startup-packet.uai"
+  ],
+  "read_order": [
+    ".uai/memory-maintenance.uai",
+    ".uai/identity.uai",
+    ".uai/world-context.uai",
+    ".uai/totem.uai",
+    ".uai/taboo.uai",
+    ".uai/talisman.uai",
+    ".uai/progress.uai",
+    ".uai/constraints.uai",
+    ".uai/coding-standards.uai",
+    ".uai/architecture.uai",
+    ".uai/file-handoff.uai",
+    ".uai/intake-outcome-ledger.uai",
+    ".uai/test-plan.uai",
+    ".uai/next-recursive-prompt.uai",
+    ".uai/report-synthesis.uai",
+    ".uai/index.uai"
+  ],
+  "focused_selection": ".uai/index.uai",
+  "protected_anchors": [
+    {
+      "path": ".uai/taboo.uai",
+      "bytes": 17443,
+      "sha256": "43d25fc9cda10bc93645d2c1a2d3162058c2e2b607730163adf10147daca977d",
+      "role": "protected-source-evidence"
+    },
+    {
+      "path": ".uai/talisman.uai",
+      "bytes": 2277,
+      "sha256": "0359b223c40a5a486dd685c0f680c5163bf5ae3a2d371de70f31374e76a89879",
+      "role": "protected-source-evidence"
+    },
+    {
+      "path": ".uai/totem.uai",
+      "bytes": 15116,
+      "sha256": "9fef7d2a555082444a833f45bc9ce0aed709cc507f240bab17b029cac16930c8",
+      "role": "protected-source-evidence"
+    }
+  ],
+  "history_routing": ".uai/long-term-memory.uai",
+  "boundary": "Retrieval projection only; no release, authorization, runtime, receiver or live-publication proof.",
+  "mutation_rule": "Refresh projections after reviewed source edits; never mutate protected sources.",
+  "configured_long_memory": "../AIWikis/wiki/uaix/matm-memory-index.md"
+}

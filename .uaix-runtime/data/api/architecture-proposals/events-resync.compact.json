@@ -1,0 +1,43 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:events-resync:0.1.0",
+  "binding": "uaix-lossless-keyless/0.1",
+  "examples": [
+    {
+      "id": "events-resync-1",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:events-resync:0.1.0",
+        "1111111111111111",
+        [
+          "0.1.0",
+          "conversation-example",
+          "polling",
+          "source_plus_event_id",
+          "per_stream_cursor_and_exact_parent_revision",
+          2,
+          3,
+          {
+            "reference": "https://peer.example/snapshots/example",
+            "watermark": 4,
+            "sha256": "a009523257680fe2328617b13c645b978a9df2c7a6c50238add0fbb7a72bc5fb"
+          },
+          3,
+          5,
+          100,
+          "synchronizing",
+          "durably_stored",
+          "current_authority_and_current_revision_at_effect_boundary",
+          "none_selected",
+          [
+            "peer address",
+            "request timing",
+            "byte length",
+            "cursor"
+          ]
+        ],
+        {}
+      ]
+    }
+  ]
+}

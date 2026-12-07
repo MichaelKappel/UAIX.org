@@ -1,0 +1,73 @@
+---
+uai: "1.0"
+type: matm-resources-observability
+title: "MATM Resources And Observability"
+project: "UAIX.org"
+status: active
+---
+
+# MATM Resources And Observability
+
+## Budget Conservation
+
+Required for budgeted execution: declare root budget dimensions for money, tokens, time, tool calls, parallelism, storage and bandwidth. Atomically reserve before admission; parent spent + in-flight reservations + child allocations + remaining cannot exceed the allocated envelope. Reserve reporting/recovery capacity. Track limits, unit/pricing provenance, estimates, measured usage and settlement uncertainty separately.
+
+A signed budget document does not prevent concurrent double spending. Runtime/provider limits enforce spend; forecasts and compile-time types do not guarantee distributed billing bounds. Unknown/billed timeouts retain reservations until reconciliation. Return unused allocation only after settlement. Budget permits spending within authorized work; it does not expand authority or remove required approvals.
+
+## Efficient Work
+
+Prefer a single agent for work that does not justify coordination overhead. Measure total task quality, latency and cost including input/output/tool/coordination spend, not hidden thinking tokens alone. Batch independent reads; reuse exact-revision evidence only while its freshness/scope remain applicable. Stop when acceptance is met; bounded retries and circuit recovery use observable progress. Model/provider changes require existing authorization and compatibility. Percentage savings and fixed stopping thresholds are hypotheses to measure, not guarantees.
+
+## Operational Evidence
+
+Separate infrastructure, dependency, protocol, task, result and autonomy status. Capture observation time/TTL in runtime evidence, scope, task/attempt/effect identity, decision/action permission, cost, pre/post checks and uncertainty. Health, delivery and logs do not establish business completion. traceparent correlates spans; it is not a cryptographic proof. Signatures/transparency logs do not prove an action occurred.
+
+Bound telemetry payloads, retention, cardinality and sampling while preserving necessary effect/security receipts. Never claim complete tracing or error capture from sampled telemetry. Recovery uses bounded backoff, circuit states and functional half-open probes; missing events require reconciliation. See roadmap M06.
+
+## Evidence Routing
+
+For original wording, review decisions and primary-source corrections, use the [reviewed report map](../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md#matm-resources-observability). Current UAIX source and these scoped decisions govern implementation.
+
+## Resource Choice And Settlement
+
+Separate participant depth/cost preferences, provider quotas and physical capacity. Distinguish estimate, expiring quote, local allocation, provider reservation, measured consumption, capture and final settlement. Escrow alone is not physical reservation. Do not hold a database lock across remote reservation. Capture timeouts, late billing and refunds need durable reconciliation; expiry does not prove zero use and a refund cannot execute twice. Checkpoints preserve observable state/dependencies, not arbitrary VM/GPU execution state; storage and suspension can cost money.
+
+## Health And Evidence Scope
+
+Track process liveness, dependency connectivity, database readiness, protocol compatibility, authenticated reads, authenticated writes, task progress and completed outcomes independently. Store observer/time/build/method/limitations in durable evidence; a signature or schema pass does not prove useful work. Distinguish refresh, sign-in, process restart and backup restore tests. Historical acceptance and network reconnection do not prove present availability or backup recovery.
+
+Measure useful completed work, recovery and unnecessary interruptions without demanding private reasoning or rewarding bypassed controls. Collector outages use bounded local buffering where permitted; record overflow and audit requirements. BLOCKED identifies a prevented check with cause, possibly a configuration defect; NOT TESTED means unexecuted, separate from unsupported. Diagnose cache drift, deployment change and authorization failure from evidence rather than assume one cause.
+
+## Engine-neutral discovery and agent interoperability
+
+Measure discovery with a fixed multilingual query corpus across engines, citation accuracy, current version, and successful tool use; minimize telemetry; no unsupported rankings or test claims. [Research section](../docs/project-types/reports/engine-neutral-discovery.html#geo).
+
+## Public answer registry and evaluation
+
+Private 36-query cross-engine benchmark and local manual scoring distinguish not_run, unavailable, no_answer and answered. Compare matched locale, query set, date and surface; report coverage, point accuracy, exact/page-only citations and routing separately. No provider account access or automated external requests.
+
+[Focused strategy](../docs/project-types/reports/answer-registry-evaluation.html#measurement).
+
+## Bounded AG-UI public answer pilot
+
+Evaluate protocol success on terminal event, not HTTP 200. Track local HTTP, schema, external SDK, browser/proxy and production separately. No synthetic ranking claims; external 36-query benchmark remains not_run.
+
+[Focused implementation strategy](../docs/project-types/reports/ag-ui-reference-pilot.html#validation).
+
+## Shared public knowledge and modern MCP reference
+
+Cross-protocol parity checks use same answer registry digest and same answer text. Distinguish local HTTP fixture results from official schema/SDK, browser/proxy, production and external discovery measures.
+
+[Focused implementation strategy](../docs/project-types/reports/mcp-public-knowledge-pilot.html#validation).
+
+## Public operation contracts — current implementation
+
+Track catalog digest and schema parity, independent HTTP regression and actual evidence; no claim of external agent or search performance.
+
+[Focused implementation report](../docs/project-types/reports/public-operation-contracts.html#verification).
+
+## Portable AI Memory Setup — current integration
+
+Record actual HTTP, URL parity, host file and readback evidence; do not report plugin installation or live ranking without proof. Public setup contract source digests, raw shard and HTTP response digests are distinct.
+
+[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#verification).

@@ -1,0 +1,25 @@
+PASS public exact bytes /downloads/uaix-advanced-persona-review-scaffold-v1.zip
+PASS public HEAD /downloads/uaix-advanced-persona-review-scaffold-v1.zip
+PASS public exact bytes /downloads/uaix-advanced-persona-review-scaffold-v1.zip.sha256
+PASS public HEAD /downloads/uaix-advanced-persona-review-scaffold-v1.zip.sha256
+PASS public exact bytes /downloads/uaix-memory-setup-skill-v0.1.2.zip
+PASS public HEAD /downloads/uaix-memory-setup-skill-v0.1.2.zip
+PASS public exact bytes /downloads/uaix-memory-setup-skill-v0.1.2.zip.sha256
+PASS public HEAD /downloads/uaix-memory-setup-skill-v0.1.2.zip.sha256
+PASS denied GET /docs/project-types/reports/advanced-persona-readiness.html
+PASS denied HEAD /docs/project-types/reports/advanced-persona-readiness.html
+PASS denied GET /docs/project-types/reports/advanced-persona-readiness-evidence/scaffold-result.json
+PASS denied HEAD /docs/project-types/reports/advanced-persona-readiness-evidence/scaffold-result.json
+PASS denied GET /docs/project-types/reports/advanced-persona-readiness-evidence/build-review-scaffold.py
+PASS denied HEAD /docs/project-types/reports/advanced-persona-readiness-evidence/build-review-scaffold.py
+PASS denied GET /.uai/persona.uai
+PASS denied HEAD /.uai/persona.uai
+PASS denied GET /.uai/constraints.uai
+PASS denied HEAD /.uai/constraints.uai
+PASS denied GET /UAIX.org-v2026.12.06.22-root-deployment.zip
+PASS denied HEAD /UAIX.org-v2026.12.06.22-root-deployment.zip
+PASS wizard readiness guide linked en-us
+PASS wizard readiness guide linked fr-fr
+PASS wizard readiness guide linked es-es
+PASS wizard readiness guide linked zh-cn
+TOTAL 24

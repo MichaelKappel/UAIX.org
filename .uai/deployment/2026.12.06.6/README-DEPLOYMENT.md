@@ -1,0 +1,3 @@
+# UAIX 2026.12.06.6 — Single-root book memory
+
+Based on 2026.12.06.5. The book workspace now provides single-root memory guidance and exports six staged records under .uai/books/intake/<profile-sha256>/. It does not modify active book memory automatically. Canonical starter ZIPs, UAI-1, protected anchors and existing project type IDs are unchanged. Previous .5 profile JSON imports are supported. Existing-project migration and canonical hierarchy validation are not implemented. No private Eviulon project content is included. Keep this full archive private; back up and stage before production root deployment. Production Apache and cache/CDN denial checks remain required. Upstream source regeneration, full browser interaction and localization remain outstanding.

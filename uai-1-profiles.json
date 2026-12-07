@@ -1,0 +1,209 @@
+{
+  "title": "UAI-1 Profile Catalog",
+  "version": "3.198.0",
+  "generated_at_utc": "2026-07-22T00:00:00Z",
+  "canonical_route": "https://uaix.org/uai-1-profiles.json",
+  "profiles": [
+    {
+      "profile_id": "uaix.ability-profile.v1",
+      "title": "UAIX Ability Profile v1",
+      "kind": "agent-capability-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.startup-packet.v1",
+      "title": "UAIX Startup Packet v1",
+      "kind": "memory-package-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.startup-packet.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.startup-packet.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.suspension-packet.v1",
+      "title": "UAIX Suspension Packet v1",
+      "kind": "memory-package-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.suspension-packet.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.suspension-packet.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.receiver-brief.v1",
+      "title": "UAIX Receiver Brief v1",
+      "kind": "memory-package-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.receiver-brief.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.receiver-brief.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.memory-firewall-policy.v1",
+      "title": "UAIX Memory Firewall Policy v1",
+      "kind": "memory-firewall-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.memory-firewall-policy.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.memory-firewall-policy.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.no-op-trigger-catalog.v1",
+      "title": "UAIX No-Op Trigger Catalog v1",
+      "kind": "no-op-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.no-op-trigger-catalog.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.no-op-trigger-catalog.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.authority-boundary.v1",
+      "title": "UAIX Authority Boundary v1",
+      "kind": "authority-boundary-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.authority-boundary.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.authority-boundary.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.conformance-evidence.v1",
+      "title": "UAIX Conformance Evidence v1",
+      "kind": "conformance-evidence-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.conformance-evidence.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.conformance-evidence.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.evaluation-packet-summary.v1",
+      "title": "UAIX Evaluation Packet Summary v1",
+      "kind": "evaluation-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation-packet-summary.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation-packet-summary.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l0.v1",
+      "title": "UAIX Ability Profile L0 v1",
+      "kind": "agent-capability-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l0.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l0.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l1.v1",
+      "title": "UAIX Ability Profile L1 v1",
+      "kind": "agent-capability-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l1.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l1.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l2.v1",
+      "title": "UAIX Ability Profile L2 v1",
+      "kind": "agent-capability-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l2.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l2.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l3.v1",
+      "title": "UAIX Ability Profile L3 v1",
+      "kind": "agent-capability-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l3.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l3.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l4.v1",
+      "title": "UAIX Ability Profile L4 v1",
+      "kind": "agent-capability-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l4.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l4.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l5.v1",
+      "title": "UAIX Ability Profile L5 v1",
+      "kind": "agent-capability-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l5.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l5.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l6.v1",
+      "title": "UAIX Ability Profile L6 v1",
+      "kind": "agent-capability-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l6.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l6.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.evaluation.expression-concept-review.v1",
+      "title": "UAIX Expression-Concept Review v1",
+      "kind": "evaluation-packet-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.expression-concept-review.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.expression-concept-review.v1",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/expression-concept-review/"
+    },
+    {
+      "profile_id": "uaix.evaluation.resource-economy-trace.v1",
+      "title": "UAIX Resource-Economy Trace v1",
+      "kind": "evaluation-packet-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.resource-economy-trace.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.resource-economy-trace.v1",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/resource-economy-trace/"
+    },
+    {
+      "profile_id": "uaix.evaluation.operator-decision.v1",
+      "title": "UAIX Operator Decision v1",
+      "kind": "evaluation-packet-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.operator-decision.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.operator-decision.v1",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/operator-decision/"
+    },
+    {
+      "profile_id": "uaix.evaluation.no-op-justification.v1",
+      "title": "UAIX No-op Justification v1",
+      "kind": "evaluation-packet-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.no-op-justification.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.no-op-justification.v1",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/no-op-justification/"
+    },
+    {
+      "profile_id": "uaix.evaluation.local-sandbox-safety-review.v1",
+      "title": "UAIX Local Sandbox Safety Review v1",
+      "kind": "evaluation-packet-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.local-sandbox-safety-review.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.local-sandbox-safety-review.v1",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/local-sandbox-safety-review/"
+    },
+    {
+      "profile_id": "uaix.evaluation.memory-ecosystem-handoff.v1",
+      "title": "UAIX Memory Ecosystem Handoff v1",
+      "kind": "evaluation-packet-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.memory-ecosystem-handoff.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.memory-ecosystem-handoff.v1",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/memory-ecosystem-handoff/"
+    },
+    {
+      "profile_id": "uaix.evaluation.de11-benchmark-summary.v1",
+      "title": "UAIX DE11 Benchmark Summary v1",
+      "kind": "evaluation-packet-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.de11-benchmark-summary.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.de11-benchmark-summary.v1",
+      "human_page": "https://uaix.org/en-us/evaluation-packets/de11-benchmark-summary/"
+    },
+    {
+      "profile_id": "uaix.package.v0.1",
+      "title": "UAIX .uaix Package Manifest Draft v0.1",
+      "kind": "package-format-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.package.v0.1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.package.v0.1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    },
+    {
+      "profile_id": "uaix.persona.v1",
+      "title": "UAIX Persona v1",
+      "kind": "persona-memory-profile",
+      "schema": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.persona.v1",
+      "example": "https://uaix.org/wp-json/uaix/v1/examples/uaix.persona.v1",
+      "human_page": "https://uaix.org/en-us/agent-capability-framework/"
+    }
+  ],
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+}

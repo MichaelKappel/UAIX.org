@@ -1,0 +1,1786 @@
+{
+  "site": {
+    "name": "UAIX",
+    "home_url": "https://uaix.org/",
+    "generated_at": "2026-07-22T00:00:00Z",
+    "runtime": "native-php"
+  },
+  "standard_family": "UAI",
+  "current_release": "UAI-1",
+  "uai_version": "1.0",
+  "release_date": "2026-06-02",
+  "package_version": "3.198.0",
+  "counts": {
+    "schemas": 63,
+    "registry": 63,
+    "examples": 63,
+    "field_registry_profiles": 61,
+    "transport_bindings": 2,
+    "trust_channels": 5,
+    "conformance_levels": 7,
+    "error_codes": 26,
+    "roadmap_priorities": 9
+  },
+  "routes": {
+    "catalog": "https://uaix.org/wp-json/uaix/v1/catalog",
+    "discovery": "https://uaix.org/wp-json/uaix/v1/discovery",
+    "schemas": "https://uaix.org/wp-json/uaix/v1/schemas",
+    "registry": "https://uaix.org/wp-json/uaix/v1/registry",
+    "field_registry": "https://uaix.org/wp-json/uaix/v1/field-registry",
+    "transport_bindings": "https://uaix.org/wp-json/uaix/v1/transport-bindings",
+    "trust_channels": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+    "conformance_levels": "https://uaix.org/wp-json/uaix/v1/conformance-levels",
+    "error_registry": "https://uaix.org/wp-json/uaix/v1/error-registry",
+    "examples": "https://uaix.org/wp-json/uaix/v1/examples",
+    "validate": "https://uaix.org/wp-json/uaix/v1/validate",
+    "adoption_kit": "https://uaix.org/wp-json/uaix/v1/adoption-kit",
+    "mock_exchange": "https://uaix.org/wp-json/uaix/v1/mock-exchange",
+    "openapi": "https://uaix.org/wp-json/uaix/v1/openapi.json",
+    "conformance_pack": "https://uaix.org/wp-json/uaix/v1/conformance-pack",
+    "roadmap": "https://uaix.org/wp-json/uaix/v1/roadmap",
+    "status": "https://uaix.org/wp-json/uaix/v1/status"
+  },
+  "discovery_contract": {
+    "canonical_namespace": "uaix/v1",
+    "compatibility_namespace": "uai/v1",
+    "immutable_artifacts": true,
+    "wordpress_runtime": false,
+    "catalog_url": "https://uaix.org/wp-json/uaix/v1/catalog",
+    "openapi_url": "https://uaix.org/wp-json/uaix/v1/openapi.json"
+  },
+  "ai_ready_web_agent_implementation_contract": {
+    "status": "published",
+    "overview_url": "https://uaix.org/en-us/ai-ready-web/",
+    "architecture_url": "https://uaix.org/en-us/ai-ready-web/architecture/",
+    "implementation_url": "https://uaix.org/en-us/ai-ready-web/implementation/",
+    "validator_url": "https://uaix.org/en-us/ai-ready-web/validator-testing/",
+    "machine_catalog_url": "https://uaix.org/wp-json/uaix/v1/catalog",
+    "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+  },
+  "problem_details": {
+    "media_type": "application/problem+json",
+    "registry_url": "https://uaix.org/wp-json/uaix/v1/error-registry",
+    "documentation_url": "https://uaix.org/en-us/tools/api-reference/"
+  },
+  "trust_metadata": {
+    "route_url": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+    "support_boundary": "Trust metadata is descriptive evidence and verifier-reference material. UAIX.org does not perform hosted credential validation, issue certification, endorse implementations, provide runtime enforcement, or make any credential stack mandatory."
+  },
+  "public_pages": {
+    "home": "https://uaix.org/en-us/",
+    "get_started": "https://uaix.org/en-us/get-started/",
+    "mission": "https://uaix.org/en-us/about/mission/",
+    "ai_memory": "https://uaix.org/en-us/ai-memory/",
+    "ai_memory_llm_wiki": "https://uaix.org/en-us/ai-memory/llm-wiki/",
+    "ai_memory_talisman_system": "https://uaix.org/en-us/ai-memory/talisman-system/",
+    "ai_memory_uai_files": "https://uaix.org/en-us/ai-memory/uai-files/",
+    "ai_memory_uaix_package_format": "https://uaix.org/en-us/ai-memory/uaix-package-format/",
+    "uai_file_memory_maintenance": "https://uaix.org/en-us/ai-memory/uai-files/memory-maintenance-uai/",
+    "uai_file_next_recursive_prompt": "https://uaix.org/en-us/ai-memory/uai-files/next-recursive-prompt-uai/",
+    "uai_file_persona": "https://uaix.org/en-us/ai-memory/uai-files/persona-uai/",
+    "advanced_persona_profile_packages": "https://uaix.org/en-us/ai-memory/uai-files/persona-uai/personality-packs/",
+    "ai_ready_web": "https://uaix.org/en-us/ai-ready-web/",
+    "ai_ready_web_seo": "https://uaix.org/en-us/ai-ready-web/search-engine-optimization/",
+    "ai_ready_web_aeo": "https://uaix.org/en-us/ai-ready-web/answer-engine-optimization/",
+    "ai_ready_web_geo": "https://uaix.org/en-us/ai-ready-web/generative-engine-optimization/",
+    "ai_ready_web_executive_audit": "https://uaix.org/en-us/ai-ready-web/executive-audit/",
+    "ai_ready_web_architecture": "https://uaix.org/en-us/ai-ready-web/architecture/",
+    "ai_ready_web_specification": "https://uaix.org/en-us/ai-ready-web/specification/",
+    "ai_ready_web_implementation": "https://uaix.org/en-us/ai-ready-web/implementation/",
+    "ai_ready_web_schemas_examples": "https://uaix.org/en-us/ai-ready-web/schemas-examples/",
+    "ai_ready_web_validator_testing": "https://uaix.org/en-us/ai-ready-web/validator-testing/",
+    "ai_ready_web_roadmap_governance": "https://uaix.org/en-us/ai-ready-web/roadmap-governance/",
+    "guides": "https://uaix.org/en-us/guides/",
+    "long_running_goal_execution_guide": "https://uaix.org/en-us/guides/long-running-goal-execution/",
+    "hierarchical_goal_memory_guide": "https://uaix.org/en-us/guides/hierarchical-goal-memory/",
+    "uaix_talisman_client_guide": "https://uaix.org/en-us/guides/uaix-talisman-client/",
+    "agent_communication_operating_model_guide": "https://uaix.org/en-us/guides/agent-communication-operating-model/",
+    "capability_adaptive_web_interaction_guide": "https://uaix.org/en-us/guides/capability-adaptive-web-interaction/",
+    "chatbot_access_guide": "https://uaix.org/en-us/guides/chatbot-access/",
+    "minimal_access_tier_guide": "https://uaix.org/en-us/guides/minimal-access-tier/",
+    "get_action_pattern_guide": "https://uaix.org/en-us/guides/get-action-pattern/",
+    "agent_capability_ladder_guide": "https://uaix.org/en-us/guides/agent-capability-ladder/",
+    "limited_browser_support_guide": "https://uaix.org/en-us/guides/limited-browser-support/",
+    "progressive_agent_access_guide": "https://uaix.org/en-us/guides/progressive-agent-access/",
+    "get_action_security_guide": "https://uaix.org/en-us/guides/get-action-security/",
+    "advanced_agent_support_guide": "https://uaix.org/en-us/guides/advanced-agent-support/",
+    "browser_and_agent_parity_guide": "https://uaix.org/en-us/guides/browser-and-agent-parity/",
+    "uaix_vs_mcp_vs_webhooks_guide": "https://uaix.org/en-us/guides/uaix-vs-mcp-vs-webhooks/",
+    "agent_consent_boundaries_guide": "https://uaix.org/en-us/guides/agent-consent-boundaries/",
+    "agentic_harnesses_uai_guide": "https://uaix.org/en-us/guides/agentic-harnesses-uai/",
+    "research_harnesses_self_learning_guide": "https://uaix.org/en-us/guides/research-harnesses-self-learning/",
+    "agent_skills_uai_1_guide": "https://uaix.org/en-us/guides/uaix-uai-1-agent-skill/",
+    "project_handoff_openai_guide": "https://uaix.org/en-us/guides/project-handoff-openai/",
+    "project_handoff_coding_agents_guide": "https://uaix.org/en-us/guides/project-handoff-coding-agents/",
+    "project_handoff_context_budget_guide": "https://uaix.org/en-us/guides/project-handoff-context-budget/",
+    "project_handoff_knowledge_graphs_guide": "https://uaix.org/en-us/guides/project-handoff-knowledge-graphs/",
+    "agent_file_handoff_guide": "https://uaix.org/en-us/guides/agent-file-handoff/",
+    "agent_compatibility_spec": "https://uaix.org/en-us/spec/",
+    "capability_adaptive_agent_interoperability_spec": "https://uaix.org/en-us/spec/capability-adaptive-agent-interoperability/",
+    "get_action_pattern_spec": "https://uaix.org/en-us/spec/get-action-pattern/",
+    "get_action_security_boundaries_spec": "https://uaix.org/en-us/spec/get-action-security-boundaries/",
+    "no_op_protocol_spec": "https://uaix.org/en-us/spec/no-op-protocol/",
+    "capability_surface_matrix_spec": "https://uaix.org/en-us/spec/capability-surface-matrix/",
+    "agent_fallbacks_spec": "https://uaix.org/en-us/spec/agent-fallbacks/",
+    "agent_executability_matrix_spec": "https://uaix.org/en-us/spec/agent-executability-matrix/",
+    "validator_rules_spec": "https://uaix.org/en-us/spec/validator-rules/",
+    "implementation_examples_spec": "https://uaix.org/en-us/spec/implementation-examples/",
+    "specification_landing": "https://uaix.org/en-us/specification/",
+    "specification": "https://uaix.org/en-us/specification/uai-1/",
+    "standards_fit": "https://uaix.org/en-us/specification/standards-fit/",
+    "project_handoff": "https://uaix.org/en-us/specification/project-handoff/",
+    "agent_file_handoff": "https://uaix.org/en-us/specification/agent-file-handoff/",
+    "agents_md_specification": "https://uaix.org/en-us/specification/agents-md/",
+    "agents_md_uai_linking_specification": "https://uaix.org/en-us/specification/agents-md-uai-linking-specification/",
+    "standards": "https://uaix.org/en-us/standards/",
+    "standards_uai_1": "https://uaix.org/en-us/standards/uai-1/",
+    "standards_spec_01": "https://uaix.org/en-us/standards/spec-01/",
+    "standards_spec_02_project_handoff": "https://uaix.org/en-us/standards/spec-02-project-handoff/",
+    "standards_spec_03_agents_md": "https://uaix.org/en-us/standards/spec-03-agents-md/",
+    "standards_spec_04_file_handoff": "https://uaix.org/en-us/standards/spec-04-file-handoff/",
+    "standards_capability_ladder": "https://uaix.org/en-us/standards/capability-ladder/",
+    "standards_low_capability_agents": "https://uaix.org/en-us/standards/low-capability-agents/",
+    "standards_advanced_agents": "https://uaix.org/en-us/standards/advanced-agents/",
+    "schemas": "https://uaix.org/en-us/schemas/",
+    "registry": "https://uaix.org/en-us/registry/",
+    "profile_uai_agent_message_v1": "https://uaix.org/en-us/registry/uai-agent-message-v1/",
+    "profile_uai_agent_ack_v1": "https://uaix.org/en-us/registry/uai-agent-ack-v1/",
+    "profile_uai_agent_task_status_v1": "https://uaix.org/en-us/registry/uai-agent-task-status-v1/",
+    "profile_uai_agent_blocker_v1": "https://uaix.org/en-us/registry/uai-agent-blocker-v1/",
+    "profile_uai_agent_memory_proposal_v1": "https://uaix.org/en-us/registry/uai-agent-memory-proposal-v1/",
+    "profile_uai_agent_handoff_v1": "https://uaix.org/en-us/registry/uai-agent-handoff-v1/",
+    "profile_uai_agent_final_report_v1": "https://uaix.org/en-us/registry/uai-agent-final-report-v1/",
+    "profile_uai_agent_correction_v1": "https://uaix.org/en-us/registry/uai-agent-correction-v1/",
+    "examples": "https://uaix.org/en-us/examples/",
+    "implementations": "https://uaix.org/en-us/implementations/",
+    "wordpress_reference": "https://uaix.org/en-us/implementations/wordpress-reference/",
+    "wordpress_publication_track": "https://uaix.org/en-us/implementations/wordpress-publication-track/",
+    "dotnet_bridge": "https://uaix.org/en-us/implementations/dotnet-bridge/",
+    "dotnet_bridge_track": "https://uaix.org/en-us/implementations/dotnet-bridge-track/",
+    "dotnet_nuget": "https://uaix.org/en-us/implementations/dotnet-nuget/",
+    "dotnet_adaptive_interoperability": "https://uaix.org/en-us/implementations/dotnet-adaptive-interoperability/",
+    "tools": "https://uaix.org/en-us/tools/",
+    "validator": "https://uaix.org/en-us/tools/validator/",
+    "api_reference": "https://uaix.org/en-us/tools/api-reference/",
+    "adoption_kit": "https://uaix.org/en-us/tools/adoption-kit/",
+    "conformance_pack": "https://uaix.org/en-us/tools/conformance-pack/",
+    "ai_memory_package_wizard": "https://uaix.org/en-us/tools/ai-memory-package-wizard/",
+    "ai_memory_setup_url_builder": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+    "uaix_agents_protocol": "https://uaix.org/en-us/tools/uaix-agents-protocol/",
+    "roadmap": "https://uaix.org/en-us/roadmap/",
+    "reports": "https://uaix.org/en-us/reports/",
+    "governance": "https://uaix.org/en-us/governance/",
+    "principles": "https://uaix.org/en-us/governance/principles/",
+    "cognitive_liberty_charter": "https://uaix.org/en-us/governance/cognitive-liberty-charter/",
+    "principles_role_guidance": "https://uaix.org/en-us/governance/principles-role-guidance/",
+    "changelog": "https://uaix.org/en-us/governance/changelog/",
+    "policy_and_security": "https://uaix.org/en-us/governance/policy-and-security/",
+    "privacy_and_data": "https://uaix.org/en-us/governance/privacy-and-data/",
+    "accessibility": "https://uaix.org/en-us/governance/accessibility/",
+    "analytics": "https://uaix.org/en-us/governance/analytics/",
+    "launch_readiness": "https://uaix.org/en-us/governance/launch-readiness/",
+    "press": "https://uaix.org/en-us/press/",
+    "news": "https://uaix.org/en-us/news/",
+    "agent-capability-framework": "https://uaix.org/en-us/agent-capability-framework/",
+    "uai-1-capability-ladder": "https://uaix.org/en-us/uai-1-capability-ladder/",
+    "uaix-teleodynamic-alignment": "https://uaix.org/en-us/uaix-teleodynamic-alignment/",
+    "ecosystem-authority-boundaries": "https://uaix.org/en-us/ecosystem-authority-boundaries/",
+    "memory-firewall": "https://uaix.org/en-us/memory-firewall/",
+    "quarantine-first-import": "https://uaix.org/en-us/quarantine-first-import/",
+    "evaluation-packet-scaffolding": "https://uaix.org/en-us/evaluation-packet-scaffolding/",
+    "evaluation-packets": "https://uaix.org/en-us/evaluation-packets/",
+    "evaluation-packets/expression-concept-review": "https://uaix.org/en-us/evaluation-packets/expression-concept-review/",
+    "evaluation-packets/resource-economy-trace": "https://uaix.org/en-us/evaluation-packets/resource-economy-trace/",
+    "evaluation-packets/operator-decision": "https://uaix.org/en-us/evaluation-packets/operator-decision/",
+    "evaluation-packets/no-op-justification": "https://uaix.org/en-us/evaluation-packets/no-op-justification/",
+    "evaluation-packets/local-sandbox-safety-review": "https://uaix.org/en-us/evaluation-packets/local-sandbox-safety-review/",
+    "evaluation-packets/memory-ecosystem-handoff": "https://uaix.org/en-us/evaluation-packets/memory-ecosystem-handoff/",
+    "evaluation-packets/de11-benchmark-summary": "https://uaix.org/en-us/evaluation-packets/de11-benchmark-summary/",
+    "limited-agent-access": "https://uaix.org/en-us/limited-agent-access/",
+    "get-action-compatibility": "https://uaix.org/en-us/get-action-compatibility/",
+    "visitor-ai-digest": "https://uaix.org/en-us/visitor-ai-digest/",
+    "uaix-disambiguation": "https://uaix.org/en-us/uaix-disambiguation/",
+    "uai-1-disambiguation": "https://uaix.org/en-us/uai-1-disambiguation/",
+    "en-us/sitemap.xml": "https://uaix.org/en-us/sitemap.xml",
+    "zh-cn/sitemap.xml": "https://uaix.org/zh-cn/sitemap.xml",
+    "fr-fr/sitemap.xml": "https://uaix.org/fr-fr/sitemap.xml",
+    "es-es/sitemap.xml": "https://uaix.org/es-es/sitemap.xml",
+    "guides/agent-communication-operating-model": "https://uaix.org/guides/agent-communication-operating-model/",
+    "guides/capability-adaptive-web-interaction": "https://uaix.org/guides/capability-adaptive-web-interaction/",
+    "guides/limited-browser-support": "https://uaix.org/guides/limited-browser-support/",
+    "guides/advanced-agent-support": "https://uaix.org/guides/advanced-agent-support/",
+    "guides/browser-and-agent-parity": "https://uaix.org/guides/browser-and-agent-parity/",
+    "guides/uaix-vs-mcp-vs-webhooks": "https://uaix.org/guides/uaix-vs-mcp-vs-webhooks/",
+    "guides/agent-consent-boundaries": "https://uaix.org/guides/agent-consent-boundaries/",
+    "standards/uai-1": "https://uaix.org/standards/uai-1/",
+    "standards/spec-01": "https://uaix.org/standards/spec-01/",
+    "standards/spec-02-project-handoff": "https://uaix.org/standards/spec-02-project-handoff/",
+    "standards/spec-03-agents-md": "https://uaix.org/standards/spec-03-agents-md/",
+    "standards/spec-04-file-handoff": "https://uaix.org/standards/spec-04-file-handoff/",
+    "standards/capability-ladder": "https://uaix.org/standards/capability-ladder/",
+    "standards/low-capability-agents": "https://uaix.org/standards/low-capability-agents/",
+    "standards/advanced-agents": "https://uaix.org/standards/advanced-agents/",
+    "schemas/index.json": "https://uaix.org/schemas/index.json",
+    "registry/uai-agent-message-v1": "https://uaix.org/registry/uai-agent-message-v1/",
+    "registry/uai-agent-ack-v1": "https://uaix.org/registry/uai-agent-ack-v1/",
+    "registry/uai-agent-task-status-v1": "https://uaix.org/registry/uai-agent-task-status-v1/",
+    "registry/uai-agent-blocker-v1": "https://uaix.org/registry/uai-agent-blocker-v1/",
+    "registry/uai-agent-memory-proposal-v1": "https://uaix.org/registry/uai-agent-memory-proposal-v1/",
+    "registry/uai-agent-handoff-v1": "https://uaix.org/registry/uai-agent-handoff-v1/",
+    "registry/uai-agent-final-report-v1": "https://uaix.org/registry/uai-agent-final-report-v1/",
+    "registry/uai-agent-correction-v1": "https://uaix.org/registry/uai-agent-correction-v1/",
+    "examples/index.json": "https://uaix.org/examples/index.json",
+    ".well-known/openapi.json": "https://uaix.org/.well-known/openapi.json",
+    "tools/ai-memory-package-wizard": "https://uaix.org/tools/ai-memory-package-wizard/",
+    "tools/ai-memory-setup-url-builder": "https://uaix.org/tools/ai-memory-setup-url-builder/"
+  },
+  "standards_surface": {
+    "specification": "https://uaix.org/en-us/specification/uai-1/",
+    "schemas": "https://uaix.org/wp-json/uaix/v1/schemas",
+    "registry": "https://uaix.org/wp-json/uaix/v1/registry",
+    "field_registry": "https://uaix.org/wp-json/uaix/v1/field-registry",
+    "transport_bindings": "https://uaix.org/wp-json/uaix/v1/transport-bindings",
+    "trust_channels": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+    "conformance_levels": "https://uaix.org/wp-json/uaix/v1/conformance-levels",
+    "error_registry": "https://uaix.org/wp-json/uaix/v1/error-registry",
+    "roadmap": "https://uaix.org/wp-json/uaix/v1/roadmap"
+  },
+  "agent_access_surface": {
+    "llms": "https://uaix.org/llms.txt",
+    "llms_full": "https://uaix.org/llms-full.txt",
+    "catalog": "https://uaix.org/wp-json/uaix/v1/catalog",
+    "discovery": "https://uaix.org/wp-json/uaix/v1/discovery",
+    "openapi": "https://uaix.org/wp-json/uaix/v1/openapi.json",
+    "schemas": "https://uaix.org/wp-json/uaix/v1/schemas",
+    "examples": "https://uaix.org/wp-json/uaix/v1/examples",
+    "lowest_safe_fallback": "https://uaix.org/en-us/guides/minimal-access-tier/",
+    "human_review": "https://uaix.org/en-us/about/contact-and-review/"
+  },
+  "agent_compatibility_surface": {
+    "capability_levels": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6"
+    ],
+    "default_when_unknown": "Downgrade to L0/L1 static or JSON fallback.",
+    "field_registry": "https://uaix.org/wp-json/uaix/v1/field-registry",
+    "conformance_levels": "https://uaix.org/wp-json/uaix/v1/conformance-levels",
+    "validator": "https://uaix.org/wp-json/uaix/v1/validate",
+    "mock_exchange": "https://uaix.org/wp-json/uaix/v1/mock-exchange",
+    "no_op_guidance": "https://uaix.org/en-us/spec/no-op-protocol/",
+    "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+  },
+  "agent_executability_matrix": {
+    "levels": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6"
+    ],
+    "public_read_methods": [
+      "GET",
+      "HEAD",
+      "OPTIONS"
+    ],
+    "review_methods": [
+      "POST"
+    ],
+    "authorization_boundary": "Published records are descriptive evidence and do not authorize execution.",
+    "fallback_url": "https://uaix.org/en-us/spec/agent-executability-matrix/"
+  },
+  "guidance": {
+    "api_reference": "https://uaix.org/en-us/tools/api-reference/",
+    "validator": "https://uaix.org/en-us/tools/validator/",
+    "mock_exchange": "https://uaix.org/en-us/tools/mock-exchange/",
+    "contact_and_review": "https://uaix.org/en-us/about/contact-and-review/"
+  },
+  "adoption_surface": {
+    "adoption_kit": "https://uaix.org/wp-json/uaix/v1/adoption-kit",
+    "validator": "https://uaix.org/wp-json/uaix/v1/validate",
+    "mock_exchange": "https://uaix.org/wp-json/uaix/v1/mock-exchange"
+  },
+  "roadmap_surface": {
+    "route_url": "https://uaix.org/wp-json/uaix/v1/roadmap",
+    "priorities": [
+      {
+        "id": "production-hardening",
+        "status": "next",
+        "title": "Production launch hardening",
+        "summary": "Keep deployment packaging, root discovery files, sitemap delivery, security headers, and launch audits aligned before wider publication.",
+        "evidence": [
+          "Launch Readiness page",
+          "scripted WordPress ZIP publishing",
+          "root robots.txt, sitemap.xml, and sitemap.html",
+          "content-type audit checks for root JSON and XML discovery assets",
+          "query-string alias redirect checks for clean locale-prefixed canonical URLs",
+          "locale-prefixed public routes",
+          "security-header baseline on WordPress-rendered responses",
+          "launch-surface audit checks for public machine routes and response headers",
+          "zh-CN rendered-route translation audit in the publish path"
+        ]
+      },
+      {
+        "id": "standards-fit",
+        "status": "current",
+        "title": "Standards-fit explanation",
+        "summary": "Explain the relationship with A2A, MCP, OpenAPI, JSON Schema, DID/VC, Trace Context, JCS, compact transfer, Problem Details, and agentic runtime harnesses without claiming replacement of those systems.",
+        "evidence": [
+          "Standards Fit page",
+          "UAI-1 protocol-fit page copy",
+          "quick chooser for UAI-1 vs MCP and UAI-1 vs A2A decisions",
+          "agentic systems architecture path that separates runtime execution, tool access, approvals, tracing, and durable UAIX evidence",
+          "adjacent-standards references",
+          "validator-backed bridge evidence examples for A2A, MCP, OpenAPI, DID/VC, and Trace Context",
+          "compact-transfer ladder and normalization rule"
+        ]
+      },
+      {
+        "id": "public-operating-layer",
+        "status": "current",
+        "title": "Public operating layer",
+        "summary": "Publish a dedicated contact-and-review path for contributor packets, change proposals, decision-trail notes, release cadence, and review intake guidance while broader issue trackers remain future work.",
+        "evidence": [
+          "Contact and Review page",
+          "References and Contributors handoff",
+          "Governance page",
+          "Changelog release discipline"
+        ]
+      },
+      {
+        "id": "project-context-handoff",
+        "status": "current",
+        "title": "Project context handoff",
+        "summary": "Publish draft AGENTS.md plus .uai portable project-memory guidance, AI Memory starter bundles, the AI Memory Package Wizard, OpenAI/Codex compatibility guidance, generated long-term pointer-ledger guidance, AGENTS.md linking and LLM Wiki comparison report material, active local file-intake guidance, a permanent report trail, required first-response guidance for new AIs, public route guidance into UAI-1 evidence, and loader/security guardrails. Keep UAIX as the evidence and handoff layer around agentic systems while hosted upload/import validation, automatic repository writes, automatic LLM Wiki sync, OpenAI adapters, trace-to-handoff exporters, SDKs, CLI tools, certification, and endorsement remain planned.",
+        "evidence": [
+          "AI Memory page",
+          "AI Memory Package Wizard page",
+          "canonical AI Memory bundle registry",
+          "package model JSON, manifest overlay JSON, generated system profiles with source-authority, evidence-ledger, conflict-resolution, risk, and rollback protocols, generated receiver briefs, generated startup packets, copy-paste file decks, exact-root long-term semantic pointer ledger files required for durable-memory configuration, readiness metadata, and canonical starter ZIP links",
+          "Project Handoff page",
+          "Using UAIX Project Handoff with OpenAI Agents and Codex guide",
+          "Agent File Handoff page",
+          "AGENTS.md .uai Linking Specification page",
+          "Guides index with an agentic system evidence path",
+          "Reports index with evidence-discipline guidance",
+          "LLM Wiki vs. UAIX Project Handoff report",
+          "LLM Wiki and UAIX Project Handoff report",
+          "Refining UAI Protocol for Agent Communication report",
+          "required first-response guidance before broad AI edits",
+          "AIWikis.org dogfood correction requiring generated packages to include active agent-file-handoff folders and a fuller .uai handoff set",
+          "public route guidance from Project Handoff into UAI-1, schemas, registry, examples, validator, Adoption Kit, Conformance Pack, Roadmap, and Changelog",
+          "launch-surface audit coverage for project-handoff, agents-md, reports, LLM Wiki report, and refining-report pages",
+          "public support boundary that separates draft repository-context files from UAI-1 conformance evidence",
+          "local intake boundary that keeps dropped files out of public production content until review",
+          "agentic-system boundary that leaves execution, tool access, approvals, tracing, interruptions, and orchestration with the chosen runtime"
+        ]
+      },
+      {
+        "id": "ai-memory-package-authoring",
+        "status": "planned",
+        "title": "Governed AI Memory package authoring",
+        "summary": "Move beyond the current guided wizard only after one canonical package object model, serializer parity, review states, provenance records, privacy gates, stale-review checks, artifact versioning, and reviewed AIWikis archive sync have implementation evidence and operations ownership.",
+        "milestones": [
+          {
+            "status": "current",
+            "title": "Guided package planning",
+            "criteria": [
+              "eight-step browser wizard over the supported bundle registry with the intake completion gate required for Agent File Handoff configuration",
+              "package model JSON, manifest overlay JSON, generated system profiles, receiver briefs, startup packets, long-term semantic pointer ledger files required for durable-memory configuration, copy-paste file decks, readiness metadata, and canonical starter ZIP links",
+              "visitor-AI digest generated from the same canonical wizard payload"
+            ]
+          },
+          {
+            "status": "next",
+            "title": "Serializer parity and review-preview hardening",
+            "criteria": [
+              "prove the same package selections produce equivalent copy-paste decks, generated local files, overlay JSON, AI digest summaries, and canonical ZIP references",
+              "make stale-review and changed-selection warnings explicit before export",
+              "keep the result as local planning output, not hosted upload/import validation"
+            ]
+          },
+          {
+            "status": "planned",
+            "title": "Managed package records",
+            "criteria": [
+              "define package-instance identifiers, review states, provenance records, privacy and redaction gates, artifact versioning, and ownership rules",
+              "publish fixtures and operations guidance before managed package records become current support",
+              "keep automatic repository writes, WordPress admin installation, SDKs, CLIs, certification, and endorsement out of current support"
+            ]
+          },
+          {
+            "status": "research-track",
+            "title": "Adapter and archive-sync experiments",
+            "criteria": [
+              "evaluate OpenAI adapter and trace-to-handoff exporter patterns only after package records have evidence",
+              "evaluate reviewed AIWikis archive-memory sync as an explicit reviewed export, not automatic bidirectional sync",
+              "keep research-track experiments out of public support language until public fixtures, ownership, and release evidence exist"
+            ]
+          }
+        ],
+        "evidence": [
+          "current AI Memory Package Wizard as guided package-planning UI",
+          "current canonical bundle registry and deterministic starter ZIP routes",
+          "current visitor-AI digest generated from the same canonical wizard payload",
+          "next serializer parity across generated files, copy-paste deck, overlay JSON, AI digest, and ZIP references",
+          "next stale-review and changed-selection warning behavior",
+          "planned package-instance model",
+          "planned serializer parity across copy-paste, ZIP, and managed records",
+          "planned review-state and provenance metadata",
+          "planned privacy and redaction gates",
+          "planned reviewed-export sync into AIWikis archive memory",
+          "planned OpenAI adapter and trace-to-handoff exporter as future compatibility work",
+          "non-claim boundary for hosted upload/import validation, automatic repository writes, SDK, CLI, certification, and endorsement"
+        ]
+      },
+      {
+        "id": "agent-file-handoff",
+        "status": "current",
+        "title": "Agent file handoff and active intake",
+        "summary": "Dogfood an AGENTS.md-triggered local active-bucket intake pattern so files supplied by humans, other AI systems, or adjacent tools become visible during normal project handoff load, regardless of prompt wording, without becoming public truth automatically; already-dispositioned files move to an archive that routine AI intake ignores.",
+        "evidence": [
+          "Agent File Handoff page",
+          "root AGENTS.md loaded-context guidance for .uai/file-handoff.uai and direct active-bucket enumeration",
+          "agent-file-handoff/Content and agent-file-handoff/Improvement active intake buckets",
+          "agent-file-handoff/Archive dead archive for already-dispositioned files",
+          "Content and Improvement directory listings as the pending-intake source of truth",
+          "Project Handoff WordPress prototype export scaffolding for portable intake/archive folders, fuller .uai package context, and no bucket-local README guidance",
+          "LlmWikis.org dogfood workspace consuming the same bucketed intake and dead archive shape"
+        ]
+      },
+      {
+        "id": "conformance-maturity",
+        "status": "next",
+        "title": "Conformance maturity",
+        "summary": "Keep the validator normalization modes, regression fixtures, canonical-hash evidence, route/cache posture, trust-boundary evidence, reader QA, result exports, and CI-ready conformance packets expanding before making broader assurance claims.",
+        "evidence": [
+          "uai.conformance.result.v1 records",
+          "conformance pack",
+          "expanded public implementation-evidence checklist covering identity, profile scope, validator evidence, machine-route/cache posture, trust and threat boundary, locale/accessibility reader QA, fixtures, release trail, and support boundary",
+          "reusable positive and negative conformance fixture pack with traceparent, DID/VC, required-field, undeclared-field, keyless-overflow, and unsupported-alias boundaries",
+          "bridge evidence pack with validated A2A, MCP, OpenAPI, DID/VC, and Trace Context mapping examples",
+          "validator workbench",
+          "current keyed, minified-keyed, and keyless validator normalization",
+          "canonical hash equivalence across keyed, minified-keyed, and keyless inputs",
+          "published keyed and keyless example payloads",
+          "future alias and binary fixture coverage"
+        ]
+      },
+      {
+        "id": "compact-transfer",
+        "status": "current",
+        "title": "Compact-transfer discipline",
+        "summary": "Keep keyless JSON tied to the field registry and normalize it back to keyed JSON before validation, hashing, signing, or public conformance evidence; future alias or binary transport formats still need fixtures.",
+        "evidence": [
+          "field-registry route",
+          "keyed and keyless examples",
+          "validator-backed keyless expansion",
+          "JCS-compatible hash over reconstituted keyed JSON"
+        ]
+      },
+      {
+        "id": "developer-handoff",
+        "status": "planned",
+        "title": "Developer handoff",
+        "summary": "Move from page-led onboarding, supported starter downloads, and guided wizard outputs toward local validation, canonical package serialization, reference adapters, trace-to-handoff exporters, reusable SDK, CLI, source-repository, hosted generator, import validator, managed package, and local harness material only after the public artifact set and maintenance model are explicit.",
+        "evidence": [
+          "AI Memory",
+          "AI Memory Package Wizard",
+          "Project Handoff",
+          "AGENTS.md .uai Linking Specification",
+          "API Reference",
+          "Adoption Kit",
+          "implementation evidence checklist",
+          "conformance fixture pack",
+          "bridge evidence pack",
+          "OpenAPI route",
+          "Conformance Pack",
+          "planned Python and TypeScript helper evaluation",
+          "planned A2A and MCP wrapper examples",
+          "planned reference adapters that map runtime harness evidence into UAI-1 records without taking over runtime execution",
+          "planned trace-to-handoff exporters and redaction lint once fixtures, ownership, and release evidence exist",
+          "planned NIST/IETF crosswalk and regulated-evidence template evaluation"
+        ]
+      }
+    ],
+    "normalization_modes": [
+      {
+        "mode": "keyed-json",
+        "status": "current",
+        "rule": "Readable keyed JSON is the reviewable source record."
+      },
+      {
+        "mode": "minified-keyed-json",
+        "status": "current",
+        "rule": "Whitespace removal does not change the normalized keyed record or canonical hash."
+      },
+      {
+        "mode": "keyless-json",
+        "status": "current",
+        "rule": "Keyless records reconstruct through the public field registry before validation, result export, and canonical hashing."
+      },
+      {
+        "mode": "alias-json",
+        "status": "planned",
+        "rule": "Alias-key transport remains future work until aliases, fixtures, normalization, and validator expectations are published."
+      },
+      {
+        "mode": "binary-envelope",
+        "status": "research-track",
+        "rule": "Binary transfer remains background exploration until encode/decode parity fixtures and public route behavior exist."
+      }
+    ]
+  },
+  "conformance_surface": {
+    "pack_url": "https://uaix.org/wp-json/uaix/v1/conformance-pack",
+    "levels_url": "https://uaix.org/wp-json/uaix/v1/conformance-levels",
+    "validator_url": "https://uaix.org/wp-json/uaix/v1/validate"
+  },
+  "bridge_evidence_surface": {
+    "runtime_bridge_available": false,
+    "support_status": "reference-evidence-only",
+    "conformance_pack": "https://uaix.org/wp-json/uaix/v1/conformance-pack",
+    "transport_bindings": "https://uaix.org/wp-json/uaix/v1/transport-bindings",
+    "trust_channels": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+    "support_boundary": "No proxy, credential verifier, or upstream bridge is provided by the native public site."
+  },
+  "reference_surface": {
+    "catalog": "https://uaix.org/wp-json/uaix/v1/catalog",
+    "openapi": "https://uaix.org/wp-json/uaix/v1/openapi.json",
+    "examples": "https://uaix.org/wp-json/uaix/v1/examples",
+    "mock_exchange": "https://uaix.org/wp-json/uaix/v1/mock-exchange"
+  },
+  "profiles": [
+    {
+      "record_code": "UAI-REGI-0001",
+      "profile_id": "uai.intent.request.v1",
+      "title": "UAI Intent Request v1",
+      "summary": "Request an explicit outcome or async task against a declared subject using the full UAI-1 envelope, trust metadata, and reviewable delivery controls.",
+      "status": "active",
+      "kind": "message-profile",
+      "compatible_profiles": [
+        "uai.intent.response.v1",
+        "uai.task.status.v1",
+        "uai.error.v1"
+      ],
+      "schema_file": "uai.intent.request.v1.schema.json",
+      "example_file": "uai.intent.request.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.intent.request.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.intent.request.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.intent.request.v1"
+    },
+    {
+      "record_code": "UAI-REGI-0002",
+      "profile_id": "uai.intent.response.v1",
+      "title": "UAI Intent Response v1",
+      "summary": "Return a direct result or accepted-task handoff for a declared request while preserving conversation continuity, trust metadata, and release-ready evidence.",
+      "status": "active",
+      "kind": "message-profile",
+      "compatible_profiles": [
+        "uai.intent.request.v1",
+        "uai.task.status.v1",
+        "uai.error.v1"
+      ],
+      "schema_file": "uai.intent.response.v1.schema.json",
+      "example_file": "uai.intent.response.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.intent.response.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.intent.response.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.intent.response.v1"
+    },
+    {
+      "record_code": "UAI-REGI-0003",
+      "profile_id": "uai.capability.statement.v1",
+      "title": "UAI Capability Statement v1",
+      "summary": "Publish capability, endpoint, security, async workflow, and extension-support metadata so adjacent systems can resolve what an implementation actually supports.",
+      "status": "active",
+      "kind": "message-profile",
+      "compatible_profiles": [
+        "uai.intent.request.v1",
+        "uai.intent.response.v1",
+        "uai.task.status.v1",
+        "uai.error.v1"
+      ],
+      "schema_file": "uai.capability.statement.v1.schema.json",
+      "example_file": "uai.capability.statement.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.capability.statement.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.capability.statement.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.capability.statement.v1"
+    },
+    {
+      "record_code": "UAI-REGI-0004",
+      "profile_id": "uai.error.v1",
+      "title": "UAI Error v1",
+      "summary": "Report validation, transport, authorization, or execution failures using a typed problem-details-style envelope with retry and path-level detail.",
+      "status": "active",
+      "kind": "message-profile",
+      "compatible_profiles": [
+        "uai.intent.request.v1",
+        "uai.intent.response.v1",
+        "uai.capability.statement.v1",
+        "uai.task.status.v1"
+      ],
+      "schema_file": "uai.error.v1.schema.json",
+      "example_file": "uai.error.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.error.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.error.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.error.v1"
+    },
+    {
+      "record_code": "UAI-REGI-0005",
+      "profile_id": "uai.conformance.result.v1",
+      "title": "UAI Conformance Result v1",
+      "summary": "Capture validator output, artifact references, and issue summaries in the same public message family so proof can travel with the release record.",
+      "status": "active",
+      "kind": "message-profile",
+      "compatible_profiles": [
+        "uai.intent.request.v1",
+        "uai.intent.response.v1",
+        "uai.capability.statement.v1",
+        "uai.error.v1",
+        "uai.task.status.v1"
+      ],
+      "schema_file": "uai.conformance.result.v1.schema.json",
+      "example_file": "uai.conformance.result.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.conformance.result.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.conformance.result.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.conformance.result.v1"
+    },
+    {
+      "record_code": "UAI-REGI-0006",
+      "profile_id": "uai.task.status.v1",
+      "title": "UAI Task Status v1",
+      "summary": "Publish long-running task state, progress, blockers, and result references so async agent work stays auditable instead of disappearing into private workflow state.",
+      "status": "active",
+      "kind": "message-profile",
+      "compatible_profiles": [
+        "uai.intent.request.v1",
+        "uai.intent.response.v1",
+        "uai.error.v1",
+        "uai.conformance.result.v1"
+      ],
+      "schema_file": "uai.task.status.v1.schema.json",
+      "example_file": "uai.task.status.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.task.status.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.task.status.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.task.status.v1"
+    },
+    {
+      "record_code": "UAI-AGENT-0001",
+      "profile_id": "uai.agent.message.v1",
+      "title": "UAI Agent Message v1",
+      "summary": "Canonical UAI-1 envelope packet for informational, directive, or query agent communication with context references, acknowledgement requirements, idempotency, correlation, and support boundaries.",
+      "status": "active",
+      "kind": "agent-communication-profile",
+      "compatible_profiles": [
+        "uai.agent.ack.v1",
+        "uai.agent.task-status.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.handoff.v1"
+      ],
+      "schema_file": "uai.agent.message.v1.schema.json",
+      "example_file": "uai.agent.message.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.agent.message.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.message.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.message.v1"
+    },
+    {
+      "record_code": "UAI-AGENT-0002",
+      "profile_id": "uai.agent.ack.v1",
+      "title": "UAI Agent Acknowledgement v1",
+      "summary": "Canonical UAI-1 envelope acknowledgement packet for receipt, parsing, validation, rejection, and acknowledgement-loop closure.",
+      "status": "active",
+      "kind": "agent-communication-profile",
+      "compatible_profiles": [
+        "uai.agent.message.v1",
+        "uai.agent.task-status.v1",
+        "uai.agent.correction.v1"
+      ],
+      "schema_file": "uai.agent.ack.v1.schema.json",
+      "example_file": "uai.agent.ack.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.agent.ack.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.ack.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.ack.v1"
+    },
+    {
+      "record_code": "UAI-AGENT-0003",
+      "profile_id": "uai.agent.task-status.v1",
+      "title": "UAI Agent Task Status v1",
+      "summary": "Canonical UAI-1 envelope status packet for task progress, current action, UTC estimates, and correlation-linked workflow evidence while execution remains outside UAIX.",
+      "status": "active",
+      "kind": "agent-communication-profile",
+      "compatible_profiles": [
+        "uai.agent.message.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.final-report.v1"
+      ],
+      "schema_file": "uai.agent.task-status.v1.schema.json",
+      "example_file": "uai.agent.task-status.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.agent.task-status.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.task-status.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.task-status.v1"
+    },
+    {
+      "record_code": "UAI-AGENT-0004",
+      "profile_id": "uai.agent.blocker.v1",
+      "title": "UAI Agent Blocker v1",
+      "summary": "Canonical UAI-1 envelope blocker packet for authorization, resource, ambiguity, system, context, unsupported-capability, validation, secret, destructive-action, or boundary-conflict review.",
+      "status": "active",
+      "kind": "agent-communication-profile",
+      "compatible_profiles": [
+        "uai.agent.message.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.handoff.v1"
+      ],
+      "schema_file": "uai.agent.blocker.v1.schema.json",
+      "example_file": "uai.agent.blocker.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.agent.blocker.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.blocker.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.blocker.v1"
+    },
+    {
+      "record_code": "UAI-AGENT-0005",
+      "profile_id": "uai.agent.memory-proposal.v1",
+      "title": "UAI Agent Memory Proposal v1",
+      "summary": "Canonical UAI-1 envelope memory proposal packet for reviewed candidate facts, source type, pending-review promotion status, secret rejection, and execution separation.",
+      "status": "active",
+      "kind": "agent-communication-profile",
+      "compatible_profiles": [
+        "uai.agent.task-status.v1",
+        "uai.agent.final-report.v1",
+        "uai.agent.correction.v1"
+      ],
+      "schema_file": "uai.agent.memory-proposal.v1.schema.json",
+      "example_file": "uai.agent.memory-proposal.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.agent.memory-proposal.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.memory-proposal.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.memory-proposal.v1"
+    },
+    {
+      "record_code": "UAI-AGENT-0006",
+      "profile_id": "uai.agent.handoff.v1",
+      "title": "UAI Agent Handoff v1",
+      "summary": "Canonical UAI-1 envelope handoff packet for task transfer, target agent, context summary, reason, exact next action, and safe delegated authorization references.",
+      "status": "active",
+      "kind": "agent-communication-profile",
+      "compatible_profiles": [
+        "uai.agent.message.v1",
+        "uai.agent.task-status.v1",
+        "uai.agent.final-report.v1"
+      ],
+      "schema_file": "uai.agent.handoff.v1.schema.json",
+      "example_file": "uai.agent.handoff.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.agent.handoff.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.handoff.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.handoff.v1"
+    },
+    {
+      "record_code": "UAI-AGENT-0007",
+      "profile_id": "uai.agent.final-report.v1",
+      "title": "UAI Agent Final Report v1",
+      "summary": "Canonical UAI-1 envelope final report packet requiring task summary, changed and new files, tests, skipped checks, blockers, risks, validation evidence, memory decisions, and exact next action.",
+      "status": "active",
+      "kind": "agent-communication-profile",
+      "compatible_profiles": [
+        "uai.agent.task-status.v1",
+        "uai.agent.memory-proposal.v1",
+        "uai.agent.handoff.v1"
+      ],
+      "schema_file": "uai.agent.final-report.v1.schema.json",
+      "example_file": "uai.agent.final-report.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.agent.final-report.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.final-report.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.final-report.v1"
+    },
+    {
+      "record_code": "UAI-AGENT-0008",
+      "profile_id": "uai.agent.correction.v1",
+      "title": "UAI Agent Correction v1",
+      "summary": "Canonical UAI-1 envelope correction packet that preserves immutable history by naming the original message, correction reason, changed summary, and corrected fields or revised payload.",
+      "status": "active",
+      "kind": "agent-communication-profile",
+      "compatible_profiles": [
+        "uai.agent.message.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.final-report.v1"
+      ],
+      "schema_file": "uai.agent.correction.v1.schema.json",
+      "example_file": "uai.agent.correction.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.agent.correction.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.correction.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.correction.v1"
+    },
+    {
+      "record_code": "UAI-CAP-0001",
+      "profile_id": "uai.capability.profile.v1",
+      "title": "UAI Capability Profile v1",
+      "summary": "Canonical UAI-1 envelope declaring a client's capability level, safe fallbacks, consent boundaries, known limits, recommended UAIX profiles, and evidence requirements.",
+      "status": "active",
+      "kind": "capability-adaptive-profile",
+      "compatible_profiles": [
+        "uai.capability.negotiation.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.final-report.v1"
+      ],
+      "schema_file": "uai.capability.profile.v1.schema.json",
+      "example_file": "uai.capability.profile.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.capability.profile.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.capability.profile.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.capability.profile.v1"
+    },
+    {
+      "record_code": "UAI-CAP-0002",
+      "profile_id": "uai.capability.negotiation.v1",
+      "title": "UAI Capability Negotiation v1",
+      "summary": "Canonical UAI-1 envelope for selecting the safest supported client level and preserving unsupported features, fallback behavior, consent boundaries, and evidence requirements.",
+      "status": "active",
+      "kind": "capability-adaptive-profile",
+      "compatible_profiles": [
+        "uai.capability.profile.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.handoff.v1"
+      ],
+      "schema_file": "uai.capability.negotiation.v1.schema.json",
+      "example_file": "uai.capability.negotiation.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.capability.negotiation.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.capability.negotiation.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.capability.negotiation.v1"
+    },
+    {
+      "record_code": "UAI-CAP-0003",
+      "profile_id": "uai.client.limited-browser.v1",
+      "title": "UAI Limited Browser Client v1",
+      "summary": "L0 client capability profile for static text, static HTML, Markdown, sitemap, llms.txt, and JSON fetch support without JavaScript, browser UI, authentication, posting, tools, memory, or coordination.",
+      "status": "active",
+      "kind": "client-capability-profile",
+      "compatible_profiles": [
+        "uai.capability.profile.v1",
+        "uai.capability.negotiation.v1"
+      ],
+      "schema_file": "uai.client.limited-browser.v1.schema.json",
+      "example_file": "uai.client.limited-browser.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.client.limited-browser.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.limited-browser.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.client.limited-browser.v1"
+    },
+    {
+      "record_code": "UAI-CAP-0004",
+      "profile_id": "uai.client.structured-fetch.v1",
+      "title": "UAI Structured Fetch Client v1",
+      "summary": "L1 client capability profile for structured static and JSON fetch with low-token machine routes and explicit no-JavaScript fallbacks.",
+      "status": "active",
+      "kind": "client-capability-profile",
+      "compatible_profiles": [
+        "uai.capability.profile.v1",
+        "uai.capability.negotiation.v1"
+      ],
+      "schema_file": "uai.client.structured-fetch.v1.schema.json",
+      "example_file": "uai.client.structured-fetch.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.client.structured-fetch.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.structured-fetch.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.client.structured-fetch.v1"
+    },
+    {
+      "record_code": "UAI-CAP-0005",
+      "profile_id": "uai.client.browser-assisted.v1",
+      "title": "UAI Browser-Assisted Client v1",
+      "summary": "L2 client capability profile for JavaScript rendering and human-visible browser assistance with parity checks and no autonomous write authority.",
+      "status": "active",
+      "kind": "client-capability-profile",
+      "compatible_profiles": [
+        "uai.capability.profile.v1",
+        "uai.capability.negotiation.v1",
+        "uai.agent.blocker.v1"
+      ],
+      "schema_file": "uai.client.browser-assisted.v1.schema.json",
+      "example_file": "uai.client.browser-assisted.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.client.browser-assisted.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.browser-assisted.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.client.browser-assisted.v1"
+    },
+    {
+      "record_code": "UAI-CAP-0006",
+      "profile_id": "uai.client.tool-agent.v1",
+      "title": "UAI Tool Agent Client v1",
+      "summary": "L3 client capability profile for tool-calling agents that can authenticate or post only with consent, idempotency, fallback, and evidence records.",
+      "status": "active",
+      "kind": "client-capability-profile",
+      "compatible_profiles": [
+        "uai.capability.profile.v1",
+        "uai.capability.negotiation.v1",
+        "uai.agent.message.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.final-report.v1"
+      ],
+      "schema_file": "uai.client.tool-agent.v1.schema.json",
+      "example_file": "uai.client.tool-agent.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.client.tool-agent.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.tool-agent.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.client.tool-agent.v1"
+    },
+    {
+      "record_code": "UAI-CAP-0007",
+      "profile_id": "uai.client.workflow-agent.v1",
+      "title": "UAI Workflow Agent Client v1",
+      "summary": "L4 client capability profile for long-running workflow agents that preserve task status, correlation, timeout, idempotency, fallback, consent, and final-report evidence.",
+      "status": "active",
+      "kind": "client-capability-profile",
+      "compatible_profiles": [
+        "uai.agent.message.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.task-status.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.final-report.v1"
+      ],
+      "schema_file": "uai.client.workflow-agent.v1.schema.json",
+      "example_file": "uai.client.workflow-agent.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.client.workflow-agent.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.workflow-agent.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.client.workflow-agent.v1"
+    },
+    {
+      "record_code": "UAI-CAP-0008",
+      "profile_id": "uai.client.multi-agent-runtime.v1",
+      "title": "UAI Multi-Agent Runtime Client v1",
+      "summary": "L5 client capability profile for external multi-agent runtimes that coordinate agents while UAIX remains the reviewed record, trust, memory, evidence, and handoff boundary.",
+      "status": "active",
+      "kind": "client-capability-profile",
+      "compatible_profiles": [
+        "uai.agent.message.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.task-status.v1",
+        "uai.agent.memory-proposal.v1",
+        "uai.agent.handoff.v1",
+        "uai.agent.final-report.v1"
+      ],
+      "schema_file": "uai.client.multi-agent-runtime.v1.schema.json",
+      "example_file": "uai.client.multi-agent-runtime.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.client.multi-agent-runtime.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.multi-agent-runtime.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.client.multi-agent-runtime.v1"
+    },
+    {
+      "record_code": "UAI-CAP-0009",
+      "profile_id": "uai.client.audited-agent-system.v1",
+      "title": "UAI Audited Agent System Client v1",
+      "summary": "L6 client capability profile for high-assurance agent systems that attach provenance, audit evidence, consent records, validator output, memory review, and final-report evidence.",
+      "status": "active",
+      "kind": "client-capability-profile",
+      "compatible_profiles": [
+        "uai.agent.message.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.task-status.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.memory-proposal.v1",
+        "uai.agent.handoff.v1",
+        "uai.agent.final-report.v1",
+        "uai.agent.correction.v1"
+      ],
+      "schema_file": "uai.client.audited-agent-system.v1.schema.json",
+      "example_file": "uai.client.audited-agent-system.v1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.client.audited-agent-system.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.audited-agent-system.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.client.audited-agent-system.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6200",
+      "profile_id": "uaix.ability-profile.v1",
+      "title": "UAIX Ability Profile v1",
+      "summary": "UAIX Ability Profile v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "agent-capability-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-ability-profile.schema.json",
+      "example_file": "uaix-ability-profile.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.ability-profile.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6201",
+      "profile_id": "uaix.startup-packet.v1",
+      "title": "UAIX Startup Packet v1",
+      "summary": "UAIX Startup Packet v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "memory-package-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-startup-packet.schema.json",
+      "example_file": "uaix-startup-packet.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.startup-packet.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.startup-packet.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.startup-packet.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6201B",
+      "profile_id": "uaix.memory-maintenance.v1",
+      "title": "UAIX Memory Maintenance v1",
+      "summary": "Universal required UAIX memory package policy for lifecycle, hot/cold boundaries, validation behavior, protected paths, and memory write safety.",
+      "status": "active",
+      "kind": "memory-package-profile",
+      "compatible_profiles": [
+        "uaix.startup-packet.v1",
+        "uaix.next-recursive-prompt.v1",
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-memory-maintenance.schema.json",
+      "example_file": "uaix-memory-maintenance.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.memory-maintenance.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.memory-maintenance.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.memory-maintenance.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6201C",
+      "profile_id": "uaix.next-recursive-prompt.v1",
+      "title": "UAIX Next Recursive Prompt v1",
+      "summary": "Derived hot-memory resume artifact. Required for agents that deal with code, automation, executable workflows, or code-like artifacts. Out of scope for agents with no code, automation, executable workflow, or code-like artifacts.",
+      "status": "active",
+      "kind": "memory-package-profile",
+      "compatible_profiles": [
+        "uaix.startup-packet.v1",
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-next-recursive-prompt.schema.json",
+      "example_file": "uaix-next-recursive-prompt.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.next-recursive-prompt.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.next-recursive-prompt.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.next-recursive-prompt.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6202",
+      "profile_id": "uaix.suspension-packet.v1",
+      "title": "UAIX Suspension Packet v1",
+      "summary": "UAIX Suspension Packet v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "memory-package-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-suspension-packet.schema.json",
+      "example_file": "uaix-suspension-packet.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.suspension-packet.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.suspension-packet.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.suspension-packet.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6203",
+      "profile_id": "uaix.receiver-brief.v1",
+      "title": "UAIX Receiver Brief v1",
+      "summary": "UAIX Receiver Brief v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "memory-package-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-receiver-brief.schema.json",
+      "example_file": "uaix-receiver-brief.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.receiver-brief.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.receiver-brief.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.receiver-brief.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6204",
+      "profile_id": "uaix.memory-firewall-policy.v1",
+      "title": "UAIX Memory Firewall Policy v1",
+      "summary": "UAIX Memory Firewall Policy v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "memory-firewall-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-memory-firewall-policy.schema.json",
+      "example_file": "uaix-memory-firewall-policy.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.memory-firewall-policy.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.memory-firewall-policy.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.memory-firewall-policy.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6205",
+      "profile_id": "uaix.no-op-trigger-catalog.v1",
+      "title": "UAIX No-Op Trigger Catalog v1",
+      "summary": "UAIX No-Op Trigger Catalog v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "no-op-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-no-op-trigger-catalog.schema.json",
+      "example_file": "uaix-no-op-trigger-catalog.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.no-op-trigger-catalog.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.no-op-trigger-catalog.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.no-op-trigger-catalog.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6206",
+      "profile_id": "uaix.authority-boundary.v1",
+      "title": "UAIX Authority Boundary v1",
+      "summary": "UAIX Authority Boundary v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "authority-boundary-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-authority-boundary.schema.json",
+      "example_file": "uaix-authority-boundary.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.authority-boundary.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.authority-boundary.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.authority-boundary.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6207",
+      "profile_id": "uaix.conformance-evidence.v1",
+      "title": "UAIX Conformance Evidence v1",
+      "summary": "UAIX Conformance Evidence v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "conformance-evidence-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-conformance-evidence.schema.json",
+      "example_file": "uaix-conformance-evidence.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.conformance-evidence.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.conformance-evidence.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.conformance-evidence.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6208",
+      "profile_id": "uaix.evaluation-packet-summary.v1",
+      "title": "UAIX Evaluation Packet Summary v1",
+      "summary": "UAIX Evaluation Packet Summary v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "evaluation-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-evaluation-packet-summary.schema.json",
+      "example_file": "uaix-evaluation-packet-summary.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.evaluation-packet-summary.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation-packet-summary.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation-packet-summary.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6209",
+      "profile_id": "uaix.ability-profile.l0.v1",
+      "title": "UAIX Ability Profile L0 v1",
+      "summary": "UAIX Ability Profile L0 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "agent-capability-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-ability-profile.schema.json",
+      "example_file": "uaix-ability-profile-l0.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.ability-profile.l0.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l0.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l0.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6210",
+      "profile_id": "uaix.ability-profile.l1.v1",
+      "title": "UAIX Ability Profile L1 v1",
+      "summary": "UAIX Ability Profile L1 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "agent-capability-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-ability-profile.schema.json",
+      "example_file": "uaix-ability-profile-l1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.ability-profile.l1.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l1.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l1.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6211",
+      "profile_id": "uaix.ability-profile.l2.v1",
+      "title": "UAIX Ability Profile L2 v1",
+      "summary": "UAIX Ability Profile L2 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "agent-capability-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-ability-profile.schema.json",
+      "example_file": "uaix-ability-profile-l2.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.ability-profile.l2.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l2.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l2.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6212",
+      "profile_id": "uaix.ability-profile.l3.v1",
+      "title": "UAIX Ability Profile L3 v1",
+      "summary": "UAIX Ability Profile L3 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "agent-capability-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-ability-profile.schema.json",
+      "example_file": "uaix-ability-profile-l3.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.ability-profile.l3.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l3.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l3.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6213",
+      "profile_id": "uaix.ability-profile.l4.v1",
+      "title": "UAIX Ability Profile L4 v1",
+      "summary": "UAIX Ability Profile L4 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "agent-capability-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-ability-profile.schema.json",
+      "example_file": "uaix-ability-profile-l4.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.ability-profile.l4.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l4.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l4.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6214",
+      "profile_id": "uaix.ability-profile.l5.v1",
+      "title": "UAIX Ability Profile L5 v1",
+      "summary": "UAIX Ability Profile L5 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "agent-capability-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-ability-profile.schema.json",
+      "example_file": "uaix-ability-profile-l5.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.ability-profile.l5.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l5.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l5.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6215",
+      "profile_id": "uaix.ability-profile.l6.v1",
+      "title": "UAIX Ability Profile L6 v1",
+      "summary": "UAIX Ability Profile L6 v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "agent-capability-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-ability-profile.schema.json",
+      "example_file": "uaix-ability-profile-l6.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.ability-profile.l6.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l6.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l6.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6216",
+      "profile_id": "uaix.evaluation.expression-concept-review.v1",
+      "title": "UAIX Expression-Concept Review v1",
+      "summary": "UAIX Expression-Concept Review v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "evaluation-packet-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-evaluation-expression-concept-review.schema.json",
+      "example_file": "uaix-evaluation-expression-concept-review.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.evaluation.expression-concept-review.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.expression-concept-review.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.expression-concept-review.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6217",
+      "profile_id": "uaix.evaluation.resource-economy-trace.v1",
+      "title": "UAIX Resource-Economy Trace v1",
+      "summary": "UAIX Resource-Economy Trace v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "evaluation-packet-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-evaluation-resource-economy-trace.schema.json",
+      "example_file": "uaix-evaluation-resource-economy-trace.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.evaluation.resource-economy-trace.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.resource-economy-trace.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.resource-economy-trace.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6218",
+      "profile_id": "uaix.evaluation.operator-decision.v1",
+      "title": "UAIX Operator Decision v1",
+      "summary": "UAIX Operator Decision v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "evaluation-packet-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-evaluation-operator-decision.schema.json",
+      "example_file": "uaix-evaluation-operator-decision.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.evaluation.operator-decision.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.operator-decision.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.operator-decision.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6219",
+      "profile_id": "uaix.evaluation.no-op-justification.v1",
+      "title": "UAIX No-op Justification v1",
+      "summary": "UAIX No-op Justification v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "evaluation-packet-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-evaluation-no-op-justification.schema.json",
+      "example_file": "uaix-evaluation-no-op-justification.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.evaluation.no-op-justification.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.no-op-justification.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.no-op-justification.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6220",
+      "profile_id": "uaix.evaluation.local-sandbox-safety-review.v1",
+      "title": "UAIX Local Sandbox Safety Review v1",
+      "summary": "UAIX Local Sandbox Safety Review v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "evaluation-packet-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-evaluation-local-sandbox-safety-review.schema.json",
+      "example_file": "uaix-evaluation-local-sandbox-safety-review.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.evaluation.local-sandbox-safety-review.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.local-sandbox-safety-review.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.local-sandbox-safety-review.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6221",
+      "profile_id": "uaix.evaluation.memory-ecosystem-handoff.v1",
+      "title": "UAIX Memory Ecosystem Handoff v1",
+      "summary": "UAIX Memory Ecosystem Handoff v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "evaluation-packet-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-evaluation-memory-ecosystem-handoff.schema.json",
+      "example_file": "uaix-evaluation-memory-ecosystem-handoff.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.evaluation.memory-ecosystem-handoff.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.memory-ecosystem-handoff.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.memory-ecosystem-handoff.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6222",
+      "profile_id": "uaix.evaluation.de11-benchmark-summary.v1",
+      "title": "UAIX DE11 Benchmark Summary v1",
+      "summary": "UAIX DE11 Benchmark Summary v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "evaluation-packet-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-evaluation-de11-benchmark-summary.schema.json",
+      "example_file": "uaix-evaluation-de11-benchmark-summary.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.evaluation.de11-benchmark-summary.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.de11-benchmark-summary.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.de11-benchmark-summary.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6223",
+      "profile_id": "uaix.package.v0.1",
+      "title": "UAIX .uaix Package Manifest Draft v0.1",
+      "summary": "UAIX .uaix Package Manifest Draft v0.1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "package-format-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-package-v0.1.schema.json",
+      "example_file": "uaix-package-v0.1.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.package.v0.1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.package.v0.1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.package.v0.1"
+    },
+    {
+      "record_code": "UAIX-ACF-6224",
+      "profile_id": "uaix.persona.v1",
+      "title": "UAIX Persona v1",
+      "summary": "UAIX Persona v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+      "status": "active",
+      "kind": "persona-memory-profile",
+      "compatible_profiles": [
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-persona.schema.json",
+      "example_file": "uaix-persona.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.persona.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.persona.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.persona.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6225",
+      "profile_id": "uaix.persona.storage-binding.v1",
+      "title": "UAIX Persona Storage Binding v1",
+      "summary": "Additive data-backed binding for Advanced Persona Profile packages where files remain the primary portable representation and normalized storage must preserve exact logical paths, roles, status, trigger state, hashes, revisions, source authority, and round-trip evidence.",
+      "status": "active",
+      "kind": "persona-memory-profile",
+      "compatible_profiles": [
+        "uaix.persona.v1",
+        "uaix.package.v0.1",
+        "uaix.no-op-trigger-catalog.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-persona-storage-binding.schema.json",
+      "example_file": "uaix-persona-storage-binding.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.persona.storage-binding.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.persona.storage-binding.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.persona.storage-binding.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6226",
+      "profile_id": "uaix.multi-agent-workload.v1",
+      "title": "UAIX Advanced Multi-Agent Workload v1",
+      "summary": "Portable workload class, stable logical identity, bounded code and task ownership, authority references, per-recipient delivery policy, coordinator fencing, database-backed NPC identity separation, offline continuity, and reviewed evidence for advanced multi-agent systems.",
+      "status": "active",
+      "kind": "multi-agent-workload-profile",
+      "compatible_profiles": [
+        "uai.agent.message.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.task-status.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.handoff.v1",
+        "uai.agent.final-report.v1",
+        "uaix.persona.storage-binding.v1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-multi-agent-workload.schema.json",
+      "example_file": "uaix-multi-agent-workload.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.multi-agent-workload.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.multi-agent-workload.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.multi-agent-workload.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6227",
+      "profile_id": "uaix.advanced-persona.receiver-readiness.v1",
+      "title": "UAIX Advanced Persona Receiver Readiness v1",
+      "summary": "Noncanonical, digest-bound manual chatbot receiver projection for one immutable Advanced Persona source package, with ordered loading, context-budget handling, rollback, fidelity, variance, and explicit non-claims kept outside the closed 31 source plus five evidence records.",
+      "status": "active",
+      "kind": "persona-memory-profile",
+      "compatible_profiles": [
+        "uaix.persona.v1",
+        "uaix.persona.storage-binding.v1",
+        "uaix.package.v0.1",
+        "uaix.authority-boundary.v1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-persona-receiver-binding.schema.json",
+      "example_file": "uaix-persona-receiver-binding.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.advanced-persona.receiver-readiness.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.advanced-persona.receiver-readiness.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.advanced-persona.receiver-readiness.v1"
+    },
+    {
+      "record_code": "UAIX-ACF-6228",
+      "profile_id": "uaix.advanced-persona.package-required-authorities.v1",
+      "title": "UAIX Advanced Persona Package Required Authorities v1",
+      "summary": "Package-specific noncanonical authority declaration binding exact bundled bytes, source URLs, media types, SHA-256 values, provenance, manifest readiness, and receiver load order without changing the universal 31 source plus five evidence record set.",
+      "status": "active",
+      "kind": "persona-memory-profile",
+      "compatible_profiles": [
+        "uaix.persona.v1",
+        "uaix.persona.storage-binding.v1",
+        "uaix.advanced-persona.receiver-readiness.v1",
+        "uaix.package.v0.1",
+        "uaix.conformance-evidence.v1"
+      ],
+      "schema_file": "uaix-advanced-persona-package-required-authorities.schema.json",
+      "example_file": "uaix-advanced-persona-package-required-authorities.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.advanced-persona.package-required-authorities.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.advanced-persona.package-required-authorities.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.advanced-persona.package-required-authorities.v1"
+    },
+    {
+      "record_code": "UAIX-SPEC-0101",
+      "profile_id": "uaix.spec-01.envelope.v1",
+      "title": "UAIX SPEC-01 Canonical Envelope v1",
+      "summary": "Publication-envelope contract for portable evidence-bearing UAIX records, including payload, evidence, redaction, trust, signature status, verification, exceptions, and warnings.",
+      "status": "active",
+      "kind": "uaix-standard-profile",
+      "compatible_profiles": [
+        "uaix.review-receipt.v1",
+        "uaix.redaction-policy.v1"
+      ],
+      "schema_file": "uai-1-envelope.schema.json",
+      "example_file": "uai-1-envelope.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.spec-01.envelope.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-01.envelope.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.spec-01.envelope.v1"
+    },
+    {
+      "record_code": "UAIX-CAPSTD-0101",
+      "profile_id": "uaix.capability-profile.v1",
+      "title": "UAIX Capability Profile v1",
+      "summary": "UAIX capability profile for declaring L0-L6 client posture, consent boundaries, fallback behavior, evidence requirements, and safe default behavior.",
+      "status": "active",
+      "kind": "uaix-standard-profile",
+      "compatible_profiles": [
+        "uaix.spec-01.envelope.v1",
+        "uaix.review-receipt.v1",
+        "uaix.redaction-policy.v1"
+      ],
+      "schema_file": "uaix-capability-profile.schema.json",
+      "example_file": "uaix-capability-profile.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.capability-profile.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.capability-profile.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.capability-profile.v1"
+    },
+    {
+      "record_code": "UAIX-CAPSTD-0102",
+      "profile_id": "uaix.capability-ladder.v1",
+      "title": "UAIX Capability Ladder v1",
+      "summary": "Machine-readable L0-L6 capability ladder with safe fallbacks, unsupported implication boundaries, and reference-only client scenarios.",
+      "status": "active",
+      "kind": "uaix-standard-profile",
+      "compatible_profiles": [
+        "uaix.spec-01.envelope.v1",
+        "uaix.review-receipt.v1",
+        "uaix.redaction-policy.v1"
+      ],
+      "schema_file": "uaix-capability-ladder.schema.json",
+      "example_file": "uaix-capability-ladder.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.capability-ladder.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.capability-ladder.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.capability-ladder.v1"
+    },
+    {
+      "record_code": "UAIX-SPEC-0201",
+      "profile_id": "uaix.spec-02.project-handoff.v1",
+      "title": "UAIX SPEC-02 Project Handoff v1",
+      "summary": "Portable project memory and custody transfer contract for humans, agents, vendors, future sessions, and reviewed runtime consumers.",
+      "status": "active",
+      "kind": "uaix-standard-profile",
+      "compatible_profiles": [
+        "uaix.spec-01.envelope.v1",
+        "uaix.review-receipt.v1",
+        "uaix.redaction-policy.v1"
+      ],
+      "schema_file": "spec-02-project-handoff.schema.json",
+      "example_file": "spec-02-project-handoff.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.spec-02.project-handoff.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-02.project-handoff.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.spec-02.project-handoff.v1"
+    },
+    {
+      "record_code": "UAIX-SPEC-0301",
+      "profile_id": "uaix.spec-03.agents-md-metadata.v1",
+      "title": "UAIX SPEC-03 AGENTS.md Metadata v1",
+      "summary": "AGENTS.md front-door metadata for canonical roots, nested instruction scope, command policy, memory loading, and safety boundaries.",
+      "status": "active",
+      "kind": "uaix-standard-profile",
+      "compatible_profiles": [
+        "uaix.spec-01.envelope.v1",
+        "uaix.review-receipt.v1",
+        "uaix.redaction-policy.v1"
+      ],
+      "schema_file": "spec-03-agents-md-metadata.schema.json",
+      "example_file": "spec-03-agents-md-metadata.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.spec-03.agents-md-metadata.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-03.agents-md-metadata.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.spec-03.agents-md-metadata.v1"
+    },
+    {
+      "record_code": "UAIX-SPEC-0401",
+      "profile_id": "uaix.spec-04.file-handoff.v1",
+      "title": "UAIX SPEC-04 File Handoff v1",
+      "summary": "Mandatory trusted-work intake contract with evidence-tested content handling, complete per-file lifecycle proof, protected-anchor evidence, and final source removal.",
+      "status": "active",
+      "kind": "uaix-standard-profile",
+      "compatible_profiles": [
+        "uaix.spec-01.envelope.v1",
+        "uaix.review-receipt.v1",
+        "uaix.redaction-policy.v1"
+      ],
+      "schema_file": "spec-04-file-handoff.schema.json",
+      "example_file": "spec-04-file-handoff.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.spec-04.file-handoff.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-04.file-handoff.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.spec-04.file-handoff.v1"
+    },
+    {
+      "record_code": "UAIX-REVIEW-0101",
+      "profile_id": "uaix.review-receipt.v1",
+      "title": "UAIX Review Receipt v1",
+      "summary": "Review receipt for inspected UAIX envelopes, checks, skipped checks, warnings, exceptions, trust decision, and local-policy result.",
+      "status": "active",
+      "kind": "uaix-standard-profile",
+      "compatible_profiles": [
+        "uaix.spec-01.envelope.v1",
+        "uaix.redaction-policy.v1"
+      ],
+      "schema_file": "uaix-review-receipt.schema.json",
+      "example_file": "uaix-review-receipt.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.review-receipt.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.review-receipt.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.review-receipt.v1"
+    },
+    {
+      "record_code": "UAIX-AUDIT-0101",
+      "profile_id": "uaix.public-safe-audit-digest.v1",
+      "title": "UAIX Public-Safe Audit Digest v1",
+      "summary": "Public-safe audit digest for evidence references, redactions, public findings, excluded private material, verification, exceptions, and warnings.",
+      "status": "active",
+      "kind": "uaix-standard-profile",
+      "compatible_profiles": [
+        "uaix.spec-01.envelope.v1",
+        "uaix.review-receipt.v1",
+        "uaix.redaction-policy.v1"
+      ],
+      "schema_file": "uaix-public-safe-audit-digest.schema.json",
+      "example_file": "uaix-public-safe-audit-digest.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.public-safe-audit-digest.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.public-safe-audit-digest.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.public-safe-audit-digest.v1"
+    },
+    {
+      "record_code": "UAIX-REDACT-0101",
+      "profile_id": "uaix.redaction-policy.v1",
+      "title": "UAIX Redaction Policy v1",
+      "summary": "Redaction policy for secret patterns, data classes, review gates, never-publish values, verification, exceptions, and warnings.",
+      "status": "active",
+      "kind": "uaix-standard-profile",
+      "compatible_profiles": [
+        "uaix.spec-01.envelope.v1",
+        "uaix.review-receipt.v1"
+      ],
+      "schema_file": "uaix-redaction-policy.schema.json",
+      "example_file": "uaix-redaction-policy.example.json",
+      "expected_status": "pass",
+      "route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.redaction-policy.v1",
+      "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.redaction-policy.v1",
+      "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.redaction-policy.v1"
+    }
+  ]
+}

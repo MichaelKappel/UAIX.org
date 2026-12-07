@@ -1,0 +1,495 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/spec/ai-ready-web-manifest.schema.json",
+  "title": "UAIX AI-Ready Web Manifest v1",
+  "description": "Public-safe manifest for a website's AI-Ready Web posture. This schema records discovery, capability, policy, evidence, and support-boundary data; it does not grant runtime authority.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profileId",
+    "version",
+    "generatedAtUtc",
+    "site",
+    "readinessProfiles",
+    "discovery",
+    "capabilities",
+    "policies",
+    "evidence",
+    "agentImplementationContract",
+    "unsupportedClaims",
+    "supportBoundary"
+  ],
+  "properties": {
+    "profileId": {
+      "const": "uaix.ai-ready-web.manifest.v1"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "generatedAtUtc": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "site": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url",
+        "canonicalLocale",
+        "ownerReviewUrl"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "canonicalLocale": {
+          "type": "string",
+          "minLength": 2
+        },
+        "ownerReviewUrl": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "readinessProfiles": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "ARW-F0",
+          "ARW-F1",
+          "ARW-F2",
+          "ARW-F3",
+          "ARW-F4"
+        ]
+      }
+    },
+    "discovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "robots",
+        "sitemap",
+        "wellKnown",
+        "routeInventory"
+      ],
+      "properties": {
+        "robots": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sitemap": {
+          "type": "string",
+          "format": "uri"
+        },
+        "wellKnown": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "llmsTxt": {
+          "type": "string",
+          "format": "uri"
+        },
+        "llmsFullTxt": {
+          "type": "string",
+          "format": "uri"
+        },
+        "routeInventory": {
+          "type": "string",
+          "format": "uri"
+        },
+        "schemas": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "publicRead",
+        "apiActions",
+        "delegatedActions",
+        "maturityRegister"
+      ],
+      "properties": {
+        "publicRead": {
+          "type": "boolean"
+        },
+        "apiActions": {
+          "type": "boolean"
+        },
+        "delegatedActions": {
+          "type": "boolean"
+        },
+        "openApi": {
+          "type": "string",
+          "format": "uri"
+        },
+        "capabilityMatrix": {
+          "type": "string",
+          "format": "uri"
+        },
+        "maturityRegister": {
+          "type": "string",
+          "format": "uri"
+        },
+        "highestSupportedProfile": {
+          "enum": [
+            "ARW-F0",
+            "ARW-F1",
+            "ARW-F2",
+            "ARW-F3",
+            "ARW-F4"
+          ]
+        },
+        "noOpBehavior": {
+          "type": "string",
+          "minLength": 8
+        }
+      }
+    },
+    "policies": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "accessibility",
+        "privacy",
+        "security",
+        "contentRights"
+      ],
+      "properties": {
+        "accessibility": {
+          "type": "string",
+          "format": "uri"
+        },
+        "privacy": {
+          "type": "string",
+          "format": "uri"
+        },
+        "security": {
+          "type": "string",
+          "format": "uri"
+        },
+        "contentRights": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requirements",
+        "readinessResult",
+        "changelog"
+      ],
+      "properties": {
+        "requirements": {
+          "type": "string",
+          "format": "uri"
+        },
+        "readinessResult": {
+          "type": "string",
+          "format": "uri"
+        },
+        "changelog": {
+          "type": "string",
+          "format": "uri"
+        },
+        "manualReview": {
+          "type": "string"
+        }
+      }
+    },
+    "agentImplementationContract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rule",
+        "applyTo",
+        "doNot"
+      ],
+      "properties": {
+        "rule": {
+          "type": "string",
+          "minLength": 40
+        },
+        "applyTo": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        },
+        "doNot": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        },
+        "expectedEvidence": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      }
+    },
+    "memoryHierarchy": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Hot, mid-term, and long-term memory boundaries. Credentials are deployment or authority material, not memory."
+    },
+    "agentSourceOfTruthOrder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order",
+        "stopRule"
+      ],
+      "properties": {
+        "order": {
+          "type": "array",
+          "minItems": 7,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        },
+        "stopRule": {
+          "type": "string",
+          "minLength": 20
+        }
+      }
+    },
+    "credentialInventory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "safeFields",
+        "redactFields",
+        "usePolicy",
+        "credentialTypes"
+      ],
+      "properties": {
+        "inventoryFile": {
+          "type": "string",
+          "minLength": 3
+        },
+        "safeFields": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        },
+        "redactFields": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        },
+        "usePolicy": {
+          "type": "string",
+          "minLength": 20
+        },
+        "credentialTypes": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "deploy",
+              "api_mcp",
+              "other_authority_material"
+            ]
+          }
+        }
+      }
+    },
+    "deployReadiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "explicitRequestRequired",
+        "orderedSteps",
+        "liveProofRequired"
+      ],
+      "properties": {
+        "explicitRequestRequired": {
+          "type": "boolean"
+        },
+        "orderedSteps": {
+          "type": "array",
+          "minItems": 10,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        },
+        "liveProofRequired": {
+          "type": "boolean"
+        }
+      }
+    },
+    "authorityRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "statusRule",
+        "requestIsNotGrant",
+        "requestTypes"
+      ],
+      "properties": {
+        "statusRule": {
+          "const": "review-pending only and applies no grants."
+        },
+        "requestIsNotGrant": {
+          "const": true
+        },
+        "requestTypes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "org_memory_search",
+              "reviewer_operator_role",
+              "retention_archive_repair_authority",
+              "paid_or_higher_tier_entitlement",
+              "deploy_authority"
+            ]
+          }
+        }
+      }
+    },
+    "liveProofSelection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonicalSelectionRule",
+        "requiredFields"
+      ],
+      "properties": {
+        "canonicalSelectionRule": {
+          "type": "string",
+          "minLength": 30
+        },
+        "requiredFields": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      }
+    },
+    "routeRendererCoverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "coverageTableRequired",
+        "tableFields"
+      ],
+      "properties": {
+        "coverageTableRequired": {
+          "const": true
+        },
+        "tableFields": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      }
+    },
+    "storageWarningContract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "thresholdsRemainingPercent",
+        "action"
+      ],
+      "properties": {
+        "thresholdsRemainingPercent": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "allOf": [
+            { "contains": { "const": 25 } },
+            { "contains": { "const": 10 } },
+            { "contains": { "const": 9 } },
+            { "contains": { "const": 8 } },
+            { "contains": { "const": 7 } },
+            { "contains": { "const": 6 } },
+            { "contains": { "const": 5 } },
+            { "contains": { "const": 4 } },
+            { "contains": { "const": 3 } },
+            { "contains": { "const": 2 } },
+            { "contains": { "const": 1 } },
+            { "contains": { "const": 0 } }
+          ]
+        },
+        "action": {
+          "type": "string",
+          "minLength": 20
+        }
+      }
+    },
+    "unsupportedClaims": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 3
+      }
+    },
+    "supportBoundary": {
+      "type": "string",
+      "minLength": 40
+    }
+  }
+}

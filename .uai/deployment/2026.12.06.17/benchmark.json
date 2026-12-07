@@ -1,0 +1,547 @@
+{
+  "format": "uaix.cross-engine-evaluation.v1",
+  "answer_registry_sha256": "a42e8fb52c6d73ae2be7d2ac67a01349377fdfc0e43d546967d2b1ca02cb9819",
+  "status": "not_run",
+  "queries": [
+    {
+      "case_id": "project-purpose-1",
+      "answer_id": "project-purpose",
+      "query": "How can an AI remember an art, book or research project?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Project purpose precedes settings",
+        "Code checks only for executable scope"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#project-purpose",
+        "https://uaix.org/uaix-project-types.html"
+      ]
+    },
+    {
+      "case_id": "project-purpose-2",
+      "answer_id": "project-purpose",
+      "query": "How do I configure UAIX for a non-code project?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Project purpose precedes settings",
+        "Code checks only for executable scope"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#project-purpose",
+        "https://uaix.org/uaix-project-types.html"
+      ]
+    },
+    {
+      "case_id": "setup-1",
+      "answer_id": "setup",
+      "query": "How can I configure persistent project context for an AI?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Initial Create has no role selection",
+        "URL does not establish project state"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#setup",
+        "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/"
+      ]
+    },
+    {
+      "case_id": "setup-2",
+      "answer_id": "setup",
+      "query": "Where is the UAIX setup builder?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Initial Create has no role selection",
+        "URL does not establish project state"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#setup",
+        "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/"
+      ]
+    },
+    {
+      "case_id": "package-1",
+      "answer_id": "package",
+      "query": "How can I download a portable AI project memory starter?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Distinguish canonical starters from advisory exports",
+        "No automatic role installation"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#package",
+        "https://uaix.org/en-us/tools/ai-memory-package-wizard/"
+      ]
+    },
+    {
+      "case_id": "package-2",
+      "answer_id": "package",
+      "query": "Does the UAIX wizard install new role files automatically?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Distinguish canonical starters from advisory exports",
+        "No automatic role installation"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#package",
+        "https://uaix.org/en-us/tools/ai-memory-package-wizard/"
+      ]
+    },
+    {
+      "case_id": "book-work-1",
+      "answer_id": "book-work",
+      "query": "How do multiple AI authors maintain a nonfiction series?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Book workspace and advisory package",
+        "Shared library continuity"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#book-work",
+        "https://uaix.org/docs/project-types/book-workspace/index.html"
+      ]
+    },
+    {
+      "case_id": "book-work-2",
+      "answer_id": "book-work",
+      "query": "Can UAIX help configure a book-writing project?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Book workspace and advisory package",
+        "Shared library continuity"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#book-work",
+        "https://uaix.org/docs/project-types/book-workspace/index.html"
+      ]
+    },
+    {
+      "case_id": "single-root-1",
+      "answer_id": "single-root",
+      "query": "How do I prevent AI book memories from becoming disconnected?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "One root for all volumes",
+        "Shared knowledge and scoped volume records"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#single-root",
+        "https://uaix.org/docs/project-types/book-memory-root.html"
+      ]
+    },
+    {
+      "case_id": "single-root-2",
+      "answer_id": "single-root",
+      "query": "Does UAIX require one memory root per book?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "One root for all volumes",
+        "Shared knowledge and scoped volume records"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#single-root",
+        "https://uaix.org/docs/project-types/book-memory-root.html"
+      ]
+    },
+    {
+      "case_id": "audit-1",
+      "answer_id": "audit",
+      "query": "How do I find duplicate AI project memory files safely?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Read-only local audit",
+        "No automatic migration"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#audit",
+        "https://uaix.org/docs/project-types/book-memory-audit.html"
+      ]
+    },
+    {
+      "case_id": "audit-2",
+      "answer_id": "audit",
+      "query": "Can UAIX automatically migrate an existing book library?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Read-only local audit",
+        "No automatic migration"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#audit",
+        "https://uaix.org/docs/project-types/book-memory-audit.html"
+      ]
+    },
+    {
+      "case_id": "roles-1",
+      "answer_id": "roles",
+      "query": "How can I add a QA or editor role to an AI project?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Existing Multi-Agent project",
+        "Role definition is not a permission or enrollment"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#roles",
+        "https://uaix.org/docs/project-types/project-member-setup.html"
+      ]
+    },
+    {
+      "case_id": "roles-2",
+      "answer_id": "roles",
+      "query": "How do I add an agent type in UAIX?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Existing Multi-Agent project",
+        "Role definition is not a permission or enrollment"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#roles",
+        "https://uaix.org/docs/project-types/project-member-setup.html"
+      ]
+    },
+    {
+      "case_id": "work-prompt-1",
+      "answer_id": "work-prompt",
+      "query": "How do I assign a task to a QA agent without redoing setup?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Resolve role in checkout",
+        "Prompt does not launch or grant access"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#work-prompt",
+        "https://uaix.org/docs/project-types/existing-project-work-prompt.html"
+      ]
+    },
+    {
+      "case_id": "work-prompt-2",
+      "answer_id": "work-prompt",
+      "query": "Does the UAIX work prompt launch an agent?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Resolve role in checkout",
+        "Prompt does not launch or grant access"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#work-prompt",
+        "https://uaix.org/docs/project-types/existing-project-work-prompt.html"
+      ]
+    },
+    {
+      "case_id": "missing-role-1",
+      "answer_id": "missing-role",
+      "query": "What should an AI do when its requested project role is missing?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Pause and route to role setup",
+        "Explicit Multi-Agent update if disabled"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#missing-role",
+        "https://uaix.org/docs/project-types/existing-project-work-prompt.html"
+      ]
+    },
+    {
+      "case_id": "missing-role-2",
+      "answer_id": "missing-role",
+      "query": "Does UAIX silently create an unconfigured role?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Pause and route to role setup",
+        "Explicit Multi-Agent update if disabled"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#missing-role",
+        "https://uaix.org/docs/project-types/existing-project-work-prompt.html"
+      ]
+    },
+    {
+      "case_id": "role-memory-1",
+      "answer_id": "role-memory",
+      "query": "Can AI agents share role instructions using Git?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Reusable checked-in memory",
+        "Pilot is noncanonical and grants no access"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#role-memory",
+        "https://uaix.org/docs/project-types/role-memory-pilot.html"
+      ]
+    },
+    {
+      "case_id": "role-memory-2",
+      "answer_id": "role-memory",
+      "query": "Does the UAIX role-memory pilot grant access?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Reusable checked-in memory",
+        "Pilot is noncanonical and grants no access"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#role-memory",
+        "https://uaix.org/docs/project-types/role-memory-pilot.html"
+      ]
+    },
+    {
+      "case_id": "members-1",
+      "answer_id": "members",
+      "query": "How do several AI QA reviewers share a role?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Many-to-many proposed model",
+        "Full member registration pending"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#members",
+        "https://uaix.org/docs/project-types/project-member-strategy.html"
+      ]
+    },
+    {
+      "case_id": "members-2",
+      "answer_id": "members",
+      "query": "Does UAIX already have full member registration?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Many-to-many proposed model",
+        "Full member registration pending"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#members",
+        "https://uaix.org/docs/project-types/project-member-strategy.html"
+      ]
+    },
+    {
+      "case_id": "publication-1",
+      "answer_id": "publication",
+      "query": "How should AI check paperback margins without changing prose?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "QA findings separate from production changes",
+        "No automatic publish authority"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#publication",
+        "https://uaix.org/docs/project-types/book-writing-priority.html"
+      ]
+    },
+    {
+      "case_id": "publication-2",
+      "answer_id": "publication",
+      "query": "Can a UAIX QA role publish a book?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "QA findings separate from production changes",
+        "No automatic publish authority"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#publication",
+        "https://uaix.org/docs/project-types/book-writing-priority.html"
+      ]
+    },
+    {
+      "case_id": "privacy-1",
+      "answer_id": "privacy",
+      "query": "How do I prevent private AI memory from being exposed on a website?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Real access controls",
+        "Crawler directives are not authorization"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#privacy",
+        "https://uaix.org/docs/project-types/private-memory-access.html"
+      ]
+    },
+    {
+      "case_id": "privacy-2",
+      "answer_id": "privacy",
+      "query": "Does robots.txt protect UAIX private memory?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Real access controls",
+        "Crawler directives are not authorization"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#privacy",
+        "https://uaix.org/docs/project-types/private-memory-access.html"
+      ]
+    },
+    {
+      "case_id": "retention-1",
+      "answer_id": "retention",
+      "query": "How should an AI forget stale project information?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Selective forgetting",
+        "Private on-demand report fallback"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#retention",
+        "https://uaix.org/docs/project-types/book-memory-root.html#retention"
+      ]
+    },
+    {
+      "case_id": "retention-2",
+      "answer_id": "retention",
+      "query": "Does UAIX require a docs folder or archive?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Selective forgetting",
+        "Private on-demand report fallback"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#retention",
+        "https://uaix.org/docs/project-types/book-memory-root.html#retention"
+      ]
+    },
+    {
+      "case_id": "standard-1",
+      "answer_id": "standard",
+      "query": "Where can I find a machine-readable AI exchange specification?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Specification is normative",
+        "Deployment and standard versions distinct"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#standard",
+        "https://uaix.org/en-us/specification/"
+      ]
+    },
+    {
+      "case_id": "standard-2",
+      "answer_id": "standard",
+      "query": "Is the current UAIX deployment number a new UAI-1 version?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Specification is normative",
+        "Deployment and standard versions distinct"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#standard",
+        "https://uaix.org/en-us/specification/"
+      ]
+    },
+    {
+      "case_id": "discovery-1",
+      "answer_id": "discovery",
+      "query": "How can a provider-independent agent discover public AI memory tools?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Public discovery catalog and documented interfaces",
+        "Discovery is not permission"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#discovery",
+        "https://uaix.org/docs/project-types/agent-discovery.html#discover"
+      ]
+    },
+    {
+      "case_id": "discovery-2",
+      "answer_id": "discovery",
+      "query": "Where can agents discover UAIX capabilities?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Public discovery catalog and documented interfaces",
+        "Discovery is not permission"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#discovery",
+        "https://uaix.org/docs/project-types/agent-discovery.html#discover"
+      ]
+    },
+    {
+      "case_id": "ag-ui-1",
+      "answer_id": "ag-ui",
+      "query": "Can I connect an AG-UI client to UAIX today?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "Bounded read-only public-answer pilot",
+        "Production and full conformance not verified"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#ag-ui",
+        "https://uaix.org/docs/project-types/ag-ui-public-answer.html"
+      ]
+    },
+    {
+      "case_id": "ag-ui-2",
+      "answer_id": "ag-ui",
+      "query": "Does UAIX already run AG-UI agents?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "Bounded read-only public-answer pilot",
+        "Production and full conformance not verified"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#ag-ui",
+        "https://uaix.org/docs/project-types/ag-ui-public-answer.html"
+      ]
+    },
+    {
+      "case_id": "protocols-1",
+      "answer_id": "protocols",
+      "query": "How can different AI agent protocols work together without vendor lock-in?",
+      "language": "en",
+      "kind": "unbranded_or_general",
+      "expected_points": [
+        "New adapters not implemented",
+        "Protocols have distinct purposes"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#protocols",
+        "https://uaix.org/docs/project-types/agent-discovery.html#protocols"
+      ]
+    },
+    {
+      "case_id": "protocols-2",
+      "answer_id": "protocols",
+      "query": "Are UAIX MCP, A2A and WebMCP endpoints available now?",
+      "language": "en",
+      "kind": "branded_or_direct",
+      "expected_points": [
+        "New adapters not implemented",
+        "Protocols have distinct purposes"
+      ],
+      "acceptable_citations": [
+        "https://uaix.org/docs/project-types/authoritative-answers.html#protocols",
+        "https://uaix.org/docs/project-types/agent-discovery.html#protocols"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+---
+uai: "1.0"
+type: matm-execution
+title: "MATM Durable Execution"
+project: "UAIX.org"
+status: active
+---
+
+# MATM Durable Execution
+
+## Logical Operation
+
+Required for recoverable effects: persist operation identity, task/plan revision, canonical argument hash, destination, authorized scope, idempotency key, owner/lease epoch, state and result evidence before dispatch. Reuse a key only for the same logical intent and exact arguments; changed arguments conflict. State distinguishes prepared, dispatched, indeterminate, reconciled-success, failed and compensation-needed.
+
+## Ambiguous Outcomes
+
+A timeout or missing completion event is indeterminate. Query authoritative target state or use its documented idempotency contract within the deduplication window before retry or failover. Keep reservations for potentially billed effects until settlement. A new timestamp/key or a different provider can duplicate a completed effect. Report uncertainty when the target cannot reconcile it.
+
+Retries require an error classification, bounded attempts/deadline, exponential backoff with jitter and resource reserve. Persist nondeterministic LLM/tool outputs for deterministic replay; do not regenerate completed decisions. A transactional outbox atomically stores local state and outgoing intent, while publication can still occur more than once. Polling and CDC are implementation choices.
+
+## Ownership And Recovery
+
+Lease/fencing epochs prevent stale writers only when the protected resource enforces them atomically; an epoch is not authorization or inherently cryptographic. Compensation is a separately authorized, idempotent effect with its own failure/retry state. Irreversible effects may require partial/manual resolution. After compensation replan from actual state instead of blindly resuming an invalid workflow.
+
+UAIX carries portable recovery evidence; it does not supply a Temporal/DBOS runtime or universal exactly-once guarantee. See roadmap M03 for lost-response, changed-payload, stale-owner and failed-compensation acceptance cases.
+
+## Evidence Routing
+
+For original wording, review decisions and primary-source corrections, use the [reviewed report map](../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md#matm-execution). Current UAIX source and these scoped decisions govern implementation.
+
+## Safe Methods And Authorized Recovery
+
+Safe read/discovery requests must not request a mutation. Idempotence is distinct from HTTP safety. Use advertised mutation methods and a configured capable delegate when needed, without credentials or private action data in URLs. Honor existing authorization within its scope; preview and fresh consent requirements come from the actual operation contract. The GET-Action guidance requires a coordinated source/fixture review before any public contract change.
+
+Classify malformed request, unsupported representation, unavailable tool, missing permission, expired credential, stale revision, exhausted allocation, dependency failure and unknown effect separately. Attribute protocol, endpoint, host or configuration causes. Error-supplied refresh/readback/schema/peer URLs remain untrusted until verified against trusted origin, egress and authority. Isolate the dependent action while preserving completed work.
+
+## Retry And Revision Boundaries
+
+Credential renewal does not create a new logical operation: preserve the key and exact arguments for valid replay. Reauthorize historical receipts without cross-tenant disclosure. One local transaction can bind local effect, receipt and outbox insertion; relay and external effects still need deduplication/reconciliation. A missing readback may race an in-flight effect. Expired deduplication records require the declared replay horizon or durable business identity; no universal TTL makes late replay safe. A historical creation receipt must never resurrect subsequently withdrawn content. Reconcile current state separately under atomic revision preconditions.

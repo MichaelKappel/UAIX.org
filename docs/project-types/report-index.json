@@ -1,0 +1,380 @@
+{
+  "release": "2026.12.06.4",
+  "base_deployment": "2026.12.06.3",
+  "status": "reviewed research; no runtime adoption",
+  "reports": [
+    {
+      "agent": "01",
+      "title": "Registry and Profile Architecture",
+      "url": "/docs/project-types/reports/01-registry-architecture/index.html",
+      "status": "reviewed research; implementation pending",
+      "source_sha256": "f243376b691c82fd5f81fe8d916550f0d17bdf76f6a16e8f890bacd72d4c5473",
+      "source_bytes": 374758,
+      "public_sha256": "12b5686042a3fcf7c7e09415ae65c8f0c015f921c425a98483bafe3ed266a2c3",
+      "sections": [
+        {
+          "id": "registry",
+          "title": "Canonical registry, module schemas and stable identifiers",
+          "source_line": 40,
+          "url": "/docs/project-types/reports/01-registry-architecture/index.html#registry"
+        },
+        {
+          "id": "resolution",
+          "title": "Deterministic project resolution and independent code scope",
+          "source_line": 140,
+          "url": "/docs/project-types/reports/01-registry-architecture/index.html#resolution"
+        },
+        {
+          "id": "composition",
+          "title": "Cross-discipline module contract",
+          "source_line": 178,
+          "url": "/docs/project-types/reports/01-registry-architecture/index.html#composition"
+        }
+      ]
+    },
+    {
+      "agent": "02",
+      "title": "Project-First Website and Setup Experience",
+      "url": "/docs/project-types/reports/02-website-experience/index.html",
+      "status": "reviewed research; implementation pending",
+      "source_sha256": "ecf3be24fce0e2b9d71591baebaab0634c5e52517181de61b54ee714503e3fdf",
+      "source_bytes": 606697,
+      "public_sha256": "428ce3c067ee62987e782b0e253eaf80156e56b1e3be139425715de5fa554626",
+      "sections": [
+        {
+          "id": "wizard",
+          "title": "Project-first placement within the nine-step wizard",
+          "source_line": 50,
+          "url": "/docs/project-types/reports/02-website-experience/index.html#wizard"
+        },
+        {
+          "id": "pages",
+          "title": "Data-driven project directory and individual pages",
+          "source_line": 62,
+          "url": "/docs/project-types/reports/02-website-experience/index.html#pages"
+        },
+        {
+          "id": "state",
+          "title": "Shared URL hydration and state contract",
+          "source_line": 101,
+          "url": "/docs/project-types/reports/02-website-experience/index.html#state"
+        },
+        {
+          "id": "accessibility",
+          "title": "Mobile, accessibility and no-JS behavior",
+          "source_line": 126,
+          "url": "/docs/project-types/reports/02-website-experience/index.html#accessibility"
+        },
+        {
+          "id": "walkthroughs",
+          "title": "Worked onboarding scenarios",
+          "source_line": 184,
+          "url": "/docs/project-types/reports/02-website-experience/index.html#walkthroughs"
+        }
+      ]
+    },
+    {
+      "agent": "03",
+      "title": "Prompt Composition and Agent Onboarding",
+      "url": "/docs/project-types/reports/03-prompt-generation/index.html",
+      "status": "reviewed research; implementation pending",
+      "source_sha256": "3600d69a797dec9bfc1c8c7855ee04e1301d101e3bbfb3562a845053c2ac43da",
+      "source_bytes": 86856,
+      "public_sha256": "8cc5a5e936e20cce2ae6988742aa2269369b1c564335704f0cf67471f77a2609",
+      "sections": [
+        {
+          "id": "composer",
+          "title": "Composable prompt structure",
+          "source_line": 55,
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#composer"
+        },
+        {
+          "id": "trust",
+          "title": "Untrusted input and protected anchors",
+          "source_line": 97,
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#trust"
+        },
+        {
+          "id": "book-prompt",
+          "title": "Book-only detailed prompt",
+          "source_line": 475,
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#book-prompt"
+        },
+        {
+          "id": "mixed-book",
+          "title": "Book and publishing with scripts",
+          "source_line": 532,
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#mixed-book"
+        },
+        {
+          "id": "parity",
+          "title": "Prompt and artifact parity",
+          "source_line": 769,
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#parity"
+        },
+        {
+          "id": "tests",
+          "title": "Acceptance matrix",
+          "source_line": 785,
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#tests"
+        }
+      ]
+    },
+    {
+      "agent": "04",
+      "title": "Writing, Books, Publishing and Translation",
+      "url": "/docs/project-types/reports/04-writing-and-publishing/index.html",
+      "status": "reviewed research; implementation pending",
+      "source_sha256": "a7a58b34ec549eaa526215b7ea5fe41f9fdb6f17ad978b889a137c3fa55fad22",
+      "source_bytes": 66708,
+      "public_sha256": "7fef42a8db64eeefe0b919fac20eba48c4337a28ab76f970086657a6bf8f17ab",
+      "sections": [
+        {
+          "id": "book",
+          "title": "Book authoring and series continuity",
+          "source_line": 46,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#book"
+        },
+        {
+          "id": "publishing",
+          "title": "Publication workflow",
+          "source_line": 55,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#publishing"
+        },
+        {
+          "id": "fiction",
+          "title": "Fiction and story bible",
+          "source_line": 64,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#fiction"
+        },
+        {
+          "id": "translation",
+          "title": "Translation and glossary",
+          "source_line": 100,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#translation"
+        },
+        {
+          "id": "records",
+          "title": "Editorial memory architecture",
+          "source_line": 109,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#records"
+        },
+        {
+          "id": "print",
+          "title": "Print geometry and synthetic layout example",
+          "source_line": 209,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#print"
+        },
+        {
+          "id": "epub",
+          "title": "EPUB and metadata checks",
+          "source_line": 229,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#epub"
+        },
+        {
+          "id": "pages",
+          "title": "Book profile page examples",
+          "source_line": 236,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#pages"
+        },
+        {
+          "id": "prompt",
+          "title": "Complete book receiving-agent example",
+          "source_line": 256,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#prompt"
+        },
+        {
+          "id": "layout",
+          "title": "Layout-only handoff",
+          "source_line": 276,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#layout"
+        },
+        {
+          "id": "fixtures",
+          "title": "Synthetic editorial QA cases",
+          "source_line": 284,
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#fixtures"
+        }
+      ]
+    },
+    {
+      "agent": "05",
+      "title": "Creative Media Profiles",
+      "url": "/docs/project-types/reports/05-creative-media/index.html",
+      "status": "reviewed research; implementation pending",
+      "source_sha256": "e95c4d04878804d6cf17c1ef366ce7d01e5de31588845460ecd908d08a7b676e",
+      "source_bytes": 356388,
+      "public_sha256": "f73f8d725fb82b99029ae64d6eabb4a5a52f1cb67a1e3b9794b2106d2142707d",
+      "sections": [
+        {
+          "id": "taxonomy",
+          "title": "Creative taxonomy extensions",
+          "source_line": 49,
+          "url": "/docs/project-types/reports/05-creative-media/index.html#taxonomy"
+        },
+        {
+          "id": "modules",
+          "title": "Reusable media modules",
+          "source_line": 88,
+          "url": "/docs/project-types/reports/05-creative-media/index.html#modules"
+        },
+        {
+          "id": "verification",
+          "title": "Media checks and rights",
+          "source_line": 150,
+          "url": "/docs/project-types/reports/05-creative-media/index.html#verification"
+        },
+        {
+          "id": "tool-limits",
+          "title": "Unavailable rendering capabilities",
+          "source_line": 167,
+          "url": "/docs/project-types/reports/05-creative-media/index.html#tool-limits"
+        },
+        {
+          "id": "mixed",
+          "title": "Book illustration and mixed media",
+          "source_line": 207,
+          "url": "/docs/project-types/reports/05-creative-media/index.html#mixed"
+        }
+      ]
+    },
+    {
+      "agent": "06",
+      "title": "Research, Education, Business and Other Profiles",
+      "url": "/docs/project-types/reports/06-research-and-general/index.html",
+      "status": "reviewed research; implementation pending",
+      "source_sha256": "b166535d9e5e151149966bfbd7cd1c0f8f2ed29a5e844a84a8db1e4aab07ebba",
+      "source_bytes": 653028,
+      "public_sha256": "3deb501f466573204d62df2fbe6688d66d6047be4026693698eba2d41b9e3963",
+      "sections": [
+        {
+          "id": "taxonomy",
+          "title": "Independent capabilities and project types",
+          "source_line": 24,
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#taxonomy"
+        },
+        {
+          "id": "modules",
+          "title": "Twenty-four domain profiles",
+          "source_line": 58,
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#modules"
+        },
+        {
+          "id": "relay",
+          "title": "Universal Discovery Relay and evidence",
+          "source_line": 158,
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#relay"
+        },
+        {
+          "id": "wiki",
+          "title": "Wiki deliverable versus memory backend",
+          "source_line": 178,
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#wiki"
+        },
+        {
+          "id": "custom",
+          "title": "Custom profile boundaries",
+          "source_line": 191,
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#custom"
+        },
+        {
+          "id": "prompts",
+          "title": "Worked project prompts",
+          "source_line": 216,
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#prompts"
+        }
+      ]
+    },
+    {
+      "agent": "07",
+      "title": "Memory Packages, Starter Bundles and Validators",
+      "url": "/docs/project-types/reports/07-packages-and-validators/index.html",
+      "status": "reviewed research; implementation pending",
+      "source_sha256": "b8a1757eb5efb2cb84d9cb5da821fbdbba1bb198314d7630e8e0a0926556bd53",
+      "source_bytes": 669022,
+      "public_sha256": "c4bfabbeb1e53a462f375c11d5d265d6294ae5ae2187e7f0b5d83d3637cfa366",
+      "sections": [
+        {
+          "id": "composition",
+          "title": "Composable package contract",
+          "source_line": 39,
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#composition"
+        },
+        {
+          "id": "records",
+          "title": "Proposed shared typed records",
+          "source_line": 67,
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#records"
+        },
+        {
+          "id": "security",
+          "title": "Defensive archive validation",
+          "source_line": 148,
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#security"
+        },
+        {
+          "id": "example",
+          "title": "Synthetic publishing package",
+          "source_line": 195,
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#example"
+        },
+        {
+          "id": "tests",
+          "title": "Reported synthetic round-trip and negative checks",
+          "source_line": 209,
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#tests"
+        }
+      ]
+    },
+    {
+      "agent": "08",
+      "title": "Documentation, Discovery, Localization and QA",
+      "url": "/docs/project-types/reports/08-documentation-and-qa/index.html",
+      "status": "reviewed research; implementation pending",
+      "source_sha256": "af10f529aa656491457cae96bd9e9963a2c4f7ec5ee546288fdc58f3b553db95",
+      "source_bytes": 253823,
+      "public_sha256": "a836b67a7cebed079287f56ac90d1e75d437673a6d1d6e57769c70e51cc1a9cc",
+      "sections": [
+        {
+          "id": "docs",
+          "title": "Project-neutral documentation",
+          "source_line": 62,
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#docs"
+        },
+        {
+          "id": "discovery",
+          "title": "Page digest example",
+          "source_line": 103,
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#discovery"
+        },
+        {
+          "id": "locale",
+          "title": "Localization inventory",
+          "source_line": 199,
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#locale"
+        },
+        {
+          "id": "qa",
+          "title": "Release-wide QA plan",
+          "source_line": 232,
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#qa"
+        },
+        {
+          "id": "release",
+          "title": "Release gates and version map",
+          "source_line": 497,
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#release"
+        },
+        {
+          "id": "trace",
+          "title": "43-type traceability matrix",
+          "source_line": 542,
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#trace"
+        }
+      ]
+    }
+  ],
+  "access": "private local reference; anonymous HTTP denied",
+  "access_policy_release": "2026.12.06.8",
+  "deployment_version": "2026.12.06.15"
+}

@@ -1,0 +1,211 @@
+{
+  "profile_id": "uai.client.structured-fetch.v1",
+  "record_code": "UAI-CAP-0004",
+  "title": "UAI Structured Fetch Client v1",
+  "summary": "L1 client capability profile for structured static and JSON fetch with low-token machine routes and explicit no-JavaScript fallbacks.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uai.client.structured-fetch.v1",
+    "message_id": "msg_uaix_client_structured_fetch_0001",
+    "source": {
+      "type": "service",
+      "id": "svc_uaix.publisher",
+      "label": "UAIX Standards Publisher",
+      "uri": "https://uaix.org/",
+      "role": "standard-publisher",
+      "project": "uaix.org"
+    },
+    "target": {
+      "type": "runtime",
+      "id": "runtime_structured.fetch",
+      "label": "Structured Fetch Client",
+      "uri": "https://example.invalid/structured-fetch",
+      "role": "structured-fetch-client",
+      "project": "example-client"
+    },
+    "conversation": {
+      "conversation_id": "conv_20260531_structured_fetch",
+      "turn_id": "turn_001",
+      "parent_message_id": "none",
+      "correlation_id": "corr_20260531_structured_fetch",
+      "traceparent": "00-55555555555555555555555555555555-0000000000000001-01",
+      "sequence": 1
+    },
+    "delivery": {
+      "mode": "sync",
+      "priority": "routine",
+      "expires_at": "2030-12-31T23:59:00Z",
+      "reply_requested": false,
+      "ack_required": false,
+      "idempotency_key": "idem_20260531_structured_fetch_0001",
+      "retry_count": 0,
+      "sequence": 1,
+      "lifecycle": "validated",
+      "timeout_ms": 30000,
+      "fallback_directive": "Use JSON, machine-readable records, and low-token summaries; do not require JavaScript."
+    },
+    "trust": {
+      "channel": "public-web",
+      "auth_scheme": "https",
+      "principal": "https://uaix.org"
+    },
+    "body": {
+      "client_level": "L1",
+      "client_name": "Structured Fetch",
+      "can_fetch_static": true,
+      "can_fetch_json": true,
+      "can_execute_javascript": false,
+      "can_use_browser_ui": false,
+      "can_post_data": false,
+      "can_authenticate": false,
+      "can_call_tools": false,
+      "can_run_long_tasks": false,
+      "can_store_memory": false,
+      "can_coordinate_agents": false,
+      "requires_human_consent_for": [],
+      "recommended_uaix_profiles": [
+        "uai.client.structured-fetch.v1",
+        "uai.capability.profile.v1",
+        "uai.capability.negotiation.v1"
+      ],
+      "fallback_behavior": "Resolve registry, schema, example, sitemap, llms.txt, and JSON endpoints first; fall back to L0 static text if structured routes are absent.",
+      "known_limits": [
+        "Cannot execute JavaScript",
+        "Cannot operate UI controls",
+        "Cannot authenticate",
+        "Cannot post data"
+      ],
+      "evidence_requirements": [
+        "resolved JSON route",
+        "schema or registry URL",
+        "validator result when UAI records are claimed"
+      ],
+      "safe_default_response": "Return the exact structured records that were fetched and say which dynamic or write-capable steps need a higher client level.",
+      "support_boundary": "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+      "carcinus_boundary": "Carcinus.org is a separate runtime/orchestrator example that may consume UAIX records. UAIX.org does not implement Carcinus runtime behavior and does not execute Carcinus workflows.",
+      "localendpoint_boundary": "LocalEndPoint is an external consumer boundary; UAIX records portable evidence but does not implement LocalEndPoint runtime features."
+    },
+    "provenance": {
+      "trace_id": "trace_20260531_structured_fetch",
+      "issued_at": "2026-05-31T20:03:00Z",
+      "log_ref": "urn:uaix:log:capability-adaptive:20260531:l1",
+      "agent_id": "svc_uaix.publisher",
+      "model_id": "model.uaix.standard-publication",
+      "confidence": 1
+    },
+    "integrity": {
+      "version": 1,
+      "algorithm": "sha256",
+      "canonicalization": "jcs-compatible-sorted-json",
+      "checksum": "sha256:fixture-hash-recorded-by-validator"
+    },
+    "extensions": []
+  },
+  "keyless_message": [
+    "1.0",
+    "uai.client.structured-fetch.v1",
+    "msg_uaix_client_structured_fetch_0001",
+    [
+      "service",
+      "svc_uaix.publisher",
+      "UAIX Standards Publisher",
+      "https://uaix.org/",
+      null,
+      "standard-publisher",
+      null,
+      "uaix.org"
+    ],
+    [
+      "runtime",
+      "runtime_structured.fetch",
+      "Structured Fetch Client",
+      "https://example.invalid/structured-fetch",
+      null,
+      "structured-fetch-client",
+      null,
+      "example-client"
+    ],
+    [
+      "conv_20260531_structured_fetch",
+      "turn_001",
+      "none",
+      "00-55555555555555555555555555555555-0000000000000001-01",
+      1,
+      "corr_20260531_structured_fetch"
+    ],
+    [
+      "sync",
+      "routine",
+      "2030-12-31T23:59:00Z",
+      false,
+      false,
+      null,
+      "idem_20260531_structured_fetch_0001",
+      0,
+      1,
+      "validated",
+      30000,
+      "Use JSON, machine-readable records, and low-token summaries; do not require JavaScript."
+    ],
+    [
+      "public-web",
+      "https",
+      "https://uaix.org"
+    ],
+    [
+      "L1",
+      "Structured Fetch",
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      [],
+      [
+        "uai.client.structured-fetch.v1",
+        "uai.capability.profile.v1",
+        "uai.capability.negotiation.v1"
+      ],
+      "Resolve registry, schema, example, sitemap, llms.txt, and JSON endpoints first; fall back to L0 static text if structured routes are absent.",
+      [
+        "Cannot execute JavaScript",
+        "Cannot operate UI controls",
+        "Cannot authenticate",
+        "Cannot post data"
+      ],
+      [
+        "resolved JSON route",
+        "schema or registry URL",
+        "validator result when UAI records are claimed"
+      ],
+      "Return the exact structured records that were fetched and say which dynamic or write-capable steps need a higher client level.",
+      "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+      "Carcinus.org is a separate runtime/orchestrator example that may consume UAIX records. UAIX.org does not implement Carcinus runtime behavior and does not execute Carcinus workflows.",
+      "LocalEndPoint is an external consumer boundary; UAIX records portable evidence but does not implement LocalEndPoint runtime features."
+    ],
+    [
+      "trace_20260531_structured_fetch",
+      null,
+      "2026-05-31T20:03:00Z",
+      "urn:uaix:log:capability-adaptive:20260531:l1",
+      "svc_uaix.publisher",
+      "model.uaix.standard-publication",
+      1
+    ],
+    [
+      1,
+      "sha256",
+      "jcs-compatible-sorted-json",
+      "sha256:fixture-hash-recorded-by-validator"
+    ],
+    []
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.client.structured-fetch.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.client.structured-fetch.v1"
+}

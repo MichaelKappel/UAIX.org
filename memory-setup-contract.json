@@ -1,0 +1,542 @@
+{
+  "format": "uaix.ai-memory.integration-config.v1",
+  "version": "1.0.0",
+  "wizardVersion": "uai-ai-memory-wizard@3",
+  "source": {
+    "optionsSha256": "8049ca97f1c201c578e5c63b4a155227e8a3ef267942f3de5272dc5cb85665b3",
+    "clientSha256": "92c72c5361c64099483f10adb70404befffc40f60106f826ddae4d7bccb38bfb",
+    "wizardSha256": "329fef3acebd27e360ee42ea9f2f39d326a9e7294d3c7d368ae4bce4220a708d",
+    "projectCatalogSha256": "3a3a44a511506837134bbd56d66edf3d6b5421a02a93b0b82de239d7b2038b28",
+    "localeCatalogSha256": "1ba5ade8008222403fbb95ba02c5c0f92d897b1d9ae320789607a64c744ea685"
+  },
+  "wizardClientUrl": "https://uaix.org/wp-json/uaix/v1/ai-memory-package-wizard/client",
+  "wizardUrl": "https://uaix.org/wp-json/uaix/v1/ai-memory-package-wizard",
+  "guidanceUrl": "https://uaix.org/docs/project-types/agent-memory-setup.html",
+  "memoryParameter": "memory",
+  "booleanTrueValue": "1",
+  "booleanFalseValue": "0",
+  "memoryOptions": [
+    {
+      "id": "none",
+      "queryValue": "",
+      "label": "None - active .uai only",
+      "description": "Keep the base URL and configure only hot startup and continuity memory.",
+      "setupModeId": "base",
+      "legacySetupModeIds": [
+        "base",
+        "file-handoff",
+        "multi-agent-communication"
+      ]
+    },
+    {
+      "id": "docs-folder",
+      "queryValue": "docs-folder",
+      "label": "Simple docs/ folder",
+      "description": "Use project-owned Markdown under docs/ as the explicitly selected durable-memory target.",
+      "setupModeId": "local-docs-memory",
+      "legacySetupModeIds": [
+        "local-docs-memory",
+        "file-handoff-local-docs"
+      ]
+    },
+    {
+      "id": "project-wiki",
+      "queryValue": "project-wiki",
+      "label": "Project Wiki",
+      "description": "Use a project-owned wiki without provider-specific setup guidance.",
+      "setupModeId": "llm-wiki",
+      "legacySetupModeIds": [
+        "llm-wiki",
+        "file-handoff-llm-wiki"
+      ]
+    },
+    {
+      "id": "llmwiki-llmwikis",
+      "queryValue": "llmwiki-llmwikis",
+      "label": "Full LLM Wiki (LLMWikis.org Guidance)",
+      "description": "Use LLMWikis.org guidance for a governed LLM Wiki while .uai remains active startup memory.",
+      "setupModeId": "llm-wiki-llmwikis",
+      "legacySetupModeIds": [
+        "llm-wiki-llmwikis",
+        "file-handoff-llm-wiki-llmwikis"
+      ]
+    },
+    {
+      "id": "matm-memoryendpoints",
+      "queryValue": "matm-memoryendpoints",
+      "label": "MemoryEndpoints.com MATM (MultiAgentMemory.com guidance)",
+      "description": "Prefill non-NPC MemoryEndpoints.com MATM examples, use MultiAgentMemory.com as companion guidance, and verify the current provider contract before use.",
+      "setupModeId": "matm-memoryendpoints",
+      "legacySetupModeIds": [
+        "matm-memoryendpoints",
+        "file-handoff-matm-memoryendpoints"
+      ]
+    },
+    {
+      "id": "matm",
+      "queryValue": "matm",
+      "label": "General MATM (Multi-Agent Transitive Memory)",
+      "description": "Configure provider-neutral authenticated MATM update, search, message, acknowledgement, receipt, and documentation routes.",
+      "setupModeId": "matm",
+      "legacySetupModeIds": [
+        "matm",
+        "file-handoff-matm"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": "file-handoff",
+      "queryParameter": "file-handoff",
+      "checkName": "include_agent_file_handoff",
+      "label": "File Handoff",
+      "description": "Add active Content and Improvement intake plus disposition and proof-of-use records.",
+      "default": false
+    },
+    {
+      "id": "multi-agent",
+      "queryParameter": "multi-agent",
+      "checkName": "include_agent_communication",
+      "label": "Multi-Agent",
+      "description": "Add portable multi-agent identity, communication, handoff, acknowledgement, and evidence records.",
+      "default": false
+    },
+    {
+      "id": "advanced-persona",
+      "queryParameter": "advanced-persona",
+      "checkName": "include_advanced_persona_profile",
+      "label": "Advanced Persona",
+      "description": "Add exactly 31 profile-required source-persona records plus five profile-required evidence records. Every source record requires resolvable source_excerpt_refs and reviewed content or a reasoned unknown/not-disclosed state; every one of the 36 canonical records requires one canonical persona update route. Receiver-only export parameters stay in package metadata and never change persona bytes. Keep source persona, runtime constraints, observed variance, integration overlays, and public derivatives separate and prove lossless source-byte round trip.",
+      "default": false
+    },
+    {
+      "id": "persona-safety-overlay",
+      "queryParameter": "persona-safety-overlay",
+      "checkName": "include_persona_safety_overlay",
+      "label": "Persona safety-overlay export",
+      "description": "Select the safety-overlay export profile and require disclosed receiver text after the unchanged persona. Unchecked Advanced Persona exports remain realism-first.",
+      "default": false
+    },
+    {
+      "id": "loops",
+      "queryParameter": "loops",
+      "checkName": "include_working_loop",
+      "label": "Loops",
+      "description": "Default on: prove the reviewed work cycle, name the next useful action, and provide a standalone suggested next prompt.",
+      "default": true
+    }
+  ],
+  "defaults": {
+    "createMemory": "none",
+    "locale": "en-us",
+    "codeScope": "auto"
+  },
+  "dependencies": [
+    {
+      "if": "persona-safety-overlay",
+      "requires": "advanced-persona",
+      "policy": "explicit selection required; reject ambiguous combination"
+    },
+    {
+      "if": "codeScope",
+      "requires": "projectTypes nonempty"
+    }
+  ],
+  "projectTypeIds": [
+    "book",
+    "publishing",
+    "fiction",
+    "article",
+    "documentation",
+    "journalism",
+    "translation",
+    "art",
+    "illustration",
+    "photography",
+    "design",
+    "3d",
+    "architecture",
+    "video",
+    "film",
+    "animation",
+    "music",
+    "podcast",
+    "audio",
+    "research",
+    "philosophy",
+    "math",
+    "history",
+    "data",
+    "invention",
+    "education",
+    "library",
+    "wiki",
+    "training",
+    "business",
+    "management",
+    "marketing",
+    "policy",
+    "community",
+    "personal",
+    "software",
+    "website",
+    "engineering",
+    "automation",
+    "ai",
+    "game",
+    "general",
+    "custom"
+  ],
+  "locales": [
+    "en-us",
+    "zh-cn",
+    "fr-fr",
+    "es-es"
+  ],
+  "setupModes": [
+    {
+      "id": "base",
+      "bundleId": "project-ai-memory",
+      "legacyFragment": ""
+    },
+    {
+      "id": "multi-agent-communication",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-multi-agent-communication"
+    },
+    {
+      "id": "multi-agent-codebase",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-multi-agent-codebase"
+    },
+    {
+      "id": "agent-swarm",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-agent-swarm"
+    },
+    {
+      "id": "database-npcs",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-database-npcs"
+    },
+    {
+      "id": "multi-agent-MATM",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-multi-agent-MATM"
+    },
+    {
+      "id": "multi-agent-codebase-MATM",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-multi-agent-codebase-MATM"
+    },
+    {
+      "id": "database-npcs-MATM",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-database-npcs-MATM"
+    },
+    {
+      "id": "capability-limited-browser",
+      "bundleId": "project-ai-memory",
+      "legacyFragment": "setup-capability-limited-browser"
+    },
+    {
+      "id": "capability-structured-fetch",
+      "bundleId": "project-ai-memory",
+      "legacyFragment": "setup-capability-structured-fetch"
+    },
+    {
+      "id": "capability-browser-assisted",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-capability-browser-assisted"
+    },
+    {
+      "id": "capability-tool-agent",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-capability-tool-agent"
+    },
+    {
+      "id": "capability-multi-agent-runtime",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-capability-multi-agent-runtime"
+    },
+    {
+      "id": "capability-high-assurance-audit",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-capability-high-assurance-audit"
+    },
+    {
+      "id": "capability-full-adaptive",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-capability-full-adaptive"
+    },
+    {
+      "id": "file-handoff",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-file-handoff"
+    },
+    {
+      "id": "llm-wiki",
+      "bundleId": "llm-wiki-export-memory",
+      "legacyFragment": "setup-llm-wiki"
+    },
+    {
+      "id": "llm-wiki-llmwikis",
+      "bundleId": "llm-wiki-export-memory",
+      "legacyFragment": "setup-llm-wiki-LLMWikis"
+    },
+    {
+      "id": "matm",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-MATM"
+    },
+    {
+      "id": "matm-memoryendpoints",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-MATM-MemoryEndpoints"
+    },
+    {
+      "id": "local-docs-memory",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-local-docs-memory"
+    },
+    {
+      "id": "file-handoff-local-docs",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-file-handoff-local-docs"
+    },
+    {
+      "id": "file-handoff-llm-wiki",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-file-handoff-llm-wiki"
+    },
+    {
+      "id": "file-handoff-llm-wiki-llmwikis",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-file-handoff-llm-wiki-LLMWikis"
+    },
+    {
+      "id": "file-handoff-matm",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-file-handoff-MATM"
+    },
+    {
+      "id": "file-handoff-matm-memoryendpoints",
+      "bundleId": "project-handoff",
+      "legacyFragment": "setup-file-handoff-MATM-MemoryEndpoints"
+    },
+    {
+      "id": "advanced-persona",
+      "bundleId": "chatbot-friend-memory",
+      "legacyFragment": "setup-advanced-persona"
+    },
+    {
+      "id": "office-assistant",
+      "bundleId": "office-assistant-memory",
+      "legacyFragment": "setup-office-assistant"
+    },
+    {
+      "id": "executive-assistant",
+      "bundleId": "executive-assistant-memory",
+      "legacyFragment": "setup-executive-assistant"
+    },
+    {
+      "id": "personal-assistant",
+      "bundleId": "personal-assistant-memory",
+      "legacyFragment": "setup-personal-assistant"
+    },
+    {
+      "id": "chatbot-friend",
+      "bundleId": "chatbot-friend-memory",
+      "legacyFragment": "setup-chatbot-friend"
+    },
+    {
+      "id": "companion",
+      "bundleId": "companion-memory",
+      "legacyFragment": "setup-companion"
+    },
+    {
+      "id": "tutor-coach",
+      "bundleId": "tutor-coach-memory",
+      "legacyFragment": "setup-tutor-coach"
+    },
+    {
+      "id": "creative-partner",
+      "bundleId": "creative-partner-memory",
+      "legacyFragment": "setup-creative-partner"
+    },
+    {
+      "id": "household-assistant",
+      "bundleId": "household-assistant-memory",
+      "legacyFragment": "setup-household-assistant"
+    },
+    {
+      "id": "customer-front-desk",
+      "bundleId": "customer-front-desk-memory",
+      "legacyFragment": "setup-customer-front-desk"
+    },
+    {
+      "id": "general-non-project-ai",
+      "bundleId": "general-non-project-ai-memory",
+      "legacyFragment": "setup-general-non-project-ai"
+    }
+  ],
+  "bundles": [
+    {
+      "id": "project-ai-memory",
+      "label": "Project AI Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-ai-memory-starter.zip",
+      "fingerprint": "244721aa9afb761c9efbbc22433a419fe7f0a7053acc81eeb08e10e8510abeb2",
+      "canonicalFileCount": 30
+    },
+    {
+      "id": "project-handoff",
+      "label": "Project Handoff",
+      "downloadUrl": "https://uaix.org/en-us/specification/project-handoff/uai-project-handoff-starter.zip",
+      "fingerprint": "693f002710f05fb4ea1c17428426b0b07f973d1cc7aea177c1639481db2ec8f5",
+      "canonicalFileCount": 31
+    },
+    {
+      "id": "agent-session-memory",
+      "label": "Agent Session Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-agent-session-memory-starter.zip",
+      "fingerprint": "a4e4b9e822b74796dd059e82df4948a779ae8b5ac08aace93a75b5f98f959500",
+      "canonicalFileCount": 18
+    },
+    {
+      "id": "onboarding-memory",
+      "label": "Onboarding Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-onboarding-memory-starter.zip",
+      "fingerprint": "daf40e377fd60ab396bf68f3ee06b684aa0d65e0a29724b101fbd62d768b8236",
+      "canonicalFileCount": 18
+    },
+    {
+      "id": "decision-memory",
+      "label": "Decision Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-decision-memory-starter.zip",
+      "fingerprint": "3c980df6bdae249f48d5c5f8965c2e70b13f061c757aadefb5d12b7177ae97df",
+      "canonicalFileCount": 17
+    },
+    {
+      "id": "external-handoff-memory",
+      "label": "Client or Vendor Handoff Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-external-handoff-memory-starter.zip",
+      "fingerprint": "3aa72b37c6ceb268a8e9a9ce10401c015a2bfe856e5794dfbd5561213cb19bb2",
+      "canonicalFileCount": 19
+    },
+    {
+      "id": "incident-audit-memory",
+      "label": "Incident or Audit Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-incident-audit-memory-starter.zip",
+      "fingerprint": "1601141f91162fa6921b60346f01f9e85c1c6a25867e83abb87ed60ef64a8b01",
+      "canonicalFileCount": 18
+    },
+    {
+      "id": "llm-wiki-export-memory",
+      "label": "LLM Wiki Export Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-llm-wiki-export-memory-starter.zip",
+      "fingerprint": "0cd865ff80cd4900a74b8c23cadc8cb68b29ffaa3b3a6173c148e0301799c16d",
+      "canonicalFileCount": 20
+    },
+    {
+      "id": "office-assistant-memory",
+      "label": "Office Assistant Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-office-assistant-memory-starter.zip",
+      "fingerprint": "e81c515b050729158087a859f3b5c7e6e0db81e762abe580cb48f1e709c64b8d",
+      "canonicalFileCount": 23
+    },
+    {
+      "id": "executive-assistant-memory",
+      "label": "Executive Assistant Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-executive-assistant-memory-starter.zip",
+      "fingerprint": "3d1a60bfc8a93cf6b125d830be7c6a3212d86e6afd3f45242973f88b3f987374",
+      "canonicalFileCount": 26
+    },
+    {
+      "id": "personal-assistant-memory",
+      "label": "Personal Assistant Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-personal-assistant-memory-starter.zip",
+      "fingerprint": "942bbf772def6e4043f83827c9beb122049a7e1b084e33d9208f6d40cc7e5336",
+      "canonicalFileCount": 24
+    },
+    {
+      "id": "chatbot-friend-memory",
+      "label": "AI Chatbot Friend Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-chatbot-friend-memory-starter.zip",
+      "fingerprint": "6d095f603858d9d97748ae772a0442d1602258a421be41eb3138c44183b66961",
+      "canonicalFileCount": 23
+    },
+    {
+      "id": "companion-memory",
+      "label": "Companion AI Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-companion-memory-starter.zip",
+      "fingerprint": "0858b0addf4477c463196391d202dc780d2a26f68ee024500f0731f6bd479f02",
+      "canonicalFileCount": 23
+    },
+    {
+      "id": "tutor-coach-memory",
+      "label": "Tutor or Coach Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-tutor-coach-memory-starter.zip",
+      "fingerprint": "c3f8df07ffb75a286ccfcf2d0c31a8c37b474991531675091378aec64812be17",
+      "canonicalFileCount": 23
+    },
+    {
+      "id": "creative-partner-memory",
+      "label": "Creative Partner Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-creative-partner-memory-starter.zip",
+      "fingerprint": "2aa3436468d33492ef53ea37a8e1f9955d2f99d97a8d8531076517d73e5dc064",
+      "canonicalFileCount": 22
+    },
+    {
+      "id": "household-assistant-memory",
+      "label": "Household Assistant Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-household-assistant-memory-starter.zip",
+      "fingerprint": "279a28e3bcbac376e84edc00ae4763a9acfea5371215ef3c55fb075db47137b3",
+      "canonicalFileCount": 24
+    },
+    {
+      "id": "customer-front-desk-memory",
+      "label": "Customer or Front-Desk Assistant Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-customer-front-desk-memory-starter.zip",
+      "fingerprint": "1334cf519e6b493dc0d0329956e6a6e82ae4b50c1e90bfba56d8770b7ee2af5a",
+      "canonicalFileCount": 24
+    },
+    {
+      "id": "general-non-project-ai-memory",
+      "label": "General Non-Project AI Memory",
+      "downloadUrl": "https://uaix.org/en-us/ai-memory/uai-general-non-project-ai-memory-starter.zip",
+      "fingerprint": "e740748e8e035cbd58489f477a586f13d6adc83a92c5af0dd5e19e99112968a6",
+      "canonicalFileCount": 21
+    }
+  ],
+  "scope": "Ordinary setup URL Builder options including public project-type planning. Specialized Wizard profiles, actual file generation, local book details and role attachment remain in the canonical Wizard/receiving agent; no private inputs.",
+  "modeIsUrlParameter": false,
+  "workflows": {
+    "create": [
+      "Identify authorized destination and actual project purpose, artifact and code scope. Inspect existing instructions and root .uai locally. If present, use Update, not Create.",
+      "Retrieve current public configuration and selected-profile rules, ask only missing choices, resolve setup URL. Starting bundles are optional references, not installation inputs. Initial setup is role-neutral even with Multi-Agent enabled.",
+      "Author the exact project-specific memory files from inspected evidence locally; plan paths, preservation, authorization and validation. Never invent facts or substitute generic starter text.",
+      "Use authorized host tools to create and read back actual files, validate locally, report exact changes. No UAIX-generated project ZIP required; if explicitly needed the receiving agent packages its own reviewed files locally."
+    ],
+    "update": [
+      "Inspect existing .uai, required startup order, protected anchors, exact setup/update URL and current memory architecture locally. Preserve reviewed choices unless the owner explicitly changes them.",
+      "Recover and reconcile existing URL and profile against current canonical Wizard data. Unrecognized legacy fragments or specialized profiles require local review; never substitute a default.",
+      "Classify missing, stale, conflicting, user-authored and unchanged records. Author scoped project-specific changes locally and preserve source/protected bytes, current roles and one memory root; review recovery and diff.",
+      "Apply only authorized changes with current-base checks, read back and validate locally. Keep current facts once, remove reviewed obsolete memory, no default archive. If explicitly requested, receiving agent creates its own reviewed ZIP locally; no UAIX-generated ZIP or automatic push/merge."
+    ]
+  },
+  "validation": [
+    "Read current canonical Wizard client and applicable selected-profile rules. Public starting shards are optional references; if used, verify declared version, fingerprint, response digest and file bytes. Validate the actual agent-authored project files, not the starter inventory.",
+    "Use canonical selected-profile required-file and Advanced Persona readiness rules; scaffold is not activation ready. Preserve Totem, Taboo, Talisman, exact persona source and required read order.",
+    "Keep one active .uai root; exact setup/update URL in established readme.human, AGENTS.md and pickup record when required by contract. No role enrollment on Create.",
+    "Protect .uai, standalone records, reports, exports and backups using actual hosting/access configuration and verify denied unauthenticated retrieval; no secrets or private files sent to UAIX.",
+    "Verify actual readback, relevant domain tests and evidence. ZIP is optional, not proof of installation: only the receiving agent creates it from actual reviewed project files if needed. Report unavailable persistence honestly."
+  ],
+  "requiredAgentCapabilities": [
+    "read_destination",
+    "inspect_existing_memory",
+    "plan_and_authorize",
+    "write_destination",
+    "readback_and_local_validation",
+    "persist_or_report_fallback"
+  ]
+}

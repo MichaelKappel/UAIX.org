@@ -1,0 +1,59 @@
+---
+uaix: "1.0"
+type: style
+title: "UAIX Authoring Style"
+status: active
+author: "UAIX maintainers"
+---
+
+# UAIX Authoring Style
+
+## Writing Style
+
+- Prefer plain, direct, explicit language.
+- Make support boundaries easy to understand.
+- Separate current public truth from planned or future work.
+- Use route paths, page names, and artifact names precisely.
+- Write for both humans and AI readers.
+- Say UAIX.org is the source of truth for UAI-1.
+- Say Protocol5.com distributes .NET plugins and NuGet packages and links back to UAIX.org.
+- Do not frame Protocol5.com as the standards site, canonical validator, canonical registry, or public UAI-1 documentation host.
+
+## Documentation Style
+
+- Start active docs with a clear title and `Updated:` line.
+- State whether a doc is canonical, helper, background, or compatibility-only.
+- Point helper docs back to canonical docs.
+- Keep research notes labeled as background inputs unless adopted elsewhere.
+
+## Public Copy Style
+
+- Make entry paths obvious.
+- Explain what a page is for, when to use it, and what it does not claim.
+- Prefer concrete reading orders and proof paths over vague description.
+- Avoid overselling maturity, coverage, or support.
+- On high-entry pages, expose task paths before dense record inventories so newcomers can decide whether they are here to understand the standard, build an AI Memory package, validate a message, or inspect governance.
+
+## Interface Style
+
+- Keep public headings readable across English, zh-CN, French, and Spanish by using normal letter spacing; do not rely on negative tracking to create a compressed editorial look.
+- Reserve expanded letter spacing for short uppercase labels, badges, and metadata where scanning improves.
+- Do not waste large areas of available page real estate while nearby text is cramped, stacked, clipped, or forced into narrow columns. If a viewport has open horizontal or vertical space, use it to improve readability, density, scanning, or task flow.
+- Avoid jumbled layouts where a heading, intro paragraph, step list, card grid, or tool control wraps aggressively beside empty space. Rebalance columns, grid tracks, max widths, and content order before accepting the layout.
+- Hero and intro sections should earn their footprint. Do not leave large decorative voids between headline and supporting copy unless the space carries a useful visual, navigation choice, status summary, or interaction.
+- Tool and wizard screens should keep controls compact and legible. Progress steps, buttons, fields, and help text should not sprawl into unused bands or compress into unreadable chips when the surrounding panel has available room.
+- Visual assets should support the task and fit the layout. Do not let decorative art create dead space, push useful content below the fold, or compete with the primary reading or action path.
+- Check desktop and mobile layouts for real-estate waste, awkward wrapping, clipped labels, oversized blank bands, and text squeezed beside unused space before finalizing a public UI change.
+
+## Editing Style
+
+- Use `rg` for search when possible.
+- Use `apply_patch` for manual file edits.
+- Prefer existing repo patterns over new abstractions.
+- Keep changes closely scoped to the task.
+
+## AI Handoff Style
+
+- A good handoff file should be understandable by an AI with zero prior context.
+- Loaded context should answer purpose, stack, constraints, architecture, public surface, operations, and current progress.
+- Hard rules belong in `constraints.uai`, not only in chat.

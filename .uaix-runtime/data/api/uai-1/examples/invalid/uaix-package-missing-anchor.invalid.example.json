@@ -1,0 +1,22 @@
+{
+  "profileId": "uaix.package.v0.1",
+  "expectedStatus": "fail",
+  "failure": "missing_universal_required_anchor",
+  "reason": "Every active AI memory .uaix package requires totem, taboo, and talisman anchors.",
+  "manifestPatch": {
+    "declaredScopes": [
+      "active_ai_memory"
+    ],
+    "entrypoints": {
+      "requiredReads": [
+        ".uai/memory-maintenance.uai",
+        ".uai/identity.uai",
+        ".uai/world-context.uai",
+        ".uai/totem.uai",
+        ".uai/taboo.uai",
+        ".uai/startup-packet.uai",
+        ".uai/progress.uai"
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:resource-ledger:0.1.0",
+  "examples": [
+    {
+      "id": "R12-parallel-allocation-partial-settlement",
+      "record": {
+        "profile": "uaix.proposal.resource-ledger",
+        "version": "0.1.0",
+        "revision": 3,
+        "unit": "compute-credit:minor-unit",
+        "total": "20000",
+        "available": "6000",
+        "spent": "4000",
+        "allocations": [
+          {
+            "allocation_id": "delegate-a",
+            "state": "settled",
+            "ceiling": "10000",
+            "charge": "4000",
+            "refunded": "0",
+            "commitment_ref": null,
+            "capacity_ref": null,
+            "settlement_ref": "urn:example:synthetic-capture-a"
+          },
+          {
+            "allocation_id": "delegate-b",
+            "state": "allocated",
+            "ceiling": "10000",
+            "charge": "0",
+            "refunded": "0",
+            "commitment_ref": null,
+            "capacity_ref": null,
+            "settlement_ref": null
+          }
+        ]
+      }
+    }
+  ]
+}

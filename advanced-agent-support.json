@@ -1,0 +1,23 @@
+{
+    "release_date":  "2026-07-22",
+    "support_boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+    "safety_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win.",
+    "title":  "UAIX Advanced Agent Support",
+    "status":  "active",
+    "package_version":  "3.198.0",
+    "last_updated_utc":  "2026-07-22T00:00:00Z",
+    "human_page":  "https://uaix.org/en-us/guides/advanced-agent-support/",
+    "post_first_for_l2_plus":  true,
+    "get_action_fallback":  "Allowed only as a bounded idempotent fallback for L0/L1 clients when security controls hold.",
+    "required_evidence":  [
+                              "consent",
+                              "idempotency",
+                              "correlation",
+                              "fallback_behavior",
+                              "validator_result",
+                              "public_safe_audit",
+                              "final_report"
+                          ],
+    "memory_firewall":  "Memory proposals are separate from task execution and require review before durable promotion.",
+    "boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+}

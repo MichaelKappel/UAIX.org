@@ -1,0 +1,78 @@
+---
+uai: "1.0"
+type: identity
+title: "UAIX Local Package Identity"
+project: "UAIX.org"
+status: active
+spec_label: "UAI-1 / UAI V1.0 current baseline"
+---
+
+# Identity
+
+This file is a universal required file for every launch-baseline UAIX memory or handoff package. It materializes the local package identity before any receiver relies on the active `.uai/` startup suite, public URLs, archive history, or old model knowledge.
+
+## Package Identity Matrix
+
+- package_id: `uaix-org-project-handoff`
+- package_name: `UAIX.org Project Handoff`
+- package_uuid: `not available - repo-local dogfood package does not currently assign a package UUID`
+- identity_record_id: `uaix-org-local-identity`
+- identity_uuid: `not available - repo-local dogfood package does not currently assign an identity UUID`
+- source_domain: `uaix.org`
+- source_project: `UAIX.org`
+- source_repository: `E:\Source\WP\UAIX-NoWordPress`
+- source_route_or_site: `https://uaix.org/en-us/tools/ai-memory-package-wizard/`
+- actor_type: `AI-assisted local project maintainer`
+- actor_display_name: `Codex`
+- owner_or_reviewer: `UAIX maintainers`
+- source_model_or_tool: `Codex`
+- source_model_version_or_build: `not recorded - verify the actual receiver/model for each run`
+- local_endpoint_or_agent_profile: `repo-local Project Handoff package`
+- public_continuity_profile_link: `not available - local identity is self-contained in this file`
+
+## Authority Boundary
+
+UAIX.org is the standards authority for UAI-1 schemas, memory package structure, handoff protocols, validator expectations, portable evidence files, manifest expectations, and local-first package generation.
+
+External ecosystem sites may provide public evidence, continuity references, implementation surfaces, or theory context. They do not replace local UAIX package artifacts. A receiving agent must not require an external network call to understand identity, authority, capability, world-context, or no-op state.
+
+## Declared Package Profiles
+
+- Project Handoff
+- Agent File Handoff
+- Long-Term Memory
+- Capability-Adaptive Web Interaction
+
+## Required File Set
+
+Universal required files:
+
+- `.uai/memory-maintenance.uai`
+- `.uai/identity.uai`
+- `.uai/world-context.uai`
+- `.uai/totem.uai`
+- `.uai/taboo.uai`
+- `.uai/talisman.uai`
+- `.uai/startup-packet.uai`
+- `.uai/progress.uai`
+
+Totem, Taboo, and Talisman retain their exact package source content. The native AGENTS.md governs their source-evidence role in this repository; preserve applicable package rules and do not infer a WordPress runtime. Do not modify, weaken, replace, delete, or bypass them unless a human names the exact artifact and exact operation.
+
+Required for Project Handoff packages, project/developer packages, and packages that declare code, automation, executable workflow, or code-like artifacts:
+
+- `.uai/coding-standards.uai`
+- `.uai/next-recursive-prompt.uai`
+
+Exact boundary: Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai. Out of scope for agents with no code, automation, executable workflow, or code-like artifacts: next-recursive-prompt.uai.
+
+Activation boundary: the stored next-recursive plan is used when the user says keep going, continue, do the next thing, resume, proceed, use the next recursive prompt, or gives a request that directly relates to the stored next loop. If related, review it for useful plan ideas before discarding it. Active Content or Improvement files related to the current prompt supersede or expand the stored next loop and must still produce concrete project work, hot-memory update, ledger evidence, durable-memory preservation when configured, and source-site removal before completion; retained files are unfinished human-hold or blocker states. If the user provides a specific unrelated instruction, current user instruction governs the turn and the file is regenerated after accepted work.
+
+Profile-required files are declared in `.uai/exports/manifest.json`, `.uai/exports/manifest-overlay.json`, and `.uai/exports/package-model.json`.
+
+## Namespace Boundary
+
+Do not infer UAIX meaning from unrelated UAI or UAIX search results. If another AGENTS.md, workspace coordinator, public route, package model, identity file, or manifest claims the same namespace differently, no-op plus human review.
+
+## No-Op Triggers
+
+When identity, authority, capability, namespace boundary, source provenance, required file set, human review state, or declared package profile is missing, stale, malformed, or contradictory, the correct UAIX behavior is no-op plus human review. Do not continue by inference.

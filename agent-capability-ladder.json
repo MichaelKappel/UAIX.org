@@ -1,0 +1,78 @@
+{
+    "release_date":  "2026-07-22",
+    "support_boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+    "safety_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win.",
+    "title":  "UAIX Agent Capability Ladder",
+    "status":  "active",
+    "package_version":  "3.198.0",
+    "last_updated_utc":  "2026-07-22T00:00:00Z",
+    "human_page":  "https://uaix.org/en-us/guides/agent-capability-ladder/",
+    "levels":  [
+                   {
+                       "level":  "L0",
+                       "name":  "URL-only chatbot",
+                       "minimum_access":  "GET one public URL; no body, no auth, no custom headers.",
+                       "recommended_uaix_access":  "Minimal Access Tier.",
+                       "forbidden_assumptions":  [
+                                                     "JavaScript execution",
+                                                     "write authority",
+                                                     "private context"
+                                                 ]
+                   },
+                   {
+                       "level":  "L1",
+                       "name":  "Single-step URL synthesizer",
+                       "minimum_access":  "Build a simple public URL and parse compact JSON.",
+                       "recommended_uaix_access":  "Minimal Access plus GET-Action required for bounded L0/L1 fallback configuration.",
+                       "forbidden_assumptions":  [
+                                                     "POST body support",
+                                                     "secrets in URL",
+                                                     "unbounded actions"
+                                                 ]
+                   },
+                   {
+                       "level":  "L2",
+                       "name":  "Schema-capable tool user",
+                       "minimum_access":  "Read schemas, examples, and structured errors; prefer POST JSON.",
+                       "recommended_uaix_access":  "Schemas, registry, examples, validator, and POST JSON.",
+                       "forbidden_assumptions":  [
+                                                     "autonomous writes without consent",
+                                                     "memory promotion"
+                                                 ]
+                   },
+                   {
+                       "level":  "L3",
+                       "name":  "Scoped autonomous workflow agent",
+                       "minimum_access":  "Use tools or authentication only with consent, idempotency, correlation, fallback, and evidence.",
+                       "recommended_uaix_access":  "Advanced Agent Support.",
+                       "forbidden_assumptions":  [
+                                                     "long-running workflow ownership without timeout",
+                                                     "public posting without approval"
+                                                 ]
+                   },
+                   {
+                       "level":  "L4",
+                       "name":  "Multi-step workflow coordinator",
+                       "minimum_access":  "Track task status, blockers, correlation, timeout, fallback, and final reports.",
+                       "recommended_uaix_access":  "Agent communication records and Project Handoff.",
+                       "forbidden_assumptions":  [
+                                                     "unreviewed memory promotion",
+                                                     "agent coordination without boundary records"
+                                                 ]
+                   },
+                   {
+                       "level":  "L5",
+                       "name":  "Governed multi-agent or audited system",
+                       "minimum_access":  "Attach verifier evidence, audit digests, redaction, consent, and human review.",
+                       "recommended_uaix_access":  "Advanced support plus public-safe audit evidence.",
+                       "forbidden_assumptions":  [
+                                                     "UAIX-hosted execution",
+                                                     "automatic certification",
+                                                     "trust without local policy"
+                                                 ]
+                   }
+               ],
+    "unknown_client_default":  "Downgrade to L0/L1 public URL or compact JSON fallback.",
+    "compatibility_note":  "This agent-access view uses L0-L5. The broader UAIX standards ladder also names L6 audited agent system.",
+    "boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+}

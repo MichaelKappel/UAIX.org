@@ -1,0 +1,377 @@
+{
+  "profile_id": "uaix.advanced-persona.receiver-readiness.v1",
+  "title": "UAIX Advanced Persona Receiver Readiness v1",
+  "summary": "Noncanonical, digest-bound receiver projection for manually loading one immutable Advanced Persona package into a named chatbot runtime. The closed 31 source plus five evidence records remain unchanged and outside this support record.",
+  "current_release": "UAI-1",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://uaix.org/schemas/uaix.advanced-persona.receiver-readiness.v1.schema.json",
+    "title": "UAIX Advanced Persona Receiver Readiness v1",
+    "description": "Noncanonical, digest-bound receiver projection for manually loading one immutable Advanced Persona package into a named chatbot runtime. The closed 31 source plus five evidence records remain unchanged and outside this support record.",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "profileId",
+      "receiverClass",
+      "personaExportProfile",
+      "packageRequiredAuthorities",
+      "sourceArtifactSha256",
+      "sourceContentSetSha256",
+      "instructionEntrypoint",
+      "attachmentEntrypoints",
+      "loadOrder",
+      "contextBudgetStrategy",
+      "manualInstallSteps",
+      "runtimeConstraintsLocation",
+      "safetyOverlay",
+      "fidelityTestDeck",
+      "varianceReport",
+      "rollbackSteps",
+      "supportBoundary",
+      "resultState",
+      "readiness",
+      "canonicalContentSetExcluded",
+      "sourcePackageImmutable",
+      "noClaims"
+    ],
+    "properties": {
+      "profileId": {
+        "const": "uaix.advanced-persona.receiver-readiness.v1"
+      },
+      "receiverClass": {
+        "enum": [
+          "generic_chatbot_manual"
+        ]
+      },
+      "personaExportProfile": {
+        "enum": [
+          "realism_first",
+          "safety_overlay"
+        ]
+      },
+      "packageRequiredAuthorities": {
+        "description": "Ordered package-specific authorities that are bundled outside the canonical 31 plus five records and must load immediately after those canonical records.",
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "$ref": "#/$defs/packageRequiredAuthority"
+        }
+      },
+      "sourceArtifactSha256": {
+        "$ref": "#/$defs/sha256"
+      },
+      "sourceContentSetSha256": {
+        "$ref": "#/$defs/sha256"
+      },
+      "instructionEntrypoint": {
+        "const": "receiver/generic-chatbot/personality-instructions.txt"
+      },
+      "attachmentEntrypoints": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "$ref": "#/$defs/relativePath"
+        }
+      },
+      "loadOrder": {
+        "type": "array",
+        "minItems": 36,
+        "uniqueItems": true,
+        "items": {
+          "$ref": "#/$defs/relativePath"
+        }
+      },
+      "contextBudgetStrategy": {
+        "type": "string",
+        "minLength": 40
+      },
+      "manualInstallSteps": {
+        "$ref": "#/$defs/nonemptyStringList"
+      },
+      "runtimeConstraintsLocation": {
+        "enum": [
+          "receiver/generic-chatbot/install.txt#runtime-constraints",
+          "receiver/generic-chatbot/safety-overlay.txt"
+        ]
+      },
+      "safetyOverlay": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "selected",
+          "path",
+          "requiredStatus",
+          "canonicalContentSetExcluded",
+          "loadsAfterPreservedPersona"
+        ],
+        "properties": {
+          "selected": {
+            "type": "boolean"
+          },
+          "path": {
+            "enum": [
+              "receiver/generic-chatbot/safety-overlay.txt",
+              "out_of_scope_for_realism_first_export_profile"
+            ]
+          },
+          "requiredStatus": {
+            "enum": [
+              "required_for_selected_safety_overlay_export_profile",
+              "out_of_scope_for_realism_first_export_profile"
+            ]
+          },
+          "canonicalContentSetExcluded": {
+            "const": true
+          },
+          "loadsAfterPreservedPersona": {
+            "const": true
+          }
+        }
+      },
+      "fidelityTestDeck": {
+        "const": ".uai/evidence/persona-fidelity-test-deck.uai"
+      },
+      "varianceReport": {
+        "const": ".uai/evidence/variance-report-template.uai"
+      },
+      "rollbackSteps": {
+        "$ref": "#/$defs/nonemptyStringList"
+      },
+      "supportBoundary": {
+        "type": "string",
+        "minLength": 80
+      },
+      "resultState": {
+        "enum": [
+          "manual_receiver_ready",
+          "receiver_scaffold",
+          "receiver_blocked"
+        ]
+      },
+      "readiness": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "activation_ready",
+          "distribution_ready",
+          "receiver_ready",
+          "runtime_verified"
+        ],
+        "properties": {
+          "activation_ready": {
+            "type": "string",
+            "minLength": 1
+          },
+          "distribution_ready": {
+            "type": "string",
+            "minLength": 1
+          },
+          "receiver_ready": {
+            "type": "string",
+            "minLength": 1
+          },
+          "runtime_verified": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "canonicalContentSetExcluded": {
+        "const": true
+      },
+      "sourcePackageImmutable": {
+        "const": true
+      },
+      "noClaims": {
+        "type": "array",
+        "minItems": 6,
+        "maxItems": 6,
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "automatic_import",
+            "automatic_runtime_activation",
+            "universal_chatbot_compatibility",
+            "runtime_policy_bypass",
+            "system_message_override",
+            "exact_cross_platform_cloning"
+          ]
+        }
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "personaExportProfile": {
+              "const": "realism_first"
+            }
+          },
+          "required": [
+            "personaExportProfile"
+          ]
+        },
+        "then": {
+          "properties": {
+            "runtimeConstraintsLocation": {
+              "const": "receiver/generic-chatbot/install.txt#runtime-constraints"
+            },
+            "safetyOverlay": {
+              "properties": {
+                "selected": {
+                  "const": false
+                },
+                "path": {
+                  "const": "out_of_scope_for_realism_first_export_profile"
+                },
+                "requiredStatus": {
+                  "const": "out_of_scope_for_realism_first_export_profile"
+                }
+              }
+            },
+            "loadOrder": {
+              "not": {
+                "contains": {
+                  "const": "receiver/generic-chatbot/safety-overlay.txt"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "personaExportProfile": {
+              "const": "safety_overlay"
+            }
+          },
+          "required": [
+            "personaExportProfile"
+          ]
+        },
+        "then": {
+          "properties": {
+            "runtimeConstraintsLocation": {
+              "const": "receiver/generic-chatbot/safety-overlay.txt"
+            },
+            "safetyOverlay": {
+              "properties": {
+                "selected": {
+                  "const": true
+                },
+                "path": {
+                  "const": "receiver/generic-chatbot/safety-overlay.txt"
+                },
+                "requiredStatus": {
+                  "const": "required_for_selected_safety_overlay_export_profile"
+                }
+              }
+            },
+            "loadOrder": {
+              "contains": {
+                "const": "receiver/generic-chatbot/safety-overlay.txt"
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "resultState": {
+              "const": "manual_receiver_ready"
+            }
+          },
+          "required": [
+            "resultState"
+          ]
+        },
+        "then": {
+          "properties": {
+            "sourceArtifactSha256": {
+              "pattern": "^(?=.*[1-9a-f])[a-f0-9]{64}$"
+            },
+            "sourceContentSetSha256": {
+              "pattern": "^(?=.*[1-9a-f])[a-f0-9]{64}$"
+            },
+            "readiness": {
+              "properties": {
+                "activation_ready": {
+                  "const": "activation_ready"
+                },
+                "distribution_ready": {
+                  "const": "distribution_ready"
+                },
+                "receiver_ready": {
+                  "const": "receiver_ready"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "$defs": {
+      "packageRequiredAuthority": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "sourceUrl",
+          "packagePath",
+          "mediaType",
+          "sha256"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._-]{1,127}$"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceUrl": {
+            "type": "string",
+            "pattern": "^https?://[^\\s]+$"
+          },
+          "packagePath": {
+            "type": "string",
+            "pattern": "^authorities/(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$"
+          },
+          "mediaType": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9!#$&^_.+-]+/[A-Za-z0-9!#$&^_.+-]+$"
+          },
+          "sha256": {
+            "$ref": "#/$defs/sha256"
+          }
+        }
+      },
+      "sha256": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "relativePath": {
+        "type": "string",
+        "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+(?:#[A-Za-z0-9._-]+)?$"
+      },
+      "nonemptyStringList": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "body_required": [],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.advanced-persona.receiver-readiness.v1",
+  "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.advanced-persona.receiver-readiness.v1",
+  "registry_route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.advanced-persona.receiver-readiness.v1"
+}

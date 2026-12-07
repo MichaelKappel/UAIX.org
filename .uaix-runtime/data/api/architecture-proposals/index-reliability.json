@@ -1,0 +1,190 @@
+[
+  {
+    "id": "reliability-operation-schema",
+    "file": "reliability-operation.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R06"
+    ],
+    "description": "Operation identity, bounded replay and local transactional evidence"
+  },
+  {
+    "id": "reliability-operation-examples",
+    "file": "reliability-operation.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R06"
+    ],
+    "description": "Operation identity, bounded replay and local transactional evidence"
+  },
+  {
+    "id": "reliability-operation-compact",
+    "file": "reliability-operation.compact.json",
+    "kind": "fixture",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R06"
+    ],
+    "description": "Operation identity, bounded replay and local transactional evidence"
+  },
+  {
+    "id": "errors-recovery-schema",
+    "file": "errors-recovery.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R07"
+    ],
+    "description": "Operation-scoped mechanical failure and recovery"
+  },
+  {
+    "id": "errors-recovery-examples",
+    "file": "errors-recovery.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R07"
+    ],
+    "description": "Operation-scoped mechanical failure and recovery"
+  },
+  {
+    "id": "errors-recovery-compact",
+    "file": "errors-recovery.compact.json",
+    "kind": "fixture",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R07"
+    ],
+    "description": "Operation-scoped mechanical failure and recovery"
+  },
+  {
+    "id": "events-resync-schema",
+    "file": "events-resync.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R08"
+    ],
+    "description": "Durable cursor and snapshot recovery contract"
+  },
+  {
+    "id": "events-resync-examples",
+    "file": "events-resync.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R08"
+    ],
+    "description": "Durable cursor and snapshot recovery contract"
+  },
+  {
+    "id": "events-resync-compact",
+    "file": "events-resync.compact.json",
+    "kind": "fixture",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R08"
+    ],
+    "description": "Durable cursor and snapshot recovery contract"
+  },
+  {
+    "id": "artifacts-unicode-golden",
+    "file": "artifacts-unicode-golden.json",
+    "kind": "fixture",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R09"
+    ],
+    "description": "Real source-byte, canonical-JSON and ciphertext test vectors"
+  },
+  {
+    "id": "artifacts-record-schema",
+    "file": "artifacts-record.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R09"
+    ],
+    "description": "Distinct source, canonical JSON and ciphertext integrity scopes"
+  },
+  {
+    "id": "artifacts-record-examples",
+    "file": "artifacts-record.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R09"
+    ],
+    "description": "Distinct source, canonical JSON and ciphertext integrity scopes"
+  },
+  {
+    "id": "artifacts-record-compact",
+    "file": "artifacts-record.compact.json",
+    "kind": "fixture",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R09"
+    ],
+    "description": "Distinct source, canonical JSON and ciphertext integrity scopes"
+  },
+  {
+    "id": "identity-invitation-schema",
+    "file": "identity-invitation.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R10"
+    ],
+    "description": "Recipient-bound private workspace invitation evidence"
+  },
+  {
+    "id": "identity-invitation-examples",
+    "file": "identity-invitation.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R10"
+    ],
+    "description": "Recipient-bound private workspace invitation evidence"
+  },
+  {
+    "id": "identity-invitation-compact",
+    "file": "identity-invitation.compact.json",
+    "kind": "fixture",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R10"
+    ],
+    "description": "Recipient-bound private workspace invitation evidence"
+  },
+  {
+    "id": "reliability-field-registry",
+    "file": "reliability-field-registry.json",
+    "kind": "registry",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10"
+    ],
+    "description": "Versioned root positions and explicit presence semantics; stable v1 registry unchanged"
+  },
+  {
+    "id": "reliability-reference-evidence",
+    "file": "reliability-reference-evidence.json",
+    "kind": "evidence",
+    "status": "VERIFIED-BY-TEST",
+    "report_ids": [
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10"
+    ],
+    "description": "Actual local reference and independent Python JCS comparison receipt; schemas remain PROPOSED"
+  }
+]

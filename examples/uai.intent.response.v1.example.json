@@ -1,0 +1,102 @@
+{
+  "uai_version": "1.0",
+  "profile": "uai.intent.response.v1",
+  "message_id": "msg-2026-04-22-0002",
+  "source": {
+    "type": "service",
+    "id": "uaix.gateway",
+    "label": "UAIX Gateway",
+    "uri": "https://uaix.org/wp-json/uaix/v1/discovery",
+    "did": "did:web:uaix.org",
+    "role": "public-record-gateway",
+    "implementation": "uaix-core-0.4.0"
+  },
+  "target": {
+    "type": "agent",
+    "id": "agent.alpha",
+    "label": "Agent Alpha",
+    "uri": "https://agents.alpha.example/runtime",
+    "did": "did:web:agents.alpha.example",
+    "role": "requesting-agent",
+    "implementation": "alpha-runtime-2.4.1"
+  },
+  "conversation": {
+    "conversation_id": "conv-2026-04-22-uaix-001",
+    "turn_id": "turn-002",
+    "parent_message_id": "msg-2026-04-22-0001",
+    "traceparent": "00-4bf92f3577b34da6a3ce929d0e0e4736-3e5f4f6f98c36d91-01",
+    "sequence": 2
+  },
+  "delivery": {
+    "mode": "async",
+    "priority": "interactive",
+    "expires_at": "2026-04-22T16:05:00Z",
+    "reply_requested": false,
+    "ack_required": true,
+    "task_ref": "task-2026-04-22-0001"
+  },
+  "trust": {
+    "channel": "signed-envelope",
+    "auth_scheme": "jws",
+    "principal": "did:web:uaix.org",
+    "credential_ref": "https://uaix.org/.well-known/uai.json",
+    "signature_ref": "https://uaix.org/signatures/msg-2026-04-22-0002.jws",
+    "replay_window_id": "rw-2026-04-22-0002",
+    "trust_profile": "uai.trust.signed-envelope-reference.v1",
+    "verification_status": "not_verified",
+    "credential_status": "not_checked",
+    "verifier_ref": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+    "trust_root_ref": "https://uaix.org/.well-known/uai.json",
+    "proof_ref": "https://uaix.org/signatures/msg-2026-04-22-0002.jws",
+    "replay_policy_ref": "https://uaix.org/wp-json/uaix/v1/trust-channels#replay-window",
+    "verification_checked_at": "2026-04-22T16:00:05Z",
+    "verification_expires_at": "2026-04-22T16:05:00Z",
+    "assurance_level": "reference_only"
+  },
+  "body": {
+    "status": "accepted",
+    "subject": "uai.task.status.v1",
+    "request_message_id": "msg-2026-04-22-0001",
+    "result": {
+      "task_id": "task-2026-04-22-0001",
+      "status_profile": "uai.task.status.v1",
+      "status_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.task.status.v1",
+      "field_registry_url": "https://uaix.org/wp-json/uaix/v1/field-registry"
+    },
+    "notices": [
+      "async-task-started",
+      "follow-status-profile"
+    ],
+    "task_ref": "task-2026-04-22-0001"
+  },
+  "provenance": {
+    "trace_id": "trace-7f3a2d",
+    "parent_trace_id": "trace-root-uaix-2026",
+    "issued_at": "2026-04-22T16:00:03Z",
+    "log_ref": "urn:uaix:log:2026:0002",
+    "agent_id": "uaix.gateway",
+    "model_id": "model.uaix.dispatch-1",
+    "confidence": 0.99,
+    "lineage": [
+      {
+        "stage": "request-routing",
+        "actor_id": "uaix.gateway",
+        "model_id": "model.uaix.dispatch-1",
+        "note": "Accepted the request and created an async status record."
+      }
+    ]
+  },
+  "integrity": {
+    "version": 2,
+    "algorithm": "sha256",
+    "canonicalization": "jcs",
+    "checksum": "sha256:45eaaf9d6225e9ba3ac7d45d742ac1f6f7cf6dfc"
+  },
+  "extensions": [
+    {
+      "namespace": "urn:uaix:ext:delivery",
+      "purpose": "Async handoff and task reference support.",
+      "critical": false
+    }
+  ]
+}

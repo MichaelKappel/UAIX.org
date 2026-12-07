@@ -1,0 +1,50 @@
+{
+  "profileId": "uaix.persona.storage-binding.http-examples.v1",
+  "targetProfileId": "uaix.persona.storage-binding.v1",
+  "examples": [
+    {
+      "name": "import-package",
+      "method": "POST",
+      "path": "/persona-storage-bindings/import",
+      "headers": {
+        "Content-Type": "application/json",
+        "Idempotency-Key": "{PUBLIC_SAFE_RANDOM_IDEMPOTENCY_KEY}"
+      },
+      "body": {
+        "profileId": "uaix.persona.storage-binding.v1",
+        "storageMode": "relational",
+        "package_id": "uaix-advanced-persona-profile-template",
+        "expected_revision": null,
+        "records": "{PUBLIC_SAFE_RECORD_ARRAY}"
+      },
+      "response": {
+        "status": "review_required",
+        "receipt_id": "receipt-redacted",
+        "exact_retry_behavior": "same idempotency key and same body returns this receipt",
+        "changed_body_behavior": "same idempotency key and different body returns conflict"
+      }
+    },
+    {
+      "name": "export-package",
+      "method": "POST",
+      "path": "/persona-storage-bindings/export",
+      "headers": {
+        "Content-Type": "application/json",
+        "Idempotency-Key": "{PUBLIC_SAFE_RANDOM_IDEMPOTENCY_KEY}"
+      },
+      "body": {
+        "package_id": "uaix-advanced-persona-profile-template",
+        "export_format": ".uaix",
+        "expected_source_persona_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "response": {
+        "status": "ready_for_review",
+        "receipt_id": "receipt-redacted",
+        "missing_paths": [],
+        "extra_paths": [],
+        "exact_equivalence": true
+      }
+    }
+  ],
+  "supportBoundary": "Generic HTTP examples describe request shape only. They do not grant credentials, tenant access, hosted import validation, MemoryEndpoints authority, SDK support, CLI support, certification, or endorsement."
+}

@@ -1,0 +1,41 @@
+---
+uai: "1.0"
+type: matm-learning-verification
+title: "MATM Learning And Result Verification"
+project: "UAIX.org"
+status: active
+---
+
+# MATM Learning And Result Verification
+
+## Skill Lifecycle
+
+Required for reusable procedure changes: propose -> quarantine/evaluate -> reviewed admission -> versioned use -> revalidate/retire. Separate episodic reflection, text/code skill changes and model-weight training. Record inputs/outputs, exact dependencies, authority limits, source trajectory, accepted parameters, evaluations, reviewer and rollback target. Preserve original failed trajectories durably; a shortened skill is a derivative, not deletion of evidence.
+
+Use holdouts, realistic regression/edge cases, dependency freshness and checks against reward hacking or evaluator bias. Shadow/sandbox evaluations must isolate effects and protect copied data; they are evidence under assumptions, not proof of production correctness. Preserve in-flight workflow compatibility during rollback and reconcile prior effects before fallback. Admission never auto-edits protected anchors/personas or trains models.
+
+## Result Evidence
+
+A portable result record identifies claim, epistemic role, task/goal/acceptance criteria, exact inputs/artifacts, source lineage, checks and outcomes, reviewer, scope/freshness, limitations, dissent and status. Distinguish proposed, accepted, challenged, refined, escalated and partial results. Separate execution status from knowledge acceptance.
+
+Verify source quality, relevant semantics, permissions and expected result as well as schema. Confidence, credentials, reputation, model agreement and signatures are distinct from independent evidence. Detect circular citations and shared-source dependence. Evidence at different times need not contradict; a later observation does not automatically prove an earlier cause.
+
+## Proportionate Verification
+
+Choose deterministic checks, trusted tool evidence, replication or adversarial review according to consequence and reversibility. Bound rounds, time and cost; retain dissent and continue independent work when a dependent claim remains unresolved. No universal debate count, golden-ratio threshold or mandatory multi-model council follows from a study. Calibrators and formal methods require their own validation assumptions; avoid claims of infallibility or total reward-hack elimination.
+
+Store high-level decision rationales and observable evidence, not private reasoning traces. CAGE-Cal/CLEANER/GDP/AER/RER names remain research/example concepts until an explicitly reviewed UAIX profile is implemented. See roadmap M07.
+
+## Evidence Routing
+
+For original wording, review decisions and primary-source corrections, use the [reviewed report map](../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md#matm-learning-verification). Current UAIX source and these scoped decisions govern implementation.
+
+## Protocol Adapter Evidence
+
+Pin actual official protocol versions and preserve native identifiers under a scoped reversible map. Agent Protocol task/step APIs are distinct from A2A. Session names are not authenticated principals. Separate MCP tool-result errors from JSON-RPC errors and requested cancellation from confirmed termination. Preserve authorized native error evidence privately and disclose minimal attributed derivatives.
+
+Adapter records must pass current complete UAI schemas and field registries. Unawaited logging is not durable evidence; logging failure after an effect cannot safely cause unconditional re-execution. Require runnable fixtures, implementation identity and observed outputs before accepting report tables labeled PASS/FAIL/BLOCKED. Compare independently implemented peers and source-preservation behavior; exploratory dissent or fiction need no factual evidence simply to exist as communication. Revalidate grants without redundant human consent when standing authority suffices.
+
+## Universal Project Types — Reviewed Design
+
+- **PT-10 Research, education and other project profiles:** Preserve epistemic evidence classes, dissent and negative findings; evaluate Universal Discovery Relay as voluntary verifiable research handoff. Separate wiki work product from long-term memory; treat custom descriptions as local data. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-10); [Report 06 section](../docs/project-types/reports/06-research-and-general/index.html#modules); [Report 06 section](../docs/project-types/reports/06-research-and-general/index.html#relay); [Report 06 section](../docs/project-types/reports/06-research-and-general/index.html#wiki); [Report 06 section](../docs/project-types/reports/06-research-and-general/index.html#custom).

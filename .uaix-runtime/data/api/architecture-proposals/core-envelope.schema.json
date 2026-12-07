@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:core-envelope:0.1.0",
+  "title": "core envelope",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R01"
+  ],
+  "x-uaix-support-boundary": "PROPOSED contract and isolated local reference only. No hosted execution, verified identity, independent interoperability, certification, or publication is established.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "profile",
+    "message_id",
+    "source",
+    "target",
+    "body"
+  ],
+  "properties": {
+    "contract": {
+      "const": "urn:uaix:proposal:core-envelope:0.1.0"
+    },
+    "profile": {
+      "type": "string",
+      "format": "uri"
+    },
+    "message_id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "target": {
+      "type": "string",
+      "format": "uri"
+    },
+    "body": {
+      "type": "object"
+    },
+    "conversation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "conversation_id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "turn_id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "correlation_id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "parent_message_id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "traceparent": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "delivery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "ack_required": {
+          "type": "boolean"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "logical_operation_id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "attempt_id": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "algorithm",
+        "digest"
+      ],
+      "properties": {
+        "scope": {
+          "enum": [
+            "original_bytes",
+            "canonical_json",
+            "ciphertext"
+          ]
+        },
+        "algorithm": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digest": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verification_ref": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "extensions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "namespace",
+          "critical",
+          "data"
+        ],
+        "properties": {
+          "namespace": {
+            "type": "string",
+            "format": "uri"
+          },
+          "critical": {
+            "type": "boolean"
+          },
+          "data": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "profile_id": "uai.error.v1",
+  "record_code": "UAI-REGI-0004",
+  "title": "UAI Error v1",
+  "summary": "Report validation, transport, authorization, or execution failures using a typed problem-details-style envelope with retry and path-level detail.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uai.error.v1",
+    "message_id": "msg-2026-04-22-0004",
+    "source": {
+      "type": "service",
+      "id": "uaix.validator",
+      "label": "UAIX Validator",
+      "uri": "https://uaix.org/en-us/tools/validator/",
+      "did": "did:web:uaix.org",
+      "role": "conformance-checker",
+      "implementation": "uaix-core-0.4.0"
+    },
+    "target": {
+      "type": "agent",
+      "id": "agent.alpha",
+      "label": "Agent Alpha",
+      "uri": "https://agents.alpha.example/runtime",
+      "did": "did:web:agents.alpha.example",
+      "role": "requesting-agent",
+      "implementation": "alpha-runtime-2.4.1"
+    },
+    "conversation": {
+      "conversation_id": "conv-2026-04-22-uaix-001",
+      "turn_id": "turn-003",
+      "parent_message_id": "msg-2026-04-22-0001",
+      "correlation_id": "corr-2026-04-22-uaix-001",
+      "sequence": 3
+    },
+    "delivery": {
+      "mode": "sync",
+      "priority": "interactive",
+      "expires_at": "2026-04-22T16:05:00Z",
+      "reply_requested": false,
+      "ack_required": false,
+      "idempotency_key": "idem-2026-04-22-0004",
+      "retry_count": 0,
+      "sequence": 3,
+      "lifecycle": "failed",
+      "timeout_ms": 5000,
+      "fallback_directive": "Return a typed uai.error.v1 record instead of retrying an unpublished profile."
+    },
+    "trust": {
+      "channel": "signed-envelope",
+      "auth_scheme": "jws",
+      "principal": "did:web:uaix.org",
+      "credential_ref": "https://uaix.org/.well-known/uai.json",
+      "signature_ref": "https://uaix.org/signatures/msg-2026-04-22-0004.jws",
+      "replay_window_id": "rw-2026-04-22-0004",
+      "trust_profile": "uai.trust.signed-envelope-reference.v1",
+      "verification_status": "not_verified",
+      "credential_status": "not_checked",
+      "verifier_ref": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+      "trust_root_ref": "https://uaix.org/.well-known/uai.json",
+      "proof_ref": "https://uaix.org/signatures/msg-2026-04-22-0004.jws",
+      "replay_policy_ref": "https://uaix.org/wp-json/uaix/v1/trust-channels#replay-window",
+      "verification_checked_at": "2026-04-22T16:00:11Z",
+      "verification_expires_at": "2026-04-22T16:05:00Z",
+      "assurance_level": "reference_only"
+    },
+    "body": {
+      "type": "https://uaix.org/problems/unknown-profile",
+      "title": "Unknown public profile",
+      "detail": "The declared profile is not present in the published UAI-1 registry.",
+      "status": 404,
+      "code": "unknown_profile",
+      "retryable": false,
+      "instance": "https://uaix.org/errors/msg-2026-04-22-0004",
+      "errors": [
+        {
+          "path": "$.profile",
+          "code": "unknown_profile",
+          "message": "Use a published UAI-1 profile from the registry.",
+          "schemaPointer": "/profile",
+          "payloadPointer": "/profile"
+        }
+      ],
+      "next_step": "Resolve the current registry entry before retrying validation.",
+      "uaixCode": "UAIX_UNKNOWN_PROFILE",
+      "uaixCategory": "schema_mismatch",
+      "uaixSeverity": "error",
+      "bindingStatus": "profile-not-published",
+      "retryAfterMs": 0,
+      "documentationUrl": "https://uaix.org/en-us/tools/validator/",
+      "safeHarborUrl": "https://uaix.org/en-us/about/contact-and-review/",
+      "supportReference": "UAIX public validator issue record",
+      "evidenceRefs": [
+        "https://uaix.org/wp-json/uaix/v1/registry"
+      ],
+      "traceId": "trace-7f3a2d",
+      "correlationId": "conv-2026-04-22-uaix-001",
+      "evidenceRecommended": true,
+      "suspensionRecommended": false,
+      "redactionApplied": false
+    },
+    "provenance": {
+      "trace_id": "trace-7f3a2d",
+      "parent_trace_id": "trace-root-uaix-2026",
+      "issued_at": "2026-04-22T16:00:11Z",
+      "log_ref": "urn:uaix:log:2026:0004",
+      "agent_id": "uaix.validator",
+      "model_id": "model.uaix.validator-1",
+      "confidence": 1,
+      "lineage": [
+        {
+          "stage": "validation-failure",
+          "actor_id": "uaix.validator",
+          "model_id": "model.uaix.validator-1",
+          "note": "Rejected an unpublished profile identifier."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 2,
+      "algorithm": "sha256",
+      "canonicalization": "jcs",
+      "checksum": "sha256:3f9a1f0c7a23a4921af647e7dbf52aeed8f2f11f"
+    },
+    "extensions": []
+  },
+  "keyless_message": [
+    "1.0",
+    "uai.error.v1",
+    "msg-2026-04-22-0004",
+    [
+      "service",
+      "uaix.validator",
+      "UAIX Validator",
+      "https://uaix.org/en-us/tools/validator/",
+      "did:web:uaix.org",
+      "conformance-checker",
+      "uaix-core-0.4.0"
+    ],
+    [
+      "agent",
+      "agent.alpha",
+      "Agent Alpha",
+      "https://agents.alpha.example/runtime",
+      "did:web:agents.alpha.example",
+      "requesting-agent",
+      "alpha-runtime-2.4.1"
+    ],
+    [
+      "conv-2026-04-22-uaix-001",
+      "turn-003",
+      "msg-2026-04-22-0001",
+      null,
+      3,
+      "corr-2026-04-22-uaix-001"
+    ],
+    [
+      "sync",
+      "interactive",
+      "2026-04-22T16:05:00Z",
+      false,
+      false,
+      null,
+      "idem-2026-04-22-0004",
+      0,
+      3,
+      "failed",
+      5000,
+      "Return a typed uai.error.v1 record instead of retrying an unpublished profile."
+    ],
+    [
+      "signed-envelope",
+      "jws",
+      "did:web:uaix.org",
+      "https://uaix.org/.well-known/uai.json",
+      "https://uaix.org/signatures/msg-2026-04-22-0004.jws",
+      "rw-2026-04-22-0004",
+      "uai.trust.signed-envelope-reference.v1",
+      "not_verified",
+      "not_checked",
+      "https://uaix.org/wp-json/uaix/v1/trust-channels",
+      "https://uaix.org/.well-known/uai.json",
+      "https://uaix.org/signatures/msg-2026-04-22-0004.jws",
+      "https://uaix.org/wp-json/uaix/v1/trust-channels#replay-window",
+      "2026-04-22T16:00:11Z",
+      "2026-04-22T16:05:00Z",
+      "reference_only"
+    ],
+    [
+      "https://uaix.org/problems/unknown-profile",
+      "Unknown public profile",
+      "The declared profile is not present in the published UAI-1 registry.",
+      404,
+      "unknown_profile",
+      false,
+      "https://uaix.org/errors/msg-2026-04-22-0004",
+      [
+        [
+          "$.profile",
+          "unknown_profile",
+          "Use a published UAI-1 profile from the registry.",
+          "/profile",
+          "/profile"
+        ]
+      ],
+      "Resolve the current registry entry before retrying validation.",
+      "UAIX_UNKNOWN_PROFILE",
+      "schema_mismatch",
+      "error",
+      null,
+      0,
+      null,
+      null,
+      null,
+      "profile-not-published",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "https://uaix.org/en-us/tools/validator/",
+      "https://uaix.org/en-us/about/contact-and-review/",
+      "UAIX public validator issue record",
+      [
+        "https://uaix.org/wp-json/uaix/v1/registry"
+      ],
+      "trace-7f3a2d",
+      "conv-2026-04-22-uaix-001",
+      true,
+      false,
+      false
+    ],
+    [
+      "trace-7f3a2d",
+      "trace-root-uaix-2026",
+      "2026-04-22T16:00:11Z",
+      "urn:uaix:log:2026:0004",
+      "uaix.validator",
+      "model.uaix.validator-1",
+      1,
+      [
+        [
+          "validation-failure",
+          "uaix.validator",
+          "model.uaix.validator-1",
+          "Rejected an unpublished profile identifier."
+        ]
+      ]
+    ],
+    [
+      2,
+      "sha256",
+      "jcs",
+      "sha256:3f9a1f0c7a23a4921af647e7dbf52aeed8f2f11f"
+    ],
+    []
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.error.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.error.v1"
+}

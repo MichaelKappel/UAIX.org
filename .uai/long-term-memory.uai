@@ -1,0 +1,164 @@
+---
+uai: "1.0"
+type: long-term-memory
+title: "Long-Term Memory Pointers"
+project: "UAIX.org"
+status: active
+---
+
+# Long-Term Memory Pointers
+
+
+## Retrieval Contract
+
+.uai is hot memory. AIWikis is this project’s configured long-term source memory; begin at the [native corpus](../docs/architecture-update/reports/index.json) and [native owner map](../docs/architecture-update/source-to-change-register.json). Use the historical [architecture dossier](../../AIWikis/wiki/sources/uaix-architecture-update-2026-09-08.md) for prototype decisions and observations, or the [UAIX MATM index](../../AIWikis/wiki/uaix/matm-memory-index.md) for the earlier accepted design. These contextual pointers identify reviewed retrieval targets, not current runtime or release proof. Resolve package identity through [workspace.uai](../../workspace.uai) and inspect current publish manifests before relying on old deployment reports.
+
+Hash mismatch or missing destination means re-review before use. Keep every former pointer and its verification in the linked cold audit; do not copy historical pointer tables or report bodies back into hot memory.
+
+## Current Pointers
+
+```json
+{
+  "pointers": [
+    {
+      "stable_id": "uaix-native-report-corpus",
+      "memory_domain": "uaix",
+      "pointer_type": "local_file",
+      "path": "../docs/architecture-update/reports/index.json",
+      "target_location": "E:/Source/WP/UAIX-NoWordPress/docs/architecture-update/reports/index.json",
+      "label": "Native owned fifteen-report corpus",
+      "summary": "Retrieve all fifteen exact research reports and preserved original identities from this source-controlled native target.",
+      "pointer_status": "current",
+      "authority": "Current human task and native UAIX source",
+      "source_authority": "Research files are inputs; native AGENTS and current human instructions govern execution",
+      "review_status": "reviewed-local",
+      "quarantine_status": "clear-for-retrieval",
+      "contextual_trigger": "When changing report-derived native schemas, publication, reference fixtures or memory rules.",
+      "checksum_hash": "sha256:61aaa0a6031ba7fcf0d75000ae27a70c87963accf10a76baccc391146fe97c2d",
+      "review_evidence": "All fifteen native copies match preserved original byte counts and SHA-256",
+      "owner_or_reviewer": "Codex / UAIX maintainers",
+      "current_truth_boundary": "Exact source provenance only; report guarantees and prototype tests do not verify native runtime behavior."
+    },
+    {
+      "stable_id": "uaix-architecture-preservation",
+      "memory_domain": "uaix",
+      "pointer_type": "local_file",
+      "path": "../../AIWikis/raw/uaix/reports/2026-09-08-architecture-update/preservation.json",
+      "target_location": "E:/Source/WP/AIWikis/raw/uaix/reports/2026-09-08-architecture-update/preservation.json",
+      "label": "Prototype Architecture originals and checked source evidence",
+      "summary": "Retrieve exact original bytes, before anchors, source registers, final check logs and staged/final source snapshots.",
+      "pointer_status": "current",
+      "authority": "UAIX source; AIWikis reviewed evidence storage",
+      "source_authority": "Current human instruction and UAIX source govern; preserved reports are research inputs",
+      "review_status": "reviewed-local",
+      "quarantine_status": "clear-for-retrieval",
+      "contextual_trigger": "When verifying report preservation, source fidelity, executed check scope or rollback evidence.",
+      "checksum_hash": "sha256:a627a5ea245cb4ad07afaeb1bb91be2337520a313b5a929b0368208d5218d6dc",
+      "review_evidence": "Exact destination hash verified; completed source review, named local test scope, original preservation and exact source retirement are recorded. Final export/integrity results use separate append-only evidence.",
+      "owner_or_reviewer": "Codex / UAIX maintainers",
+      "current_truth_boundary": "Historical WordPress prototype evidence only; native current source, native corpus and fresh native checks govern this implementation."
+    },
+    {
+      "stable_id": "uaix-architecture-review",
+      "memory_domain": "uaix",
+      "pointer_type": "local_file",
+      "path": "../../AIWikis/wiki/sources/uaix-architecture-update-2026-09-08.md",
+      "target_location": "E:/Source/WP/AIWikis/wiki/sources/uaix-architecture-update-2026-09-08.md",
+      "label": "Prototype Architecture report review",
+      "summary": "Retrieve all 15 reports, all 260 recommendations, protected conflicts and current source/proposal/reference evidence.",
+      "pointer_status": "current",
+      "authority": "UAIX source; AIWikis reviewed evidence storage",
+      "source_authority": "Current human instruction and UAIX source govern; preserved reports are research inputs",
+      "review_status": "reviewed-local",
+      "quarantine_status": "clear-for-retrieval",
+      "contextual_trigger": "When changing architecture-publication behavior or reviewing source-derived proposal decisions.",
+      "checksum_hash": "sha256:8ff98979a13baddd054e4d6e1628d39a9800f4136888b9f24caeeef8ea73ee3b",
+      "review_evidence": "Exact destination hash verified; completed source review, named local test scope, original preservation and exact source retirement are recorded. Final export/integrity results use separate append-only evidence.",
+      "owner_or_reviewer": "Codex / UAIX maintainers",
+      "current_truth_boundary": "Historical WordPress prototype evidence only; native current source, native corpus and fresh native checks govern this implementation."
+    },
+    {
+      "stable_id": "uaix-matm-review",
+      "memory_domain": "uaix",
+      "pointer_type": "local_file",
+      "path": "../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md",
+      "target_location": "E:/Source/WP/AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md",
+      "label": "MATM source review",
+      "summary": "Find original reports, decisions, source corrections and deep links for current MATM requirements.",
+      "pointer_status": "current",
+      "authority": "UAIX source; AIWikis reviewed evidence storage",
+      "source_authority": "Current human instruction and UAIX local source govern; preserved reports are inputs",
+      "review_status": "reviewed-local",
+      "quarantine_status": "clear-for-retrieval",
+      "contextual_trigger": "When changing a report-derived design or checking why a requirement exists.",
+      "checksum_hash": "sha256:fc286e92a9932d221b6fa29d2802d024feb826a459d0e12a64fb2e2784096813",
+      "review_evidence": "Verified local destination bytes and reviewed source map; lifecycle/verification records linked there",
+      "owner_or_reviewer": "Codex / UAIX maintainers",
+      "current_truth_boundary": "Historical evidence and accepted design only; verify present implementation, mutable state and release identity separately."
+    },
+    {
+      "stable_id": "uaix-preserved-memory",
+      "memory_domain": "uaix",
+      "pointer_type": "local_file",
+      "path": "../../AIWikis/raw/uaix/reports/2026-09-08-matm-intake/preservation.json",
+      "target_location": "E:/Source/WP/AIWikis/raw/uaix/reports/2026-09-08-matm-intake/preservation.json",
+      "label": "Original and historical memory inventory",
+      "summary": "Retrieve checksum-verified original reports and the complete pre-compaction memory and export deck.",
+      "pointer_status": "current",
+      "authority": "UAIX source; AIWikis reviewed evidence storage",
+      "source_authority": "Current human instruction and UAIX local source govern; preserved reports are inputs",
+      "review_status": "reviewed-local",
+      "quarantine_status": "clear-for-retrieval",
+      "contextual_trigger": "When exact original bytes, past decisions, release proof or rollback context are needed.",
+      "checksum_hash": "sha256:05876b2006c1b4f4845531b7dc9d48979b980f379a5110b084203fe501996081",
+      "review_evidence": "Verified local destination bytes and reviewed source map; lifecycle/verification records linked there",
+      "owner_or_reviewer": "Codex / UAIX maintainers",
+      "current_truth_boundary": "Historical evidence and accepted design only; verify present implementation, mutable state and release identity separately."
+    },
+    {
+      "stable_id": "uaix-prior-pointer-audit",
+      "memory_domain": "uaix",
+      "pointer_type": "local_file",
+      "path": "../../AIWikis/raw/uaix/reports/2026-09-08-matm-intake/pointer-audit.json",
+      "target_location": "E:/Source/WP/AIWikis/raw/uaix/reports/2026-09-08-matm-intake/pointer-audit.json",
+      "label": "Prior pointer verification",
+      "summary": "Resolve older source links and identify changed, duplicate or unresolved pointer evidence before reuse.",
+      "pointer_status": "current",
+      "authority": "UAIX source; AIWikis reviewed evidence storage",
+      "source_authority": "Current human instruction and UAIX local source govern; preserved reports are inputs",
+      "review_status": "reviewed-local",
+      "quarantine_status": "clear-for-retrieval",
+      "contextual_trigger": "When following a historical reference or revalidating older release/source evidence.",
+      "checksum_hash": "sha256:d34a478f00b7d4bd72f7dc8ae631b44ec7220cf61bfd250883208ff374ca42f7",
+      "review_evidence": "Verified local destination bytes and reviewed source map; lifecycle/verification records linked there",
+      "owner_or_reviewer": "Codex / UAIX maintainers",
+      "current_truth_boundary": "Historical evidence and accepted design only; verify present implementation, mutable state and release identity separately."
+    },
+    {
+      "stable_id": "uaix-hmc-1-implementation",
+      "memory_domain": "uaix",
+      "pointer_type": "local_file",
+      "path": "../../AIWikis/raw/uaix/reports/2026-11-05-hmc-1/report.md",
+      "target_location": "E:/Source/WP/AIWikis/raw/uaix/reports/2026-11-05-hmc-1/report.md",
+      "label": "HMC-1 proposed publication review",
+      "summary": "Formal communication and feedback principles, guides, developer compatibility investigation, source tests and remaining review gates.",
+      "pointer_status": "current",
+      "authority": "UAIX native source; AIWikis evidence storage",
+      "source_authority": "Current human request and reviewed native publication",
+      "review_status": "reviewed-local",
+      "quarantine_status": "clear-for-retrieval",
+      "contextual_trigger": "When maintaining HMC-1 publication, reviewing feedback semantics, or evaluating its proposed requirements.",
+      "checksum_hash": "sha256:01c361d60138434eee79c39f9993bf5d8d2c6582aaab0522e4a2616c1cbac39c",
+      "review_evidence": "Source, JSON compatibility tests, native API/browser/PHP checks, screenshots and unchanged UAI-1 hash receipt alongside the report.",
+      "owner_or_reviewer": "Codex / UAIX maintainers",
+      "current_truth_boundary": "Proposed text and local publication implementation only; no independent adoption, ratification, certification or live publication claim."
+    }
+  ]
+}
+```
+
+## Portable AI Memory Setup — current integration
+
+Retain the user-supplied integration research and brief under the existing protected docs report directory. Read on demand through section-level implementation report links; no copies in active startup. Canonical memory backend choice remains user-selected.
+
+[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#contract).

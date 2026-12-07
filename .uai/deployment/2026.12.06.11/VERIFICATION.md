@@ -1,0 +1,8 @@
+# Verification — 2026.12.06.11
+
+Research intake only. No new member UI, membership apply mechanism, role-aware work composer, schema contract or runtime is implemented. No reported research test is claimed executed. All six reports retained exact Markdown and derived private HTML, with 81 heading anchors. All 30 report recommendations mapped exactly once to 12 integrated recommendations; 111 new local owner/index/strategy link occurrences checked (target and fragment where applicable). Six source hashes checked against uploads. 16 existing typed owners changed; 43 manifest hashes reverified; four existing export projections refreshed; protected Totem, Taboo, Talisman, original prior research and canonical starter downloads unchanged.
+
+- 26 Node book-workspace regression groups passed, including backward import of 2026.12.06.10; independent generated planning ZIP CRC and listed file hash verification passed.
+- Four edited PHP files and edited book-workspace JS syntax passed. 10 existing wizard script integrity references verified.
+- 64 fresh local Apache HTTP checks passed: eight localized setup/wizard pages return 200 and contain project-type select controls; homepage/public strategy/release/discovery accessible. GET/HEAD denied for all six original Markdown reports and all six HTML views, private index/strategy/register, case/encoded aliases, .uai paths and deployment ZIP name. Existing root deny rules unchanged, nested new research deny rule present. No production/CDN guarantee or full network-loaded browser interaction test.
+- Prior release verification remains historical. Full member-specific acceptance tests are future work; public evidence cited in reports not independently refetched. Eviulon unchanged.

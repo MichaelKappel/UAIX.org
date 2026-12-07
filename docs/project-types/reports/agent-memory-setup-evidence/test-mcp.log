@@ -1,0 +1,112 @@
+PASS modern discovery without optional client info
+PASS removed modern ping refused
+PASS eleven public tools
+PASS tool input schemas valid
+PASS list matches registry
+PASS lookup project-purpose project-purpose
+PASS lookup project-purpose How do I set up AI memory for a project that is not software?
+PASS lookup project-purpose How can an AI remember an art, book or research project?
+PASS lookup project-purpose How do I configure UAIX for a non-code project?
+PASS lookup setup setup
+PASS lookup setup How do I create a new AI memory setup?
+PASS lookup setup How can I configure persistent project context for an AI?
+PASS lookup setup Where is the UAIX setup builder?
+PASS lookup package package
+PASS lookup package How do I generate an AI memory package?
+PASS lookup package How can I download a portable AI project memory starter?
+PASS lookup package Does the UAIX wizard install new role files automatically?
+PASS lookup book-work book-work
+PASS lookup book-work How can I configure an AI for writing and publishing a book series?
+PASS lookup book-work How do multiple AI authors maintain a nonfiction series?
+PASS lookup book-work Can UAIX help configure a book-writing project?
+PASS lookup single-root single-root
+PASS lookup single-root Where should a multi-volume book project store its AI memory?
+PASS lookup single-root How do I prevent AI book memories from becoming disconnected?
+PASS lookup single-root Does UAIX require one memory root per book?
+PASS lookup audit audit
+PASS lookup audit How can I inspect an existing book memory without changing it?
+PASS lookup audit How do I find duplicate AI project memory files safely?
+PASS lookup audit Can UAIX automatically migrate an existing book library?
+PASS lookup roles roles
+PASS lookup roles How do I add a reusable agent type to an existing project?
+PASS lookup roles How can I add a QA or editor role to an AI project?
+PASS lookup roles How do I add an agent type in UAIX?
+PASS lookup work-prompt work-prompt
+PASS lookup work-prompt How do I give an existing AI agent a role-specific work assignment?
+PASS lookup work-prompt How do I assign a task to a QA agent without redoing setup?
+PASS lookup work-prompt Does the UAIX work prompt launch an agent?
+PASS lookup missing-role missing-role
+PASS lookup missing-role What happens if a requested agent type is not configured?
+PASS lookup missing-role What should an AI do when its requested project role is missing?
+PASS lookup missing-role Does UAIX silently create an unconfigured role?
+PASS lookup role-memory role-memory
+PASS lookup role-memory Can teams share agent role instructions through source control?
+PASS lookup role-memory Can AI agents share role instructions using Git?
+PASS lookup role-memory Does the UAIX role-memory pilot grant access?
+PASS lookup members members
+PASS lookup members Can several humans and AI agents share one role?
+PASS lookup members How do several AI QA reviewers share a role?
+PASS lookup members Does UAIX already have full member registration?
+PASS lookup publication publication
+PASS lookup publication Can a publication QA agent rewrite a book or publish it?
+PASS lookup publication How should AI check paperback margins without changing prose?
+PASS lookup publication Can a UAIX QA role publish a book?
+PASS lookup privacy privacy
+PASS lookup privacy How should private AI project memory and research be protected?
+PASS lookup privacy How do I prevent private AI memory from being exposed on a website?
+PASS lookup privacy Does robots.txt protect UAIX private memory?
+PASS lookup retention retention
+PASS lookup retention Should AI project memory keep old or incorrect information forever?
+PASS lookup retention How should an AI forget stale project information?
+PASS lookup retention Does UAIX require a docs folder or archive?
+PASS lookup standard standard
+PASS lookup standard What is UAI-1 and where is its specification?
+PASS lookup standard Where can I find a machine-readable AI exchange specification?
+PASS lookup standard Is the current UAIX deployment number a new UAI-1 version?
+PASS lookup discovery discovery
+PASS lookup discovery How can an AI system discover UAIX capabilities?
+PASS lookup discovery How can a provider-independent agent discover public AI memory tools?
+PASS lookup discovery Where can agents discover UAIX capabilities?
+PASS lookup ag-ui ag-ui
+PASS lookup ag-ui Does UAIX currently expose a callable AG-UI agent endpoint?
+PASS lookup ag-ui Can I connect an AG-UI client to UAIX today?
+PASS lookup ag-ui Does UAIX already run AG-UI agents?
+PASS lookup protocols protocols
+PASS lookup protocols Does UAIX currently implement MCP, A2A or WebMCP adapters?
+PASS lookup protocols How can different AI agent protocols work together without vendor lock-in?
+PASS lookup protocols Are UAIX MCP, A2A and WebMCP endpoints available now?
+PASS no match /.uai/taboo.uai
+PASS no match https://127.0.0.1/
+PASS no match <script>alert(1)</script>
+PASS no match unknown question
+PASS two fixed resources
+PASS resource bytes match registry
+PASS encoded Mcp-Name matches body
+PASS no dynamic URI templates
+PASS unsupported version
+PASS legacy refused
+PASS method header mismatch
+PASS version header mismatch
+PASS name header mismatch
+PASS missing caps
+PASS unknown method
+PASS unknown tool
+PASS private resource denied
+PASS private HTTP resource denied
+PASS oversize question tool error
+PASS unexpected arguments tool error
+PASS cross origin
+PASS GET not supported
+PASS DELETE not supported
+PASS query denied
+PASS body size
+PASS malformed JSON
+PASS batch rejected
+PASS wrong accept
+PASS zero accept
+PASS wrong media
+PASS cross adapter parity project-purpose
+PASS cross adapter parity setup
+PASS cross adapter parity package
+PASS actual quota enforced
+TOTAL 111

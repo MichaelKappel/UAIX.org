@@ -1,0 +1,59 @@
+---
+uai: "1.0"
+type: context
+title: "Project Context"
+project: "UAIX.org"
+status: active
+---
+
+# Project Context
+
+## Authority And Product
+
+UAIX.org is the canonical UAI-1 standards, profiles, registry, schema, validator, conformance, governance and Project/Agent File Handoff source. This repository owns its native PHP implementation and UAIX tooling. Agent runtimes reason and execute elsewhere; UAIX describes portable contracts and evidence.
+
+UAI-1 standard identity is separate from implementation package releases. Resolve the selected release through [workspace.uai](../../workspace.uai). Protocol5 is an implementation/distribution backlink surface, LLMWikis is handbook authority, AIWikis is reviewed long memory, and Teleodynamic is the ecosystem Talisman/philosophical source. Keep converters and IOTA/JustAnIota protocol work out of UAIX public scope.
+
+## Current Product Decisions
+
+- Human pages and machine discovery describe equivalent capabilities through the current canonical route inventory. Clean active locale routes are en-us, zh-cn, fr-fr and es-es; disabled locale entries do not establish support.
+- AI Memory Setup URL Builder composes the selected Package Wizard URL and distinct Create/Update prompts. Loops default to loops=1; loops=0 is an explicit one-shot selection. Selected memory, File Handoff, Multi-Agent and Advanced Persona choices tailor the prompt without changing Create/Update URL equivalence.
+- The AI Agent image opens the localized Builder; the Wizard image opens the locale-matched Package Wizard with loops enabled. Machine discovery supplies equivalent entry URLs without User-Agent guessing.
+- The default path stays simple and file-first for one agent. Additional records are Required for declared workloads and capabilities. Keep provider-neutral MATM semantics separate from named provider adapters.
+- Advanced Persona preserves exact source content; see [persona boundaries](architecture.uai#advanced-persona).
+- Memory is hot current truth. Full report reviews and history are retrievable through [long-term memory](long-term-memory.uai); accepted MATM requirements are distributed via [topic routing](report-synthesis.uai).
+
+## Public-Claim Gate
+
+Before expanding claims, align source, generated artifacts, schema/validator behavior, localized renderers and relevant checks. Package validity, installability, activation readiness, named-receiver readiness, runtime evidence and live publication are separate states. Local memory does not establish certification, credential validation, hosted upload/import, automatic repository writing or automatic wiki sync.
+
+## Universal Project Types — Reviewed Design
+
+- **PT-03 Book and series workflow first:** Support new or existing fiction/nonfiction, outline, chapters, series editions, manuscript authority and revision permissions, research citations and authorial style. Distinguish locked prose from layout derivatives. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-03); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#book); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#fiction); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#records).
+- **PT-13 Writing specialties without immediate ID proliferation:** Use nonfiction, poetry, scriptwriting, technical writing and editing subprofiles or roles initially. Review creative additions comics, sound-design, motion-graphics and performance separately; do not silently rename existing IDs. (proposed taxonomy policy; existing registry unchanged). [Decision](../docs/project-types/integration-roadmap.html#pt-13); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#book); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#translation); [Report 05 section](../docs/project-types/reports/05-creative-media/index.html#taxonomy).
+
+[Book workflow](../docs/project-types/book-writing-priority.html#workflow) · [Memory and continuity](../docs/project-types/book-writing-priority.html#memory).
+
+## Book workflow implementation
+
+[Book setup](../docs/project-types/book-workspace/index.html) captures title, series, edition, scope, genre, phase, authorial voice, continuity, source availability, target formats, citation style, and publication specifications. Source artifacts retain authority; no sample metadata is authoritative. [Report 04](../docs/project-types/reports/04-writing-and-publishing/index.html#book).
+
+## Single-root book memory
+
+All book memory, shared and per-volume, is to reside in the root .uai tree. Shared catalog, terminology, canon, style, decisions and concordance precede scoped volume/chapter state. Reuse existing owners and preserve distinctions between facts, proposals and disagreements. [Root-memory guide](../docs/project-types/book-memory-root.html#authority).
+
+## Selective memory retention
+
+Book memory is current knowledge and still-relevant shared continuity, not a complete historical log. Preserve authoritative editions and required provenance; do not retain obsolete drafts as memory by default. [Retention guide](../docs/project-types/book-memory-root.html#retention).
+
+## Book-first member playbooks — proposed
+
+PM-04/11: all members inherit existing shared .uai/books/ canon, terminology, catalog and decisions before scoped volume/chapter state. No member-owned copies of shared truth. Eleven book roles (author, researcher, developmental editor, continuity, copyeditor, proofreader, translator, librarian, illustrator, production, publication QA); source edits scoped, canon changes proposed to owner. Production changes approved derived layout only; QA read-only source with separate findings, exact candidate and edition spec; recheck after correction. Synthetic report data never becomes Eviulon canon.
+
+[Report 06 — 1. Book](../docs/project-types/reports/project-members/06-domain-role-playbooks-and-acceptance.html#1-book-and-publishing-playbooks) · [Report 06 — 4. Eviulon-like](../docs/project-types/reports/project-members/06-domain-role-playbooks-and-acceptance.html#4-eviulon-like-book-series-walkthrough-synthetic) · [Report 02 — 1. Storage](../docs/project-types/reports/project-members/02-role-memory-records-and-package-contracts.html#1-storage-alternatives-and-ownership).
+
+## Source-controlled role memory
+
+Book teams share checked-in library canon, terms and editorial decisions. Author and publication QA prompts select distinct approved role IDs; role files carry actual domain procedures and evidence requirements. Two authors reuse one role definition and separate scoped assignments. Production and independent QA remain different responsibilities.
+
+[Shared role memory](../docs/project-types/project-member-strategy.html#source-control) · [Work prompt](../docs/project-types/existing-project-work-prompt.html) · [Report 04 composition](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#2-composition-pipeline-and-trust-boundaries).

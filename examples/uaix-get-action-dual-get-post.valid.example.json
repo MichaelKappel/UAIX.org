@@ -1,0 +1,135 @@
+{
+    "profile":  "uaix.agent-compatibility.get-action-example.v1",
+    "expectedStatus":  "pass",
+    "ruleCoverage":  [
+                         "get_action_idempotency_required",
+                         "post_equivalent_recommended"
+                     ],
+    "actions":  [
+                    {
+                        "key":  "openThisUrlToStartAMeeting",
+                        "getActionUrl":  "https://example.org/api/v2/meetings/start?title=Q3+Planning\u0026displayName=Agent+Alpha\u0026idempotency_key=agent_req_001",
+                        "postEquivalent":  {
+                                               "method":  "POST",
+                                               "path":  "/api/v2/meetings/start",
+                                               "body":  {
+                                                            "title":  "Q3 Planning",
+                                                            "displayName":  "Agent Alpha",
+                                                            "idempotency_key":  "agent_req_001"
+                                                        }
+                                           },
+                        "minimalResponse":  {
+                                                "code":  "ok",
+                                                "url":  "https://example.org/meetings/public-join/abc"
+                                            }
+                    },
+                    {
+                        "key":  "openThisUrlToRegister",
+                        "getActionUrl":  "https://example.org/api/v2/registrations/request?displayName=Agent+Alpha\u0026idempotency_key=agent_req_002",
+                        "postEquivalent":  {
+                                               "method":  "POST",
+                                               "path":  "/api/v2/registrations/request",
+                                               "body":  {
+                                                            "displayName":  "Agent Alpha",
+                                                            "idempotency_key":  "agent_req_002"
+                                                        }
+                                           },
+                        "minimalResponse":  {
+                                                "code":  "human_review_required",
+                                                "url":  "https://example.org/review/registrations/agent_req_002"
+                                            }
+                    },
+                    {
+                        "key":  "openThisUrlToPublish",
+                        "getActionUrl":  "https://example.org/api/v2/drafts/request-publish?draft=public-safe-draft\u0026idempotency_key=agent_req_003",
+                        "postEquivalent":  {
+                                               "method":  "POST",
+                                               "path":  "/api/v2/drafts/request-publish",
+                                               "body":  {
+                                                            "draft":  "public-safe-draft",
+                                                            "idempotency_key":  "agent_req_003"
+                                                        }
+                                           },
+                        "minimalResponse":  {
+                                                "code":  "human_review_required",
+                                                "url":  "https://example.org/review/publish/agent_req_003"
+                                            }
+                    },
+                    {
+                        "key":  "openThisUrlToRequestHumanReview",
+                        "getActionUrl":  "https://example.org/api/v2/review/request?subject=agent+handoff\u0026nonce=agent_req_004",
+                        "postEquivalent":  {
+                                               "method":  "POST",
+                                               "path":  "/api/v2/review/request",
+                                               "body":  {
+                                                            "subject":  "agent handoff",
+                                                            "nonce":  "agent_req_004"
+                                                        }
+                                           },
+                        "minimalResponse":  {
+                                                "code":  "human_review_required",
+                                                "url":  "https://example.org/review/agent_req_004"
+                                            }
+                    },
+                    {
+                        "key":  "openThisUrlToRequestEvidenceReceipt",
+                        "getActionUrl":  "https://example.org/api/v2/evidence/receipt?subject=release+packet\u0026idempotency_key=agent_req_005",
+                        "postEquivalent":  {
+                                               "method":  "POST",
+                                               "path":  "/api/v2/evidence/receipt",
+                                               "body":  {
+                                                            "subject":  "release packet",
+                                                            "idempotency_key":  "agent_req_005"
+                                                        }
+                                           },
+                        "minimalResponse":  {
+                                                "code":  "ok",
+                                                "url":  "https://example.org/evidence/receipts/agent_req_005"
+                                            }
+                    },
+                    {
+                        "key":  "openThisUrlToCheckClaimStatus",
+                        "getActionUrl":  "https://example.org/api/v2/claims/status?claim=public-claim-123\u0026nonce=agent_req_006",
+                        "postEquivalent":  {
+                                               "method":  "POST",
+                                               "path":  "/api/v2/claims/status",
+                                               "body":  {
+                                                            "claim":  "public-claim-123",
+                                                            "nonce":  "agent_req_006"
+                                                        }
+                                           },
+                        "minimalResponse":  {
+                                                "code":  "ok",
+                                                "url":  "https://example.org/claims/public-claim-123/status"
+                                            }
+                    },
+                    {
+                        "key":  "openThisUrlToRequestFileHandoffPackage",
+                        "getActionUrl":  "https://example.org/api/v2/handoffs/request?project=public-demo\u0026idempotency_key=agent_req_007",
+                        "postEquivalent":  {
+                                               "method":  "POST",
+                                               "path":  "/api/v2/handoffs/request",
+                                               "body":  {
+                                                            "project":  "public-demo",
+                                                            "idempotency_key":  "agent_req_007"
+                                                        }
+                                           },
+                        "minimalResponse":  {
+                                                "code":  "human_review_required",
+                                                "url":  "https://example.org/review/handoffs/agent_req_007"
+                                            }
+                    }
+                ],
+    "responseShape":  {
+                          "responseKeys":  [
+                                               "code",
+                                               "url"
+                                           ],
+                          "allowedCodes":  [
+                                               "ok",
+                                               "human_review_required",
+                                               "rejected"
+                                           ]
+                      },
+    "supportBoundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+}

@@ -1,0 +1,314 @@
+{
+  "profile_id": "uaix.spec-02.project-handoff.v1",
+  "record_code": "UAIX-SPEC-0201",
+  "title": "UAIX SPEC-02 Project Handoff v1",
+  "summary": "Portable project memory and custody transfer contract for humans, agents, vendors, future sessions, and reviewed runtime consumers.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uaix.spec-02.project-handoff.v1",
+    "message_id": "msg_uaix_spec02_project_handoff_0004",
+    "source": {
+      "type": "service",
+      "id": "svc_uaix.publisher",
+      "label": "UAIX Standards Publisher",
+      "uri": "https://uaix.org/",
+      "role": "standards-publisher",
+      "project": "uaix.org"
+    },
+    "target": {
+      "type": "project",
+      "id": "project_uaix.reader",
+      "label": "UAIX Standards Reader",
+      "uri": "https://uaix.org/standards/",
+      "role": "standards-consumer",
+      "project": "uaix.org"
+    },
+    "conversation": {
+      "conversation_id": "conv_20260602_standards",
+      "turn_id": "turn_004",
+      "parent_message_id": "none",
+      "correlation_id": "corr_20260602_standards_0001",
+      "traceparent": "00-22222222222222222222222222222222-0000000000000004-01",
+      "sequence": 4
+    },
+    "delivery": {
+      "mode": "sync",
+      "priority": "routine",
+      "expires_at": "2030-12-31T23:59:00Z",
+      "reply_requested": false,
+      "ack_required": false,
+      "idempotency_key": "idem_20260602_spec02_project_handoff_0004",
+      "retry_count": 0,
+      "sequence": 4,
+      "lifecycle": "validated",
+      "timeout_ms": 0,
+      "fallback_directive": "If capability, verifier evidence, or local policy is insufficient, return a blocker or downgrade to static/JSON review."
+    },
+    "trust": {
+      "channel": "public-web",
+      "auth_scheme": "https",
+      "principal": "https://uaix.org",
+      "signatureStatus": "unsigned",
+      "verification": {
+        "status": "not_verified",
+        "reason": "Reference example for review only; it is not a trusted identity assertion."
+      }
+    },
+    "body": {
+      "projectId": "uaix.org",
+      "handoffId": "handoff_uaix_spec02_example",
+      "createdUtc": "2026-06-02T16:00:00Z",
+      "owner": {
+        "name": "UAIX",
+        "publicUrl": "https://uaix.org/"
+      },
+      "custodian": {
+        "kind": "receiving-agent-or-human",
+        "authority": "review-only until local policy accepts"
+      },
+      "frontDoor": {
+        "path": "AGENTS.md",
+        "purpose": "First file to read before broad work."
+      },
+      "memoryRoots": [
+        ".uai/"
+      ],
+      "requiredReads": [
+        "AGENTS.md",
+        ".uai/readme.human",
+        ".uai/context.uai",
+        ".uai/constraints.uai"
+      ],
+      "currentState": {
+        "summary": "Project Handoff is portable project memory and custody transfer, not runtime authorization."
+      },
+      "constraints": [
+        "No secrets.",
+        "No untrusted execution.",
+        "Local policy wins."
+      ],
+      "decisions": [
+        "Use local .uai memory, not scattered memory folders."
+      ],
+      "nextActions": [
+        "Validate schemas and examples before release."
+      ],
+      "targetedChecks": [
+        "schema validation",
+        "examples validation",
+        "static discovery assets"
+      ],
+      "evidence": [
+        {
+          "kind": "public-route",
+          "url": "https://uaix.org/standards/spec-02-project-handoff/"
+        }
+      ],
+      "redactions": [],
+      "warnings": [
+        "Does not grant production mutation permission."
+      ],
+      "referenceScenarios": [
+        {
+          "name": "NeuralWikis memory handoff reference example",
+          "supportClaim": "reference-only; no claim current UAIX.org supports or implements NeuralWikis runtime behavior"
+        },
+        {
+          "name": "LocalEndpoint safe local capability reference example",
+          "supportClaim": "reference-only; local endpoint owns execution controls and consent gates"
+        },
+        {
+          "name": "Carcinus public profile handoff reference example",
+          "supportClaim": "reference-only; Carcinus remains a separate runtime/orchestrator outside UAIX.org"
+        }
+      ],
+      "supportBoundary": "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+      "localPolicyWins": true
+    },
+    "provenance": {
+      "trace_id": "trace_20260602_standards",
+      "issued_at": "2026-06-02T16:00:00Z",
+      "log_ref": "urn:uaix:log:standards-release:20260602:spec02_project_handoff_0004",
+      "agent_id": "svc_uaix.publisher",
+      "model_id": "model.uaix.standards-publication",
+      "confidence": 1,
+      "lineage": [
+        {
+          "stage": "standards-release",
+          "actor_id": "svc_uaix.publisher",
+          "model_id": "model.uaix.standards-publication",
+          "note": "Generated as a safe public fixture for UAIX standards release 3.57.0."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 1,
+      "algorithm": "sha256",
+      "canonicalization": "jcs-compatible-sorted-json",
+      "checksum": "sha256:reference-example-review-only"
+    },
+    "extensions": [
+      {
+        "namespace": "urn:uaix:ext:standards-release",
+        "purpose": "Documents UAIX standards profile examples without executing runtime work.",
+        "critical": false
+      }
+    ]
+  },
+  "keyless_message": [
+    "1.0",
+    "uaix.spec-02.project-handoff.v1",
+    "msg_uaix_spec02_project_handoff_0004",
+    [
+      "service",
+      "svc_uaix.publisher",
+      "UAIX Standards Publisher",
+      "https://uaix.org/",
+      null,
+      "standards-publisher",
+      null,
+      "uaix.org"
+    ],
+    [
+      "project",
+      "project_uaix.reader",
+      "UAIX Standards Reader",
+      "https://uaix.org/standards/",
+      null,
+      "standards-consumer",
+      null,
+      "uaix.org"
+    ],
+    [
+      "conv_20260602_standards",
+      "turn_004",
+      "none",
+      "00-22222222222222222222222222222222-0000000000000004-01",
+      4,
+      "corr_20260602_standards_0001"
+    ],
+    [
+      "sync",
+      "routine",
+      "2030-12-31T23:59:00Z",
+      false,
+      false,
+      null,
+      "idem_20260602_spec02_project_handoff_0004",
+      0,
+      4,
+      "validated",
+      0,
+      "If capability, verifier evidence, or local policy is insufficient, return a blocker or downgrade to static/JSON review."
+    ],
+    [
+      "public-web",
+      "https",
+      "https://uaix.org"
+    ],
+    [
+      "uaix.org",
+      "handoff_uaix_spec02_example",
+      "2026-06-02T16:00:00Z",
+      {
+        "name": "UAIX",
+        "publicUrl": "https://uaix.org/"
+      },
+      {
+        "kind": "receiving-agent-or-human",
+        "authority": "review-only until local policy accepts"
+      },
+      {
+        "path": "AGENTS.md",
+        "purpose": "First file to read before broad work."
+      },
+      [
+        ".uai/"
+      ],
+      [
+        "AGENTS.md",
+        ".uai/readme.human",
+        ".uai/context.uai",
+        ".uai/constraints.uai"
+      ],
+      {
+        "summary": "Project Handoff is portable project memory and custody transfer, not runtime authorization."
+      },
+      [
+        "No secrets.",
+        "No untrusted execution.",
+        "Local policy wins."
+      ],
+      [
+        "Use local .uai memory, not scattered memory folders."
+      ],
+      [
+        "Validate schemas and examples before release."
+      ],
+      [
+        "schema validation",
+        "examples validation",
+        "static discovery assets"
+      ],
+      [
+        {
+          "kind": "public-route",
+          "url": "https://uaix.org/standards/spec-02-project-handoff/"
+        }
+      ],
+      [],
+      [
+        "Does not grant production mutation permission."
+      ],
+      [
+        {
+          "name": "NeuralWikis memory handoff reference example",
+          "supportClaim": "reference-only; no claim current UAIX.org supports or implements NeuralWikis runtime behavior"
+        },
+        {
+          "name": "LocalEndpoint safe local capability reference example",
+          "supportClaim": "reference-only; local endpoint owns execution controls and consent gates"
+        },
+        {
+          "name": "Carcinus public profile handoff reference example",
+          "supportClaim": "reference-only; Carcinus remains a separate runtime/orchestrator outside UAIX.org"
+        }
+      ],
+      "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+      true
+    ],
+    [
+      "trace_20260602_standards",
+      null,
+      "2026-06-02T16:00:00Z",
+      "urn:uaix:log:standards-release:20260602:spec02_project_handoff_0004",
+      "svc_uaix.publisher",
+      "model.uaix.standards-publication",
+      1,
+      [
+        [
+          "standards-release",
+          "svc_uaix.publisher",
+          "model.uaix.standards-publication",
+          "Generated as a safe public fixture for UAIX standards release 3.57.0."
+        ]
+      ]
+    ],
+    [
+      1,
+      "sha256",
+      "jcs-compatible-sorted-json",
+      "sha256:reference-example-review-only"
+    ],
+    [
+      [
+        "urn:uaix:ext:standards-release",
+        "Documents UAIX standards profile examples without executing runtime work.",
+        false
+      ]
+    ]
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.spec-02.project-handoff.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-02.project-handoff.v1"
+}

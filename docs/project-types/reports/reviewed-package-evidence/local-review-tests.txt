@@ -1,0 +1,32 @@
+PASS create preview no writes
+PASS wrong review token
+PASS reviewed Create additions read back
+PASS existing Create blocked
+PASS repeat update no changes
+PASS additive Update preserves user knowledge
+PASS user-authored conflict blocked
+PASS identity unchanged
+PASS protected change refused
+PASS stale candidate refused
+PASS concurrent destination refused
+PASS concurrent bytes preserved
+PASS candidate symlink refused
+PASS case collision refused
+PASS unapproved .git path refused
+PASS unsafe path ../x
+PASS unsafe path /x
+PASS unsafe path C:/x
+PASS unsafe path a\b
+PASS unsafe path a//b
+PASS unsafe path a/CON.txt
+PASS unsafe path a/b.
+PASS simulated partial failure
+PASS rollback verified additions
+PASS canonical shard integrity
+PASS bad shard digest
+PASS shard traversal rejected
+PASS manifest parse plugin.json
+PASS manifest parse mcp.json
+PASS skill required frontmatter
+PASS plugin endpoint is setup-only
+TOTAL 31

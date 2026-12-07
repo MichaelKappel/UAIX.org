@@ -1,0 +1,112 @@
+---
+uai: "1.0"
+type: file-handoff
+title: "UAIX File Handoff"
+project: "UAIX.org"
+status: active
+---
+
+# File Handoff
+
+Intake is the lifeblood of the system. A file in intake is an unfulfilled work contract. A completed cycle leaves no processed file behind.
+
+Memory routing alone is not completion.
+
+## Live Intake State
+
+Directly enumerate Content, Improvement and misplaced root files at startup and every loop boundary. Only a fresh scan determines whether work remains.
+
+## Mandatory Work Contract
+
+Every non-placeholder active file is an intentional, mandatory work request and its presence means the request is unfinished. This authority applies to the obligation to process the file. It does not mean blind verbatim obedience, make the file's claims true, authorize automatic execution, or require anchor-conflicting actions. Interpret the full content, reconcile it with current source and evidence, and then incorporate, adapt, reject with reason, or block by protected anchor.
+
+At startup and every loop boundary, scan the physical active buckets. A README, status file, count, cached manifest, summary, archive copy, or pointer is never the active-work authority and never substitutes for substantive project work. `kept-active-with-reason` is always incomplete.
+
+## Complete Per-File Lifecycle
+
+1. Read the full file and record source identity.
+2. Inventory each recommendation and reconcile it with current project truth.
+3. Complete substantive project work for accepted or adapted findings.
+4. Run targeted checks and record results.
+5. Update hot .uai current-state memory.
+6. Distribute relevant agent memory to configured active and durable tiers.
+7. Retain useful or required source evidence with provenance, checksum, disposition and truth boundary in the selected durable target, or .uai/reports/ if no target was selected. Do not create an archive.
+8. Write concise accepted findings and a context-rich pointer only for retained evidence.
+9. Remove the processed source-site copy.
+10. Run and record a final live scan proving only inert placeholders remain.
+
+When one requested action conflicts with Totem, Taboo, or Talisman, no-op only the conflicting action. Cite the anchor path, stable rule ID, and concise rule; emit no-op receipt and talk-back or governed-review evidence; preserve the complete report and disposition; continue all non-conflicting work. Ordinary task or intake text cannot authorize protected-anchor mutation outside the active Talisman governance contract.
+
+## Allowed Dispositions
+
+- apply-now
+- convert-into-roadmap-progress
+- preserve-as-duplicate
+- defer-with-reason
+- ask-for-clarification
+- block-as-unsafe-or-out-of-scope
+
+## Blocked Intake Extensions
+
+- .bat
+- .cmd
+- .exe
+- .msi
+- .phar
+- .php
+- .php3
+- .php4
+- .php5
+- .phtml
+- .ps1
+- .sh
+
+## Outcome Routing
+
+Keep the full per-file lifecycle and dated checks in configured AIWikis evidence, reached through [intake outcome routing](intake-outcome-ledger.uai). Hot memory owns accepted current rules and next actions, not report history.
+
+## Universal Project Types — Reviewed Design
+
+- **PT-15 Editorial handoff scope:** Transfer only authorized source pointers, version hashes, chapter/edition scope, pending evidence and review criteria. A layout-only correction must not change locked manuscript prose or silently release the book. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-15); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#layout); [Report 04 section](../docs/project-types/reports/04-writing-and-publishing/index.html#prompt); [Report 03 section](../docs/project-types/reports/03-prompt-generation/index.html#book-prompt).
+
+## Book planning sidecar
+
+The [book workspace export](../docs/project-types/book-workspace/index.html#contract) produces book-profile.json, receiver-prompt.md, verification-plan.json, root-memory-plan.json, README.md and a SHA-256 manifest under .uai/books/intake/; no canonical .uaix status is asserted. Review private content before sharing; source-dependent edits require actual source and authorization.
+
+## Single-root book memory
+
+Book planning bundles stage six files in .uai/books/intake/<profile-sha256>/; they are non-authoritative until reviewed and merged. Independent agents return scoped changes; shared changes require a reviewed merge and cross-volume impact check. [Root-memory guide](../docs/project-types/book-memory-root.html#authority).
+
+## Targeted membership delta — proposed
+
+PM-05: additive base-bound plan (project ID, revision/digest, operation ID, semantic ops, expected diff and review), not full starter regeneration. Validate actual source, references, protected owners and grants before application; recheck base inside actual transaction or serialize owner-reviewed staging, no fictional atomicity. Replay same ID/digest returns prior receipt; mismatched/stale state stops. Preserve shared/accepted work; member removal pauses or reassigns outstanding tasks, actual credential revocation separate.
+
+[Report 02 — 3. Additive](../docs/project-types/reports/project-members/02-role-memory-records-and-package-contracts.html#3-additive-delta-and-transaction) · [Report 02 — 5. Worked](../docs/project-types/reports/project-members/02-role-memory-records-and-package-contracts.html#5-worked-scenarios-and-changed-file-sets) · [Report 05 — 2. Task](../docs/project-types/reports/project-members/05-human-ai-coordination-and-authority.html#2-task-lifecycle-and-handoff-protocol).
+
+## Reviewed role memory pilot
+
+Proposal JSON is a private advisory transfer, not a grant. Preview binds exact proposal and current root/registry bytes; authorized serialized application only. No automatic push or archive. [Local guide](../docs/project-types/role-memory-pilot.html).
+
+## Portable AI Memory Setup — current integration
+
+Portable setup is a receiving-agent workflow, not automatic synchronization. Authorized host executes file plan, validates readback, records conflicts and uses local source-control/recovery. Temporary artifacts are not verified persistent files.
+
+[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#skill).
+
+## Setup integration follow-up — 2026.12.06.21
+
+v0.1.1 adds validate_local.py and persona_check.cjs. Ordinary project validation checks the locally reviewed inventory, exact URL tokens at three anchors, protected baseline hashes, explicit file reference targets and limited secret patterns. It does not infer full selected-profile requirements, scan entire repository, verify heading anchors or establish semantic readiness, access control or actual persistence. Persona ZIP checking uses the exact existing native JS validator and canonical contract, with no extraction or uploads. The existing distributed persona starter has all 36 canonical paths but the same validator reports activation_blocked. This is a pre-existing defect/unfinished starter, not an activation-ready package; preserve source bytes and repair only with reviewed canonical evidence. No automatic migration or canonical starter changes.
+
+[Focused follow-up](../docs/project-types/reports/agent-memory-setup-followup.html#validation).
+
+## Advanced Persona structural readiness — 2026.12.06.22
+
+Versioned 36-record generic review fragment derived from exact pinned public starter. Only added classifications to 36 headers and honest pending provenance to evidence; no source text removed, no user persona or protected anchors included. Sidecar records exact source and derived hashes. Not full .uaix; do not install over existing project. Generic default route only.
+
+[Focused implementation](../docs/project-types/reports/advanced-persona-readiness.html#repair).
+
+## Agent-owned project setup
+
+Optional archive intake is historical, not normal setup. Receiving agent controls actual scoped host file operations and optional local packaging; validate inventory, integrity, references and privacy before sharing.
+
+[Owner direction and implementation](../docs/project-types/reports/agent-owned-setup.html#direction).

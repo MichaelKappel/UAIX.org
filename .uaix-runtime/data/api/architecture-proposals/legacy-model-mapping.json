@@ -1,0 +1,70 @@
+{
+  "status": "PROPOSED",
+  "version": "0.1.0",
+  "absent_dimension": "unknown",
+  "unknown_model": "request_explicit_vectors",
+  "models": [
+    {
+      "id": "uaix.agent-executability-matrix",
+      "version": "source-snapshot-2026-09-08",
+      "source": "/en-us/spec/agent-executability-matrix/",
+      "levels": {
+        "L0": {
+          "transport.http_get_static": "supported"
+        },
+        "L1": {
+          "transport.http_get_static": "supported"
+        },
+        "L2": {
+          "execution.form_submission": "supported"
+        },
+        "L3": {
+          "transport.http_post_json": "supported"
+        },
+        "L4": {},
+        "L5": {},
+        "L6": {},
+        "L7": {}
+      }
+    },
+    {
+      "id": "uaix.agent-capability-ladder",
+      "version": "source-snapshot-2026-09-08",
+      "source": "/en-us/guides/agent-capability-ladder/",
+      "levels": {
+        "L0": {
+          "transport.http_get_static": "supported"
+        },
+        "L1": {
+          "transport.http_get_static": "supported"
+        },
+        "L2": {},
+        "L3": {},
+        "L4": {
+          "resources.correlation_tracking": "supported"
+        },
+        "L5": {},
+        "L6": {}
+      }
+    },
+    {
+      "id": "uaix.public-conformance-levels",
+      "version": "source-snapshot-2026-09-08",
+      "source": "/en-us/implementations/",
+      "levels": {
+        "L1": {},
+        "L2": {},
+        "L3": {},
+        "L4": {},
+        "L5": {},
+        "L6": {},
+        "L7": {}
+      }
+    }
+  ],
+  "limitations": [
+    "Snapshot identifiers apply only when the sender or importer explicitly identifies this observed model. Unlabeled L2 is not mapped.",
+    "Declared documentation tiers do not prove implementation, authentication, permission, intelligence, or inherited abilities.",
+    "No v1 runtime shim or automatic network upgrade is installed."
+  ]
+}

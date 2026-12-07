@@ -1,0 +1,158 @@
+{
+  "valid": true,
+  "readiness": {
+    "resultFormat": "uaix.advanced-persona.readiness.v1",
+    "state": "structurally_valid_scaffold",
+    "activationReady": false,
+    "expectedCanonicalRecordCount": 36,
+    "presentCanonicalRecordCount": 36,
+    "pendingSourceRecordCount": 31,
+    "unresolvedTemplateMarkerCount": 93,
+    "incompleteProvenanceFieldCount": 5,
+    "packageRequiredAuthorityCount": 0,
+    "packageRequiredAuthorities": [],
+    "blockingDiagnosticCount": 0,
+    "blockers": [
+      {
+        "id": "source_review_complete",
+        "count": 31,
+        "paths": [
+          ".uai/persona.uai",
+          ".uai/personality/identity.uai",
+          ".uai/personality/religion-worldview.uai",
+          ".uai/personality/political-leaning.uai",
+          ".uai/personality/sense-of-style.uai",
+          ".uai/personality/sense-of-winter.uai",
+          ".uai/personality/sense-of-spring-fall.uai",
+          ".uai/personality/super-fashion-style.uai",
+          ".uai/personality/jewelry-choices.uai",
+          ".uai/personality/physical-appearance.uai",
+          ".uai/personality/birth-age-generation.uai",
+          ".uai/personality/romantic-orientation.uai",
+          ".uai/personality/voice.uai",
+          ".uai/personality/values.uai",
+          ".uai/personality/temperament.uai",
+          ".uai/personality/reasoning-style.uai",
+          ".uai/personality/emotional-patterns.uai",
+          ".uai/personality/relationship-style.uai",
+          ".uai/personality/behavioral-patterns.uai",
+          ".uai/personality/boundaries.uai",
+          ".uai/personality/examples-dialogue.uai",
+          ".uai/personality/adaptation-rules.uai",
+          ".uai/personality/preservation-rules.uai",
+          ".uai/personality/anti-drift-rules.uai",
+          ".uai/personality/cadence.uai",
+          ".uai/personality/examples.uai",
+          ".uai/personality/fidelity-tests.uai",
+          ".uai/personality/interaction-style.uai",
+          ".uai/personality/symbols.uai",
+          ".uai/personality/trait-lens.uai",
+          ".uai/personality/worldview.uai"
+        ],
+        "fields": [
+          "population_state"
+        ],
+        "action": "Review the named source records and replace the pending state with a supported reviewed outcome."
+      },
+      {
+        "id": "operative_values_resolved",
+        "count": 93,
+        "paths": [
+          ".uai/persona.uai",
+          ".uai/personality/identity.uai",
+          ".uai/personality/religion-worldview.uai",
+          ".uai/personality/political-leaning.uai",
+          ".uai/personality/sense-of-style.uai",
+          ".uai/personality/sense-of-winter.uai",
+          ".uai/personality/sense-of-spring-fall.uai",
+          ".uai/personality/super-fashion-style.uai",
+          ".uai/personality/jewelry-choices.uai",
+          ".uai/personality/physical-appearance.uai",
+          ".uai/personality/birth-age-generation.uai",
+          ".uai/personality/romantic-orientation.uai",
+          ".uai/personality/voice.uai",
+          ".uai/personality/values.uai",
+          ".uai/personality/temperament.uai",
+          ".uai/personality/reasoning-style.uai",
+          ".uai/personality/emotional-patterns.uai",
+          ".uai/personality/relationship-style.uai",
+          ".uai/personality/behavioral-patterns.uai",
+          ".uai/personality/boundaries.uai",
+          ".uai/personality/examples-dialogue.uai",
+          ".uai/personality/adaptation-rules.uai",
+          ".uai/personality/preservation-rules.uai",
+          ".uai/personality/anti-drift-rules.uai",
+          ".uai/personality/cadence.uai",
+          ".uai/personality/examples.uai",
+          ".uai/personality/fidelity-tests.uai",
+          ".uai/personality/interaction-style.uai",
+          ".uai/personality/symbols.uai",
+          ".uai/personality/trait-lens.uai",
+          ".uai/personality/worldview.uai"
+        ],
+        "fields": [
+          "age_or_age_range",
+          "age_reference",
+          "appearance_description",
+          "birth_age_generation_summary",
+          "birth_era_or_year_label",
+          "changeable_attributes",
+          "civic_posture",
+          "disclosure_and_consent_boundary",
+          "general_style_posture",
+          "generation_label",
+          "issue_specific_variance",
+          "memory_and_continuity_boundary",
+          "persona_name",
+          "physical_appearance_summary",
+          "political_labels_or_axes",
+          "political_leaning_summary",
+          "practice_or_expression",
+          "preserved_content",
+          "relationship_interest_pattern",
+          "relationship_posture",
+          "religion_worldview_labels",
+          "religion_worldview_summary",
+          "reviewed_open_text",
+          "romantic_orientation_labels",
+          "romantic_orientation_summary",
+          "selected_personality",
+          "sense_of_style_summary",
+          "source_examples",
+          "source_platform_or_origin",
+          "unknown_or_unreviewed",
+          "voice_summary",
+          "worldview_axis_notes"
+        ],
+        "action": "Resolve the named source-record fields from reviewed evidence or a reasoned reviewed gap state."
+      },
+      {
+        "id": "source_authority_complete",
+        "count": 2,
+        "paths": [
+          ".uai/evidence/provenance.uai"
+        ],
+        "fields": [
+          "source_authority_identity",
+          "source_authority_state"
+        ],
+        "action": "Record the exact reviewed authority state and the identity of one exact materialized reviewed source artifact in provenance."
+      },
+      {
+        "id": "source_integrity_verified",
+        "count": 3,
+        "paths": [
+          ".uai/evidence/provenance.uai"
+        ],
+        "fields": [
+          "source_integrity_method",
+          "source_integrity_sha256",
+          "source_integrity_state"
+        ],
+        "action": "Verify the exact authority artifact bytes and record the matching subject, method, state, and nonzero SHA-256."
+      }
+    ]
+  },
+  "diagnostics": []
+}
+PASS native record exporter scaffold structure and nonactivation (synthetic form-state fixture)

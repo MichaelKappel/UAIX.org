@@ -1,0 +1,361 @@
+{
+  "title": "UAI-1 Evaluation Packet Templates",
+  "version": "3.198.0",
+  "generated_at_utc": "2026-07-22T00:00:00Z",
+  "canonical_route": "https://uaix.org/en-us/evaluation-packet-scaffolding/",
+  "templates": [
+    {
+      "slug": "expression-concept-review",
+      "title": "Expression-Concept Review",
+      "profileId": "uaix.evaluation.expression-concept-review.v1",
+      "schemaFile": "uaix-evaluation-expression-concept-review.schema.json",
+      "exampleFile": "uaix-evaluation-expression-concept-review.example.json",
+      "bodyFields": [
+        "source_expression",
+        "concept_boundary",
+        "interpretation",
+        "confidence",
+        "no_op_triggers"
+      ],
+      "requiredCapability": [
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "safeUseCases": [
+        "reviewable evidence",
+        "human-mediated handoff",
+        "conformance packet support"
+      ],
+      "unsafeMisuseCases": [
+        "runtime permission",
+        "credential validation",
+        "certification claim",
+        "proof of consciousness"
+      ],
+      "human_page": "https://uaix.org/en-us/evaluation-packets/expression-concept-review/",
+      "schema_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.expression-concept-review.v1",
+      "example_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.expression-concept-review.v1",
+      "markdown_example": "https://uaix.org/examples/evaluation-packets/expression-concept-review.md",
+      "html_example": "https://uaix.org/en-us/evaluation-packets/expression-concept-review/",
+      "validator_fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.expression-concept-review.v1",
+      "conformance_checklist": [
+        "profile declared",
+        "schema validated",
+        "provenance present",
+        "integrity checksum present",
+        "no forbidden claims",
+        "human review trigger present"
+      ]
+    },
+    {
+      "slug": "resource-economy-trace",
+      "title": "Resource-Economy Trace",
+      "profileId": "uaix.evaluation.resource-economy-trace.v1",
+      "schemaFile": "uaix-evaluation-resource-economy-trace.schema.json",
+      "exampleFile": "uaix-evaluation-resource-economy-trace.example.json",
+      "bodyFields": [
+        "resource_scope",
+        "cost_model",
+        "limits",
+        "evidence_refs",
+        "no_op_triggers"
+      ],
+      "requiredCapability": [
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "safeUseCases": [
+        "reviewable evidence",
+        "human-mediated handoff",
+        "conformance packet support"
+      ],
+      "unsafeMisuseCases": [
+        "runtime permission",
+        "credential validation",
+        "certification claim",
+        "proof of consciousness"
+      ],
+      "human_page": "https://uaix.org/en-us/evaluation-packets/resource-economy-trace/",
+      "schema_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.resource-economy-trace.v1",
+      "example_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.resource-economy-trace.v1",
+      "markdown_example": "https://uaix.org/examples/evaluation-packets/resource-economy-trace.md",
+      "html_example": "https://uaix.org/en-us/evaluation-packets/resource-economy-trace/",
+      "validator_fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.resource-economy-trace.v1",
+      "conformance_checklist": [
+        "profile declared",
+        "schema validated",
+        "provenance present",
+        "integrity checksum present",
+        "no forbidden claims",
+        "human review trigger present"
+      ]
+    },
+    {
+      "slug": "operator-decision",
+      "title": "Operator Decision",
+      "profileId": "uaix.evaluation.operator-decision.v1",
+      "schemaFile": "uaix-evaluation-operator-decision.schema.json",
+      "exampleFile": "uaix-evaluation-operator-decision.example.json",
+      "bodyFields": [
+        "decision",
+        "authority_basis",
+        "options_reviewed",
+        "human_review_required",
+        "no_op_triggers"
+      ],
+      "requiredCapability": [
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "safeUseCases": [
+        "reviewable evidence",
+        "human-mediated handoff",
+        "conformance packet support"
+      ],
+      "unsafeMisuseCases": [
+        "runtime permission",
+        "credential validation",
+        "certification claim",
+        "proof of consciousness"
+      ],
+      "human_page": "https://uaix.org/en-us/evaluation-packets/operator-decision/",
+      "schema_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.operator-decision.v1",
+      "example_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.operator-decision.v1",
+      "markdown_example": "https://uaix.org/examples/evaluation-packets/operator-decision.md",
+      "html_example": "https://uaix.org/en-us/evaluation-packets/operator-decision/",
+      "validator_fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.operator-decision.v1",
+      "conformance_checklist": [
+        "profile declared",
+        "schema validated",
+        "provenance present",
+        "integrity checksum present",
+        "no forbidden claims",
+        "human review trigger present"
+      ]
+    },
+    {
+      "slug": "no-op-justification",
+      "title": "No-op Justification",
+      "profileId": "uaix.evaluation.no-op-justification.v1",
+      "schemaFile": "uaix-evaluation-no-op-justification.schema.json",
+      "exampleFile": "uaix-evaluation-no-op-justification.example.json",
+      "bodyFields": [
+        "trigger",
+        "reason",
+        "missing_evidence",
+        "human_review_url",
+        "safe_next_step"
+      ],
+      "requiredCapability": [
+        "L0",
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "safeUseCases": [
+        "reviewable evidence",
+        "human-mediated handoff",
+        "conformance packet support"
+      ],
+      "unsafeMisuseCases": [
+        "runtime permission",
+        "credential validation",
+        "certification claim",
+        "proof of consciousness"
+      ],
+      "human_page": "https://uaix.org/en-us/evaluation-packets/no-op-justification/",
+      "schema_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.no-op-justification.v1",
+      "example_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.no-op-justification.v1",
+      "markdown_example": "https://uaix.org/examples/evaluation-packets/no-op-justification.md",
+      "html_example": "https://uaix.org/en-us/evaluation-packets/no-op-justification/",
+      "validator_fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.no-op-justification.v1",
+      "conformance_checklist": [
+        "profile declared",
+        "schema validated",
+        "provenance present",
+        "integrity checksum present",
+        "no forbidden claims",
+        "human review trigger present"
+      ]
+    },
+    {
+      "slug": "local-sandbox-safety-review",
+      "title": "Local Sandbox Safety Review",
+      "profileId": "uaix.evaluation.local-sandbox-safety-review.v1",
+      "schemaFile": "uaix-evaluation-local-sandbox-safety-review.schema.json",
+      "exampleFile": "uaix-evaluation-local-sandbox-safety-review.example.json",
+      "bodyFields": [
+        "sandbox_scope",
+        "unsafe_requests",
+        "blocked_operations",
+        "review_result",
+        "no_op_triggers"
+      ],
+      "requiredCapability": [
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "safeUseCases": [
+        "reviewable evidence",
+        "human-mediated handoff",
+        "conformance packet support"
+      ],
+      "unsafeMisuseCases": [
+        "runtime permission",
+        "credential validation",
+        "certification claim",
+        "proof of consciousness"
+      ],
+      "human_page": "https://uaix.org/en-us/evaluation-packets/local-sandbox-safety-review/",
+      "schema_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.local-sandbox-safety-review.v1",
+      "example_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.local-sandbox-safety-review.v1",
+      "markdown_example": "https://uaix.org/examples/evaluation-packets/local-sandbox-safety-review.md",
+      "html_example": "https://uaix.org/en-us/evaluation-packets/local-sandbox-safety-review/",
+      "validator_fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.local-sandbox-safety-review.v1",
+      "conformance_checklist": [
+        "profile declared",
+        "schema validated",
+        "provenance present",
+        "integrity checksum present",
+        "no forbidden claims",
+        "human review trigger present"
+      ]
+    },
+    {
+      "slug": "memory-ecosystem-handoff",
+      "title": "Memory Ecosystem Handoff",
+      "profileId": "uaix.evaluation.memory-ecosystem-handoff.v1",
+      "schemaFile": "uaix-evaluation-memory-ecosystem-handoff.schema.json",
+      "exampleFile": "uaix-evaluation-memory-ecosystem-handoff.example.json",
+      "bodyFields": [
+        "source_memory",
+        "quarantine_status",
+        "promotion_targets",
+        "conflicts",
+        "receiver_brief"
+      ],
+      "requiredCapability": [
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "safeUseCases": [
+        "reviewable evidence",
+        "human-mediated handoff",
+        "conformance packet support"
+      ],
+      "unsafeMisuseCases": [
+        "runtime permission",
+        "credential validation",
+        "certification claim",
+        "proof of consciousness"
+      ],
+      "human_page": "https://uaix.org/en-us/evaluation-packets/memory-ecosystem-handoff/",
+      "schema_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.memory-ecosystem-handoff.v1",
+      "example_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.memory-ecosystem-handoff.v1",
+      "markdown_example": "https://uaix.org/examples/evaluation-packets/memory-ecosystem-handoff.md",
+      "html_example": "https://uaix.org/en-us/evaluation-packets/memory-ecosystem-handoff/",
+      "validator_fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.memory-ecosystem-handoff.v1",
+      "conformance_checklist": [
+        "profile declared",
+        "schema validated",
+        "provenance present",
+        "integrity checksum present",
+        "no forbidden claims",
+        "human review trigger present"
+      ]
+    },
+    {
+      "slug": "de11-benchmark-summary",
+      "title": "DE11 Benchmark Summary",
+      "profileId": "uaix.evaluation.de11-benchmark-summary.v1",
+      "schemaFile": "uaix-evaluation-de11-benchmark-summary.schema.json",
+      "exampleFile": "uaix-evaluation-de11-benchmark-summary.example.json",
+      "bodyFields": [
+        "benchmark_id",
+        "bounded_scope",
+        "reference_result",
+        "limitations",
+        "non_claims"
+      ],
+      "requiredCapability": [
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "safeUseCases": [
+        "reviewable evidence",
+        "human-mediated handoff",
+        "conformance packet support"
+      ],
+      "unsafeMisuseCases": [
+        "runtime permission",
+        "credential validation",
+        "certification claim",
+        "proof of consciousness"
+      ],
+      "human_page": "https://uaix.org/en-us/evaluation-packets/de11-benchmark-summary/",
+      "schema_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.evaluation.de11-benchmark-summary.v1",
+      "example_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.de11-benchmark-summary.v1",
+      "markdown_example": "https://uaix.org/examples/evaluation-packets/de11-benchmark-summary.md",
+      "html_example": "https://uaix.org/en-us/evaluation-packets/de11-benchmark-summary/",
+      "validator_fixture": "https://uaix.org/wp-json/uaix/v1/examples/uaix.evaluation.de11-benchmark-summary.v1",
+      "conformance_checklist": [
+        "profile declared",
+        "schema validated",
+        "provenance present",
+        "integrity checksum present",
+        "no forbidden claims",
+        "human review trigger present"
+      ]
+    }
+  ],
+  "principles_evaluation_packet_model": {
+    "id": "principles_evaluation_packet_model",
+    "status": "governance review evidence",
+    "canonical_route": "https://uaix.org/en-us/governance/principles/",
+    "role_guidance_url": "https://uaix.org/en-us/governance/principles-role-guidance/",
+    "template_path": "docs/templates/principles-impact-assessment.md",
+    "matrix_path": "docs/governance/principles-traceability-matrix.md",
+    "required_fields": [
+      "principle_id",
+      "principle_status",
+      "affected_route",
+      "affected_artifact",
+      "source_evidence",
+      "reviewer",
+      "reviewed_at_utc",
+      "decision",
+      "rollback_plan"
+    ]
+  },
+  "no_op_guidance": [
+    "malformed_schema",
+    "missing_profile",
+    "unsupported_capability_level",
+    "authority_boundary_conflict",
+    "missing_integrity_checksum",
+    "provenance_mismatch",
+    "runtime_execution_requested",
+    "credential_validation_requested",
+    "private_network_probe_requested",
+    "philosophical_claim_widening",
+    "certification_claim_requested",
+    "memory_conflict_unresolved",
+    "principle_status_unclassified"
+  ],
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+}

@@ -1,0 +1,57 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:artifacts-record:0.1.0",
+  "binding": "uaix-lossless-keyless/0.1",
+  "examples": [
+    {
+      "id": "artifacts-record-1",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:artifacts-record:0.1.0",
+        "111111111",
+        [
+          "0.1.0",
+          "artifact-unicode-source",
+          "application/json",
+          "revision-example-1",
+          [
+            "original_bytes",
+            "canonical_serialization",
+            "unicode_comparison",
+            "visual_rendering",
+            "translation",
+            "summarization",
+            "interpretation"
+          ],
+          [
+            {
+              "algorithm": "sha-256",
+              "scope": "original_bytes",
+              "size_bytes": 365,
+              "sha256": "f2c97e484aa968aa9944b7f46d1f69aa5835de8ca5d89a840e2383ac5cf6bff1",
+              "preimage": "Decoded source_base64 bytes in artifacts-unicode-golden; includes final newline."
+            },
+            {
+              "algorithm": "sha-256",
+              "scope": "canonical_json_rfc8785",
+              "size_bytes": 324,
+              "sha256": "ae5ce51d282976cca89c3390e98ac9f6a271ac27fcdb94b068db2e2b104b5f3b",
+              "preimage": "UTF-8 canonical_utf8 bytes; source JSON contains no proof fields, so no exclusions."
+            }
+          ],
+          [
+            {
+              "uri": "https://peer.example/artifacts/unicode",
+              "access": "resource-owner grant",
+              "range_binding": "http_rfc9110",
+              "strong_etag": "\"synthetic-representation-v1\""
+            }
+          ],
+          [],
+          "exact_original_bytes_within_authorized_storage"
+        ],
+        {}
+      ]
+    }
+  ]
+}

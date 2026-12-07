@@ -1,0 +1,475 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>UAIX research 01 — Role taxonomy, member identity and onboarding lifecycle</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><p>Private reference • report-time research, not implementation or authorization. Source SHA-256: <code>b5d56f60c0720ea6911a775ba4180ce6e8f56f4c6f87cb1319a83f639bf040bc</code>. Rendering is derived from the exact Markdown; examples and tests are proposed.</p><nav aria-label="Report sections"><p><a href="index.html">Private member research index</a> · <a href="01-role-taxonomy-and-lifecycle.md">Exact Markdown source</a></p><ul><li><a href="#decision-summary">Decision summary</a></li><li><a href="#1-alternatives-and-entity-model">1. Alternatives and entity model</a></li><li><a href="#2-role-catalog-36-reusable-templates">2. Role catalog (36 reusable templates)</a></li><li><a href="#3-lifecycle-and-state-transitions">3. Lifecycle and state transitions</a></li><li><a href="#4-authority-model">4. Authority model</a></li><li><a href="#5-concrete-proposed-records-and-scenarios">5. Concrete proposed records and scenarios</a></li><li><a href="#6-integration-release-and-open-decisions">6. Integration, release and open decisions</a></li><li><a href="#proposed-release-checklist">Proposed release checklist</a></li><li><a href="#recommendation-register-proposed">Recommendation register (proposed)</a></li><li><a href="#sources">Sources</a></li></ul></nav><h1 id="uaix-research-01-role-taxonomy-member-identity-and-onboarding-lifecycle">UAIX research 01 — Role taxonomy, member identity and onboarding lifecycle</h1>
+<h2 id="decision-summary">Decision summary</h2>
+<p><strong>Recommendation:</strong> introduce a lightweight, optional project-membership profile, separate from the advanced workload profile. Create remains role-neutral, including when Multi-Agent is enabled. On an existing project, distinguish defining a reusable role, registering a human or AI participant, and binding a role to that participant. A work prompt is a read-only composition operation, not an enrollment or grant. Use many-to-many versioned assignments, explicit active task roles and externally enforced authorization. Book-first discovery is recommended, but not a mandatory book team.</p>
+<p><strong>Evidence convention:</strong> [B] is the supplied assignment baseline; [E] is public evidence retrieved December 6, 2026; [P] is a proposed design or test. Examples are synthetic. No source code, runtime behavior or deployment was inspected or tested. The owner requirements are preserved. All new paths and identifiers below are provisional, not UAI-1 v1.0 requirements.</p>
+<h2 id="1-alternatives-and-entity-model">1. Alternatives and entity model</h2>
+<table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>Benefits</th>
+<th>Costs / conclusion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One role per agent record</td>
+<td>Simple form</td>
+<td>Duplicate definitions, excludes multi-role humans, conflates identity; reject</td>
+</tr>
+<tr>
+<td>Global catalog only</td>
+<td>Easy translations and discovery</td>
+<td>Cannot represent project-specific functions; use as seed library, not authority</td>
+</tr>
+<tr>
+<td>Versioned project role templates + bindings</td>
+<td>Reuse, scoped custom roles, auditability</td>
+<td>Requires reference validation and migration; preferred</td>
+</tr>
+<tr>
+<td>Extend advanced roster directly</td>
+<td>Reuses existing vocabulary</td>
+<td>[B] minimum two entries, required write scope and runtime-oriented fields conflict with single/read-only members; keep separate</td>
+</tr>
+</tbody>
+</table>
+<p>[P] Entities and cardinalities:</p>
+<table>
+<thead>
+<tr>
+<th>Entity</th>
+<th>Stable identity and relationships</th>
+<th>Lifecycle / invariants</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Project</td>
+<td><code>project_id</code>, 1 → 0..N roles, members, tasks</td>
+<td>Bound to one authoritative <code>.uai/</code> root; copy/import cannot silently mint identity</td>
+</tr>
+<tr>
+<td>Role definition</td>
+<td><code>role_id</code>, 1 → 1..N versions</td>
+<td>Stable semantic function, not a grant; draft/active/retired</td>
+</tr>
+<tr>
+<td>Role version</td>
+<td><code>(role_id, version)</code></td>
+<td>Immutable approved guidance; label localization independent; versions can coexist</td>
+</tr>
+<tr>
+<td>Member</td>
+<td><code>member_id</code>, kind human/ai</td>
+<td>Registered/active/suspended/retired; duplicate display names allowed; never recycle ID</td>
+</tr>
+<tr>
+<td>Assignment</td>
+<td><code>assignment_id</code>, one member + one role version</td>
+<td>Many-to-many overall; scope, status, revision; unique active member-role binding unless explicit disjoint-scope policy</td>
+</tr>
+<tr>
+<td>Session/instance</td>
+<td><code>session_id</code> ephemeral, 0..N per member</td>
+<td>Optional runtime correlation and expiry; not another member</td>
+</tr>
+<tr>
+<td>Credential principal</td>
+<td>Opaque external reference, optional 0..N per member</td>
+<td>Resolved only by actual identity system; no secrets in memory or exports; no identity proof by label</td>
+</tr>
+<tr>
+<td>Task</td>
+<td><code>task_id</code>, 0..1 current accountable member + selected assignment; 0..N collaborators</td>
+<td>Immutable assignment generation per claim; artifact revision and criteria; reassignment increments generation</td>
+</tr>
+<tr>
+<td>Approval</td>
+<td><code>approval_id</code>, task/decision + subject revision + approver identity</td>
+<td>Independent where required, expires on relevant revision/scope change; never inferred from role</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td><code>evidence_id</code>, task + artifact digest + producing member</td>
+<td>Observation, method, status, location; retained according to evidence policy, not automatically canon</td>
+</tr>
+</tbody>
+</table>
+<p>IDs should be opaque, project-bound, generated once (UUID or equivalent); semantic role IDs use a lowercase namespaced slug such as <code>book.author</code>. A custom definition can use <code>custom.&lt;stable-id&gt;</code> and derive from a catalog template without globally registering a new role. Localized names can change without changing IDs. A person is not necessarily a login: a manually registered participant can receive an advisory brief without verified runtime identity. A runtime must authenticate and map the actual principal separately. AI agents may share a provider or model without becoming the same member. A shared service account must not be treated as proof of independent review.</p>
+<p>[E] NISO CRediT allows multiple contributor roles per person and multiple people per role [1]. It is an attribution taxonomy rather than authorization; adopt its relationship pattern, not its research-only categories. NIST ABAC [2] supports subject/object/action/environment policy evaluation; this motivates bounded task grants, not a claim that UAIX implements ABAC.</p>
+<h2 id="2-role-catalog-36-reusable-templates">2. Role catalog (36 reusable templates)</h2>
+<p>[P] IDs below are seeds. <code>R → W</code> describes intended reads and candidate outputs, not permissions. All roles may read only relevant authorized shared policies; all writes require actual authorization, never include protected anchors, and are limited to assigned artifacts or proposals/evidence. <code>Evidence</code> includes revision, method, findings and outstanding issues. “Review only” permits findings in a separate evidence location, not source edits. Domain compatibility is a discovery hint, not a rigid gate.</p>
+<table>
+<thead>
+<tr>
+<th>Stable ID / label</th>
+<th>Responsibilities; inputs → outputs</th>
+<th>Normal R → W scope</th>
+<th>Verification / boundary</th>
+<th>Compatible types</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>common.coordinator</code> / Coordinator</td>
+<td>Align dependencies; backlog → allocation proposal</td>
+<td>Task index → task proposals</td>
+<td>Check ownership/dependencies; not supervisor by default</td>
+<td>All</td>
+</tr>
+<tr>
+<td><code>common.architect</code> / Architect</td>
+<td>Design alternatives; constraints → decision proposal</td>
+<td>Shared constraints → design proposal</td>
+<td>Tradeoffs, feasibility; no automatic approval/deploy</td>
+<td>All complex projects</td>
+</tr>
+<tr>
+<td><code>common.qa</code> / Quality reviewer</td>
+<td>Evaluate acceptance; artifact + criteria → findings</td>
+<td>Assigned artifact → evidence</td>
+<td>Independent revision-bound checks; no source changes</td>
+<td>All</td>
+</tr>
+<tr>
+<td><code>common.researcher</code> / Researcher</td>
+<td>Investigate question; brief + sources → cited report</td>
+<td>Sources → report/evidence</td>
+<td>Provenance and uncertainty; no automatic truth promotion</td>
+<td>All</td>
+</tr>
+<tr>
+<td><code>common.steward</code> / Knowledge steward</td>
+<td>Consolidate approved facts; decisions → memory update proposal</td>
+<td>Shared memory → scoped correction proposal</td>
+<td>Deduplicate and trace authority; no unilateral protected edits</td>
+<td>All</td>
+</tr>
+<tr>
+<td><code>common.accessibility</code> / Accessibility reviewer</td>
+<td>Evaluate access; artifact + audience → issues</td>
+<td>Artifact → evidence</td>
+<td>Relevant accessibility checks, manual review; no certification claims</td>
+<td>Web, books, media, education</td>
+</tr>
+<tr>
+<td><code>book.author</code> / Author</td>
+<td>Draft assigned text; canon + outline → chapter draft</td>
+<td>Library + volume/chapter → assigned manuscript</td>
+<td>Verify terms, references, argument; propose canon changes only</td>
+<td>Books, fiction, nonfiction</td>
+</tr>
+<tr>
+<td><code>book.researcher</code> / Book researcher</td>
+<td>Collect source material; chapter question → cited notes</td>
+<td>Canon + sources → report</td>
+<td>Check source reliability, rights; don't alter manuscript</td>
+<td>Books, publishing</td>
+</tr>
+<tr>
+<td><code>book.developmental_editor</code> / Developmental editor</td>
+<td>Improve structure and reasoning; draft → editorial memo</td>
+<td>Volume outline + chapter → comments/proposal</td>
+<td>Check audience/structure; no cross-volume canon authority</td>
+<td>Books</td>
+</tr>
+<tr>
+<td><code>book.continuity</code> / Canon and continuity reviewer</td>
+<td>Reconcile across volumes; canon + texts → discrepancy proposal</td>
+<td>Library + relevant volumes → findings</td>
+<td>Cite conflicting passages; owner approves canon</td>
+<td>Series, fiction, nonfiction</td>
+</tr>
+<tr>
+<td><code>book.copyeditor</code> / Copyeditor</td>
+<td>Improve language/style; draft + guide → tracked edits</td>
+<td>Assigned text → proposed copy edits</td>
+<td>Compare meaning and terminology; no substantive rewrite by default</td>
+<td>Books, articles</td>
+</tr>
+<tr>
+<td><code>book.proofreader</code> / Proofreader</td>
+<td>Detect final errors; frozen text/proof → correction list</td>
+<td>Edition proof → findings</td>
+<td>Page references and source comparison; no redesign</td>
+<td>Publishing</td>
+</tr>
+<tr>
+<td><code>book.translator</code> / Translator</td>
+<td>Translate scoped text; source + glossary → target draft</td>
+<td>Source chapter + canon → target-language artifact</td>
+<td>Fidelity, terminology, locale; source remains authoritative</td>
+<td>Translation, books</td>
+</tr>
+<tr>
+<td><code>book.librarian</code> / Series librarian</td>
+<td>Maintain index, links, edition relationships; approved decisions → index proposal</td>
+<td>Library + metadata → index/approved updates</td>
+<td>Check unique IDs, links; not canon approver by default</td>
+<td>Series, publishing</td>
+</tr>
+<tr>
+<td><code>book.illustrator</code> / Book illustrator</td>
+<td>Produce interior/cover art; brief + style → assets</td>
+<td>Style/rights + assigned spread → asset candidates</td>
+<td>Dimensions, rights, visual continuity; no upload or text rewrite</td>
+<td>Books, illustration</td>
+</tr>
+<tr>
+<td><code>book.production</code> / Publishing production specialist</td>
+<td>Format editions; frozen text + spec → layout/proof</td>
+<td>Manuscript + edition spec → layout/derived files</td>
+<td>Check current retailer spec, text fidelity; no publish by role</td>
+<td>Publishing</td>
+</tr>
+<tr>
+<td><code>book.publication_qa</code> / Publication QA</td>
+<td>Inspect actual edition files; proof + spec → defect report</td>
+<td>Proof/source/spec → evidence</td>
+<td>Page geometry, content, render; not layout correction or retailer approval</td>
+<td>Publishing</td>
+</tr>
+<tr>
+<td><code>software.developer</code> / Developer</td>
+<td>Implement issue; design + repo → scoped patch</td>
+<td>Relevant code → authorized code/test files</td>
+<td>Build/test relevant scope; no deployment by role</td>
+<td>Software, executable engineering</td>
+</tr>
+<tr>
+<td><code>software.architect</code> / Software architect</td>
+<td>Design system boundaries; requirements → ADR proposal</td>
+<td>Relevant architecture → proposals</td>
+<td>Security, alternatives, interfaces; no implicit merge</td>
+<td>Software</td>
+</tr>
+<tr>
+<td><code>software.qa</code> / Software QA</td>
+<td>Independently test candidate; criteria + build → evidence</td>
+<td>Candidate/test environment → review evidence</td>
+<td>Reproducible tests with commit/build; no implementation edit</td>
+<td>Software</td>
+</tr>
+<tr>
+<td><code>software.security</code> / Security reviewer</td>
+<td>Threat model; design/code → findings</td>
+<td>Approved scope → evidence</td>
+<td>Reproduce safely; no credential disclosure or unsolicited exploit</td>
+<td>Software, executable systems</td>
+</tr>
+<tr>
+<td><code>software.release</code> / Release preparer</td>
+<td>Assemble candidate; changelog + build → release bundle</td>
+<td>Candidate → staging bundle</td>
+<td>Provenance, hashes, rollback plan; no deploy authority</td>
+<td>Software</td>
+</tr>
+<tr>
+<td><code>engineering.designer</code> / Engineering designer</td>
+<td>Design physical/system solution; constraints → drawings/specs</td>
+<td>Requirements → design artifacts</td>
+<td>Relevant standards and tolerances; no safety sign-off by role</td>
+<td>Engineering</td>
+</tr>
+<tr>
+<td><code>media.director</code> / Director</td>
+<td>Define creative direction; story + style → briefs</td>
+<td>Shared creative direction → proposed shot briefs</td>
+<td>Continuity, budget constraints; not rights clearance</td>
+<td>Film, art, video</td>
+</tr>
+<tr>
+<td><code>media.artist</code> / Artist or illustrator</td>
+<td>Create visual assets; brief → source assets</td>
+<td>Style + shot scope → assigned assets</td>
+<td>Style, resolution, source provenance; no rights approval</td>
+<td>Art, media</td>
+</tr>
+<tr>
+<td><code>media.editor</code> / Media editor</td>
+<td>Assemble sequence; footage → edit</td>
+<td>Assigned clips → timeline/export</td>
+<td>Audio/visual sync, continuity; preserve originals</td>
+<td>Video, audio</td>
+</tr>
+<tr>
+<td><code>media.audio</code> / Audio specialist</td>
+<td>Record/mix; script + stems → audio</td>
+<td>Assigned tracks → stems/mix</td>
+<td>Levels per delivery spec, intelligibility, rights</td>
+<td>Music, film</td>
+</tr>
+<tr>
+<td><code>media.rights</code> / Rights reviewer</td>
+<td>Check licenses/releases; asset register → exceptions</td>
+<td>Rights evidence → review report</td>
+<td>Territory, media, term, provenance; no license purchase/clearance by role</td>
+<td>Media, publishing</td>
+</tr>
+<tr>
+<td><code>research.investigator</code> / Investigator</td>
+<td>Collect/analyze; question + protocol → results</td>
+<td>Approved data → analysis artifacts</td>
+<td>Trace methods, uncertainty; no fabricated data</td>
+<td>Research</td>
+</tr>
+<tr>
+<td><code>research.methodologist</code> / Methodologist</td>
+<td>Design method; hypothesis → protocol proposal</td>
+<td>Literature + design → method proposal</td>
+<td>Bias, validity, ethics; no approval by role</td>
+<td>Research, evaluation</td>
+</tr>
+<tr>
+<td><code>research.evidence_reviewer</code> / Evidence reviewer</td>
+<td>Evaluate claims; sources + findings → appraisal</td>
+<td>Data/report → evidence</td>
+<td>Claim-source mapping, quality; no data mutation</td>
+<td>Research, policy</td>
+</tr>
+<tr>
+<td><code>research.replication</code> / Replication reviewer</td>
+<td>Reproduce results; method + data → independent results</td>
+<td>Authorized data → replication report</td>
+<td>Record deviations/environment; no false independent label</td>
+<td>Research</td>
+</tr>
+<tr>
+<td><code>education.curriculum</code> / Curriculum designer</td>
+<td>Design learning sequence; goals → lessons</td>
+<td>Standards/audience → curriculum draft</td>
+<td>Alignment and accessibility; no accreditation claim</td>
+<td>Education</td>
+</tr>
+<tr>
+<td><code>education.instructor</code> / Instructor</td>
+<td>Deliver lessons; curriculum → activities/feedback</td>
+<td>Assigned materials → feedback</td>
+<td>Learning evidence, privacy; no automatic student-data access</td>
+<td>Education</td>
+</tr>
+<tr>
+<td><code>business.analyst</code> / Business analyst</td>
+<td>Study needs; constraints/data → options</td>
+<td>Approved business data → proposal</td>
+<td>Assumptions, sensitivity, validation; no spend authority</td>
+<td>Business, operations</td>
+</tr>
+<tr>
+<td><code>business.operations</code> / Operations specialist</td>
+<td>Prepare workflow; policy + task → procedure</td>
+<td>Assigned process → procedure draft</td>
+<td>Controls, exceptions, owner review; no payments</td>
+<td>Business, general</td>
+</tr>
+</tbody>
+</table>
+<p>There are 36 entries including engineering designer. <code>common.qa</code> specializes into publication/software/research QA through explicit domain playbooks, not hidden behavior based on label. <code>common.architect</code> is not synonymous with code. Education review can initially use <code>common.qa</code> with learning-objective checks. Recommended MVP: author, book researcher, developmental editor, continuity reviewer, copyeditor, proofreader, translator, librarian, illustrator, production, publication QA, common researcher/QA, developer, architect, media artist and rights reviewer. Show compatible top choices only after selecting an existing project; expand search by domain, with “all roles” and custom. Never add all catalog entries to every project.</p>
+<h2 id="3-lifecycle-and-state-transitions">3. Lifecycle and state transitions</h2>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Preconditions and confirmation</th>
+<th>Changes / replay semantics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Create</td>
+<td>Project purpose and choices; optional Multi-Agent</td>
+<td>Shared memory only; no role picker, invented member, default architect or coordinator. Replay same operation returns existing plan; conflicting identity fails</td>
+</tr>
+<tr>
+<td>Enable Multi-Agent</td>
+<td>Existing bound project, explicit owner decision</td>
+<td>Change only behavior setting; no roster member. If unknown, inspect user-provided context or create advisory plan, not a presumed existing setup</td>
+</tr>
+<tr>
+<td>Define role (Add Agent Type)</td>
+<td>Multi-Agent enabled, authorized configuration owner</td>
+<td>Instantiate or define reusable version; no member. Same ID/version/content is no-op; different content conflict</td>
+</tr>
+<tr>
+<td>Register member</td>
+<td>Existing project, kind, stable ID, optional role</td>
+<td>Add minimal member and optional separately previewed assignment; same operation ID returns receipt, not another participant</td>
+</tr>
+<tr>
+<td>Assign/change role</td>
+<td>Existing active member + role version; review scope</td>
+<td>Bind or supersede assignment; do not alter actual access; outstanding tasks flagged for revalidation</td>
+</tr>
+<tr>
+<td>Update Existing Setup</td>
+<td>Bound base revision; user selects targeted update</td>
+<td>No general update implicitly enables Multi-Agent, changes roles, memory backend or existing persona</td>
+</tr>
+<tr>
+<td>Revise definition</td>
+<td>Review diff and affected members/tasks</td>
+<td>New immutable version; existing assignments pinned; explicit migration, with active tasks reevaluated</td>
+</tr>
+<tr>
+<td>Suspend/remove/reassign</td>
+<td>Authorized actor; show open work and evidence</td>
+<td>Revoke or request external revocation; pause/reassign tasks with generation change; preserve accepted work; prune obsolete private guidance</td>
+</tr>
+<tr>
+<td>Generate Work Prompt</td>
+<td>Existing context and member + one active assignment, or explicit unbound role template</td>
+<td>Read-only output; no roster/config write; unbound is labeled advisory and grants nothing</td>
+</tr>
+</tbody>
+</table>
+<p>A project can remain with empty roster indefinitely. First member may be any role or no role; last member removal leaves collaboration enabled unless owner separately disables it. Disabling should flag active tasks and require review of pending assignments, not delete work. Retire a role with active assignments only after migration/suspension decision. Repeated enrollment requires explicit new identity; same role is normal. Duplicate names cause a disambiguation hint, not auto-merge. Configuration plans and application receipts must be distinguished.</p>
+<h2 id="4-authority-model">4. Authority model</h2>
+<p>RBAC alone is attractive for mapping job functions to operations but cannot express chapter ownership, immutable proof revision, separation of duties or time-bound assignment without role explosion. Use a hybrid: role guidance defines intended action categories, assignment limits scope, task further narrows it, project policy forbids actions, and authenticated runtime/authorized human verifies actual access. Effective allow = explicit actual grant AND active project/member/assignment AND matching task scope/revision AND approval constraints AND no policy deny. Unknown means advisory/proposal only. Role guidance can never broaden a grant. Separate artifact-read, source-write, evidence-write, canon-approve, release/publish, and membership-admin operations. A reviewer's source-write set may be empty. A member acting as author cannot become independent by selecting their QA role; compare stable member/principal and contributor provenance, not role label. If no independent reviewer, record self-review explicitly and request owner disposition. Protected Totem, Taboo, Talisman and persona source are excluded from ordinary member operations.</p>
+<h2 id="5-concrete-proposed-records-and-scenarios">5. Concrete proposed records and scenarios</h2>
+<pre><code class="language-json">{
+  &quot;profile&quot;:&quot;uaix.project-membership.v0.1-proposed&quot;,
+  &quot;project_id&quot;:&quot;p-library-demo&quot;,
+  &quot;roles&quot;:[{&quot;role_id&quot;:&quot;book.author&quot;,&quot;version&quot;:1,&quot;label&quot;:&quot;Author&quot;,&quot;guidance_ref&quot;:&quot;book-author-v1&quot;,&quot;actions&quot;:[&quot;draft&quot;,&quot;propose_canon_change&quot;]},{&quot;role_id&quot;:&quot;book.publication_qa&quot;,&quot;version&quot;:1,&quot;label&quot;:&quot;Publication QA&quot;,&quot;actions&quot;:[&quot;inspect&quot;,&quot;submit_evidence&quot;]}]
+}
+</code></pre>
+<pre><code class="language-json">{
+  &quot;project_id&quot;:&quot;p-library-demo&quot;,
+  &quot;members&quot;:[{&quot;member_id&quot;:&quot;m-a1&quot;,&quot;kind&quot;:&quot;ai&quot;,&quot;label&quot;:&quot;Author A&quot;,&quot;status&quot;:&quot;active&quot;},{&quot;member_id&quot;:&quot;m-a2&quot;,&quot;kind&quot;:&quot;ai&quot;,&quot;label&quot;:&quot;Author B&quot;,&quot;status&quot;:&quot;active&quot;},{&quot;member_id&quot;:&quot;m-q1&quot;,&quot;kind&quot;:&quot;human&quot;,&quot;label&quot;:&quot;Proof reviewer&quot;,&quot;status&quot;:&quot;active&quot;}],
+  &quot;assignments&quot;:[{&quot;assignment_id&quot;:&quot;as-a1&quot;,&quot;member_id&quot;:&quot;m-a1&quot;,&quot;role_id&quot;:&quot;book.author&quot;,&quot;role_version&quot;:1,&quot;scope&quot;:[&quot;vol-XVI/ch03&quot;],&quot;status&quot;:&quot;active&quot;},{&quot;assignment_id&quot;:&quot;as-a2&quot;,&quot;member_id&quot;:&quot;m-a2&quot;,&quot;role_id&quot;:&quot;book.author&quot;,&quot;role_version&quot;:1,&quot;scope&quot;:[&quot;vol-XVI/ch04&quot;],&quot;status&quot;:&quot;active&quot;},{&quot;assignment_id&quot;:&quot;as-q1&quot;,&quot;member_id&quot;:&quot;m-q1&quot;,&quot;role_id&quot;:&quot;book.publication_qa&quot;,&quot;role_version&quot;:1,&quot;scope&quot;:[&quot;vol-XVI/paperback&quot;],&quot;status&quot;:&quot;active&quot;}]
+}
+</code></pre>
+<p>A: create with no backend, Multi-Agent true, empty roster. Register above plus <code>m-ed</code> human developmental editor, <code>m-q2</code> AI publication QA and later <code>m-prod</code> production. Shared library canon and volume/chapter indices are canonical owners; manuscript remains artifact. Author A/B share canon revision C7 but write separate chapters; divergent terminology goes to owner decision D8, then shared glossary updated once. QA reads proof revision P2 and submits findings; production receives layout-only task, checks prose source unchanged and proof P3; QA re-reviews. Editor proposes substantive revisions, owner alone accepts canon. Retain valuable evidence privately under <code>.uai/reports/</code>; do not auto-load. Replacement author <code>m-a3</code> inherits task scope by new assignment and handoff, not identity.</p>
+<p>B: <code>m-d1</code>, <code>m-d2</code> humans, <code>m-d3</code> AI all <code>software.developer</code>; <code>m-sq1</code>, <code>m-sq2</code> QA; <code>m-arc</code> architect. Assign D1 API and D2 client changes, D3 documentation or third scoped code task; QA verifies exact release candidate independent of implementers. Architect submits ADR, owner decides. Retire D2, revoke runtime credentials separately, reassign task to D4 with current base, preserve accepted commits/decisions. Code checks apply only here or to executable subscopes.</p>
+<p>C: <code>m-dir</code>, <code>m-art1</code>, <code>m-art2</code>, <code>m-ed</code>, <code>m-rights</code>; <code>m-ed</code> also receives a <code>media.artist</code> assignment scoped to a distinct shot. New illustrator uses same role and shared style/asset register; no new root. Rights reviewer records findings and escalates actual rights approval. Remove illustrator assignment without deleting assets; later script gets scoped technical tests only. No Git requirement for illustrations or prose.</p>
+<h2 id="6-integration-release-and-open-decisions">6. Integration, release and open decisions</h2>
+<p>[B] existing advanced workload <code>uaix.multi-agent-workload.v1</code> with swarm-profile, roster, allocation, state-policy, recovery and receiver briefs remains intact, including its four workload classes. Do not map an ordinary empty/one-member/read-only roster into it. If advanced mode is explicitly chosen, create reviewed mapping to logical IDs and runtime principal references, validate its stricter schema, define canonical owner for overlapping fields and refuse lossy migrations; never auto-enable. Existing closed starter contract remains unchanged until a reviewed version transition; book workspace planning remains advisory. New role profile could live under <code>.uai/membership/</code> as optional records; no second active root.</p>
+<p>Phases: (1) approve IDs, semantics, lifecycle and role-neutral initial setup tests; (2) local project context + catalog/roster delta preview, private storage; (3) separate work prompt and independent review tests; (4) custom roles, version migration and domain expansion; (5) explicit advanced adapter if justified. Unresolved: exact canonical profile name/version, whether to allow duplicate role bindings on disjoint scopes, owner identification mechanism for offline projects, ID migration, localization governance and retention schedule. Default: one active binding per role per member with scope list; no implicit grant; manual reviewer confirmation when no runtime.</p>
+<h3 id="proposed-release-checklist">Proposed release checklist</h3>
+<ul>
+<li>Create Multi-Agent off/on: no role controls or implicit members; shared config and protected anchors byte-identical except intended setup changes.</li>
+<li>Existing off/unknown: blocked enrollment or advisory template until explicit enablement/context; no side effect from URL.</li>
+<li>Empty, one and five QA members: no minimum, one definition, distinct IDs; repeated operation is no-op; same label not identity.</li>
+<li>One human/AI multi-role member: one selected assignment per task; self-review denied independent label; source read-only plus evidence output accepted.</li>
+<li>Role version change: no silent migration; revoked assignment cannot start work; accepted artifacts survive replacement/final removal.</li>
+<li>Book/media non-code: no branch or unit-test requirements; scope-specific proof/asset evidence; optional script alone has technical checks.</li>
+<li>Unauthorized read/write/publish attempts denied by real runtime including encoded alternate paths, APIs/caches/exports; no secrets in exported records; named public artifact only after explicit approval.</li>
+<li>Work prompt generation is read-only; private reports on demand; no per-member root or automatic archive.</li>
+</ul>
+<h3 id="recommendation-register-proposed">Recommendation register (proposed)</h3>
+<pre><code class="language-json">[
+ {&quot;id&quot;:&quot;UAIX-R01-01&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Separate membership from advanced workload&quot;,&quot;rationale&quot;:&quot;Empty and read-only members conflict with advanced minima&quot;,&quot;affected_surfaces&quot;:[&quot;membership schema&quot;,&quot;setup&quot;],&quot;risk&quot;:&quot;Duplicate authority if profiles overlap&quot;,&quot;verification_criteria&quot;:&quot;No swarm files on ordinary enrollment; explicit adapter only&quot;},
+ {&quot;id&quot;:&quot;UAIX-R01-02&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Role-neutral Create; explicit later enrollment&quot;,&quot;rationale&quot;:&quot;Shared setup must precede roles&quot;,&quot;affected_surfaces&quot;:[&quot;Create&quot;,&quot;Update&quot;,&quot;Add Member&quot;],&quot;risk&quot;:&quot;Hidden defaults&quot;,&quot;verification_criteria&quot;:&quot;No role field or member after Create with Multi-Agent on&quot;},
+ {&quot;id&quot;:&quot;UAIX-R01-03&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Stable IDs and pinned many-to-many assignments&quot;,&quot;rationale&quot;:&quot;Reuse without impersonation&quot;,&quot;affected_surfaces&quot;:[&quot;catalog&quot;,&quot;roster&quot;,&quot;tasks&quot;],&quot;risk&quot;:&quot;Stale role version&quot;,&quot;verification_criteria&quot;:&quot;Five QA one definition; reassignment preserves provenance&quot;},
+ {&quot;id&quot;:&quot;UAIX-R01-04&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Runtime permission intersection and independent review&quot;,&quot;rationale&quot;:&quot;Role is guidance, not grant&quot;,&quot;affected_surfaces&quot;:[&quot;authorization&quot;,&quot;work prompt&quot;,&quot;evidence&quot;],&quot;risk&quot;:&quot;Self-review or privilege escalation&quot;,&quot;verification_criteria&quot;:&quot;Unauthorized operations denied; same contributor cannot independently approve&quot;},
+ {&quot;id&quot;:&quot;UAIX-R01-05&quot;,&quot;priority&quot;:&quot;P1&quot;,&quot;recommendation&quot;:&quot;Book-first discoverable catalog with custom expansion&quot;,&quot;rationale&quot;:&quot;Useful domain defaults without setup bloat&quot;,&quot;affected_surfaces&quot;:[&quot;catalog UI&quot;,&quot;playbooks&quot;],&quot;risk&quot;:&quot;Over-specialized labels&quot;,&quot;verification_criteria&quot;:&quot;Book and software QA outputs differ; custom role retains stable ID&quot;}
+]
+</code></pre>
+<h2 id="sources">Sources</h2>
+<ol>
+<li>[E] NISO, <a href="https://credit.niso.org/contributor-roles/">CRediT contributor roles</a> and <a href="https://credit.niso.org/implementing-credit/">implementation guidance</a>: many-to-many contribution attribution and contributor confirmation. Analogous, not authorization.</li>
+<li>[E] NIST <a href="https://csrc.nist.gov/pubs/sp/800/162/upd2/final">SP 800-162, ABAC definition and considerations</a>: attributes and policy evaluation.</li>
+<li>[E] OWASP <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html">Authorization Cheat Sheet</a>: default denial and authorization checks per request.</li>
+<li>[B] UAIX research brief 01, supplied contract facts, owner requirements and scenarios A–C. No live UAIX implementation claim.</li>
+</ol>
+</main></body></html>

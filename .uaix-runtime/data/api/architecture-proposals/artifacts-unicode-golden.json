@@ -1,0 +1,15 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "id": "artifacts-unicode-golden",
+  "source_base64": "ewogICJ0ZXh0X2VuZ2xpc2giOiAiaGVsbG8iLCAidGV4dF9hcmFiaWNfcnRsIjogItmF2LHYrdio2KcgVUFJWCIsCiAgInRleHRfamFwYW5lc2UiOiAi44GT44KT44Gr44Gh44GvIiwgInRleHRfcnVuaWMiOiAi4ZugIiwgInRleHRfY29tYmluaW5nIjogImXMgSIsCiAgInp3aiI6ICLwn5Gp4oCN8J+SuyIsICLwn5iAIjogImFzdHJhbCIsICLvvIEiOiAiQk1QIiwKICAibnVtYmVycyI6IFswLjAwMDAwMSwgMWUtNywgMWUyMSwgLTAsIDMzMzMzMzMzMy4zMzMzMzMyOV0sCiAgIm5lc3RlZCI6IFt7Im51bGxhYmxlIjpudWxsLCJxdW90ZSI6IlwiIiwiY29udHJvbCI6Ilx1MDAwZiJ9XSwKICAiYmluYXJ5X2Jhc2U2NCI6ICJBQUVDQS84PSIKfQo=",
+  "source_size_bytes": 365,
+  "source_sha256": "f2c97e484aa968aa9944b7f46d1f69aa5835de8ca5d89a840e2383ac5cf6bff1",
+  "canonical_utf8": "{\"binary_base64\":\"AAECA/8=\",\"nested\":[{\"control\":\"\\u000f\",\"nullable\":null,\"quote\":\"\\\"\"}],\"numbers\":[0.000001,1e-7,1e+21,0,333333333.3333333],\"text_arabic_rtl\":\"مرحبا UAIX\",\"text_combining\":\"é\",\"text_english\":\"hello\",\"text_japanese\":\"こんにちは\",\"text_runic\":\"ᛠ\",\"zwj\":\"👩‍💻\",\"😀\":\"astral\",\"！\":\"BMP\"}",
+  "canonical_size_bytes": 324,
+  "canonical_sha256": "ae5ce51d282976cca89c3390e98ac9f6a271ac27fcdb94b068db2e2b104b5f3b",
+  "ciphertext_base64": "XvSDI3hcOzoOHyYyjDuWf4Ue2s+W/fEcQ7GlncPHNN3J0yJD6ZrHKa3XOXHh7N1lBf2WHDhakK+E8ImDa23BMNXPMViPhAB0MZLo7bXnpV2Y2axXMENszm3CN1Xg46CpJkORRC3MAmdc71JsEpdC1u/7AAxdrucrSABHukFsPJTezZmZQniMRexveokEKKFO8Q5bTvG/siEs0wOCs2b/v0XBCZzzjgP9r1Y2C06x2wiBIzZKW+lX9Nyk3fa7a8JDFz5yWNoeIzWyW0wHs8Mzv2poP6LikU9PiQTFf3pdutiQa/GOFbbD9b3TAItiGK4u4XOXj0O39cX9JPnrEmw3kLU/Vx+nJg9FpREVljjquNnuxRPs+gUrkmXHl2VqsBhh/7afDW4SD/o7gHf3jwk/OLkQOlf4X0KhLVPCwlx5irL8rj4uEziJ5fXrp9yDMa3xE2jtMd6DSC5NrZA8dKm6BtVHoVWq74sFc2nuy7eKGDmXHTLz8MMGvM/7oUYx",
+  "ciphertext_size_bytes": 381,
+  "ciphertext_sha256": "83ab3dfb5ecba6fa8788a7e004c27e68cca721d5957e1b9fbabe5e1a14cafba3",
+  "cipher_scope": "Synthetic AES-256-GCM fixture: raw ciphertext followed by 16-byte tag; public fixed key 07 repeated 32 times and nonce 03 repeated 12 times. No HPKE claim.",
+  "cross_language_validation": "Run scripts/test-uaix-architecture-jcs-python.py with rfc8785==0.1.4; results are separate execution evidence."
+}

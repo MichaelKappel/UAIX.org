@@ -1,0 +1,17 @@
+test_case_memory (test_book_memory_audit.Tests.test_case_memory) ... ok
+test_duplicate (test_book_memory_audit.Tests.test_duplicate) ... /usr/lib/python3.13/zipfile/__init__.py:1642: UserWarning: Duplicate name: '.uai/a'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+ok
+test_folder (test_book_memory_audit.Tests.test_folder) ... ok
+test_match_and_unmatched (test_book_memory_audit.Tests.test_match_and_unmatched) ... ok
+test_nonmemory_case (test_book_memory_audit.Tests.test_nonmemory_case) ... ok
+test_output_inside_tree (test_book_memory_audit.Tests.test_output_inside_tree) ... ok
+test_symlink (test_book_memory_audit.Tests.test_symlink) ... ok
+test_traversal (test_book_memory_audit.Tests.test_traversal) ... ok
+test_wrong_root (test_book_memory_audit.Tests.test_wrong_root) ... ok
+test_zip_symlink (test_book_memory_audit.Tests.test_zip_symlink) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.849s
+
+OK

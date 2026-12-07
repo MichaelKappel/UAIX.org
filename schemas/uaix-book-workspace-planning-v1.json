@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/uaix-book-workspace-planning-v1.json",
+  "title": "UAIX book workspace planning profile (advisory)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "release",
+    "work_scope",
+    "genre",
+    "phase",
+    "task",
+    "edit_scope",
+    "code_scope",
+    "target_formats",
+    "source_status",
+    "citation_style",
+    "title",
+    "series",
+    "volume",
+    "edition",
+    "audience",
+    "source_reference",
+    "chapter_scope",
+    "locked_content",
+    "voice",
+    "continuity",
+    "research_notes",
+    "retailer_spec",
+    "proof_requirements",
+    "next_task"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uaix.book-workspace.planning.v1"
+    },
+    "release": {
+      "enum": [
+        "2026.12.06.5",
+        "2026.12.06.6",
+        "2026.12.06.15",
+        "2026.12.06.7",
+        "2026.12.06.8",
+        "2026.12.06.9",
+        "2026.12.06.10",
+        "2026.12.06.11",
+        "2026.12.06.12",
+        "2026.12.06.13",
+        "2026.12.06.14",
+        "2026.12.06.16"
+      ]
+    },
+    "work_scope": {
+      "enum": [
+        "single-volume",
+        "series",
+        "revised-edition",
+        "expanded-edition"
+      ]
+    },
+    "genre": {
+      "enum": [
+        "unknown",
+        "nonfiction",
+        "fiction",
+        "poetry",
+        "scriptwriting",
+        "mixed"
+      ]
+    },
+    "phase": {
+      "enum": [
+        "concept",
+        "research-outline",
+        "drafting",
+        "revision",
+        "edition-freeze",
+        "production",
+        "proof-review",
+        "continuation"
+      ]
+    },
+    "task": {
+      "enum": [
+        "create",
+        "update",
+        "resume",
+        "handoff",
+        "research-report"
+      ]
+    },
+    "edit_scope": {
+      "enum": [
+        "planning-only",
+        "draft-authorized-scope",
+        "editorial-review",
+        "layout-only",
+        "translation",
+        "publication-metadata"
+      ]
+    },
+    "code_scope": {
+      "enum": [
+        "auto",
+        "no",
+        "yes"
+      ]
+    },
+    "target_formats": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "manuscript",
+          "paperback",
+          "hardcover",
+          "epub",
+          "other"
+        ]
+      }
+    },
+    "source_status": {
+      "enum": [
+        "unknown",
+        "available",
+        "not-provided"
+      ]
+    },
+    "citation_style": {
+      "enum": [
+        "unknown",
+        "chicago",
+        "apa",
+        "mla",
+        "other",
+        "not-applicable"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "series": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "volume": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "edition": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "audience": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "source_reference": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "chapter_scope": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "locked_content": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "voice": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "continuity": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "research_notes": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "retailer_spec": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "proof_requirements": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "next_task": {
+      "type": "string",
+      "maxLength": 2000
+    }
+  }
+}

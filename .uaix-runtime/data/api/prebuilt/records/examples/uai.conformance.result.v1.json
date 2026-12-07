@@ -1,0 +1,224 @@
+{
+  "profile_id": "uai.conformance.result.v1",
+  "record_code": "UAI-REGI-0005",
+  "title": "UAI Conformance Result v1",
+  "summary": "Capture validator output, artifact references, and issue summaries in the same public message family so proof can travel with the release record.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uai.conformance.result.v1",
+    "message_id": "msg-2026-04-22-0005",
+    "source": {
+      "type": "service",
+      "id": "uaix.validator",
+      "label": "UAIX Validator",
+      "uri": "https://uaix.org/en-us/tools/validator/",
+      "did": "did:web:uaix.org",
+      "role": "conformance-checker",
+      "implementation": "uaix-core-0.4.0"
+    },
+    "target": {
+      "type": "message",
+      "id": "msg-2026-04-22-0001",
+      "label": "UAI Intent Request v1",
+      "uri": "https://uaix.org/wp-json/uaix/v1/examples/uai.intent.request.v1",
+      "did": "did:web:uaix.org",
+      "role": "checked-record",
+      "implementation": "uai.intent.request.v1"
+    },
+    "conversation": {
+      "conversation_id": "conv-2026-04-22-uaix-validator-001",
+      "turn_id": "turn-001",
+      "parent_message_id": "msg-2026-04-22-0001",
+      "sequence": 1
+    },
+    "delivery": {
+      "mode": "sync",
+      "priority": "routine",
+      "expires_at": "2026-04-29T16:00:15Z",
+      "reply_requested": false,
+      "ack_required": false
+    },
+    "trust": {
+      "channel": "signed-envelope",
+      "auth_scheme": "jws",
+      "principal": "did:web:uaix.org",
+      "credential_ref": "https://uaix.org/.well-known/uai.json",
+      "signature_ref": "https://uaix.org/signatures/msg-2026-04-22-0005.jws",
+      "replay_window_id": "rw-2026-04-22-0005",
+      "trust_profile": "uai.trust.signed-envelope-reference.v1",
+      "verification_status": "not_verified",
+      "credential_status": "not_checked",
+      "verifier_ref": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+      "trust_root_ref": "https://uaix.org/.well-known/uai.json",
+      "proof_ref": "https://uaix.org/signatures/msg-2026-04-22-0005.jws",
+      "replay_policy_ref": "https://uaix.org/wp-json/uaix/v1/trust-channels#replay-window",
+      "verification_checked_at": "2026-04-22T16:00:15Z",
+      "verification_expires_at": "2026-04-29T16:00:15Z",
+      "assurance_level": "reference_only"
+    },
+    "body": {
+      "status": "pass",
+      "checked_profile": "uai.intent.request.v1",
+      "issues": [],
+      "summary": {
+        "error_count": 0,
+        "warning_count": 0,
+        "checked_at": "2026-04-22T16:00:15Z"
+      },
+      "artifacts": {
+        "catalog_url": "https://uaix.org/wp-json/uaix/v1/catalog",
+        "schema_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.intent.request.v1",
+        "registry_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.intent.request.v1",
+        "example_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.intent.request.v1",
+        "field_registry_url": "https://uaix.org/wp-json/uaix/v1/field-registry",
+        "transport_bindings_url": "https://uaix.org/wp-json/uaix/v1/transport-bindings",
+        "trust_channels_url": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+        "conformance_levels_url": "https://uaix.org/wp-json/uaix/v1/conformance-levels",
+        "error_registry_url": "https://uaix.org/wp-json/uaix/v1/error-registry",
+        "validate_url": "https://uaix.org/wp-json/uaix/v1/validate"
+      },
+      "target_message_ref": "msg-2026-04-22-0001"
+    },
+    "provenance": {
+      "trace_id": "trace-7f3a2d",
+      "parent_trace_id": "trace-root-uaix-2026",
+      "issued_at": "2026-04-22T16:00:15Z",
+      "log_ref": "urn:uaix:log:2026:0005",
+      "agent_id": "uaix.validator",
+      "model_id": "model.uaix.validator-1",
+      "confidence": 1,
+      "lineage": [
+        {
+          "stage": "conformance-export",
+          "actor_id": "uaix.validator",
+          "model_id": "model.uaix.validator-1",
+          "note": "Generated a portable conformance record with the exact transport, trust, error, and conformance references used during the check."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 2,
+      "algorithm": "sha256",
+      "canonicalization": "jcs",
+      "checksum": "sha256:8e0a46018d6f1cfaef0b7ab9de52e8503b119a91"
+    },
+    "extensions": [
+      {
+        "namespace": "urn:uaix:ext:evidence",
+        "purpose": "Links the conformance record to exact catalog artifacts.",
+        "critical": false
+      }
+    ]
+  },
+  "keyless_message": [
+    "1.0",
+    "uai.conformance.result.v1",
+    "msg-2026-04-22-0005",
+    [
+      "service",
+      "uaix.validator",
+      "UAIX Validator",
+      "https://uaix.org/en-us/tools/validator/",
+      "did:web:uaix.org",
+      "conformance-checker",
+      "uaix-core-0.4.0"
+    ],
+    [
+      "message",
+      "msg-2026-04-22-0001",
+      "UAI Intent Request v1",
+      "https://uaix.org/wp-json/uaix/v1/examples/uai.intent.request.v1",
+      "did:web:uaix.org",
+      "checked-record",
+      "uai.intent.request.v1"
+    ],
+    [
+      "conv-2026-04-22-uaix-validator-001",
+      "turn-001",
+      "msg-2026-04-22-0001",
+      null,
+      1
+    ],
+    [
+      "sync",
+      "routine",
+      "2026-04-29T16:00:15Z",
+      false,
+      false
+    ],
+    [
+      "signed-envelope",
+      "jws",
+      "did:web:uaix.org",
+      "https://uaix.org/.well-known/uai.json",
+      "https://uaix.org/signatures/msg-2026-04-22-0005.jws",
+      "rw-2026-04-22-0005",
+      "uai.trust.signed-envelope-reference.v1",
+      "not_verified",
+      "not_checked",
+      "https://uaix.org/wp-json/uaix/v1/trust-channels",
+      "https://uaix.org/.well-known/uai.json",
+      "https://uaix.org/signatures/msg-2026-04-22-0005.jws",
+      "https://uaix.org/wp-json/uaix/v1/trust-channels#replay-window",
+      "2026-04-22T16:00:15Z",
+      "2026-04-29T16:00:15Z",
+      "reference_only"
+    ],
+    [
+      "pass",
+      "uai.intent.request.v1",
+      [],
+      {
+        "error_count": 0,
+        "warning_count": 0,
+        "checked_at": "2026-04-22T16:00:15Z"
+      },
+      {
+        "catalog_url": "https://uaix.org/wp-json/uaix/v1/catalog",
+        "schema_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.intent.request.v1",
+        "registry_url": "https://uaix.org/wp-json/uaix/v1/registry/uai.intent.request.v1",
+        "example_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.intent.request.v1",
+        "field_registry_url": "https://uaix.org/wp-json/uaix/v1/field-registry",
+        "transport_bindings_url": "https://uaix.org/wp-json/uaix/v1/transport-bindings",
+        "trust_channels_url": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+        "conformance_levels_url": "https://uaix.org/wp-json/uaix/v1/conformance-levels",
+        "error_registry_url": "https://uaix.org/wp-json/uaix/v1/error-registry",
+        "validate_url": "https://uaix.org/wp-json/uaix/v1/validate"
+      },
+      "msg-2026-04-22-0001"
+    ],
+    [
+      "trace-7f3a2d",
+      "trace-root-uaix-2026",
+      "2026-04-22T16:00:15Z",
+      "urn:uaix:log:2026:0005",
+      "uaix.validator",
+      "model.uaix.validator-1",
+      1,
+      [
+        [
+          "conformance-export",
+          "uaix.validator",
+          "model.uaix.validator-1",
+          "Generated a portable conformance record with the exact transport, trust, error, and conformance references used during the check."
+        ]
+      ]
+    ],
+    [
+      2,
+      "sha256",
+      "jcs",
+      "sha256:8e0a46018d6f1cfaef0b7ab9de52e8503b119a91"
+    ],
+    [
+      [
+        "urn:uaix:ext:evidence",
+        "Links the conformance record to exact catalog artifacts.",
+        false
+      ]
+    ]
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.conformance.result.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.conformance.result.v1"
+}

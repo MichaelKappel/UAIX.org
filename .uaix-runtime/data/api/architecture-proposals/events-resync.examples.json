@@ -1,0 +1,36 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:events-resync:0.1.0",
+  "examples": [
+    {
+      "id": "events-resync-1",
+      "record": {
+        "proposal_version": "0.1.0",
+        "scope": "conversation-example",
+        "binding": "polling",
+        "event_identity": "source_plus_event_id",
+        "ordering": "per_stream_cursor_and_exact_parent_revision",
+        "cursor": 2,
+        "replay_floor": 3,
+        "snapshot": {
+          "reference": "https://peer.example/snapshots/example",
+          "watermark": 4,
+          "sha256": "a009523257680fe2328617b13c645b978a9df2c7a6c50238add0fbb7a72bc5fb"
+        },
+        "subscription_start": 3,
+        "buffered_through": 5,
+        "max_buffer_events": 100,
+        "state": "synchronizing",
+        "acknowledgement_stage": "durably_stored",
+        "effect_precondition": "current_authority_and_current_revision_at_effect_boundary",
+        "encryption_binding": "none_selected",
+        "visible_metadata": [
+          "peer address",
+          "request timing",
+          "byte length",
+          "cursor"
+        ]
+      }
+    }
+  ]
+}

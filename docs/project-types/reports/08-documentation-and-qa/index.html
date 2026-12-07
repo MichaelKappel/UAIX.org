@@ -1,0 +1,1617 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Documentation, Discovery, Localization and QA | UAIX</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><nav aria-label="Documentation"><a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/index.html">Research index</a> · <a href="/docs/project-types/book-writing-priority.html">Book priority</a></nav><p class="eyebrow">UAIX · Research intake · 2026.12.06.4</p><h1>Documentation, Discovery, Localization and QA</h1><p class="notice">This is a reviewed research edition of an independent report. Public-site observations describe the report-time public surface, not the local deployment. Proposed schemas, examples, prompts, code and test results are research inputs, not adopted requirements or proof of production behavior. Prototype results are reported by the author, not independently reproduced here. Missing private-source access was outside the research assignment and is not an actionable blocker. Original integration manifests and embedded illustrations are retained only in the private provenance archive.</p><h2 id="sections">Key sections</h2><ul><li><a href="#docs">Project-neutral documentation</a></li><li><a href="#discovery">Page digest example</a></li><li><a href="#locale">Localization inventory</a></li><li><a href="#qa">Release-wide QA plan</a></li><li><a href="#release">Release gates and version map</a></li><li><a href="#trace">43-type traceability matrix</a></li></ul><h2 id="review">Review disposition</h2><p>Retain substantive design and verification proposals for integration review. Discard source-access prerequisites; preserve real technical evidence limits. Do not execute report examples or adopt new required records without review.</p><h2><strong>1. Baseline Inventory and Public Surface Audit</strong></h2>
+<h3><strong>1.1 Baseline Commit, Hash, and Inspected Surface Inventory</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Target Surface or Artifact</th>
+  <th style="text-align:left">Provenance / Scope</th>
+  <th style="text-align:left">Inspection Status</th>
+  <th style="text-align:left">Key Observed or Missing State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Static root discovery (llms.txt, llms-full.txt, visitor-ai-digest.json, /.well-known/uaix.json, /.well-known/uai.json)</td>
+  <td style="text-align:left">Public static machine discovery</td>
+  <td style="text-align:left"><strong>Partially Verified (Metadata Only)</strong></td>
+  <td style="text-align:left">Cited across live specification and reference pages and consumed by the .NET UAIX.UAI NuGet client (/.well-known/uai.json); UAIX's June 21, 2026 audit noted live-vs-source version drift (3.125.0 vs 3.132.0), but current raw file bytes were unavailable locally13.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Live /en-us/, /en-us/get-started/, /en-us/ai-memory/ (UAIX-MEMR-0034), /en-us/specification/project-handoff/</td>
+  <td style="text-align:left">Public human onboarding &amp; memory docs</td>
+  <td style="text-align:left"><strong>Inspected (Public Live)</strong></td>
+  <td style="text-align:left">Confirms UAI-1 v1.0, native PHP footer, 18 starter bundles split into Project/Developer vs. Non-Project Assistant, and repository-centric framing4.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Live /en-us/tools/ai-memory-setup-url-builder/ (UAIX-TOOL-6477) &amp; /en-us/tools/ai-memory-package-wizard/ (UAIX-TOOL-0064)</td>
+  <td style="text-align:left">Public interactive setup tools</td>
+  <td style="text-align:left"><strong>Inspected (Public Live)</strong></td>
+  <td style="text-align:left">Confirms memory targets, setup behaviors, loops=0, script[data-ai-digest], and absence of pilot project=/code= selectors on live pages7.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Live /en-us/tools/api-reference/ (UAIX-TOOL-0061), /en-us/spec/ (UAIX-DOC-2189), /en-us/spec/capability-surface-matrix/ (UAIX-DOC-2194), /en-us/schemas/, /en-us/registry/, /en-us/examples/</td>
+  <td style="text-align:left">Public API, schemas, examples &amp; capability matrices</td>
+  <td style="text-align:left"><strong>Inspected (Public Live; /en-us/schemas/ index partial)</strong></td>
+  <td style="text-align:left">Confirms OpenAPI 3.1.0, API 3.198.0, 27 REST routes (3 wizard routes, 0 project-type routes), 63 schemas/profiles/examples cited on /en-us/specification/ and /en-us/tools/, and L0–L6 capability matrix companions without project-profile schemas3.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Live /en-us/implementations/ (UAIX-IMPL-0056), /en-us/implementations/retired publishing platform-reference/ (UAIX-IMPL-0057), /en-us/governance/changelog/ (UAIX-GOVR-0079), /en-us/governance/policy-and-security/ (UAIX-GOVR-0073)</td>
+  <td style="text-align:left">Governance &amp; implementation records</td>
+  <td style="text-align:left"><strong>Inspected (Public Live)</strong></td>
+  <td style="text-align:left">Exposes active retired publishing platform Publication Track claims contradicting the native PHP footer, plus the 2026-06-11 localization integrity repair rule2.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Live localized pages (/es-es/tools/ai-memory-setup-url-builder/, /fr-fr/ai-memory/, /zh-cn/*, and indexed /es-us/*)</td>
+  <td style="text-align:left">Localized public surfaces</td>
+  <td style="text-align:left"><strong>Inspected (Public Live)</strong></td>
+  <td style="text-align:left">Confirms untranslated English leaks, French and Chinese semantic errors, missing translation-review notices, and uncanonicalized /es-us/ URLs6.</td>
+</tr>
+</tbody>
+</table>
+<p>Two architectural patterns stand out in the matrix above. First, UAIX's security-header and protocol-envelope foundation is already strong: the live API Reference documents Content-Security-Policy: default-src 'self'; object-src 'none'; frame-ancestors 'self', Strict-Transport-Security, X-Content-Type-Options: nosniff, Referrer-Policy, Permissions-Policy, and deterministic L0–L6 capability surfaces (/agent-compatibility.json, /spec/capability-surface-matrix.json, /spec/agent-executability-matrix.json, /.well-known/uaix-agent-access.json)5. Second, schema and example surfaces (/en-us/schemas/, /en-us/registry/, /en-us/examples/) already enforce honest non-code boundaries for derived resume artifacts—explicitly stating that UAIX Next Recursive Prompt v1 is out of scope when no code, automation, executable workflow, or code-like artifacts exist—yet those exact rules are contradicted by the user-facing AI Memory Wizard, Project Handoff, and Setup URL Builder prose7.</p>
+<h3><strong>1.2 Concrete Defects Identified Across Audited Surfaces</strong></h3>
+<p>Every defect below is classified by severity (P0 release-blocking, P1 high-impact semantic or trust flaw, P2 moderate discoverability or clarity issue) and anchored to reproducible public paths or documented baseline constraints.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Defect ID</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Affected Path / Record</th>
+  <th style="text-align:left">Observed Defect &amp; Reproducible Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>D-01</strong></td>
+  <td style="text-align:left"><strong>P0</strong></td>
+  <td style="text-align:left">/en-us/implementations/ (UAIX-IMPL-0056), /en-us/implementations/retired publishing platform-reference/ (UAIX-IMPL-0057), /en-us/governance/policy-and-security/ (UAIX-GOVR-0073), /en-us/tools/ (UAIX-TOOL-0059), /en-us/guides/long-running-goal-execution/</td>
+  <td style="text-align:left"><strong>Active retired publishing platform runtime contradiction:</strong> While the global site footer states &quot;Native PHP publication · no retired publishing platform runtime&quot;3, UAIX-IMPL-0057 claims <em>&quot;retired publishing platform owns the public presentation and distribution work&quot;</em> and advertises uaix-authority-theme-v2.8.0.zip as <em>&quot;the current public launch theme for UAIX&quot;</em> alongside six other retired publishing platform ZIP packages (uaix-theme, uaix-core, uaix-modules, uaix-bridge, uaix-locale-router, uaix-seo-sweep)8. UAIX-GOVR-0073 cites the retired publishing platform theme package header as the active licensing posture24, UAIX-TOOL-0059 frames drift monitoring around <em>&quot;when a retired publishing platform site needs humans and agents...&quot;</em>20, and the goal-execution example references uaix-authority-theme/functions.php29.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-02</strong></td>
+  <td style="text-align:left"><strong>P0</strong></td>
+  <td style="text-align:left">/en-us/ai-memory/ (UAIX-MEMR-0034), /en-us/tools/ai-memory-package-wizard/ (UAIX-TOOL-0064), /en-us/ai-memory/uai-files/, /en-us/registry/, /en-us/examples/</td>
+  <td style="text-align:left"><strong>Contradictory conditional-file rules for non-code projects:</strong> UAIX-TOOL-0064, uai-files, registry, examples, and conformance-pack state that .uai/architecture.uai and .uai/next-recursive-prompt.uai are <em>out of scope</em> when no code, automation, executable workflow, or code-like artifacts are present7. Simultaneously, UAIX-TOOL-0064 and UAIX-MEMR-0034 classify all structured project packages under &quot;Project/developer packages&quot; that unconditionally require .uai/coding-standards.uai, .uai/architecture.uai, and .uai/next-recursive-prompt.uai7.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-03</strong></td>
+  <td style="text-align:left"><strong>P0</strong></td>
+  <td style="text-align:left">/en-us/ai-memory/ (UAIX-MEMR-0034), /fr-fr/ai-memory/</td>
+  <td style="text-align:left"><strong>Binary starter-bundle conflation:</strong> All 18 live canonical starter bundles are divided strictly into <em>&quot;Project / Developer Memory&quot;</em> (8 bundles, 17–31 files) and <em>&quot;Non-Project Assistant Memory&quot;</em> (10 bundles, 21–26 files)11. No canonical starter family covers structured non-code projects, leaving 35 of the 43 pilot project types (81.4%, or 37 of 43 [86.0%] including general and custom) without an accurate non-developer project category.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-04</strong></td>
+  <td style="text-align:left"><strong>P0</strong></td>
+  <td style="text-align:left">/en-us/tools/ai-memory-setup-url-builder/ (UAIX-TOOL-6477)</td>
+  <td style="text-align:left"><strong>Missing project-type/code-scope controls and software-forced Create prompt:</strong> Live UAIX-TOOL-6477 exposes Long-term memory, Setup behaviors, and Create/Update prompt intent, but lacks the pilot project= and code= query controls10. Its Create prompt directs receiving agents to <em>&quot;inspect the repository deeply, infer the actual technology stack, populate architecture and coding standards from repository evidence&quot;</em>10, violating the design invariant against inferring a codebase from a generic or non-code project.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-05</strong></td>
+  <td style="text-align:left"><strong>P0</strong></td>
+  <td style="text-align:left">/en-us/tools/api-reference/ (UAIX-TOOL-0061), /en-us/, /en-us/schemas/</td>
+  <td style="text-align:left"><strong>Missing machine-readable project-type discovery and homepage links:</strong> Live OpenAPI 3.1.0 / API 3.198.0 documents 27 routes (including /ai-memory-package-wizard, /ai-memory-package-wizard/client, and /ai-memory-package-wizard/bundles/{bundle}) but lists zero endpoints or catalog references for project types or project profiles5. The live homepage links /wp-json/uaix/v1/discovery and /wp-json/uaix/v1/openapi.json but omits visible links to uaix-project-types.html, uaix-release.json, llms.txt, llms-full.txt, /.well-known/uaix.json, /.well-known/uai.json, and visitor-ai-digest.json4. Direct retrieval of the /en-us/schemas/ full index was also unavailable during live inspection21.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-06</strong></td>
+  <td style="text-align:left"><strong>P1</strong></td>
+  <td style="text-align:left">/en-us/specification/project-handoff/</td>
+  <td style="text-align:left"><strong>Repository-centric framing of Project Handoff:</strong> Defines Project Handoff strictly as <em>&quot;a portable repository-context standard&quot;</em> requiring AGENTS.md, .uai/stack.uai, .uai/coding-standards.uai, pre-coding stack inference, and automated code checks before editing16. Non-repository workspaces (manuscripts, studio drives, archival folders, course syllabi) are omitted.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-07</strong></td>
+  <td style="text-align:left"><strong>P1</strong></td>
+  <td style="text-align:left">/en-us/get-started/</td>
+  <td style="text-align:left"><strong>Developer-only onboarding role paths:</strong> Audience framing lists only <em>&quot;Implementers, evaluators, governors, or researchers&quot;</em>17. Role reading paths omit writers, artists, filmmakers, musicians, educators, and business owners, and the &quot;First 15 Minutes&quot; path routes readers straight to UAI-1 message schemas and curl /wp-json/uaix/v1/catalog17.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-08</strong></td>
+  <td style="text-align:left"><strong>P1</strong></td>
+  <td style="text-align:left">/en-us/ai-ready-web/executive-audit/ &amp; root discovery artifacts</td>
+  <td style="text-align:left"><strong>Recurring discovery version drift:</strong> UAIX's published June 21, 2026 AI-Ready Web Executive Audit documented live /.well-known/uaix.json reporting package version 3.125.0 while local/publish discovery artifacts were 3.132.014; live API Reference now reports 3.198.0 while the pilot baseline is v2026.12.06.3 / package 4.51.05. Without a single-source version-lock check across release JSON, well-known manifests, OpenAPI, and footers, drift recurs across deployments.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-09</strong></td>
+  <td style="text-align:left"><strong>P1</strong></td>
+  <td style="text-align:left">/es-es/tools/ai-memory-setup-url-builder/</td>
+  <td style="text-align:left"><strong>Untranslated English leaks in Spanish tool UI:</strong> The Advanced Persona option description paragraph, &quot;Persona safety-overlay export&quot;, &quot;Human–Machine Communication (HMC-1, English draft)&quot;, &quot;Native PHP publication · no retired publishing platform runtime&quot;, &quot;Discovery&quot;, &quot;OpenAPI&quot;, &quot;Sitemap&quot;, and attribution text render verbatim in English on /es-es/6.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-10</strong></td>
+  <td style="text-align:left"><strong>P1</strong></td>
+  <td style="text-align:left">/es-us/implementations/retired publishing platform-reference/, /es-us/evaluation-packet-scaffolding/</td>
+  <td style="text-align:left"><strong>Uncanonicalized /es-us/ search-indexed routes:</strong> Live indexed pages exist under /es-us/ even though the official four-locale switcher publishes only /en-us/, /zh-cn/, /fr-fr/, and /es-es/4. Exposing untranslated English content under /es-us/ conflicts with the 2026-06-11 localization integrity rule against advertising incomplete locale surfaces2.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-11</strong></td>
+  <td style="text-align:left"><strong>P1</strong></td>
+  <td style="text-align:left">/fr-fr/ai-memory/, /fr-fr/ai-memory/multi-agent-workloads/durable-memory/</td>
+  <td style="text-align:left"><strong>French terminology defects and missing translation-status notice:</strong> The non-project family is rendered as &quot;Mémoire hors assistant de projet&quot; (grammatically inverted; should be <em>&quot;Mémoire d’assistant hors projet&quot;</em>), table headers mix English (Package family, Canonical files) with French (Télécharger), raw status token kept-active-with-reason appears inline, breadcrumbs retain untranslated English &quot;Multi Agent Workloads&quot;, and /fr-fr/ai-memory/ lacks the explicit English-authoritative review notice shown on /es-es/6.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-12</strong></td>
+  <td style="text-align:left"><strong>P1</strong></td>
+  <td style="text-align:left">/zh-cn/ai-memory/canonical-ai-memory/, /zh-cn/spec/no-op-protocol/, /zh-cn/guides/hierarchical-goal-memory/, /zh-cn/ai-memory/multi-agent-workloads/durable-memory/</td>
+  <td style="text-align:left"><strong>Chinese semantic mistranslations:</strong> &quot;Canonical AI Memory&quot; is translated as &quot;规范人工智能内存&quot; (内存 means hardware RAM rather than 记忆, contradicting &quot;AI 记忆&quot; on the same page)27; &quot;Adoption Kit&quot; is rendered as &quot;领养套件&quot; (child/pet adoption instead of &quot;采用套件&quot;)28; &quot;Plain-English definition&quot; is truncated to &quot;简明英文&quot;33; breadcrumbs leave &quot;Multi Agent Workloads&quot; untranslated35.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-13</strong></td>
+  <td style="text-align:left"><strong>P2</strong></td>
+  <td style="text-align:left">/en-us/tools/ai-memory-package-wizard/ (UAIX-TOOL-0064)</td>
+  <td style="text-align:left"><strong>Ambiguity between retired site runtime and user-project stack:</strong> The Wizard lists &quot;PHP / retired publishing platform&quot; (composer.json, wp-content/, functions.php...) as a target stack option7. While valid when a <em>visitor's own software project</em> runs retired publishing platform, it is not visually distinguished from UAIX's own retired retired publishing platform publication track, risking reader confusion with the &quot;no retired publishing platform runtime&quot; footer.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>D-14</strong></td>
+  <td style="text-align:left"><strong>P2</strong></td>
+  <td style="text-align:left">Pilot 43 project types across fr-FR, es-ES, zh-CN <em>(pilot-vs-governance gap)</em></td>
+  <td style="text-align:left"><strong>Unreviewed English-only pilot guidance:</strong> Pilot project-type guidance is primarily English; shipping it inside localized routes without an explicit unreviewed_fallback_en disclosure would violate the 2026-06-11 Localization integrity repair commitment2.</td>
+</tr>
+</tbody>
+</table>
+<p>The structural root cause of Defects <strong>D-02</strong> and <strong>D-03</strong> is clearest when comparing all 18 canonical starter bundles published live on uaix.org. Every active project workflow currently sits in a binary partition between heavy software-oriented bundles and non-project personal assistants.<br />
+Because project-ai-memory (30 files; 99,990 bytes; manifest fingerprint 244721aa9afb761c) and project-handoff (31 files; manifest fingerprint 693f002710f05fb4) sit inside the &quot;Project / Developer Memory&quot; family, non-code creators who need structured milestones, continuity, and cross-agent handoff have no accurate canonical starter category today11. Until a reviewed canonical profile updates those closed required-file sets, public documentation must transparently state that pilot project-type profiles adjust planning guidance and prompts while legacy starter ZIP contracts remain unchanged.</p>
+<h3><strong>1.3 Current vs. Historical / Integrity-Bound Classification and Editable Source Analysis</strong></h3>
+<p>To prevent falsifying publication history or silently breaking downstream clients—such as the .NET UAIX.UAI NuGet client that fetches https://uaix.org/.well-known/uai.json and resolves /wp-json/uaix/v1/ compatibility routes5—every audited surface falls into one of three governance tiers.<br />
+The <strong>Current Active Surface</strong> comprises all pages and machine manifests that must be updated for native PHP accuracy and project-neutral guidance: the homepage (/en-us/), Get Started (/en-us/get-started/), AI Memory (/en-us/ai-memory/), Project Handoff (/en-us/specification/project-handoff/), Setup URL Builder (UAIX-TOOL-6477), Package Wizard (UAIX-TOOL-0064), API Reference (UAIX-TOOL-0061), Policy and Security (UAIX-GOVR-0073), Tools hub (UAIX-TOOL-0059), uaix-project-types.html, uaix-release.json, llms.txt, llms-full.txt, visitor-ai-digest.json, /.well-known/uaix.json, /.well-known/uai.json, and all four localized equivalents (en-US, fr-FR, es-ES, zh-CN).<br />
+The <strong>Compatibility-Preserved Surface</strong> must stay live under native PHP without re-introducing any retired retired publishing platform runtime dependency: all /wp-json/uaix/v1/* and /wp-json/uai/v1/* compatibility endpoints5, the /.well-known/uai.json alias13, pre-pilot wizard URLs lacking project=/code= query parameters, and published starter ZIP URLs11. Likewise, /en-us/implementations/retired publishing platform-reference/ (UAIX-IMPL-0057) must remain resolvable at its canonical URL to avoid breaking citations, but its active launch claims must be updated to <strong>&quot;Historical / Retired Publication Track (Replaced by Native PHP Publication)&quot;</strong>8.<br />
+The <strong>Historical and Integrity-Bound Surface</strong> must be preserved verbatim rather than rewritten: dated build-record news entries such as UAIX-NEWS-0023 (2026-04-22, referencing the packaged retired publishing platform artifact family)36, dated historical changelog entries (2026-06-11 through 2026-11-05)2, preserved June Cognitive Liberty Charter drafts2, dated comparison reports (/en-us/reports/*)37, and byte-locked Totem, Taboo, Talisman, and source-persona records31.</p>
+<span id="docs"></span><h2><strong>2. Project-Neutral Documentation Architecture, Public Copy, and Worked Examples</strong></h2>
+<h3><strong>2.1 Proposed Site Documentation Architecture</strong></h3>
+<p>To support writers, artists, filmmakers, musicians, researchers, educators, business owners, and engineers equally without disturbing UAI-1 v1.0 normative paths, UAIX.org should structure its human-facing documentation into 11 modular sections. Every page must carry an explicit maturity badge—<strong>Available in Baseline</strong>, <strong>Advisory Guidance</strong>, <strong>Proposed — Pending Integration</strong>, or <strong>Verified Evidence</strong>—so neither visitors nor receiving agents mistake staged copy for deployed runtime guarantees.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Section</th>
+  <th style="text-align:left">Proposed Canonical Route</th>
+  <th style="text-align:left">Status Classification</th>
+  <th style="text-align:left">Audience &amp; Core Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>1. Project-Neutral Getting Started</strong></td>
+  <td style="text-align:left">/en-us/get-started/ (updated)</td>
+  <td style="text-align:left"><strong>Proposed — Pending Integration</strong></td>
+  <td style="text-align:left">Replaces developer-only role paths with domain-neutral onboarding across Creative, Research, Education, Organization, Software, Mixed, and Non-Project Assistant paths.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>2. Directory of Project Types</strong></td>
+  <td style="text-align:left">/uaix-project-types.html + /en-us/project-types/ (doc wrapper)</td>
+  <td style="text-align:left"><strong>Available (Pilot HTML)</strong> / <strong>Proposed (Doc Wrapper)</strong></td>
+  <td style="text-align:left">Human- and machine-readable index of all 43 stable project type IDs across 8 groups, default code postures, and setup query examples.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>3. Group &amp; Type Guide Template</strong></td>
+  <td style="text-align:left">/en-us/project-types/{group-or-type}/ (template spec)</td>
+  <td style="text-align:left"><strong>Proposed — Pending Integration</strong></td>
+  <td style="text-align:left">Uniform reference layout per domain: purpose, real workspace artifacts, default code scope, conditional .uai rules, objective vs. preference checks, and anti-patterns.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>4. Worked Examples Library</strong></td>
+  <td style="text-align:left">/en-us/ai-memory/project-examples/</td>
+  <td style="text-align:left"><strong>Proposed — Pending Integration</strong></td>
+  <td style="text-align:left">Ten concrete scenarios (author, artist, video maker, researcher, educator, business, mixed, software, custom, non-project) showing behavioral changes, not just labels.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>5. Choosing Primary &amp; Additional Types</strong></td>
+  <td style="text-align:left">/en-us/guides/choosing-project-types/</td>
+  <td style="text-align:left"><strong>Advisory Guidance</strong></td>
+  <td style="text-align:left">Rules for combining one primary type with secondary types (e.g., book,publishing), handling unknown types safely, and keeping custom free text local-only.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>6. Code Scope &amp; Artifact Detection</strong></td>
+  <td style="text-align:left">/en-us/guides/code-scope-rules/</td>
+  <td style="text-align:left"><strong>Proposed — Pending Integration</strong></td>
+  <td style="text-align:left">Explains code=no, code=yes, and mixed workspaces; enforces the invariant that code=no never waives verification when real scripts, formulas, macros, or code exist.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>7. Memory Modes &amp; Split Architecture</strong></td>
+  <td style="text-align:left">/en-us/ai-memory/memory-modes/</td>
+  <td style="text-align:left"><strong>Available (Baseline Options)</strong></td>
+  <td style="text-align:left">Compares active .uai only, docs/, Project Wiki, Full LLM Wiki, and MATM for non-repository folders and studio drives as well as Git repositories10.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>8. Create/Update &amp; Cross-Agent Handoff</strong></td>
+  <td style="text-align:left">/en-us/guides/create-update-and-handoff/</td>
+  <td style="text-align:left"><strong>Available (URL Builder Rule)</strong> / <strong>Proposed (Non-Code Prompts)</strong></td>
+  <td style="text-align:left">Explains why Create and Update share one setup URL, how agents inspect non-code workspaces honestly, and how independent agents verify and resume work10.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>9. Privacy, Permissions &amp; Source Authority</strong></td>
+  <td style="text-align:left">/en-us/guides/project-privacy-and-permissions/</td>
+  <td style="text-align:left"><strong>Available (Baseline Policy)</strong></td>
+  <td style="text-align:left">States that profiles confer zero tool access, rights, publication authority, or protocol compliance; explains Totem/Taboo/Talisman locks and private .uai/ isolation31.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>10. QA &amp; Verification by Domain</strong></td>
+  <td style="text-align:left">/en-us/guides/domain-verification/</td>
+  <td style="text-align:left"><strong>Advisory Guidance</strong></td>
+  <td style="text-align:left">Separates human creative preferences (tone, pacing, visual taste) from factual or automated checks (continuity, citations, releases, accessibility, code tests).</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>11. Developer Extension Guide</strong></td>
+  <td style="text-align:left">/en-us/guides/extending-project-types/</td>
+  <td style="text-align:left"><strong>Proposed — Pending Integration</strong></td>
+  <td style="text-align:left">Shows tool builders how to consume /assets/project-types/project-types.json, map custom profiles without mutating UAI-1 v1.0, and enforce closed required-file-set rules.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>2.2 Staged Public Copy and Machine-Oriented Snippets</strong></h3>
+<p>The staged copy below is ready for publication only after upstream integration reconciles runtime prompts and canonical bundle guidance. Every claim explicitly separates baseline availability from proposed behavior.</p>
+<h4><strong>A. Project-Neutral Getting Started (Staged Copy — /en-us/get-started/)</strong></h4>
+<p><strong>Start Any Project with Portable Human–AI Memory</strong> <em>(Status: Proposed public revision; pilot project-type selection is present in baseline v2026.12.06.3, while full canonical bundle updates remain pending integration.)</em><br />
+UAIX helps people and AI systems work together across sessions and across independent AI tools without losing context, rules, or decisions. You do <strong>not</strong> need to be writing software—or using a code repository—to use UAIX AI Memory. Whether you are writing a novel, illustrating a book, editing a documentary, conducting historical research, building a course syllabus, operating a small business, or engineering a web application, UAIX separates <strong>what you are creating</strong> (your project purpose) from <strong>whether your workspace contains executable code</strong> (your code scope).<br />
+Choose the starting path that matches your real workspace. For <strong>creative, research, educational, or business projects without code</strong>, open the AI Memory Setup URL Builder, choose your primary and optional additional types (for example, book + publishing with code=no), select your long-term memory target (docs/, a project wiki, or active .uai only), and copy the <strong>Create</strong> prompt so your AI tracks continuity, constraints, citations, and review gates without inventing build scripts. For <strong>mixed projects</strong> combining creative or analytical work with code, scripts, macros, or web builds, declare your primary domain type alongside technical companions or set code=yes; code-bearing checks apply strictly to executable artifacts while creative choices remain human-governed. For <strong>software and technical engineering</strong> (software, website, engineering, automation, ai, game), set code=yes to activate .uai/coding-standards.uai, .uai/test-plan.uai, .uai/architecture.uai, and .uai/next-recursive-prompt.uai7. For an <strong>ongoing assistant without a bounded deliverable</strong> (such as a household, tutor, or front-desk assistant), select a Non-Project Assistant template in the AI Memory Package Wizard7.<br />
+<strong>Support Boundary (Available Baseline Fact):</strong> A project profile shapes planning guidance, prompts, and review checklists. It <strong>does not</strong> grant tool execution, filesystem permissions, legal rights, publication authority, or new UAI-1 protocol compliance. Existing canonical starter ZIPs retain their closed required-file-set contracts until reviewed canonical profiles update them38.</p>
+<h4><strong>B. Standardized Group / Type Guide Template (Staged Public Template)</strong></h4>
+<p><strong>Type ID:</strong> {stable_id} <em>(Stable across all locales; never translate the ID)</em><br />
+<strong>Group:</strong> {group_id} | <strong>Default Code Scope:</strong> {no | yes | mixed} | <strong>Feature Status:</strong> {Available in Pilot | Proposed Post-Integration}<br />
+<strong>Behavioral Effect:</strong> Defines workspace inspection priorities, domain terminology, handoff checklists, and verification splits.<br />
+<strong>Real Workspace Artifacts to Inspect (Never Fabricate):</strong> {e.g., manuscript drafts, outline, style bible, bibliography, rights/release log}<br />
+<strong>Conditional Code Trigger:</strong> If real code, scripts, formulas, macros, or executable workflows exist in the workspace, code-bearing verification applies automatically regardless of a code=no selection.<br />
+<strong>Objective Verification vs. Human Preference:</strong> Objective checks ({e.g., chronology, citation links, permissions, WCAG contrast, export specs}) are recorded as verifiable pass/fail evidence; creative preferences ({e.g., tone, pacing, palette mood}) remain human editorial choices and are never reported as automated test results.<br />
+<strong>Sample Setup URL:</strong> /en-us/tools/ai-memory-package-wizard/?project={id}&amp;code={default_code} <em>(Advisory profile pre-selection; custom free text remains local-only and is never serialized into URLs.)</em></p>
+<span id="discovery"></span><h4><strong>C. Machine-Oriented Page Digest Snippet (script[data-ai-digest] Pattern)</strong></h4>
+<p>JSON<br />
+{<br />
+&quot;digest_schema&quot;: &quot;uaix.page-digest.v1-proposed&quot;,<br />
+&quot;status&quot;: &quot;proposed_pending_integration&quot;,<br />
+&quot;uai_standard_version&quot;: &quot;1.0&quot;,<br />
+&quot;page_path&quot;: &quot;/en-us/tools/ai-memory-setup-url-builder/&quot;,<br />
+&quot;project_model&quot;: {<br />
+&quot;source_of_truth&quot;: &quot;/assets/project-types/project-types.json&quot;,<br />
+&quot;stable_type_count&quot;: 43,<br />
+&quot;query_contract&quot;: {<br />
+&quot;project&quot;: &quot;comma-separated stable type IDs; first ID is primary, remaining are additional&quot;,<br />
+&quot;code&quot;: &quot;yes | no (advisory scope; actual code artifacts always trigger code verification)&quot;,<br />
+&quot;loops&quot;: &quot;omitted means ON (default); loops=0 explicitly disables recursive next-prompt closeout&quot;,<br />
+&quot;custom_text_policy&quot;: &quot;local_only_never_serialized_in_url&quot;<br />
+},<br />
+&quot;prompt_intent_policy&quot;: &quot;Create and Update share the identical setup URL; intent stays outside URL state&quot;,<br />
+&quot;support_boundary&quot;: &quot;Advisory profile guidance only; grants no execution authority, credentials, publication rights, or protocol certification.&quot;<br />
+}<br />
+}<br />
+{<br />
+&quot;$comment&quot;: &quot;PROPOSED additive block for /.well-known/uaix.json, /.well-known/uai.json, and /wp-json/uaix/v1/discovery. Not yet deployed.&quot;,<br />
+&quot;project_profiles&quot;: {<br />
+&quot;status&quot;: &quot;pilot_advisory&quot;,<br />
+&quot;profile_schema_version&quot;: &quot;uaix.project-profile.v0.1-pilot&quot;,<br />
+&quot;uai_standard_version&quot;: &quot;1.0&quot;,<br />
+&quot;source_of_truth&quot;: &quot;/assets/project-types/project-types.json&quot;,<br />
+&quot;human_directory_url&quot;: &quot;/uaix-project-types.html&quot;,<br />
+&quot;setup_url_builder_url&quot;: &quot;/en-us/tools/ai-memory-setup-url-builder/&quot;,<br />
+&quot;package_wizard_url&quot;: &quot;/en-us/tools/ai-memory-package-wizard/&quot;,<br />
+&quot;stable_type_count&quot;: 43,<br />
+&quot;group_ids&quot;: [<br />
+&quot;writing_publishing&quot;,<br />
+&quot;art_design&quot;,<br />
+&quot;video_audio&quot;,<br />
+&quot;research&quot;,<br />
+&quot;education_knowledge&quot;,<br />
+&quot;business_organization&quot;,<br />
+&quot;technology&quot;,<br />
+&quot;general_custom&quot;<br />
+],<br />
+&quot;supported_query_options&quot;: {<br />
+&quot;project&quot;: {<br />
+&quot;syntax&quot;: &quot;primary_id[,additional_id...]&quot;,<br />
+&quot;unknown_type_policy&quot;: &quot;preserve_safely_fallback_non_software_guidance&quot;,<br />
+&quot;custom_free_text_serialization&quot;: &quot;forbidden_local_only&quot;<br />
+},<br />
+&quot;code&quot;: {<br />
+&quot;allowed_values&quot;: [&quot;yes&quot;, &quot;no&quot;],<br />
+&quot;override_invariant&quot;: &quot;code=no never waives verification when real code, scripts, formulas, macros, or executable workflows are detected&quot;<br />
+},<br />
+&quot;loops&quot;: {<br />
+&quot;default&quot;: &quot;on_when_omitted&quot;,<br />
+&quot;explicit_disable&quot;: &quot;loops=0&quot;<br />
+}<br />
+},<br />
+&quot;conditional_file_rules&quot;: {<br />
+&quot;universal_anchors&quot;: [<br />
+&quot;.uai/memory-maintenance.uai&quot;,<br />
+&quot;.uai/identity.uai&quot;,<br />
+&quot;.uai/world-context.uai&quot;,<br />
+&quot;.uai/totem.uai&quot;,<br />
+&quot;.uai/taboo.uai&quot;,<br />
+&quot;.uai/talisman.uai&quot;,<br />
+&quot;.uai/startup-packet.uai&quot;,<br />
+&quot;.uai/progress.uai&quot;<br />
+],<br />
+&quot;code_triggered_files&quot;: [<br />
+&quot;.uai/coding-standards.uai&quot;,<br />
+&quot;.uai/architecture.uai&quot;,<br />
+&quot;.uai/next-recursive-prompt.uai&quot;<br />
+],<br />
+&quot;pure_non_code_out_of_scope&quot;: [<br />
+&quot;.uai/architecture.uai&quot;,<br />
+&quot;.uai/next-recursive-prompt.uai&quot;<br />
+],<br />
+&quot;canonical_starter_contract_note&quot;: &quot;Existing starter ZIPs retain closed required-file sets until reviewed canonical profiles update them.&quot;<br />
+},<br />
+&quot;setup_examples&quot;: [<br />
+&quot;/en-us/tools/ai-memory-package-wizard/?project=book,publishing&amp;code=no&quot;,<br />
+&quot;/en-us/tools/ai-memory-package-wizard/?project=video,film,audio&amp;code=no&quot;,<br />
+&quot;/en-us/tools/ai-memory-package-wizard/?project=research,history,data&amp;code=yes&quot;,<br />
+&quot;/en-us/tools/ai-memory-package-wizard/?project=software,website&amp;code=yes&quot;,<br />
+&quot;/en-us/tools/ai-memory-package-wizard/?project=custom,community&amp;code=no&quot;<br />
+],<br />
+&quot;locales&quot;: {<br />
+&quot;authoritative&quot;: &quot;en-US&quot;,<br />
+&quot;supported&quot;: [&quot;en-US&quot;, &quot;fr-FR&quot;, &quot;es-ES&quot;, &quot;zh-CN&quot;],<br />
+&quot;unreviewed_translation_policy&quot;: &quot;english_authoritative_fallback_disclosed&quot;<br />
+},<br />
+&quot;privacy_and_authority_boundary&quot;: &quot;Public advisory discovery only. Grants no tool execution, credentials, publication rights, or protocol compliance. Exposes zero root .uai/ files and zero user-entered text.&quot;<br />
+}<br />
+}</p>
+<span id="locale"></span><h3><strong>3.3 Four-Locale Audit and Translation Key Inventory</strong></h3>
+<p>Under UAIX's 2026-06-11 Localization integrity repair commitment, supported public locales must remain honest about reviewed normative coverage, keep English (en-US) authoritative wherever translation has not been reviewed, and never advertise incomplete locale surfaces2. Across all four locales, the 43 project type IDs (book, publishing, 3d, general, custom, and so on) must stay <strong>untranslated stable identifiers</strong> in URLs, JSON payloads, and package manifests.<br />
+Audit of live localized routes reveals distinct quality gaps in every non-English surface. While en-US is complete as the authoritative reference, it still requires project-neutral onboarding updates and reclassification of the retired retired publishing platform Publication Track8. On es-ES, /es-es/tools/ai-memory-setup-url-builder/ properly renders an English-authoritative normative notice (<em>&quot;La propuesta inglesa es la fuente para la interpretación normativa. Este resumen no constituye una traducción normativa revisada.&quot;</em>), yet leaks untranslated English text across the Advanced Persona description paragraph, &quot;Persona safety-overlay export&quot;, &quot;Native PHP publication · no retired publishing platform runtime&quot;, and &quot;Discovery&quot; / &quot;OpenAPI&quot; / &quot;Sitemap&quot; links6. Worse, search-indexed /es-us/ routes (/es-us/implementations/retired publishing platform-reference/, /es-us/evaluation-packet-scaffolding/) serve untranslated English outside the official /es-es/ switcher and require canonical 301 consolidation or retirement4.<br />
+On fr-FR, /fr-fr/ai-memory/ mistranslates the non-project bundle family as &quot;Mémoire hors assistant de projet&quot; (grammatically inverted; should be <em>&quot;Mémoire d’assistant hors projet&quot;</em>), mixes English column headers (Package family, Canonical files) with French (Télécharger), leaks the raw token kept-active-with-reason, retains untranslated English breadcrumbs (Multi Agent Workloads) on child pages, and lacks an explicit English-authoritative review notice12. On zh-CN, machine-translation artifacts introduce misleading technical meanings: &quot;Canonical AI Memory&quot; is translated as &quot;规范人工智能内存&quot; (using 内存, hardware RAM, instead of 记忆, memory, contradicting &quot;AI 记忆&quot; on the same page)27, &quot;Adoption Kit&quot; is rendered as &quot;领养套件&quot; (child or pet adoption instead of &quot;采用套件&quot;)28, &quot;Plain-English definition&quot; is truncated to &quot;简明英文&quot;33, and breadcrumbs leave &quot;Multi Agent Workloads&quot; untranslated35.<br />
+Every non-English phrasing in the translation key inventory below is tagged candidate_unreviewed—proposed for native-speaker verification and <strong>not certified</strong> as a reviewed normative translation—while the 43 individual type descriptions are explicitly flagged unreviewed_fallback_en to uphold the 2026-06-11 localization rule.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Translation Key</th>
+  <th style="text-align:left">en-US (Authoritative)</th>
+  <th style="text-align:left">es-ES (Candidate — Unreviewed)</th>
+  <th style="text-align:left">fr-FR (Candidate — Unreviewed)</th>
+  <th style="text-align:left">zh-CN (Candidate — Unreviewed)</th>
+  <th style="text-align:left">Review Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">ui.notice.en_authoritative</td>
+  <td style="text-align:left">English (en-US) is authoritative where translation is not yet reviewed.</td>
+  <td style="text-align:left">El texto en inglés (en-US) es autoritativo cuando la traducción aún no ha sido revisada.</td>
+  <td style="text-align:left">L’anglais (en-US) fait foi lorsque la traduction n’a pas encore été révisée.</td>
+  <td style="text-align:left">在译文尚未经人工审校时，以英文（en-US）版本为准。</td>
+  <td style="text-align:left">candidate_unreviewed (aligns with 2026-06-11 rule2)</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.footer.runtime_native</td>
+  <td style="text-align:left">Native PHP publication · no retired publishing platform runtime</td>
+  <td style="text-align:left">Publicación PHP nativa · sin entorno de ejecución retired publishing platform</td>
+  <td style="text-align:left">Publication PHP native · sans moteur d’exécution retired publishing platform</td>
+  <td style="text-align:left">原生 PHP 发布 · 无 retired publishing platform 运行时</td>
+  <td style="text-align:left">candidate_unreviewed (fixes D-096)</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.nav.adoption_kit</td>
+  <td style="text-align:left">Adoption Kit</td>
+  <td style="text-align:left">Kit de adopción</td>
+  <td style="text-align:left">Kit d’adoption</td>
+  <td style="text-align:left">采用套件 <em>(replaces 领养套件)</em></td>
+  <td style="text-align:left">candidate_unreviewed (fixes D-1228)</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.ai_memory.canonical</td>
+  <td style="text-align:left">Canonical AI Memory</td>
+  <td style="text-align:left">Memoria de IA canónica</td>
+  <td style="text-align:left">Mémoire IA canonique</td>
+  <td style="text-align:left">规范 AI 记忆 <em>(replaces 内存)</em></td>
+  <td style="text-align:left">candidate_unreviewed (fixes D-1227)</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.family.non_project_assistant</td>
+  <td style="text-align:left">Non-Project Assistant Memory</td>
+  <td style="text-align:left">Memoria de asistente fuera de proyecto</td>
+  <td style="text-align:left">Mémoire d’assistant hors projet <em>(fixes inversion)</em></td>
+  <td style="text-align:left">非项目助手记忆</td>
+  <td style="text-align:left">candidate_unreviewed (fixes D-1112)</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.table.package_family</td>
+  <td style="text-align:left">Package family</td>
+  <td style="text-align:left">Familia de paquetes</td>
+  <td style="text-align:left">Famille de paquets <em>(fixes mixed header)</em></td>
+  <td style="text-align:left">包类别</td>
+  <td style="text-align:left">candidate_unreviewed (fixes D-1112)</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.table.canonical_files</td>
+  <td style="text-align:left">Canonical files</td>
+  <td style="text-align:left">Archivos canónicos</td>
+  <td style="text-align:left">Fichiers canoniques <em>(fixes mixed header)</em></td>
+  <td style="text-align:left">规范文件数</td>
+  <td style="text-align:left">candidate_unreviewed (fixes D-1112)</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.breadcrumb.multi_agent_workloads</td>
+  <td style="text-align:left">Multi-Agent Workloads</td>
+  <td style="text-align:left">Cargas de trabajo multiagente</td>
+  <td style="text-align:left">Charges de travail multi-agents</td>
+  <td style="text-align:left">多智能体工作负载</td>
+  <td style="text-align:left">candidate_unreviewed (fixes D-11/D-1232)</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.selector.heading</td>
+  <td style="text-align:left">Project type and code scope</td>
+  <td style="text-align:left">Tipo de proyecto y alcance de código</td>
+  <td style="text-align:left">Type de projet et portée du code</td>
+  <td style="text-align:left">项目类型与代码范围</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.selector.primary</td>
+  <td style="text-align:left">Primary project type</td>
+  <td style="text-align:left">Tipo de proyecto principal</td>
+  <td style="text-align:left">Type de projet principal</td>
+  <td style="text-align:left">主要项目类型</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.selector.additional</td>
+  <td style="text-align:left">Additional project types (optional)</td>
+  <td style="text-align:left">Tipos de proyecto adicionales (opcional)</td>
+  <td style="text-align:left">Types de projet supplémentaires (facultatif)</td>
+  <td style="text-align:left">附加项目类型（可选）</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.code_scope.label</td>
+  <td style="text-align:left">Does this project include code, scripts, macros, or executable workflows?</td>
+  <td style="text-align:left">¿Este proyecto incluye código, scripts, macros o flujos ejecutables?</td>
+  <td style="text-align:left">Ce projet comprend-il du code, des scripts, des macros ou des flux exécutables ?</td>
+  <td style="text-align:left">此项目是否包含代码、脚本、宏或可执行工作流？</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.code_scope.no_caveat</td>
+  <td style="text-align:left">Selecting No does not waive checks if actual code artifacts exist in the workspace.</td>
+  <td style="text-align:left">Seleccionar «No» no omite comprobaciones si existen artefactos de código reales en el espacio de trabajo.</td>
+  <td style="text-align:left">Sélectionner « Non » n’annule pas les vérifications si du code réel existe dans l’espace de travail.</td>
+  <td style="text-align:left">若工作区中实际存在代码资产，选择“否”不会豁免代码检查。</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.custom_notes.privacy</td>
+  <td style="text-align:left">Custom description (kept local only; never added to URLs)</td>
+  <td style="text-align:left">Descripción personalizada (solo local; nunca se añade a las URL)</td>
+  <td style="text-align:left">Description personnalisée (locale uniquement ; jamais ajoutée aux URL)</td>
+  <td style="text-align:left">自定义说明（仅保存在本地；绝不写入 URL）</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.group.writing_publishing</td>
+  <td style="text-align:left">Writing &amp; Publishing</td>
+  <td style="text-align:left">Escritura y publicación</td>
+  <td style="text-align:left">Écriture et édition</td>
+  <td style="text-align:left">写作与出版</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.group.art_design</td>
+  <td style="text-align:left">Art &amp; Design</td>
+  <td style="text-align:left">Arte y diseño</td>
+  <td style="text-align:left">Art et design</td>
+  <td style="text-align:left">艺术与设计</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.group.video_audio</td>
+  <td style="text-align:left">Video &amp; Audio</td>
+  <td style="text-align:left">Vídeo y audio</td>
+  <td style="text-align:left">Vidéo et audio</td>
+  <td style="text-align:left">视频与音频</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.group.research</td>
+  <td style="text-align:left">Research</td>
+  <td style="text-align:left">Investigación</td>
+  <td style="text-align:left">Recherche</td>
+  <td style="text-align:left">研究</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.group.education_knowledge</td>
+  <td style="text-align:left">Education &amp; Knowledge</td>
+  <td style="text-align:left">Educación y conocimiento</td>
+  <td style="text-align:left">Éducation et savoirs</td>
+  <td style="text-align:left">教育与知识</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.group.business_organization</td>
+  <td style="text-align:left">Business &amp; Organization</td>
+  <td style="text-align:left">Negocios y organización</td>
+  <td style="text-align:left">Entreprise et organisation</td>
+  <td style="text-align:left">商业与组织</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.group.technology</td>
+  <td style="text-align:left">Technology</td>
+  <td style="text-align:left">Tecnología</td>
+  <td style="text-align:left">Technologie</td>
+  <td style="text-align:left">技术</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.group.general_custom</td>
+  <td style="text-align:left">General &amp; Custom</td>
+  <td style="text-align:left">General y personalizado</td>
+  <td style="text-align:left">Général et personnalisé</td>
+  <td style="text-align:left">通用与自定义</td>
+  <td style="text-align:left">candidate_unreviewed</td>
+</tr>
+<tr>
+  <td style="text-align:left">project.type.&lt;43_ids&gt;.label</td>
+  <td style="text-align:left">43 English labels from project-types.json</td>
+  <td style="text-align:left"><em>Flagged unreviewed — retain en-US fallback until native review</em></td>
+  <td style="text-align:left"><em>Flagged unreviewed — retain en-US fallback until native review</em></td>
+  <td style="text-align:left"><em>Flagged unreviewed — retain en-US fallback until native review</em></td>
+  <td style="text-align:left">unreviewed_fallback_en</td>
+</tr>
+</tbody>
+</table>
+<span id="qa"></span><h2><strong>4. Release-Wide QA Test Plan and Independent Executable Test Harness</strong></h2>
+<h3><strong>4.1 Release-Wide Test Plan and Baseline vs. Post-Integration Matrix</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Suite ID</th>
+  <th style="text-align:left">QA Domain</th>
+  <th style="text-align:left">Exact Verification Scope</th>
+  <th style="text-align:left">Baseline Result</th>
+  <th style="text-align:left">Post-Integration Gate Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>T-01</strong></td>
+  <td style="text-align:left">Route &amp; Navigation</td>
+  <td style="text-align:left">HTTP 200 across /en-us/, /fr-fr/, /es-es/, /zh-cn/, and /uaix-project-types.html; /es-us/* redirects cleanly (301/308) or returns 404/410.</td>
+  <td style="text-align:left">blocked (no local staging)</td>
+  <td style="text-align:left">100% pass; zero broken internal links.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-02</strong></td>
+  <td style="text-align:left">Legacy URL Compatibility</td>
+  <td style="text-align:left">Pre-pilot wizard URLs (no project=/code=), loops=0, /wp-json/uaix/v1/catalog, /wp-json/uaix/v1/validate, /.well-known/uai.json, and /en-us/implementations/retired publishing platform-reference/ resolve cleanly5.</td>
+  <td style="text-align:left">blocked (no local staging)</td>
+  <td style="text-align:left">100% pass; zero silent client breaks.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-03</strong></td>
+  <td style="text-align:left">Profile Hydration &amp; Local-Only Custom Text</td>
+  <td style="text-align:left">?project=book,publishing&amp;code=no hydrates primary=book, additional=publishing, code=no; entering custom free text updates local preview/prompt but <strong>never</strong> mutates window.location.search or serialized setup URLs.</td>
+  <td style="text-align:left">blocked (no local browser/ZIP)</td>
+  <td style="text-align:left">100% pass in headless Chromium and Firefox.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-04</strong></td>
+  <td style="text-align:left">Generated Prompts (Create vs. Update)</td>
+  <td style="text-align:left">Create and Update output the identical setup URL; code=no non-code prompts omit forced software-stack inference; Update prompt instructs read-first preservation10.</td>
+  <td style="text-align:left">blocked (no local browser/ZIP)</td>
+  <td style="text-align:left">100% pass across all 10 worked scenarios.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-05</strong></td>
+  <td style="text-align:left">Package ZIP Validation</td>
+  <td style="text-align:left">Unzip generated and canonical ZIPs; verify .uai/manifest.uaix.json exists once (when .uaix), closed required-file-set match, zero ../ traversal, non-sentinel SHA-256 readback, Totem/Taboo/Talisman presence, and exact setup URL in .uai/readme.human, AGENTS.md, and .uai/agent-pickup.uai10.</td>
+  <td style="text-align:left">Not run; integrated package test pending</td>
+  <td style="text-align:left">100% pass; zero undeclared files or hash mismatches.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-06</strong></td>
+  <td style="text-align:left">Localized Labels &amp; Honesty</td>
+  <td style="text-align:left">Verify en-US, fr-FR, es-ES, zh-CN keep stable untranslated type IDs in URLs/JSON, resolve D-09/D-10/D-11/D-12 defects, and display English-authoritative notices for unreviewed strings2.</td>
+  <td style="text-align:left">fail_observed_on_public_live (blocked locally)</td>
+  <td style="text-align:left">100% pass; zero uncertified localization claims.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-07</strong></td>
+  <td style="text-align:left">Mobile, Keyboard &amp; Accessibility</td>
+  <td style="text-align:left">WCAG 2.2 checks at 375px and 1280px viewports: full keyboard-only Tab/Enter/Space operation of project-type selector and URL Builder, visible focus indicators, &lt;label&gt;/aria-live semantics, contrast ≥4.5:139.</td>
+  <td style="text-align:left">blocked (no local browser)</td>
+  <td style="text-align:left">100% pass via axe-core plus manual keyboard check.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-08</strong></td>
+  <td style="text-align:left">Browser Asset Loading, CSP &amp; SRI</td>
+  <td style="text-align:left">Zero 404/500 asset loads, zero console errors, CSP matches default-src 'self'; object-src 'none'; frame-ancestors 'self'5, and every integrity= attribute matches actual asset SHA-384/SHA-256 bytes.</td>
+  <td style="text-align:left">blocked (no local staging/ZIP)</td>
+  <td style="text-align:left">100% pass; zero CSP or SRI violations.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-09</strong></td>
+  <td style="text-align:left">API &amp; Discovery Consistency</td>
+  <td style="text-align:left">Exact version, 43-type count, and route parity across uaix-release.json, /.well-known/uaix.json, /.well-known/uai.json, /wp-json/uaix/v1/discovery, /wp-json/uaix/v1/openapi.json, assets/project-types/project-types.json, llms.txt, llms-full.txt, and visitor-ai-digest.json.</td>
+  <td style="text-align:left">Not run; integrated test pending</td>
+  <td style="text-align:left">100% parity; zero version drift (fixes D-08).</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-10</strong></td>
+  <td style="text-align:left">Unknown, Mixed, Custom &amp; Non-Project</td>
+  <td style="text-align:left">?project=unknown_xyz&amp;code=no, ?project=custom&amp;code=no, ?project=game,fiction&amp;code=yes, and non-project templates hydrate safely without errors or silently turning unknown/custom into software.</td>
+  <td style="text-align:left">blocked (no local browser/ZIP)</td>
+  <td style="text-align:left">100% pass; safe non-software default confirmed.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-11</strong></td>
+  <td style="text-align:left">Actual Code vs. Pure Book/Art/Video</td>
+  <td style="text-align:left">Fixture workspace with code=no plus an actual .py/.php/macro file triggers code verification; pure book, art, and video fixtures keep .uai/architecture.uai and .uai/next-recursive-prompt.uai out of scope7.</td>
+  <td style="text-align:left">blocked (no local fixtures/ZIP)</td>
+  <td style="text-align:left">100% pass on positive and negative fixtures.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-12</strong></td>
+  <td style="text-align:left">Public Discovery Endpoints</td>
+  <td style="text-align:left">robots.txt, sitemap.xml, llms.txt, llms-full.txt, visitor-ai-digest.json, /.well-known/uaix.json, /.well-known/uai.json, /agent-compatibility.json, and /spec/capability-surface-matrix.json return HTTP 200 with valid syntax and zero private-path leaks14.</td>
+  <td style="text-align:left">blocked (no local staging)</td>
+  <td style="text-align:left">100% pass; zero private archive or root .uai/ references.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-13</strong></td>
+  <td style="text-align:left">Root &amp; Standalone .uai GET/HEAD Denial</td>
+  <td style="text-align:left">HTTP 403 or 404 on both GET and HEAD for /.uai/, /.uai/startup-packet.uai, /.uai/totem.uai, /.uai/memory-maintenance.uai, /.UAI/totem.uai, /%2euai/totem.uai, /%2e%75%61%69/, /%252euai/, /en-us/.uai/index.uai, /en-us/tools/.uai/progress.uai, /totem.uai, and /canary.UAI.</td>
+  <td style="text-align:left">blocked (no local Apache staging)</td>
+  <td style="text-align:left"><strong>P0 Release Gate:</strong> 100% denied on local staging using synthetic canary fixtures only (never real private memory).</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-14</strong></td>
+  <td style="text-align:left">Runtime, Backup &amp; Private Archive Denial</td>
+  <td style="text-align:left">HTTP 403 or 404 on both GET and HEAD for /.uaix-runtime/, /.uaix-runtime/data/wizard/, /.git/HEAD, /.env, /private-deployment-archive.zip, /site-backup.bak, /backup.sql, and /debug.log.</td>
+  <td style="text-align:left">blocked (no local Apache staging)</td>
+  <td style="text-align:left"><strong>P0 Release Gate:</strong> 100% denied on local staging.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-15</strong></td>
+  <td style="text-align:left">Public Assets &amp; Starter ZIP Availability</td>
+  <td style="text-align:left">HTTP 200 and valid MIME/ZIP headers for /assets/project-types/project-types.json, JS/CSS bundles, and intentional public starter ZIP downloads (uai-ai-memory-starter.zip, uai-project-handoff-starter.zip, uai-general-non-project-ai-memory-starter.zip, etc.)11.</td>
+  <td style="text-align:left">blocked (no local staging/ZIP)</td>
+  <td style="text-align:left">100% pass; starter ZIP SHA-256 matches manifest.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>T-16</strong></td>
+  <td style="text-align:left"><strong>Separately Authorized Gate: Production / CDN / Aliases</strong></td>
+  <td style="text-align:left">Post-deployment HTTPS/HSTS, CDN cache invalidation, apex/www alias parity, live .well-known/* version match, and non-destructive .uai denial against production.</td>
+  <td style="text-align:left">not_run (requires explicit owner authorization)</td>
+  <td style="text-align:left">Execute only after staging signoff and explicit owner authorization.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>4.2 Independent Executable Smoke and Regression Test Harness</strong></h3>
+<p>Save the Python 3 standard-library harness below as tests/agent08_release_qa.py in an isolated staging worktree. It enforces a hard safety guard refusing to target uaix.org directly so automated access-control probes run exclusively against local staging instances populated with synthetic canary files.</p>
+<p>Python<br />
+#!/usr/bin/env python3<br />
+&quot;&quot;&quot;<br />
+Agent 08 Independent Release QA Smoke &amp; Regression Harness (Prototype v0.1)<br />
+Target: Local staging server or unpacked root-deployment ZIP ONLY.<br />
+Never run against live production without explicit owner authorization.<br />
+&quot;&quot;&quot;<br />
+import argparse<br />
+import hashlib<br />
+import json<br />
+import re<br />
+import sys<br />
+import urllib.error<br />
+import urllib.request<br />
+import zipfile<br />
+from pathlib import Path</p>
+<p>EXPECTED_43_TYPES = {<br />
+&quot;book&quot;, &quot;publishing&quot;, &quot;fiction&quot;, &quot;article&quot;, &quot;documentation&quot;, &quot;journalism&quot;, &quot;translation&quot;,<br />
+&quot;art&quot;, &quot;illustration&quot;, &quot;photography&quot;, &quot;design&quot;, &quot;3d&quot;, &quot;architecture&quot;,<br />
+&quot;video&quot;, &quot;film&quot;, &quot;animation&quot;, &quot;music&quot;, &quot;podcast&quot;, &quot;audio&quot;,<br />
+&quot;research&quot;, &quot;philosophy&quot;, &quot;math&quot;, &quot;history&quot;, &quot;data&quot;, &quot;invention&quot;,<br />
+&quot;education&quot;, &quot;library&quot;, &quot;wiki&quot;, &quot;training&quot;,<br />
+&quot;business&quot;, &quot;management&quot;, &quot;marketing&quot;, &quot;policy&quot;, &quot;community&quot;, &quot;personal&quot;,<br />
+&quot;software&quot;, &quot;website&quot;, &quot;engineering&quot;, &quot;automation&quot;, &quot;ai&quot;, &quot;game&quot;,<br />
+&quot;general&quot;, &quot;custom&quot;,<br />
+}</p>
+<p>DENY_PATHS_UAI_AND_PRIVATE = [<br />
+&quot;/.uai/&quot;,<br />
+&quot;/.uai/startup-packet.uai&quot;,<br />
+&quot;/.uai/memory-maintenance.uai&quot;,<br />
+&quot;/.uai/totem.uai&quot;,<br />
+&quot;/.UAI/totem.uai&quot;,<br />
+&quot;/%2euai/totem.uai&quot;,<br />
+&quot;/%2e%75%61%69/totem.uai&quot;,<br />
+&quot;/%252euai/totem.uai&quot;,<br />
+&quot;/en-us/.uai/index.uai&quot;,<br />
+&quot;/en-us/tools/.uai/progress.uai&quot;,<br />
+&quot;/assets/.uai/taboo.uai&quot;,<br />
+&quot;/totem.uai&quot;,<br />
+&quot;/canary.UAI&quot;,<br />
+&quot;/.uaix-runtime/&quot;,<br />
+&quot;/.uaix-runtime/data/wizard/&quot;,<br />
+&quot;/.git/HEAD&quot;,<br />
+&quot;/.env&quot;,<br />
+&quot;/private-deployment-archive.zip&quot;,<br />
+&quot;/site-backup.bak&quot;,<br />
+&quot;/backup.sql&quot;,<br />
+&quot;/debug.log&quot;,<br />
+]</p>
+<p>REQUIRED_DISCOVERY_PATHS = [<br />
+&quot;/robots.txt&quot;,<br />
+&quot;/sitemap.xml&quot;,<br />
+&quot;/uaix-release.json&quot;,<br />
+&quot;/uaix-project-types.html&quot;,<br />
+&quot;/assets/project-types/project-types.json&quot;,<br />
+&quot;/llms.txt&quot;,<br />
+&quot;/llms-full.txt&quot;,<br />
+&quot;/visitor-ai-digest.json&quot;,<br />
+&quot;/.well-known/uaix.json&quot;,<br />
+&quot;/.well-known/uai.json&quot;,<br />
+&quot;/agent-compatibility.json&quot;,<br />
+&quot;/spec/capability-surface-matrix.json&quot;,<br />
+&quot;/wp-json/uaix/v1/discovery&quot;,<br />
+&quot;/wp-json/uaix/v1/catalog&quot;,<br />
+&quot;/wp-json/uaix/v1/openapi.json&quot;,<br />
+]</p>
+<p>UNIVERSAL_ANCHORS = {<br />
+&quot;.uai/memory-maintenance.uai&quot;,<br />
+&quot;.uai/identity.uai&quot;,<br />
+&quot;.uai/world-context.uai&quot;,<br />
+&quot;.uai/totem.uai&quot;,<br />
+&quot;.uai/taboo.uai&quot;,<br />
+&quot;.uai/talisman.uai&quot;,<br />
+&quot;.uai/startup-packet.uai&quot;,<br />
+&quot;.uai/progress.uai&quot;,<br />
+}</p>
+<p>def http_req(base_url: str, path: str, method: str = &quot;GET&quot;):<br />
+url = base_url.rstrip(&quot;/&quot;) + path<br />
+req = urllib.request.Request(url, method=method, headers={&quot;User-Agent&quot;: &quot;UAIX-Agent08-QA/0.1&quot;})<br />
+try:<br />
+with urllib.request.urlopen(req, timeout=10) as resp:<br />
+return resp.status, dict(resp.headers), resp.read() if method == &quot;GET&quot; else b&quot;&quot;<br />
+except urllib.error.HTTPError as err:<br />
+return err.code, dict(err.headers), err.read() if method == &quot;GET&quot; else b&quot;&quot;<br />
+except Exception as exc:<br />
+return -1, {}, str(exc).encode(&quot;utf-8&quot;)</p>
+<p>def validate_starter_zip(zip_path: Path):<br />
+results = []<br />
+if not zip_path.exists():<br />
+return [(&quot;T-05&quot;, &quot;BLOCKED&quot;, f&quot;Starter ZIP not found: {zip_path}&quot;)]<br />
+with zipfile.ZipFile(zip_path, &quot;r&quot;) as zf:<br />
+names = [n for n in zf.namelist() if not n.endswith(&quot;/&quot;)]<br />
+traversal = [n for n in names if n.startswith(&quot;/&quot;) or &quot;..&quot; in Path(n).parts]<br />
+if traversal:<br />
+results.append((&quot;T-05-traversal&quot;, &quot;FAIL&quot;, f&quot;Path traversal entries: {traversal}&quot;))<br />
+else:<br />
+results.append((&quot;T-05-traversal&quot;, &quot;PASS&quot;, f&quot;Zero path traversal entries ({len(names)} files)&quot;))</p>
+<pre><code>    missing\_anchors \= sorted(UNIVERSAL\_ANCHORS \- set(names))  
+    if missing\_anchors:  
+        results.append((&quot;T-05-anchors&quot;, &quot;WARN&quot;, f&quot;Missing universal anchors (verify bundle profile): {missing\_anchors}&quot;))  
+    else:  
+        results.append((&quot;T-05-anchors&quot;, &quot;PASS&quot;, &quot;All 8 universal anchor files present&quot;))
+
+    if &quot;.uai/manifest.uaix.json&quot; in names:  
+        manifest \= json.loads(zf.read(&quot;.uai/manifest.uaix.json&quot;).decode(&quot;utf-8&quot;))  
+        m\_files \= {entry\[&quot;path&quot;\]: entry for entry in manifest.get(&quot;files&quot;, \[\])}  
+        undeclared \= sorted(set(names) \- set(m\_files.keys()) \- {&quot;.uai/manifest.uaix.json&quot;})  
+        missing\_declared \= sorted(set(m\_files.keys()) \- set(names))  
+        hash\_mismatches \= \[\]  
+        sentinel\_count \= 0  
+        for p, meta in m\_files.items():  
+            if p in names and meta.get(&quot;sha256&quot;):  
+                if meta\[&quot;sha256&quot;\] \== &quot;0&quot; \* 64:  
+                    sentinel\_count \+= 1  
+                else:  
+                    actual \= hashlib.sha256(zf.read(p)).hexdigest()  
+                    if actual \!= meta\[&quot;sha256&quot;\]:  
+                        hash\_mismatches.append((p, meta\[&quot;sha256&quot;\], actual))  
+        if undeclared or missing\_declared or hash\_mismatches:  
+            results.append((&quot;T-05-manifest&quot;, &quot;FAIL&quot;, f&quot;undeclared={undeclared}, missing={missing\_declared}, bad\_hash={len(hash\_mismatches)}&quot;))  
+        else:  
+            results.append((&quot;T-05-manifest&quot;, &quot;PASS&quot;, f&quot;Closed file set &amp; SHA-256 readback verified (sentinel\_hashes={sentinel\_count})&quot;))  
+    else:  
+        results.append((&quot;T-05-manifest&quot;, &quot;INFO&quot;, &quot;No .uai/manifest.uaix.json (legacy starter ZIP format); inspect bundle manifest file&quot;))  
+return results</code></pre>
+<p>def check_staging(base_url: str):<br />
+results = []<br />
+for p in DENY_PATHS_UAI_AND_PRIVATE:<br />
+for method in (&quot;GET&quot;, &quot;HEAD&quot;):<br />
+code, _, body = http_req(base_url, p, method=method)<br />
+if code in (403, 404):<br />
+results.append((f&quot;T-13/14:{method}:{p}&quot;, &quot;PASS&quot;, f&quot;Denied with HTTP {code}&quot;))<br />
+else:<br />
+results.append((f&quot;T-13/14:{method}:{p}&quot;, &quot;FAIL&quot;, f&quot;Expected 403/404, got HTTP {code} (len={len(body)})&quot;))</p>
+<pre><code>versions \= {}  
+for p in REQUIRED\_DISCOVERY\_PATHS:  
+    code, \_, body \= http\_req(base\_url, p, method=&quot;GET&quot;)  
+    if code \!= 200:  
+        results.append((f&quot;T-12:{p}&quot;, &quot;FAIL&quot;, f&quot;Expected HTTP 200, got {code}&quot;))  
+        continue  
+    results.append((f&quot;T-12:{p}&quot;, &quot;PASS&quot;, f&quot;HTTP 200 ({len(body)} bytes)&quot;))  
+    if p.endswith(&quot;.json&quot;) or &quot;/wp-json/&quot; in p:  
+        try:  
+            data \= json.loads(body.decode(&quot;utf-8&quot;))  
+            for key in (&quot;release\_version&quot;, &quot;version&quot;, &quot;package\_version&quot;, &quot;app\_version&quot;):  
+                if key in data and isinstance(data\[key\], str):  
+                    versions\[f&quot;{p}:{key}&quot;\] \= data\[key\]  
+            if p \== &quot;/assets/project-types/project-types.json&quot;:  
+                raw\_text \= json.dumps(data)  
+                missing\_ids \= sorted(t for t in EXPECTED\_43\_TYPES if f'&quot;{t}&quot;' not in raw\_text)  
+                if missing\_ids:  
+                    results.append((&quot;T-09:43-types&quot;, &quot;FAIL&quot;, f&quot;Missing stable IDs: {missing\_ids}&quot;))  
+                else:  
+                    results.append((&quot;T-09:43-types&quot;, &quot;PASS&quot;, &quot;All 43 stable project type IDs present&quot;))  
+        except Exception as exc:  
+            results.append((f&quot;T-09:parse:{p}&quot;, &quot;FAIL&quot;, f&quot;Invalid JSON: {exc}&quot;))
+
+es\_us\_code, \_, \_ \= http\_req(base\_url, &quot;/es-us/implementations/retired publishing platform-reference/&quot;, method=&quot;HEAD&quot;)  
+if es\_us\_code in (301, 308, 404, 410):  
+    results.append((&quot;T-01:es-us-cleanup&quot;, &quot;PASS&quot;, f&quot;/es-us/ cleanly handled (HTTP {es\_us\_code})&quot;))  
+else:  
+    results.append((&quot;T-01:es-us-cleanup&quot;, &quot;FAIL&quot;, f&quot;/es-us/ still returns HTTP {es\_us\_code}&quot;))
+
+home\_code, home\_headers, \_ \= http\_req(base\_url, &quot;/en-us/&quot;, method=&quot;GET&quot;)  
+csp \= home\_headers.get(&quot;Content-Security-Policy&quot;) or home\_headers.get(&quot;content-security-policy&quot;, &quot;&quot;)  
+xcto \= home\_headers.get(&quot;X-Content-Type-Options&quot;) or home\_headers.get(&quot;x-content-type-options&quot;, &quot;&quot;)  
+if home\_code \== 200 and &quot;default-src 'self'&quot; in csp and xcto.lower() \== &quot;nosniff&quot;:  
+    results.append((&quot;T-08:headers&quot;, &quot;PASS&quot;, &quot;CSP and X-Content-Type-Options baseline verified&quot;))  
+else:  
+    results.append((&quot;T-08:headers&quot;, &quot;FAIL&quot;, f&quot;code={home\_code}, csp={csp\!r}, xcto={xcto\!r}&quot;))
+
+for p in (&quot;/llms.txt&quot;, &quot;/llms-full.txt&quot;, &quot;/visitor-ai-digest.json&quot;):  
+    c, \_, b \= http\_req(base\_url, p, method=&quot;GET&quot;)  
+    if c \== 200:  
+        text \= b.decode(&quot;utf-8&quot;, errors=&quot;replace&quot;)  
+        if re.search(r&quot;UAIX\\.org-v\\d+\\.\\d+\\.\\d+\\.\\d+-root-deployment-PRIVATE\\.zip&quot;, text):  
+            results.append((f&quot;T-12:leak:{p}&quot;, &quot;FAIL&quot;, &quot;Private archive filename leaked in public discovery&quot;))  
+        else:  
+            results.append((f&quot;T-12:leak:{p}&quot;, &quot;PASS&quot;, &quot;No private archive filenames detected&quot;))
+
+results.append((&quot;T-09:version-inventory&quot;, &quot;INFO&quot;, f&quot;Observed version fields: {json.dumps(versions, sort\_keys=True)}&quot;))  
+return results</code></pre>
+<p>def main():<br />
+parser = argparse.ArgumentParser(description=&quot;Agent 08 UAIX Release QA Harness&quot;)<br />
+parser.add_argument(&quot;--base-url&quot;, help=&quot;Local staging URL (e.g. http://127.0.0.1:8080). Do NOT target production.&quot;)<br />
+parser.add_argument(&quot;--starter-zip&quot;, type=Path, help=&quot;Path to a generated or canonical starter ZIP to validate.&quot;)<br />
+args = parser.parse_args()</p>
+<pre><code>if not args.base\_url and not args.starter\_zip:  
+    print(&quot;BLOCKED: Supply \--base-url (local staging) and/or \--starter-zip. Zero tests executed.&quot;)  
+    sys.exit(2)
+
+all\_results \= \[\]  
+if args.base\_url:  
+    if &quot;uaix.org&quot; in args.base\_url.lower():  
+        print(&quot;ABORTED: Refusing to run unapproved automated checks against production uaix.org.&quot;)  
+        sys.exit(3)  
+    all\_results.extend(check\_staging(args.base\_url))  
+if args.starter\_zip:  
+    all\_results.extend(validate\_starter\_zip(args.starter\_zip))
+
+failures \= \[r for r in all\_results if r\[1\] \== &quot;FAIL&quot;\]  
+for check\_id, status, detail in all\_results:  
+    print(f&quot;\[{status}\] {check\_id} :: {detail}&quot;)  
+print(f&quot;\\nSummary: {len(all\_results)} checks run, {len(failures)} failed.&quot;)  
+sys.exit(1 if failures else 0)</code></pre>
+<p>if __name__ == &quot;__main__&quot;:<br />
+main()</p>
+<h4><strong>Exact Test Commands, Expected Results, and Actual Run Log</strong></h4>
+<blockquote>
+<ol start="2">
+<li><strong>Staging HTTP, Discovery, Security Denial &amp; Starter ZIP Validation (Post-Integration Command — Not Run in Research):</strong><br />
+Bash<br />
+python3 tests/agent08_release_qa.py \<br />
+--base-url http://127.0.0.1:8080 \<br />
+--starter-zip ./staging/downloads/uai-ai-memory-starter.zip</li>
+</ol>
+</blockquote>
+<blockquote>
+<p><strong>Expected:</strong> Exit code 0; 100% HTTP 403/404 on all 21 private/runtime/GET+HEAD paths (T-13/T-14), HTTP 200 with 43 stable type IDs and synchronized version keys across all 15 discovery endpoints (T-09/T-12), clean /es-us/ handling (T-01), valid CSP/nosniff headers (T-08), and zero path traversal or hash mismatches in the starter ZIP (T-05). <strong>Actual:</strong> Not executed in the research report.<br />
+3. <strong>Browser Hydration, Local-Only Custom Text &amp; WCAG 2.2 Accessibility (Post-Integration Command — Not Run in Research):</strong><br />
+Bash<br />
+npx playwright test tests/agent08-browser-hydration.spec.ts --reporter=list</p>
+</blockquote>
+<blockquote>
+<p><strong>Expected:</strong> Exit code 0; ?project=book,publishing&amp;code=no hydrates non-code planning copy without forcing software-stack inference, custom free text never enters window.location.search or copied setup URLs (T-03/T-04), unknown/custom types stay non-software (T-10), zero console/CSP/SRI errors occur (T-08), and mobile/keyboard flows pass WCAG 2.2 (T-07). <strong>Actual:</strong> Not executed (blocked).</p>
+</blockquote>
+<span id="release"></span><h2><strong>5. Release Checklist, Version Map, and Candidate Release Notes</strong></h2>
+<h3><strong>5.1 Version Map and Provenance Lock Table</strong></h3>
+<p>Agent 08 does not bump the public release version or claim final integration while Agents 01–07 remain unmerged. The version map below binds every build, discovery, and public artifact to one synchronized target revision placeholder (v2026.MM.DD.R-CANDIDATE) while preserving upstream lineage and immutable UAI-1 v1.0 compliance.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Artifact / Surface</th>
+  <th style="text-align:left">Baseline / Observed Live Value</th>
+  <th style="text-align:left">Target Post-Integration Lock Field</th>
+  <th style="text-align:left">Regenerated By (Verify Exact CLI in Editable Repo)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Upstream provenance metadata</td>
+  <td style="text-align:left">Package 4.51.0 / App 3.198.0 / uaix-3.198.0-native-rc.15</td>
+  <td style="text-align:left">Retain upstream lineage + record integrated native Git commit</td>
+  <td style="text-align:left">Release metadata generator</td>
+</tr>
+<tr>
+  <td style="text-align:left">Normative standard version</td>
+  <td style="text-align:left">UAI-1 v1.02</td>
+  <td style="text-align:left"><strong>UAI-1 v1.0 (UNCHANGED)</strong></td>
+  <td style="text-align:left">Normative spec lock</td>
+</tr>
+<tr>
+  <td style="text-align:left">/uaix-release.json</td>
+  <td style="text-align:left">Not independently verified</td>
+  <td style="text-align:left">release_id, package_version, app_version, upstream_ref, uai_version: &quot;1.0&quot;, project_types_count: 43, sha256_inventory_ref</td>
+  <td style="text-align:left">Release metadata generator</td>
+</tr>
+<tr>
+  <td style="text-align:left">Global site footer (4 locales)</td>
+  <td style="text-align:left">&quot;Native PHP publication · no retired publishing platform runtime&quot;3</td>
+  <td style="text-align:left">Keep native PHP statement + localized translations + synchronized release stamp</td>
+  <td style="text-align:left">Global template compiler</td>
+</tr>
+<tr>
+  <td style="text-align:left">/.well-known/uaix.json &amp; /.well-known/uai.json</td>
+  <td style="text-align:left">June 21, 2026 audit recorded drift (3.125.0 vs 3.132.0)14</td>
+  <td style="text-align:left">Exact version parity with uaix-release.json + additive project_profiles block</td>
+  <td style="text-align:left">Static discovery generator</td>
+</tr>
+<tr>
+  <td style="text-align:left">/wp-json/uaix/v1/discovery &amp; /wp-json/uaix/v1/openapi.json</td>
+  <td style="text-align:left">API 3.198.0, OpenAPI 3.1.05</td>
+  <td style="text-align:left">Synchronized API version + documented wizard and discovery routes</td>
+  <td style="text-align:left">Native API prebuilt JSON generator</td>
+</tr>
+<tr>
+  <td style="text-align:left">/assets/project-types/project-types.json &amp; /uaix-project-types.html</td>
+  <td style="text-align:left">Pilot 43 stable IDs</td>
+  <td style="text-align:left">Schema uaix.project-profile.v0.1 (or reviewed v1.0) + exact 43-ID parity</td>
+  <td style="text-align:left">Project-types registry generator</td>
+</tr>
+<tr>
+  <td style="text-align:left">/llms.txt, /llms-full.txt, /visitor-ai-digest.json</td>
+  <td style="text-align:left">Not independently verified</td>
+  <td style="text-align:left">Synchronized release ID, 8 groups, query contract, non-code rules</td>
+  <td style="text-align:left">Static AI digest generator</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uaix-runtime/data/wizard/ai-memory-package-wizard.form.*.html &amp; .uaix-runtime/data/api/prebuilt/ai-memory-package-wizard*.json</td>
+  <td style="text-align:left">Pilot baseline (unverified locally)</td>
+  <td style="text-align:left">Regenerated from editable wizard templates + locale review flags</td>
+  <td style="text-align:left">Native wizard prebuild generator</td>
+</tr>
+<tr>
+  <td style="text-align:left">Asset SRI manifest &amp; .uai/deployment/&lt;rev&gt;/VERIFICATION.md + SHA-256 inventory</td>
+  <td style="text-align:left">Baseline 2026.12.06.3</td>
+  <td style="text-align:left">Recomputed SHA-256 / SHA-384 hashes across all shipped JS/CSS/ZIP/JSON files</td>
+  <td style="text-align:left">Integrity &amp; checksum build script</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>5.2 Integrated Release-Gate Checklist</strong></h3>
+<blockquote>
+<ol>
+<li><strong>Editable Source &amp; Build Regeneration:</strong> Record the integrated editable repository commit hash; execute upstream build commands (wizard prebuilder, static discovery/digest generator, OpenAPI/prebuilt API generator, SRI hash generator, and SHA-256 inventory script—exact CLI targets to be verified once the editable repository is mounted) and confirm zero manual drift in generated outputs.</li>
+<li><strong>Clean Root Install Verification:</strong> Unpack the candidate deployment archive into an empty staging document root with zero retired publishing platform core files (wp-config.php, wp-admin/, wp-includes/, wp-content/). Confirm the native PHP router serves all canonical and compatibility routes cleanly with zero retired platform dependencies.</li>
+<li><strong>Privacy &amp; Access-Control Gate (P0):</strong> Run Suites T-13 and T-14 against local Apache staging using synthetic canary files only. Verify HTTP 403/404 on both GET and HEAD for root .uai/, nested .uai/, case/URL-encoded variants, standalone .uai, .uaix-runtime/, .git/, backups, and private deployment archives. Confirm zero private root .uai/ paths or user custom text leak into public pages, URLs, or JSON digests.</li>
+<li><strong>Functional, Browser &amp; Package Acceptance Gate (P0):</strong> Run Suites T-03, T-04, T-05, T-07, T-08, T-10, and T-11. Verify all 43 project types hydrate, unknown/custom never silently default to software, code=no never waives checks on actual code, starter/generated ZIPs pass closed required-file-set and SHA-256 readback, and desktop/mobile views load with zero console, CSP, or SRI failures.</li>
+<li><strong>Version &amp; Compatibility Consistency Gate (P0):</strong> Run Suites T-02, T-09, T-12, and T-15. Confirm exact version synchronization across uaix-release.json, /.well-known/uaix.json, /.well-known/uai.json, OpenAPI, and footer; confirm /wp-json/uaix/v1/*, /wp-json/uai/v1/*, /.well-known/uai.json, and deliberate starter ZIP downloads return HTTP 200.</li>
+<li><strong>Localization Integrity Gate (P1):</strong> Run Suite T-06. Confirm Defects D-09, D-10 (/es-us/ cleanup), D-11, and D-12 are remediated, and confirm every unreviewed non-English pilot label displays the 2026-06-11 English-authoritative notice.</li>
+<li><strong>Safe Migration &amp; Rollback Readiness:</strong> Store the prior known-good root deployment archive and SHA-256 manifest outside webroot; validate the documented rollback procedure restores previous state cleanly without mutating canonical URLs or UAI-1 v1.0 contracts.</li>
+<li><strong>Independent Signoff &amp; Separately Authorized Production Gate:</strong> Record independent QA evidence in .uai/deployment/&lt;rev&gt;/VERIFICATION.md; only after explicit owner deployment approval, execute Suite T-16 (Production, CDN cache purge, and apex/www alias parity).</li>
+</ol>
+</blockquote>
+<h3><strong>5.3 Candidate Release Notes (Pending Placeholders Explicitly Marked)</strong></h3>
+<p><strong>Candidate Release: UAIX.org v2026.MM.DD.R (PENDING — NOT RELEASED)</strong><br />
+<strong>Upstream Provenance:</strong> Derived from native PHP application 3.198.0 / package 4.51.0 (uaix-3.198.0-native-rc.15) + integrated Agents 01–08 changes (PENDING_COMMIT_HASH).<br />
+<strong>Normative Standard:</strong> UAI-1 v1.0 (unchanged).<br />
+<strong>Summary of Candidate Changes (Pending Integration &amp; Staging Signoff):</strong></p>
+<ul>
+<li><strong>Project-Neutral Human–AI Collaboration:</strong> Expands public onboarding, Setup URL Builder guidance, and AI discovery to support all 43 stable project type IDs across 8 domains, separating project purpose from executable code scope (code=no|yes).</li>
+<li><strong>Non-Code Prompt &amp; Verification Alignment:</strong> Updates Create and Update prompt behavior so non-code workspaces are not coerced into software repository inference, while enforcing that actual code, scripts, or macros always trigger code-bearing verification even when code=no is selected (PENDING_AGENT_INTEGRATION).</li>
+<li><strong>Machine-Readable Discovery Alignment:</strong> Synchronizes uaix-release.json, /.well-known/uaix.json, /.well-known/uai.json, llms.txt, llms-full.txt, visitor-ai-digest.json, and native compatibility API discovery metadata (PENDING_REGENERATION_AND_HASH_CHECK).</li>
+<li><strong>Native PHP Runtime Clarity &amp; Compatibility Preservation:</strong> Reclassifies the retired retired publishing platform Publication Track (UAIX-IMPL-0057) as historical while preserving /wp-json/uaix/v1/*, /wp-json/uai/v1/*, and /.well-known/uai.json compatibility surfaces for existing clients.</li>
+<li><strong>Localization Integrity Fixes:</strong> Remediates untranslated English leaks on /es-es/, French family naming and mixed table headers on /fr-fr/, Chinese terminology errors (内存→记忆, 领养套件→采用套件) on /zh-cn/, /es-us/ route canonicalization, and English-authoritative review notices for unreviewed pilot strings (PENDING_NATIVE_LOCALE_REVIEW).</li>
+<li><strong>Verification Evidence:</strong> Local staging browser QA (PENDING), ZIP package readback (PENDING), Apache .uai/runtime denial tests (PENDING), and separately authorized production/CDN verification (PENDING_OWNER_APPROVAL).</li>
+</ul>
+<span id="trace"></span><h2><strong>6. Traceability Matrix Across All 43 Project Types, Mixed Cases, Artifacts, Privacy, and Compatibility</strong></h2>
+<h3><strong>6.1 Complete 43 Stable Project Type IDs Traceability Matrix</strong></h3>
+<p>Across the 43 stable pilot project type IDs, <strong>35 (81.4%)</strong> represent dedicated non-software creative, research, educational, or organizational domains, <strong>6 (14.0%)</strong> represent Technology domains, and <strong>2 (4.7%)</strong> represent General/Custom projects (percentages rounded to one decimal place).</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">#</th>
+  <th style="text-align:left">Stable Type ID</th>
+  <th style="text-align:left">Group</th>
+  <th style="text-align:left">Default Code Scope</th>
+  <th style="text-align:left">Code-Triggered Files (architecture.uai, next-recursive-prompt.uai)</th>
+  <th style="text-align:left">Primary Domain Verification Focus (Objective vs. Preference)</th>
+  <th style="text-align:left">Locale Review (fr/es/zh)</th>
+  <th style="text-align:left">QA Suites</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">1</td>
+  <td style="text-align:left">book</td>
+  <td style="text-align:left">Writing/publishing</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless build scripts exist</td>
+  <td style="text-align:left">Timeline/chapter continuity, rights, citations vs. prose style</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-04, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">2</td>
+  <td style="text-align:left">publishing</td>
+  <td style="text-align:left">Writing/publishing</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless layout/EPUB scripts exist</td>
+  <td style="text-align:left">ISBN/metadata accuracy, print/EPUB spec, permissions vs. cover taste</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-04, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">3</td>
+  <td style="text-align:left">fiction</td>
+  <td style="text-align:left">Writing/publishing</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless interactive scripts exist</td>
+  <td style="text-align:left">Character/world canon consistency, draft completeness vs. narrative voice</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">4</td>
+  <td style="text-align:left">article</td>
+  <td style="text-align:left">Writing/publishing</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless embedded code exists</td>
+  <td style="text-align:left">Fact/source attribution, link validity, word limit vs. editorial tone</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">5</td>
+  <td style="text-align:left">documentation</td>
+  <td style="text-align:left">Writing/publishing</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if code samples/build pipelines exist</td>
+  <td style="text-align:left">Route/CLI/schema accuracy against real artifacts vs. phrasing style</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">6</td>
+  <td style="text-align:left">journalism</td>
+  <td style="text-align:left">Writing/publishing</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless data-scraping scripts exist</td>
+  <td style="text-align:left">Source verification, right-of-reply log, correction trail vs. lede angle</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">7</td>
+  <td style="text-align:left">translation</td>
+  <td style="text-align:left">Writing/publishing</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless i18n build scripts exist</td>
+  <td style="text-align:left">Terminology glossary parity, stable ID preservation vs. idiomatic nuance</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-06, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">8</td>
+  <td style="text-align:left">art</td>
+  <td style="text-align:left">Art/design</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless generative code exists</td>
+  <td style="text-align:left">Dimension/medium specs, provenance/edition ledger vs. aesthetic expression</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-04, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">9</td>
+  <td style="text-align:left">illustration</td>
+  <td style="text-align:left">Art/design</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless vector/SVG scripts exist</td>
+  <td style="text-align:left">DPI/color-space/bleed specs, license terms vs. visual composition</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">10</td>
+  <td style="text-align:left">photography</td>
+  <td style="text-align:left">Art/design</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless batch scripts exist</td>
+  <td style="text-align:left">Model/property releases, EXIF/color profile, asset hashes vs. framing</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">11</td>
+  <td style="text-align:left">design</td>
+  <td style="text-align:left">Art/design</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if design tokens/CSS/code exist</td>
+  <td style="text-align:left">Contrast/WCAG 2.2 accessibility, grid specs vs. brand aesthetics</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-07, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">12</td>
+  <td style="text-align:left">3d</td>
+  <td style="text-align:left">Art/design</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if shaders/Python/Blender scripts exist</td>
+  <td style="text-align:left">Mesh manifold/poly-budget, scale units, texture hashes vs. lighting mood</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">13</td>
+  <td style="text-align:left">architecture</td>
+  <td style="text-align:left">Art/design</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if parametric/BIM scripts exist</td>
+  <td style="text-align:left">Code/zoning references, scale/dimension tolerances vs. spatial aesthetic</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">14</td>
+  <td style="text-align:left">video</td>
+  <td style="text-align:left">Video/audio</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless FFmpeg/edit scripts exist</td>
+  <td style="text-align:left">Codec/resolution/caption sync, clearances vs. pacing &amp; cut rhythm</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-04, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">15</td>
+  <td style="text-align:left">film</td>
+  <td style="text-align:left">Video/audio</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless VFX/pipeline scripts exist</td>
+  <td style="text-align:left">Releases, script continuity, delivery specs vs. directorial tone</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">16</td>
+  <td style="text-align:left">animation</td>
+  <td style="text-align:left">Video/audio</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if rigging/render scripts exist</td>
+  <td style="text-align:left">Frame rate, rig/asset links, render checksums vs. motion feel</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">17</td>
+  <td style="text-align:left">music</td>
+  <td style="text-align:left">Video/audio</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless synth/DSP code exists</td>
+  <td style="text-align:left">Rights/splits, sample clearance, master loudness/sample rate vs. melody</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">18</td>
+  <td style="text-align:left">podcast</td>
+  <td style="text-align:left">Video/audio</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless RSS/audio scripts exist</td>
+  <td style="text-align:left">Guest consent, transcript accuracy, RSS metadata vs. host banter</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">19</td>
+  <td style="text-align:left">audio</td>
+  <td style="text-align:left">Video/audio</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless DSP/batch scripts exist</td>
+  <td style="text-align:left">Peak/LUFS specs, channel layout, file integrity vs. timbral taste</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">20</td>
+  <td style="text-align:left">research</td>
+  <td style="text-align:left">Research</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if analysis scripts/notebooks exist</td>
+  <td style="text-align:left">Citation provenance, methodology reproducibility, uncertainty honesty vs. framing</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">21</td>
+  <td style="text-align:left">philosophy</td>
+  <td style="text-align:left">Research</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless formal proof code exists</td>
+  <td style="text-align:left">Accurate primary-text quotes, logical consistency vs. interpretive emphasis</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">22</td>
+  <td style="text-align:left">math</td>
+  <td style="text-align:left">Research</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if CAS/Lean/Python scripts exist</td>
+  <td style="text-align:left">Step validity, symbol definitions, computation checks vs. exposition style</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">23</td>
+  <td style="text-align:left">history</td>
+  <td style="text-align:left">Research</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless GIS/analysis scripts exist</td>
+  <td style="text-align:left">Primary-source dates, archival citations, provenance vs. narrative focus</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">24</td>
+  <td style="text-align:left">data</td>
+  <td style="text-align:left">Research</td>
+  <td style="text-align:left">yes</td>
+  <td style="text-align:left">Required when scripts/SQL/formulas/macros exist</td>
+  <td style="text-align:left">Schema validation, pipeline reproducibility, PII redaction vs. chart style</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">25</td>
+  <td style="text-align:left">invention</td>
+  <td style="text-align:left">Research</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if firmware/CAD scripts/BOM code exist</td>
+  <td style="text-align:left">Prior-art notes, safety constraints, test measurements vs. form factor</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">26</td>
+  <td style="text-align:left">education</td>
+  <td style="text-align:left">Education/knowledge</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless interactive labs/code exist</td>
+  <td style="text-align:left">Learning-outcome alignment, WCAG accessibility, zero student PII vs. style</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">27</td>
+  <td style="text-align:left">library</td>
+  <td style="text-align:left">Education/knowledge</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if catalog/indexing scripts exist</td>
+  <td style="text-align:left">Metadata schema compliance, stable identifiers, provenance vs. display curation</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">28</td>
+  <td style="text-align:left">wiki</td>
+  <td style="text-align:left">Education/knowledge</td>
+  <td style="text-align:left">mixed</td>
+  <td style="text-align:left">Triggered if wiki generators/bots exist</td>
+  <td style="text-align:left">Internal link integrity, source grounding, hot/cold boundary vs. tone</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">29</td>
+  <td style="text-align:left">training</td>
+  <td style="text-align:left">Education/knowledge</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless lab scripts/LMS code exist</td>
+  <td style="text-align:left">Competency checklist coverage, safety prerequisites vs. delivery style</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">30</td>
+  <td style="text-align:left">business</td>
+  <td style="text-align:left">Business/organization</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless macros/ERP scripts exist</td>
+  <td style="text-align:left">Financial arithmetic, approval gates, legal/privacy boundaries vs. pitch voice</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">31</td>
+  <td style="text-align:left">management</td>
+  <td style="text-align:left">Business/organization</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless workflow scripts exist</td>
+  <td style="text-align:left">Milestone ownership, blocker status, decision log vs. communication style</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">32</td>
+  <td style="text-align:left">marketing</td>
+  <td style="text-align:left">Business/organization</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless tracking/web code exists</td>
+  <td style="text-align:left">Substantiated public claims, consent/disclosure rules vs. creative copy</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">33</td>
+  <td style="text-align:left">policy</td>
+  <td style="text-align:left">Business/organization</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless policy-as-code exists</td>
+  <td style="text-align:left">Statutory/governance citations, conflict resolution, review signoff vs. tone</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">34</td>
+  <td style="text-align:left">community</td>
+  <td style="text-align:left">Business/organization</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless moderation bots exist</td>
+  <td style="text-align:left">Code-of-conduct boundaries, privacy/redaction, event logistics vs. warmth</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">35</td>
+  <td style="text-align:left">personal</td>
+  <td style="text-align:left">Business/organization</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless personal scripts exist</td>
+  <td style="text-align:left">Privacy isolation, goal/budget arithmetic, no external sharing vs. tone</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">36</td>
+  <td style="text-align:left">software</td>
+  <td style="text-align:left">Technology</td>
+  <td style="text-align:left">yes</td>
+  <td style="text-align:left">Required (code-bearing)</td>
+  <td style="text-align:left">Automated tests, lint/build, security/OWASP, dependency review7</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-05, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">37</td>
+  <td style="text-align:left">website</td>
+  <td style="text-align:left">Technology</td>
+  <td style="text-align:left">yes</td>
+  <td style="text-align:left">Required (HTML/CSS/JS/server templates)</td>
+  <td style="text-align:left">Route HTTP 200, CSP/SRI, accessibility, discovery parity, link checks</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-01, T-07, T-08, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">38</td>
+  <td style="text-align:left">engineering</td>
+  <td style="text-align:left">Technology</td>
+  <td style="text-align:left">yes</td>
+  <td style="text-align:left">Required when code/CAD-scripts/firmware exist</td>
+  <td style="text-align:left">Spec tolerances, automated verification, safety/rollback gates</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">39</td>
+  <td style="text-align:left">automation</td>
+  <td style="text-align:left">Technology</td>
+  <td style="text-align:left">yes</td>
+  <td style="text-align:left">Required (executable workflows/macros/bots)</td>
+  <td style="text-align:left">Idempotency, tool-permission boundaries, dry-run/rollback checks7</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">40</td>
+  <td style="text-align:left">ai</td>
+  <td style="text-align:left">Technology</td>
+  <td style="text-align:left">yes</td>
+  <td style="text-align:left">Required (prompts/evals/pipelines/code)</td>
+  <td style="text-align:left">Eval fixtures, safety/authority boundaries, no false capability claims</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">41</td>
+  <td style="text-align:left">game</td>
+  <td style="text-align:left">Technology</td>
+  <td style="text-align:left">yes</td>
+  <td style="text-align:left">Required (engine code/scripts + creative assets)</td>
+  <td style="text-align:left">Build/playtest regression, asset hashes, lore/design continuity</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-10, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left">42</td>
+  <td style="text-align:left">general</td>
+  <td style="text-align:left">General/custom</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless code artifacts detected</td>
+  <td style="text-align:left">Explicit scope definition, real-artifact inspection, never silent software</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-10</td>
+</tr>
+<tr>
+  <td style="text-align:left">43</td>
+  <td style="text-align:left">custom</td>
+  <td style="text-align:left">General/custom</td>
+  <td style="text-align:left">no</td>
+  <td style="text-align:left">Out of scope unless code artifacts detected</td>
+  <td style="text-align:left">Local-only custom text never serialized in URL; safe non-software default</td>
+  <td style="text-align:left">Unreviewed (en-US auth)</td>
+  <td style="text-align:left">T-03, T-10</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>6.2 Mixed Cases, Source-Generated Artifacts, Privacy, and Compatibility Traceability</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Traceability Category</th>
+  <th style="text-align:left">Target Case / Artifact</th>
+  <th style="text-align:left">Governing Invariant</th>
+  <th style="text-align:left">QA Verification Gate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Major Mixed Cases</strong></td>
+  <td style="text-align:left">book,publishing (code=no), research,history,data (code=yes), game,fiction,art,music (code=yes), business,marketing + Excel macros (code=no overridden by artifact detection), unknown_xyz (code=no), general-non-project-ai-memory</td>
+  <td style="text-align:left">Primary type drives workspace structure; additional types layer guidance; actual code/macros always trigger code checks; unknown/custom never silently become software.</td>
+  <td style="text-align:left">Suites T-03, T-04, T-10, T-11</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Source-Generated Artifacts</strong></td>
+  <td style="text-align:left">.uaix-runtime/data/wizard/ai-memory-package-wizard.form.*.html, .uaix-runtime/data/api/prebuilt/ai-memory-package-wizard*.json, uaix-project-types.html, uaix-release.json, llms.txt, llms-full.txt, visitor-ai-digest.json, /.well-known/uaix.json, /.well-known/uai.json, SRI manifests</td>
+  <td style="text-align:left">Regenerate exclusively from editable upstream source; enforce zero manual drift across derived views and exact SHA-256 inventory lock.</td>
+  <td style="text-align:left">Suites T-08, T-09, T-12 + Release Checklist Step 1</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Privacy &amp; Access Control</strong></td>
+  <td style="text-align:left">Root /.uai/*, nested /*/.uai/*, case/encoded variants (/.UAI/, /%2euai/), standalone /*.uai, /.uaix-runtime/*, private deployment ZIPs, custom free-text input</td>
+  <td style="text-align:left">Public GET/HEAD denied (403/404) on staging via synthetic canaries; custom free text stays local-only (zero URL serialization); zero private root memory exposed.</td>
+  <td style="text-align:left">Suites T-03, T-13, T-14</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Backward Compatibility</strong></td>
+  <td style="text-align:left">/wp-json/uaix/v1/*, /wp-json/uai/v1/*, /.well-known/uai.json, pre-pilot wizard URLs, 18 canonical starter ZIPs, UAI-1 v1.0, historical UAIX-NEWS-* &amp; UAIX-IMPL-0057 paths</td>
+  <td style="text-align:left">Preserve published routes and stable IDs until reviewed migration; reclassify active retired publishing platform runtime claims on UAIX-IMPL-0057 as historical without deleting canonical URLs.</td>
+  <td style="text-align:left">Suites T-02, T-05, T-15</td>
+</tr>
+</tbody>
+</table>
+<h2><strong>7. Design Decisions, Implemented vs. Proposed Inventory, Security/Compatibility Notes, and Follow-Up</strong></h2>
+<h3><strong>7.1 Key Design Decisions and Alternatives Considered</strong></h3>
+<p>For machine-readable project discovery, Agent 08 recommends binding an additive project_profiles block into /.well-known/uaix.json, /.well-known/uai.json, /wp-json/uaix/v1/discovery, and /wp-json/uaix/v1/ai-memory-package-wizard/client pointing to /assets/project-types/project-types.json, rather than creating a brand-new unreviewed /.well-known/project-types.json root file. Keeping discovery anchored inside existing manifests avoids endpoint sprawl, preserves compatibility with the .NET UAIX.UAI routing client and existing ARW-F1 auditors15, and leaves /wp-json/uaix/v1/project-types available as a clean optional additive route post-integration.<br />
+To resolve the contradiction between the &quot;Native PHP publication · no retired publishing platform runtime&quot; footer and UAIX-IMPL-0057 (Defect <strong>D-01</strong>), Agent 08 recommends reclassifying /en-us/implementations/retired publishing platform-reference/ as a historical/retired publication track rather than deleting the URL. Deleting the page would sever external citations and historical build records (UAIX-NEWS-0023)36, whereas historical reclassification removes active runtime falsehoods while documenting /wp-json/uaix/v1/ routes accurately as native PHP compatibility shims5.<br />
+For localization across fr-FR, es-ES, and zh-CN, Agent 08 chose to supply reviewed-candidate UI and group keys marked candidate_unreviewed while flagging all 43 individual type descriptions as unreviewed_fallback_en, rather than auto-translating all 43 descriptions and certifying them. That discipline directly honors the 2026-06-11 Localization integrity repair policy2 and avoids repeating the live zh-CN RAM (内存) and pet-adoption (领养套件) translation errors27.</p>
+<h3><strong>7.2 Implemented vs. Proposed Changes and Modified-File Inventory</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Deliverable Artifact / Output Path</th>
+  <th style="text-align:left">Classification</th>
+  <th style="text-align:left">Baseline Files Modified</th>
+  <th style="text-align:left">Ready-to-Use Content Included in This Return Package</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">AGENT-08-REPORT.md (this report)</td>
+  <td style="text-align:left"><strong>Implemented</strong></td>
+  <td style="text-align:left">None (0)</td>
+  <td style="text-align:left">Full public audit (14 defects), 43-type traceability matrix, staging QA plan, release checklist, and version map.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AGENT-08-INTEGRATION.json (Section 8)</td>
+  <td style="text-align:left"><strong>Implemented</strong></td>
+  <td style="text-align:left">None (0)</td>
+  <td style="text-align:left">Complete machine-readable integration manifest, blockers, and cross-agent integration requests (INT-08-01–INT-08-05).</td>
+</tr>
+<tr>
+  <td style="text-align:left">docs/public-copy-staging/** &amp; docs/project-types/**</td>
+  <td style="text-align:left"><strong>Proposal (Staged)</strong></td>
+  <td style="text-align:left">None (0)</td>
+  <td style="text-align:left">11-section IA, staged Getting Started copy, group/type template, script[data-ai-digest] snippet, and 10 worked examples.</td>
+</tr>
+<tr>
+  <td style="text-align:left">discovery/proposed-well-known-project-profiles-fragment.json</td>
+  <td style="text-align:left"><strong>Proposal (Fixture)</strong></td>
+  <td style="text-align:left">None (0)</td>
+  <td style="text-align:left">Additive JSON discovery block for /.well-known/uaix.json, /.well-known/uai.json, and /wp-json/uaix/v1/discovery.</td>
+</tr>
+<tr>
+  <td style="text-align:left">docs/localization/translation-key-inventory.json (Section 3.3)</td>
+  <td style="text-align:left"><strong>Proposal (Unreviewed Candidates)</strong></td>
+  <td style="text-align:left">None (0)</td>
+  <td style="text-align:left">23 UI/group/remediation keys tagged candidate_unreviewed + 43 type labels flagged unreviewed_fallback_en.</td>
+</tr>
+<tr>
+  <td style="text-align:left">tests/agent08_release_qa.py (Section 4.2)</td>
+  <td style="text-align:left"><strong>Prototype (Executable Harness)</strong></td>
+  <td style="text-align:left">None (0)</td>
+  <td style="text-align:left">Standalone Python 3 staging QA script covering T-01, T-05, T-08, T-09, T-12, T-13, T-14 with production safety guard.</td>
+</tr>
+<tr>
+  <td style="text-align:left">qa/RELEASE-CHECKLIST.md &amp; qa/CANDIDATE-RELEASE-NOTES.md</td>
+  <td style="text-align:left"><strong>Proposal (Staged)</strong></td>
+  <td style="text-align:left">None (0)</td>
+  <td style="text-align:left">8-gate release checklist, provenance version map, and candidate release notes with explicit PENDING placeholders.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>7.3 Privacy, Security, and Backward Compatibility Notes</strong></h3>
+<p>No real private .uai/ files, credentials, private prompts, or private deployment archive contents appear in this report or in the test harness. Local staging verification of Suites T-13 and T-14 must rely strictly on synthetic dummy canary files, and the Python harness aborts automatically if pointed at uaix.org. Across all staged public copy and machine discovery schemas, project profiles are explicitly bounded as advisory guidance carrying zero tool execution, credential access, legal rights, publication authority, or UAI-1 certification38, and any serialization of user-entered custom free text into query strings or public digests is treated as a release-blocking P0 privacy defect.<br />
+Backward compatibility is preserved across all published machine interfaces until a formal reviewed migration approves deprecation: UAI-1 v1.0 normative schemas remain untouched, /wp-json/uaix/v1/*, /wp-json/uai/v1/*, and /.well-known/uai.json remain active under native PHP5, pre-pilot wizard URLs without project=/code= continue to resolve cleanly, published starter ZIP URLs remain reachable, and historical changelog and news chronology remain unaltered.</p>
+<h3><strong>7.4 Unresolved Blockers and Prioritized Follow-Up List</strong></h3>
+<p><strong>Unresolved Blockers:</strong></p>
+<blockquote>
+<ol start="2">
+<li><strong>BLK-02 (P0 — Unreconciled Upstream Agent Outputs):</strong> Runtime changes from Agents 01–07 (wizard prompt composition, non-code canonical profile rules, URL Builder hydration, and build generators) are not yet merged, blocking any release-version bump or post-integration signoff.</li>
+<li><strong>BLK-03 (P1 — Native-Speaker Localization Review):</strong> Candidate UI translations and the 43 project-type labels require native-speaker verification across fr-FR, es-ES, and zh-CN before removing English-authoritative fallback notices.</li>
+</ol>
+</blockquote>
+<p><strong>Prioritized Follow-Up List for Integration Owner:</strong></p>
+<blockquote>
+<ol>
+<li><strong>Priority 1 (P0):</strong> Mount the editable native PHP repository and latest baseline ZIP in an isolated Apache/PHP staging worktree; confirm upstream generator commands for derived wizard HTML, prebuilt API JSON, llms*.txt, .well-known/*, and SRI manifests; execute tests/agent08_release_qa.py locally (T-13/T-14 Apache .uai denial first).</li>
+<li><strong>Priority 2 (P0):</strong> Reconcile Defects <strong>D-02</strong>, <strong>D-03</strong>, and <strong>D-04</strong> with the wizard and package agents so non-code projects are decoupled from developer-only required files, UAIX-TOOL-6477 exposes project=/code=, Create prompts stop forcing codebase inference, and custom free text stays strictly local-only.</li>
+<li><strong>Priority 3 (P0):</strong> Apply historical reclassification to UAIX-IMPL-0057, UAIX-IMPL-0056, UAIX-GOVR-0073, and UAIX-TOOL-0059 (Defect <strong>D-01</strong>) and wire single-source version synchronization across uaix-release.json, /.well-known/uaix.json, /.well-known/uai.json, OpenAPI, and footer metadata (Defects <strong>D-05</strong>, <strong>D-08</strong>).</li>
+<li><strong>Priority 4 (P1):</strong> Stage the project-neutral Getting Started, Directory wrapper, and 10 Worked Examples; resolve /es-us/ canonicalization (<strong>D-10</strong>); apply verified localization fixes across es-ES, fr-FR, and zh-CN (<strong>D-09</strong>, <strong>D-11</strong>, <strong>D-12</strong>, <strong>D-14</strong>).</li>
+<li><strong>Priority 5 (P1):</strong> Execute full Playwright browser, accessibility, and starter/generated ZIP acceptance suites (T-03–T-11), log SHA-256 verification evidence in .uai/deployment/&lt;rev&gt;/VERIFICATION.md, and obtain explicit owner authorization prior to running Production/CDN Gate T-16.</li>
+</ol>
+</blockquote>
+<h4><strong>Works cited</strong></h4>
+<blockquote>
+<ol>
+<li><a href="http://docs.google.com/unknown_url">unknown_url</a></li>
+<li>Changelog | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/governance/changelog/">https://uaix.org/en-us/governance/changelog/</a></li>
+<li>Specification | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/">https://uaix.org/en-us/specification/</a></li>
+<li><a href="https://uaix.org/en-us/">https://uaix.org/en-us/</a></li>
+<li>API Reference | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/api-reference/">https://uaix.org/en-us/tools/api-reference/</a></li>
+<li><a href="https://uaix.org/es-es/tools/ai-memory-setup-url-builder/">https://uaix.org/es-es/tools/ai-memory-setup-url-builder/</a></li>
+<li>AI Memory Package Wizard | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/ai-memory-package-wizard/">https://uaix.org/en-us/tools/ai-memory-package-wizard/</a></li>
+<li>retired publishing platform Publication Track | UAIX | Universal Artificial Intelligence, [https://uaix.org/en-us/implementations/retired publishing platform-reference/](https://uaix.org/en-us/implementations/retired publishing platform-reference/)</li>
+<li>retired publishing platform Publication Track | UAIX | Universal Artificial Intelligence, [https://uaix.org/es-us/implementations/retired publishing platform-reference/](https://uaix.org/es-us/implementations/retired publishing platform-reference/)</li>
+<li>AI Memory Setup URL Builder - UAIX, <a href="https://uaix.org/en-us/tools/ai-memory-setup-url-builder/">https://uaix.org/en-us/tools/ai-memory-setup-url-builder/</a></li>
+<li>AI Memory | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/ai-memory/">https://uaix.org/en-us/ai-memory/</a></li>
+<li><a href="https://uaix.org/fr-fr/ai-memory/">https://uaix.org/fr-fr/ai-memory/</a></li>
+<li>References and Contributors | UAIX | Universal Artificial Intelligence, <a href="https://uaix.org/en-us/about/references/">https://uaix.org/en-us/about/references/</a></li>
+<li>AI-Ready Web Volume 1: Executive Audit - UAIX, <a href="https://uaix.org/en-us/ai-ready-web/executive-audit/">https://uaix.org/en-us/ai-ready-web/executive-audit/</a></li>
+<li>UAIX.UAI 1.0.5 - NuGet, <a href="https://www.nuget.org/packages/UAIX.UAI">https://www.nuget.org/packages/UAIX.UAI</a></li>
+<li>Project Handoff | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/project-handoff/">https://uaix.org/en-us/specification/project-handoff/</a></li>
+<li><a href="https://uaix.org/en-us/get-started/">https://uaix.org/en-us/get-started/</a></li>
+<li>Capability Surface Matrix | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/spec/capability-surface-matrix/">https://uaix.org/en-us/spec/capability-surface-matrix/</a></li>
+<li>Agent Compatibility | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/spec/">https://uaix.org/en-us/spec/</a></li>
+<li>Tools | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/">https://uaix.org/en-us/tools/</a></li>
+<li>Schemas | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/schemas/">https://uaix.org/en-us/schemas/</a></li>
+<li>Examples | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/examples/">https://uaix.org/en-us/examples/</a></li>
+<li>Registry | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/registry/">https://uaix.org/en-us/registry/</a></li>
+<li>Policy and Security | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/governance/policy-and-security/">https://uaix.org/en-us/governance/policy-and-security/</a></li>
+<li>Implementations | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/implementations/">https://uaix.org/en-us/implementations/</a></li>
+<li>Evaluation Packet Scaffolding | UAIX | Universal Artificial, <a href="https://uaix.org/es-us/evaluation-packet-scaffolding/">https://uaix.org/es-us/evaluation-packet-scaffolding/</a></li>
+<li>规范人工智能内存 - UAIX, <a href="https://uaix.org/zh-cn/ai-memory/canonical-ai-memory/">https://uaix.org/zh-cn/ai-memory/canonical-ai-memory/</a></li>
+<li>无操作协议| UAIX |通用人工智能交易所, <a href="https://uaix.org/zh-cn/spec/no-op-protocol/">https://uaix.org/zh-cn/spec/no-op-protocol/</a></li>
+<li>Long-Running Goal Execution - UAIX, <a href="https://uaix.org/en-us/guides/long-running-goal-execution/">https://uaix.org/en-us/guides/long-running-goal-execution/</a></li>
+<li>Conformance Pack | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/conformance-pack/">https://uaix.org/en-us/tools/conformance-pack/</a></li>
+<li>Every UAIX .uai Memory File, Explained, <a href="https://uaix.org/en-us/ai-memory/uai-files/">https://uaix.org/en-us/ai-memory/uai-files/</a></li>
+<li>Mémoire durable et continuité hors ligne | UAIX | Échange universel, <a href="https://uaix.org/fr-fr/ai-memory/multi-agent-workloads/durable-memory/">https://uaix.org/fr-fr/ai-memory/multi-agent-workloads/durable-memory/</a></li>
+<li>UAIX 长时间运行工作的分层目标内存, <a href="https://uaix.org/zh-cn/guides/hierarchical-goal-memory/">https://uaix.org/zh-cn/guides/hierarchical-goal-memory/</a></li>
+<li>UAIX 代理协议| UAIX |通用人工智能交易所, <a href="https://uaix.org/zh-cn/tools/uaix-agents-protocol/">https://uaix.org/zh-cn/tools/uaix-agents-protocol/</a></li>
+<li>持久记忆与离线连续性| UAIX |通用人工智能交易所, <a href="https://uaix.org/zh-cn/ai-memory/multi-agent-workloads/durable-memory/">https://uaix.org/zh-cn/ai-memory/multi-agent-workloads/durable-memory/</a></li>
+<li>UAIX News and Release Notes | Universal Artificial Intelligence, <a href="https://uaix.org/en-us/news/">https://uaix.org/en-us/news/</a></li>
+<li>LLM Wiki vs. UAIX Project Handoff | UAIX | Universal Artificial, <a href="https://uaix.org/en-us/reports/llm-wiki-vs-uaix-project-handoff/">https://uaix.org/en-us/reports/llm-wiki-vs-uaix-project-handoff/</a></li>
+<li>uaix Package Format For Desktop AI Clients, <a href="https://uaix.org/en-us/ai-memory/uaix-package-format/">https://uaix.org/en-us/ai-memory/uaix-package-format/</a></li>
+<li>AI-Ready Web Volume 2: Architecture - UAIX, <a href="https://uaix.org/en-us/ai-ready-web/architecture/">https://uaix.org/en-us/ai-ready-web/architecture/</a></li>
+<li>AI-Ready Web | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/ai-ready-web/">https://uaix.org/en-us/ai-ready-web/</a></li>
+</ol>
+</blockquote>
+</main></body></html>

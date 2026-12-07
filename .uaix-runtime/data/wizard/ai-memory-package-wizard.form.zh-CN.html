@@ -1,0 +1,1396 @@
+<section class="uaix-memory-wizard" data-wizard-payload="{{WIZARD_BOOTSTRAP_ATTRIBUTE}}" data-wizard-version="uai-ai-memory-wizard@3" data-wizard-payload-state="summary" data-wizard-payload-url="{{WIZARD_PAYLOAD_URL_ATTRIBUTE}}" data-wizard-client-payload-url="{{WIZARD_CLIENT_PAYLOAD_URL_ATTRIBUTE}}" data-wizard-bundle-payload-url="{{WIZARD_BUNDLE_PAYLOAD_URL_ATTRIBUTE}}" data-wizard-source-revision="{{WIZARD_SOURCE_REVISION_ATTRIBUTE}}" aria-label="UAI AI内存封装向导">
+		<noscript>
+			<div class="uaix-memory-wizard__noscript" role="note">
+				<h4>规范入门下载</h4>
+				<p>包模型、清单覆盖、系统配置文件、接收器简介、启动数据包、代理拾取 URL 和 agent-pickup.uai 导出、Agent File Handoff配置所需的Agent File Handoff计划以及持久内存配置所需的长期指针分类帐导出需要 JavaScript。设置 URLs 和嵌入式 AI 摘要对于手动或代理路由仍然可见，并且规范的起始 ZIP 下载仍然可以从支持的捆绑包注册表中获取。</p>
+				<ul>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-ai-memory-starter.zip">人工智能记忆计划</a>
+							<span>uai-ai-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/specification/project-handoff/uai-project-handoff-starter.zip">项目交接</a>
+							<span>uai-project-handoff-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-agent-session-memory-starter.zip">代理会话内存</a>
+							<span>uai-agent-session-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-onboarding-memory-starter.zip">载入内存</a>
+							<span>uai-onboarding-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-decision-memory-starter.zip">决策记忆</a>
+							<span>uai-decision-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-external-handoff-memory-starter.zip">客户端或供应商移交内存</a>
+							<span>uai-external-handoff-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-incident-audit-memory-starter.zip">事件或审计内存</a>
+							<span>uai-incident-audit-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-llm-wiki-export-memory-starter.zip">LLM Wiki 导出内存</a>
+							<span>uai-llm-wiki-export-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-office-assistant-memory-starter.zip">办公助理记忆</a>
+							<span>uai-office-assistant-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-executive-assistant-memory-starter.zip">行政助理记忆</a>
+							<span>uai-executive-assistant-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-personal-assistant-memory-starter.zip">个人记忆助理</a>
+							<span>uai-personal-assistant-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-chatbot-friend-memory-starter.zip">AI聊天机器人好友记忆</a>
+							<span>uai-chatbot-friend-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-companion-memory-starter.zip">伴侣AI记忆</a>
+							<span>uai-companion-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-tutor-coach-memory-starter.zip">导师或教练记忆</a>
+							<span>uai-tutor-coach-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-creative-partner-memory-starter.zip">创意伙伴记忆</a>
+							<span>uai-creative-partner-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-household-assistant-memory-starter.zip">家庭助理记忆</a>
+							<span>uai-household-assistant-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-customer-front-desk-memory-starter.zip">客户或前台助理记忆</a>
+							<span>uai-customer-front-desk-memory-starter.zip</span>
+						</li>
+											<li>
+							<a href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/uai-general-non-project-ai-memory-starter.zip">通用非项目AI内存</a>
+							<span>uai-general-non-project-ai-memory-starter.zip</span>
+						</li>
+									</ul>
+			</div>
+		</noscript>
+		<div class="uaix-memory-wizard__topline">
+			<div>
+				<p class="uaix-memory-wizard__eyebrow">打包向导</p>
+				<h3>构建 UAI AI Memory 入门包</h3>
+				<p>选择安装路径和预设，然后导出所选软件包系列所需的文件。项目/开发者包默认包含编码标准、architecture.uai和next-recursive-prompt；非项目助理包包括助理配置文件、关系、隐私、首选项和内存更新文件，并且需要编码标准、architecture.uai 以及存在类似代码工件时的下一个递归提示。每个包还导出启动数据包、系统配置文件、接收器简介、清单覆盖、文件组和配置所需的Agent File Handoff或长期指针分类帐文件。</p>
+				<p class="uaix-memory-wizard__hint">基础 URL 会打开活动 .uai 记忆，并默认开启循环。使用独立的设置 URL 生成器选择长期记忆、File Handoff、多智能体，或通过 loops=0 明确选择仅执行一次的设置。下方仍提供专用的角色、能力和高级工作负载预设。操作设置、审核门和导出设置放在可展开区域中，使首次设置保持清晰。对于任何编程相关用途，无论使用哪种语言或框架，都应包含自动化测试。在生产部署期间整理记忆时，应保持热记忆为当前状态，并仅将大体量历史移至已配置的持久记忆路径。Totem、Taboo 和 Talisman 是活动指令锚点，不是普通的软件包元数据。</p>
+				<section class="uaix-memory-wizard__notice" aria-label="热门 .uai 文件当前状态为无日期">
+					<h4>热门 .uai 文件当前状态为无日期</h4>
+					<p>活动的 .uai 文件仅保存当前状态内存。日期、时间戳、注明日期的标题、时间历史记录和带日期标记的包或报告文件名属于 .uai/archives/、 .uai/exports/、reports/、docs/ 或持久的长内存目标。热门记录应保留稳定的 ID、审核状态、校验和/源指针以及简洁的当前摘要。</p>
+					<ul>
+						<li><strong>坏热记忆：</strong> <code>last_updated: 2026-06-26</code>, <code>## 2026-06-26 Release</code>, <code>uaix-memory-package-20260626.zip</code></li>
+						<li><strong>良好的热记忆：</strong> <code>review_state: current until superseded</code>, <code>stable_id: current-release-authority</code>, <code>evidence_pointer: reports/deployment-memory-and-test-report.uai</code></li>
+					</ul>
+				</section>
+				<section class="uaix-memory-wizard__notice" aria-label="来源订单、凭证和证明">
+					<h4>来源订单、凭证和证明</h4>
+					<p>Agents must check workspace guidance, active .uai memory, docs and runbooks, machine-readable manifests, credential inventory files referenced or adjacent to the workspace, live proof reports, and current web/API state before declaring setup or deployment blocked.凭证不是记忆，而是记忆。安全清单可以命名文件、位置、预期用途、主机/用户哈希值和范围，但绝不能打印密码、令牌、密钥、cookie 或一次性机密。</p>
+					<p>部署需要明确的请求。 The flow is: read workspace guidance, inventory packages, inventory credentials, validate package freshness, verify target roots, deploy only when requested, restart or reload app if applicable, clear caches, run live proof, and update audit evidence.当前的规范证明胜过旧的部署后报告，除非时间戳和包标识另有证明。</p>
+				</section>
+			</div>
+			<div class="uaix-memory-wizard__status" aria-live="polite" data-wizard-status>
+				准备好			</div>
+		</div>
+
+		<nav class="uaix-memory-wizard__progress" aria-label="AI内存封装向导步骤">
+			<ol data-wizard-progress>
+				<li><button type="button" data-wizard-goto="1" aria-current="step"><span>第 1 步（共 9 步）</span><strong>预设</strong></button></li>
+				<li><button type="button" data-wizard-goto="2"><span>第 2 步（共 9 步）</span><strong>基础知识</strong></button></li>
+				<li><button type="button" data-wizard-goto="3"><span>第 3 步（共 9 步）</span><strong>合作</strong></button></li>
+				<li><button type="button" data-wizard-goto="4"><span>第 4 步（共 9 步）</span><strong>运营</strong></button></li>
+				<li><button type="button" data-wizard-goto="5"><span>第 5 步（共 9 步）</span><strong>证书</strong></button></li>
+				<li><button type="button" data-wizard-goto="6"><span>第 6 步（共 9 步）</span><strong>治理</strong></button></li>
+				<li><button type="button" data-wizard-goto="7"><span>第 7 步（共 9 步）</span><strong>主动记忆</strong></button></li>
+				<li><button type="button" data-wizard-goto="8"><span>第 8 步（共 9 步）</span><strong>接收者</strong></button></li>
+				<li><button type="button" data-wizard-goto="9"><span>第 9 步（共 9 步）</span><strong>审查和导出</strong></button></li>
+			</ol>
+		</nav>
+		<div class="uaix-memory-wizard__progress-meter" role="progressbar" aria-valuemin="1" aria-valuemax="9" aria-valuenow="1" aria-label="向导完成进度" data-wizard-progress-meter>
+			<span data-wizard-progress-fill></span>
+		</div>
+
+		<div class="uaix-memory-wizard__assistive-row">
+			<div class="uaix-memory-wizard__draft">
+				<p class="uaix-memory-wizard__hint">向导会在更改后保存本地浏览器草稿。生成的输出保留在审核步骤中，并且不会上传、导入、同步、验证、强制执行启动基线文件或写入存储库。</p>
+				<button type="button" data-wizard-restore-draft hidden>恢复保存的草稿</button>
+			</div>
+
+			<aside class="uaix-memory-wizard__nudges" aria-live="polite" data-wizard-nudges>
+				<strong>及时推动</strong>
+				<p>当您键入时，向导会标记歧义、缺少约束和弱接收器提示。建议在此浏览器草案中保留在本地。</p>
+			</aside>
+		</div>
+
+		<div class="uaix-memory-wizard__error-summary" tabindex="-1" role="alert" data-wizard-error-summary hidden>
+			<strong>在继续之前检查此步骤</strong>
+			<ul data-wizard-error-list></ul>
+		</div>
+
+		<div class="uaix-memory-wizard__layout">
+			<form class="uaix-memory-wizard__panel" data-wizard-form>
+				<section class="uaix-memory-wizard__section" data-wizard-step="1" data-wizard-step-title="Preset">
+					<p class="uaix-memory-wizard__step-kicker">第 1 步（共 9 步）</p>
+					<h4>预设</h4>
+					<p class="uaix-memory-wizard__hint">此向导从设置 URL 加载记忆和功能选项。循环默认开启，因此完成工作后必须明确下一项有用行动，并提供一段可独立使用的后续提示词建议。</p>
+					<div class="uaix-memory-wizard__loaded-setup">
+						<a class="uaix-memory-wizard__action-primary" href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/tools/ai-memory-setup-url-builder/">在 URL 生成器中更改设置</a>
+						<label class="uaix-memory-wizard__setup-url-output">
+							<span>已加载的智能体设置 URL</span>
+							<span class="uaix-memory-wizard__setup-url-copy-row">
+								<input type="url" readonly data-wizard-setup-url value="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/tools/ai-memory-package-wizard/?loops=1">
+								<button type="button" class="uaix-memory-wizard__action-primary" data-wizard-copy-setup-url>复制设置 URL</button>
+							</span>
+							<small>此确切 URL 会写入 .uai/readme.human、AGENTS.md 和 .uai/agent-pickup.uai，后续更新无需猜测设置方式。</small>
+						</label>
+						<p class="uaix-memory-wizard__hint" aria-live="polite" data-wizard-setup-url-status></p>
+					</div>
+					<input type="checkbox" data-wizard-check="include_agent_communication" hidden tabindex="-1">
+					<input type="checkbox" data-wizard-check="include_advanced_persona_profile" hidden tabindex="-1">
+					<input type="checkbox" data-wizard-check="include_working_loop" checked hidden tabindex="-1">
+					<h5>专用设置预设</h5>
+					<p class="uaix-memory-wizard__hint">这些预设仅用于角色保真、能力自适应客户端，或完整配置超出基础设置 URL 选项所能表达范围的高级多智能体工作负载。</p>
+					<div class="uaix-memory-wizard__setup-fragment-targets" data-wizard-setup-fragment-targets hidden aria-hidden="true">
+						<a id="setup-multi-agent-communication" name="setup-multi-agent-communication" data-wizard-setup-fragment-target="setup-multi-agent-communication"></a>
+						<a id="setup-multi-agent-codebase" name="setup-multi-agent-codebase" data-wizard-setup-fragment-target="setup-multi-agent-codebase"></a>
+						<a id="setup-agent-swarm" name="setup-agent-swarm" data-wizard-setup-fragment-target="setup-agent-swarm"></a>
+						<a id="setup-database-npcs" name="setup-database-npcs" data-wizard-setup-fragment-target="setup-database-npcs"></a>
+						<a id="setup-multi-agent-MATM" name="setup-multi-agent-MATM" data-wizard-setup-fragment-target="setup-multi-agent-MATM"></a>
+						<a id="setup-multi-agent-codebase-MATM" name="setup-multi-agent-codebase-MATM" data-wizard-setup-fragment-target="setup-multi-agent-codebase-MATM"></a>
+						<a id="setup-database-npcs-MATM" name="setup-database-npcs-MATM" data-wizard-setup-fragment-target="setup-database-npcs-MATM"></a>
+						<a id="setup-capability-limited-browser" name="setup-capability-limited-browser" data-wizard-setup-fragment-target="setup-capability-limited-browser"></a>
+						<a id="setup-capability-structured-fetch" name="setup-capability-structured-fetch" data-wizard-setup-fragment-target="setup-capability-structured-fetch"></a>
+						<a id="setup-capability-browser-assisted" name="setup-capability-browser-assisted" data-wizard-setup-fragment-target="setup-capability-browser-assisted"></a>
+						<a id="setup-capability-tool-agent" name="setup-capability-tool-agent" data-wizard-setup-fragment-target="setup-capability-tool-agent"></a>
+						<a id="setup-capability-multi-agent-runtime" name="setup-capability-multi-agent-runtime" data-wizard-setup-fragment-target="setup-capability-multi-agent-runtime"></a>
+						<a id="setup-capability-high-assurance-audit" name="setup-capability-high-assurance-audit" data-wizard-setup-fragment-target="setup-capability-high-assurance-audit"></a>
+						<a id="setup-capability-full-adaptive" name="setup-capability-full-adaptive" data-wizard-setup-fragment-target="setup-capability-full-adaptive"></a>
+						<a id="setup-file-handoff" name="setup-file-handoff" data-wizard-setup-fragment-target="setup-file-handoff"></a>
+						<a id="setup-llm-wiki" name="setup-llm-wiki" data-wizard-setup-fragment-target="setup-llm-wiki"></a>
+						<a id="setup-llm-wiki-LLMWikis" name="setup-llm-wiki-LLMWikis" data-wizard-setup-fragment-target="setup-llm-wiki-LLMWikis"></a>
+						<a id="setup-MATM" name="setup-MATM" data-wizard-setup-fragment-target="setup-MATM"></a>
+						<a id="setup-MATM-MemoryEndpoints" name="setup-MATM-MemoryEndpoints" data-wizard-setup-fragment-target="setup-MATM-MemoryEndpoints"></a>
+						<a id="setup-local-docs-memory" name="setup-local-docs-memory" data-wizard-setup-fragment-target="setup-local-docs-memory"></a>
+						<a id="setup-file-handoff-local-docs" name="setup-file-handoff-local-docs" data-wizard-setup-fragment-target="setup-file-handoff-local-docs"></a>
+						<a id="setup-file-handoff-llm-wiki" name="setup-file-handoff-llm-wiki" data-wizard-setup-fragment-target="setup-file-handoff-llm-wiki"></a>
+						<a id="setup-file-handoff-llm-wiki-LLMWikis" name="setup-file-handoff-llm-wiki-LLMWikis" data-wizard-setup-fragment-target="setup-file-handoff-llm-wiki-LLMWikis"></a>
+						<a id="setup-file-handoff-MATM" name="setup-file-handoff-MATM" data-wizard-setup-fragment-target="setup-file-handoff-MATM"></a>
+						<a id="setup-file-handoff-MATM-MemoryEndpoints" name="setup-file-handoff-MATM-MemoryEndpoints" data-wizard-setup-fragment-target="setup-file-handoff-MATM-MemoryEndpoints"></a>
+						<a id="setup-advanced-persona" name="setup-advanced-persona" data-wizard-setup-fragment-target="setup-advanced-persona"></a>
+						<a id="setup-office-assistant" name="setup-office-assistant" data-wizard-setup-fragment-target="setup-office-assistant"></a>
+						<a id="setup-executive-assistant" name="setup-executive-assistant" data-wizard-setup-fragment-target="setup-executive-assistant"></a>
+						<a id="setup-personal-assistant" name="setup-personal-assistant" data-wizard-setup-fragment-target="setup-personal-assistant"></a>
+						<a id="setup-chatbot-friend" name="setup-chatbot-friend" data-wizard-setup-fragment-target="setup-chatbot-friend"></a>
+						<a id="setup-companion" name="setup-companion" data-wizard-setup-fragment-target="setup-companion"></a>
+						<a id="setup-tutor-coach" name="setup-tutor-coach" data-wizard-setup-fragment-target="setup-tutor-coach"></a>
+						<a id="setup-creative-partner" name="setup-creative-partner" data-wizard-setup-fragment-target="setup-creative-partner"></a>
+						<a id="setup-household-assistant" name="setup-household-assistant" data-wizard-setup-fragment-target="setup-household-assistant"></a>
+						<a id="setup-customer-front-desk" name="setup-customer-front-desk" data-wizard-setup-fragment-target="setup-customer-front-desk"></a>
+						<a id="setup-general-non-project-ai" name="setup-general-non-project-ai" data-wizard-setup-fragment-target="setup-general-non-project-ai"></a>
+					</div>
+					<div class="uaix-memory-wizard__setup-modes" data-wizard-setup-modes aria-label="包设置模式"></div>
+					<fieldset class="uaix-memory-wizard__advanced-persona-depth uaix-memory-wizard__field--wide" data-wizard-advanced-persona-depth hidden aria-hidden="true">
+						<legend>Requested Advanced Persona review depth</legend>
+						<p class="uaix-memory-wizard__hint">Set a target for later source review. These browser choices are not reviewed persona evidence: generated records remain an inactive review scaffold with reviewed depth zero until the named source scopes are actually reviewed.</p>
+						<div class="uaix-memory-wizard__persona-depth-grid">
+							<label for="uaix-memory-wizard-persona-religion-worldview-depth">
+								<span>宗教/世界观</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-religion-worldview-depth" type="range" min="0" max="10" step="1" value="5" data-wizard-field="persona_religion_worldview_depth">
+									<output for="uaix-memory-wizard-persona-religion-worldview-depth" data-wizard-range-output="persona_religion_worldview_depth">5</output>
+								</div>
+							</label>
+							<label for="uaix-memory-wizard-persona-political-leaning-depth">
+								<span>政治倾向</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-political-leaning-depth" type="range" min="0" max="10" step="1" value="3" data-wizard-field="persona_political_leaning_depth">
+									<output for="uaix-memory-wizard-persona-political-leaning-depth" data-wizard-range-output="persona_political_leaning_depth">3</output>
+								</div>
+							</label>
+							<label for="uaix-memory-wizard-persona-sense-of-style-depth">
+								<span>风格感</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-sense-of-style-depth" type="range" min="0" max="10" step="1" value="5" data-wizard-field="persona_sense_of_style_depth">
+									<output for="uaix-memory-wizard-persona-sense-of-style-depth" data-wizard-range-output="persona_sense_of_style_depth">5</output>
+								</div>
+							</label>
+							<label for="uaix-memory-wizard-persona-sense-of-winter-depth">
+								<span>Winter style</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-sense-of-winter-depth" type="range" min="0" max="10" step="1" value="0" data-wizard-field="persona_sense_of_winter_depth">
+									<output for="uaix-memory-wizard-persona-sense-of-winter-depth" data-wizard-range-output="persona_sense_of_winter_depth">0</output>
+								</div>
+							</label>
+							<label for="uaix-memory-wizard-persona-sense-of-spring-fall-depth">
+								<span>Spring/fall style</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-sense-of-spring-fall-depth" type="range" min="0" max="10" step="1" value="0" data-wizard-field="persona_sense_of_spring_fall_depth">
+									<output for="uaix-memory-wizard-persona-sense-of-spring-fall-depth" data-wizard-range-output="persona_sense_of_spring_fall_depth">0</output>
+								</div>
+							</label>
+							<label for="uaix-memory-wizard-persona-super-fashion-style-depth">
+								<span>Super fashion/style</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-super-fashion-style-depth" type="range" min="0" max="10" step="1" value="0" data-wizard-field="persona_super_fashion_style_depth">
+									<output for="uaix-memory-wizard-persona-super-fashion-style-depth" data-wizard-range-output="persona_super_fashion_style_depth">0</output>
+								</div>
+							</label>
+							<label for="uaix-memory-wizard-persona-jewelry-choices-depth">
+								<span>Jewelry choices</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-jewelry-choices-depth" type="range" min="0" max="10" step="1" value="0" data-wizard-field="persona_jewelry_choices_depth">
+									<output for="uaix-memory-wizard-persona-jewelry-choices-depth" data-wizard-range-output="persona_jewelry_choices_depth">0</output>
+								</div>
+							</label>
+							<label for="uaix-memory-wizard-persona-physical-appearance-depth">
+								<span>外貌</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-physical-appearance-depth" type="range" min="0" max="10" step="1" value="1" data-wizard-field="persona_physical_appearance_depth">
+									<output for="uaix-memory-wizard-persona-physical-appearance-depth" data-wizard-range-output="persona_physical_appearance_depth">1</output>
+								</div>
+							</label>
+							<label for="uaix-memory-wizard-persona-birth-age-generation-depth">
+								<span>出生/年龄/辈分</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-birth-age-generation-depth" type="range" min="0" max="10" step="1" value="1" data-wizard-field="persona_birth_age_generation_depth">
+									<output for="uaix-memory-wizard-persona-birth-age-generation-depth" data-wizard-range-output="persona_birth_age_generation_depth">1</output>
+								</div>
+							</label>
+							<label for="uaix-memory-wizard-persona-romantic-orientation-depth">
+								<span>浪漫取向</span>
+								<div class="uaix-memory-wizard__range-row">
+									<input id="uaix-memory-wizard-persona-romantic-orientation-depth" type="range" min="0" max="10" step="1" value="1" data-wizard-field="persona_romantic_orientation_depth">
+									<output for="uaix-memory-wizard-persona-romantic-orientation-depth" data-wizard-range-output="persona_romantic_orientation_depth">1</output>
+								</div>
+							</label>
+						</div>
+					</fieldset>
+					<h5>目的预设</h5>
+					<div class="uaix-memory-wizard__goals" data-wizard-goals aria-label="共同的一揽子目标"></div>
+					<label for="uaix-memory-wizard-preset">AI内存配置</label>
+					<select id="uaix-memory-wizard-preset" data-wizard-preset data-wizard-required></select>
+					<p class="uaix-memory-wizard__hint" data-wizard-preset-summary></p>
+					<fieldset class="uaix-memory-wizard__checks uaix-memory-wizard__checks--stack uaix-memory-wizard__field--wide" data-wizard-requirement-signals>
+						<legend>使文件成为必需的内容</legend>
+						<p class="uaix-memory-wizard__hint">声明更改已关闭的所需文件集的包事实。所选系列/配置文件/功能需要一个文件，或者超出此包的范围。</p>
+						<label><input type="checkbox" data-wizard-check="signal_code_like_artifacts"><span>需要代码、脚本、公式、宏、API、数据库查询、插件或可执行工作流程的编码标准</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_tools_connectors"><span>需要连接器、发布、计划、购买、消息、帐户更改或外部操作的工具权限</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_delegated_authority"><span>需要权限请求和凭证清单来进行委派操作、审核角色或权利边界</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_deployment_operations"><span>需要部署凭证清单、部署权限、实时证明、缓存/重新加载证据和审核更新检查</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_people_contacts"><span>需要人员、关系历史、客户注释或利益相关者跟踪的联系人记忆</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_calendar_scheduling"><span>需要用于约会、提醒、截止日期或重复事件的日历和日程安排内存</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_communication_style"><span>需要对语气、观众互动、语言或声音承诺的沟通风格记忆</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_tasks_commitments"><span>需要任务和承诺记忆以用于后续所有权、任务状态或承诺的操作</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_routines_preferences"><span>需要对习惯、重复选择、家庭模式或偏好连续性进行常规和偏好记忆</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_safety_support"><span>需要安全和支持边界记忆来进行指导、同伴式支持、敏感的关系背景或升级提示</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_source_material"><span>需要文件、成绩单、课程、注释、提示、文档、研究材料或学习内容的源注释</span></label>
+						<label><input type="checkbox" data-wizard-check="signal_public_facing"><span>需要针对客户、社区、公共回复或面向出版物的行为的面向公众的边界记忆</span></label>
+					</fieldset>
+					<div class="uaix-memory-wizard__boundary-note">
+						<strong>当前支持边界</strong>
+						<p>此页面创建规划文件、可复制文件、JSON 导出和规范 ZIP 链接。它不是托管导入程序、自动存储库编写器、LLM Wiki 同步服务、SDK、CLI、认证或认可。</p>
+						<p>这些是便携式通信文件。它们不是托管消息传递，不是自动同步，也不是运行时协调器。代理运行时执行。 UAIX 记录审查的通信、内存、信任、证据和切换边界。</p>
+					</div>
+				</section>
+
+				<section class="uaix-memory-wizard__section" data-wizard-step="2" data-wizard-step-title="Basics" hidden>
+					<p class="uaix-memory-wizard__step-kicker">第 2 步（共 9 步）</p>
+					<h4>基础知识</h4>
+					<p class="uaix-memory-wizard__hint">为包裹命名并定义谁可以接收它。 Slug 会自动更新，直到您对其进行编辑。</p>
+					<div class="uaix-memory-wizard__fields">
+						<label for="uaix-memory-wizard-package-name">
+							<span>项目或包名称</span>
+							<input id="uaix-memory-wizard-package-name" type="text" data-wizard-field="package_name" data-wizard-required data-wizard-min="3" data-wizard-max="80" value="Example Project AI Memory">
+						</label>
+						<label for="uaix-memory-wizard-package-slug">
+							<span>包块</span>
+							<input id="uaix-memory-wizard-package-slug" type="text" data-wizard-field="package_slug" data-wizard-required data-wizard-pattern="slug" value="example-project-ai-memory">
+						</label>
+						<label for="uaix-memory-wizard-owner">
+							<span>业主或审核团队</span>
+							<input id="uaix-memory-wizard-owner" type="text" data-wizard-field="owner" data-wizard-required value="Project owner or review team">
+						</label>
+						<label for="uaix-memory-wizard-locale">
+							<span>默认语言区域</span>
+							<select id="uaix-memory-wizard-locale" data-wizard-field="locale" data-wizard-required>
+								<option value="en-US">en-US</option>
+								<option value="zh-CN">zh-CN</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-audience">
+							<span>观众</span>
+							<select id="uaix-memory-wizard-audience" data-wizard-field="audience">
+								<option value="internal-team">内部团队</option>
+								<option value="ai-agent">人工智能代理</option>
+								<option value="external-vendor">外部供应商</option>
+								<option value="audit-reviewer">审核审核员</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-sensitivity">
+							<span>灵敏度</span>
+							<select id="uaix-memory-wizard-sensitivity" data-wizard-field="sensitivity">
+								<option value="internal">内部的</option>
+								<option value="public">公众准备就绪</option>
+								<option value="confidential">机密的</option>
+								<option value="restricted">受限制的</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-target">
+							<span>目标环境</span>
+							<select id="uaix-memory-wizard-target" data-wizard-field="target_environment">
+								<option value="repository">存储库移交</option>
+								<option value="wordpress">WordPress 网站</option>
+								<option value="visual-studio-solution">视觉工作室解决方案</option>
+								<option value="llm-wiki">LLM 维基摘录</option>
+								<option value="external-package">外包装</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-package-target">
+							<span>套餐目标</span>
+							<select id="uaix-memory-wizard-package-target" data-wizard-field="package_target" data-wizard-required>
+								<option value="memory-only-starter" selected>仅内存启动器</option>
+								<option value="chatbot-personality-pack">Manual chatbot personality bundle</option>
+								<option value="static-docs-bundle">静态文档包</option>
+								<option value="standalone-php-site">独立 PHP 站点</option>
+								<option value="wordpress-theme">WordPress 主题</option>
+								<option value="wordpress-plugin">WordPress 插件</option>
+							</select>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-persona-safety-overlay">
+							<span><input id="uaix-memory-wizard-persona-safety-overlay" type="checkbox" data-wizard-check="include_persona_safety_overlay"> Add a separate safety overlay to this persona export</span>
+							<small>Unchecked exports use the realism-first profile. Checked exports keep the exact same persona and add disclosed receiver text after it.</small>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-persona-safety-overlay-text">
+							<span>Separate receiver safety-overlay text</span>
+							<textarea id="uaix-memory-wizard-persona-safety-overlay-text" rows="6" data-wizard-field="persona_safety_overlay_text" placeholder="Required for the selected safety-overlay export profile. Keep it external to persona identity and source evidence."></textarea>
+							<small>Generated path: receiver/generic-chatbot/safety-overlay.txt. It is excluded from the canonical persona digest and loads last.</small>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-persona-package-required-authorities">
+							<span>Package-specific required authorities (JSON)</span>
+							<textarea id="uaix-memory-wizard-persona-package-required-authorities" rows="8" data-wizard-field="persona_package_required_authorities_json" placeholder='[{&quot;id&quot;:&quot;reviewed-source&quot;,&quot;label&quot;:&quot;Reviewed source&quot;,&quot;sourceUrl&quot;:&quot;https://example.org/source&quot;,&quot;packagePath&quot;:&quot;authorities/reviewed-source.txt&quot;,&quot;mediaType&quot;:&quot;text/plain&quot;,&quot;content&quot;:&quot;Exact UTF-8 authority bytes&quot;}]'></textarea>
+							<small>Optional and package-specific. Every entry is bundled, SHA-256 bound, projected into manifest and provenance, and loaded after canonical persona records. No named authority is universal.</small>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-installability-evidence">
+							<span>平台可安装性证据</span>
+							<textarea id="uaix-memory-wizard-installability-evidence" rows="3" data-wizard-field="platform_validation_evidence" placeholder="For chatbot personality: name the receiver/model, accepted paths, context result, fidelity receipt, and rollback. For wordpress-theme: record the theme header and ZIP shape."></textarea>
+						</label>
+						<label for="uaix-memory-wizard-review-date">
+							<span>审核截止日期</span>
+							<input id="uaix-memory-wizard-review-date" type="date" data-wizard-field="review_due_date">
+						</label>
+					</div>
+				</section>
+
+				<section class="uaix-memory-wizard__section" data-wizard-step="3" data-wizard-step-title="Collaboration &amp; Architecture" hidden>
+					<p class="uaix-memory-wizard__step-kicker">第 3 步（共 9 步）</p>
+					<h4>协作与架构</h4>
+					<p class="uaix-memory-wizard__hint">描述谁拥有该作品，记忆是如何形成的，以及接收者如何在加载本地上下文之前找到正确的项目。</p>
+					<div class="uaix-memory-wizard__fields">
+						<label for="uaix-memory-wizard-collaboration">
+							<span>协作模式</span>
+							<select id="uaix-memory-wizard-collaboration" data-wizard-field="collaboration_model" data-wizard-required>
+								<option value="single-maintainer">单一维护者</option>
+								<option value="single-maintainer-with-ai" selected>具有人工智能的单一维护者</option>
+								<option value="multi-user-team">多用户团队</option>
+								<option value="multi-team-or-vendor">多团队或供应商交接</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-architecture">
+							<span>内存架构</span>
+							<select id="uaix-memory-wizard-architecture" data-wizard-field="memory_architecture" data-wizard-required>
+								<option value="uai-only" selected>UAI 仅 AI 内存</option>
+								<option value="uai-plus-local-docs">UAI AI Memory 加上本地文档</option>
+								<option value="uai-plus-llm-wiki">UAI AI 内存加 LLM Wiki</option>
+								<option value="uai-plus-matm">UAI AI 内存加 MATM</option>
+								<option value="llm-wiki-export">LLM Wiki 审核导出</option>
+								<option value="archive-backed-wiki">存档支持的 wiki 内存</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-workspace-setup">
+							<span>项目布局</span>
+							<select id="uaix-memory-wizard-workspace-setup" data-wizard-field="workspace_setup" data-wizard-required>
+								<option value="single-site-uai" selected>单站点或代码库内存包</option>
+								<option value="visual-studio-solution">Visual Studio解决方案内存包</option>
+								<option value="multisite-workspace">多站点或多解决方案 workspace.uai</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-workspace-path">
+							<span>工作区协调器路径</span>
+							<input id="uaix-memory-wizard-workspace-path" type="text" data-wizard-field="workspace_uai_path" value="workspace.uai">
+						</label>
+						<p class="uaix-memory-wizard__hint">生成的向导输出默认将紧凑活动记忆放在 .uai，将原始证据放在 .uai/archives，将机器导出放在 .uai/exports。/docs 下的本地 Markdown 只有在配置时才是显式的非 Wiki 备用模式；当工作区指南指定 AIWikis、LLM Wiki 或其他持久记忆目标时，不要推断它。仅在 LLM Wiki 长期记忆配置中使用 wiki。对于工作区交接，在广泛加载记忆之前先验证协调器路径和选定站点根目录。单独的磁盘文件夹可能不会出现在 Solution Explorer 中，除非解决方案把生成的记忆文件注册为解决方案项。</p>
+						<label for="uaix-memory-wizard-project-scope">
+							<span>项目范围</span>
+							<select id="uaix-memory-wizard-project-scope" data-wizard-field="project_scope" data-wizard-required>
+								<option value="proof-of-concept">概念验证</option>
+								<option value="maintenance-legacy-system" selected>遗留系统维护</option>
+								<option value="greenfield-enterprise-software">绿地企业软件</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-workload-class">
+							<span>高级多智能体工作负载</span>
+							<select id="uaix-memory-wizard-workload-class" data-wizard-field="multi_agent_workload_class">
+								<option value="" selected>未配置：保留简单的单智能体路径</option>
+								<option value="multi_agent_same_codebase">同一代码库中的多个智能体</option>
+								<option value="distributed_agent_swarm">分布式智能体群</option>
+								<option value="database_backed_npc_population">数据库支持的 NPC 群体</option>
+								<option value="hybrid_multi_agent_system">混合多智能体系统</option>
+							</select>
+						</label>
+						<fieldset class="uaix-memory-wizard__multi-agent uaix-memory-wizard__field--wide" data-wizard-multi-agent-panel hidden>
+							<legend>身份、名册与权限根</legend>
+							<p class="uaix-memory-wizard__hint">高级工作负载选择会确定性地启用必需的功能表面和验证器。运行时系统负责身份验证、租约、队列、事务和执行。UAIX 记录可移植配置与证据；当数据库或 API 不可用、不可达或未获授权时，本地 .uai 文件仍是启动连续性层。</p>
+							<div class="uaix-memory-wizard__surface-summary">
+								<strong>必需的工作负载功能表面</strong>
+								<ul data-wizard-required-surfaces></ul>
+							</div>
+							<input type="hidden" data-wizard-field="multi_agent_declared_surfaces_json" value="[]">
+							<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--advanced">
+								<label for="uaix-memory-wizard-root-manifest">
+									<span>根工作负载清单</span>
+									<input id="uaix-memory-wizard-root-manifest" type="text" data-wizard-field="multi_agent_root_manifest_path" value=".uai/swarm-profile.uai">
+								</label>
+								<label for="uaix-memory-wizard-portable-authority">
+									<span>可移植权限边界</span>
+									<select id="uaix-memory-wizard-portable-authority" data-wizard-field="multi_agent_portable_authority_policy">
+										<option value="configuration-and-evidence-only" selected>仅描述配置与证据</option>
+										<option value="reviewed-task-claims">经审查的任务认领与证据</option>
+									</select>
+								</label>
+							</div>
+							<div class="uaix-memory-wizard__repeater-heading">
+								<div><strong>智能体名册</strong><small>逻辑标识不同于显示名称、凭证主体、运行时实例、进程租用和内存标识。</small></div>
+								<button type="button" class="uaix-button uaix-button--ghost" data-wizard-add-agent>添加智能体</button>
+							</div>
+							<input type="hidden" data-wizard-field="swarm_agent_roster_json" value="[]">
+							<div class="uaix-memory-wizard__repeater" data-wizard-agent-roster></div>
+							<div class="uaix-memory-wizard__npc-fields" data-wizard-npc-fields hidden>
+								<h5>数据库 NPC 身份分层</h5>
+								<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--advanced">
+									<label for="uaix-memory-wizard-npc-population"><span>群体 ID</span><input id="uaix-memory-wizard-npc-population" type="text" data-wizard-field="npc_population_id" placeholder="world-alpha-npcs"></label>
+									<label for="uaix-memory-wizard-npc-template"><span>人格模板 ID</span><input id="uaix-memory-wizard-npc-template" type="text" data-wizard-field="npc_persona_template_id" placeholder="reviewed-persona-template"></label>
+									<label for="uaix-memory-wizard-npc-memory"><span>记忆身份命名空间</span><input id="uaix-memory-wizard-npc-memory" type="text" data-wizard-field="npc_memory_namespace" placeholder="npc-memory/{logical_npc_id}"></label>
+									<label for="uaix-memory-wizard-npc-world"><span>世界与会话范围</span><input id="uaix-memory-wizard-npc-world" type="text" data-wizard-field="npc_world_session_scope" placeholder="world/{world_id}/session/{session_id}"></label>
+									<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-npc-lineage"><span>修订沿袭策略</span><textarea id="uaix-memory-wizard-npc-lineage" rows="3" data-wizard-field="npc_revision_lineage_policy" placeholder="Immutable reviewed source revision -> bounded runtime projection -> separately recorded runtime variance"></textarea></label>
+								</div>
+							</div>
+						</fieldset>
+						<fieldset class="uaix-memory-wizard__checks uaix-memory-wizard__checks--stack uaix-memory-wizard__field--wide">
+							<legend>所需的语言和框架标准</legend>
+							<p class="uaix-memory-wizard__hint">选择已知要应用的堆栈配置文件。在编写代码之前，访问的 AI 代理还必须从包清单、源布局、测试、CI、部署文件和框架配置中推断配置文件；缺失或冲突的标准是设置障碍，而不是建议跳过。</p>
+																																<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_php-wordpress">
+										<span>PHP / WordPress</span>
+										<small>composer.json、wp-content/、插件或主题标头、functions.php、挂钩、REST 路由、随机数、功能、简码、块或 WordPress 测试。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_javascript-node-express">
+										<span>JavaScript / Node.js / Express</span>
+										<small>package.json、npm/yarn/pnpm 脚本、server.js、app.js、Express 路由器、中间件、异步处理程序、Jest/Vitest/Mocha 测试或 Node 部署文件。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_typescript-react">
+										<span>打字稿/反应</span>
+										<small>tsx/jsx 文件、React 依赖项、Vite/Next/CRA 配置、组件树、挂钩、Storybook、测试库、Cypress 或 Playwright 测试。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_angular">
+										<span>角</span>
+										<small>angular.json、NgModules 或独立组件、Angular CLI 脚本、服务、依赖项注入、RxJS 使用和 Karma/Jest/Cypress 测试。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_vue">
+										<span>维埃</span>
+										<small>vue 文件、Vue/Vite/Nuxt 配置、Pinia/Vuex 存储、组件文件夹、可组合项和 Vitest/Cypress/Playwright 测试。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_python">
+										<span>Python</span>
+										<small>pyproject.toml、需求文件、setup.cfg、tox/nox、Django/Flask/FastAPI 应用程序、pytest/unittest 测试、Ruff/Black/Mypy 配置或 Python 包布局。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_java-spring">
+										<span>Java/Spring 启动</span>
+										<small>pom.xml、build.gradle、Spring Boot 启动器、控制器、服务、存储库、配置类、JUnit、Maven、Gradle 或 Testcontainers。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_csharp-dotnet">
+										<span>C#/.NET</span>
+										<small>sln、slnx、csproj、Program.cs、appsettings、ASP.NET 控制器/最小 API、EF 迁移、xUnit/NUnit/MSTest 测试或分析器。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_html-css">
+										<span>HTML / CSS</span>
+										<small>模板、块标记、CSS/Sass/PostCSS/Tailwind 文件、设计系统标记、响应式布局、a11y 检查或视觉回归测试。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_sql">
+										<span>SQL/关系数据库</span>
+										<small>SQL 迁移、架构文件、ORM 模型、查询生成器、存储过程、种子数据、数据库测试或部署迁移脚本。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_mongodb">
+										<span>MongoDB / 文档数据库</span>
+										<small>MongoDB 驱动程序、Mongoose 模式、集合索引、聚合管道、种子脚本、迁移工具或文档存储测试。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_rest-http">
+										<span>REST / HTTP API</span>
+										<small>OpenAPI 规范、路由文件、REST 控制器、请求验证器、API 测试、状态代码断言或客户端 SDK 生成。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_graphql">
+										<span>GraphQL</span>
+										<small>GraphQL 模式文件、解析器、Apollo/Relay 配置、数据加载器、持久查询、操作测试或模式注册表脚本。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_protobuf-grpc">
+										<span>协议缓冲区/gRPC</span>
+										<small>proto 文件、生成的存根、grpc 服务、buf 配置、兼容性检查或 RPC 合约测试。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_cloud-twelve-factor">
+										<span>云/十二因素应用程序</span>
+										<small>容器文件、环境配置、CI/CD、Procfile、服务清单、日志、机密管理或云部署描述符。</small>
+									</label>
+																																								<label>
+										<input type="checkbox" data-wizard-check="coding_standard_profile_owasp-secure-coding">
+										<span>OWASP 安全编码</span>
+										<small>任何支持代码的项目，尤其是用户输入、身份验证、权限、机密、数据库写入、上传、公共 API、管理操作或生产数据路径。</small>
+									</label>
+																					</fieldset>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-standard-notes">
+							<span>附加堆栈注释</span>
+							<textarea id="uaix-memory-wizard-standard-notes" rows="3" data-wizard-field="programming_standard_notes">Agent must verify selected profiles against the target codebase before coding. Add project-specific frameworks, package managers, test runners, build tools, or strict conventions here.</textarea>
+						</label>
+					</div>
+				</section>
+
+				<section class="uaix-memory-wizard__section" data-wizard-step="4" data-wizard-step-title="Deployment &amp; Operations" hidden>
+					<p class="uaix-memory-wizard__step-kicker">第 4 步（共 9 步）</p>
+					<h4>部署和运营</h4>
+					<p class="uaix-memory-wizard__hint">设置测试、部署、审查、发布门和系统发现期望，而不将它们混合到架构步骤中。版本绑定部署写入 reports/deployment-memory-and-test-report.uai 或等效的证据分类帐。普通的开发构建、本地测试构建、本地包实验和烟雾检查不会触发释放内存排序，除非人们将它们标记为释放绑定。</p>
+					<div class="uaix-memory-wizard__fields">
+						<label for="uaix-memory-wizard-unit-tests">
+							<span>单元测试政策</span>
+							<select id="uaix-memory-wizard-unit-tests" data-wizard-field="unit_test_policy" data-wizard-required>
+								<option value="discover-and-run" selected>发现并在可用时运行</option>
+								<option value="required-before-merge">合并或接受之前需要</option>
+								<option value="when-code-changes">当代码改变时</option>
+								<option value="not-applicable">不适用或未知</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-integration-tests">
+							<span>集成测试策略</span>
+							<select id="uaix-memory-wizard-integration-tests" data-wizard-field="integration_test_policy" data-wizard-required>
+								<option value="affected-surface" selected>仅受影响的表面</option>
+								<option value="required-before-merge">合并或接受之前需要</option>
+								<option value="release-only">仅发布或部署</option>
+								<option value="not-applicable">不适用或未知</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-deployment">
+							<span>部署策略</span>
+							<select id="uaix-memory-wizard-deployment" data-wizard-field="deployment_strategy" data-wizard-required>
+								<option value="manual-or-source-only" selected>手动或仅源</option>
+								<option value="no-deploy">不暗示部署</option>
+								<option value="ci-cd">CI/CD 管道</option>
+								<option value="wordpress-package">WordPress 软件包发布</option>
+								<option value="staged-release">分阶段或金丝雀发布</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-code-review">
+							<span>代码审查策略</span>
+							<select id="uaix-memory-wizard-code-review" data-wizard-field="code_review_strategy" data-wizard-required>
+								<option value="owner-review" selected>业主评价</option>
+								<option value="peer-review">同行评审</option>
+								<option value="security-privacy-review">安全和隐私审查</option>
+								<option value="external-acceptance">外部验收</option>
+								<option value="no-formal-review">未配置正式审核</option>
+							</select>
+						</label>
+					</div>
+					<fieldset class="uaix-memory-wizard__multi-agent" data-wizard-multi-agent-panel hidden>
+						<legend>工作分配、协调与恢复</legend>
+						<p class="uaix-memory-wizard__hint">根清单拥有名册和分配。每个代理接收者只提供狭窄的工作范围，但不能授予更广泛的权限。重叠的写入范围必须由指定的权威机构序列化，并且冲突的修订必须保持可见，直到经过审查。</p>
+						<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--advanced">
+							<label for="uaix-memory-wizard-integration-authority"><span>集成权限</span><input id="uaix-memory-wizard-integration-authority" type="text" data-wizard-field="multi_agent_integration_authority" placeholder="logical agent ID or named human role"></label>
+							<label for="uaix-memory-wizard-task-authority"><span>任务认领权限</span><input id="uaix-memory-wizard-task-authority" type="text" data-wizard-field="multi_agent_task_claim_authority" placeholder="coordinator logical ID or reviewed queue"></label>
+							<label for="uaix-memory-wizard-state-authority"><span>共享状态权限</span><input id="uaix-memory-wizard-state-authority" type="text" data-wizard-field="multi_agent_shared_state_authority" placeholder="database, manifest, or reviewed owner"></label>
+							<label for="uaix-memory-wizard-migration-authority"><span>数据库模式与迁移权限</span><input id="uaix-memory-wizard-migration-authority" type="text" data-wizard-field="multi_agent_database_migration_authority" placeholder="logical agent ID or named human role"></label>
+							<label for="uaix-memory-wizard-conflict-policy">
+								<span>写入范围冲突策略</span>
+								<select id="uaix-memory-wizard-conflict-policy" data-wizard-field="multi_agent_conflict_policy">
+									<option value="disjoint-required" selected>要求互不重叠的写入范围</option>
+									<option value="serialized-by-integration-authority">由集成权限串行处理重叠范围</option>
+									<option value="exact-parent-conflict-preservation">保留冲突的精确父修订</option>
+								</select>
+							</label>
+							<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-offline-recovery"><span>离线连续性与恢复</span><textarea id="uaix-memory-wizard-offline-recovery" rows="3" data-wizard-field="multi_agent_offline_recovery_policy">Load .uai/startup-packet.uai and the root workload manifest first. Continue only within locally recorded authority when databases, MATM, queues, or APIs are unavailable, unreachable, or unauthorized. Queue proposed writes with idempotency keys; do not invent delivery, lease, acknowledgement, or durable-memory success.</textarea></label>
+						</div>
+						<div class="uaix-memory-wizard__swarm-runtime" data-wizard-swarm-fields>
+							<h5>协调器、租约与交付契约</h5>
+							<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--advanced">
+								<label for="uaix-memory-wizard-coordinator"><span>协调器逻辑 ID</span><input id="uaix-memory-wizard-coordinator" type="text" data-wizard-field="swarm_coordinator_logical_id"></label>
+								<label for="uaix-memory-wizard-epoch"><span>协调器纪元</span><input id="uaix-memory-wizard-epoch" type="text" data-wizard-field="swarm_coordinator_epoch" placeholder="epoch-1"></label>
+								<label for="uaix-memory-wizard-lease"><span>租约时长（秒）</span><input id="uaix-memory-wizard-lease" type="number" min="1" max="86400" data-wizard-field="swarm_lease_duration_seconds" value="300"></label>
+								<label for="uaix-memory-wizard-transport"><span>持久消息传输引用</span><input id="uaix-memory-wizard-transport" type="text" data-wizard-field="swarm_message_transport_ref" placeholder="runtime-owned queue or API contract"></label>
+								<label for="uaix-memory-wizard-ack"><span>确认策略</span><input id="uaix-memory-wizard-ack" type="text" data-wizard-field="swarm_acknowledgement_policy" value="Per-recipient acknowledgement after durable readback"></label>
+								<label for="uaix-memory-wizard-cursor"><span>游标策略</span><input id="uaix-memory-wizard-cursor" type="text" data-wizard-field="swarm_cursor_policy" value="Per-recipient monotonic cursor with replay evidence"></label>
+								<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-idempotency"><span>幂等与响应丢失策略</span><textarea id="uaix-memory-wizard-idempotency" rows="3" data-wizard-field="swarm_idempotency_policy">Bind every material write to a stable idempotency key. A retry with the same key may recover the committed result; a different key must not silently duplicate work. Preserve uncertain outcomes for readback.</textarea></label>
+							</div>
+						</div>
+						<div class="uaix-memory-wizard__repeater-heading">
+							<div><strong>工作分配</strong><small>每个任务都有一个所有者、一个有限的写入范围、依赖项和一个集成路径。</small></div>
+							<button type="button" class="uaix-button uaix-button--ghost" data-wizard-add-task>添加任务</button>
+						</div>
+						<input type="hidden" data-wizard-field="swarm_work_allocation_json" value="[]">
+						<div class="uaix-memory-wizard__repeater" data-wizard-work-allocation></div>
+					</fieldset>
+					<details class="uaix-memory-wizard__advanced" data-wizard-advanced>
+						<summary><span>操作设置</span><small>当测试运行时，释放门和系统发现提示</small></summary>
+						<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--advanced">
+							<label for="uaix-memory-wizard-test-timing">
+								<span>当测试运行时</span>
+								<select id="uaix-memory-wizard-test-timing" data-wizard-field="test_run_timing">
+									<option value="targeted-per-change" selected>每次更改的目标</option>
+									<option value="before-handoff">交接验收前</option>
+									<option value="before-release">发布或部署之前</option>
+									<option value="after-disposition">内存配置后</option>
+									<option value="after-incident-close">事件或审计关闭之后</option>
+								</select>
+							</label>
+							<label for="uaix-memory-wizard-release-gate">
+								<span>释放门</span>
+								<select id="uaix-memory-wizard-release-gate" data-wizard-field="release_gate">
+									<option value="targeted-checks" selected>有针对性的检查记录</option>
+									<option value="approval-and-changelog">批准和变更日志</option>
+									<option value="deployment-evidence">需要部署证据</option>
+									<option value="full-release-sweep">全面释放横扫</option>
+								</select>
+							</label>
+							<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-discovery">
+								<span>系统发现提示</span>
+								<textarea id="uaix-memory-wizard-discovery" rows="3" data-wizard-field="environment_discovery_prompt">Inspect {PROJECT_ROOT}, AGENTS.md, existing .uai files, .uai/exports, .uai/archives, .uai/long-term-memory.uai when present, docs memory, {README_FILES}, {PACKAGE_MANIFESTS}, {SOURCE_TREE}, {FRAMEWORK_CONFIG}, route/API/schema owners, agent-file-handoff/Content, agent-file-handoff/Improvement, files misplaced directly under agent-file-handoff, misplaced root intake files, durable-memory pointer targets, {CI_CONFIG}, {DEPLOY_DOCS}, {TEST_COMMANDS}, release notes, public support surfaces, and owner instructions. Infer the applicable language, framework, data, security, deployment, and review standards from codebase evidence, compare them to any human wizard selections, and replace every placeholder with discovered project facts, or write &quot;not available - reason&quot; only when the receiver system does not provide one. Block completion when required active intake dispositions, pointer-ledger validation, or workspace target resolution cannot be recorded. For new or sparse codebases, seed selected-stack industry standards; for proof-of-concept keep the setup reversible; for enterprise or production-facing systems require stronger ownership, testing, review, security, deployment, observability, and rollback defaults.</textarea>
+							</label>
+							<label for="uaix-memory-wizard-target-policy">
+								<span>工作空间目标政策</span>
+								<select id="uaix-memory-wizard-target-policy" data-wizard-field="workspace_target_policy">
+									<option value="explicit-target-first" selected>明确的网站或域获胜</option>
+									<option value="current-directory-fallback">仅当未指定目标时才使用当前目录</option>
+									<option value="ask-when-ambiguous">当目标不明确时在编辑前询问</option>
+								</select>
+							</label>
+							<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-site-registry">
+								<span>工作区站点注册表</span>
+								<textarea id="uaix-memory-wizard-site-registry" rows="3" data-wizard-field="workspace_site_registry">site.example -&gt; path/to/site -&gt; role and authority boundary</textarea>
+							</label>
+						</div>
+					</details>
+					<div class="uaix-memory-wizard__boundary-note uaix-memory-wizard__checks--safety">
+						<strong>启动基线所需的文件</strong>
+						<p>Every launch-baseline .uai memory or handoff package includes .uai/startup-packet.uai as the read-order index, plus .uai/memory-maintenance.uai, .uai/identity.uai, .uai/world-context.uai, .uai/totem.uai, .uai/taboo.uai, .uai/talisman.uai, and .uai/progress.uai in the active .uai suite. Do not generate a single catch-all active memory file. Agents read and obey Totem, Taboo, and Talisman by default, but must not modify, weaken, replace, delete, or bypass any anchor file unless a human names the exact artifact and exact operation. Project/developer packages also require .uai/coding-standards.uai, .uai/architecture.uai, and .uai/next-recursive-prompt.uai. Non-project assistant packages require assistant profile, relationship, privacy, preference, and memory-update files, and require .uai/coding-standards.uai, .uai/architecture.uai, and .uai/next-recursive-prompt.uai when code-like artifacts are present. For agents with no code, automation, executable workflow, or code-like artifacts, architecture.uai and next-recursive-prompt.uai are out of scope.</p>
+					</div>
+				</section>
+
+				<section class="uaix-memory-wizard__section" data-wizard-step="5" data-wizard-step-title="Credential Inventory" hidden>
+					<p class="uaix-memory-wizard__step-kicker">第 5 步（共 9 步）</p>
+					<h4>凭证清单</h4>
+					<p class="uaix-memory-wizard__hint">记录安全凭证库存位置和权限边界，而不存储秘密值。凭证不是记忆。它们是部署或权威材料，必须可以通过安全库存发现，切勿打印。</p>
+					<div class="uaix-memory-wizard__fields">
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-credential-path">
+							<span>凭证清单文件</span>
+							<input id="uaix-memory-wizard-credential-path" type="text" data-wizard-field="credential_inventory_path" value=".uai/credential-inventory.uai" readonly>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-credential-locations">
+							<span>安全发现地点</span>
+							<textarea id="uaix-memory-wizard-credential-locations" rows="3" data-wizard-field="credential_inventory_locations">workspace.uai references; active .uai records; project docs and deploy runbooks; machine-readable manifests; credential inventory files referenced or adjacent to the workspace</textarea>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-deploy-credentials">
+							<span>部署凭证范围</span>
+							<textarea id="uaix-memory-wizard-deploy-credentials" rows="3" data-wizard-field="deploy_credential_scope">Deployment, upload, hosting, SSH/SFTP, CI/CD release, package publishing, app restart/reload, cache clear, and live-proof tasks. Record file name, location, intended use, host hash, user hash, scope, and reviewer only.</textarea>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-api-credentials">
+							<span>API/MCP 凭证范围</span>
+							<textarea id="uaix-memory-wizard-api-credentials" rows="3" data-wizard-field="api_mcp_credential_scope">API calls, MCP tools, connectors, service tokens, browser sessions, and authenticated tool routes. Keep separate from deploy credentials and record safe inventory metadata only.</textarea>
+						</label>
+					</div>
+					<fieldset class="uaix-memory-wizard__checks uaix-memory-wizard__checks--safety">
+						<legend>凭证编辑合同</legend>
+						<label><input type="checkbox" checked disabled> <span>编辑密码、令牌、密钥、cookie、会话材料和一次性机密</span></label>
+						<label><input type="checkbox" checked disabled> <span>您可以使用凭据来执行请求的任务，但切勿回显原始机密</span></label>
+						<label><input type="checkbox" checked disabled> <span>当工作区指南显示凭据可能是本地文件时，不要在环境变量或工具列表之后停止</span></label>
+					</fieldset>
+					<div class="uaix-memory-wizard__boundary-note uaix-memory-wizard__checks--safety">
+						<strong>当局要求</strong>
+						<p>缺少的组织内存搜索、审阅者/操作员角色、保留/存档/修复权限、付费或更高级别的权利以及部署权限只能作为待审核请求，并且不申请任何资助。请求不是授予。</p>
+					</div>
+				</section>
+
+				<section class="uaix-memory-wizard__section" data-wizard-step="6" data-wizard-step-title="Protocols &amp; Governance" hidden>
+					<p class="uaix-memory-wizard__step-kicker">第 6 步（共 9 步）</p>
+					<h4>协议与治理</h4>
+					<p class="uaix-memory-wizard__hint">用简单的项目语言设置源权限、证据、冲突处理、风险、回滚和审查规则。 AI梦想记忆边界：梦想是配置时通过可见记忆的经过审查的提案，而不是隐藏的模型记忆、模型训练、自动存储库写入或认证证据。</p>
+					<div class="uaix-memory-wizard__fields">
+						<label for="uaix-memory-wizard-memory-update">
+							<span>内存更新策略</span>
+							<select id="uaix-memory-wizard-memory-update" data-wizard-field="memory_update_policy" data-wizard-required>
+								<option value="after-reviewed-change" selected>审查项目真相变更后</option>
+								<option value="after-handoff">交接验收时</option>
+								<option value="after-release">发布后或变更日志证据</option>
+								<option value="after-incident-or-audit-close">事件或审计关闭之后</option>
+								<option value="continuous-with-review">持续、有审查</option>
+								<option value="manual-only">仅限明确手动请求</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-source-authority">
+							<span>来源权威政策</span>
+							<select id="uaix-memory-wizard-source-authority" data-wizard-field="source_authority_policy" data-wizard-required>
+								<option value="repo-canonical-first" selected>首先存储规范文件</option>
+								<option value="public-evidence-first">公开证据第一</option>
+								<option value="docs-and-release-trail">文档和发布轨迹</option>
+								<option value="llm-wiki-background">LLM Wiki 仍然是背景</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-risk">
+							<span>改变风险级别</span>
+							<select id="uaix-memory-wizard-risk" data-wizard-field="change_risk_level" data-wizard-required>
+								<option value="routine-project-change" selected>常规项目变更</option>
+								<option value="public-claim-change">公开索赔变更</option>
+								<option value="production-impacting">影响生产的变化</option>
+								<option value="security-privacy-sensitive">安全或隐私敏感</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-conflict">
+							<span>冲突解决政策</span>
+							<select id="uaix-memory-wizard-conflict" data-wizard-field="conflict_resolution_policy" data-wizard-required>
+								<option value="constraints-and-owner" selected>约束和所有者决定</option>
+								<option value="newest-human-instruction">最新的明确的人类指令</option>
+								<option value="adr-or-changelog">决策记录或变更日志</option>
+								<option value="external-acceptance">需要外部验收</option>
+							</select>
+						</label>
+						<label for="uaix-memory-wizard-rollback">
+							<span>回滚策略</span>
+							<select id="uaix-memory-wizard-rollback" data-wizard-field="rollback_strategy" data-wizard-required>
+								<option value="record-and-revert-with-approval" selected>经批准后记录并恢复</option>
+								<option value="feature-flag-or-staged">功能标记或分阶段发布</option>
+								<option value="package-rollback">包回退路径</option>
+								<option value="no-deploy-rollback">不适用部署回滚</option>
+							</select>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-evidence">
+							<span>证据记录路径</span>
+							<input id="uaix-memory-wizard-evidence" type="text" data-wizard-field="evidence_record_path" value=".uai/progress.uai, .uai/exports/manifest.json, issue, pull request, release note, or wiki evidence log when LLM Wiki is enabled">
+						</label>
+						<div class="uaix-memory-wizard__field--wide uaix-memory-wizard__hint">
+							<strong>护栏和护身符</strong>
+							<p>.uai/totem.uai、 .uai/taboo.uai 和 .uai/talisman.uai 是生成的活动指令文件，代理默认读取并遵守。特工可以建议或请求锚点更改，但在没有确切的人为工件和操作授权的情况下，不得修改、削弱、替换、删除或绕过任何这些文件。</p>
+						</div>
+					</div>
+					<details class="uaix-memory-wizard__advanced" data-wizard-advanced>
+						<summary><span>审查门槛和先进政策</span><small>编辑、源链接、校验和和内存更新目标</small></summary>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-memory-targets">
+							<span>内存更新目标</span>
+							<input id="uaix-memory-wizard-memory-targets" type="text" data-wizard-field="memory_update_targets" value=".uai files, .uai/archives sources, .uai/exports artifacts, AGENTS.md, canonical docs, code, tests, release notes, roadmap/progress state, wiki long-memory pages when enabled, machine artifacts, or reviewed .uai files">
+						</label>
+						<label for="uaix-memory-wizard-dreaming-strategy">
+							<span>AI梦境记忆策略</span>
+							<select id="uaix-memory-wizard-dreaming-strategy" data-wizard-field="dreaming_memory_strategy">
+								<option value="none" selected>没有梦想的整合通行证</option>
+								<option value="reviewed-consolidation">审核整合通行证</option>
+								<option value="scheduled-replay-review">安排重播并进行人工审核</option>
+								<option value="release-bound-memory-review">释放绑定内存审查</option>
+							</select>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-dreaming-scope">
+							<span>梦见输入范围</span>
+							<input id="uaix-memory-wizard-dreaming-scope" type="text" data-wizard-field="dreaming_memory_scope" value="Visible hot memory, reviewed intake outcomes, evidence ledgers, and named cold-memory archives only">
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-dreaming-review">
+							<span>梦想审查政策</span>
+							<textarea id="uaix-memory-wizard-dreaming-review" rows="3" data-wizard-field="dreaming_memory_review_policy">Treat dreaming output as proposed deltas only. A human or named reviewer accepts, rejects, or edits each memory change before it becomes .uai, .uai/exports, AGENTS.md, docs, code, tests, release notes, roadmap state, wiki long-memory pages when enabled, machine artifacts, or reviewed .uai files.</textarea>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-dreaming-evidence">
+							<span>梦证据之路</span>
+							<input id="uaix-memory-wizard-dreaming-evidence" type="text" data-wizard-field="dreaming_memory_evidence_path" value="DREAMING_MEMORY_REVIEW.md or the selected evidence ledger">
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-boundary">信任边界注释</label>
+						<textarea id="uaix-memory-wizard-boundary" rows="4" data-wizard-field="trust_boundary">Review before sharing externally. Remove secrets, credentials, private customer data, unsupported claims, and privileged operations.</textarea>
+						<fieldset class="uaix-memory-wizard__checks">
+							<legend>审核要求</legend>
+							<label><input type="checkbox" data-wizard-check="include_stack_overlay" checked> <span>在包模型中包含堆栈和操作审查</span></label>
+							<label><input type="checkbox" data-wizard-check="require_human_review" checked> <span>外部共享之前需要人工审核</span></label>
+							<label><input type="checkbox" data-wizard-check="require_redaction" checked> <span>需要对外部或受限移交进行编辑审查</span></label>
+							<label><input type="checkbox" data-wizard-check="require_checksum_review" checked> <span>需要校验和和文件计数审查</span></label>
+							<label><input type="checkbox" data-wizard-check="require_source_links"> <span>需要提升后台内存的源链接</span></label>
+						</fieldset>
+					</details>
+				</section>
+
+				<section class="uaix-memory-wizard__section" data-wizard-step="7" data-wizard-step-title="Active Memory" hidden>
+					<p class="uaix-memory-wizard__step-kicker">第 7 步（共 9 步）</p>
+					<h4>主动记忆</h4>
+					<p class="uaix-memory-wizard__hint">配置本地优先的记忆包。默认输出是紧凑的短期活动记忆，加上原始日志、导出构件、DTMI 维护元数据和代理可用索引。选择持久记忆存储时，长期记忆使用 .uai/long-term-memory.uai 作为语义指针账本。/docs 下的本地 Markdown 只有在配置 local-docs 模式时才是显式备用模式；当工作区指南指定 AIWikis、LLM Wiki 或其他持久记忆目标时，不要推断它。当范围或治理需要时，请使用站点 wiki、共享 LLM Wiki、AIWikis 或高级共享系统。</p>
+					<div class="uaix-memory-wizard__fields">
+						<label for="uaix-memory-wizard-memory-root">
+							<span>内存包文件夹</span>
+							<input id="uaix-memory-wizard-memory-root" type="text" data-wizard-field="memory_root_path" data-wizard-required value=".uai/">
+						</label>
+						<label for="uaix-memory-wizard-raw-log">
+							<span>原始会话日志</span>
+							<input id="uaix-memory-wizard-raw-log" type="text" data-wizard-field="raw_log_path" data-wizard-required value=".uai/archives/session-log.uai">
+						</label>
+						<label for="uaix-memory-wizard-active-root">
+							<span>活动 .uai 文件夹</span>
+							<input id="uaix-memory-wizard-active-root" type="text" data-wizard-field="active_memory_path" data-wizard-required value=".uai/">
+						</label>
+						<label for="uaix-memory-wizard-exports-root">
+							<span>导出文件夹</span>
+							<input id="uaix-memory-wizard-exports-root" type="text" data-wizard-field="exports_root_path" data-wizard-required value=".uai/exports/">
+						</label>
+						<label for="uaix-memory-wizard-long-term-mode">
+							<span>长期记忆存储模式</span>
+							<select id="uaix-memory-wizard-long-term-mode" data-wizard-field="long_term_memory_storage_mode">
+								<option value="none" selected>无 - 仅紧凑型活动内存</option>
+								<option value="local_docs">本地文档指针账本</option>
+								<option value="uai_archives">.uai 档案指针分类账</option>
+								<option value="llm_wiki">LLM Wiki 指针分类帐</option>
+								<option value="matm">MATM端点指针账本</option>
+								<option value="aiwikis">AIWikis 证据指针账本</option>
+								<option value="hybrid">混合持久内存指针账本</option>
+							</select>
+						</label>
+						<div class="uaix-memory-wizard__field--wide uaix-memory-wizard__hint">
+							<strong>语义指针账本</strong>
+							<p>.uai/long-term-memory.uai 仅在生成时才必须存储指针记录。每条记录都需要 stable_id、memory_domain、pointer_type、path、target_location、label、summary、pointer_status、authority、source_authority、review_status、quarantine_status、contextual_trigger、checksum_hash、review_evidence、owner_or_reviewer 和 current_truth_boundary。摘要是一个简洁的路由提示，最多 35 个单词，而不是持久的内存正文。 pointer_status 必须是当前的、退休的、被取代的或隔离的。无效的pointer_type值、丢失或过大的路由摘要、未分类的过时指针、整体历史转储、复制的研究、实现历史和内联持久正文文本都是致命的验证失败。热 .uai 内存是当前状态内存，而不是过时的变更日志。</p>
+						</div>
+						<details class="uaix-memory-wizard__advanced uaix-memory-wizard__advanced--matm uaix-memory-wizard__field--wide" data-wizard-advanced>
+							<summary><span>您使用 MATM 吗？</span><small>经过身份验证的持久内存端点路由；凭证保留在包之外</small></summary>
+							<p class="uaix-memory-wizard__hint">当本地 .uai/ 文件夹保持热启动连续性并且托管 MATM 端点存储经过身份验证的中期和长期多代理内存时，请使用此选项。更新 URL 必须是 MATM 内存更新路由，授权代理可以在其中提交经过审核的非秘密更新。除非向导页面本身正在更新，否则它不得指向 UAIX 向导页面。</p>
+							<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--advanced">
+								<label>
+									<span>MATM 端点基础 URL</span>
+									<input type="url" data-wizard-field="matm_endpoint_base_url" placeholder="https://memory.example">
+								</label>
+								<label>
+									<span>MATM 内存更新 URL</span>
+									<input type="url" data-wizard-field="matm_update_url" placeholder="https://memory.example/api/matm/memory-events/submit">
+								</label>
+								<label>
+									<span>MATM 内存搜索 URL</span>
+									<input type="url" data-wizard-field="matm_search_url" placeholder="https://memory.example/api/matm/search">
+								</label>
+								<label>
+									<span>当前消息已读 URL</span>
+									<input type="url" data-wizard-field="matm_current_message_url" placeholder="https://memory.example/api/matm/current-message">
+								</label>
+								<label>
+									<span>通知确认 URL</span>
+									<input type="url" data-wizard-field="matm_acknowledgement_url" placeholder="https://memory.example/api/matm/notifications/ack">
+								</label>
+								<label>
+									<span>可选的经过编辑的收据 URL</span>
+									<input type="url" data-wizard-field="matm_receipt_url" placeholder="https://memory.example/api/matm/receipts">
+								</label>
+								<label>
+									<span>公共文档网站 URL</span>
+									<input type="url" data-wizard-field="matm_documentation_site_url" placeholder="https://docs.memory.example">
+								</label>
+								<label>
+									<span>MATM标签</span>
+									<input type="text" data-wizard-field="matm_label" value="Hosted MATM durable-memory endpoint">
+								</label>
+								<label class="uaix-memory-wizard__field--wide">
+									<span>权威和来源注释</span>
+									<textarea rows="3" data-wizard-field="matm_authority_notes">MATM is an authenticated mid-term and long-term multi-agent memory layer. The local .uai/ folder remains hot startup continuity and current operating memory.</textarea>
+								</label>
+								<label class="uaix-memory-wizard__field--wide">
+									<span>真理边界</span>
+									<textarea rows="3" data-wizard-field="matm_truth_boundary">MATM durable memory is background until reviewed and promoted into the current authority layer named by the project.</textarea>
+								</label>
+								<label class="uaix-memory-wizard__field--wide">
+									<span>凭证存储边界</span>
+									<textarea rows="3" data-wizard-field="matm_credential_storage_boundary">Keep MATM credentials outside .uai, public docs, generated packages, logs, reports, and exported packages. Inventory credential files by safe metadata only; never echo raw secrets.</textarea>
+								</label>
+								<label class="uaix-memory-wizard__field--wide">
+									<span>第三方端点边界</span>
+									<textarea rows="3" data-wizard-field="matm_non_endorsement_boundary">A named MATM endpoint is an implementation choice, not UAIX certification, endorsement, automatic sync, automatic repository writes, hosted import validation, or hidden credential validation.</textarea>
+								</label>
+							</div>
+						</details>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-session-hook">
+							<span>SessionStart 同步挂钩</span>
+							<textarea id="uaix-memory-wizard-session-hook" rows="3" data-wizard-field="session_start_hook">SessionStart: read .uai/startup-packet.uai, .uai/index.uai, .uai/exports/manifest.json, and .uai/exports/llms.uai; append session context to .uai/archives/session-log.uai; run the local background compiler when available before broad memory loading.</textarea>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-background-sync">
+							<span>后台编译政策</span>
+							<textarea id="uaix-memory-wizard-background-sync" rows="3" data-wizard-field="background_compilation_policy">Compile reviewed active memory into .uai/exports/manifest.json, .uai/exports/knowledge-graph.json, .uai/exports/llms.uai, and .uai/exports/llms-full.uai. Keep it local-first and review-gated; do not create watchers, hosted sync, or automatic repository writes.</textarea>
+						</label>
+						<label for="uaix-memory-wizard-dtmi-activation">
+							<span>DTMI 激活费用</span>
+							<input id="uaix-memory-wizard-dtmi-activation" type="number" min="0" max="1" step="0.05" data-wizard-field="dtmi_activation_cost" value="0.35">
+						</label>
+						<label for="uaix-memory-wizard-dtmi-utilization">
+							<span>DTMI利用率</span>
+							<input id="uaix-memory-wizard-dtmi-utilization" type="number" min="0" max="1" step="0.05" data-wizard-field="dtmi_utilization_rate" value="0.70">
+						</label>
+						<label for="uaix-memory-wizard-dtmi-burden">
+							<span>DTMI维护负担</span>
+							<input id="uaix-memory-wizard-dtmi-burden" type="number" min="0" max="1" step="0.05" data-wizard-field="dtmi_maintenance_burden" value="0.25">
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-dtmi-actions">
+							<span>DTMI 审查行动</span>
+							<textarea id="uaix-memory-wizard-dtmi-actions" rows="3" data-wizard-field="dtmi_actions">RETIRE low-value nodes when utilization stays low and maintenance burden stays high; SPLIT overloaded concepts when a node carries unrelated decisions or policies; MERGE redundant nodes when provenance and reviewer state agree.</textarea>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-nudge-policy">
+							<span>及时助推政策</span>
+							<textarea id="uaix-memory-wizard-nudge-policy" rows="3" data-wizard-field="prompt_nudge_policy">Flag ambiguity, weak prompt structure, missing constraints, missing owner/evidence, and unclear success criteria. Show two or three improved suggestions and log local nudge events in .uai/archives/session-log.uai.</textarea>
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-structured-boundary">
+							<span>结构化输出边界</span>
+							<textarea id="uaix-memory-wizard-structured-boundary" rows="3" data-wizard-field="structured_output_boundary">When confidence is uncertain, emit JSON with concept_id, confidence, warnings, provenance, and fallback text instead of an unqualified plain-language claim.</textarea>
+						</label>
+					</div>
+					<fieldset class="uaix-memory-wizard__checks uaix-memory-wizard__checks--structured">
+						<legend>结构化输出安全</legend>
+						<label><input type="checkbox" data-wizard-check="safe_structured_output_mode" checked> <span>安全结构化输出模式</span></label>
+					</fieldset>
+					<details class="uaix-memory-wizard__advanced uaix-memory-wizard__advanced--wiki" data-wizard-advanced>
+						<summary><span>您使用的是 LLM Wiki 吗？</span><small>LLM Wiki 支持的持久内存所需；没有同步或导入器</small></summary>
+						<p class="uaix-memory-wizard__hint">当深入的内部文档、来源摘要、研究轨迹、存档记忆或共享团队知识已经影响便携式包的形成方式时，请使用此功能。站点本地文档或 wiki 对于有界本地项目来说可能是正确的，但项目组、部门、公司、客户组合和跨站点内存通常属于共享 wiki 或共享内存系统，具有治理、所有者、索引、审阅状态、出处、保留规则和源路由。 LLM Wiki 设置要求接收者在依赖 wiki 内存之前发现 wiki 根 URL、索引、日志、管理员和编码标准路径，然后在 .uai/long-term-memory.uai 中记录已审阅的指针。</p>
+						<div class="uaix-memory-wizard__llm-choice">
+							<div class="uaix-memory-wizard__checks">
+								<label><input type="checkbox" data-wizard-check="include_llm_wiki_plan"> <span>是的，在 .uai/long-term-memory.uai 中配置 LLM Wiki 指针</span></label>
+							</div>
+							<a class="uaix-memory-wizard__learn-more" href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/ai-memory/llm-wiki/">将 UAI 包与 LLM Wiki 结合使用</a>
+							<a class="uaix-memory-wizard__learn-more" href="https://llmwikis.org/" target="_blank" rel="noopener noreferrer">了解 LLMWikis.org</a>
+							<a class="uaix-memory-wizard__learn-more" href="https://neuralwikis.com/" target="_blank" rel="noopener noreferrer">在 NeuralWikis.com 探索高级共享内存</a>
+						</div>
+						<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--llm" data-wizard-llm-wiki-fields hidden>
+							<label>
+								<span>LLM Wiki 系统</span>
+								<input type="text" data-wizard-field="llm_wiki_system" value="LLMWikis.org guidance or internal LLM Wiki">
+							</label>
+							<label>
+								<span>LLM 维基策略</span>
+								<select data-wizard-field="llm_wiki_strategy">
+									<option value="existing-reviewed-wiki">现有已审查的维基</option>
+									<option value="new-wiki-plan">规划一个新的维基</option>
+									<option value="archive-consolidation">仅长期记忆保存</option>
+									<option value="export-only">仅限便携式导出</option>
+								</select>
+							</label>
+							<label>
+								<span>LLM Wiki 工作区策略</span>
+								<select data-wizard-field="llm_wiki_workspace_strategy">
+									<option value="shared-llm-wiki-source-routing" selected>与源路由共享 LLM Wiki</option>
+									<option value="source-site-plus-shared-archive">源站点加共享存档</option>
+									<option value="site-local-only">本地站点仅适用于小型本地工作</option>
+								</select>
+							</label>
+							<label>
+								<span>维基根路径</span>
+								<input type="text" data-wizard-field="llm_wiki_root_path" value="wiki/">
+							</label>
+							<label>
+								<span>维基索引路径</span>
+								<input type="text" data-wizard-field="llm_wiki_index_path" value="wiki/index.md">
+							</label>
+							<label>
+								<span>根索引拓扑</span>
+								<select data-wizard-field="llm_wiki_index_topology">
+									<option value="single-codebase-files">单一代码库：根索引可以列出所有文件</option>
+									<option value="multisite-subwikis">多项目工作区：根索引列出子 wiki</option>
+								</select>
+							</label>
+							<label>
+								<span>子 wiki 索引路径</span>
+								<textarea data-wizard-field="llm_wiki_subwiki_indexes" rows="3">uaix/wiki/index.md -> UAIX.org wiki; llmwikis/wiki/index.md -> LLMWikis.org wiki; protocol5/wiki/index.md -> Protocol5.com wiki</textarea>
+							</label>
+							<label>
+								<span>仅限全局根文件</span>
+								<textarea data-wizard-field="llm_wiki_global_root_files" rows="3">coding-standards.md, organization.md, governance.md, source-map.md, workspace.uai, cross-site-memory-atlas.md</textarea>
+							</label>
+							<label>
+								<span>编码标准路径</span>
+								<input type="text" data-wizard-field="llm_wiki_coding_standards_path" value="wiki/coding-standards.md">
+							</label>
+							<label>
+								<span>实体页面模式</span>
+								<input type="text" data-wizard-field="llm_wiki_entity_pattern" value="wiki/{topic}.md">
+							</label>
+							<label>
+								<span>情景日志模式</span>
+								<input type="text" data-wizard-field="llm_wiki_log_pattern" value="wiki/log.md">
+							</label>
+							<label>
+								<span>内存管家</span>
+								<input type="text" data-wizard-field="llm_wiki_steward" value="Project owner or memory steward">
+							</label>
+							<label>
+								<span>源码合集</span>
+								<input type="text" data-wizard-field="llm_wiki_source_collection" value="Reviewed wiki pages, source summaries, and accepted project notes">
+							</label>
+							<label>
+								<span>长期记忆更新时机</span>
+								<select data-wizard-field="llm_wiki_update_policy">
+									<option value="after-disposition">文件处理和持久内存保存后</option>
+									<option value="after-release">公开发布或变更日志更新之后</option>
+									<option value="after-incident-close">事件或审计关闭之后</option>
+									<option value="manual-only">仅限明确手动请求</option>
+								</select>
+							</label>
+							<label>
+								<span>持久记忆证据目标</span>
+								<input type="text" data-wizard-field="llm_wiki_archive_target" value="raw/system-archives/{project}/">
+							</label>
+							<label>
+								<span>证据日志路径</span>
+								<input type="text" data-wizard-field="llm_wiki_evidence_log" value="wiki/log.md">
+							</label>
+							<label>
+								<span>推广目标</span>
+								<input type="text" data-wizard-field="llm_wiki_promotion_targets" value=".uai files, .uai/exports artifacts, AGENTS.md, canonical docs, code, tests, release notes, roadmap/progress state, wiki long-memory pages when enabled, machine artifacts, or reviewed .uai files">
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>来源边界</span>
+								<textarea rows="3" data-wizard-field="llm_wiki_source_boundary">Wiki memory is background until promoted into accepted project truth. Keep generated summaries, old chats, and source notes out of governing instructions until they are reviewed.</textarea>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>多站点交互策略</span>
+								<textarea rows="3" data-wizard-field="llm_wiki_workspace_interaction">For multisite work, each source site processes its own active intake and .uai hot memory first. Shared LLM Wiki or AIWikis archive records must preserve source site, source path, destination path, disposition, checksums, review state, promotion status, and owning site namespace before public publication or memory promotion. Public memory routes stay under /{site}/ for site-owned files; /org/ or a global area holds organization-level material; root /files/, /concepts/, and /reports/ pages are crawl maps, not dumps of every child-site file or report.</textarea>
+							</label>
+							<label>
+								<span>知识图谱策略</span>
+								<select data-wizard-field="llm_wiki_knowledge_graph_strategy">
+									<option value="derived-read-only" selected>从审查的内存中派生只读图</option>
+									<option value="jsonld-rdf-projection">JSON-LD/RDF 投影计划</option>
+									<option value="property-graph-projection">属性图投影计划</option>
+									<option value="graph-retrieval-reviewed-evidence">对审查过的证据进行图形辅助检索</option>
+								</select>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>知识图谱ID策略</span>
+								<textarea rows="3" data-wizard-field="llm_wiki_knowledge_graph_id_policy">Use stable IDs for projects, pages, sections, entities, claims, sources, contradictions, review events, checks, and release snapshots. Treat titles, routes, filenames, and localized labels as labels that may change.</textarea>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>声明和出处政策</span>
+								<textarea rows="3" data-wizard-field="llm_wiki_knowledge_graph_claim_policy">Model claim nodes with source spans, status, reviewer, review evidence, sensitivity, contradiction state, and promotion target. A graph statement is not operating truth until the underlying fact is reviewed and promoted into current project memory.</textarea>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>图验证策略</span>
+								<textarea rows="3" data-wizard-field="llm_wiki_knowledge_graph_validation_policy">Run deterministic graph lint before export or graph-assisted retrieval use: required IDs, source traces, contradiction owners, stale states, sensitivity boundaries, and targeted checks. Failed graph lint blocks export readiness; it must not rewrite source files automatically.</textarea>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>图检索策略</span>
+								<textarea rows="3" data-wizard-field="llm_wiki_knowledge_graph_retrieval_policy">Use exact paths, lexical search, graph traversal, and vectors as retrieval aids over reviewed evidence. Answers must cite source files or wiki pages, surface contradictions, and abstain when evidence is missing or blocked.</textarea>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>图形导出边界</span>
+								<textarea rows="3" data-wizard-field="llm_wiki_knowledge_graph_export_boundary">Graph exports are derived projections from reviewed LLM Wiki and Project Handoff files. They do not create a hosted graph database, public graph API, public SPARQL endpoint, automatic repository writes, automatic LLM Wiki sync, certification, endorsement, SDK, CLI, or UAI-1 conformance evidence.</textarea>
+							</label>
+						</div>
+					</details>
+				</section>
+
+				<section class="uaix-memory-wizard__section" data-wizard-step="8" data-wizard-step-title="Receiver / Handoff" hidden>
+					<p class="uaix-memory-wizard__step-kicker">第 8 步（共 9 步）</p>
+					<h4>接收器/切换</h4>
+					<p class="uaix-memory-wizard__hint">为下一个人员、团队、Codex 会话、Claude 会话或 GPT 代理创建首读指令。仅当丢弃的文件需要审查接收时才添加本地File Handoff。</p>
+					<div class="uaix-memory-wizard__fields">
+						<label for="uaix-memory-wizard-next-actor">
+							<span>下一个演员</span>
+							<input id="uaix-memory-wizard-next-actor" type="text" data-wizard-field="next_actor" data-wizard-required value="Next human, team, Codex, Claude, or GPT agent">
+						</label>
+						<label for="uaix-memory-wizard-success">
+							<span>成功证据</span>
+							<input id="uaix-memory-wizard-success" type="text" data-wizard-field="success_evidence" data-wizard-required value="Changed files, decisions, targeted checks, skipped release checks, blockers, memory exports, and follow-up owners.">
+						</label>
+						<label class="uaix-memory-wizard__field--wide" for="uaix-memory-wizard-first-task">
+							<span>接收者的第一个任务</span>
+							<textarea id="uaix-memory-wizard-first-task" rows="3" data-wizard-field="first_task" data-wizard-required>Read .uai/startup-packet.uai, .uai/index.uai, .uai/exports/manifest.json, and .uai/exports/llms.uai; summarize current truth, confirm constraints, name intended touchpoints, and name targeted checks before editing.</textarea>
+						</label>
+					</div>
+					<div class="uaix-memory-wizard__boundary-note">
+						<strong>启动基线读取顺序</strong>
+						<p>在 AGENTS.md 或 .uai/readme.human 之后且在广泛本地内存加载之前将 .uai/startup-packet.uai 读取为活动 .uai 读取顺序索引。然后读取 .uai/memory-maintenance.uai、 .uai/identity.uai、 .uai/world-context.uai、 .uai/progress.uai 以及 .uai/exports/manifest.json 中命名的所需文件。项目/开发人员包和代码承载辅助包需要 .uai/coding-standards.uai、 .uai/architecture.uai 和 .uai/next-recursive-prompt.uai。在编写代码之前阅读编码标准和架构。使用下一个递归提示来表示继续、恢复、继续、执行下一步或直接相关的请求；在放弃相关计划想法之前先对其进行审查。相关的活动摄入文件取代或扩展存储的计划，但仍然需要项目工作。特定的不相关的用户指令控制当前回合。最终报告应显示突出的、分段的详细建议的下一个提示，以便人们可以继续查看、修改、替换或回答；它应该包括工作项、字面功能/改进重点、代码/源代码更改以及自动测试/检查部分、文件、完成标准和最终响应要求。</p>
+					</div>
+					<details class="uaix-memory-wizard__advanced uaix-memory-wizard__advanced--follow-goals" data-wizard-advanced>
+						<summary><span>替代方案：遵循目标</span><small>兼容 OpenAI 的运行时目标导出；默认关闭</small></summary>
+						<p class="uaix-memory-wizard__hint">为使用 Codex 目标模式或 OpenAI 结构化提示的接收器环境生成目标/成功标准/约束运行时块。当接收者不使用跟随目标时，请将此选项关闭。当接收器使用 /goal 时， .uai/exports/follow-goal.json 是统一系统所需的特定配置。 UAIX 文件仍然是持久的事实来源；这不是官方 OpenAI 适配器、托管导入程序、SDK、CLI、认证或本机 API 目标字段。</p>
+						<div class="uaix-memory-wizard__checks">
+							<label><input type="checkbox" data-wizard-check="include_follow_goals"> <span>是的，添加“遵循目标”运行时指南</span></label>
+							<label><input type="checkbox" data-wizard-check="follow_goal_plan_first" checked> <span>要求接收者在执行前做好计划</span></label>
+							<label><input type="checkbox" data-wizard-check="include_follow_goal_json" checked disabled> <span>选中时必填：export .uai/exports/follow-goal.json</span></label>
+						</div>
+						<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--advanced">
+							<label>
+								<span>模式</span>
+								<select data-wizard-field="follow_goal_mode">
+									<option value="both" selected>Codex 目标模式和 OpenAI 结构化提示块</option>
+									<option value="codex-goal">仅 Codex 目标模式</option>
+									<option value="responses-prompt">仅 OpenAI 结构化提示块</option>
+								</select>
+							</label>
+							<label>
+								<span>运行时范围</span>
+								<select data-wizard-field="follow_goal_runtime_scope">
+									<option value="thread_only" selected>仅线程</option>
+									<option value="thread_plus_next_handoff_summary">线程加上下一个移交摘要</option>
+								</select>
+							</label>
+							<label>
+								<span>地位</span>
+								<select data-wizard-field="follow_goal_status">
+									<option value="active" selected>积极的</option>
+									<option value="paused">已暂停</option>
+								</select>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>主要目标</span>
+								<textarea rows="3" data-wizard-field="follow_goal_text">Complete the receiver first task using the generated UAIX memory files, preserve constraints, run targeted checks, and stop only when the success evidence is recorded or a blocker requires review.</textarea>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>成功标准</span>
+								<textarea rows="4" data-wizard-field="follow_goal_success_criteria">Current truth and constraints summarized before broad work.
+Changed files, decisions, checks, skipped checks, blockers, and owners recorded.
+Accepted results written back only after review.</textarea>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>约束条件</span>
+								<textarea rows="4" data-wizard-field="follow_goal_constraints">UAIX memory files remain the durable source of truth.
+Do not mutate Totem, Taboo, or Talisman without exact human artifact-and-operation authorization.
+Do not claim official OpenAI adapter, SDK, CLI, certification, hosted importer, or native Responses API goal support.</textarea>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>验证面</span>
+								<textarea rows="3" data-wizard-field="follow_goal_verification">Use .uai/test-plan.uai for acceptance checks.
+Use .uai/progress.uai for changed files, blockers, skipped checks, and reviewed writeback evidence.</textarea>
+							</label>
+							<label class="uaix-memory-wizard__field--wide">
+								<span>参考文件</span>
+								<textarea rows="5" data-wizard-field="follow_goal_references">.uai/startup-packet.uai | Startup read order and setup boundary
+.uai/receiver-brief.uai | Receiver-facing first task and success evidence
+.uai/constraints.uai | Hard boundaries that override runtime convenience
+.uai/test-plan.uai | Verification route and acceptance checks
+.uai/progress.uai | Reviewed status and writeback evidence</textarea>
+							</label>
+							<label>
+								<span>暂停原因</span>
+								<input type="text" data-wizard-field="follow_goal_pause_reason" value="">
+							</label>
+							<label>
+								<span>恢复条件</span>
+								<input type="text" data-wizard-field="follow_goal_resume_condition" value="">
+							</label>
+						</div>
+					</details>
+					<details class="uaix-memory-wizard__advanced uaix-memory-wizard__advanced--hierarchical-goal-memory" data-wizard-advanced>
+						<summary><span>分层目标记忆</span><small>源链接子目标折叠；默认关闭</small></summary>
+						<p class="uaix-memory-wizard__hint">为需要子目标折叠、折叠记录、有界证据检索、新上下文审核和审核后写回的长期工作生成仅限本地的分层目标记忆文件。除非接收方确实需要，否则请关闭此选项。导出过程不会上传、同步、认证、托管检索服务或写入代码库。</p>
+						<div class="uaix-memory-wizard__checks">
+							<label><input type="checkbox" data-wizard-check="include_hierarchical_goal_memory"> <span>是的，添加分层目标内存导出</span></label>
+						</div>
+						<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--advanced">
+							<label class="uaix-memory-wizard__field--wide">
+								<span>要审查的源文件</span>
+								<textarea rows="4" data-wizard-field="hierarchical_goal_source_files">.uai/progress.uai
+.uai/constraints.uai
+.uai/report-synthesis.uai
+.uai/test-plan.uai
+.uai/next-recursive-prompt.uai
+agent-file-handoff/Content/
+agent-file-handoff/Improvement/</textarea>
+							</label>
+							<input type="hidden" data-wizard-field="hierarchical_goal_context_pack_target" value=".uai/exports/context-pack.json">
+							<label class="uaix-memory-wizard__field--wide">
+								<span>审查政策</span>
+								<textarea rows="3" data-wizard-field="hierarchical_goal_review_policy">Folded Records and Derived Memory Hierarchies are derived projections until a human or named reviewer promotes accepted facts into authoritative .uai files, docs, code, tests, release notes, roadmap state, machine artifacts, or archive evidence.</textarea>
+							</label>
+						</div>
+					</details>
+					<details class="uaix-memory-wizard__advanced uaix-memory-wizard__advanced--file-handoff" data-wizard-advanced>
+						<summary><span>使用Agent File Handoff？</span><small>选定的下降文件接收计划；无 CI、观察者或后台拾取</small></summary>
+						<p class="uaix-memory-wizard__hint">当人类、其他 AI、导出、屏幕截图、ZIP、审核或草稿可能在 AI 会话之间放入项目中时，请使用此功能。</p>
+						<div class="uaix-memory-wizard__llm-choice">
+							<div class="uaix-memory-wizard__checks">
+								<label><input type="checkbox" data-wizard-check="include_agent_file_handoff"> <span>是的，将 .uai/file-handoff.uai 添加到此文件组</span></label>
+							</div>
+							<a class="uaix-memory-wizard__learn-more" href="{{LOCALIZED_ORIGIN_ATTRIBUTE}}/specification/agent-file-handoff/">读取Agent File Handoff</a>
+						</div>
+					</details>
+				</section>
+
+				<div class="uaix-memory-wizard__nav">
+					<button type="button" data-wizard-back>后退</button>
+					<button type="button" class="uaix-memory-wizard__action-primary" data-wizard-next>继续</button>
+				</div>
+			</form>
+
+			<section class="uaix-memory-wizard__panel uaix-memory-wizard__review" data-wizard-step="9" data-wizard-step-title="Review and Export" hidden>
+				<p class="uaix-memory-wizard__step-kicker">第 9 步（共 9 步）</p>
+				<div class="uaix-memory-wizard__section">
+					<h4>审核和导出</h4>
+					<p class="uaix-memory-wizard__hint">在生成输出之前检查您的答案。仅在所需的设置步骤验证后，导出操作才可用。</p>
+					<div class="uaix-memory-wizard__review-state" data-wizard-review-state aria-live="polite"></div>
+					<div class="uaix-memory-wizard__review-jump" aria-label="编辑向导步骤">
+						<button type="button" data-wizard-goto="1">编辑预设</button>
+						<button type="button" data-wizard-goto="2">编辑基础知识</button>
+						<button type="button" data-wizard-goto="3">编辑协作</button>
+						<button type="button" data-wizard-goto="4">编辑操作</button>
+						<button type="button" data-wizard-goto="5">编辑凭据</button>
+						<button type="button" data-wizard-goto="6">编辑治理</button>
+						<button type="button" data-wizard-goto="7">编辑记忆</button>
+						<button type="button" data-wizard-goto="8">编辑接收者</button>
+					</div>
+					<div class="uaix-memory-wizard__recommendation" data-wizard-recommendation></div>
+					<div class="uaix-memory-wizard__readiness" data-wizard-readiness aria-label="包裹准备清单"></div>
+					<div class="uaix-memory-wizard__next-prompt" data-wizard-next-prompt-summary></div>
+					<div class="uaix-memory-wizard__summary" data-wizard-summary></div>
+				</div>
+
+				<div class="uaix-memory-wizard__section">
+					<h4>输出方式</h4>
+					<fieldset class="uaix-memory-wizard__modes">
+						<legend>首先选择接收者需要什么</legend>
+						<label><input type="radio" name="uaix-memory-wizard-mode" value="copy" checked> <span>复制粘贴文件组以及生成的 ZIP</span></label>
+						<label><input type="radio" name="uaix-memory-wizard-mode" value="zip"> <span>生成内存包ZIP</span></label>
+						<label><input type="radio" name="uaix-memory-wizard-mode" value="wordpress"> <span>WordPress 规划清单</span></label>
+					</fieldset>
+					<details class="uaix-memory-wizard__advanced" data-wizard-advanced>
+						<summary><span>导出设置</span><small>刷新节奏和文件组范围</small></summary>
+						<div class="uaix-memory-wizard__fields uaix-memory-wizard__fields--advanced">
+							<label for="uaix-memory-wizard-refresh">
+								<span>刷新节奏</span>
+								<select id="uaix-memory-wizard-refresh" data-wizard-field="refresh_cadence">
+									<option value="on-handoff">切换时</option>
+									<option value="continuous">连续项目记忆</option>
+									<option value="per-session">每个代理会话</option>
+									<option value="on-incident-close">事件或审计结束时</option>
+								</select>
+							</label>
+							<label for="uaix-memory-wizard-deck-scope">
+								<span>文件台范围</span>
+								<select id="uaix-memory-wizard-deck-scope" data-wizard-field="deck_scope">
+									<option value="all">所有规范文件</option>
+									<option value="front-door">前门审查文件</option>
+									<option value="agent-facing">面向代理的文件</option>
+									<option value="manifest-only">仅清单和覆盖</option>
+								</select>
+							</label>
+						</div>
+					</details>
+					<div class="uaix-memory-wizard__actions">
+						<div class="uaix-memory-wizard__action-group" data-wizard-action-group="copy">
+							<span class="uaix-memory-wizard__action-group-title">复制核心文件</span>
+							<button type="button" class="uaix-memory-wizard__action-primary" data-wizard-copy-startup-packet>复制启动包</button>
+							<button type="button" data-wizard-copy-system-profile>复制系统配置文件</button>
+							<button type="button" data-wizard-copy-receiver-brief>复制接收者简介</button>
+							<button type="button" data-wizard-copy-memory-maintenance>Copy memory-maintenance.uai</button>
+							<button type="button" data-wizard-copy-identity>Copy identity.uai</button>
+							<button type="button" data-wizard-copy-world-context>Copy world-context.uai</button>
+							<button type="button" data-wizard-copy-model>复制数据包模型</button>
+							<button type="button" data-wizard-copy-manifest>复制清单覆盖</button>
+							<button type="button" data-wizard-copy-jsonld>复制 JSON-LD 图</button>
+							<button type="button" data-wizard-copy-llms>Copy llms.uai</button>
+						</div>
+						<div class="uaix-memory-wizard__action-group" data-wizard-action-group="agent-use">
+							<span class="uaix-memory-wizard__action-group-title">座席交接提示</span>
+							<button type="button" data-wizard-copy-codex>与法典一起使用</button>
+							<button type="button" data-wizard-copy-claude>与克劳德一起使用</button>
+							<button type="button" data-wizard-copy-gpt>与 GPT 一起使用</button>
+							<button type="button" data-wizard-copy-agent-file-handoff-plan hidden>复制File Handoff计划</button>
+							<button type="button" data-wizard-copy-llm-plan hidden>复制长期指针账本</button>
+						</div>
+						<div class="uaix-memory-wizard__action-group" data-wizard-action-group="download">
+							<span class="uaix-memory-wizard__action-group-title">下载包文件</span>
+							<button type="button" data-wizard-download-startup-packet>下载启动包</button>
+							<button type="button" data-wizard-download-receiver-brief>下载接收者简介</button>
+							<button type="button" data-wizard-download-system-profile>下载系统配置文件</button>
+							<button type="button" data-wizard-download-memory-maintenance>下载memory-maintenance.uai</button>
+							<button type="button" data-wizard-download-identity>下载identity.uai</button>
+							<button type="button" data-wizard-download-world-context>下载world-context.uai</button>
+							<button type="button" data-wizard-download-model>下载包型号JSON</button>
+							<button type="button" data-wizard-download-manifest>下载清单覆盖 JSON</button>
+							<button type="button" data-wizard-download-jsonld>下载JSON-LD图</button>
+							<button type="button" data-wizard-download-llms>下载llms.uai</button>
+							<button type="button" data-wizard-download-llms-full>下载llms-full.uai</button>
+							<button type="button" data-wizard-download-package-zip>下载生成的ZIP包</button>
+							<button type="button" data-wizard-download-agent-file-handoff-plan hidden>下载File Handoff计划</button>
+							<button type="button" data-wizard-download-llm-plan hidden>下载 LLM Wiki 计划</button>
+							<a class="uaix-memory-wizard__zip" href="#" download data-wizard-download-zip>下载规范 ZIP</a>
+						</div>
+						<div class="uaix-memory-wizard__action-group uaix-memory-wizard__action-group--pickup" data-wizard-action-group="agent-pickup">
+							<span class="uaix-memory-wizard__action-group-title">代理取货</span>
+							<button type="button" class="uaix-memory-wizard__action-primary" data-wizard-copy-pickup-url>复制取件 URL</button>
+							<button type="button" data-wizard-copy-agent-pickup>复制取件提示</button>
+							<button type="button" data-wizard-download-agent-pickup>下载agent-pickup.uai</button>
+							<label class="uaix-memory-wizard__pickup-url">
+								<span>接送URL</span>
+								<textarea rows="3" readonly data-wizard-pickup-url aria-label="代理取件 URL"></textarea>
+							</label>
+							<p class="uaix-memory-wizard__pickup-status" data-wizard-pickup-status aria-live="polite"></p>
+						</div>
+						<div class="uaix-memory-wizard__action-group uaix-memory-wizard__action-group--status" data-wizard-action-group="status">
+							<span class="uaix-memory-wizard__action-group-title">当地状况</span>
+							<div class="uaix-memory-wizard__analytics-summary" data-wizard-analytics-summary aria-live="polite"></div>
+						</div>
+					</div>
+				</div>
+
+				<div class="uaix-memory-wizard__section uaix-memory-wizard__live" data-wizard-live-panel>
+					<div class="uaix-memory-wizard__live-head">
+						<div>
+							<h4>实时构建预览</h4>
+							<p>观察生成的内存文件随着每个选择的变化而更新。此预览是页面本地的，不会上传、导入、同步、验证或写入存储库。</p>
+						</div>
+						<button type="button" data-wizard-copy-live-preview>复制预览</button>
+					</div>
+					<div class="uaix-memory-wizard__live-metrics" data-wizard-build-metrics aria-label="实时包构建指标"></div>
+					<div class="uaix-memory-wizard__live-tabs" data-wizard-live-tabs role="tablist" aria-label="生成的工件预览"></div>
+					<div class="uaix-memory-wizard__live-preview-head">
+						<strong data-wizard-live-preview-title>.uai/startup-packet.uai</strong>
+						<span data-wizard-live-preview-meta></span>
+					</div>
+					<pre class="uaix-memory-wizard__preview uaix-memory-wizard__live-preview"><code data-wizard-live-preview></code></pre>
+				</div>
+
+				<div class="uaix-memory-wizard__section">
+					<h4>清单覆盖预览</h4>
+					<p>该本地覆盖记录了在规范 ZIP 旁边移动的向导选项；它不是上传、导入、认证或认可结果。</p>
+					<pre class="uaix-memory-wizard__preview"><code data-wizard-overlay-preview></code></pre>
+				</div>
+
+				<div class="uaix-memory-wizard__section" data-wizard-mode-panel="copy">
+					<h4>复制粘贴文件组</h4>
+					<div class="uaix-memory-wizard__files" data-wizard-files></div>
+				</div>
+
+				<div class="uaix-memory-wizard__section" data-wizard-mode-panel="zip" hidden>
+					<h4>生成的 ZIP 输出</h4>
+					<p>生成的 ZIP 包是根据规范的入门模板和本地优先内存输出在浏览器中构建的。它包括通用所需文件、所选安装路径的配置文件所需文件、检测到的包事实的内容触发所需文件、所选配置的特定配置所需文件、 .uai/archives/session-log.uai 和 .uai/exports 计算机记录。清单显示了该包的确切有效文件集。</p>
+				</div>
+
+				<div class="uaix-memory-wizard__section" data-wizard-mode-panel="wordpress" hidden>
+					<h4>WordPress 规划清单</h4>
+					<ul>
+						<li>使用包模型 JSON 作为管理/导入计划记录。</li>
+						<li>当涉及多个发布根、共享 WordPress 主题/插件包或混合 WordPress 和非 WordPress 堆栈时，需要根部署指令。</li>
+						<li>在任何站点写入之前需要功能、随机数、服务器端验证、ZIP 遍历检查和拒绝路径。</li>
+						<li>将插件导入和自动站点应用程序视为未来的受控工具，而不是当前的公共支持。</li>
+					</ul>
+				</div>
+			</section>
+		</div>
+	</section>

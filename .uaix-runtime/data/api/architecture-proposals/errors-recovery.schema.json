@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:errors-recovery:0.1.0",
+  "title": "Operation-scoped mechanical failure and recovery",
+  "description": "Operation-scoped mechanical failure and recovery",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R07"
+  ],
+  "x-uaix-support-boundary": "PROPOSED portable records and EXPERIMENTAL/REFERENCE local fixtures. No hosted runtime, cryptographic verification service, identity service, broker, or independent interoperability claim.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "proposal_version": {
+      "const": "0.1.0",
+      "type": "string"
+    },
+    "operation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "condition": {
+      "type": "string",
+      "enum": [
+        "malformed_request",
+        "unsupported_format",
+        "unavailable_tool",
+        "missing_permission",
+        "expired_credential",
+        "stale_revision",
+        "exhausted_allocation",
+        "dependency_failure",
+        "unknown_outcome"
+      ]
+    },
+    "origin": {
+      "type": "string",
+      "enum": [
+        "protocol",
+        "endpoint",
+        "host",
+        "configuration"
+      ]
+    },
+    "http_status": {
+      "type": "integer",
+      "minimum": 400,
+      "maximum": 599
+    },
+    "workflow_state": {
+      "const": "isolated_noop",
+      "type": "string"
+    },
+    "retryable": {
+      "type": "boolean"
+    },
+    "field_pointer": {
+      "type": "string"
+    },
+    "schema_pointer": {
+      "type": "string"
+    },
+    "actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "correct_field",
+              "retrieve_schema",
+              "negotiate_representation",
+              "renew_grant",
+              "wait_for_dependency",
+              "synchronize_revision",
+              "resume_checkpoint",
+              "select_authorized_alternative",
+              "readback",
+              "isolate_and_report"
+            ]
+          },
+          "preconditions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "delay_ms": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "reference_uri": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "action",
+          "preconditions",
+          "delay_ms"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 16
+    },
+    "completed_work_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "proposal_version",
+    "operation_id",
+    "condition",
+    "origin",
+    "http_status",
+    "workflow_state",
+    "retryable",
+    "field_pointer",
+    "schema_pointer",
+    "actions",
+    "completed_work_refs"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "origin": {
+            "const": "configuration"
+          }
+        },
+        "required": [
+          "origin"
+        ]
+      },
+      "then": {
+        "properties": {
+          "retryable": {
+            "const": false
+          },
+          "actions": {
+            "items": {
+              "properties": {
+                "action": {
+                  "const": "isolate_and_report"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "condition": {
+            "enum": [
+              "missing_permission",
+              "unknown_outcome"
+            ]
+          }
+        },
+        "required": [
+          "condition"
+        ]
+      },
+      "then": {
+        "properties": {
+          "retryable": {
+            "const": false
+          }
+        }
+      }
+    }
+  ]
+}

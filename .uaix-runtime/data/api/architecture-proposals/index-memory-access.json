@@ -1,0 +1,95 @@
+[
+  {
+    "id": "epistemic-memory-schema",
+    "file": "epistemic-memory.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R11"
+    ],
+    "description": "OIDA Organizational Epistemic Memory research projection: provenance and contradictory nodes remain separate; graph metadata grants no execution rights."
+  },
+  {
+    "id": "epistemic-memory-examples",
+    "file": "epistemic-memory.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R11"
+    ],
+    "description": "OIDA Organizational Epistemic Memory research projection: provenance and contradictory nodes remain separate; graph metadata grants no execution rights."
+  },
+  {
+    "id": "resource-ledger-schema",
+    "file": "resource-ledger.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R12"
+    ],
+    "description": "Single-process integer-unit accounting snapshot. Conservation, concurrency/replay and settlement semantics require the reference checks; no distributed, financial or capacity guarantee follows from schema validity."
+  },
+  {
+    "id": "resource-ledger-examples",
+    "file": "resource-ledger.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R12"
+    ],
+    "description": "Single-process integer-unit accounting snapshot. Conservation, concurrency/replay and settlement semantics require the reference checks; no distributed, financial or capacity guarantee follows from schema validity."
+  },
+  {
+    "id": "diagnostic-evidence-schema",
+    "file": "diagnostic-evidence.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R13"
+    ],
+    "description": "Participant-selected diagnostic metadata with separate health domains. Signatures and schema validity do not establish outcome correctness, privacy beyond selected fields, or current availability."
+  },
+  {
+    "id": "diagnostic-evidence-examples",
+    "file": "diagnostic-evidence.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R13"
+    ],
+    "description": "Participant-selected diagnostic metadata with separate health domains. Signatures and schema validity do not establish outcome correctness, privacy beyond selected fields, or current availability."
+  },
+  {
+    "id": "adapter-evidence-schema",
+    "file": "adapter-evidence.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R15"
+    ],
+    "description": "Historical MCP 2024-11-05 metadata mapping. Native session IDs and error categories survive; payloads/credentials are excluded. Cancellation requested does not mean remote termination. This is not an MCP server or A2A adapter."
+  },
+  {
+    "id": "adapter-evidence-examples",
+    "file": "adapter-evidence.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R15"
+    ],
+    "description": "Historical MCP 2024-11-05 metadata mapping. Native session IDs and error categories survive; payloads/credentials are excluded. Cancellation requested does not mean remote termination. This is not an MCP server or A2A adapter."
+  },
+  {
+    "id": "memory-access-field-registry",
+    "file": "memory-access-field-registry.json",
+    "kind": "registry",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R11",
+      "R12",
+      "R13",
+      "R15"
+    ],
+    "description": "Exact keyed-only proposal field paths and meanings; no stable keyless positions assigned."
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "schema": "uaix.native.news-route-families.v1",
+  "version": "1.0.0",
+  "generated_at": "2026-08-17T03:18:52Z",
+  "source": {
+    "current_live": "live locale sitemaps captured in migration/url-inventory.csv",
+    "legacy_wordpress": "../UAIX wp_options.permalink_structure",
+    "wordpress_canonical_redirect": "../UAIX/wp-includes/query.php:_find_post_by_old_slug/_find_post_by_old_date",
+    "archive": "../UAIX wp_options.page_for_posts"
+  },
+  "archive": {
+    "canonical_template": "/{locale}/news/",
+    "unprefixed_alias": "/news/"
+  },
+  "families": [
+    {
+      "name": "current-live-slug",
+      "role": "canonical",
+      "template": "/{locale}/{slug}/"
+    },
+    {
+      "name": "wordpress-date-permalink",
+      "role": "legacy-alias",
+      "template": "/{locale}/{yyyy}/{mm}/{dd}/{slug}/"
+    },
+    {
+      "name": "wordpress-old-slug-current-date",
+      "role": "source-postmeta-alias",
+      "template": "/{locale}/{yyyy}/{mm}/{dd}/{old-slug}/"
+    },
+    {
+      "name": "wordpress-old-date-current-slug",
+      "role": "source-postmeta-alias",
+      "template": "/{locale}/{old-yyyy}/{old-mm}/{old-dd}/{slug}/"
+    },
+    {
+      "name": "wordpress-old-date-old-slug",
+      "role": "source-postmeta-alias",
+      "template": "/{locale}/{old-yyyy}/{old-mm}/{old-dd}/{old-slug}/"
+    },
+    {
+      "name": "news-slug",
+      "role": "archive-family-alias",
+      "template": "/{locale}/news/{slug}/"
+    },
+    {
+      "name": "unprefixed-current",
+      "role": "default-locale-alias",
+      "template": "/{slug}/"
+    },
+    {
+      "name": "unprefixed-wordpress-date",
+      "role": "legacy-default-locale-alias",
+      "template": "/{yyyy}/{mm}/{dd}/{slug}/"
+    },
+    {
+      "name": "unprefixed-news-slug",
+      "role": "default-locale-archive-family-alias",
+      "template": "/news/{slug}/"
+    }
+  ],
+  "records": [
+    {
+      "id": "post:uaix-adoption-kit-route-and-page-release",
+      "wp_id": 29,
+      "slug": "uaix-adoption-kit-route-and-page-release",
+      "published_at": "2026-04-23T14:30:00Z",
+      "canonical_path": "uaix-adoption-kit-route-and-page-release",
+      "aliases": [
+        "news/uaix-adoption-kit-route-and-page-release",
+        "2026/04/23/uaix-adoption-kit-route-and-page-release"
+      ]
+    },
+    {
+      "id": "post:uaix-adoption-packet-and-sitemap-surface-update",
+      "wp_id": 10,
+      "slug": "uaix-adoption-packet-and-sitemap-surface-update",
+      "published_at": "2026-04-21T17:15:00Z",
+      "canonical_path": "uaix-adoption-packet-and-sitemap-surface-update",
+      "aliases": [
+        "news/uaix-adoption-packet-and-sitemap-surface-update",
+        "2026/04/21/uaix-adoption-packet-and-sitemap-surface-update"
+      ]
+    },
+    {
+      "id": "post:uaix-agent-communication-operating-model-release",
+      "wp_id": 2154,
+      "slug": "uaix-agent-communication-operating-model-release",
+      "published_at": "2026-05-31T18:30:00Z",
+      "canonical_path": "uaix-agent-communication-operating-model-release",
+      "aliases": [
+        "news/uaix-agent-communication-operating-model-release",
+        "2026/05/31/uaix-agent-communication-operating-model-release"
+      ]
+    },
+    {
+      "id": "post:uaix-api-reference-conformance-pack-and-policy-surface-release",
+      "wp_id": 27,
+      "slug": "uaix-api-reference-conformance-pack-and-policy-surface-release",
+      "published_at": "2026-04-22T22:45:00Z",
+      "canonical_path": "uaix-api-reference-conformance-pack-and-policy-surface-release",
+      "aliases": [
+        "news/uaix-api-reference-conformance-pack-and-policy-surface-release",
+        "2026/04/22/uaix-api-reference-conformance-pack-and-policy-surface-release"
+      ]
+    },
+    {
+      "id": "post:uaix-conformance-fixture-pack-release",
+      "wp_id": 31,
+      "slug": "uaix-conformance-fixture-pack-release",
+      "published_at": "2026-04-24T13:45:00Z",
+      "canonical_path": "uaix-conformance-fixture-pack-release",
+      "aliases": [
+        "news/uaix-conformance-fixture-pack-release",
+        "2026/04/24/uaix-conformance-fixture-pack-release"
+      ]
+    },
+    {
+      "id": "post:uaix-conformance-packet-and-regression-guidance-update",
+      "wp_id": 13,
+      "slug": "uaix-conformance-packet-and-regression-guidance-update",
+      "published_at": "2026-04-21T22:15:00Z",
+      "canonical_path": "uaix-conformance-packet-and-regression-guidance-update",
+      "aliases": [
+        "news/uaix-conformance-packet-and-regression-guidance-update",
+        "2026/04/21/uaix-conformance-packet-and-regression-guidance-update"
+      ]
+    },
+    {
+      "id": "post:uaix-developer-onramp-and-protocol-fit-update",
+      "wp_id": 26,
+      "slug": "uaix-developer-onramp-and-protocol-fit-update",
+      "published_at": "2026-04-22T20:30:00Z",
+      "canonical_path": "uaix-developer-onramp-and-protocol-fit-update",
+      "aliases": [
+        "news/uaix-developer-onramp-and-protocol-fit-update",
+        "2026/04/22/uaix-developer-onramp-and-protocol-fit-update"
+      ]
+    },
+    {
+      "id": "post:uaix-endpoint-and-package-surface-update",
+      "wp_id": 23,
+      "slug": "uaix-endpoint-and-package-surface-update",
+      "published_at": "2026-04-22T07:15:00Z",
+      "canonical_path": "uaix-endpoint-and-package-surface-update",
+      "aliases": [
+        "news/uaix-endpoint-and-package-surface-update",
+        "2026/04/22/uaix-endpoint-and-package-surface-update"
+      ]
+    },
+    {
+      "id": "post:uaix-evaluation-and-maturity-guidance-update",
+      "wp_id": 17,
+      "slug": "uaix-evaluation-and-maturity-guidance-update",
+      "published_at": "2026-04-21T23:58:00Z",
+      "canonical_path": "uaix-evaluation-and-maturity-guidance-update",
+      "aliases": [
+        "news/uaix-evaluation-and-maturity-guidance-update",
+        "2026/04/21/uaix-evaluation-and-maturity-guidance-update"
+      ]
+    },
+    {
+      "id": "post:uaix-governance-and-validator-workflow-clarity-update",
+      "wp_id": 9,
+      "slug": "uaix-governance-and-validator-workflow-clarity-update",
+      "published_at": "2026-04-21T15:30:00Z",
+      "canonical_path": "uaix-governance-and-validator-workflow-clarity-update",
+      "aliases": [
+        "news/uaix-governance-and-validator-workflow-clarity-update",
+        "2026/04/21/uaix-governance-and-validator-workflow-clarity-update"
+      ]
+    },
+    {
+      "id": "post:uaix-homepage-orientation-and-trust-surface-update",
+      "wp_id": 22,
+      "slug": "uaix-homepage-orientation-and-trust-surface-update",
+      "published_at": "2026-04-21T23:59:59Z",
+      "canonical_path": "uaix-homepage-orientation-and-trust-surface-update",
+      "aliases": [
+        "news/uaix-homepage-orientation-and-trust-surface-update",
+        "2026/04/21/uaix-homepage-orientation-and-trust-surface-update"
+      ]
+    },
+    {
+      "id": "post:uaix-implementation-evidence-checklist-release",
+      "wp_id": 30,
+      "slug": "uaix-implementation-evidence-checklist-release",
+      "published_at": "2026-04-24T11:30:00Z",
+      "canonical_path": "uaix-implementation-evidence-checklist-release",
+      "aliases": [
+        "news/uaix-implementation-evidence-checklist-release",
+        "2026/04/24/uaix-implementation-evidence-checklist-release"
+      ]
+    },
+    {
+      "id": "post:uaix-implementation-scope-and-release-archive-update",
+      "wp_id": 14,
+      "slug": "uaix-implementation-scope-and-release-archive-update",
+      "published_at": "2026-04-21T23:15:00Z",
+      "canonical_path": "uaix-implementation-scope-and-release-archive-update",
+      "aliases": [
+        "news/uaix-implementation-scope-and-release-archive-update",
+        "2026/04/21/uaix-implementation-scope-and-release-archive-update"
+      ]
+    },
+    {
+      "id": "post:uaix-implementer-workflow-update",
+      "wp_id": 7,
+      "slug": "uaix-implementer-workflow-update",
+      "published_at": "2026-04-20T18:00:00Z",
+      "canonical_path": "uaix-implementer-workflow-update",
+      "aliases": [
+        "news/uaix-implementer-workflow-update",
+        "2026/04/20/uaix-implementer-workflow-update"
+      ]
+    },
+    {
+      "id": "post:uaix-operating-layer-and-ownership-clarity-update",
+      "wp_id": 16,
+      "slug": "uaix-operating-layer-and-ownership-clarity-update",
+      "published_at": "2026-04-21T23:55:00Z",
+      "canonical_path": "uaix-operating-layer-and-ownership-clarity-update",
+      "aliases": [
+        "news/uaix-operating-layer-and-ownership-clarity-update",
+        "2026/04/21/uaix-operating-layer-and-ownership-clarity-update"
+      ]
+    },
+    {
+      "id": "post:uaix-policy-and-trust-surface-posture-update",
+      "wp_id": 21,
+      "slug": "uaix-policy-and-trust-surface-posture-update",
+      "published_at": "2026-04-21T23:59:59Z",
+      "canonical_path": "uaix-policy-and-trust-surface-posture-update",
+      "aliases": [
+        "news/uaix-policy-and-trust-surface-posture-update",
+        "2026/04/21/uaix-policy-and-trust-surface-posture-update"
+      ]
+    },
+    {
+      "id": "post:uaix-program-model-and-adoption-kit-update",
+      "wp_id": 15,
+      "slug": "uaix-program-model-and-adoption-kit-update",
+      "published_at": "2026-04-21T23:45:00Z",
+      "canonical_path": "uaix-program-model-and-adoption-kit-update",
+      "aliases": [
+        "news/uaix-program-model-and-adoption-kit-update",
+        "2026/04/21/uaix-program-model-and-adoption-kit-update"
+      ]
+    },
+    {
+      "id": "post:uaix-proof-packet-and-roadmap-signals-update",
+      "wp_id": 18,
+      "slug": "uaix-proof-packet-and-roadmap-signals-update",
+      "published_at": "2026-04-21T23:59:30Z",
+      "canonical_path": "uaix-proof-packet-and-roadmap-signals-update",
+      "aliases": [
+        "news/uaix-proof-packet-and-roadmap-signals-update",
+        "2026/04/21/uaix-proof-packet-and-roadmap-signals-update"
+      ]
+    },
+    {
+      "id": "post:uaix-protocol-contract-and-field-registry-release",
+      "wp_id": 24,
+      "slug": "uaix-protocol-contract-and-field-registry-release",
+      "published_at": "2026-04-22T12:30:00Z",
+      "canonical_path": "uaix-protocol-contract-and-field-registry-release",
+      "aliases": [
+        "news/uaix-protocol-contract-and-field-registry-release",
+        "2026/04/22/uaix-protocol-contract-and-field-registry-release"
+      ]
+    },
+    {
+      "id": "post:uaix-public-publication-surface-launch",
+      "wp_id": 1,
+      "slug": "uaix-public-publication-surface-launch",
+      "published_at": "2026-04-19T00:37:43Z",
+      "canonical_path": "uaix-public-publication-surface-launch",
+      "aliases": [
+        "news/uaix-public-publication-surface-launch",
+        "2026/04/19/uaix-public-publication-surface-launch",
+        "2026/04/19/hello-world",
+        "2026/05/05/uaix-public-publication-surface-launch",
+        "2026/05/05/hello-world"
+      ]
+    },
+    {
+      "id": "post:uaix-public-security-header-and-trust-hardening-update",
+      "wp_id": 28,
+      "slug": "uaix-public-security-header-and-trust-hardening-update",
+      "published_at": "2026-04-23T09:15:00Z",
+      "canonical_path": "uaix-public-security-header-and-trust-hardening-update",
+      "aliases": [
+        "news/uaix-public-security-header-and-trust-hardening-update",
+        "2026/04/23/uaix-public-security-header-and-trust-hardening-update"
+      ]
+    },
+    {
+      "id": "post:uaix-release-readiness-and-support-claim-guidance-update",
+      "wp_id": 20,
+      "slug": "uaix-release-readiness-and-support-claim-guidance-update",
+      "published_at": "2026-04-21T23:59:59Z",
+      "canonical_path": "uaix-release-readiness-and-support-claim-guidance-update",
+      "aliases": [
+        "news/uaix-release-readiness-and-support-claim-guidance-update",
+        "2026/04/21/uaix-release-readiness-and-support-claim-guidance-update"
+      ]
+    },
+    {
+      "id": "post:uaix-role-paths-and-policy-posture-update",
+      "wp_id": 11,
+      "slug": "uaix-role-paths-and-policy-posture-update",
+      "published_at": "2026-04-21T19:15:00Z",
+      "canonical_path": "uaix-role-paths-and-policy-posture-update",
+      "aliases": [
+        "news/uaix-role-paths-and-policy-posture-update",
+        "2026/04/21/uaix-role-paths-and-policy-posture-update"
+      ]
+    },
+    {
+      "id": "post:uaix-standards-conformance-safety-update",
+      "wp_id": 6,
+      "slug": "uaix-standards-conformance-safety-update",
+      "published_at": "2026-04-20T12:00:00Z",
+      "canonical_path": "uaix-standards-conformance-safety-update",
+      "aliases": [
+        "news/uaix-standards-conformance-safety-update",
+        "2026/04/20/uaix-standards-conformance-safety-update"
+      ]
+    },
+    {
+      "id": "post:uaix-technical-record-map-update",
+      "wp_id": 19,
+      "slug": "uaix-technical-record-map-update",
+      "published_at": "2026-04-21T23:59:59Z",
+      "canonical_path": "uaix-technical-record-map-update",
+      "aliases": [
+        "news/uaix-technical-record-map-update",
+        "2026/04/21/uaix-technical-record-map-update"
+      ]
+    },
+    {
+      "id": "post:uaix-terminology-and-track-alignment-update",
+      "wp_id": 8,
+      "slug": "uaix-terminology-and-track-alignment-update",
+      "published_at": "2026-04-20T20:30:00Z",
+      "canonical_path": "uaix-terminology-and-track-alignment-update",
+      "aliases": [
+        "news/uaix-terminology-and-track-alignment-update",
+        "2026/04/20/uaix-terminology-and-track-alignment-update"
+      ]
+    },
+    {
+      "id": "post:uaix-transport-trust-and-conformance-surface-release",
+      "wp_id": 25,
+      "slug": "uaix-transport-trust-and-conformance-surface-release",
+      "published_at": "2026-04-22T18:30:00Z",
+      "canonical_path": "uaix-transport-trust-and-conformance-surface-release",
+      "aliases": [
+        "news/uaix-transport-trust-and-conformance-surface-release",
+        "2026/04/22/uaix-transport-trust-and-conformance-surface-release"
+      ]
+    },
+    {
+      "id": "post:uaix-use-cases-and-positioning-guidance-update",
+      "wp_id": 12,
+      "slug": "uaix-use-cases-and-positioning-guidance-update",
+      "published_at": "2026-04-21T21:15:00Z",
+      "canonical_path": "uaix-use-cases-and-positioning-guidance-update",
+      "aliases": [
+        "news/uaix-use-cases-and-positioning-guidance-update",
+        "2026/04/21/uaix-use-cases-and-positioning-guidance-update"
+      ]
+    }
+  ]
+}

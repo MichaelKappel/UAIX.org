@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:capability-vectors:0.1.0",
+  "title": "capability vectors",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R02"
+  ],
+  "x-uaix-support-boundary": "PROPOSED contract and isolated local reference only. No hosted execution, verified identity, independent interoperability, certification, or publication is established.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile",
+    "proposal_version",
+    "participant",
+    "capability_vectors",
+    "evidence"
+  ],
+  "properties": {
+    "profile": {
+      "const": "uai.capability.statement.v2"
+    },
+    "proposal_version": {
+      "const": "0.1.0"
+    },
+    "participant": {
+      "type": "string",
+      "format": "uri"
+    },
+    "capability_vectors": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "transport",
+        "execution",
+        "profiles",
+        "resources"
+      ],
+      "properties": {
+        "transport": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "http_get_static": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "http_get_dynamic": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "http_post_json": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "async_sse": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "webhook_receive": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "webhook_send": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "file_exchange": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            }
+          }
+        },
+        "execution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "javascript": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "form_submission": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "browser_local_storage": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            }
+          }
+        },
+        "profiles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "resources": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "idempotency_native": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "memory_durable": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            },
+            "correlation_tracking": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown"
+              ],
+              "description": "Absent means unknown; unsupported is an explicit negative claim. Evidence and permission are separate."
+            }
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verification_status",
+        "observation_kind",
+        "scope",
+        "evidence_refs"
+      ],
+      "properties": {
+        "verification_status": {
+          "enum": [
+            "unverified",
+            "verified"
+          ]
+        },
+        "observation_kind": {
+          "enum": [
+            "self_declared",
+            "peer_observed",
+            "independent_test"
+          ]
+        },
+        "scope": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "observer": {
+          "type": "string",
+          "format": "uri"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "implementation_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "verification_status": {
+                "const": "verified"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "observer",
+              "observed_at",
+              "implementation_revision",
+              "method"
+            ],
+            "properties": {
+              "scope": {
+                "minItems": 1
+              },
+              "evidence_refs": {
+                "minItems": 1
+              },
+              "observation_kind": {
+                "enum": [
+                  "peer_observed",
+                  "independent_test"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "legacy_source": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "level"
+      ],
+      "properties": {
+        "model_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "level": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

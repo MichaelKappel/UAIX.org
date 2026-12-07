@@ -1,0 +1,483 @@
+{
+  "deployment_version": "2026.12.06.11",
+  "access": "private on-demand local reference",
+  "reports": [
+    {
+      "report": 1,
+      "title": "UAIX research 01 — Role taxonomy, member identity and onboarding lifecycle",
+      "source": "01-role-taxonomy-and-lifecycle.md",
+      "html": "01-role-taxonomy-and-lifecycle.html",
+      "sha256": "b5d56f60c0720ea6911a775ba4180ce6e8f56f4c6f87cb1319a83f639bf040bc",
+      "bytes": 25175,
+      "words": 3238,
+      "sections": [
+        {
+          "title": "UAIX research 01 — Role taxonomy, member identity and onboarding lifecycle",
+          "id": "uaix-research-01-role-taxonomy-member-identity-and-onboarding-lifecycle",
+          "level": 1
+        },
+        {
+          "title": "Decision summary",
+          "id": "decision-summary",
+          "level": 2
+        },
+        {
+          "title": "1. Alternatives and entity model",
+          "id": "1-alternatives-and-entity-model",
+          "level": 2
+        },
+        {
+          "title": "2. Role catalog (36 reusable templates)",
+          "id": "2-role-catalog-36-reusable-templates",
+          "level": 2
+        },
+        {
+          "title": "3. Lifecycle and state transitions",
+          "id": "3-lifecycle-and-state-transitions",
+          "level": 2
+        },
+        {
+          "title": "4. Authority model",
+          "id": "4-authority-model",
+          "level": 2
+        },
+        {
+          "title": "5. Concrete proposed records and scenarios",
+          "id": "5-concrete-proposed-records-and-scenarios",
+          "level": 2
+        },
+        {
+          "title": "6. Integration, release and open decisions",
+          "id": "6-integration-release-and-open-decisions",
+          "level": 2
+        },
+        {
+          "title": "Proposed release checklist",
+          "id": "proposed-release-checklist",
+          "level": 3
+        },
+        {
+          "title": "Recommendation register (proposed)",
+          "id": "recommendation-register-proposed",
+          "level": 3
+        },
+        {
+          "title": "Sources",
+          "id": "sources",
+          "level": 2
+        }
+      ],
+      "status": "research proposal; source-reported public evidence not independently reverified; no tests executed in report"
+    },
+    {
+      "report": 2,
+      "title": "UAIX research 02 — Role-specific memory, records and package contracts",
+      "source": "02-role-memory-records-and-package-contracts.md",
+      "html": "02-role-memory-records-and-package-contracts.html",
+      "sha256": "a31272dce7f7db83d6667de76ddf347696c17e45947ed923778a1e18b7b2dd89",
+      "bytes": 23472,
+      "words": 2665,
+      "sections": [
+        {
+          "title": "UAIX research 02 — Role-specific memory, records and package contracts",
+          "id": "uaix-research-02-role-specific-memory-records-and-package-contracts",
+          "level": 1
+        },
+        {
+          "title": "Decision summary",
+          "id": "decision-summary",
+          "level": 2
+        },
+        {
+          "title": "1. Storage alternatives and ownership",
+          "id": "1-storage-alternatives-and-ownership",
+          "level": 2
+        },
+        {
+          "title": "2. Records and schema sketches",
+          "id": "2-records-and-schema-sketches",
+          "level": 2
+        },
+        {
+          "title": "3. Additive delta and transaction",
+          "id": "3-additive-delta-and-transaction",
+          "level": 2
+        },
+        {
+          "title": "4. Validation and threat model",
+          "id": "4-validation-and-threat-model",
+          "level": 2
+        },
+        {
+          "title": "5. Worked scenarios and changed-file sets",
+          "id": "5-worked-scenarios-and-changed-file-sets",
+          "level": 2
+        },
+        {
+          "title": "6. Proposed acceptance matrix",
+          "id": "6-proposed-acceptance-matrix",
+          "level": 2
+        },
+        {
+          "title": "Roadmap and unresolved decisions",
+          "id": "roadmap-and-unresolved-decisions",
+          "level": 3
+        },
+        {
+          "title": "Recommendation register",
+          "id": "recommendation-register",
+          "level": 3
+        },
+        {
+          "title": "Sources",
+          "id": "sources",
+          "level": 2
+        }
+      ],
+      "status": "research proposal; source-reported public evidence not independently reverified; no tests executed in report"
+    },
+    {
+      "report": 3,
+      "title": "UAIX research 03 — Website information architecture, member setup UX and work prompt page",
+      "source": "03-website-pages-and-member-setup-ux.md",
+      "html": "03-website-pages-and-member-setup-ux.html",
+      "sha256": "59889fbdb9801dff1f4d5dde2492f0b070407be8bdbb71685162469fa1e35572",
+      "bytes": 23993,
+      "words": 3282,
+      "sections": [
+        {
+          "title": "UAIX research 03 — Website information architecture, member setup UX and work prompt page",
+          "id": "uaix-research-03-website-information-architecture-member-setup-ux-and-work-prompt-page",
+          "level": 1
+        },
+        {
+          "title": "Decision summary",
+          "id": "decision-summary",
+          "level": 2
+        },
+        {
+          "title": "1. Information architecture and alternatives",
+          "id": "1-information-architecture-and-alternatives",
+          "level": 2
+        },
+        {
+          "title": "2. State and visibility matrix",
+          "id": "2-state-and-visibility-matrix",
+          "level": 2
+        },
+        {
+          "title": "3. Member setup flow (wireframe and fields)",
+          "id": "3-member-setup-flow-wireframe-and-fields",
+          "level": 2
+        },
+        {
+          "title": "4. Dedicated Work Prompt page",
+          "id": "4-dedicated-work-prompt-page",
+          "level": 2
+        },
+        {
+          "title": "5. Walkthroughs",
+          "id": "5-walkthroughs",
+          "level": 2
+        },
+        {
+          "title": "6. Proposed browser acceptance scripts and boundaries",
+          "id": "6-proposed-browser-acceptance-scripts-and-boundaries",
+          "level": 2
+        },
+        {
+          "title": "7. Phased release and decisions",
+          "id": "7-phased-release-and-decisions",
+          "level": 2
+        },
+        {
+          "title": "Recommendation register",
+          "id": "recommendation-register",
+          "level": 3
+        },
+        {
+          "title": "Sources",
+          "id": "sources",
+          "level": 2
+        }
+      ],
+      "status": "research proposal; source-reported public evidence not independently reverified; no tests executed in report"
+    },
+    {
+      "report": 4,
+      "title": "UAIX research 04 — Role-aware work prompts, setup prompts and independent report composition",
+      "source": "04-role-aware-prompt-composer.md",
+      "html": "04-role-aware-prompt-composer.html",
+      "sha256": "353bdd227dd199648a072747a99dcddbe575ef37bb364df33881157ec6d43894",
+      "bytes": 31201,
+      "words": 3857,
+      "sections": [
+        {
+          "title": "UAIX research 04 — Role-aware work prompts, setup prompts and independent report composition",
+          "id": "uaix-research-04-role-aware-work-prompts-setup-prompts-and-independent-report-composition",
+          "level": 1
+        },
+        {
+          "title": "Decision summary",
+          "id": "decision-summary",
+          "level": 2
+        },
+        {
+          "title": "1. Intent contract and alternatives",
+          "id": "1-intent-contract-and-alternatives",
+          "level": 2
+        },
+        {
+          "title": "2. Composition pipeline and trust boundaries",
+          "id": "2-composition-pipeline-and-trust-boundaries",
+          "level": 2
+        },
+        {
+          "title": "3. Copy-ready prompt exemplars (synthetic)",
+          "id": "3-copy-ready-prompt-exemplars-synthetic",
+          "level": 2
+        },
+        {
+          "title": "3.1 Ordinary Create — Multi-Agent enabled, no role",
+          "id": "3-1-ordinary-create-multi-agent-enabled-no-role",
+          "level": 3
+        },
+        {
+          "title": "3.2 Add reusable role",
+          "id": "3-2-add-reusable-role",
+          "level": 3
+        },
+        {
+          "title": "3.3 Register second member of existing role",
+          "id": "3-3-register-second-member-of-existing-role",
+          "level": 3
+        },
+        {
+          "title": "3.4 Update existing member scope",
+          "id": "3-4-update-existing-member-scope",
+          "level": 3
+        },
+        {
+          "title": "3.5 Author drafting chapter",
+          "id": "3-5-author-drafting-chapter",
+          "level": 3
+        },
+        {
+          "title": "3.6 Editor limited to recommendations",
+          "id": "3-6-editor-limited-to-recommendations",
+          "level": 3
+        },
+        {
+          "title": "3.7 Independent paperback QA",
+          "id": "3-7-independent-paperback-qa",
+          "level": 3
+        },
+        {
+          "title": "3.8 Layout-only correction (separate production authority)",
+          "id": "3-8-layout-only-correction-separate-production-authority",
+          "level": 3
+        },
+        {
+          "title": "3.9 Architect design recommendation",
+          "id": "3-9-architect-design-recommendation",
+          "level": 3
+        },
+        {
+          "title": "3.10 Developer scoped change",
+          "id": "3-10-developer-scoped-change",
+          "level": 3
+        },
+        {
+          "title": "3.11 Software QA independent verification",
+          "id": "3-11-software-qa-independent-verification",
+          "level": 3
+        },
+        {
+          "title": "3.12 Independent research report (fully self-contained)",
+          "id": "3-12-independent-research-report-fully-self-contained",
+          "level": 3
+        },
+        {
+          "title": "4. Role/domain template and structured input/output",
+          "id": "4-role-domain-template-and-structured-input-output",
+          "level": 2
+        },
+        {
+          "title": "5. Prompt change and failure tests (proposed)",
+          "id": "5-prompt-change-and-failure-tests-proposed",
+          "level": 2
+        },
+        {
+          "title": "Recommendation register",
+          "id": "recommendation-register",
+          "level": 3
+        },
+        {
+          "title": "Sources",
+          "id": "sources",
+          "level": 2
+        }
+      ],
+      "status": "research proposal; source-reported public evidence not independently reverified; no tests executed in report"
+    },
+    {
+      "report": 5,
+      "title": "UAIX research 05 — Human/AI coordination, authority, task ownership and handoffs",
+      "source": "05-human-ai-coordination-and-authority.md",
+      "html": "05-human-ai-coordination-and-authority.html",
+      "sha256": "bc78c0b30e816ee7fd7414f895575a8d11b6a3676f6e2d54e0cf1dfb840dae05",
+      "bytes": 25128,
+      "words": 3134,
+      "sections": [
+        {
+          "title": "UAIX research 05 — Human/AI coordination, authority, task ownership and handoffs",
+          "id": "uaix-research-05-human-ai-coordination-authority-task-ownership-and-handoffs",
+          "level": 1
+        },
+        {
+          "title": "Decision summary",
+          "id": "decision-summary",
+          "level": 2
+        },
+        {
+          "title": "1. Collaboration alternatives and separation of concerns",
+          "id": "1-collaboration-alternatives-and-separation-of-concerns",
+          "level": 2
+        },
+        {
+          "title": "2. Task lifecycle and handoff protocol",
+          "id": "2-task-lifecycle-and-handoff-protocol",
+          "level": 2
+        },
+        {
+          "title": "3. Concurrency, revision conflicts and failure behavior",
+          "id": "3-concurrency-revision-conflicts-and-failure-behavior",
+          "level": 2
+        },
+        {
+          "title": "4. Authority, oversight and privacy",
+          "id": "4-authority-oversight-and-privacy",
+          "level": 2
+        },
+        {
+          "title": "5. Worked scenarios",
+          "id": "5-worked-scenarios",
+          "level": 2
+        },
+        {
+          "title": "A. Nonfiction book series",
+          "id": "a-nonfiction-book-series",
+          "level": 3
+        },
+        {
+          "title": "B. Existing software project",
+          "id": "b-existing-software-project",
+          "level": 3
+        },
+        {
+          "title": "C. Media project",
+          "id": "c-media-project",
+          "level": 3
+        },
+        {
+          "title": "6. Mode comparison and implementation roadmap",
+          "id": "6-mode-comparison-and-implementation-roadmap",
+          "level": 2
+        },
+        {
+          "title": "Proposed adversarial / operational acceptance cases",
+          "id": "proposed-adversarial-operational-acceptance-cases",
+          "level": 3
+        },
+        {
+          "title": "Recommendation register",
+          "id": "recommendation-register",
+          "level": 3
+        },
+        {
+          "title": "Sources",
+          "id": "sources",
+          "level": 2
+        }
+      ],
+      "status": "research proposal; source-reported public evidence not independently reverified; no tests executed in report"
+    },
+    {
+      "report": 6,
+      "title": "UAIX research 06 — Domain role playbooks, book-first MVP and end-to-end acceptance",
+      "source": "06-domain-role-playbooks-and-acceptance.md",
+      "html": "06-domain-role-playbooks-and-acceptance.html",
+      "sha256": "395a278329d1166521fc44344734c1a0ac55ea48e990fddc19cb6350696d58d6",
+      "bytes": 34368,
+      "words": 4329,
+      "sections": [
+        {
+          "title": "UAIX research 06 — Domain role playbooks, book-first MVP and end-to-end acceptance",
+          "id": "uaix-research-06-domain-role-playbooks-book-first-mvp-and-end-to-end-acceptance",
+          "level": 1
+        },
+        {
+          "title": "Decision summary",
+          "id": "decision-summary",
+          "level": 2
+        },
+        {
+          "title": "1. Book and publishing playbooks",
+          "id": "1-book-and-publishing-playbooks",
+          "level": 2
+        },
+        {
+          "title": "2. Additional domain playbooks",
+          "id": "2-additional-domain-playbooks",
+          "level": 2
+        },
+        {
+          "title": "3. End-to-end acceptance design (proposed, not executed)",
+          "id": "3-end-to-end-acceptance-design-proposed-not-executed",
+          "level": 2
+        },
+        {
+          "title": "4. Eviulon-like book-series walkthrough (synthetic)",
+          "id": "4-eviulon-like-book-series-walkthrough-synthetic",
+          "level": 2
+        },
+        {
+          "title": "Sample work prompt A — author",
+          "id": "sample-work-prompt-a-author",
+          "level": 3
+        },
+        {
+          "title": "Sample work prompt B — publication QA",
+          "id": "sample-work-prompt-b-publication-qa",
+          "level": 3
+        },
+        {
+          "title": "Sample work prompt C — production correction",
+          "id": "sample-work-prompt-c-production-correction",
+          "level": 3
+        },
+        {
+          "title": "5. Security, browser and package acceptance",
+          "id": "5-security-browser-and-package-acceptance",
+          "level": 2
+        },
+        {
+          "title": "6. Book-first roadmap, measurable release gates and owner checklist",
+          "id": "6-book-first-roadmap-measurable-release-gates-and-owner-checklist",
+          "level": 2
+        },
+        {
+          "title": "Recommendation register",
+          "id": "recommendation-register",
+          "level": 3
+        },
+        {
+          "title": "Sources",
+          "id": "sources",
+          "level": 2
+        }
+      ],
+      "status": "research proposal; source-reported public evidence not independently reverified; no tests executed in report"
+    }
+  ]
+}

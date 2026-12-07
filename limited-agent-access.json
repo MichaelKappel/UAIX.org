@@ -1,0 +1,33 @@
+{
+  "title": "UAIX Limited Agent Access",
+  "version": "3.198.0",
+  "generated_at_utc": "2026-07-22T00:00:00Z",
+  "canonical_route": "https://uaix.org/en-us/limited-agent-access/",
+  "access_patterns": [
+    "GET public spec page",
+    "GET JSON digest",
+    "GET schema",
+    "GET fixture",
+    "GET conformance checklist",
+    "save evidence locally",
+    "request human review if unable to validate"
+  ],
+  "client_classes": [
+    "full UAIX agents",
+    "UAIX-aware agents",
+    "limited browser agents",
+    "file-handoff agents",
+    "human-mediated agents",
+    "read-only discovery agents",
+    "runtime-backed agents",
+    "legacy/simple agents"
+  ],
+  "forbidden_get_implications": [
+    "state mutation",
+    "execution",
+    "approval",
+    "credential checking",
+    "runtime safety"
+  ],
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+}

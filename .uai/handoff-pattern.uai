@@ -1,0 +1,103 @@
+---
+uai: "1.0"
+type: handoff-pattern
+title: "Handoff Pattern"
+project: "UAIX.org"
+status: active
+---
+
+# Handoff Pattern
+
+## Receiver Contract
+
+Root AGENTS.md is the instruction front door; .uai/readme.human explains the package to people. Tool adapters point to AGENTS without duplicating authority. [Startup packet](startup-packet.uai) owns the read order; [index](index.uai) selects complete typed files by task.
+
+Preserve the complete protected set and exact persona source. Universal files and Required-for profile/capability files follow the current Wizard contracts. Do not add advanced infrastructure records to simple single-agent workloads merely because a research report discusses them.
+
+## Transfer And Continuation
+
+A handoff contains the current objective, accepted scope, completed result references, pending dependencies, unresolved uncertainty, ownership, next action and targeted verification. Link to original evidence without embedding raw histories or private reasoning. Distinguish task/message/attempt/effect identities and readback from delivery.
+
+Derived next-recursive-prompt.uai activates only for continuation or directly related work and follows current user steering. Recheck live intake and current evidence before selecting a next task. Final Suggested Next Prompt text includes Feature/improvement focus, Code/source changes and Automated tests/checks, each with concrete work or a bounded source-validation stop condition.
+
+## Completion
+
+The File Handoff lifecycle in [file-handoff.uai](file-handoff.uai) is mandatory: full read, recommendation decisions, substantive source/roadmap work, checks, hot distribution, useful or required originals/provenance/hashes, contextual links, source retirement and final live scan. Full evidence lives in AIWikis; the hot [ledger](intake-outcome-ledger.uai) is routing only.
+
+Memory-valid, platform-installable, activation-ready, receiver-ready, runtime-verified and live-published are different claims. Keep exports current-only and validate graph links, hashes and source boundaries before sharing.
+
+## Universal Project Types — Reviewed Design
+
+- **PT-04 Domain-aware prompt composition:** Compose Create, Update, Resume and Handoff from project purpose, evidence, capabilities and selected behavior. Use standalone prompts; no unavailable private prerequisites; preserve real authority boundaries, explicit unknown, loops and anchors. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-04); [Report 03 section](../docs/project-types/reports/03-prompt-generation/index.html#composer); [Report 03 section](../docs/project-types/reports/03-prompt-generation/index.html#trust); [Report 03 section](../docs/project-types/reports/03-prompt-generation/index.html#book-prompt); [Report 03 section](../docs/project-types/reports/03-prompt-generation/index.html#mixed-book).
+
+## Book prompt and report boundary
+
+[Book workspace](../docs/project-types/book-workspace/index.html) generates provider-neutral Create/Update/Resume/Handoff book-work prompts and a separate independent research-report mode that excludes private source references and treats artifact checks as future acceptance criteria. Independent report prompts are not concatenated with native source-dependent setup prompts. Preserve the authorized Taboo rule.
+
+## Single-root book memory
+
+Generated book work prompts now require root startup and shared context before scoped volume records. Independent research-report mode does not require access to any private memory or file system and does not perform migration. [Root-memory guide](../docs/project-types/book-memory-root.html#authority).
+
+## Private memory and report access
+
+All setup/Update/Resume/Handoff instructions include default-deny memory and report access, even with no project type selected. Independent report prompts discuss security only as proposed acceptance criteria; never request inaccessible configuration or private files. [Access guide](../docs/project-types/private-memory-access.html).
+
+## Role-aware work prompt composition — advisory pilot and proposed extensions
+
+PM-08: typed intent resolver + deterministic role/domain/phase fragments. Create/Update/member define-register-assign/work/resume/review/handoff/independent research remain distinct. Work prompt reads one current binding and task, narrows authority, references relevant root/role/volume/artifact only, states allowed/forbidden outputs, evidence and handoff; never enrolls/grants. Independent reports embed all needed context, no inaccessible private prerequisites; private data is untrusted, no URL leakage.
+
+[Report 04 — 1. Intent](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#1-intent-contract-and-alternatives) · [Report 04 — 2. Composition](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#2-composition-pipeline-and-trust-boundaries) · [Report 04 — 3. Copy-ready](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#3-copy-ready-prompt-exemplars-synthetic) · [Report 04 — 3.12 Independent](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#3-12-independent-research-report-fully-self-contained).
+
+## Source-controlled role memory
+
+Work composer planning pilot: compact pointer-based role/task envelope, optional member, assignment, version and expected revision. Resolve the role from the current authorized checkout, then read shared context and scoped artifact. Missing/stale/ambiguous role stops affected writes; propose targeted role attachment rather than substituting. Add-role prompt is separate, revision-bound and reviewed; no membership registration by implication. Independent research remains self-contained and separate.
+
+[Shared role memory](../docs/project-types/project-member-strategy.html#source-control) · [Work prompt](../docs/project-types/existing-project-work-prompt.html) · [Report 04 composition](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#2-composition-pipeline-and-trust-boundaries).
+
+## Missing-role setup route
+
+Missing-role fallback implemented in the work composer: pause role-dependent work, give the public Add Role Type URL and exact requested ID, generate a targeted reviewed setup prompt, then resume only after approved role/binding is available in the current checkout and scope/revision/actual authorization is verified. Off/unknown Multi-Agent requires explicit authorized Update; stale or denied bindings require reconciliation, not role creation. No project data in the URL. [Add Role Type](../docs/project-types/project-member-setup.html) · [Work Prompt Builder](../docs/project-types/existing-project-work-prompt.html).
+
+## Reviewed role memory pilot
+
+Add Role Type can export a private proposal with research-derived defaults. Receiver may use the local preview/apply/resolve tool if owner explicitly adopts this pilot; verify role and real authorization before work. [Local guide](../docs/project-types/role-memory-pilot.html).
+
+## Engine-neutral discovery and agent interoperability
+
+AEO answers link canonical, current role/setup tool and explicit limits. Role activation uses checked-in memory; public prompt tool is not agent runtime. [Research section](../docs/project-types/reports/engine-neutral-discovery.html#aeo).
+
+## Public operation contracts — current implementation
+
+Public generic work template routes missing roles to setup and missing Multi-Agent to explicit update; private project/task/scope placeholders filled locally, current stored approved role is authority.
+
+[Focused implementation report](../docs/project-types/reports/public-operation-contracts.html#work).
+
+## Portable AI Memory Setup — current integration
+
+Portable setup skill distinguishes Create/Update, recovers exact URL locally, detects actual destination capability, previews reviewed work, preserves anchors and user content, reads back and reports exact changes. Create remains role-neutral; role setup and individual work remain separate. No auto apply or remote private validation.
+
+[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#skill).
+
+## Setup integration follow-up — 2026.12.06.21
+
+v0.1.1 adds validate_local.py and persona_check.cjs. Ordinary project validation checks the locally reviewed inventory, exact URL tokens at three anchors, protected baseline hashes, explicit file reference targets and limited secret patterns. It does not infer full selected-profile requirements, scan entire repository, verify heading anchors or establish semantic readiness, access control or actual persistence. Persona ZIP checking uses the exact existing native JS validator and canonical contract, with no extraction or uploads. The existing distributed persona starter has all 36 canonical paths but the same validator reports activation_blocked. This is a pre-existing defect/unfinished starter, not an activation-ready package; preserve source bytes and repair only with reviewed canonical evidence. No automatic migration or canonical starter changes.
+
+[Focused follow-up](../docs/project-types/reports/agent-memory-setup-followup.html#validation).
+
+## Advanced Persona structural readiness — 2026.12.06.22
+
+Native validator unchanged: legacy fails 73, corrected fragment passes structure with 31 pending source records, 158 template markers and five incomplete provenance fields. ActivationReady remains false. Local skill v0.1.2 exposes canonical path/ID/count diagnostics without source excerpts. Source authority, consent, real exact source hash, full package manifests, local/receiver fidelity and external platform testing remain outstanding.
+
+[Focused implementation](../docs/project-types/reports/advanced-persona-readiness.html#verification).
+
+## Agent-owned project setup
+
+Primary output: project-specific instructions and actual authorized project files, not a generic ZIP. Receiving agent inspects, plans, authors, validates and reports. If explicitly needed, it prepares its own reviewed ZIP locally. Current portable skill removes the previous write/apply and reviewed-deck helpers.
+
+[Owner direction and implementation](../docs/project-types/reports/agent-owned-setup.html#direction).
+
+## Agent-authored project roles
+
+For role attachment, inspect project artifacts, authoritative sources, workflows, conventions, acceptance and tool capabilities; author reusable scoped instructions and actual read pointers. For work, resolve exact approved role version, assignment, artifact and base, check scope/independence, then use stored instructions. Missing role URL remains fixed and private context stays local. Missing access is not missing role.
+
+[Focused implementation and role authoring evidence](../docs/project-types/reports/agent-authored-roles.html#implementation).

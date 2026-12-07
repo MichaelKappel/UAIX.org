@@ -1,0 +1,430 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/failure-safety-evidence.schema.json",
+  "title": "UAIX deterministic failure-safety evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "status",
+    "scope",
+    "determinism",
+    "canonicalInputs",
+    "sourceFiles",
+    "summary",
+    "scenarios",
+    "limitations"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "kind": {
+      "const": "uaix.failure-safety-evidence.v1"
+    },
+    "status": {
+      "enum": ["passed", "failed"]
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "execution",
+        "networkRequests",
+        "productionRequests",
+        "canonicalInputWrites",
+        "mutableState",
+        "evidenceOutput"
+      ],
+      "properties": {
+        "execution": {
+          "const": "local-offline-fault-injection"
+        },
+        "networkRequests": {
+          "const": 0
+        },
+        "productionRequests": {
+          "const": 0
+        },
+        "canonicalInputWrites": {
+          "const": 0
+        },
+        "mutableState": {
+          "const": "fresh-os-temporary-root-per-scenario"
+        },
+        "evidenceOutput": {
+          "type": "string",
+          "pattern": "^build/reports/[A-Za-z0-9._-]+\\.json$"
+        }
+      }
+    },
+    "determinism": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["clock", "randomness", "ordering", "requestIdentity"],
+      "properties": {
+        "clock": {
+          "const": "frozen-or-not-observed"
+        },
+        "randomness": {
+          "const": "random-temporary-paths-excluded-from-evidence"
+        },
+        "ordering": {
+          "const": "fixed-scenario-and-path-order"
+        },
+        "requestIdentity": {
+          "const": "failure-safety-request-0001"
+        }
+      }
+    },
+    "canonicalInputs": {
+      "$ref": "#/$defs/canonicalInputs"
+    },
+    "sourceFiles": {
+      "type": "array",
+      "minItems": 10,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/sourceFile"
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scenarios",
+        "passed",
+        "failed",
+        "persistentStateComparisons",
+        "unchangedPersistentStates",
+        "publicFailureChecks",
+        "publicFailuresVisible",
+        "sensitiveLeakageDetections",
+        "temporaryRootsCreated",
+        "temporaryRootsRemoved"
+      ],
+      "properties": {
+        "scenarios": {
+          "type": "integer",
+          "minimum": 16
+        },
+        "passed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "failed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "persistentStateComparisons": {
+          "type": "integer",
+          "minimum": 16
+        },
+        "unchangedPersistentStates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "publicFailureChecks": {
+          "type": "integer",
+          "minimum": 9
+        },
+        "publicFailuresVisible": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sensitiveLeakageDetections": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "temporaryRootsCreated": {
+          "type": "integer",
+          "minimum": 16
+        },
+        "temporaryRootsRemoved": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "scenarios": {
+      "type": "array",
+      "minItems": 16,
+      "items": {
+        "$ref": "#/$defs/scenario"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "sourceFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "sha256"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._/-]+$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "canonicalInputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["paths", "files", "bytes", "beforeSha256", "afterSha256", "unchanged"],
+      "properties": {
+        "paths": {
+          "type": "array",
+          "minItems": 8,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "files": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "beforeSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "afterSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "unchanged": {
+          "const": true
+        }
+      }
+    },
+    "httpExpectation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["failureSignal", "statusCode", "errorCode", "title"],
+      "properties": {
+        "failureSignal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "statusCode": {
+          "type": ["integer", "null"],
+          "minimum": 400,
+          "maximum": 599
+        },
+        "errorCode": {
+          "type": ["string", "null"]
+        },
+        "title": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "failureSignal",
+        "statusCode",
+        "errorCode",
+        "title",
+        "contentType",
+        "cacheControl",
+        "bodyBytes",
+        "bodySha256",
+        "publicFailureVisible",
+        "sensitiveLeakageDetected",
+        "stackTraceDetected"
+      ],
+      "properties": {
+        "failureSignal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "statusCode": {
+          "type": ["integer", "null"],
+          "minimum": 400,
+          "maximum": 599
+        },
+        "errorCode": {
+          "type": ["string", "null"]
+        },
+        "title": {
+          "type": ["string", "null"]
+        },
+        "contentType": {
+          "type": ["string", "null"]
+        },
+        "cacheControl": {
+          "type": ["string", "null"]
+        },
+        "bodyBytes": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "bodySha256": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publicFailureVisible": {
+          "type": ["boolean", "null"]
+        },
+        "sensitiveLeakageDetected": {
+          "const": false
+        },
+        "stackTraceDetected": {
+          "const": false
+        }
+      }
+    },
+    "persistentState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "beforeSha256",
+        "afterSha256",
+        "beforeEntries",
+        "afterEntries",
+        "unchanged",
+        "added",
+        "removed",
+        "changed"
+      ],
+      "properties": {
+        "scope": {
+          "const": "fresh-os-temporary-root"
+        },
+        "beforeSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "afterSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "beforeEntries": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "afterEntries": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "unchanged": {
+          "const": true
+        },
+        "added": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "removed": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "changed": {
+          "type": "array",
+          "maxItems": 0
+        }
+      }
+    },
+    "scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "capability",
+        "boundary",
+        "specRequirements",
+        "injectedFault",
+        "expected",
+        "observed",
+        "persistentState",
+        "cleanup",
+        "assertions",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "capability": {
+          "enum": ["php-api", "import", "generator", "concurrency", "archive"]
+        },
+        "boundary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "specRequirements": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [137, 155, 156, 157, 158, 169, 170, 171, 194]
+          }
+        },
+        "injectedFault": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected": {
+          "$ref": "#/$defs/httpExpectation"
+        },
+        "observed": {
+          "$ref": "#/$defs/observation"
+        },
+        "persistentState": {
+          "$ref": "#/$defs/persistentState"
+        },
+        "cleanup": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["temporaryRootRemoved", "transactionResidueEntries"],
+          "properties": {
+            "temporaryRootRemoved": {
+              "const": true
+            },
+            "transactionResidueEntries": {
+              "type": "integer",
+              "const": 0
+            }
+          }
+        },
+        "assertions": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "status": {
+          "const": "passed"
+        }
+      }
+    }
+  }
+}

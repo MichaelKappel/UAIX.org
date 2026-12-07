@@ -1,0 +1,3 @@
+# UAIX 2026.12.06.4 — Reviewed research intake
+
+Root deployable overlay of 2026.12.06.3 plus the previously authorized Taboo and book-priority preparation patch. Eight originals are kept privately; reviewed report editions and recommendation register are in public docs/project-types. No canonical starter, protocol, project-type registry, JS logic or new schema is adopted. Upstream application 3.198.0/package 4.51.0 and pilot registry revision 2026.12.06.3 remain unchanged. Historical deployment inventory is archival. Keep ZIP private; validate hosting denies .uai and .uaix-runtime before deployment. No live deployment.

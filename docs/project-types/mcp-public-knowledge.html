@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MCP public knowledge reference pilot | UAIX</title><meta name="description" content="Use the stateless MCP 2026-07-28 public-knowledge pilot to list reviewed questions, retrieve exact answers and read the fixed public answer registry. No private memory, project changes or agent execution."><link rel="canonical" href="https://uaix.org/docs/project-types/mcp-public-knowledge.html"><meta property="og:title" content="MCP public knowledge reference pilot"><meta property="og:description" content="Use the stateless MCP 2026-07-28 public-knowledge pilot to list reviewed questions, retrieve exact answers and read the fixed public answer registry. No private memory, project changes or agent execution."><meta property="og:url" content="https://uaix.org/docs/project-types/mcp-public-knowledge.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "MCP public knowledge reference pilot", "url": "https://uaix.org/docs/project-types/mcp-public-knowledge.html", "description": "Use the stateless MCP 2026-07-28 public-knowledge pilot to list reviewed questions, retrieve exact answers and read the fixed public answer registry. No private memory, project changes or agent execution.", "inLanguage": "en"}</script><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><nav><a href="/en-us/">UAIX home</a> · <a href="/docs/project-types/agent-discovery.html">Discovery</a> · <a href="/docs/project-types/ag-ui-public-answer.html">AG-UI</a></nav><h1>MCP public knowledge reference pilot</h1><p class="uaix-answer-summary">Use the stateless MCP 2026-07-28 public-knowledge pilot to list reviewed questions, retrieve exact answers and read the fixed public answer registry. No private memory, project changes or agent execution.</p><p>Deployment candidate 2026.12.06.18. Modern revision only. No official SDK or production conformance claim.</p><h2 id="contract">Stateless contract</h2><p>POST /api/mcp. Each request has protocol version and client capabilities in params._meta. Client information is optional. The version, method and applicable name headers must match the body. No initialization, ping, sessions, persistent conversation or GET stream. JSON responses only; clients accept both JSON and SSE. Unknown versions are rejected with supported-version information. No legacy compatibility claim.</p><h2 id="operations">Public operations</h2><p>server/discover, tools/list, tools/call, resources/list, resources/read, resources/templates/list (empty). Eleven tools, including project/role catalogs and a generic work template; see <a href="/docs/project-types/public-operations.html">public operation contracts</a>. Fixed resource URIs: <a href="/public-operations.json">https://uaix.org/public-operations.json</a> and <a href="/public-answers.json">https://uaix.org/public-answers.json</a>. The same fixed public registry and lookup function power AG-UI and MCP. No dynamic file or URL input.</p><h2 id="request">Example HTTP request</h2><pre>POST /api/mcp
+Content-Type: application/json
+Accept: application/json, text/event-stream
+MCP-Protocol-Version: 2026-07-28
+Mcp-Method: tools/call
+Mcp-Name: uaix_lookup_public_answer
+
+{
+  &quot;jsonrpc&quot;: &quot;2.0&quot;,
+  &quot;id&quot;: 1,
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;uaix_lookup_public_answer&quot;,
+    &quot;arguments&quot;: {
+      &quot;question&quot;: &quot;role-memory&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;io.modelcontextprotocol/protocolVersion&quot;: &quot;2026-07-28&quot;,
+      &quot;io.modelcontextprotocol/clientCapabilities&quot;: {},
+      &quot;io.modelcontextprotocol/clientInfo&quot;: {
+        &quot;name&quot;: &quot;ExampleClient&quot;,
+        &quot;version&quot;: &quot;1.0&quot;
+      }
+    }
+  }
+}</pre><h2 id="security">Security boundary</h2><p>Public information only. Do not send secrets, private context or credentials. Explicit allowlist, origin checks, header/body parity, 16 KiB input, 512-byte question, separate per-peer-IP 120/minute quota, no-store, no application transcript retention. Hosting-level TLS, body/concurrency limits, logging and production tests remain required. Self-reported clientInfo is not identity or authorization.</p><h2 id="verification">Verification boundary</h2><p>Locally tested reference profile, not full MCP certification. Official schemas and third-party SDK tests, older MCP versions, subscriptions, authenticated project operations and production deployment are outstanding.</p><h2 id="sources">Protocol sources</h2><p><a href="https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http">Streamable HTTP</a> · <a href="https://modelcontextprotocol.io/specification/2026-07-28/server/discover">Discovery</a> · <a href="https://modelcontextprotocol.io/specification/2026-07-28/server/tools">Tools</a> · <a href="https://modelcontextprotocol.io/specification/2026-07-28/server/resources">Resources</a></p><p><a href="/docs/project-types/agent-memory-setup.html">Dedicated setup-only MCP and portable skill</a>.</p></main></body></html>

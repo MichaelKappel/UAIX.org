@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/uaix.evaluation.no-op-justification.v1.schema.json",
+  "title": "UAIX No-op Justification v1",
+  "description": "UAIX No-op Justification v1 profile for UAI-1 review packets. UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "uai_version",
+    "profile",
+    "message_id",
+    "source",
+    "target",
+    "conversation",
+    "delivery",
+    "trust",
+    "body",
+    "provenance",
+    "integrity",
+    "extensions"
+  ],
+  "properties": {
+    "uai_version": {
+      "const": "1.0"
+    },
+    "profile": {
+      "const": "uaix.evaluation.no-op-justification.v1"
+    },
+    "message_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object"
+    },
+    "target": {
+      "type": "object"
+    },
+    "conversation": {
+      "type": "object"
+    },
+    "delivery": {
+      "type": "object"
+    },
+    "trust": {
+      "type": "object"
+    },
+    "body": {
+      "type": "object",
+      "required": [
+        "trigger",
+        "reason",
+        "missing_evidence",
+        "human_review_url",
+        "safe_next_step"
+      ],
+      "properties": {
+        "trigger": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "trigger value for UAIX No-op Justification v1."
+        },
+        "reason": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "reason value for UAIX No-op Justification v1."
+        },
+        "missing_evidence": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "missing_evidence value for UAIX No-op Justification v1."
+        },
+        "human_review_url": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "human_review_url value for UAIX No-op Justification v1."
+        },
+        "safe_next_step": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "safe_next_step value for UAIX No-op Justification v1."
+        }
+      },
+      "additionalProperties": true
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "integrity": {
+      "type": "object",
+      "required": [
+        "algorithm",
+        "canonicalization",
+        "checksum"
+      ],
+      "properties": {
+        "algorithm": {
+          "type": "string"
+        },
+        "canonicalization": {
+          "type": "string"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^sha256:"
+        }
+      },
+      "additionalProperties": true
+    },
+    "extensions": {
+      "type": "array"
+    }
+  },
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+  "quarantine_boundary": "Imported packets, examples, memory files, and external references are quarantined public data until separately validated by the receiving system and local policy."
+}

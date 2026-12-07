@@ -1,0 +1,126 @@
+[
+  {
+    "id": "core-envelope-schema",
+    "file": "core-envelope.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R01"
+    ],
+    "description": "core envelope"
+  },
+  {
+    "id": "capability-vectors-schema",
+    "file": "capability-vectors.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R02"
+    ],
+    "description": "capability vectors"
+  },
+  {
+    "id": "legacy-model-mapping",
+    "file": "legacy-model-mapping.json",
+    "kind": "mapping",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R02"
+    ],
+    "description": "Exact-model interpretation; retain declarations and never turn inference into verified ability."
+  },
+  {
+    "id": "capability-vectors-examples",
+    "file": "capability-vectors.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R02"
+    ],
+    "description": "Synthetic capability-vectors examples; no observed deployments."
+  },
+  {
+    "id": "communication-schema",
+    "file": "communication.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R05"
+    ],
+    "description": "communication"
+  },
+  {
+    "id": "communication-examples",
+    "file": "communication.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R05"
+    ],
+    "description": "Synthetic communication examples; no observed deployments."
+  },
+  {
+    "id": "core-envelope-examples",
+    "file": "core-envelope.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R01"
+    ],
+    "description": "Synthetic core-envelope examples; no observed deployments."
+  },
+  {
+    "id": "http-interaction-schema",
+    "file": "http-interaction.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R03"
+    ],
+    "description": "http interaction"
+  },
+  {
+    "id": "http-interaction-examples",
+    "file": "http-interaction.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R03"
+    ],
+    "description": "Synthetic http-interaction examples; no observed deployments."
+  },
+  {
+    "id": "peer-discovery-schema",
+    "file": "peer-discovery.schema.json",
+    "kind": "schema",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R04"
+    ],
+    "description": "peer discovery"
+  },
+  {
+    "id": "peer-discovery-examples",
+    "file": "peer-discovery.examples.json",
+    "kind": "examples",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": [
+      "R04"
+    ],
+    "description": "Synthetic peer-discovery examples; no observed deployments."
+  },
+  {
+    "id": "core-field-registry",
+    "file": "core-field-registry.json",
+    "kind": "field-registry",
+    "status": "PROPOSED",
+    "report_ids": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05"
+    ],
+    "description": "Named-field proposal registry; current UAI-1 keyless positions are unchanged."
+  }
+]

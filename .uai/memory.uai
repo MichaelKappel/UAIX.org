@@ -1,0 +1,24 @@
+---
+uai: "1.0"
+type: memory
+title: "Memory Map"
+project: "UAIX.org"
+status: active
+---
+
+# Memory Map
+
+Use [startup-packet](startup-packet.uai) for required order and [index](index.uai) for focused file selection. Keep each current rule in its typed owner and link from related surfaces.
+
+## Placement
+
+| Information | Owner |
+| --- | --- |
+| Instructions, constraints, current decisions, accepted design and next actions | Complete focused .uai files |
+| Report-derived operational requirements | Topic owners linked by report-synthesis.uai |
+| Source implementation and normative contracts | Current repository source, schemas and docs |
+| Original reports, detailed reviews, historical checks, superseded memory | Configured AIWikis raw/wiki memory |
+| Release identity, package inventories, upload evidence | Root workspace.uai and durable publish records |
+| Credentials | Credential storage outside memory; safe inventory pointers only |
+
+[Long-term-memory](long-term-memory.uai) supplies contextual retrieval pointers; [intake outcome](intake-outcome-ledger.uai) points to complete durable proof. Graphs and exports are indexes and cannot promote history or grant authority. Archive folders do not belong under this project's hot .uai root.

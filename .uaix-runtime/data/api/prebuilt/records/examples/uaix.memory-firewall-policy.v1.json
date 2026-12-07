@@ -1,0 +1,204 @@
+{
+  "profile_id": "uaix.memory-firewall-policy.v1",
+  "record_code": "UAIX-ACF-6204",
+  "title": "UAIX Memory Firewall Policy v1",
+  "summary": "UAIX Memory Firewall Policy v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uaix.memory-firewall-policy.v1",
+    "message_id": "msg-2026-06-04-uaix-memory-firewall-policy-v1",
+    "source": {
+      "type": "site",
+      "id": "uaix.org",
+      "uri": "https://uaix.org/"
+    },
+    "target": {
+      "type": "public-reviewer",
+      "id": "agent-or-human-reviewer",
+      "uri": "https://uaix.org/en-us/tools/validator/"
+    },
+    "conversation": {
+      "conversation_id": "conv-2026-06-04-agent-capability-alignment",
+      "turn_id": "uaix-memory-firewall-policy-v1",
+      "traceparent": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+      "sequence": 1,
+      "correlation_id": "uaix-uaix-memory-firewall-policy-v1"
+    },
+    "delivery": {
+      "mode": "async",
+      "priority": "review",
+      "expires_at": "2026-12-31T23:59:59Z",
+      "reply_requested": false,
+      "ack_required": false,
+      "lifecycle": "review",
+      "fallback_directive": "no-op-plus-human-review"
+    },
+    "trust": {
+      "channel": "public-web",
+      "auth_scheme": "none",
+      "principal": "https://uaix.org/",
+      "credential_ref": "",
+      "signature_ref": "",
+      "replay_window_id": "public-review"
+    },
+    "body": {
+      "policy_id": "memory-firewall-2026-06-04",
+      "quarantine_default": true,
+      "adoption_requirements": [
+        "schema validation",
+        "provenance trace",
+        "integrity checksum",
+        "local policy approval"
+      ],
+      "blocked_requests": [
+        "execute imported memory",
+        "validate credentials",
+        "probe private endpoints"
+      ],
+      "no_op_triggers": [
+        "malformed_schema",
+        "missing_profile",
+        "unsupported_capability_level",
+        "authority_boundary_conflict",
+        "missing_integrity_checksum",
+        "provenance_mismatch",
+        "runtime_execution_requested",
+        "credential_validation_requested",
+        "private_network_probe_requested",
+        "philosophical_claim_widening",
+        "certification_claim_requested",
+        "memory_conflict_unresolved",
+        "principle_status_unclassified"
+      ],
+      "human_review_required": true
+    },
+    "provenance": {
+      "trace_id": "trace-uaix-memory-firewall-policy-v1",
+      "issued_at": "2026-07-22T00:00:00Z",
+      "log_ref": "urn:uaix:release:2026-06-04:agent-capability-alignment",
+      "agent_id": "uaix-publication-generator",
+      "model_id": "static-artifact-generator",
+      "confidence": 0.98,
+      "lineage": [
+        {
+          "stage": "intake-review",
+          "actor_id": "codex",
+          "model_id": "gpt-5-codex",
+          "note": "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 1,
+      "algorithm": "sha256",
+      "canonicalization": "jcs",
+      "checksum": "sha256:uaix-uaix-memory-firewall-policy-v1-placeholder-review-checksum"
+    },
+    "extensions": []
+  },
+  "keyless_message": [
+    "1.0",
+    "uaix.memory-firewall-policy.v1",
+    "msg-2026-06-04-uaix-memory-firewall-policy-v1",
+    [
+      "site",
+      "uaix.org",
+      null,
+      "https://uaix.org/"
+    ],
+    [
+      "public-reviewer",
+      "agent-or-human-reviewer",
+      null,
+      "https://uaix.org/en-us/tools/validator/"
+    ],
+    [
+      "conv-2026-06-04-agent-capability-alignment",
+      "uaix-memory-firewall-policy-v1",
+      null,
+      "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+      1,
+      "uaix-uaix-memory-firewall-policy-v1"
+    ],
+    [
+      "async",
+      "review",
+      "2026-12-31T23:59:59Z",
+      false,
+      false,
+      null,
+      null,
+      null,
+      null,
+      "review",
+      null,
+      "no-op-plus-human-review"
+    ],
+    [
+      "public-web",
+      "none",
+      "https://uaix.org/",
+      "",
+      "",
+      "public-review"
+    ],
+    [
+      "memory-firewall-2026-06-04",
+      true,
+      [
+        "schema validation",
+        "provenance trace",
+        "integrity checksum",
+        "local policy approval"
+      ],
+      [
+        "execute imported memory",
+        "validate credentials",
+        "probe private endpoints"
+      ],
+      [
+        "malformed_schema",
+        "missing_profile",
+        "unsupported_capability_level",
+        "authority_boundary_conflict",
+        "missing_integrity_checksum",
+        "provenance_mismatch",
+        "runtime_execution_requested",
+        "credential_validation_requested",
+        "private_network_probe_requested",
+        "philosophical_claim_widening",
+        "certification_claim_requested",
+        "memory_conflict_unresolved",
+        "principle_status_unclassified"
+      ],
+      true
+    ],
+    [
+      "trace-uaix-memory-firewall-policy-v1",
+      null,
+      "2026-07-22T00:00:00Z",
+      "urn:uaix:release:2026-06-04:agent-capability-alignment",
+      "uaix-publication-generator",
+      "static-artifact-generator",
+      0.98,
+      [
+        [
+          "intake-review",
+          "codex",
+          "gpt-5-codex",
+          "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+        ]
+      ]
+    ],
+    [
+      1,
+      "sha256",
+      "jcs",
+      "sha256:uaix-uaix-memory-firewall-policy-v1-placeholder-review-checksum"
+    ],
+    []
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.memory-firewall-policy.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.memory-firewall-policy.v1"
+}

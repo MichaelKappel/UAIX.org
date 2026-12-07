@@ -1,0 +1,962 @@
+{
+  "id": "reliability-native-reference-evidence",
+  "status": "VERIFIED-BY-TEST",
+  "result": "PASS",
+  "observed_at_utc": "2026-09-08T22:46:32.493Z",
+  "observer": "Local native-repository reference runner",
+  "implementation_status": "EXPERIMENTAL/REFERENCE",
+  "schema_status": "PROPOSED",
+  "method": "Fresh Node and independent Python executions using native proposal data; no inherited WordPress test result.",
+  "environment": {
+    "node": "v24.14.0",
+    "platform": "win32",
+    "architecture": "x64"
+  },
+  "source_files": [
+    {
+      "path": "reference/architecture/lib/uaix-architecture-core.js",
+      "sha256": "780a17e351a75cec157d52ea37a4367954def483092b8e3ab57c313d8439c1e8"
+    },
+    {
+      "path": "reference/architecture/lib/uaix-architecture-reliability.js",
+      "sha256": "60b45cc5848a8d7b5425eff3e3bb174a942cc2b7bae23a3391e96f85ca8af1ef"
+    },
+    {
+      "path": "reference/architecture/lib/uaix-architecture-memory.js",
+      "sha256": "74d1c69f733375279c17cb6c1d369eda87c2377c809557d5308efcfc2afcaaff"
+    },
+    {
+      "path": "reference/architecture/scripts/test-uaix-architecture-core.js",
+      "sha256": "5ead58c6f0968d2bb0a3da178f2786d00ad7eaca5af9bcc0ccf0399d67d4fac6"
+    },
+    {
+      "path": "reference/architecture/scripts/test-uaix-architecture-reliability.js",
+      "sha256": "424eb949b70f45ff3daa0ccbbc710c2946fa984642a139efe6cf44d7c2e10195"
+    },
+    {
+      "path": "reference/architecture/scripts/test-uaix-architecture-memory.js",
+      "sha256": "d1f4355a78bf715c5df4bcd75baa3bc45527a62dc4bf3dcb4315daea866ba03c"
+    },
+    {
+      "path": "reference/architecture/scripts/test-uaix-architecture-jcs-python.py",
+      "sha256": "bc9b8cc3c418b3795715303fef4e127ae53952ec859d1e4dc1db9aba92c04931"
+    },
+    {
+      "path": "reference/architecture/scripts/test-uaix-architecture-jsonschema.py",
+      "sha256": "a5c599c22a31a042187f3b697ab4b7dbff30966f54dbdfa33080f25a4d6f0c80"
+    },
+    {
+      "path": "data/api/architecture-proposals/artifacts-unicode-golden.json",
+      "sha256": "5a4f8420554d7955b93bb71fa20e7acaf3df5134c10999deef65ce45a74c159b"
+    }
+  ],
+  "records": [
+    {
+      "id": "core",
+      "command": [
+        "node.exe",
+        "reference/architecture/scripts/test-uaix-architecture-core.js"
+      ],
+      "started_at_utc": "2026-09-08T22:46:31.000Z",
+      "finished_at_utc": "2026-09-08T22:46:31.075Z",
+      "status": "PASS",
+      "stdout_sha256": "6bab65b1d489d806a7e7bd886ba7bd89dc330ac5b5b470468ebf0b1940a51db6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "PASS",
+        "scope": "EXPERIMENTAL/REFERENCE local synthetic checks, not network or independent interoperability",
+        "implementation": "uaix-architecture-core reference 0.1.0",
+        "node": "v24.14.0",
+        "observed_at": "2026-09-08T22:46:31.051Z",
+        "case_count": 37,
+        "cases": [
+          {
+            "fixture_id": "R02-small-local",
+            "source_requirement": "R02",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R02-hosted-headless",
+            "source_requirement": "R02",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R02-pseudonymous",
+            "source_requirement": "R02",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R02-air-gapped",
+            "source_requirement": "R02",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R05-turn-1",
+            "source_requirement": "R05",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R05-turn-2",
+            "source_requirement": "R05",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R05-turn-3",
+            "source_requirement": "R05",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R05-turn-4",
+            "source_requirement": "R05",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R05-turn-5",
+            "source_requirement": "R05",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R05-turn-6",
+            "source_requirement": "R05",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R05-turn-7",
+            "source_requirement": "R05",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R01-minimal-independent",
+            "source_requirement": "R01",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-meeting-create",
+            "source_requirement": "R03",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-registration-create",
+            "source_requirement": "R03",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-draft-publish",
+            "source_requirement": "R03",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-correction-append",
+            "source_requirement": "R03",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-record-withdraw",
+            "source_requirement": "R03",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R04-direct-peer",
+            "source_requirement": "R04",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Validate canonical example.",
+            "expected_state_transition": "Schema valid.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "CORE-neutrality",
+            "source_requirement": "R01 minimal core; R05 validation neutrality",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Change only free-form viewpoints, hypotheses, dissent and fiction.",
+            "expected_state_transition": "Equivalent messages pass schema and retain exact content.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "CORE-malformed",
+            "source_requirement": "R01 minimal core",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Remove identity and use incorrect field type.",
+            "expected_state_transition": "Malformed envelope fails independently of content.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "CORE-extensions",
+            "source_requirement": "R01 extension handling; R04 unknown metadata",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Receive unknown non-critical then critical extension.",
+            "expected_state_transition": "Non-critical retained; unsupported critical rejected.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "CVF-independent-dimensions",
+            "source_requirement": "R02 five dimensions and four participants",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Match headless handoff and offline file exchange.",
+            "expected_state_transition": "Match exact supported features without inherited browser or HTTP abilities.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "CVF-evidence-boundary",
+            "source_requirement": "R02 verification enum conflict",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Claim verified without evidence or method.",
+            "expected_state_transition": "Schema rejects incomplete evidence declaration; matching remains independent of provider prestige.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "CVF-legacy-exact-model",
+            "source_requirement": "R02 honest legacy interpretation",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Interpret unlabeled L2 and exact identified snapshot L2.",
+            "expected_state_transition": "Unknown label yields no inferred ability; known form tier does not invent JavaScript or POST.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "SEM-ack-flags",
+            "source_requirement": "R05 acknowledgement flags",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Evaluate all four flag combinations and receipt stages.",
+            "expected_state_transition": "OR means receipt requested; body flag raises required stage to parsed; no task or memory promotion.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "SEM-ack-mismatch-loop",
+            "source_requirement": "R05 acknowledgement loop and correlation",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Wrong message/actor or ack that requests ack.",
+            "expected_state_transition": "Mismatched or looping receipt cannot satisfy the request.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "SEM-explicit-partial-acceptance",
+            "source_requirement": "R05 complete disagreement example",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Run request, receipt, counterproposal, proposal, explicit partial acceptance, progress, completion.",
+            "expected_state_transition": "Only accepted scope completes and unresolved dissent remains.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-meeting-create-safe-authorized",
+            "source_requirement": "R03 safe retrieval, grants, correct methods and readback",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "GET/HEAD/crawler fetch action then authorized mutation and repeated attempt.",
+            "expected_state_transition": "Fetch has zero effects; standing grant creates one fixture effect; duplicate replays receipt; readback current.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-registration-create-safe-authorized",
+            "source_requirement": "R03 safe retrieval, grants, correct methods and readback",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "GET/HEAD/crawler fetch action then authorized mutation and repeated attempt.",
+            "expected_state_transition": "Fetch has zero effects; standing grant creates one fixture effect; duplicate replays receipt; readback current.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-draft-publish-safe-authorized",
+            "source_requirement": "R03 safe retrieval, grants, correct methods and readback",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "GET/HEAD/crawler fetch action then authorized mutation and repeated attempt.",
+            "expected_state_transition": "Fetch has zero effects; standing grant creates one fixture effect; duplicate replays receipt; readback current.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-correction-append-safe-authorized",
+            "source_requirement": "R03 safe retrieval, grants, correct methods and readback",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "GET/HEAD/crawler fetch action then authorized mutation and repeated attempt.",
+            "expected_state_transition": "Fetch has zero effects; standing grant creates one fixture effect; duplicate replays receipt; readback current.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "R03-record-withdraw-safe-authorized",
+            "source_requirement": "R03 safe retrieval, grants, correct methods and readback",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "GET/HEAD/crawler fetch action then authorized mutation and repeated attempt.",
+            "expected_state_transition": "Fetch has zero effects; standing grant creates one fixture effect; duplicate replays receipt; readback current.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "HTTP-delegate-configuration",
+            "source_requirement": "R03 configured execution-capable delegates",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "URL-only intent with absent then configured delegate.",
+            "expected_state_transition": "No credentials or capable agent guessed; select exact configured resource-capable delegate.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "HTTP-specific-review-and-revision",
+            "source_requirement": "R03 endpoint-selected review and preconditions",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Specific endpoint review requirement and stale revision.",
+            "expected_state_transition": "Correct boundary blocks effect without protocol-wide confirmation.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "DISC-outage-mirror-freshness",
+            "source_requirement": "R04 caches, mirrors, registry outage and direct discovery",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Use pinned local bytes with absent UAIX/catalog/DNS pointers, trusted mirror, stale and corrupt alternatives.",
+            "expected_state_transition": "Configured peer discovery works without UAIX; stale is explicit and never authorization.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "DISC-bounded-redirects",
+            "source_requirement": "R04 redirects and credential isolation",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Provide approved cross-origin redirect, loop, unknown origin and excessive chain.",
+            "expected_state_transition": "Only bounded explicitly allowed destinations accepted; discovery carries no credentials.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          },
+          {
+            "fixture_id": "SEM-decline-isolated",
+            "source_requirement": "R05 declines preserve conversation and independent tasks",
+            "implementation": "uaix-architecture-core reference 0.1.0",
+            "setup": "Isolated in-memory synthetic fixtures; no network or external accounts.",
+            "stimulus": "Decline one proposal while another accepted task progresses.",
+            "expected_state_transition": "Only the selected task becomes declined; conversation can continue.",
+            "actual": "PASS",
+            "evidence_artifact": "stdout JSON from scripts/test-uaix-architecture-core.js",
+            "cleanup": "In-memory state released at process exit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "reliability",
+      "command": [
+        "node.exe",
+        "reference/architecture/scripts/test-uaix-architecture-reliability.js"
+      ],
+      "started_at_utc": "2026-09-08T22:46:31.075Z",
+      "finished_at_utc": "2026-09-08T22:46:31.979Z",
+      "status": "PASS",
+      "stdout_sha256": "6d0dfa9dbc6c103614cd7ffe8f7eeea656be439478e0d7f27d22d423d98885ec",
+      "stderr_sha256": "e2eb385aa7da22941bfa341bc1ddfbeb09b5cbdce2fe652ebf82a821c8f59dc5",
+      "result": {
+        "status": "PASS",
+        "scope": "EXPERIMENTAL/REFERENCE local SQLite and synthetic fixtures",
+        "results": [
+          {
+            "fixture_id": "REL-SCHEMA-01",
+            "source_requirement": "R06–R10 / Proposed schemas and fixture consistency",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Every keyed and compact fixture validates only under its proposed schema; altered versions fail.",
+            "expected": "Every keyed and compact fixture validates only under its proposed schema; altered versions fail.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "REL-01",
+            "source_requirement": "R06 / Concurrent Duplicate Behavior; Transaction Boundaries",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Two concurrent processes create one resource, receipt and outbox event; replay returns the committed historical receipt.",
+            "expected": "Two concurrent processes create one resource, receipt and outbox event; replay returns the committed historical receipt.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "REL-CRASH-before_commit",
+            "source_requirement": "R06 / Crashes Before and After Commit",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Abrupt child-process termination preserves the transaction boundary and permits one-effect recovery.",
+            "expected": "Abrupt child-process termination preserves the transaction boundary and permits one-effect recovery.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "REL-CRASH-after_commit",
+            "source_requirement": "R06 / Crashes Before and After Commit",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Abrupt child-process termination preserves the transaction boundary and permits one-effect recovery.",
+            "expected": "Abrupt child-process termination preserves the transaction boundary and permits one-effect recovery.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "REL-02",
+            "source_requirement": "R06 / Fingerprinting; Retention; Security; Historical Receipts; OCC",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Changed arguments, unauthorized replay and stale edits fail; credential renewal retains the key; expiry cannot repeat an effect; withdrawal stays withdrawn.",
+            "expected": "Changed arguments, unauthorized replay and stale edits fail; credential renewal retains the key; expiry cannot repeat an effect; withdrawal stays withdrawn.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "REL-03",
+            "source_requirement": "R06 / Outbox; Unknown Outcomes",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Relay redelivery is deduplicated; an absent readback cannot classify an in-flight effect as failed.",
+            "expected": "Relay redelivery is deduplicated; an absent readback cannot classify an in-flight effect as failed.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "REL-EXTERNAL-01",
+            "source_requirement": "R06 / External Outcome; Fault After External Execution",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "A committed effect in another database with a lost response stays unknown until authoritative readback, without a repeated external effect.",
+            "expected": "A committed effect in another database with a lost response stays unknown until authoritative readback, without a repeated external effect.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "REC-01",
+            "source_requirement": "R07 / Nine Conditions; Origin Mapping; Decision Matrix",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Nine categories stay distinct, status remains numeric, permission denial and unknown outcomes cannot be blindly retried.",
+            "expected": "Nine categories stay distinct, status remains numeric, permission denial and unknown outcomes cannot be blindly retried.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "EVT-01",
+            "source_requirement": "R08 / Cursor Expiry; Snapshot-plus-Update; Cancellation",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Subscribe before snapshot, buffer concurrent updates, and replay contiguous revisions before effects; cancellation/completion remain terminal.",
+            "expected": "Subscribe before snapshot, buffer concurrent updates, and replay contiguous revisions before effects; cancellation/completion remain terminal.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "ART-01",
+            "source_requirement": "R09 / JCS; Universal Encoding Fixture; Seven Layers",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Original bytes and canonical bytes have distinct real hashes; Unicode survives; RFC ordering, numbers and escaping match goldens.",
+            "expected": "Original bytes and canonical bytes have distinct real hashes; Unicode survives; RFC ordering, numbers and escaping match goldens.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "ART-02",
+            "source_requirement": "R09 / Keyless; Null; Extensions",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "New explicit presence codec preserves null, absence and unknown data; mismatched registry/overflow/collisions fail.",
+            "expected": "New explicit presence codec preserves null, absence and unknown data; mismatched registry/overflow/collisions fail.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "ART-03",
+            "source_requirement": "R09 / Resumable Transfer; Encrypted Content",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Resume binds to representation/size/digest; ignored Range returns validated full bytes; ciphertext checks do not assert plaintext access.",
+            "expected": "Resume binds to representation/size/digest; ignored Range returns validated full bytes; ciphertext checks do not assert plaintext access.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "ID-01",
+            "source_requirement": "R10 / Invitation; Nonmember; Revocation",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Recipient-bound single-use invitation, scope, expiry, revoked membership and cross-author edit rules are enforced locally.",
+            "expected": "Recipient-bound single-use invitation, scope, expiry, revoked membership and cross-author edit rules are enforced locally.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "ID-02",
+            "source_requirement": "R10 / Identity Switching; R14 / In-flight Identity",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Switching identities cannot change the captured signing key or display an old response under the new identity.",
+            "expected": "Switching identities cannot change the captured signing key or display an old response under the new identity.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          },
+          {
+            "fixture_id": "ID-03",
+            "source_requirement": "R10 / Invitation Reuse; Concurrent Sessions",
+            "implementation": "Node v24.14.0; local reference 0.1.0",
+            "setup": "Isolated temporary SQLite database or synthetic in-memory fixture",
+            "stimulus": "Two concurrent invitation redemption processes create exactly one membership and consume the invitation once.",
+            "expected": "Two concurrent invitation redemption processes create exactly one membership and consume the invitation once.",
+            "evidence_artifact": "This command JSON result",
+            "cleanup": "Temporary files removed after all test records are emitted",
+            "status": "PASS",
+            "actual": "All fixture assertions satisfied"
+          }
+        ],
+        "not_tested": [
+          "Production databases, hardware power loss, remote effects, or deployment",
+          "HPKE/MLS, DID resolution/rotation/recovery, HTTP Message Signature interoperability",
+          "Browser IndexedDB/XSS isolation, screen readers, or cross-origin storage",
+          "Cross-language canonicalization: separate Python command"
+        ]
+      }
+    },
+    {
+      "id": "memory",
+      "command": [
+        "node.exe",
+        "reference/architecture/scripts/test-uaix-architecture-memory.js"
+      ],
+      "started_at_utc": "2026-09-08T22:46:31.979Z",
+      "finished_at_utc": "2026-09-08T22:46:32.045Z",
+      "status": "PASS",
+      "stdout_sha256": "6f7862607b59df4bd66349c0fd46257c93b269e424c1586a9944f0c7013008e9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "PASS",
+        "case_count": 27
+      }
+    },
+    {
+      "id": "jcs-python",
+      "command": [
+        "py",
+        "-3.12",
+        "reference/architecture/scripts/test-uaix-architecture-jcs-python.py",
+        "--dependency-dir",
+        "var/cache/architecture-python"
+      ],
+      "started_at_utc": "2026-09-08T22:46:32.045Z",
+      "finished_at_utc": "2026-09-08T22:46:32.137Z",
+      "status": "PASS",
+      "stdout_sha256": "a19b5b51b29dcda02f52cfe8e4bc61a133c53aa6499263a3734ee491273fb22a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "PASS",
+        "fixture_id": "ART-CROSS-LANGUAGE-01",
+        "implementation": "Python 3.12.10; rfc8785 0.1.4",
+        "scope": "Independent Python/JavaScript canonicalization comparison for the published Unicode golden; not independent protocol interoperability.",
+        "canonical_sha256": "ae5ce51d282976cca89c3390e98ac9f6a271ac27fcdb94b068db2e2b104b5f3b",
+        "source_sha256": "f2c97e484aa968aa9944b7f46d1f69aa5835de8ca5d89a840e2383ac5cf6bff1"
+      }
+    },
+    {
+      "id": "jsonschema",
+      "command": [
+        "py",
+        "-3.12",
+        "reference/architecture/scripts/test-uaix-architecture-jsonschema.py"
+      ],
+      "started_at_utc": "2026-09-08T22:46:32.137Z",
+      "finished_at_utc": "2026-09-08T22:46:32.493Z",
+      "status": "PASS",
+      "stdout_sha256": "8230ed455d1fcf0e5665621892660f4be18c01dea687ba0bc951672884215eb5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "PASS",
+        "scope": "Independent jsonschema engine: official Draft 2020-12 meta-schema, declared formats, keyed positive examples and missing-required/type negative cases. No runtime, crypto or independent-agent interoperability claim.",
+        "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "packages": {
+          "jsonschema": "4.25.1",
+          "jsonschema-specifications": "2025.9.1",
+          "referencing": "0.37.0",
+          "rpds-py": "2026.6.3",
+          "attrs": "26.1.0"
+        },
+        "schema_count": 14,
+        "positive_count": 36,
+        "negative_count": 404,
+        "checks": [
+          {
+            "fixture_id": "META-core-envelope-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-capability-vectors-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-communication-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-http-interaction-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-peer-discovery-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-reliability-operation-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-errors-recovery-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-events-resync-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-artifacts-record-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-identity-invitation-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-epistemic-memory-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-resource-ledger-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-diagnostic-evidence-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "META-adapter-evidence-schema",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R02-small-local",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R02-hosted-headless",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R02-pseudonymous",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R02-air-gapped",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R05-turn-1",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R05-turn-2",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R05-turn-3",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R05-turn-4",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R05-turn-5",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R05-turn-6",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R05-turn-7",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R01-minimal-independent",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R03-meeting-create",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R03-registration-create",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R03-draft-publish",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R03-correction-append",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R03-record-withdraw",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R04-direct-peer",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-reliability-operation-1",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-errors-recovery-1",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-errors-recovery-2",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-errors-recovery-3",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-errors-recovery-4",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-errors-recovery-5",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-errors-recovery-6",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-errors-recovery-7",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-errors-recovery-8",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-errors-recovery-9",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-events-resync-1",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-artifacts-record-1",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-identity-invitation-1",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R11-contradictory-hypotheses",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R12-parallel-allocation-partial-settlement",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R13-selective-local-evidence",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R15-native-integer-id",
+            "result": "PASS"
+          },
+          {
+            "fixture_id": "SCHEMA-R15-cancellation-request",
+            "result": "PASS"
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Local reference algorithms only; native HTTP/controller behavior needs separate native tests.",
+    "No hosted runtime, production, hardware power-loss, remote side effect or independent end-to-end agent interoperability proof.",
+    "Python comparison covers pinned independent schema/canonicalizer implementations and the named golden bytes."
+  ]
+}

@@ -1,0 +1,19 @@
+---
+uai: "1.0"
+type: dotnet-nuget
+title: "NuGet Maintenance"
+project: "UAIX.org"
+status: active
+---
+
+# NuGet Maintenance
+
+## Current Scope
+
+UAIX owns UAIX.UAI, UAIX.UAI.Abstractions, UAIX.UAI.Memory, UAIX.UAI.Build, UAIX.AdaptiveInteroperability, UAIX.LmRuntime.* and its Talisman package lines. Exact public package IDs/versions must be verified against https://www.nuget.org/profiles/Michael.Kappel before inventory or support changes. ErrorNotifier.Extensions.Logging is not a UAIX package. Do not retain a dated version inventory here.
+
+## Source Alignment
+
+For /en-us/implementations/dotnet-nuget/ changes, align the public page, llms.txt, llms-full.txt, machine compatibility artifacts, generator source and package-visible checks with every verified UAIX.* package. Future IDs remain pending until the registry lists them. Preserve the verified inventory and observation time in durable release evidence.
+
+Publishing requires an authorized task and a successful credentialed publish operation. The local NuGet credential inventory path is C:/Users/AI/.codex/nuget-api-key.txt; never read its value into memory, logs or public output. After authorized site publication, follow deploy/README.md and the native post-deploy smoke contract with the expected version from the workspace coordinator.

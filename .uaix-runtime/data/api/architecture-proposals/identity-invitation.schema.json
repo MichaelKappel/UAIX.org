@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:identity-invitation:0.1.0",
+  "title": "Recipient-bound private workspace invitation evidence",
+  "description": "Recipient-bound private workspace invitation evidence",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R10"
+  ],
+  "x-uaix-support-boundary": "PROPOSED portable records and EXPERIMENTAL/REFERENCE local fixtures. No hosted runtime, cryptographic verification service, identity service, broker, or independent interoperability claim.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "proposal_version": {
+      "const": "0.1.0",
+      "type": "string"
+    },
+    "invitation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "issuer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recipient": {
+      "type": "string",
+      "minLength": 1
+    },
+    "workspace_uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "scope": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "expires_at_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reuse_limit": {
+      "const": 1,
+      "type": "integer"
+    },
+    "revocation_ref": {
+      "type": "string",
+      "format": "uri"
+    },
+    "delegation": {
+      "const": "forbidden_unless_separately_granted",
+      "type": "string"
+    },
+    "token_disclosure": {
+      "const": "excluded_from_public_evidence",
+      "type": "string"
+    },
+    "membership_change_policy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identity_switch_policy": {
+      "const": "complete_in_origin_identity_context",
+      "type": "string"
+    },
+    "custody_binding": {
+      "type": "string",
+      "enum": [
+        "implementation_selected",
+        "webcrypto_reference",
+        "hsm_kms_reference"
+      ]
+    }
+  },
+  "required": [
+    "proposal_version",
+    "invitation_id",
+    "issuer",
+    "recipient",
+    "workspace_uri",
+    "scope",
+    "expires_at_ms",
+    "reuse_limit",
+    "revocation_ref",
+    "delegation",
+    "token_disclosure",
+    "membership_change_policy",
+    "identity_switch_policy",
+    "custody_binding"
+  ]
+}

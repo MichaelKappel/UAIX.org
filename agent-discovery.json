@@ -1,0 +1,394 @@
+{
+  "format": "uaix.public-capability-catalog.v1",
+  "deployment_version": "2026.12.06.26",
+  "standard_version": "UAI-1 1.0",
+  "origin": "https://uaix.org",
+  "publication_status": "deployment candidate; production not verified",
+  "scope": "public allowlist only; no authorization or runtime claim",
+  "resources": [
+    {
+      "id": "project-types",
+      "url": "https://uaix.org/uaix-project-types.html",
+      "title": "Project types",
+      "answer": "UAIX supports 43 project-type choices with advisory planning profiles. Select the actual project purpose before memory and collaboration settings.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "project-research",
+      "url": "https://uaix.org/docs/project-types/index.html",
+      "title": "Project type research summaries",
+      "answer": "Read public summaries of project-type research; full research reports are private and proposed contracts are not adopted standards.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "book-workspace",
+      "url": "https://uaix.org/docs/project-types/book-workspace/index.html",
+      "title": "Book writing workspace",
+      "answer": "Configure a book or series, generate a scoped planning prompt, and export a private advisory planning package locally.",
+      "language": "en",
+      "kind": "local-tool",
+      "status": "available in deployment candidate",
+      "execution": "browser-local advisory; no agent execution"
+    },
+    {
+      "id": "book-priority",
+      "url": "https://uaix.org/docs/project-types/book-writing-priority.html",
+      "title": "Book writing and publishing priority",
+      "answer": "Review book-specific continuity, editorial authority, manuscript fidelity and publication acceptance requirements.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "book-memory",
+      "url": "https://uaix.org/docs/project-types/book-memory-root.html",
+      "title": "Single-root book memory",
+      "answer": "Keep shared library knowledge and volume-specific records in one authoritative root .uai directory; retain only relevant current memory.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "book-audit",
+      "url": "https://uaix.org/docs/project-types/book-memory-audit.html",
+      "title": "Existing book memory audit",
+      "answer": "Use a local read-only utility to inventory an existing book project and identify duplicate memory without automatic migration.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "private-access",
+      "url": "https://uaix.org/docs/project-types/private-memory-access.html",
+      "title": "Private memory protection",
+      "answer": "Restrict project memory and retained research by default using real hosting authorization and access verification.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "project-roadmap",
+      "url": "https://uaix.org/docs/project-types/integration-roadmap.html",
+      "title": "Project type implementation roadmap",
+      "answer": "Review proposed project-type development decisions and acceptance criteria; distinguish research from delivered features.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "member-strategy",
+      "url": "https://uaix.org/docs/project-types/project-member-strategy.html",
+      "title": "Project member strategy",
+      "answer": "Use reusable role definitions and individual member assignments in existing Multi-Agent projects; initial setup remains role-neutral.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "role-setup",
+      "url": "https://uaix.org/docs/project-types/project-member-setup.html",
+      "title": "Add agent type to an existing project",
+      "answer": "Generate a targeted prompt for the receiving agent to inspect the existing project and author approved reusable role instructions in its shared .uai memory. No automatic enrollment or permission grant.",
+      "language": "en",
+      "kind": "local-tool",
+      "status": "available in deployment candidate",
+      "execution": "browser-local advisory; no agent execution"
+    },
+    {
+      "id": "work-prompt",
+      "url": "https://uaix.org/docs/project-types/existing-project-work-prompt.html",
+      "title": "Existing project work prompt",
+      "answer": "Generate a role-specific work prompt that resolves approved shared role memory, verifies the current assignment and routes missing roles to setup. No agent is launched.",
+      "language": "en",
+      "kind": "local-tool",
+      "status": "available in deployment candidate",
+      "execution": "browser-local advisory; no agent execution"
+    },
+    {
+      "id": "role-memory",
+      "url": "https://uaix.org/docs/project-types/role-memory-pilot.html",
+      "title": "Source-controlled role memory pilot",
+      "answer": "Review, apply and resolve reusable role records using an optional local Python utility. The pilot is not a canonical membership contract.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "agent-discovery",
+      "url": "https://uaix.org/docs/project-types/agent-discovery.html",
+      "title": "Engine-neutral discovery and agent interoperability",
+      "answer": "Discover current public UAIX capabilities, authoritative standards and planning tools, with clear boundaries for future agent protocol adapters.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "authoritative-answers",
+      "url": "https://uaix.org/docs/project-types/authoritative-answers.html",
+      "title": "UAIX authoritative answers",
+      "answer": "Find concise, versioned answers about AI project memory, book writing, role-specific work prompts, privacy, UAI-1 and current interoperability limits.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "read-only documentation"
+    },
+    {
+      "id": "ag-ui-public-answer",
+      "url": "https://uaix.org/docs/project-types/ag-ui-public-answer.html",
+      "title": "AG-UI public-answer reference pilot",
+      "answer": "Use a bounded AG-UI 1.0 HTTP/SSE reference pilot to retrieve reviewed public UAIX answers. It is deterministic, single-turn and read-only; no model, private memory, tools, or project mutation.",
+      "language": "en",
+      "kind": "local-tool",
+      "status": "available in deployment candidate",
+      "execution": "public read-only HTTP/SSE; no project execution"
+    },
+    {
+      "id": "mcp-public-knowledge",
+      "url": "https://uaix.org/docs/project-types/mcp-public-knowledge.html",
+      "title": "MCP public knowledge reference pilot",
+      "answer": "Use the stateless MCP 2026-07-28 public-knowledge pilot to list reviewed questions, retrieve exact answers and read the fixed public answer registry. No private memory, project changes or agent execution.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "public read-only JSON-RPC; no project execution"
+    },
+    {
+      "id": "public-operations",
+      "url": "https://uaix.org/docs/project-types/public-operations.html",
+      "title": "Public operation contracts",
+      "answer": "Discover public project types and member role seeds, inspect versioned tool schemas, and retrieve a generic role activation template. Private project context stays local; no member enrollment or project changes.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "public read-only advisory"
+    },
+    {
+      "id": "agent-memory-setup",
+      "url": "https://uaix.org/docs/project-types/agent-memory-setup.html",
+      "title": "UAIX Memory Setup for AI agents",
+      "answer": "The receiving agent authors and maintains the actual project-specific memory in the authorized user environment. UAIX supplies public configuration, reference specifications and guidance only. Do not download or generate a UAIX project ZIP as a prerequisite. Create or update the actual files from inspected evidence. If the user explicitly needs a ZIP for handoff, the receiving agent prepares it locally from the reviewed project-specific files, with actual integrity and privacy checks. No private data goes to UAIX.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "public configuration; host-local execution"
+    },
+    {
+      "id": "persona-readiness",
+      "url": "https://uaix.org/docs/project-types/advanced-persona-readiness.html",
+      "title": "Advanced Persona review scaffold and readiness",
+      "answer": "Advanced Persona requires 31 source records and five evidence records. A structurally valid review scaffold is not an activated persona; reviewed source authority, exact artifact integrity and receiver evidence remain required.",
+      "language": "en",
+      "kind": "guide",
+      "status": "available in deployment candidate",
+      "execution": "offline review only; no activation"
+    },
+    {
+      "id": "reviewed-package-intake",
+      "url": "https://uaix.org/docs/project-types/reviewed-package-intake.html",
+      "title": "Historical reviewed package intake reference",
+      "answer": "Historical optional local ZIP intake pilot; superseded as default by agent-authored project memory. No ZIP prerequisite.",
+      "language": "en",
+      "kind": "guide",
+      "status": "historical optional reference",
+      "execution": "not part of current skill"
+    },
+    {
+      "id": "role-authoring",
+      "url": "https://uaix.org/docs/project-types/role-authoring.html",
+      "title": "Project-specific role authoring",
+      "answer": "Teach the receiving agent to author reusable project-specific role instructions from actual project evidence. Ordinary work prompts activate the approved role; UAIX does not create user project files or packages.",
+      "language": "en",
+      "kind": "guide",
+      "status": "public guidance",
+      "execution": "receiving agent authors approved local records"
+    }
+  ],
+  "native_tools": [
+    {
+      "id": "setup-url-builder",
+      "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+      "execution": "browser-local advisory"
+    },
+    {
+      "id": "package-wizard",
+      "url": "https://uaix.org/en-us/tools/ai-memory-package-wizard/",
+      "execution": "browser-local planning and package generation"
+    }
+  ],
+  "references": {
+    "specification": "https://uaix.org/en-us/specification/",
+    "discovery": "https://uaix.org/.well-known/uaix.json",
+    "openapi": "https://uaix.org/.well-known/openapi.json",
+    "sitemap": "https://uaix.org/sitemap.xml",
+    "text_index": "https://uaix.org/llms.txt",
+    "answer_registry": "https://uaix.org/public-answers.json",
+    "answer_schema": "https://uaix.org/schemas/uaix-public-answers-v1.json",
+    "memory_setup_contract": "https://uaix.org/memory-setup-contract.json"
+  },
+  "protocol_targets": [
+    {
+      "protocol": "AG-UI 1.0",
+      "status": "bounded reference pilot in deployment candidate; production unverified; not full conformance",
+      "callable_endpoint": "https://uaix.org/api/ag-ui/v1/run",
+      "purpose": "public answer lookup over HTTP/SSE",
+      "method": "POST",
+      "request_content_type": "application/json",
+      "response_content_type": "text/event-stream",
+      "profile": "uaix.agui.public-answer.v1",
+      "guide": "https://uaix.org/docs/project-types/ag-ui-public-answer.html",
+      "supports": [
+        "single user text message",
+        "exact answer ID or reviewed question/alias",
+        "run lifecycle",
+        "text events",
+        "state snapshot"
+      ],
+      "excludes": [
+        "tools",
+        "private memory",
+        "multimodal input",
+        "conversation history",
+        "resume",
+        "subagents",
+        "project writes",
+        "model calls"
+      ],
+      "limits": {
+        "request_bytes": 16384,
+        "question_bytes": 512,
+        "requests_per_minute_per_peer_ip": 120
+      },
+      "verification": "local HTTP and independent event-sequence checks; official schema suite and SDK integration pending",
+      "input_profile_schema": "https://uaix.org/schemas/uaix-agui-public-answer-input-v1.json",
+      "official_specification": "https://docs.ag-ui.com/spec/1.0/"
+    },
+    {
+      "protocol": "MCP 2026-07-28",
+      "status": "bounded reference pilot in deployment candidate; production and SDK conformance unverified",
+      "callable_endpoint": "https://uaix.org/api/mcp",
+      "purpose": "public answers, project/role catalog, work templates and public setup configuration",
+      "method": "POST",
+      "transport": "Streamable HTTP JSON response",
+      "profile": "uaix.mcp.public-knowledge.v1",
+      "guide": "https://uaix.org/docs/project-types/mcp-public-knowledge.html",
+      "specification": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "operations": [
+        "server/discover",
+        "tools/list",
+        "tools/call",
+        "resources/list",
+        "resources/read",
+        "resources/templates/list"
+      ],
+      "tools": [
+        "uaix_list_public_answers",
+        "uaix_lookup_public_answer",
+        "uaix_list_project_types",
+        "uaix_describe_project_type",
+        "uaix_list_member_types",
+        "uaix_describe_member_type",
+        "uaix_get_work_prompt_template",
+        "uaix_get_memory_configuration",
+        "uaix_resolve_memory_setup",
+        "uaix_get_memory_bundle",
+        "uaix_get_setup_guidance"
+      ],
+      "resources": [
+        "https://uaix.org/public-answers.json",
+        "https://uaix.org/public-operations.json"
+      ],
+      "excludes": [
+        "legacy handshake",
+        "sessions",
+        "private memory",
+        "project writes",
+        "external tools",
+        "model calls",
+        "subscriptions",
+        "elicitation",
+        "sampling"
+      ],
+      "limits": {
+        "request_bytes": 16384,
+        "question_bytes": 512,
+        "requests_per_minute_per_peer_ip": 120
+      },
+      "operation_contract": "https://uaix.org/public-operations.json"
+    },
+    {
+      "protocol": "A2A",
+      "status": "not implemented",
+      "callable_endpoint": null,
+      "purpose": "agent delegation"
+    },
+    {
+      "protocol": "WebMCP",
+      "status": "not implemented",
+      "callable_endpoint": null,
+      "purpose": "experimental browser tools"
+    }
+  ],
+  "memory_setup_integration": {
+    "endpoint": "https://uaix.org/api/mcp/setup",
+    "protocols": [
+      "2026-07-28",
+      "2025-11-25"
+    ],
+    "status": "bounded local reference candidate; host and directory approval unverified",
+    "tools": [
+      "uaix_get_memory_configuration",
+      "uaix_resolve_memory_setup",
+      "uaix_get_memory_bundle",
+      "uaix_get_setup_guidance"
+    ],
+    "resource": "https://uaix.org/memory-setup-contract.json",
+    "guide": "https://uaix.org/docs/project-types/agent-memory-setup.html",
+    "distribution": "https://uaix.org/memory-setup-distribution.json",
+    "privateInputs": false,
+    "remoteWrites": false,
+    "pluginDirectoryApproved": false,
+    "portableSkillVersion": "0.1.5",
+    "offlineValidation": "reviewed ordinary inventory plus pinned Advanced Persona ZIP validator; no claim of full installation"
+  },
+  "advanced_persona_review": {
+    "guide": "https://uaix.org/docs/project-types/advanced-persona-readiness.html",
+    "download": "https://uaix.org/downloads/uaix-advanced-persona-review-scaffold-v1.zip",
+    "sha256": "bf23a03ddfa7255ce8d2297750cf2b70cc36468b0307e9b984eb00e756a9b5af",
+    "bytes": 122499,
+    "legacyStarter": "activation_blocked; preserved unchanged",
+    "reviewScaffold": "structurally_valid_scaffold",
+    "activationReady": false,
+    "scope": "36 generic review records only, not a complete .uaix or project setup"
+  },
+  "agent_owned_setup": {
+    "guide": "https://uaix.org/docs/project-types/agent-memory-setup.html",
+    "skillVersion": "0.1.5",
+    "projectFileAuthor": "receiving agent",
+    "projectZip": "optional; authored by receiving agent from reviewed project files",
+    "uaixPrivateFileProcessing": false,
+    "productionDeployed": false
+  },
+  "role_authoring": {
+    "guide": "https://uaix.org/docs/project-types/role-authoring.html",
+    "roleSetup": "agent-authored role records; prompt-first",
+    "workPrompt": "resolve approved role and active assignment",
+    "roleSeedCount": 36,
+    "bookRoleCount": 11,
+    "privateInputsToUaix": false,
+    "runtimeActivationTested": false
+  }
+}

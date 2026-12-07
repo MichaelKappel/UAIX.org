@@ -1,0 +1,852 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/staging-runtime-performance-proof.schema.json",
+  "title": "UAIX staging runtime performance proof",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "generatedAt",
+    "status",
+    "releaseId",
+    "sourceRevision",
+    "imageDigest",
+    "stagingOrigin",
+    "policy",
+    "deploymentIdentity",
+    "measurementWindow",
+    "rawSamples",
+    "soak",
+    "workerRecovery"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "kind": {
+      "const": "uaix.staging-runtime-performance-proof.v1"
+    },
+    "generatedAt": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "status": {
+      "const": "passed"
+    },
+    "releaseId": {
+      "$ref": "#/$defs/releaseId"
+    },
+    "sourceRevision": {
+      "$ref": "#/$defs/sourceRevision"
+    },
+    "imageDigest": {
+      "$ref": "#/$defs/imageDigest"
+    },
+    "stagingOrigin": {
+      "$ref": "#/$defs/httpsOrigin"
+    },
+    "policy": {
+      "$ref": "#/$defs/policy"
+    },
+    "deploymentIdentity": {
+      "$ref": "#/$defs/deploymentIdentity"
+    },
+    "measurementWindow": {
+      "$ref": "#/$defs/measurementWindow"
+    },
+    "rawSamples": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "$ref": "#/$defs/rawSample"
+      },
+      "allOf": [
+        {
+          "contains": {
+            "type": "object",
+            "required": ["phase"],
+            "properties": {
+              "phase": {
+                "const": "idle"
+              }
+            }
+          },
+          "minContains": 2,
+          "maxContains": 2
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": ["phase"],
+            "properties": {
+              "phase": {
+                "const": "recovery"
+              }
+            }
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/locale-home-soak-sample"
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/localized-article-soak-sample"
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/search-soak-sample"
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/sitemap-soak-sample"
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/validator-soak-sample"
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/wizard-soak-sample"
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/schema-soak-sample"
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/registry-soak-sample"
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/health-soak-sample"
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/readiness-soak-sample"
+          },
+          "minContains": 1
+        }
+      ]
+    },
+    "soak": {
+      "$ref": "#/$defs/soak"
+    },
+    "workerRecovery": {
+      "$ref": "#/$defs/workerRecovery"
+    }
+  },
+  "$defs": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "sourceRevision": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "imageDigest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "releaseId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]{2,127}$"
+    },
+    "httpsOrigin": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[A-Za-z0-9.-]+(?::[1-9][0-9]{0,4})?/$"
+    },
+    "deploymentIdentity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "inspectedAt",
+        "environment",
+        "origin",
+        "resourceId",
+        "runningImageDigest",
+        "registryImageDigest",
+        "ociSourceRevision",
+        "ociReleaseId",
+        "verification",
+        "attestation"
+      ],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]{1,63}$"
+        },
+        "inspectedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "environment": {
+          "const": "staging"
+        },
+        "origin": {
+          "$ref": "#/$defs/httpsOrigin"
+        },
+        "resourceId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]{2,255}$"
+        },
+        "runningImageDigest": {
+          "$ref": "#/$defs/imageDigest"
+        },
+        "registryImageDigest": {
+          "$ref": "#/$defs/imageDigest"
+        },
+        "ociSourceRevision": {
+          "$ref": "#/$defs/sourceRevision"
+        },
+        "ociReleaseId": {
+          "$ref": "#/$defs/releaseId"
+        },
+        "verification": {
+          "$ref": "#/$defs/externalVerification"
+        },
+        "attestation": {
+          "$ref": "#/$defs/artifact"
+        }
+      }
+    },
+    "externalVerification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "verifier",
+        "signerIdentity",
+        "trustPolicySha256",
+        "bundleSha256",
+        "signatureVerified",
+        "provenanceVerified"
+      ],
+      "properties": {
+        "method": {
+          "const": "external-platform-verification"
+        },
+        "verifier": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 128
+        },
+        "signerIdentity": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 512
+        },
+        "trustPolicySha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "bundleSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "signatureVerified": {
+          "const": true
+        },
+        "provenanceVerified": {
+          "const": true
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "createdAt", "bytes", "sha256"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))[A-Za-z0-9._/-]+$"
+        },
+        "createdAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minimumIdleDurationMs",
+        "minimumSoakDurationMs",
+        "minimumRequests",
+        "maximumErrors",
+        "p95LatencyMaximumMs",
+        "p99LatencyMaximumMs",
+        "maximumRssBytes",
+        "maximumMemoryGrowthBytes",
+        "minimumWorkerRecycles",
+        "minimumWorkerRestarts",
+        "maximumRecoveryMs",
+        "sampleIntervalMaximumMs",
+        "mutatingRequests",
+        "requiredSurfaceIds"
+      ],
+      "properties": {
+        "minimumIdleDurationMs": {
+          "const": 1800000
+        },
+        "minimumSoakDurationMs": {
+          "const": 86400000
+        },
+        "minimumRequests": {
+          "const": 1000
+        },
+        "maximumErrors": {
+          "const": 0
+        },
+        "p95LatencyMaximumMs": {
+          "const": 200
+        },
+        "p99LatencyMaximumMs": {
+          "const": 500
+        },
+        "maximumRssBytes": {
+          "const": 268435456
+        },
+        "maximumMemoryGrowthBytes": {
+          "const": 33554432
+        },
+        "minimumWorkerRecycles": {
+          "const": 1
+        },
+        "minimumWorkerRestarts": {
+          "const": 1
+        },
+        "maximumRecoveryMs": {
+          "const": 30000
+        },
+        "sampleIntervalMaximumMs": {
+          "const": 60000
+        },
+        "mutatingRequests": {
+          "const": 0
+        },
+        "requiredSurfaceIds": {
+          "type": "array",
+          "minItems": 10,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^(?:locale-home-[a-z]{2}(?:-[a-z0-9]{2,8})+|localized-article|search|sitemap|validator|wizard|schema|registry|health|readiness)$"
+          }
+        }
+      }
+    },
+    "measurementWindow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "startedAt",
+        "completedAt",
+        "durationMs",
+        "idleStartedAt",
+        "idleCompletedAt",
+        "idleDurationMs"
+      ],
+      "properties": {
+        "startedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "completedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "durationMs": {
+          "type": "integer",
+          "minimum": 86400000
+        },
+        "idleStartedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "idleCompletedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "idleDurationMs": {
+          "type": "integer",
+          "minimum": 1800000
+        }
+      }
+    },
+    "rawSample": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "observedAt",
+        "phase",
+        "surfaceId",
+        "route",
+        "method",
+        "requests",
+        "errors",
+        "statuses",
+        "latencyMs",
+        "rssBytes",
+        "workerId"
+      ],
+      "properties": {
+        "observedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "phase": {
+          "enum": ["idle", "soak", "recovery"]
+        },
+        "surfaceId": {
+          "type": "string",
+          "pattern": "^(?:idle-marker|locale-home-[a-z]{2}(?:-[a-z0-9]{2,8})+|localized-article|search|sitemap|validator|wizard|schema|registry|health|readiness)$"
+        },
+        "route": {
+          "type": ["string", "null"]
+        },
+        "method": {
+          "enum": ["GET", "POST", null]
+        },
+        "requests": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "errors": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "statuses": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 100,
+            "maximum": 599
+          }
+        },
+        "latencyMs": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "rssBytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 268435456
+        },
+        "workerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "type": "object",
+            "required": ["phase"],
+            "properties": {
+              "phase": {
+                "const": "idle"
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "surfaceId": {
+                "const": "idle-marker"
+              },
+              "route": {
+                "type": "null"
+              },
+              "method": {
+                "type": "null"
+              },
+              "requests": {
+                "const": 0
+              },
+              "errors": {
+                "const": 0
+              },
+              "statuses": {
+                "type": "array",
+                "maxItems": 0
+              },
+              "latencyMs": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "$ref": "#/$defs/activeSurfaceBinding"
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "required": ["phase"],
+            "properties": {
+              "phase": {
+                "const": "soak"
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "errors": {
+                "const": 0
+              },
+              "statuses": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 100,
+                  "maximum": 299
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "soak": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["durationMs", "requests", "errors", "errorRate", "latencyMs", "rss"],
+      "properties": {
+        "durationMs": {
+          "type": "integer",
+          "minimum": 86400000
+        },
+        "requests": {
+          "type": "integer",
+          "minimum": 1000
+        },
+        "errors": {
+          "const": 0
+        },
+        "errorRate": {
+          "const": 0
+        },
+        "latencyMs": {
+          "$ref": "#/$defs/latencySummary"
+        },
+        "rss": {
+          "$ref": "#/$defs/rssSummary"
+        }
+      }
+    },
+    "latencySummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["samples", "p50", "p95", "p99", "maximum"],
+      "properties": {
+        "samples": {
+          "type": "integer",
+          "minimum": 1000
+        },
+        "p50": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p95": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 200
+        },
+        "p99": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 500
+        },
+        "maximum": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "rssSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["samples", "minimumBytes", "maximumBytes", "growthBytes"],
+      "properties": {
+        "samples": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "minimumBytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 268435456
+        },
+        "maximumBytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 268435456
+        },
+        "growthBytes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 33554432
+        }
+      }
+    },
+    "workerRecovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["events", "recycles", "restarts", "maxRecoveryMs", "allRecovered"],
+      "properties": {
+        "events": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/recoveryEvent"
+          }
+        },
+        "recycles": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "restarts": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxRecoveryMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 30000
+        },
+        "allRecovered": {
+          "const": true
+        }
+      }
+    },
+    "recoveryEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "observedAt",
+        "previousWorkerId",
+        "newWorkerId",
+        "recoveryMs",
+        "healthPassed",
+        "successfulRequestsAfter"
+      ],
+      "properties": {
+        "type": {
+          "enum": ["recycle", "restart"]
+        },
+        "observedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "previousWorkerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "newWorkerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "recoveryMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 30000
+        },
+        "healthPassed": {
+          "const": true
+        },
+        "successfulRequestsAfter": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "activeSurfaceBinding": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": {
+              "type": "string",
+              "pattern": "^locale-home-[a-z]{2}(?:-[a-z0-9]{2,8})+$"
+            },
+            "route": {
+              "type": "string",
+              "pattern": "^/[a-z]{2}(?:-[a-z0-9]{2,8})+/$"
+            },
+            "method": { "const": "GET" }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": { "const": "localized-article" },
+            "route": { "const": "/fr-fr/specification/uai-1/" },
+            "method": { "const": "GET" }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": { "const": "search" },
+            "route": { "const": "/en-us/search/UAI-1/" },
+            "method": { "const": "GET" }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": { "const": "sitemap" },
+            "route": { "const": "/sitemap.xml" },
+            "method": { "const": "GET" }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": { "const": "validator" },
+            "route": { "const": "/wp-json/uaix/v1/validate" },
+            "method": { "const": "POST" }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": { "const": "wizard" },
+            "route": { "const": "/en-us/tools/ai-memory-package-wizard/" },
+            "method": { "const": "GET" }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": { "const": "schema" },
+            "route": { "const": "/wp-json/uaix/v1/schemas/uai.intent.request.v1" },
+            "method": { "const": "GET" }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": { "const": "registry" },
+            "route": { "const": "/wp-json/uaix/v1/registry/uai.intent.request.v1" },
+            "method": { "const": "GET" }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": { "const": "health" },
+            "route": { "const": "/healthz" },
+            "method": { "const": "GET" }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "surfaceId": { "const": "readiness" },
+            "route": { "const": "/readyz" },
+            "method": { "const": "GET" }
+          }
+        }
+      ]
+    },
+    "locale-home-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": {
+        "surfaceId": {
+          "type": "string",
+          "pattern": "^locale-home-[a-z]{2}(?:-[a-z0-9]{2,8})+$"
+        }
+      }
+    },
+    "localized-article-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": { "surfaceId": { "const": "localized-article" } }
+    },
+    "search-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": { "surfaceId": { "const": "search" } }
+    },
+    "sitemap-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": { "surfaceId": { "const": "sitemap" } }
+    },
+    "validator-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": { "surfaceId": { "const": "validator" } }
+    },
+    "wizard-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": { "surfaceId": { "const": "wizard" } }
+    },
+    "schema-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": { "surfaceId": { "const": "schema" } }
+    },
+    "registry-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": { "surfaceId": { "const": "registry" } }
+    },
+    "health-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": { "surfaceId": { "const": "health" } }
+    },
+    "readiness-soak-sample": {
+      "type": "object",
+      "$ref": "#/$defs/soakSample",
+      "properties": { "surfaceId": { "const": "readiness" } }
+    },
+    "soakSample": {
+      "type": "object",
+      "required": ["phase", "surfaceId", "requests"],
+      "properties": {
+        "phase": { "const": "soak" },
+        "surfaceId": { "type": "string", "minLength": 1 },
+        "requests": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}

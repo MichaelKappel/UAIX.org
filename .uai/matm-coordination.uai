@@ -1,0 +1,59 @@
+---
+uai: "1.0"
+type: matm-coordination
+title: "MATM Coordination"
+project: "UAIX.org"
+status: active
+---
+
+# MATM Coordination
+
+## Task And Message Contract
+
+Required for delegated work: task/parent/plan revision, owners and writable claims, dependencies, artifact acceptance, bounded depth/fanout/retries, deadline and budget. Keep logical agent, runtime instance, message, attempt, correlation/trace and external effect IDs distinct. Receipt, semantic acceptance, progress and verified completion are separate states. Handoffs carry current goal, evidence, uncertainty and next action without private scratchpad.
+
+## Asynchronous Recovery
+
+Separate durable task facts from expiring presence/progress signals. Declare stream scope, cursor format/retention, deduplication identity, per-recipient acknowledgement and bounded backpressure. CloudEvents IDs need not be numeric/global; use source plus ID for event identity and a separate stream cursor. SSE reconnect metadata alone does not implement durable replay. MQTT QoS and broker transactions do not prove exactly-once business effects.
+
+On reconnect enter synchronizing: suppress new effects, fetch a versioned snapshot with its consistent cursor/watermark, replay authorized deltas through that boundary, reconcile cancellations/completions and recheck task ownership before acting. Expired cursor requires explicit resync. Check task preconditions atomically at the effect boundary; catching up once does not prevent later races.
+
+Compaction is an eventual state projection, not an instantaneous deletion or audit ledger. Preserve task evidence separately; retain tombstones long enough for the supported offline window and use fresh snapshots beyond it. HLC ordering does not prove causality in reverse or resolve concurrent conflicting authority; use entity revision/exact parent and reviewed conflict rules.
+
+## Subscription And Planning Bounds
+
+Authorize subscription and each delivered/retrieved record; filters are not ACLs. Bound filter complexity, queued bytes/events, connections, retry rate and catch-up work. Validate webhook destinations against authorized egress at resolution, connection and redirects. Use HTTPS, verified signatures where configured, timestamp tolerance and replay-ID storage; timestamps alone do not stop replay.
+
+Wait dependencies have deadlines, cancellation, cycle detection and recovery owners. Replanning creates a new plan revision and reconciles observed effects. Polling remains valid for sparse or restricted clients; broker/SSE/MQTT choice follows measured needs. See roadmap M02.
+
+## Evidence Routing
+
+For original wording, review decisions and primary-source corrections, use the [reviewed report map](../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md#matm-coordination). Current UAIX source and these scoped decisions govern implementation.
+
+## Communication Semantics
+
+Receipt, parsing, validation, agreement, task acceptance and completion are separate states. An acknowledgement closes only the declared loop. Preserve questions, hypotheses, dissent, fiction, counterproposals and partial acceptance without treating them as verified claims or mandatory commands. External peer negotiation does not cancel the local user-authorized intake/work contract.
+
+Keep message, turn, conversation, task and trace identifiers distinct. Envelope expiry and task deadline have different consequences. TCP/HTTP success does not prove durable acceptance. Select transport plus persistence by actual capabilities; do not infer durability from a protocol label or total order from UUID/time fields.
+
+## Encrypted Offline Collaboration
+
+Bind snapshot and cursor to a consistent boundary; buffer concurrent updates and bound reorder queues. Pruning causal history requires an explicit acknowledgement/epoch rule. Encryption may protect payload content but does not hide all routing metadata, ensure availability or supply a public signature. Specify key types and suites rather than use identity keys as arbitrary encryption keys. Late cancellation preserves completed-effect evidence and compensation state; retention expiry does not erase downloaded copies.
+
+## Ordinary file-first member coordination — proposed
+
+PM-10: one accountable task owner, scoped base/candidate, assignment generation, dependencies/criteria and revision-bound review/receipt. Manual reviewed claims and file handoff sufficient, coordinator optional. Disjoint work allowed, overlap/stale scope pauses or produces proposal; approval distinct from acceptance/apply/release. Runtime lease/fencing/queue only if actually enforced by selected advanced mode. No duplicate active roots or last writer wins.
+
+[Report 05 — 2. Task](../docs/project-types/reports/project-members/05-human-ai-coordination-and-authority.html#2-task-lifecycle-and-handoff-protocol) · [Report 05 — 3. Concurrency](../docs/project-types/reports/project-members/05-human-ai-coordination-and-authority.html#3-concurrency-revision-conflicts-and-failure-behavior) · [Report 05 — 6. Mode](../docs/project-types/reports/project-members/05-human-ai-coordination-and-authority.html#6-mode-comparison-and-implementation-roadmap).
+
+## Source-controlled role memory
+
+Source-control sharing: work from the relevant current revision, scope changes and compare current base before merge; concurrent conflicting edits require review. Role guidance is reviewed once and reused by all participants; never infer synchronization or locks from Git alone. No unapproved commit, push, merge, branch creation or external effects. File-first coordination still supports projects without Git.
+
+[Shared role memory](../docs/project-types/project-member-strategy.html#source-control) · [Work prompt](../docs/project-types/existing-project-work-prompt.html) · [Report 04 composition](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#2-composition-pipeline-and-trust-boundaries).
+
+## Agent-authored project roles
+
+Resolve one active assignment for a bound task; unbound briefs require explicit task-level authorization without inventing membership; never union permissions across roles. Detect stale/overlapping artifact changes and reconcile before action. Distinguish findings, proposed change, approval and application. Independence is based on actual author/reviewer identity and scope, not role label.
+
+[Focused implementation and role authoring evidence](../docs/project-types/reports/agent-authored-roles.html#implementation).

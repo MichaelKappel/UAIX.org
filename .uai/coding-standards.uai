@@ -1,0 +1,58 @@
+---
+uai: "1.0"
+type: coding-standards
+title: "UAIX Coding Standards"
+project: "UAIX.org"
+status: active
+---
+
+# Coding Standards
+
+UAIX coding standards are part of the required Project Handoff memory suite. Read this file before code changes, and update it when a reviewed change discovers a better local pattern.
+
+## Codebase Reflection Rule
+
+Before writing or changing code, inspect the codebase being set up or edited. Identify the "good parts" already working there: naming conventions, file layout, reusable helpers, test style, routing patterns, data validation, escaping, build commands, release checks, and owner preferences. Use those good parts as the first source of truth for project-specific standards.
+
+If the codebase is new or thin, create an initial standard from the selected language, framework, package manager, test runner, deployment target, security boundary, and owner instructions. Mark unknowns as placeholders until verified.
+
+## Required Stack Profile Selection
+
+The current reviewed coding-standards report was applied to the UAIX AI Memory Package Wizard and Project Handoff guidance. Code-capable setup now treats stack standards as required, not advisory. Durable evidence for the source report belongs in the configured archive or long-memory target, not in this active startup record.
+
+- A human using the wizard can select applicable language, framework, data, API, deployment, and security profiles.
+- A visiting AI agent must still infer applicable profiles from package manifests, source layout, framework configuration, route/schema files, tests, CI, deployment scripts, and owner instructions before coding.
+- If the human-selected profiles conflict with codebase evidence, stop and record the conflict before editing.
+- Missing `.uai/coding-standards.uai`, missing stack-profile inference, or missing automated-test mapping is a setup failure for programming-related agents.
+
+Current application profiles: native PHP 8.2+/PSR-12, Composer, JavaScript/Node ESM, HTML/CSS, REST/HTTP APIs and explicit deployment/security boundaries. Python and CommonJS Node 24 are isolated development reference tooling. The broader language profiles remain selectable Wizard outputs, not installed application frameworks.
+
+## Universal Defaults
+
+- Prefer DRY design: do not repeat yourself when a shared helper, template, registry, fixture, constant, or typed record can remove real duplication.
+- Apply "once and only once": each business rule, route definition, schema shape, version value, support claim, validation rule, and deployment fact should have one canonical owner whenever practical.
+- Follow SOLID principles by default: single-purpose units, open extension points, substitutable contracts, narrow interfaces, and dependency direction that keeps high-level policy from depending on low-level details.
+- Keep changes small, reversible, and aligned to existing architecture.
+- Use structured APIs, parsers, registries, and framework helpers instead of brittle string manipulation when available.
+- Preserve user preferences, site-specific customizations, support boundaries, and security constraints.
+- Never place secrets, credentials, private user data, or unsupported public claims in source, generated artifacts, logs, or handoff memory.
+
+## Native PHP And Browser Defaults
+
+- Use strict types, PSR-12, explicit dependency injection, bounded parsers and contextual escaping.
+- Reuse domain services, immutable repositories, typed requests/responses and shared atomic managed-output helpers.
+- Do not import WordPress hooks, globals, themes, plugins or SQLite runtime state.
+- Author browser changes under resources/ and the deterministic importer; regenerate public assets and verify integrity maps.
+- Preserve source APIs, schemas, package boundaries and current native contract repairs.
+
+## Testing Requirement
+
+Automated testing is required no matter what language or framework the project uses. At setup time, record the available unit, integration, smoke, lint, type, format, route, package, or deployment checks in `.uai/test-plan.uai`.
+
+For every code change, run targeted automated checks that cover the touched behavior. If no test harness exists, create or document the smallest repeatable automated check before relying on manual verification. If a check cannot run, record the command, reason, and residual risk.
+
+## Memory Setup Requirement
+
+Every UAIX Project Handoff or AI Memory setup that can involve code must create or verify `.uai/coding-standards.uai`.
+
+The active `.uai/` startup suite should carry brief coding-standards routing and link here. Long-term memory should preserve durable standard changes, rationale, and evidence when standards move beyond immediate working context.

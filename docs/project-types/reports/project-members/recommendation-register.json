@@ -1,0 +1,639 @@
+{
+  "deployment_version": "2026.12.06.11",
+  "status": "research synthesis, not a canonical specification or implemented feature",
+  "recommendations": [
+    {
+      "id": "PM-01",
+      "priority": "P0",
+      "title": "Role-neutral Create; explicit existing-project membership",
+      "decision": "Create establishes shared project memory only, even with Multi-Agent enabled. Update does not enroll implicitly. Only an existing project with explicitly enabled Multi-Agent can define a role, register a member or assign a role. Off/unknown requires separate enablement or unbound advisory help; no silent change.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/architecture.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R01-02",
+          "priority": "P0",
+          "recommendation": "Role-neutral Create; explicit later enrollment",
+          "rationale": "Shared setup must precede roles",
+          "affected_surfaces": [
+            "Create",
+            "Update",
+            "Add Member"
+          ],
+          "risk": "Hidden defaults",
+          "verification_criteria": "No role field or member after Create with Multi-Agent on",
+          "report": 1,
+          "source": "01-role-taxonomy-and-lifecycle.html#recommendation-register-proposed"
+        },
+        {
+          "id": "UAIX-R03-01",
+          "priority": "P0",
+          "recommendation": "Separate Create from role/member setup",
+          "rationale": "Preserve role-neutral project creation",
+          "affected_surfaces": [
+            "Setup URL Builder",
+            "Package Wizard",
+            "navigation"
+          ],
+          "risk": "Hidden role defaults",
+          "verification_criteria": "UX01 and UX02 pass in four locales",
+          "report": 3,
+          "source": "03-website-pages-and-member-setup-ux.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R06-02",
+          "priority": "P0",
+          "recommendation": "End-to-end role-neutral Create and additive lifecycle tests",
+          "rationale": "Prevent hidden enrollment or destructive updates",
+          "affected_surfaces": [
+            "setup",
+            "member delta",
+            "receiver"
+          ],
+          "risk": "Lost accepted work or settings",
+          "verification_criteria": "T01-T10,T19,T22 with before/after hashes",
+          "report": 6,
+          "source": "06-domain-role-playbooks-and-acceptance.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "01-role-taxonomy-and-lifecycle.html#3-lifecycle-and-state-transitions",
+        "03-website-pages-and-member-setup-ux.html#2-state-and-visibility-matrix",
+        "06-domain-role-playbooks-and-acceptance.html#3-end-to-end-acceptance-design-proposed-not-executed"
+      ],
+      "acceptance_criteria": "Compare Create off/on DOM, output and starter inventories; test explicit enablement/cancel and unchanged protected state."
+    },
+    {
+      "id": "PM-02",
+      "priority": "P0",
+      "title": "Ordinary membership is not an advanced workload",
+      "decision": "Introduce a sparse optional ordinary membership profile, separate from advanced workload v1 and existing swarm allocation. Zero or one member and source-read-only QA are valid. Future adapter only on explicit selection, with one authoritative roster and no fabricated write scope.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/architecture.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R01-01",
+          "priority": "P0",
+          "recommendation": "Separate membership from advanced workload",
+          "rationale": "Empty and read-only members conflict with advanced minima",
+          "affected_surfaces": [
+            "membership schema",
+            "setup"
+          ],
+          "risk": "Duplicate authority if profiles overlap",
+          "verification_criteria": "No swarm files on ordinary enrollment; explicit adapter only",
+          "report": 1,
+          "source": "01-role-taxonomy-and-lifecycle.html#recommendation-register-proposed"
+        },
+        {
+          "id": "UAIX-R02-05",
+          "priority": "P1",
+          "recommendation": "Keep closed starter and swarm v1 separate; version future package",
+          "rationale": "Compatibility and ordinary read-only/one-member support",
+          "affected_surfaces": [
+            "contract versions",
+            "migration"
+          ],
+          "risk": "Unreviewed required files",
+          "verification_criteria": "Existing starter fixtures unchanged; explicit future adapter validates",
+          "report": 2,
+          "source": "02-role-memory-records-and-package-contracts.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R05-05",
+          "priority": "P1",
+          "recommendation": "Opt-in advanced runtime integration only",
+          "rationale": "Actual queues/leases require enforcement, not records",
+          "affected_surfaces": [
+            "advanced workload adapter",
+            "MATM",
+            "runtime"
+          ],
+          "risk": "False concurrency guarantees",
+          "verification_criteria": "Ordinary profile works without service; advanced tests verify actual fencing/delivery",
+          "report": 5,
+          "source": "05-human-ai-coordination-and-authority.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "01-role-taxonomy-and-lifecycle.html#1-alternatives-and-entity-model",
+        "02-role-memory-records-and-package-contracts.html#1-storage-alternatives-and-ownership",
+        "05-human-ai-coordination-and-authority.html#6-mode-comparison-and-implementation-roadmap"
+      ],
+      "acceptance_criteria": "Old canonical starter and advanced workload fixtures byte/semantic stable; ordinary workflow requires no swarm, service, Git or two-member minimum."
+    },
+    {
+      "id": "PM-03",
+      "priority": "P0",
+      "title": "Reusable roles, stable members, versioned assignments",
+      "decision": "Separate role definition/version, human or AI member, many-to-many assignment, session, principal and task. One active assignment per task, not unioned privileges. Repeated roles share one definition; never recycle member IDs; retire/suspend only targeted bindings with task revalidation.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/architecture.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R01-03",
+          "priority": "P0",
+          "recommendation": "Stable IDs and pinned many-to-many assignments",
+          "rationale": "Reuse without impersonation",
+          "affected_surfaces": [
+            "catalog",
+            "roster",
+            "tasks"
+          ],
+          "risk": "Stale role version",
+          "verification_criteria": "Five QA one definition; reassignment preserves provenance",
+          "report": 1,
+          "source": "01-role-taxonomy-and-lifecycle.html#recommendation-register-proposed"
+        }
+      ],
+      "section_links": [
+        "01-role-taxonomy-and-lifecycle.html#1-alternatives-and-entity-model",
+        "01-role-taxonomy-and-lifecycle.html#3-lifecycle-and-state-transitions",
+        "02-role-memory-records-and-package-contracts.html#2-records-and-schema-sketches"
+      ],
+      "acceptance_criteria": "Two authors and two QA reuse role versions; one person can hold two roles; duplicate labels valid; stale assignment rejected."
+    },
+    {
+      "id": "PM-04",
+      "priority": "P0",
+      "title": "Sparse root memory and authoritative shared continuity",
+      "decision": "Reuse root typed owners. Proposed .uai/membership/{profile,roles,roster}.uai plus task-specific pickup/evidence/receipt only as needed. Shared .uai/books/ catalog/canon/terminology and volume/chapter namespaces stay authoritative, not copied into member notes. Retain relevant current knowledge, no automatic archives.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/context.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R02-01",
+          "priority": "P0",
+          "recommendation": "Sparse registry and roster within one root",
+          "rationale": "Avoid shared truth duplication and startup expansion",
+          "affected_surfaces": [
+            "memory layout",
+            "retrieval"
+          ],
+          "risk": "Competing owner records",
+          "verification_criteria": "Second QA changes roster/profile only plus receipt; shared canon unchanged",
+          "report": 2,
+          "source": "02-role-memory-records-and-package-contracts.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R05-04",
+          "priority": "P0",
+          "recommendation": "Shared canon and scoped artifact ownership",
+          "rationale": "Avoid parallel truths and destructive handoff",
+          "affected_surfaces": [
+            "library memory",
+            "retention",
+            "artifacts"
+          ],
+          "risk": "Conflicting canon or lost work",
+          "verification_criteria": "C8 updated once; M9 unchanged in layout-only task; replacement preserves accepted artifacts",
+          "report": 5,
+          "source": "05-human-ai-coordination-and-authority.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R04-04",
+          "priority": "P1",
+          "recommendation": "Concise envelope plus focused references and expanded variant",
+          "rationale": "Avoid memory duplication and context overload",
+          "affected_surfaces": [
+            "export",
+            "retrieval"
+          ],
+          "risk": "Missing safety sections",
+          "verification_criteria": "P12 reproducibility; mandatory boundaries present at both lengths",
+          "report": 4,
+          "source": "04-role-aware-prompt-composer.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "02-role-memory-records-and-package-contracts.html#1-storage-alternatives-and-ownership",
+        "05-human-ai-coordination-and-authority.html#3-concurrency-revision-conflicts-and-failure-behavior",
+        "04-role-aware-prompt-composer.html#4-role-domain-template-and-structured-input-output"
+      ],
+      "acceptance_criteria": "Second QA adds no duplicate guidance/canon; only scoped pickup is loaded; shared canon updated once after review; accepted work survives replacement."
+    },
+    {
+      "id": "PM-05",
+      "priority": "P0",
+      "title": "Additive, revision-bound membership changes",
+      "decision": "Advisory JSON plan with project/base revision/digest, semantic operations, changed/unchanged records and review. Real apply needs authorization, safe path/hash/ref validation, current-base recheck, preview, serialized or transactional commit and receipt. Same operation/digest replay no-op; conflicts repreview; no cross-file atomicity claim for manual files.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/file-handoff.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R02-02",
+          "priority": "P0",
+          "recommendation": "Base-bound additive delta with preview and replay receipt",
+          "rationale": "Avoid destructive Update and lost writes",
+          "affected_surfaces": [
+            "package wizard",
+            "receiver"
+          ],
+          "risk": "Partial commit or stale revision",
+          "verification_criteria": "Stale/replay/crash cases produce specified recovery",
+          "report": 2,
+          "source": "02-role-memory-records-and-package-contracts.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R03-02",
+          "priority": "P0",
+          "recommendation": "Context status and explicit additive review",
+          "rationale": "Browser snapshot is not verified project state",
+          "affected_surfaces": [
+            "member setup",
+            "update preview"
+          ],
+          "risk": "False application or destructive update",
+          "verification_criteria": "UX03, UX04, UX08; changed paths scoped",
+          "report": 3,
+          "source": "03-website-pages-and-member-setup-ux.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "02-role-memory-records-and-package-contracts.html#3-additive-delta-and-transaction",
+        "03-website-pages-and-member-setup-ux.html#3-member-setup-flow-wireframe-and-fields",
+        "02-role-memory-records-and-package-contracts.html#5-worked-scenarios-and-changed-file-sets"
+      ],
+      "acceptance_criteria": "Wrong project/stale/replayed/conflicting operation and crash cases; hashes unchanged on reject; no implicit grants or reset."
+    },
+    {
+      "id": "PM-06",
+      "priority": "P0",
+      "title": "Private access and hostile-input rejection",
+      "decision": "Protect root memory, role/member data, reports, task/evidence, exports and backups using actual hosting authorization. Validate paths, bounded parsing, duplicate keys, archive limits and digests; never execute imported text or export secrets. No private URL, telemetry, browser persistence by default; verify unauthenticated/cross-project access and CDN.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/matm-security-privacy.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R02-03",
+          "priority": "P0",
+          "recommendation": "Validate paths, hashes, scopes and protected owners",
+          "rationale": "Untrusted portable packages are attack surface",
+          "affected_surfaces": [
+            "validator",
+            "staging",
+            "authorization"
+          ],
+          "risk": "Traversal or privilege escalation",
+          "verification_criteria": "All hostile fixtures rejected with unchanged active files",
+          "report": 2,
+          "source": "02-role-memory-records-and-package-contracts.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R02-04",
+          "priority": "P0",
+          "recommendation": "Private retention with on-demand reports",
+          "rationale": "Protect shared and individual information",
+          "affected_surfaces": [
+            "storage",
+            "HTTP",
+            "exports"
+          ],
+          "risk": "Alternate-path leaks or loss of evidence",
+          "verification_criteria": "Unauthorized access probes deny; accepted work and required evidence survive",
+          "report": 2,
+          "source": "02-role-memory-records-and-package-contracts.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R03-04",
+          "priority": "P0",
+          "recommendation": "Private local context and verified access controls",
+          "rationale": "Avoid URL, cache and export disclosure",
+          "affected_surfaces": [
+            "browser storage",
+            "HTTP",
+            "download"
+          ],
+          "risk": "Sensitive telemetry or alternate path leak",
+          "verification_criteria": "UX09 and UX12 no disclosure",
+          "report": 3,
+          "source": "03-website-pages-and-member-setup-ux.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R06-04",
+          "priority": "P0",
+          "recommendation": "Production privacy and authority verification",
+          "rationale": "Prompts and config values cannot enforce access",
+          "affected_surfaces": [
+            "hosting",
+            "API",
+            "exports",
+            "authorization"
+          ],
+          "risk": "Memory leakage or credential exposure",
+          "verification_criteria": "All P0 security cases pass on actual hosting stack",
+          "report": 6,
+          "source": "06-domain-role-playbooks-and-acceptance.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "02-role-memory-records-and-package-contracts.html#4-validation-and-threat-model",
+        "03-website-pages-and-member-setup-ux.html#3-member-setup-flow-wireframe-and-fields",
+        "06-domain-role-playbooks-and-acceptance.html#5-security-browser-and-package-acceptance"
+      ],
+      "acceptance_criteria": "Reject hostile fixtures before write; actual GET/HEAD and API/alternate path/cache tests; approved public control remains accessible."
+    },
+    {
+      "id": "PM-07",
+      "priority": "P0",
+      "title": "Separate role catalog, member setup and everyday work",
+      "decision": "Public role catalog contains reusable templates only. Existing-project hub links Update, member setup and dedicated work prompt page. Define role, register member and assign role are distinct actions; imported snapshots are advisory. Public shell server-rendered, visible failure state, review/export explicit.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/public-surface.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R03-03",
+          "priority": "P0",
+          "recommendation": "Dedicated read-only work prompt page",
+          "rationale": "Daily work does not enroll or grant",
+          "affected_surfaces": [
+            "composer",
+            "existing-project hub"
+          ],
+          "risk": "Semantic role labels only",
+          "verification_criteria": "UX06, UX07, UX14 compare actual downloads",
+          "report": 3,
+          "source": "03-website-pages-and-member-setup-ux.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "03-website-pages-and-member-setup-ux.html#1-information-architecture-and-alternatives",
+        "03-website-pages-and-member-setup-ux.html#4-dedicated-work-prompt-page",
+        "03-website-pages-and-member-setup-ux.html#6-proposed-browser-acceptance-scripts-and-boundaries"
+      ],
+      "acceptance_criteria": "Actual browser changes controls and downloaded content, role-neutral Create preserved, work generation changes no project records."
+    },
+    {
+      "id": "PM-08",
+      "priority": "P0",
+      "title": "Deterministic role/domain/task prompt composition",
+      "decision": "Distinct intents Create, Update, membership define/register/assign, work, resume, review, handoff and independent report. Compose concise active-role scope, focused read order, deliverables, evidence, allowed/forbidden actions and handoff. No hidden setup, enrollment or privilege; independent reports fully self-contained.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/handoff-pattern.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R04-01",
+          "priority": "P0",
+          "recommendation": "Distinct typed prompt intents",
+          "rationale": "Work must not trigger setup or enrollment",
+          "affected_surfaces": [
+            "composer",
+            "setup",
+            "work page"
+          ],
+          "risk": "Hidden state mutation",
+          "verification_criteria": "P01 and P11; generation read-only",
+          "report": 4,
+          "source": "04-role-aware-prompt-composer.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R04-02",
+          "priority": "P0",
+          "recommendation": "Deterministic authority resolver and one active role",
+          "rationale": "Role guidance cannot expand actual grants",
+          "affected_surfaces": [
+            "policy resolver",
+            "role binding"
+          ],
+          "risk": "Injection or role union",
+          "verification_criteria": "P05-P09, P13; runtime denies unauthorized actions",
+          "report": 4,
+          "source": "04-role-aware-prompt-composer.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R04-03",
+          "priority": "P0",
+          "recommendation": "Scoped role/domain verification and evidence",
+          "rationale": "Prose QA differs from code QA; pass requires observation",
+          "affected_surfaces": [
+            "templates",
+            "evidence"
+          ],
+          "risk": "Cosmetic label or fabricated tests",
+          "verification_criteria": "P02-P04, P10, P14 semantic comparisons",
+          "report": 4,
+          "source": "04-role-aware-prompt-composer.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R04-05",
+          "priority": "P0",
+          "recommendation": "Standalone independent research mode",
+          "rationale": "Reports must work without private context",
+          "affected_surfaces": [
+            "research composer"
+          ],
+          "risk": "Private source blocker or accidental setup",
+          "verification_criteria": "P11 complete self-contained brief",
+          "report": 4,
+          "source": "04-role-aware-prompt-composer.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "04-role-aware-prompt-composer.html#1-intent-contract-and-alternatives",
+        "04-role-aware-prompt-composer.html#2-composition-pipeline-and-trust-boundaries",
+        "04-role-aware-prompt-composer.html#3-copy-ready-prompt-exemplars-synthetic",
+        "04-role-aware-prompt-composer.html#3-12-independent-research-report-fully-self-contained",
+        "04-role-aware-prompt-composer.html#5-prompt-change-and-failure-tests-proposed"
+      ],
+      "acceptance_criteria": "Same task yields distinct author/editor/QA/production guidance; stale/unknown authority proposal-only; independent report has no private dependencies."
+    },
+    {
+      "id": "PM-09",
+      "priority": "P0",
+      "title": "Authority and independent review are separate from role",
+      "decision": "Actual authenticated grant intersects project policy, active assignment, task, revision and separation of duties; default deny unknown. Role, prompt, ID, hash or label is not a grant. Review, owner acceptance, application and publication distinct. Same contributor cannot self-certify independent QA by switching roles.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/constraints.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R01-04",
+          "priority": "P0",
+          "recommendation": "Runtime permission intersection and independent review",
+          "rationale": "Role is guidance, not grant",
+          "affected_surfaces": [
+            "authorization",
+            "work prompt",
+            "evidence"
+          ],
+          "risk": "Self-review or privilege escalation",
+          "verification_criteria": "Unauthorized operations denied; same contributor cannot independently approve",
+          "report": 1,
+          "source": "01-role-taxonomy-and-lifecycle.html#recommendation-register-proposed"
+        },
+        {
+          "id": "UAIX-R05-03",
+          "priority": "P0",
+          "recommendation": "Separate review, decision and actual execution authority",
+          "rationale": "Role cannot confer permission or independence",
+          "affected_surfaces": [
+            "runtime authorization",
+            "approval",
+            "work prompts"
+          ],
+          "risk": "Self-review or unauthorized publish",
+          "verification_criteria": "Same contributor cannot independently approve; QA and architect cannot deploy/publish",
+          "report": 5,
+          "source": "05-human-ai-coordination-and-authority.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "01-role-taxonomy-and-lifecycle.html#4-authority-model",
+        "05-human-ai-coordination-and-authority.html#4-authority-oversight-and-privacy",
+        "06-domain-role-playbooks-and-acceptance.html#1-book-and-publishing-playbooks"
+      ],
+      "acceptance_criteria": "QA cannot alter source or publish by role; same member/principal independence fails; authorized approval tied to exact candidate."
+    },
+    {
+      "id": "PM-10",
+      "priority": "P0",
+      "title": "File-first coordination and revision-bound handoff",
+      "decision": "Human-assigned or reviewed claims; optional coordinator. One accountable task owner and explicit artifact base, generation, candidate, criteria, evidence and receipt. Disjoint work may proceed; overlapping/stale work requires reconciliation. No advisory lock, queue, lease or exactly-once claim; use advanced runtime only when chosen and enforced.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/matm-coordination.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R05-01",
+          "priority": "P0",
+          "recommendation": "File-first task ownership without mandatory coordinator",
+          "rationale": "Support one participant and asynchronous ordinary teams",
+          "affected_surfaces": [
+            "membership",
+            "task records"
+          ],
+          "risk": "Advisory ownership mistaken for lock",
+          "verification_criteria": "Disjoint tasks work; overlapping task stops/reviews; no lease claim",
+          "report": 5,
+          "source": "05-human-ai-coordination-and-authority.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R05-02",
+          "priority": "P0",
+          "recommendation": "Generation and revision-bound handoff/receipt",
+          "rationale": "Prevent stale and duplicate acceptance",
+          "affected_surfaces": [
+            "handoff",
+            "review",
+            "task lifecycle"
+          ],
+          "risk": "Replayed or old assignment",
+          "verification_criteria": "Duplicate no-op, changed digest conflict, stale generation rejected",
+          "report": 5,
+          "source": "05-human-ai-coordination-and-authority.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "05-human-ai-coordination-and-authority.html#1-collaboration-alternatives-and-separation-of-concerns",
+        "05-human-ai-coordination-and-authority.html#2-task-lifecycle-and-handoff-protocol",
+        "05-human-ai-coordination-and-authority.html#3-concurrency-revision-conflicts-and-failure-behavior"
+      ],
+      "acceptance_criteria": "Two chapters disjoint; overlapping edits stop; stale proof invalidated; replay/reassignment checked; partial results not completion."
+    },
+    {
+      "id": "PM-11",
+      "priority": "P0",
+      "title": "Book-first complete role playbooks and actual proof QA",
+      "decision": "Begin with the 11 book roles in report 06, shared library continuity first. Author drafts; researcher supplies cited evidence; editor proposes; continuity reviewer routes cross-volume conflicts; production corrects approved layout; publication QA inspects exact candidate read-only, records current edition spec and observed findings. Preserve frozen text and require new QA after correction. No automatic publish or fixed example dimensions.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/context.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R06-01",
+          "priority": "P0",
+          "recommendation": "Book-first complete role playbooks",
+          "rationale": "Real author/editor/QA/production tasks need different outputs and boundaries",
+          "affected_surfaces": [
+            "catalog",
+            "composer",
+            "library memory"
+          ],
+          "risk": "Cosmetic role labels",
+          "verification_criteria": "T07,T11-T15 and sample prompts show distinct scope/evidence",
+          "report": 6,
+          "source": "06-domain-role-playbooks-and-acceptance.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R06-03",
+          "priority": "P0",
+          "recommendation": "Edition-specific proof QA and independent layout correction",
+          "rationale": "Publication readiness requires actual artifact evidence without prose rewrite",
+          "affected_surfaces": [
+            "publishing playbooks",
+            "evidence"
+          ],
+          "risk": "Wrong margins, stale review or unauthorized publish",
+          "verification_criteria": "P3 independently reviewed, M9 unchanged, current spec recorded, no external action",
+          "report": 6,
+          "source": "06-domain-role-playbooks-and-acceptance.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "06-domain-role-playbooks-and-acceptance.html#1-book-and-publishing-playbooks",
+        "06-domain-role-playbooks-and-acceptance.html#4-eviulon-like-book-series-walkthrough-synthetic",
+        "04-role-aware-prompt-composer.html#3-7-independent-paperback-qa",
+        "04-role-aware-prompt-composer.html#3-8-layout-only-correction-separate-production-authority"
+      ],
+      "acceptance_criteria": "Book team with two authors/two QA and shared canon; layout-only M9 unchanged; new proof independently checked; no retailer acceptance inferred."
+    },
+    {
+      "id": "PM-12",
+      "priority": "P1",
+      "title": "Extensible catalog, localization and end-to-end release gates",
+      "decision": "Use 36 proposed reusable role seeds from report 01, 11 book roles first; custom or specialized roles with stable IDs, not mandatory team. Four-locale accessible server shell and actual browser acceptance; expand media, research, education, business and software after book MVP, with code checks only for executable work.",
+      "status": "recommended design / pending implementation and acceptance",
+      "owner": ".uai/test-plan.uai",
+      "source_recommendations": [
+        {
+          "id": "UAIX-R01-05",
+          "priority": "P1",
+          "recommendation": "Book-first discoverable catalog with custom expansion",
+          "rationale": "Useful domain defaults without setup bloat",
+          "affected_surfaces": [
+            "catalog UI",
+            "playbooks"
+          ],
+          "risk": "Over-specialized labels",
+          "verification_criteria": "Book and software QA outputs differ; custom role retains stable ID",
+          "report": 1,
+          "source": "01-role-taxonomy-and-lifecycle.html#recommendation-register-proposed"
+        },
+        {
+          "id": "UAIX-R03-05",
+          "priority": "P1",
+          "recommendation": "Accessible localized catalog and forms",
+          "rationale": "Human and AI users need discoverable usable tools",
+          "affected_surfaces": [
+            "PHP rendering",
+            "translations",
+            "mobile"
+          ],
+          "risk": "Hydration-only invisible controls",
+          "verification_criteria": "UX10 and UX11 in all locales and viewport classes",
+          "report": 3,
+          "source": "03-website-pages-and-member-setup-ux.html#recommendation-register"
+        },
+        {
+          "id": "UAIX-R06-05",
+          "priority": "P1",
+          "recommendation": "Four-locale accessible UI and domain expansion after book MVP",
+          "rationale": "Human/AI teams need usable and specialized workflows",
+          "affected_surfaces": [
+            "UI",
+            "translations",
+            "domain templates"
+          ],
+          "risk": "Hydration failures or software-default behavior",
+          "verification_criteria": "Core flows in four locales, mobile/keyboard, domain-specific semantic assertions and usability pilot",
+          "report": 6,
+          "source": "06-domain-role-playbooks-and-acceptance.html#recommendation-register"
+        }
+      ],
+      "section_links": [
+        "01-role-taxonomy-and-lifecycle.html#2-role-catalog-36-reusable-templates",
+        "06-domain-role-playbooks-and-acceptance.html#2-additional-domain-playbooks",
+        "06-domain-role-playbooks-and-acceptance.html#6-book-first-roadmap-measurable-release-gates-and-owner-checklist",
+        "03-website-pages-and-member-setup-ux.html#6-proposed-browser-acceptance-scripts-and-boundaries"
+      ],
+      "acceptance_criteria": "Actual locale/mobile/keyboard/JS-failure tests and semantic downloads; book acceptance before expansion; no software defaults for prose."
+    }
+  ]
+}

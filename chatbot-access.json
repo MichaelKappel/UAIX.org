@@ -1,0 +1,37 @@
+{
+    "release_date":  "2026-07-22",
+    "support_boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+    "safety_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win.",
+    "title":  "UAIX Chatbot Access",
+    "status":  "active",
+    "package_version":  "3.198.0",
+    "last_updated_utc":  "2026-07-22T00:00:00Z",
+    "purpose":  "Public access model for URL-only chatbots and low-capability agents.",
+    "human_page":  "https://uaix.org/en-us/guides/chatbot-access/",
+    "minimal_access_tier":  "https://uaix.org/en-us/guides/minimal-access-tier/",
+    "get_action_pattern":  "https://uaix.org/en-us/guides/get-action-pattern/",
+    "agent_capability_ladder":  "https://uaix.org/en-us/guides/agent-capability-ladder/",
+    "progressive_agent_access":  "https://uaix.org/en-us/guides/progressive-agent-access/",
+    "advanced_agent_support":  "https://uaix.org/en-us/guides/advanced-agent-support/",
+    "safe_read_order":  [
+                            {
+                                "route":  "/agent-start/",
+                                "purpose":  "Public starting URL for URL-only agents."
+                            },
+                            {
+                                "route":  "/ai-summary/",
+                                "purpose":  "Compact public summary."
+                            },
+                            {
+                                "route":  "/claim-boundary-faq/",
+                                "purpose":  "Support and non-claim boundary."
+                            },
+                            {
+                                "route":  "/ecosystem-overlay/",
+                                "purpose":  "Adjacent-layer orientation without authority transfer."
+                            }
+                        ],
+    "chatbot_safe_default":  "Return or cite the public URL and stop before any write, auth, tool, memory, coordination, or audit claim.",
+    "live_get_boundary":  "URL-only does not always mean live-GET capable. If an action route requires live dynamic HTTP GET, publish the fetch execution class and a live_get_blocked_fallback for indexed-only or cached fetchers.",
+    "boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+}

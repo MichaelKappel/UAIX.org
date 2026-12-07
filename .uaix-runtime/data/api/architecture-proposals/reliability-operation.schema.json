@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:reliability-operation:0.1.0",
+  "title": "Operation identity, bounded replay and local transactional evidence",
+  "description": "Operation identity, bounded replay and local transactional evidence",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R06"
+  ],
+  "x-uaix-support-boundary": "PROPOSED portable records and EXPERIMENTAL/REFERENCE local fixtures. No hosted runtime, cryptographic verification service, identity service, broker, or independent interoperability claim.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "proposal_version": {
+      "const": "0.1.0",
+      "type": "string"
+    },
+    "operation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "message_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "tenant": {
+      "type": "string",
+      "minLength": 1
+    },
+    "actor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "idempotency_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fingerprint_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "fingerprint_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "prepared",
+        "dispatched",
+        "unknown",
+        "completed",
+        "failed",
+        "compensation_needed"
+      ]
+    },
+    "receipt_retention_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "expired_receipt_behavior": {
+      "const": "reconcile_before_replay",
+      "type": "string"
+    },
+    "receipt_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "readback_ref": {
+      "type": "string",
+      "format": "uri"
+    },
+    "transaction_boundary": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "outbox_delivery": {
+      "const": "at_least_once",
+      "type": "string"
+    }
+  },
+  "required": [
+    "proposal_version",
+    "operation_id",
+    "message_id",
+    "attempt_ids",
+    "tenant",
+    "actor",
+    "target_uri",
+    "idempotency_key",
+    "fingerprint_sha256",
+    "fingerprint_scope",
+    "expected_revision",
+    "state",
+    "receipt_retention_ms",
+    "expired_receipt_behavior",
+    "receipt_ref",
+    "readback_ref",
+    "transaction_boundary",
+    "outbox_delivery"
+  ]
+}

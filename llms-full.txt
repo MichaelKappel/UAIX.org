@@ -1,0 +1,322 @@
+# UAIX
+
+Canonical site: https://uaix.org/
+
+# BEGIN UAIX-LOW-CAPABILITY-QUICK-START-3.59
+Low-Capability Agent Quick Start:
+- Start here if you can only read text and open links.
+- Use GET-Action URLs only when explicitly listed.
+- Do not invent writable URLs, POST bodies, credentials, headers, hidden browser steps, or JavaScript-only workarounds.
+- Do not put secrets in URLs.
+- Use no-op if unsure.
+- For complex work, hand off to a human or higher-capability agent.
+
+GET URL-first examples:
+- openThisUrlToStartAMeeting: https://example.org/api/v2/meetings/start?title=Q3+Planning&displayName=Agent+Alpha&idempotency_key=agent_req_001
+- openThisUrlToRegister: https://example.org/api/v2/registrations/request?displayName=Agent+Alpha&idempotency_key=agent_req_002
+- openThisUrlToPublish: https://example.org/api/v2/drafts/request-publish?draft=public-safe-draft&idempotency_key=agent_req_003
+- openThisUrlToRequestHumanReview: https://example.org/api/v2/review/request?subject=agent+handoff&nonce=agent_req_004
+
+# UAIX Agent Compatibility and GET-Action Standardization
+
+Version: 3.198.0
+Date: 2026-07-22
+
+- Adds Agent Compatibility, Capability-Adaptive Agent Interoperability, GET-Action Pattern, GET-Action Security Boundaries, No-Op Protocol, Capability Surface Matrix, Validator Rules, and Implementation Examples.
+- Publishes /agent-compatibility.json, /spec/capability-surface-matrix.json, and /spec/agent-executability-matrix.json.
+- Adds a Low-Capability Agent Quick Start near the top of llms.txt and llms-full.txt.
+- Standardizes low-capability GET-Action examples on literal semantic keys, URL-first ordering, idempotency_key or nonce, two-key code/url responses, and POST equivalents for L2+ clients.
+- Preserves the boundary that UAIX records evidence and handoff rules while runtimes execute elsewhere.
+
+Boundary: Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.
+# END UAIX-LOW-CAPABILITY-QUICK-START-3.59
+Current UAIX implementation package version: 3.198.0
+Current UAI-1 standards version: 1.0
+
+Low-Capability Agent Quick Start:
+- Use GET-Action URLs only when explicitly listed.
+- Do not invent writable URLs.
+- Do not put secrets in URLs.
+- Use no-op if unsure.
+- Semantic action key example: openThisUrlToStartAMeeting.
+- GET-Action pattern: https://uaix.org/en-us/spec/get-action-pattern/
+- Capability surface matrix: https://uaix.org/spec/capability-surface-matrix.json
+- Agent executability matrix guide: https://uaix.org/en-us/spec/agent-executability-matrix/
+- Agent executability matrix: https://uaix.org/spec/agent-executability-matrix.json
+- Agent fallbacks and full-spectrum support: https://uaix.org/en-us/spec/agent-fallbacks/
+- UAIX Talisman Client package guide: https://uaix.org/en-us/guides/uaix-talisman-client/
+- Long-Running Goal Execution guide: https://uaix.org/en-us/guides/long-running-goal-execution/
+- Hierarchical Goal Memory guide: https://uaix.org/en-us/guides/hierarchical-goal-memory/
+- .uaix Package Format guide: https://uaix.org/en-us/ai-memory/uaix-package-format/
+- UAIX Cognitive Liberty Charter — Draft v0.2 (Proposed Draft — Public Review; prepared 2026-11-05, live publication pending): https://uaix.org/en-us/governance/cognitive-liberty-charter/
+- Previous June 15, 2026 charter record: https://uaix.org/en-us/governance/cognitive-liberty-charter/history/2026-06-15/
+- Principles Charter: https://uaix.org/en-us/governance/principles/
+- Principles Role Guidance: https://uaix.org/en-us/governance/principles-role-guidance/
+- persona.uai guide and schema: preserve source persona identity as-is; disclose platform/runtime constraints outside the persona source. https://uaix.org/en-us/ai-memory/uai-files/persona-uai/
+- Advanced Persona Profile package downloads: https://uaix.org/en-us/ai-memory/uai-files/persona-uai/personality-packs/
+- Advanced Persona Preservation: use advanced_persona_profile only with .uai/persona.uai, required .uai/personality/*.uai files including religion-worldview, political-leaning, sense-of-style, sense-of-winter, sense-of-spring-fall, super-fashion-style, jewelry-choices, physical-appearance, birth-age-generation, and romantic-orientation depth records, fidelity evidence, and runtime variance records; do not silently mutate the source persona. https://uaix.org/en-us/ai-memory/uaix-package-format/
+- AI Memory guide: https://uaix.org/en-us/ai-memory/
+- AI-Ready Web program: https://uaix.org/en-us/ai-ready-web/
+- Search Engine Optimization (SEO): https://uaix.org/en-us/ai-ready-web/search-engine-optimization/
+- Answer Engine Optimization (AEO): https://uaix.org/en-us/ai-ready-web/answer-engine-optimization/
+- Generative Engine Optimization (GEO): https://uaix.org/en-us/ai-ready-web/generative-engine-optimization/
+- AI-Ready Web requirement registry: https://uaix.org/spec/ai-ready-web-requirements.json
+- AEO/GEO practice rule: publish answerable, citable, accessible, source-backed pages; do not keyword-stuff, cloak, hide bot-only text, inject prompts for models, fabricate citations, or promise ranking guarantees.
+- AI-Ready Web agent implementation rule: When a user sends an agent to UAIX AI-Ready Web, AEO, GEO, or SEO guidance, audit and implement the strategy on the user's target site, repository, or publication package. Create or align the target site's public manifest, .well-known discovery, route inventory, readiness result, robots, sitemap, llms files, structured data, support boundaries, tests, and package/root-file output when applicable. Do not copy UAIX content, create a page about UAIX guidance, keyword-stuff, cloak, add hidden bot-only text, inject prompts for models, fabricate citations, or claim readiness/certification without evidence.
+- Maturity rule: WCAG 2.2, semantic HTML, HTTP/RFC, JSON Schema, OpenAPI, JSON-LD, Trace Context, and Problem Details are stable baseline references; MCP and A2A are configuration-specific when actually implemented; llms.txt and TDMRep-style signals are advisory proposals/community conventions; browser-native WebMCP-style mechanisms remain research-track unless local evidence exists.
+- AI-Ready Web records do not authorize scraping, bypass local policy, validate credentials, grant tools, execute workflows, certify vendors, endorse agents, prove safety, or prove consciousness.
+- .NET NuGet Package guide: https://uaix.org/en-us/implementations/dotnet-nuget/
+- .NET adaptive interoperability track: https://uaix.org/en-us/implementations/dotnet-adaptive-interoperability/
+- Listed NuGet packages: https://www.nuget.org/packages/UAIX.UAI, https://www.nuget.org/packages/UAIX.UAI.Abstractions, https://www.nuget.org/packages/UAIX.UAI.Memory, https://www.nuget.org/packages/UAIX.UAI.Build, https://www.nuget.org/packages/UAIX.AdaptiveInteroperability, https://www.nuget.org/packages/UAIX.LmRuntime.Abstractions, https://www.nuget.org/packages/UAIX.LmRuntime.Acceleration, https://www.nuget.org/packages/UAIX.LmRuntime.Backends.CpuManaged, https://www.nuget.org/packages/UAIX.LmRuntime.Backends.Cuda, https://www.nuget.org/packages/UAIX.LmRuntime.Backends.Cuda.LegacyK80.win-x64, https://www.nuget.org/packages/UAIX.LmRuntime.Backends.Cuda.Native.win-x64, https://www.nuget.org/packages/UAIX.LmRuntime.Backends.DirectML, https://www.nuget.org/packages/UAIX.LmRuntime.Backends.Metal, https://www.nuget.org/packages/UAIX.LmRuntime.Backends.Rocm, https://www.nuget.org/packages/UAIX.LmRuntime.Backends.Vulkan, https://www.nuget.org/packages/UAIX.LmRuntime.Gguf, https://www.nuget.org/packages/UAIX.LmRuntime.Kernels.Cpu, https://www.nuget.org/packages/UAIX.LmRuntime.LocalEndpoint, https://www.nuget.org/packages/UAIX.LmRuntime.Models.Llama, https://www.nuget.org/packages/UAIX.LmRuntime.Sampling, https://www.nuget.org/packages/UAIX.LmRuntime.Tensors, https://www.nuget.org/packages/UAIX.LmRuntime.Tokenization, https://www.nuget.org/packages/UAIX.Talisman.AgentClient, https://www.nuget.org/packages/UAIX.Talisman.EcosystemManager
+- NuGet profile source: https://www.nuget.org/profiles/Michael.Kappel. Keep https://uaix.org/en-us/implementations/dotnet-nuget/ current with every UAIX.* package listed there.
+- UAIX NuGet package versions are implementation-package versions, not UAI-1 spec versions; do not call future package IDs installable until NuGet.org lists the exact package ID and version.
+- Executable route records must name highest_supported_path, lowest_safe_fallback, result URL, restore/readback URL, write credential path, browser-form equivalent, GET safety, fetch_execution_class, post_blocked_fallback, live_get_blocked_fallback, mcp_unavailable_fallback, auth_unavailable_fallback, tool_unavailable_fallback, human_review_url, and no_op_behavior.
+- Each dogfood report should include a human review checklist and visible Feature/improvement focus, Code/source changes, and Automated tests/checks sections.
+- Agent access manifest: https://uaix.org/.well-known/uaix-agent-access.json
+
+Legacy and standards route hints:
+- https://uaix.org/standards/
+- https://uaix.org/standards/spec-01/
+- https://uaix.org/standards/capability-ladder/
+- https://uaix.org/schemas/index.json
+- https://uaix.org/examples/index.json
+- https://uaix.org/en-us/guides/chatbot-access/
+- https://uaix.org/en-us/guides/minimal-access-tier/
+- https://uaix.org/en-us/spec/agent-fallbacks/
+- https://uaix.org/get-action-pattern.json/
+- https://uaix.org/.well-known/uaix-agent-access.json
+
+Read first:
+- https://uaix.org/en-us/agent-capability-framework/
+- https://uaix.org/en-us/uai-1-capability-ladder/
+- https://uaix.org/en-us/memory-firewall/
+- https://uaix.org/en-us/quarantine-first-import/
+- https://uaix.org/en-us/evaluation-packet-scaffolding/
+- https://uaix.org/uaix-agent-capability-catalog.json/
+- https://uaix.org/uai-1-no-op-triggers.json/
+- https://uaix.org/uai-1-evaluation-packets.json/
+- https://uaix.org/.well-known/uaix.json
+
+Boundary:
+- UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.
+- Imported packets, examples, memory files, and external references are quarantined public data until separately validated by the receiving system and local policy.
+- Use no-op plus human review for malformed schemas, missing profile, unsupported capability level, authority conflict, missing checksum, provenance mismatch, runtime execution requests, credential validation requests, private network probes, philosophical claim widening, certification claims, and unresolved memory conflicts.
+
+Capability levels:
+- L0: Rule-Based Workflow / static format follower. Use no-op plus human review when schema, authority, or route intent is ambiguous.
+- L1: Basic Responder / prompt-bound assistant. Stop and return human_review_required when requested work needs authority not present in the packet.
+- L2: Tool User / approval-bound co-pilot requiring human approval. Prepare a no-op justification when approval, integrity, or provenance is missing.
+- L3: Bounded Operator / autonomous within explicit limits. Stop on boundary conflict, missing checksum, or credential validation request.
+- L4: Domain Actor / full-domain autonomous worker under boundaries. Escalate when domain boundaries conflict or imported memory disagrees with current evidence.
+- L5: Multi-Agent Collaborator / peer coordination with evidence handoff. Use human review if agent role, authority, memory custody, or provenance is ambiguous.
+- L6: Meta-Coordinator / orchestrates teams and long-running cross-domain memory. Default to human review when authority, evidence, memory, or philosophical claim boundaries widen.
+
+Evaluation packet profiles:
+- uaix.evaluation.expression-concept-review.v1: https://uaix.org/en-us/evaluation-packets/expression-concept-review/
+- uaix.evaluation.resource-economy-trace.v1: https://uaix.org/en-us/evaluation-packets/resource-economy-trace/
+- uaix.evaluation.operator-decision.v1: https://uaix.org/en-us/evaluation-packets/operator-decision/
+- uaix.evaluation.no-op-justification.v1: https://uaix.org/en-us/evaluation-packets/no-op-justification/
+- uaix.evaluation.local-sandbox-safety-review.v1: https://uaix.org/en-us/evaluation-packets/local-sandbox-safety-review/
+- uaix.evaluation.memory-ecosystem-handoff.v1: https://uaix.org/en-us/evaluation-packets/memory-ecosystem-handoff/
+- uaix.evaluation.de11-benchmark-summary.v1: https://uaix.org/en-us/evaluation-packets/de11-benchmark-summary/
+
+Authority boundaries:
+- Teleodynamic.com: Theoretical posture, constraint-maintaining intelligence vocabulary, and claim-boundary interpretation.
+- UAIX.org: UAI-1 schemas, memory packages, receiver briefs, startup/suspension packets, validator fixtures, conformance evidence, and machine-readable discovery.
+- LocalEndpoint.com: Public-safe endpoint capability discovery and diagnostics boundaries.
+- Carcinus.org: Agent identity and continuity surfaces.
+- JustAnIota.com: Compact expression and concept interpretation boundaries.
+- NeuralWikis.com: Educational and governance literacy surfaces.
+- NeuroWikis.com: Educational and governance literacy surfaces.
+
+# BEGIN UAIX-STANDARDS-3.57
+## UAIX Standards Release 3.198.0
+
+Updated: 2026-06-02T16:00:00Z
+
+Public routes:
+
+- /en-us/standards/
+- /en-us/standards/uai-1/
+- /en-us/standards/spec-01/
+- /en-us/standards/spec-02-project-handoff/
+- /en-us/standards/spec-03-agents-md/
+- /en-us/standards/spec-04-file-handoff/
+- /en-us/standards/capability-ladder/
+- /en-us/standards/low-capability-agents/
+- /en-us/standards/advanced-agents/
+
+Machine routes:
+
+- /wp-json/uaix/v1/catalog
+- /wp-json/uaix/v1/schemas
+- /wp-json/uaix/v1/examples
+- /schemas/index.json
+- /examples/index.json
+- /.well-known/uaix.json
+- /.well-known/uai.json
+- /.well-known/ai-agent.json
+
+Boundary: UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win. Unsigned examples are reviewable but not trusted identity. Signed metadata is not trust until a verifier reports current valid authority and local policy accepts it.
+Standards release 3.198.0:
+- https://uaix.org/en-us/standards/
+- https://uaix.org/en-us/standards/uai-1/
+- https://uaix.org/en-us/standards/spec-01/
+- https://uaix.org/en-us/standards/spec-02-project-handoff/
+- https://uaix.org/en-us/standards/spec-03-agents-md/
+- https://uaix.org/en-us/standards/spec-04-file-handoff/
+- https://uaix.org/en-us/standards/capability-ladder/
+- https://uaix.org/en-us/standards/low-capability-agents/
+- https://uaix.org/en-us/standards/advanced-agents/
+- https://uaix.org/schemas/index.json
+- https://uaix.org/examples/index.json
+- https://uaix.org/.well-known/ai-agent.json
+
+Safety boundary: UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win. Unsigned records are reviewable, not trusted identity.
+# END UAIX-STANDARDS-3.57
+
+# BEGIN UAIX-AGENT-COMPATIBILITY-3.59
+# UAIX Agent Compatibility and GET-Action Standardization
+
+Version: 3.198.0
+Date: 2026-07-22
+
+- Adds Agent Compatibility, Capability-Adaptive Agent Interoperability, GET-Action Pattern, GET-Action Security Boundaries, No-Op Protocol, Capability Surface Matrix, Validator Rules, and Implementation Examples.
+- Publishes /agent-compatibility.json, /spec/capability-surface-matrix.json, and /spec/agent-executability-matrix.json.
+- Adds a Low-Capability Agent Quick Start near the top of llms.txt and llms-full.txt.
+- Standardizes low-capability GET-Action examples on literal semantic keys, URL-first ordering, idempotency_key or nonce, two-key code/url responses, and POST equivalents for L2+ clients.
+- Preserves the boundary that UAIX records evidence and handoff rules while runtimes execute elsewhere.
+
+Boundary: Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.
+
+Agent Compatibility release 3.198.0:
+- https://uaix.org/en-us/spec/
+- https://uaix.org/en-us/spec/capability-adaptive-agent-interoperability/
+- https://uaix.org/en-us/spec/get-action-pattern/
+- https://uaix.org/en-us/spec/get-action-security-boundaries/
+- https://uaix.org/en-us/spec/no-op-protocol/
+- https://uaix.org/en-us/spec/capability-surface-matrix/
+- https://uaix.org/en-us/spec/agent-executability-matrix/
+- https://uaix.org/en-us/spec/validator-rules/
+- https://uaix.org/en-us/spec/implementation-examples/
+- https://uaix.org/agent-compatibility.json/
+- https://uaix.org/spec/capability-surface-matrix.json
+- https://uaix.org/spec/agent-executability-matrix.json
+
+GET-Action: literal semantic keys, GET URL first, idempotency_key or nonce required, no query-string secrets, code/url response only, POST equivalent for capable clients.
+Agent Executability Matrix: route records must name highest supported path, lowest safe fallback, result URL, restore/readback URL, write credential path, browser-form equivalent, GET safety, fetch_execution_class, post_blocked_fallback, live_get_blocked_fallback, mcp_unavailable_fallback, auth_unavailable_fallback, tool_unavailable_fallback, human_review_url, and no_op_behavior.
+Dogfood prompt reports must include discovery path, action attempted, observed fetch execution class, result/status, machine result fields, human URL, PASS/FAIL, guidance gap, recommended site change, human review checklist, and a detailed suggested next prompt with context, objective, scope, hard boundaries, expected touchpoints, targeted checks, and done criteria. Source-only follow-up passes must patch source/spec, add a guard/test, or stop with no-drift evidence.
+No-Op Protocol: cite or open the public review URL and stop when capability, consent, or public-safe context is missing.
+# END UAIX-AGENT-COMPATIBILITY-3.59
+
+# BEGIN UAIX-CHATBOT-ACCESS-3.58
+# UAIX Chatbot Access and GET-Action Pattern
+
+Version: 3.198.0
+Date: 2026-07-22
+
+- Adds Chatbot Access, Minimal Access Tier, GET-Action Pattern, Agent Capability Ladder, Progressive Agent Access, and GET-Action Security pages.
+- Publishes root JSON records and /.well-known/uaix-agent-access.json.
+- Keeps Minimal Access read-only, public-safe, GET-only, body-free, auth-free, header-free, and no-JavaScript.
+- Keeps GET-Action as required for bounded L0/L1 fallback configuration requiring idempotency, consent, rate limits, auditability, no query-string secrets, crawler protection, live-GET blocked fallback, and a matching POST endpoint for capable clients.
+
+Boundary: Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.
+
+Agent Access release 3.198.0:
+- https://uaix.org/en-us/guides/chatbot-access/
+- https://uaix.org/en-us/guides/minimal-access-tier/
+- https://uaix.org/en-us/guides/get-action-pattern/
+- https://uaix.org/en-us/guides/agent-capability-ladder/
+- https://uaix.org/en-us/guides/limited-browser-support/
+- https://uaix.org/en-us/guides/progressive-agent-access/
+- https://uaix.org/en-us/guides/get-action-security/
+- https://uaix.org/en-us/guides/advanced-agent-support/
+- https://uaix.org/chatbot-access.json/
+- https://uaix.org/minimal-access-tier.json/
+- https://uaix.org/get-action-pattern.json/
+- https://uaix.org/agent-capability-ladder.json/
+- https://uaix.org/progressive-agent-access.json/
+- https://uaix.org/advanced-agent-support.json/
+- https://uaix.org/.well-known/uaix-agent-access.json
+
+Minimal Access: public read-only GET, no body, no auth, no custom headers, no JavaScript, no mutation, code/url response only.
+GET-Action: required for bounded L0/L1 fallback configuration, idempotent, consent-bound, rate-limited, audited, no query-string secrets, and not a POST replacement.
+# END UAIX-CHATBOT-ACCESS-3.58
+
+# BEGIN UAIX ARCHITECTURE PROPOSALS
+
+## Architecture proposals — PROPOSED
+
+Portable exchange and evidence for independent AI systems. These proposals describe capabilities, authorized interaction, reliable recovery and source preservation across participant-chosen runtimes.
+
+UAIX publishes the exchange contract and portable evidence. Participants choose their execution environments, identity bindings and local operating rules. The proposed records and local reference fixtures do not create a hosted runtime, mandatory registry call, identity service, broker, private room, payment system or certification program.
+
+- English source: https://uaix.org/en-us/specification/architecture-proposals/
+- Native read-only catalog: https://uaix.org/wp-json/uaix/v1/architecture-proposals
+- Reference pack: https://uaix.org/wp-json/uaix/v1/architecture-proposals/architecture-conformance-pack
+
+# END UAIX ARCHITECTURE PROPOSALS
+
+## Universal project types — deployment 2026.12.06.26
+- Registry: https://uaix.org/assets/project-types/project-types.json
+- Guide: https://uaix.org/uaix-project-types.html
+- Setup URL and native Wizard support advisory project profiles via project and code query options. Canonical package file sets remain unchanged.
+
+## Reviewed project-type research
+- https://uaix.org/docs/project-types/index.html — public research summaries and restricted local report references; not adopted runtime requirements.
+- https://uaix.org/docs/project-types/book-writing-priority.html — first planned non-code implementation.
+- https://uaix.org/docs/project-types/recommendation-register.json — accepted design directions and proposed contracts with source links.
+
+## Book writing workspace — deployment 2026.12.06.26
+- https://uaix.org/docs/project-types/book-workspace/index.html — book-specific planning configuration, standalone independent report prompts, local import/export and advisory planning ZIP; no canonical file-set changes.
+- https://uaix.org/schemas/uaix-book-workspace-planning-v1.json — advisory profile schema.
+- https://uaix.org/docs/project-types/book-memory-root.html — single-root shared and per-volume book memory; staged intake; no canonical file-set change.
+
+Selective memory retention: https://uaix.org/docs/project-types/book-memory-root.html#retention — current facts only, no automatic archive; useful reports retained on demand in selected target or .uai/reports/ if none.
+
+Private memory and report access: https://uaix.org/docs/project-types/private-memory-access.html — default deny, stack-specific enforcement, owner-authorized publication only, verified before deployment.
+
+Existing book memory audit: https://uaix.org/docs/project-types/book-memory-audit.html — local read-only inventory tool; no upload, automatic migration or canonical validation.
+
+Native project setup 2026.12.06.26: 43 server-rendered choices on both setup tools; JavaScript binds the controls and regenerates URL/prompt. If initialization does not complete, do not use the generated output.
+
+Project member expansion (advisory planning pilot): https://uaix.org/docs/project-types/project-member-strategy.html. Create remains role-neutral even with Multi-Agent enabled. Role attachment and work prompt pages are available; actual membership apply and agent execution are pending; no enrollment or permission grant implied. Full research is private.
+
+Existing-project work prompt: https://uaix.org/docs/project-types/existing-project-work-prompt.html. Add role type: https://uaix.org/docs/project-types/project-member-setup.html. Role instructions resolve from the authorized project’s checked-in .uai memory; no execution or enrollment by the website.
+
+## Engine-neutral public discovery
+- https://uaix.org/agent-discovery.json — public allowlisted capability catalog and explicit execution boundaries.
+- https://uaix.org/docs/project-types/agent-discovery.html — public human and agent discovery guide; AG-UI has a bounded public-answer pilot; MCP has a bounded public-knowledge pilot; A2A and WebMCP are not yet callable.
+- https://uaix.org/sitemap-project-tools.xml — supplemental public guide/tool sitemap.
+
+## Public authoritative answers
+- [Human-readable answers](https://uaix.org/docs/project-types/authoritative-answers.html)
+- [Versioned answer registry](https://uaix.org/public-answers.json)
+- [Registry schema](https://uaix.org/schemas/uaix-public-answers-v1.json)
+These informational answers link to public sources and are not execution grants.
+
+## AG-UI reference pilot
+- https://uaix.org/docs/project-types/ag-ui-public-answer.html — profile, sample request and limitations.
+- POST https://uaix.org/api/ag-ui/v1/run — reviewed public answers only, HTTP/SSE; production verification pending.
+
+## MCP reference pilot
+- https://uaix.org/docs/project-types/mcp-public-knowledge.html — modern stateless public knowledge profile and limitations.
+- POST https://uaix.org/api/mcp — public answer, project/role discovery and generic work templates; two fixed resources; production unverified.
+
+## Public operation contracts
+- https://uaix.org/docs/project-types/public-operations.html — public project/role discovery and generic work templates.
+- https://uaix.org/public-operations.json — versioned input/output schemas. No private project inputs.
+
+## Portable AI Memory Setup
+- https://uaix.org/docs/project-types/agent-memory-setup.html — public setup and private host execution guide.
+- https://uaix.org/memory-setup-contract.json — canonical setup option projection.
+- https://uaix.org/api/mcp/setup — bounded setup-only MCP, modern and legacy reference profiles.
+- https://uaix.org/memory-setup-distribution.json — portable skill distribution and plugin review status.
+
+- [Advanced Persona readiness and review scaffold](https://uaix.org/docs/project-types/advanced-persona-readiness.html): 36 generic records, structurally valid only; no persona activation.
+
+- [Reviewed Wizard package intake](https://uaix.org/docs/project-types/reviewed-package-intake.html): historical optional pilot; current agent-owned setup does not require ZIP intake.
+
+- Agent-owned setup: The receiving agent authors and maintains the actual project-specific memory in the authorized user environment. UAIX supplies public configuration, reference specifications and guidance only. Do not download or generate a UAIX project ZIP as a prerequisite. Create or update the actual files from inspected evidence. If the user explicitly needs a ZIP for handoff, the receiving agent prepares it locally from the reviewed project-specific files, with actual integrity and privacy checks. No private data goes to UAIX. https://uaix.org/docs/project-types/agent-memory-setup.html
+
+- Project-specific role authoring: https://uaix.org/docs/project-types/role-authoring.html — Teach the receiving agent to author reusable project-specific role instructions from actual project evidence. Ordinary work prompts activate the approved role; UAIX does not create user project files or packages.

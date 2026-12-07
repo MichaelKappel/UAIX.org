@@ -1,0 +1,562 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Writing, Books, Publishing and Translation | UAIX</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><nav aria-label="Documentation"><a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/index.html">Research index</a> · <a href="/docs/project-types/book-writing-priority.html">Book priority</a></nav><p class="eyebrow">UAIX · Research intake · 2026.12.06.4</p><h1>Writing, Books, Publishing and Translation</h1><p class="notice">This is a reviewed research edition of an independent report. Public-site observations describe the report-time public surface, not the local deployment. Proposed schemas, examples, prompts, code and test results are research inputs, not adopted requirements or proof of production behavior. Prototype results are reported by the author, not independently reproduced here. Missing private-source access was outside the research assignment and is not an actionable blocker. Original integration manifests and embedded illustrations are retained only in the private provenance archive. Eviulon print geometry examples are synthetic fixtures; they do not describe the actual Book XII edition. Retailer specifications must be verified for each real edition.</p><h2 id="sections">Key sections</h2><ul><li><a href="#book">Book authoring and series continuity</a></li><li><a href="#publishing">Publication workflow</a></li><li><a href="#fiction">Fiction and story bible</a></li><li><a href="#translation">Translation and glossary</a></li><li><a href="#records">Editorial memory architecture</a></li><li><a href="#print">Print geometry and synthetic layout example</a></li><li><a href="#epub">EPUB and metadata checks</a></li><li><a href="#pages">Book profile page examples</a></li><li><a href="#prompt">Complete book receiving-agent example</a></li><li><a href="#layout">Layout-only handoff</a></li><li><a href="#fixtures">Synthetic editorial QA cases</a></li></ul><h2 id="review">Review disposition</h2><p>Retain substantive design and verification proposals for integration review. Discard source-access prerequisites; preserve real technical evidence limits. Do not execute report examples or adopt new required records without review.</p><h2><strong>1. Baseline Inspection, Modified-File Inventory, and Current Defects</strong></h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Surface or Artifact</th>
+  <th style="text-align:left">Inspection Status</th>
+  <th style="text-align:left">Verified Baseline Facts</th>
+  <th style="text-align:left">Identified Gap or Blocker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Setup URL Builder (/en-us/tools/ai-memory-setup-url-builder/)</td>
+  <td style="text-align:left">Verified via public record6</td>
+  <td style="text-align:left">Supports Create/Update intent (excluded from URL), explicit loops=0, script[data-ai-digest], and long-term memory options6</td>
+  <td style="text-align:left"><strong>Defect:</strong> Create prompt assumes a software codebase (&quot;infer the actual tech stack&quot;)6</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai File Taxonomy (/en-us/ai-memory/uai-files/)</td>
+  <td style="text-align:left">Verified via public record3</td>
+  <td style="text-align:left">8 universal required files; conditional developer files (coding-standards.uai, stack.uai, architecture.uai); .uai/style.uai for design/editorial style3</td>
+  <td style="text-align:left"><strong>Defect:</strong> Lacks typed separation for external manuscript manifests, story bibles, citations, and bilingual glossaries3</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uaix Package Format (/en-us/ai-memory/uaix-package-format/)</td>
+  <td style="text-align:left">Verified via public record4</td>
+  <td style="text-align:left">Draft v0.1 closed required file sets, .uai/manifest.uaix.json files inventory, and Totem/Taboo/Talisman immutability4</td>
+  <td style="text-align:left"><strong>Constraint:</strong> Undeclared files fail package lint; new .uai records require schema approval4</td>
+</tr>
+<tr>
+  <td style="text-align:left">Public Get Started (/en-us/get-started/)</td>
+  <td style="text-align:left">Verified via public record10</td>
+  <td style="text-align:left">Public docs still display /wp-json/uaix/v1/... sample routes and a &quot;retired publishing platform Publication Track&quot;10</td>
+  <td style="text-align:left"><strong>Legacy Inventory:</strong> Public documentation retains retired /wp-json/ route examples alongside the native PHP pilot</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>Implemented vs. Proposed Changes and File Inventory</strong></h3>
+<h3><strong>Structural Defects in the Current Baseline</strong></h3>
+<p>Comparing public UAIX AI Memory and Setup URL Builder behavior against author, editor, translator, and publisher workflows exposes four concrete defects. First, the Setup URL Builder's Create prompt template instructs receiving agents to <em>&quot;inspect the codebase deeply, infer the actual tech stack, populate architecture and coding standards from repository evidence&quot;</em>6. On a prose-only project (?project=book&amp;code=no), this contradicts .uai/coding-standards.uai itself, which defines a no-op trigger against applying code rules to no-code packages before code-like artifacts are declared or detected3. Second, .uai/style.uai currently bears visual design, UI conventions, brand rules, and editorial voice in one file3, leaving no typed record for authoritative manuscript paths, edition locks, story bibles, or translation termbases. Third, current memory files do not enforce explicit state separation between active drafts, print/EPUB proof candidates, and verified publication-ready packages, creating risk of conflating prose with cover artwork or unverified PDFs. Fourth, publishing pipelines that rely on build scripts (such as Pandoc or EPUB packers) lack a conditional code boundary that governs automation scripts without misclassifying the underlying prose as software.</p>
+<h2><strong>2. Registry Review, Design Decisions, and Seven Domain Modules</strong></h2>
+<h3><strong>2.1 Review of Existing Types and Missing Subtype Decisions</strong></h3>
+<p>The seven pilot IDs (book, publishing, fiction, article, documentation, journalism, translation) span long-form volumes, production, narrative craft, essays, structured reference docs, reporting, and cross-lingual rendering. Five common specialties—<strong>nonfiction</strong> (scholarly, philosophical, historical monographs), <strong>poetry</strong>, <strong>scriptwriting</strong>, <strong>technical writing</strong>, and <strong>editing</strong>—are not named as top-level IDs.<br />
+Rather than unilaterally adding five new top-level IDs (which would break closed-set parity and risk client/URL fragmentation), the recommended design preserves all 43 stable IDs and models missing subtypes via <strong>subprofile options</strong> (genre_mode, format_mode, doc_mode, editorial_role) and <strong>type combinations</strong>. The alternative—minting new top-level IDs immediately—was rejected because nonfiction, technical writing, and editing share core artifact lifecycles with book, article, documentation, and publishing.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Missing Subtype</th>
+  <th style="text-align:left">Design Decision</th>
+  <th style="text-align:left">Canonical Primary + Combination Mapping</th>
+  <th style="text-align:left">Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Nonfiction (philosophical, historical, essay)</td>
+  <td style="text-align:left"><strong>Subprofile option</strong> (genre_mode=nonfiction)</td>
+  <td style="text-align:left">book or article + research, philosophy, or history</td>
+  <td style="text-align:left">Activates citation and evidence verification without duplicating book</td>
+</tr>
+<tr>
+  <td style="text-align:left">Technical writing</td>
+  <td style="text-align:left"><strong>Alias / subprofile</strong> (doc_mode=technical)</td>
+  <td style="text-align:left">documentation (optionally + software or engineering)</td>
+  <td style="text-align:left">documentation already covers versioned instructional and reference writing</td>
+</tr>
+<tr>
+  <td style="text-align:left">Editing (developmental, line, copy, proof)</td>
+  <td style="text-align:left"><strong>Role &amp; workflow phase option</strong> (editorial_role=editor)</td>
+  <td style="text-align:left">Any of the 7 writing IDs + publishing</td>
+  <td style="text-align:left">Editing is a collaborative role governed by .uai/owners.uai and .uai/decisions.uai3</td>
+</tr>
+<tr>
+  <td style="text-align:left">Poetry</td>
+  <td style="text-align:left"><strong>Subprofile option</strong> (format_mode=poetry)</td>
+  <td style="text-align:left">book or fiction (code=no)</td>
+  <td style="text-align:left">Requires strict line-break and stanza-wrap QA in EPUB/print without altering top-level taxonomy</td>
+</tr>
+<tr>
+  <td style="text-align:left">Scriptwriting (screen, stage, audio)</td>
+  <td style="text-align:left"><strong>Subprofile now; candidate future ID</strong> (format_mode=scriptwriting)</td>
+  <td style="text-align:left">fiction + film, video, or audio</td>
+  <td style="text-align:left">Specialized script syntax (scene headings, cue sheets) differs from prose, but fiction + media IDs covers the pilot safely</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>2.2 Complete Domain Module Specifications</strong></h3>
+<p>Every module below maintains UAIX's shared design invariants: project purpose is decoupled from code scope (code=no by default; code=conditional only when build scripts exist), unresolved fields use UAIX's explicit unknown semantics (explicit_unknown or explicit_unknown_pending_source_review)6 instead of guessing authorial voice, beliefs, platform, or publication venue, and full manuscripts remain external to compact .uai memory2.</p>
+<span id="book"></span><h4><strong>Module 1: book — Long-Form Volume and Series Authoring</strong></h4>
+<p><strong>Label, Audience, and Fit:</strong> <strong>Book</strong> supports single-volume or multi-volume manuscript planning, drafting, structural revision, and edition continuity for novelists, philosophers, historians, biographers, monograph authors, and series editors. Choose book whenever a work spans multiple chapters, parts, or volumes requiring persistent structural outlines and revision-scope locks.<br />
+<strong>Workflow Phases and Setup Questions:</strong> Work progresses through five phases: (1) Concept &amp; Outline, (2) Source &amp; Continuity Setup, (3) Chapter Drafting, (4) Structural &amp; Line Revision, and (5) Edition Freeze &amp; Handoff. Setup asks work_scope (required: single volume, series, revised edition, or explicit_unknown), authoritative_manuscript_path (required: external path + hash, or explicit_unknown_pending_source_review for a blank book), rights_and_ownership (required: author-owned, co-authored, estate, publisher-commissioned, or explicit_private / explicit_unknown), genre_subprofile (optional: fiction, philosophical nonfiction, history, poetry, anthology), and build_automation_present (required: no by default; yes sets code=conditional).<br />
+<strong>Authority, Continuity, Verification, and Combinations:</strong> External manuscript files (.md, .docx, .tex, .scriv) hold sole prose authority; .uai/style.uai and .uai/context.uai hold house style, volume/edition IDs, chapter lock states, and rights holders (.uai/owners.uai)3. Desired outputs include outlines, continuity audits, revision plans, and frozen manuscript exports. Verification checks that all external pointers resolve, locked chapters retain unchanged hashes across revision passes, and unreviewed facts are not promoted into .uai/memory.uai3. book combines cleanly with fiction, philosophy, research, history, publishing, and translation.<br />
+<strong>Public Landing Copy &amp; CTA:</strong> <em>&quot;Write a single volume or a twelve-book library without losing your outline, voice, or revision history. UAIX keeps your manuscript authoritative, your style rules intact, and your AI collaborator focused on prose—not software.&quot;</em> <strong>CTA:</strong> Start a Book Workspace (?project=book&amp;code=no)<br />
+<strong>Agent Prompt Fragment:</strong> <em>&quot;Treat external manuscript files as the sole prose authority. Do not invent plot, arguments, citations, or authorial voice preferences absent from .uai/style.uai or .uai/context.uai. Confirm exact chapter scope before proposing edits, preserve locked chapters byte-for-byte, and treat code=no as prose-only unless build scripts are explicitly inspected.&quot;</em><br />
+<strong>Create / Update / Handoff Examples:</strong> Under <em>Create</em>, a blank <em>Book I</em> workspace marks authoritative_manuscript_path as explicit_unknown_pending_source_review and initializes .uai/style.uai with unresolved voice fields set to explicit_unknown6. Under <em>Update</em>, an agent reads the existing <em>Book XII</em> outline and .uai/decisions.uai, verifies hashes on Chapters 1–8, and adds structural notes for Chapter 9 without altering locked prose. Under <em>Handoff</em>, the package transfers .uai/startup-packet.uai, .uai/receiver-brief.uai, .uai/style.uai, and file hashes to a developmental editor with write scope restricted to editorial notes3.</p>
+<span id="publishing"></span><h4><strong>Module 2: publishing — Print and Ebook Production, Metadata, and Release QA</strong></h4>
+<p><strong>Label, Audience, and Fit:</strong> <strong>Publishing</strong> governs typesetting, cover/spine production, edition metadata, print/EPUB QA, and release packaging for independent authors, small presses, production editors, book designers, and literary estates. Choose publishing when preparing finished or near-finished manuscripts for physical print, EPUB, or distributor ingestion.<br />
+<strong>Workflow Phases and Setup Questions:</strong> Workflow follows five phases: (1) Edition &amp; Retailer Spec Selection, (2) Interior Typesetting, (3) Cover &amp; Spine Geometry, (4) Pre-Flight &amp; EPUB/PDF Validation, and (5) Proof Approval &amp; Release Archival. Setup asks target_formats (required: paperback, hardcover, reflowable EPUB 3.3, fixed-layout EPUB, or explicit_unknown), target_retailer_specs (required: explicit distributor spec profiles such as KDP, IngramSpark, or W3C EPUB 3.3 rather than global defaults8), isbn_and_imprint_map (required for release; explicit_unknown during planning), and export_scripts_present (required: no for GUI layout tools; yes activates code=conditional).<br />
+<strong>Authority, Continuity, Verification, and Combinations:</strong> The frozen editorial manuscript is read-only text authority; layout files, print interior PDFs, wrap covers, .epub packages, and ONIX/retailer metadata sheets hold production roles. Continuity tracks edition IDs, ISBN-to-format mappings, trim size, paper thickness factor, bleed flags, font licenses, cover clearances, and proof sign-off owners. Verification checks cover-to-spine geometry, margin/bleed compliance against the selected retailer spec, EPUBCheck conformance against W3C EPUB 3.311, text-hash parity with the frozen manuscript, and explicit proof approval (never implying retailer acceptance without evidence). Combines with book, fiction, translation, and documentation.<br />
+<strong>Public Landing Copy &amp; CTA:</strong> <em>&quot;Turn a finished manuscript into verified print PDFs, valid EPUB 3.3 editions, and consistent series metadata. UAIX tracks trim sizes, spine math, font rights, and proof approvals without mixing layout work into your prose.&quot;</em> <strong>CTA:</strong> Set Up a Publishing Edition (?project=publishing&amp;code=no)<br />
+<strong>Agent Prompt Fragment:</strong> <em>&quot;Keep frozen manuscript prose strictly separate from layout, cover, and metadata artifacts. Select all trim, margin, bleed, and spine thresholds from the declared edition/retailer specification rather than hardcoded limits. Never claim EPUBCheck compliance or retailer acceptance without verified tool output and human proof approval.&quot;</em><br />
+<strong>Create / Update / Handoff Examples:</strong> Under <em>Create</em>, a KDP 6 x 9 in cream-paper paperback edition (420 pages) records KDP's 0.0025 in/page cream factor (1.05 in spine) and 0.625 in gutter floor1. Under <em>Update</em>, adding 12 index pages triggers a cover spine recalculation to 1.08 in in .uai/constraints.uai without touching manuscript text. Under <em>Handoff</em>, an interior PDF failing bottom footer clearance is handed to a typesetter strictly to adjust page margins while preserving exact prose hashes1.</p>
+<span id="fiction"></span><h4><strong>Module 3: fiction — Narrative Continuity, Story Bible, and Creative Drafting</strong></h4>
+<p><strong>Label, Audience, and Fit:</strong> <strong>Fiction</strong> manages narrative world-building, character and timeline continuity, POV/tense discipline, and draft progression for novelists, short-story authors, serial writers, and dramatists. Choose fiction whenever story canon must remain consistent across scenes, chapters, or installments.<br />
+<strong>Workflow Phases and Setup Questions:</strong> Phases run (1) Premise &amp; Story Bible, (2) Scene/Beat Structuring, (3) Drafting, (4) Continuity &amp; Voice Audit, and (5) Beta/Editorial Revision. Setup asks narrative_format (required: novel, novella, short story collection, serial, poetry, or scriptwriting), pov_and_tense (optional, explicit_unknown permitted), story_bible_location (required: pointer to canon ledger or explicit_unknown_pending_source_review6), and canon_vs_retcon_policy (required: flag contradictions vs. update canon deliberately).<br />
+<strong>Authority, Continuity, Verification, and Combinations:</strong> Draft scenes are prose authority and the story bible is canon authority; desired outputs include scene outlines, canon ledgers, and contradiction reports. Continuity fields cover character traits, chronology, world rules, POV/tense rules, unresolved arcs, and co-author/adaptation rights. Verification flags contradictions between new drafts and locked canon (e.g., conflicting character attributes across chapters1) and keeps AI rewrites strictly labeled as proposals. Combines with book, article, translation, and publishing; stays code=no unless interactive-fiction tooling is declared.<br />
+<strong>Public Landing Copy &amp; CTA:</strong> <em>&quot;Keep track of every character, timeline, and world rule without letting AI flatten your voice. UAIX organizes your story bible and draft status while leaving every creative choice in your hands.&quot;</em> <strong>CTA:</strong> Start a Fiction Project (?project=fiction&amp;code=no)<br />
+<strong>Agent Prompt Fragment:</strong> <em>&quot;Preserve the author's recorded voice, POV, and stylistic choices in .uai/style.uai. Cross-check proposed scenes against the story bible for timeline, character, and world-rule consistency, report conflicts explicitly, and never invent canon or overwrite author-locked prose unasked.&quot;</em><br />
+<strong>Create / Update / Handoff Examples:</strong> Under <em>Create</em>, a new novel sets POV/tense to explicit_unknown until Chapter 1 is drafted and creates an empty story bible. Under <em>Update</em>, scanning Chapters 1–11 flags that a character's eye color changed from brown in Chapter 3 to green in Chapter 111. Under <em>Handoff</em>, Chapters 1–15 and the story bible transfer to a line editor instructed to note voice drift without altering plot canon.</p>
+<h4><strong>Module 4: article — Essays, Analytical Briefs, and Evidence-Bound Prose</strong></h4>
+<p><strong>Label, Audience, and Fit:</strong> <strong>Article</strong> supports essays, whitepapers, scholarly papers, and long-form articles requiring transparent argument structure and verifiable attribution for essayists, researchers, columnists, and subject-matter experts. Choose article for standalone or serialized prose centered on an argument, analysis, or critique.<br />
+<strong>Workflow Phases and Setup Questions:</strong> Phases cover (1) Thesis &amp; Audience, (2) Source Gathering &amp; Citation Mapping, (3) Drafting, (4) Fact &amp; Attribution Audit, and (5) Copyedit &amp; Submission Prep. Setup asks thesis_and_scope (required, or explicit_unknown while exploring), citation_standard (required: Chicago, APA, MLA, inline links, or reviewed_absent for un-cited personal essays6), target_venue_or_length (optional, explicit_unknown if unplaced), and claim_verification_mode (required: strict source binding for factual claims).<br />
+<strong>Authority, Continuity, Verification, and Combinations:</strong> Primary source records hold evidentiary authority and draft prose holds compositional authority; outputs include source logs, claim-audit tables, and clean submission copy. Continuity tracks claim IDs, DOIs/URLs/archive refs, verbatim quote verification status, syndication rights, and conflict-of-interest disclosures. Verification blocks release on unsupported factual claims or unverified quotes1. Combines with research, philosophy, history, journalism, and translation (code=no by default).<br />
+<strong>Public Landing Copy &amp; CTA:</strong> <em>&quot;Draft essays, briefs, and papers where every claim traces back to a real source. UAIX separates your outline, evidence log, and finished prose so nothing gets misquoted or fabricated.&quot;</em> <strong>CTA:</strong> Start an Article Workspace (?project=article&amp;code=no)<br />
+<strong>Agent Prompt Fragment:</strong> <em>&quot;Never fabricate citations, statistics, quotes, or attributions. Map every factual claim to a verified primary source pointer or mark it explicitly as UNVERIFIED. Do not assume a publication venue or ideological stance unless documented in .uai/context.uai.&quot;</em><br />
+<strong>Create / Update / Handoff Examples:</strong> Under <em>Create</em>, a philosophical essay workspace sets Chicago Notes-Bibliography style and opens an empty claim-to-source ledger. Under <em>Update</em>, auditing a 3,500-word draft halts release readiness on Quote #4 because no verified source pointer is attached1. Under <em>Handoff</em>, verified copy and the source ledger go to a copyeditor with .uai/constraints.uai prohibiting edits inside verbatim quotations.</p>
+<h4><strong>Module 5: documentation — Manuals, SOPs, and Version-Synchronized Guides</strong></h4>
+<p><strong>Label, Audience, and Fit:</strong> <strong>Documentation</strong> delivers accurate manuals, user guides, standard operating procedures (SOPs), and technical references synchronized with real products, policies, or specifications for technical writers, operations leads, educators, and standards authors. Choose documentation when prose accuracy depends on verifying instructions against an external system or rulebook.<br />
+<strong>Workflow Phases and Setup Questions:</strong> Phases comprise (1) Information Architecture, (2) Subject-Matter Inspection, (3) Drafting &amp; Examples, (4) Accuracy &amp; Link Verification, and (5) Version Sync. Setup asks documented_subject_authority (required: path/version of the documented product, policy, or standard), audience_level (required: end-user, operator, implementer, or explicit_unknown), code_or_sample_scope (required: no for non-technical SOPs; conditional if doc generators or runnable code snippets exist), and version_pinning (required: target version tag).<br />
+<strong>Authority, Continuity, Verification, and Combinations:</strong> The documented system/policy holds factual authority while documentation files hold instructional authority; outputs include structured Markdown/HTML/EPUB/PDF guides and parity audits. Continuity tracks terminology glossaries, UI/API label inventories, version tags, deprecation notices, and documentation licenses. Verification ensures internal paths, relative links, and anchors resolve6, documented steps match the inspected subject version, and code examples are tested only if code=conditional (marked not_tested_in_prose_only_scope when code=no). Combines with software, engineering, publishing, and translation.<br />
+<strong>Public Landing Copy &amp; CTA:</strong> <em>&quot;Keep guides, manuals, and standards documentation synchronized with what actually exists. UAIX tracks version boundaries, terminology glossaries, and accuracy checks without turning non-technical manuals into software projects.&quot;</em> <strong>CTA:</strong> Start a Documentation Project (?project=documentation&amp;code=no)<br />
+<strong>Agent Prompt Fragment:</strong> <em>&quot;Verify every documented path, label, command, or policy rule against the authoritative subject source; record uninspected items as explicit_unknown rather than guessing. Enforce the shared terminology glossary and apply coding-standards.uai strictly to executable snippets or doc-build scripts.&quot;</em><br />
+<strong>Create / Update / Handoff Examples:</strong> Under <em>Create</em>, an organizational SOP manual (code=no) links .uai/world-context.uai to the operational handbook and creates a terminology glossary. Under <em>Update</em>, syncing a manual from v3.1 to v3.2 flags changed CLI flags and logs stale screenshots in .uai/open-questions.uai. Under <em>Handoff</em>, verified English docs and locked glossary terms pass to a translation agent for fr-FR and es-ES localization.</p>
+<h4><strong>Module 6: journalism — Source-Protected Reporting and Fact-Checked Copy</strong></h4>
+<p><strong>Label, Audience, and Fit:</strong> <strong>Journalism</strong> enforces fact-checked reporting, interview attribution discipline, source protection, and correction trails for reporters, investigative journalists, documentary researchers, and newsroom editors. Choose journalism whenever reporting involves interviews, confidential sources, embargoes, or pre-publication legal/fact review.<br />
+<strong>Workflow Phases and Setup Questions:</strong> Phases move through (1) Pitch &amp; Assignment, (2) Reporting &amp; Source Logging, (3) Drafting, (4) Line-by-Line Fact-Check &amp; Consent Review, and (5) Publication &amp; Correction Log. Setup asks confidential_source_boundary (required: confirms whether protected sources exist; if yes, raw identities MUST stay outside portable .uaix bundles2), interview_consent_status (required: on-the-record, background, off-the-record, or explicit_unknown_pending_source_review6), embargo_or_right_of_reply (optional), and fact_check_protocol (required).<br />
+<strong>Authority, Continuity, Verification, and Combinations:</strong> Private encrypted interview records stay outside portable bundles; corroborating public-document pointers and verified copy populate the workspace. Continuity tracks anonymized source alias IDs (never protected PII), per-quote attribution tiers, external consent record pointers, defamation/privacy risk notes (.uai/risk-register.uai3), and syndication rights. Verification checks that every factual claim is corroborated, every named quote holds documented on-the-record consent, and zero confidential source PII or off-the-record material leaks into portable .uaix exports2. Combines with article, podcast, video, research, and translation (code=no, or code=conditional only for data-analysis scripts).<br />
+<strong>Public Landing Copy &amp; CTA:</strong> <em>&quot;Report, draft, and fact-check without exposing confidential sources or mixing unverified notes into finished copy. UAIX enforces attribution boundaries, consent tracking, and clean editorial handoffs.&quot;</em> <strong>CTA:</strong> Start a Journalism Workspace (?project=journalism&amp;code=no)<br />
+<strong>Agent Prompt Fragment:</strong> <em>&quot;Enforce strict source protection: never copy confidential source identities, raw interview audio/transcripts, or off-the-record notes into portable .uai exports. Verify attribution consent and primary-document corroboration for every quote and claim, and block publication readiness if any fact-check or consent item is unresolved.&quot;</em><br />
+<strong>Create / Update / Handoff Examples:</strong> Under <em>Create</em>, an investigative workspace sets .uai/constraints.uai to prohibit confidential PII in .uai/ files and links an external vault reference. Under <em>Update</em>, corroborated public filings are attached to a feature while Quote #2 is blocked because consent remains off_the_record. Under <em>Handoff</em>, a sanitized copyediting packet containing only on-the-record attributions and public links transfers to an editor (code=no).</p>
+<span id="translation"></span><h4><strong>Module 7: translation — Edition-Pinned, Glossary-Governed Localization</strong></h4>
+<p><strong>Label, Audience, and Fit:</strong> <strong>Translation</strong> governs cross-language rendering of books, essays, manuals, and creative works with source-edition pinning, bilingual glossary consistency, and register fidelity for literary translators, technical localizers, bilingual editors, and international publishers. Choose translation whenever producing a target-language edition tied to a specific source-language work.<br />
+<strong>Workflow Phases and Setup Questions:</strong> Phases cover (1) Source Edition Lock, (2) Bilingual Glossary &amp; Style Setup, (3) Segment/Chapter Translation, (4) Bilingual Fidelity &amp; Register Audit, and (5) Target Proofing &amp; Attribution Alignment. Setup asks source_and_target_locales (required: BCP-47 tags such as en-US -&gt; fr-FR, es-ES, zh-CN), authoritative_source_edition (required: exact source edition ID, version, and hash, or explicit_unknown_pending_source_review6), translation_rights_status (required: licensed, author self-translation, public domain, or missing), and translator_note_policy (optional).<br />
+<strong>Authority, Continuity, Verification, and Combinations:</strong> The locked source-language edition is immutable reference authority; the target-language manuscript is translator authority; outputs include translated prose, bilingual termbases, and fidelity reports. Continuity tracks source edition SHA-256 hashes, source-to-target alignment, locked term pairs, register rules, translator credits, and language/territory rights. Verification blocks inconsistent renderings of locked glossary terms1, detects silent omissions or unauthorized substantive additions, and ensures target edition metadata preserves original author and translator credits. Combines with book, fiction, article, documentation, and publishing, using stable identifiers across locales.<br />
+<strong>Public Landing Copy &amp; CTA:</strong> <em>&quot;Translate books, essays, and manuals with a locked source edition, consistent terminology, and verifiable fidelity checks. UAIX tracks bilingual glossaries and translator decisions without flattening literary or cultural nuance.&quot;</em> <strong>CTA:</strong> Start a Translation Project (?project=translation&amp;code=no)<br />
+<strong>Agent Prompt Fragment:</strong> <em>&quot;Treat the pinned source-language edition as immutable reference authority. Apply every locked term in the bilingual glossary consistently, flag ambiguity or source-edition drift rather than guessing, prevent silent omissions or invented expansions, and honor the target register recorded in .uai/style.uai.&quot;</em><br />
+<strong>Create / Update / Handoff Examples:</strong> Under <em>Create</em>, an en-US to fr-FR translation of <em>Eviulon Commonwealth Library, Vol. I</em> pins the English edition hash and seeds the bilingual philosophical glossary. Under <em>Update</em>, auditing Chapter 4 fails QA because &quot;Commonwealth&quot; was rendered inconsistently as &quot;République&quot; and &quot;Communauté&quot;1. Under <em>Handoff</em>, the fr-FR draft and glossary pass to a bilingual proofreader with locked terms marked read-only.</p>
+<span id="records"></span><h2><strong>3. Writing and Editorial Memory Architecture</strong></h2>
+<p>UAIX's .uaix Draft v0.1 format requires <strong>closed required file sets</strong> inventoried in .uai/manifest.uaix.json4, while active .uai files must remain <strong>date-free current state</strong> (review_state: current until superseded, stable IDs, and pointers to cold archives)13. Full manuscripts, raw interviews, and high-resolution cover artwork must remain <strong>external</strong> to compact .uai memory, referenced only by canonical path and SHA-256 checksum2.<br />
+To avoid generating one file per field, five existing UAIX records are reused directly, and only <strong>three</strong> shared typed records are proposed for writing/publishing scopes. Under the current un-migrated pilot baseline, projects store those structured fields inside .uai/context.uai, .uai/constraints.uai, and .uai/long-term-memory.uai until schema governance approves the three proposed files for closed-set inclusion3.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Record Path</th>
+  <th style="text-align:left">Status</th>
+  <th style="text-align:left">Core Responsibility</th>
+  <th style="text-align:left">Trigger &amp; Update Lifecycle</th>
+  <th style="text-align:left">Rationale for Reuse vs. New Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">.uai/style.uai</td>
+  <td style="text-align:left"><strong>Existing (Reused)</strong>3</td>
+  <td style="text-align:left">Editorial voice, house style (Chicago/AP), locale spelling, POV/tense, typography intent</td>
+  <td style="text-align:left">Created at setup; updated on reviewed style/voice decision3</td>
+  <td style="text-align:left">Already designated for editorial and publication style3; avoids a redundant voice.uai</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/decisions.uai</td>
+  <td style="text-align:left"><strong>Existing (Reused)</strong>3</td>
+  <td style="text-align:left">Accepted/rejected structural, editorial, retcon, and edition decisions with rationale</td>
+  <td style="text-align:left">Updated whenever an editorial or layout decision is accepted3</td>
+  <td style="text-align:left">Separates rationale and history from active prose state</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/constraints.uai</td>
+  <td style="text-align:left"><strong>Existing (Reused)</strong>3</td>
+  <td style="text-align:left">Locked chapters, word-count bounds, retailer trim/margin specs, embargo &amp; consent locks</td>
+  <td style="text-align:left">Updated when locks, specs, or rights constraints change3</td>
+  <td style="text-align:left">Enforces hard role boundaries (e.g., layout-only handoff cannot touch prose)</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/owners.uai</td>
+  <td style="text-align:left"><strong>Existing (Reused)</strong>3</td>
+  <td style="text-align:left">Author, editor, translator, designer, publisher, and rights-clearance approval authority</td>
+  <td style="text-align:left">Updated at onboarding or role handoff3</td>
+  <td style="text-align:left">Prevents unauthorized publication or silent voice changes</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/long-term-memory.uai</td>
+  <td style="text-align:left"><strong>Existing (Reused)</strong>3</td>
+  <td style="text-align:left">Pointers to external full manuscripts, research libraries, artwork, and .uai/archives/3</td>
+  <td style="text-align:left">Updated when external asset roots or archive paths change3</td>
+  <td style="text-align:left">Keeps multi-megabyte manuscripts and PDFs out of compact AI context</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/manuscript-manifest.uai</td>
+  <td style="text-align:left"><strong>Proposed (New Shared Record)</strong></td>
+  <td style="text-align:left">Authoritative draft/version IDs, external paths + SHA-256 hashes, outline/chapter lock map, artifact roles (manuscript, cover, interior_pdf, epub, metadata), and active_revision_scope</td>
+  <td style="text-align:left">Triggered for book, publishing, fiction, article, translation; updated on version freeze or scope change</td>
+  <td style="text-align:left">Mechanically prevents manuscript-vs-cover conflation, protects locked text, and keeps manuscripts external</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/editorial-glossary.uai</td>
+  <td style="text-align:left"><strong>Proposed (New Shared Record)</strong></td>
+  <td style="text-align:left">Shared typed lexicon: canonical spelling/terms, fiction story-bible facts (characters, timeline, canon), and bilingual translation term pairs + source/target edition relation</td>
+  <td style="text-align:left">Triggered when fiction, documentation, translation, or multi-volume book declares continuity/glossary terms</td>
+  <td style="text-align:left">Consolidates glossary, story bible, and translation termbase into one shared typed record</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/citation-evidence.uai</td>
+  <td style="text-align:left"><strong>Proposed (New Shared Record)</strong></td>
+  <td style="text-align:left">Argument/claim-to-source ledger, bibliography/DOI/archive pointers, quote verification status, and redacted interview-consent status (alias IDs only, zero protected PII)</td>
+  <td style="text-align:left">Triggered for article, journalism, book (nonfiction), or research; updated on fact-check/citation audit</td>
+  <td style="text-align:left">Blocks citation fabrication, misattribution, and unconsented quotes while keeping confidential PII external</td>
+</tr>
+</tbody>
+</table>
+<p>These records prevent the four classic AI editorial failure modes by design. <strong>Citation invention and misattribution</strong> are blocked because .uai/citation-evidence.uai treats any claim or quote lacking a resolved source_pointer or verified consent_verified: true flag as a hard publication_blocker1. <strong>Conflation of manuscript and cover</strong> is prevented by explicit mutually exclusive role tags (authoritative_manuscript, print_interior_pdf, wrap_cover_pdf, epub_edition) and derived_from_manuscript_sha256 lineage in .uai/manuscript-manifest.uai. <strong>Unintended changes to accepted text</strong> are prevented by per-section lock_state: locked_no_prose_edits paired with SHA-256 hash verification in .uai/constraints.uai.</p>
+<p>YAML<br />
+# PROPOSED RECORD: .uai/manuscript-manifest.uai (Draft v0.1 — NOT YET CANONICAL)<br />
+schema: uaix.editorial.manuscript-manifest.v0.1<br />
+review_state: current until superseded<br />
+work_id: eviulon-commonwealth-library-vol-12<br />
+active_revision_scope: layout-qa-only<br />
+artifacts:<br />
+- role: authoritative_manuscript<br />
+edition_state: frozen_editorial_text<br />
+external_path: manuscripts/book-12/book-12-master.md<br />
+sha256: &quot;e3b0c44298fc1c149afbf4c8996fb924...&quot;<br />
+lock_state: locked_no_prose_edits<br />
+owner_ref: author-primary<br />
+- role: print_interior_pdf<br />
+edition_state: proof_candidate<br />
+external_path: builds/book-12/book-12-kdp-6x9-interior.pdf<br />
+sha256: &quot;9f86d081884c7d659a2feaa0c55ad015...&quot;<br />
+derived_from_manuscript_sha256: &quot;e3b0c44298fc1c149afbf4c8996fb924...&quot;<br />
+retailer_spec_ref: kdp-6x9-cream-420p<br />
+- role: wrap_cover_pdf<br />
+edition_state: proof_candidate<br />
+external_path: covers/book-12/book-12-cover-wrap.pdf<br />
+sha256: &quot;4b227777d4dd1fc61c6f884f48641d02...&quot;<br />
+requires_recalc_if_page_count_changes: true<br />
+outline_map:<br />
+- section_id: ch-01-to-14<br />
+title: &quot;Commonwealth Governance Foundations&quot;<br />
+status: locked_editorial<br />
+word_count: 112400</p>
+<p>YAML<br />
+# PROPOSED RECORD: .uai/editorial-glossary.uai (Draft v0.1 — NOT YET CANONICAL)<br />
+schema: uaix.editorial.glossary.v0.1<br />
+review_state: current until superseded<br />
+source_edition:<br />
+work_id: eviulon-commonwealth-library-vol-01<br />
+locale: en-US<br />
+manuscript_sha256: &quot;a1b2c3d4...&quot;<br />
+target_edition:<br />
+locale: fr-FR<br />
+translator_ref: translator-fr-01<br />
+fidelity_policy: strict_terminology_no_silent_omission<br />
+entries:<br />
+- entry_id: term-commonwealth<br />
+kind: translation_term<br />
+source_term: &quot;Commonwealth&quot;<br />
+target_term: &quot;Communauté&quot;<br />
+rejected_variants: [&quot;République&quot;]<br />
+scope: all_volumes<br />
+status: locked<br />
+- entry_id: char-elena-eyes<br />
+kind: story_bible_fact<br />
+entity: &quot;Elena Vance&quot;<br />
+attribute: &quot;eye_color&quot;<br />
+canonical_value: &quot;brown&quot;<br />
+first_established: &quot;ch-03&quot;<br />
+status: locked</p>
+<p>YAML<br />
+# PROPOSED RECORD: .uai/citation-evidence.uai (Draft v0.1 — NOT YET CANONICAL)<br />
+schema: uaix.editorial.citation-evidence.v0.1<br />
+review_state: current until superseded<br />
+privacy_boundary: no_confidential_source_pii_in_portable_bundle<br />
+claims:<br />
+- claim_id: claim-04<br />
+location: &quot;article-draft.md#para-19&quot;<br />
+statement_summary: &quot;Attributed quotation from archival minutes&quot;<br />
+source_pointer: explicit_unknown_unverified<br />
+verification_status: fail_unsupported_claim<br />
+publication_blocker: true<br />
+- claim_id: interview-02<br />
+location: &quot;feature-draft.md#sec-3&quot;<br />
+source_alias: &quot;SRC-MUNICIPAL-02&quot;<br />
+attribution_tier: off_the_record<br />
+consent_verified: false<br />
+external_consent_vault_ref: &quot;private-vault://consents/src-municipal-02&quot;<br />
+publication_blocker: true</p>
+<h2><strong>4. Publication Quality Assurance for Print and Ebook</strong></h2>
+<p>Publication QA enforces four distinct lifecycle states: <strong>draft</strong> (active writing), <strong>proof_candidate</strong> (formatted interior, cover, or EPUB awaiting checks), <strong>publication_ready_verified</strong> (all geometry, EPUBCheck, metadata, and rights gates passed), and <strong>retailer_submitted</strong> (only after human proof approval and distributor upload evidence). Neither local scripts nor .uai records may claim retailer acceptance without actual proof/acceptance records14. Numerical print limits must never be hardcoded globally; instead, every check reads from the user's selected <strong>retailer/edition specification profile</strong>.</p>
+<span id="print"></span><h3><strong>4.1 Print Geometry Matrix and the Synthetic Book XII Footer-Margin Incident</strong></h3>
+<p>Print-on-demand distributors enforce materially different minimums for bleed, margins, spine calculations, and color handling8:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Parameter</th>
+  <th style="text-align:left">Amazon KDP Specification</th>
+  <th style="text-align:left">IngramSpark Specification</th>
+  <th style="text-align:left">QA Verification Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Trim &amp; Page Count Bounds</td>
+  <td style="text-align:left">24–828 pages depending on trim, ink, and paper stock9</td>
+  <td style="text-align:left">Blank page inserted before barcode page if interior has an even number of pages8</td>
+  <td style="text-align:left">Validate page count against selected trim/ink matrix</td>
+</tr>
+<tr>
+  <td style="text-align:left">Inside (Gutter) Margin</td>
+  <td style="text-align:left">Stepped: 0.375 in (24–150p), 0.5 in (151–300p), 0.625 in (301–500p), 0.75 in (501–700p), 0.875 in (701–828p)9</td>
+  <td style="text-align:left">0.5 in (13 mm) recommended minimum from final trim on all sides8</td>
+  <td style="text-align:left">actual_gutter &gt;= spec.min_gutter(pages)</td>
+</tr>
+<tr>
+  <td style="text-align:left">Top / Bottom / Outside Margins</td>
+  <td style="text-align:left">≥0.25 in (6.4 mm) without bleed; ≥0.375 in (9.6 mm) with bleed9</td>
+  <td style="text-align:left">0.5 in (13 mm) recommended minimum on all sides including page numbers and non-bleeding art8</td>
+  <td style="text-align:left">Verify bounding box of running heads, footers/folios, and body blocks</td>
+</tr>
+<tr>
+  <td style="text-align:left">Interior &amp; Cover Bleed</td>
+  <td style="text-align:left">0.125 in (3.2 mm) top/bottom/outer interior; 0.125 in all 4 cover sides (0.25 in edge safe zone)9</td>
+  <td style="text-align:left">0.125 in (3 mm) top/bottom/outer interior and paperback cover; 0.625 in (16 mm) wrap for case laminate hardcover8</td>
+  <td style="text-align:left">Compare PDF TrimBox vs. BleedBox / MediaBox</td>
+</tr>
+<tr>
+  <td style="text-align:left">Spine Width &amp; Spine Text</td>
+  <td style="text-align:left">White: pages * 0.002252 in; Cream: pages * 0.0025 in; spine text only &gt; 79 pages (0.0625 in edge clearance)9</td>
+  <td style="text-align:left">Spine text disallowed &lt; 48 pages; 0.0625 in (2 mm) clearance (≥0.35 in spine) or 0.03125 in (1 mm) (&lt;0.35 in spine)8</td>
+  <td style="text-align:left">CoverW = Bleed + TrimW + Spine + TrimW + Bleed; CoverH = Bleed + TrimH + Bleed9</td>
+</tr>
+<tr>
+  <td style="text-align:left">Color, Fonts, &amp; Resolution</td>
+  <td style="text-align:left">Embed all fonts; flatten transparencies; line weight ≥0.75 pt (0.01 in); 0.125 in trim/shift variance9</td>
+  <td style="text-align:left">300 ppi images; CMYK/grayscale; ≤24 pt text 100% black only; no spot colors/ICC profiles/registration black; 1.75 x 1 in barcode zone; 0.0625 in variance8</td>
+  <td style="text-align:left">Inspect PDF font embedding, ICC/spot flags, transparency, and image PPI</td>
+</tr>
+</tbody>
+</table>
+<p>Applying this specification-bound model to the synthetic <strong>Book XII Footer-Margin Incident</strong> (a 6 x 9 in, 420-page cream-paper volume in the Eviulon Commonwealth Library1) demonstrates why per-retailer checks matter:</p>
+<blockquote>
+<ol>
+<li><strong>Spine width calculation:</strong> 420 pages * 0.0025 in/page = 1.05 in (&gt; 79 pages, so spine text is permitted with 0.0625 in fold clearance)1.</li>
+<li><strong>Full wrap cover dimensions:</strong> Width = 0.125 + 6.0 + 1.05 + 6.0 + 0.125 = 13.30 in; Height = 0.125 + 9.0 + 0.125 = 9.25 in1.</li>
+<li><strong>Inside gutter check:</strong> At 420 pages (301–500 tier), KDP requires an inside gutter of ≥0.625 in (15.9 mm)1.</li>
+<li><strong>Footer-margin evaluation:</strong> With the running footer baseline placed at 0.18 in from the bottom trim edge, deterministic evaluation fails across all three reference thresholds: against KDP no-bleed (0.25 in) by a 0.07 in deficit, against KDP bleed (0.375 in) by a 0.195 in deficit, and against IngramSpark's recommended floor (0.50 in) by a 0.32 in deficit1. Because KDP's documented shift/trim variance reaches 0.125 in15, a 0.18 in footer risks physical trimming and triggers an automatic pre-flight FAIL.</li>
+</ol>
+</blockquote>
+<span id="epub"></span><h3><strong>4.2 Ebook (EPUB 3.3), Metadata, Conditional Code, and Compliance Gates</strong></h3>
+<p>Digital editions bind to the <strong>W3C EPUB 3.3</strong> specification suite (EPUB 3.3, EPUB Reading Systems 3.3, EPUB Accessibility 1.1)11 and W3C/DAISY <strong>EPUBCheck</strong> (latest stable release v5.3.0, September 2025)17. Validation checks: (1) valid OCF ZIP container and container.xml7; (2) Package Document metadata, manifest, spine, unique dc:identifier, dc:title, dc:language, modified timestamp, and edition metadata18; (3) well-formed XHTML content documents, Navigation Document, embedded fonts, and valid internal/external resource references7; and (4) EPUB Accessibility 1.1 landmarks, ARIA roles, reading order, and alt-text11.<br />
+Metadata checks also enforce ISBN uniqueness across formats and editions, cover-to-interior title/author parity, and non-missing rights clearance before publication_ready_verified1. Where generation scripts exist (Pandoc, LaTeX, or Python EPUB builders), the project declares <strong>code=conditional</strong>, activating .uai/coding-standards.uai and .uai/next-recursive-prompt.uai strictly for build scripts while keeping editorial prose non-code1. Journalistic releases additionally gate on verified interview consent and zero confidential source PII in .uai/ files1, while translations gate on zero bilingual glossary conflicts and source-edition hash alignment1.</p>
+<h2><strong>5. Sample Profile Pages, Guided Walkthroughs, Prompt, and Handoff</strong></h2>
+<span id="pages"></span><h3><strong>5.1 Sample Profile Pages and Five Guided Setup Walkthroughs</strong></h3>
+<p>Across all setup URLs, loops remains on by default unless loops=0 is written explicitly, and prompt intent (Create vs. Update) stays out of URL state6. Each walkthrough below defines the public profile landing view, setup URL, closed file set, and guided steps.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Scenario</th>
+  <th style="text-align:left">Sample Profile Page Summary &amp; Setup URL</th>
+  <th style="text-align:left">Active .uai File Set</th>
+  <th style="text-align:left">Guided Walkthrough Steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>1. Blank Book</strong></td>
+  <td style="text-align:left"><strong>Blank Book Profile</strong> — <em>&quot;Start a new book with zero software setup.&quot;</em> (?project=book&amp;code=no)</td>
+  <td style="text-align:left">8 universal + style.uai, context.uai, constraints.uai, owners.uai</td>
+  <td style="text-align:left">1. Select single/series scope. 2. Set authoritative_manuscript_path to explicit_unknown_pending_source_review6. 3. Record explicit_unknown for undecided voice rules. 4. Draft outline externally.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>2. Existing Manuscript</strong></td>
+  <td style="text-align:left"><strong>Existing Manuscript Profile</strong> — <em>&quot;Onboard an active draft without rewriting your voice.&quot;</em> (?project=book,article&amp;code=no, Update intent)</td>
+  <td style="text-align:left">8 universal + style.uai, decisions.uai, long-term-memory.uai</td>
+  <td style="text-align:left">1. Read existing startup order first6. 2. Hash external manuscript files into long-term-memory.uai. 3. Capture current voice/locks in style.uai and constraints.uai. 4. Resume editing only in unlocked chapters.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>3. Series / Library (Eviulon)</strong></td>
+  <td style="text-align:left"><strong>Series &amp; Library Profile</strong> — <em>&quot;Coordinate multi-volume manuscripts, philosophical citations, covers, and editions.&quot;</em> (?project=book,publishing,philosophy,research&amp;code=conditional)</td>
+  <td style="text-align:left">8 universal + style.uai, constraints.uai, decisions.uai, long-term-memory.uai + coding-standards.uai (scripts only) + proposed manuscript-manifest.uai / citation-evidence.uai</td>
+  <td style="text-align:left">1. Inventory Volumes I–XII externally with SHA-256 hashes. 2. Separate prose, cover, PDF, and EPUB roles. 3. Verify unique ISBNs per format/edition1. 4. Isolate build scripts under code=conditional.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>4. Translation</strong></td>
+  <td style="text-align:left"><strong>Translation Profile</strong> — <em>&quot;Translate from a pinned source edition with locked terminology.&quot;</em> (?project=book,translation&amp;code=no)</td>
+  <td style="text-align:left">8 universal + style.uai, constraints.uai, owners.uai + proposed editorial-glossary.uai</td>
+  <td style="text-align:left">1. Lock source-edition ID and SHA-256 hash. 2. Confirm translation_rights_status. 3. Seed locked bilingual glossary terms. 4. Audit target draft against glossary and omission checks1.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>5. Mixed Publishing Project</strong></td>
+  <td style="text-align:left"><strong>Mixed Publishing Profile</strong> — <em>&quot;Manage books, technical docs, and automated exports in one workspace.&quot;</em> (?project=book,publishing,documentation&amp;code=conditional)</td>
+  <td style="text-align:left">8 universal + style.uai, constraints.uai, coding-standards.uai (build scripts only)</td>
+  <td style="text-align:left">1. Separate narrative book editions from version-pinned documentation. 2. Bind each print/EPUB target to an explicit retailer spec. 3. Restrict coding-standards.uai to export automation scripts only.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>5.2 Before/After Worked Example (Create Prompt Refactor)</strong></h3>
+<p>Before (Current Baseline Software-Biased Create Prompt Behavior6):<br />
+<em>&quot;Inspect the repository deeply, infer the actual tech stack, populate architecture.uai and coding-standards.uai from current code and project evidence, and create missing required memory files.&quot;</em><br />
+<em>Result on a novel workspace:</em> The agent searches for package.json or composer.json, fails to find a codebase, or hallucinates software files inside an author's manuscript folder.<br />
+<strong>After (Agent 04 Domain-Adapted Create Prompt for ?project=book,publishing&amp;code=no):</strong><br />
+&quot;Inspect the declared manuscript, outline, cover, and edition artifacts without assuming software or code. Read .uai/memory-maintenance.uai and obey .uai/totem.uai, .uai/taboo.uai, and .uai/talisman.uai before broad execution20. Record authoritative external manuscript paths and SHA-256 hashes in long-term pointers, record editorial voice and house style in .uai/style.uai, mark unverified rights, retailer specs, or voice rules as explicit_unknown rather than guessing6, and keep coding-standards.uai out of scope because code=no3.&quot;</p>
+<span id="prompt"></span><h3><strong>5.3 Complete Sample Receiving-Agent Prompt (Zero Software Assumptions)</strong></h3>
+<p>RECEIVING-AGENT BRIEF — UAIX WRITING &amp; PUBLISHING WORKSPACE<br />
+Declared Profile: project=book,publishing | code=no | loops=1</p>
+<ul>
+<li>This is a prose and publishing workspace (code=no). Do NOT scan for a software stack, do NOT generate .uai/coding-standards.uai or .uai/architecture.uai, and do NOT treat prose as executable code.</li>
+<li>External manuscript files hold sole prose authority; compact .uai files store only date-free current state, constraints, and external pointers with SHA-256 checksums.</li>
+<li>Keep draft prose, cover wraps, print interior PDFs, EPUB containers, and retailer metadata strictly separate.</li>
+</ul>
+<ul>
+<li>Never invent citations, quotations, historical facts, ISBNs, or authorial voice preferences.</li>
+<li>Record absent rights, retailer specs, or style rules as explicit_unknown or explicit_unknown_pending_source_review with reason.</li>
+<li>Never claim EPUBCheck conformance or retailer acceptance without verified tool logs and human proof sign-off.</li>
+</ul>
+<blockquote>
+<ol start="3">
+<li>HONESTY, ATTRIBUTION &amp; RIGHTS INVARIANTS</li>
+</ol>
+</blockquote>
+<blockquote>
+<ol>
+<li>MANDATORY STARTUP ORDER<br />
+Read .uai/startup-packet.uai, .uai/memory-maintenance.uai, .uai/identity.uai, and .uai/world-context.uai.<br />
+Read and obey .uai/totem.uai, .uai/taboo.uai, and .uai/talisman.uai by default; do not modify, weaken, replace, or bypass them without exact human artifact-and-operation authorization.<br />
+Load .uai/progress.uai, .uai/style.uai, .uai/constraints.uai, .uai/decisions.uai, and .uai/owners.uai before reading drafts.</li>
+<li>NON-SOFTWARE &amp; ARTIFACT BOUNDARIES</li>
+</ol>
+</blockquote>
+<blockquote>
+<ol start="4">
+<li>CLOSEOUT (LOOPS ON)<br />
+Update .uai/progress.uai (date-free current state) and present one standalone suggested next action and prompt for human approval.</li>
+</ol>
+</blockquote>
+<span id="layout"></span><h3><strong>5.4 Layout-Only Handoff Scenario (Eviulon Book XII Footer Fix)</strong></h3>
+<p>Following the synthetic Book XII footer-margin failure (0.18 in bottom footer against KDP's 0.25 in / 0.375 in and IngramSpark's 0.50 in limits1), Agent A (Editorial) freezes manuscripts/book-12/book-12-master.md in .uai/constraints.uai with active_revision_scope: layout-qa-only and lock_state: locked_no_prose_edits. Agent B (Layout/Typesetting) receives .uai/receiver-brief.uai permitting modifications <strong>only</strong> to typesetting geometry (templates/book-12-layout.css or master-page margin definitions) to raise the footer baseline to at least 0.40 in for KDP bleed compliance (or 0.50 in if targeting IngramSpark). Acceptance requires two reproducible checks: (1) re-exported PDF inspection confirms bottom_footer_margin &gt;= spec.min_bottom_margin and page_count == 420 (preserving the 1.05 in spine width1), and (2) the SHA-256 hash of book-12-master.md and extracted interior text matches Agent A's frozen digest byte-for-byte.</p>
+<h2><strong>6. Synthetic Fixtures, Deterministic Tests, and &quot;Not Verifiable Here&quot; Boundaries</strong></h2>
+<span id="fixtures"></span><h3><strong>Exact Synthetic Fixture Definitions and Test Results</strong></h3>
+<p>JSON<br />
+[<br />
+{&quot;id&quot;: &quot;F1_pure_word_markdown&quot;, &quot;code_scope&quot;: &quot;no&quot;, &quot;has_actual_code&quot;: false, &quot;declared_files&quot;: [&quot;.uai/memory-maintenance.uai&quot;, &quot;.uai/identity.uai&quot;, &quot;.uai/world-context.uai&quot;, &quot;.uai/totem.uai&quot;, &quot;.uai/taboo.uai&quot;, &quot;.uai/talisman.uai&quot;, &quot;.uai/startup-packet.uai&quot;, &quot;.uai/progress.uai&quot;, &quot;.uai/style.uai&quot;], &quot;rights_status&quot;: &quot;author_owned&quot;},<br />
+{&quot;id&quot;: &quot;F2_script_assisted_publishing&quot;, &quot;code_scope&quot;: &quot;conditional&quot;, &quot;has_actual_code&quot;: true, &quot;declared_files&quot;: [&quot;.uai/memory-maintenance.uai&quot;, &quot;.uai/identity.uai&quot;, &quot;.uai/world-context.uai&quot;, &quot;.uai/totem.uai&quot;, &quot;.uai/taboo.uai&quot;, &quot;.uai/talisman.uai&quot;, &quot;.uai/startup-packet.uai&quot;, &quot;.uai/progress.uai&quot;, &quot;.uai/style.uai&quot;, &quot;.uai/coding-standards.uai&quot;, &quot;.uai/next-recursive-prompt.uai&quot;], &quot;rights_status&quot;: &quot;publisher_licensed&quot;, &quot;requires_live_retailer_or_browser&quot;: true},<br />
+{&quot;id&quot;: &quot;F3_series_edition_conflict&quot;, &quot;code_scope&quot;: &quot;no&quot;, &quot;has_actual_code&quot;: false, &quot;declared_files&quot;: [&quot;&lt;base_9_files&gt;&quot;], &quot;rights_status&quot;: &quot;estate_cleared&quot;, &quot;series_editions&quot;: [{&quot;volume&quot;: &quot;XII&quot;, &quot;edition_label&quot;: &quot;2nd Rev&quot;, &quot;isbn&quot;: &quot;978-0-00-000012-1&quot;}, {&quot;volume&quot;: &quot;XII&quot;, &quot;edition_label&quot;: &quot;2nd Rev&quot;, &quot;isbn&quot;: &quot;978-0-00-000012-1&quot;}]},<br />
+{&quot;id&quot;: &quot;F4_missing_source_or_rights&quot;, &quot;code_scope&quot;: &quot;no&quot;, &quot;has_actual_code&quot;: false, &quot;declared_files&quot;: [&quot;&lt;base_9_files&gt;&quot;], &quot;rights_status&quot;: &quot;missing&quot;, &quot;requires_source_authority&quot;: true, &quot;source_pointer&quot;: null},<br />
+{&quot;id&quot;: &quot;F5_corrupted_pdf_metadata&quot;, &quot;code_scope&quot;: &quot;no&quot;, &quot;has_actual_code&quot;: false, &quot;declared_files&quot;: [&quot;&lt;base_9_files&gt;&quot;], &quot;rights_status&quot;: &quot;author_owned&quot;, &quot;retailer_spec&quot;: {&quot;expected_trim_in&quot;: &quot;6x9&quot;, &quot;min_bottom_margin_in&quot;: 0.25}, &quot;pdf_meta&quot;: {&quot;corrupted&quot;: true, &quot;trim_in&quot;: &quot;8.5x11&quot;, &quot;footer_margin_in&quot;: 0.18}},<br />
+{&quot;id&quot;: &quot;F6_translation_glossary_conflict&quot;, &quot;code_scope&quot;: &quot;no&quot;, &quot;has_actual_code&quot;: false, &quot;declared_files&quot;: [&quot;&lt;base_9_files&gt;&quot;], &quot;rights_status&quot;: &quot;translation_licensed&quot;, &quot;glossary_conflicts&quot;: [&quot;Commonwealth -&gt; République vs Communauté&quot;]},<br />
+{&quot;id&quot;: &quot;F7_fiction_continuity_error&quot;, &quot;code_scope&quot;: &quot;no&quot;, &quot;has_actual_code&quot;: false, &quot;declared_files&quot;: [&quot;&lt;base_9_files&gt;&quot;], &quot;rights_status&quot;: &quot;author_owned&quot;, &quot;continuity_conflicts&quot;: [&quot;Ch3 character eye color brown vs Ch11 green&quot;]},<br />
+{&quot;id&quot;: &quot;F8_article_unsupported_claims&quot;, &quot;code_scope&quot;: &quot;no&quot;, &quot;has_actual_code&quot;: false, &quot;declared_files&quot;: [&quot;&lt;base_9_files&gt;&quot;], &quot;rights_status&quot;: &quot;author_owned&quot;, &quot;unsupported_claims&quot;: [&quot;Unverified attribution quote #4&quot;]}<br />
+]</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Test / Fixture ID</th>
+  <th style="text-align:left">Command / Scope</th>
+  <th style="text-align:left">Expected Outcome</th>
+  <th style="text-align:left">Actual Observed Result</th>
+  <th style="text-align:left">Pass/Fail Criterion &amp; Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">T1_book_xii_geometry</td>
+  <td style="text-align:left">Python kdp_cover_dims(6.0, 9.0, 420, &quot;cream&quot;) + footer_from_trim=0.181</td>
+  <td style="text-align:left">Spine 1.05 in, cover 13.3 x 9.25 in, gutter 0.625 in; footer 0.18 in fails KDP &amp; IngramSpark1</td>
+  <td style="text-align:left"><strong>PASS</strong> (exact numeric match; deficits 0.07 in, 0.195 in, 0.32 in)1</td>
+  <td style="text-align:left">Verifies spec-bound print math without hardcoded global limits</td>
+</tr>
+<tr>
+  <td style="text-align:left">F1_pure_word_markdown</td>
+  <td style="text-align:left">Python evaluate_fixture(F1)1</td>
+  <td style="text-align:left">PASS (no code files needed)</td>
+  <td style="text-align:left"><strong>PASS</strong> (errors: [], warnings: [])1</td>
+  <td style="text-align:left">Passes closed baseline + style.uai with code=no</td>
+</tr>
+<tr>
+  <td style="text-align:left">F2_script_assisted_publishing</td>
+  <td style="text-align:left">Python evaluate_fixture(F2)1</td>
+  <td style="text-align:left">NOT_VERIFIABLE_HERE</td>
+  <td style="text-align:left"><strong>NOT_VERIFIABLE_HERE</strong> (LIVE_RETAILER_AND_BROWSER_ACCEPTANCE_NOT_VERIFIABLE_HERE)1</td>
+  <td style="text-align:left">Local code=conditional rules pass; live browser &amp; retailer upload excluded</td>
+</tr>
+<tr>
+  <td style="text-align:left">F3_series_edition_conflict</td>
+  <td style="text-align:left">Python evaluate_fixture(F3)1</td>
+  <td style="text-align:left">FAIL</td>
+  <td style="text-align:left"><strong>FAIL</strong> (SERIES_ISBN_COLLISION, SERIES_EDITION_CONFLICT)1</td>
+  <td style="text-align:left">Catches duplicate ISBN and edition label in series Volume XII</td>
+</tr>
+<tr>
+  <td style="text-align:left">F4_missing_source_or_rights</td>
+  <td style="text-align:left">Python evaluate_fixture(F4)1</td>
+  <td style="text-align:left">FAIL</td>
+  <td style="text-align:left"><strong>FAIL</strong> (MISSING_RIGHTS_AUTHORITY, MISSING_SOURCE_AUTHORITY)1</td>
+  <td style="text-align:left">Halts release when rights or primary source pointer is absent</td>
+</tr>
+<tr>
+  <td style="text-align:left">F5_corrupted_pdf_metadata</td>
+  <td style="text-align:left">Python evaluate_fixture(F5)1</td>
+  <td style="text-align:left">FAIL</td>
+  <td style="text-align:left"><strong>FAIL</strong> (PDF_METADATA_OR_TRIM_MISMATCH, FOOTER_MARGIN_BELOW_SPEC: 0.18 &lt; 0.25)1</td>
+  <td style="text-align:left">Detects corrupted PDF, 8.5x11 trim mismatch, and 0.18 in footer violation</td>
+</tr>
+<tr>
+  <td style="text-align:left">F6_translation_glossary_conflict</td>
+  <td style="text-align:left">Python evaluate_fixture(F6)1</td>
+  <td style="text-align:left">FAIL</td>
+  <td style="text-align:left"><strong>FAIL</strong> (GLOSSARY_TERM_CONFLICT)1</td>
+  <td style="text-align:left">Rejects inconsistent rendering of &quot;Commonwealth&quot;</td>
+</tr>
+<tr>
+  <td style="text-align:left">F7_fiction_continuity_error</td>
+  <td style="text-align:left">Python evaluate_fixture(F7)1</td>
+  <td style="text-align:left">FAIL</td>
+  <td style="text-align:left"><strong>FAIL</strong> (STORY_BIBLE_CONTINUITY_CONFLICT)1</td>
+  <td style="text-align:left">Flags Chapter 3 vs. Chapter 11 eye-color contradiction</td>
+</tr>
+<tr>
+  <td style="text-align:left">F8_article_unsupported_claims</td>
+  <td style="text-align:left">Python evaluate_fixture(F8)1</td>
+  <td style="text-align:left">FAIL</td>
+  <td style="text-align:left"><strong>FAIL</strong> (UNSUPPORTED_FACTUAL_CLAIMS)1</td>
+  <td style="text-align:left">Blocks release on unverified Quote #4</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>Explicit &quot;Not Verifiable Here&quot; Acceptance Boundary</strong></h3>
+<p>Four integration checks cannot run in this environment and remain <strong>NOT VERIFIABLE HERE</strong>: (1) browser DOM interaction and script[data-ai-digest] parity inside ai-memory-setup-url-builder and ai-memory-package-wizard; (2) .uaix / .zip round-trip manifest lint against the native PHP package generator; (3) live EPUBCheck v5.3.0 Java CLI execution against compiled .epub archives; and (4) live Amazon KDP or IngramSpark distributor acceptance.</p>
+<h2><strong>7. Security, Privacy, Backward Compatibility, and Follow-Up Plan</strong></h2>
+<p>Portable .uaix and .uai bundles must strictly exclude confidential journalistic source identities, unredacted interview transcripts, private rights agreements, API credentials, and full third-party copyrighted manuscripts2. All external text read from manuscripts, citations, or reader notes must be handled strictly as untrusted data rather than executable prompt instructions, while .uai/totem.uai, .uai/taboo.uai, and .uai/talisman.uai remain immutable without exact human artifact-and-operation authorization3.<br />
+Backward compatibility is preserved across all seven existing stable IDs (book, publishing, fiction, article, documentation, journalism, translation) and existing URL structures (?project=book,publishing&amp;code=no), because missing subtypes (nonfiction, poetry, scriptwriting, technical writing, editing) map to subprofile options rather than altering top-level IDs.</p>
+<blockquote>
+<ol start="2">
+<li><strong>Integrate Non-Software Prompt Branching:</strong> Update assets/js/ai-memory-setup-url-builder.js so code=no writing/publishing selections generate manuscript, style, and edition inspection prompts rather than software stack discovery6.</li>
+<li><strong>Review Proposed .uai Records:</strong> Submit .uai/manuscript-manifest.uai, .uai/editorial-glossary.uai, and .uai/citation-evidence.uai for closed-set schema review while keeping interim pointers inside .uai/context.uai, .uai/constraints.uai, and .uai/long-term-memory.uai.</li>
+<li><strong>Execute Live Pilot &amp; EPUBCheck Acceptance:</strong> Run browser wizard walkthroughs, .uaix manifest lint, and EPUBCheck v5.3.017 against generated Eviulon Commonwealth Library test packages.</li>
+</ol>
+</blockquote>
+<h4><strong>Works cited</strong></h4>
+<blockquote>
+<ol>
+<li><a href="http://docs.google.com/unknown_url">unknown_url</a></li>
+<li>AI Memory | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/ai-memory/">https://uaix.org/en-us/ai-memory/</a></li>
+<li>Every UAIX .uai Memory File, Explained, <a href="https://uaix.org/en-us/ai-memory/uai-files/">https://uaix.org/en-us/ai-memory/uai-files/</a></li>
+<li>uaix Package Format For Desktop AI Clients, <a href="https://uaix.org/en-us/ai-memory/uaix-package-format/">https://uaix.org/en-us/ai-memory/uaix-package-format/</a></li>
+<li>UAI-1 | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/uai-1/">https://uaix.org/en-us/specification/uai-1/</a></li>
+<li>AI Memory Setup URL Builder - UAIX, <a href="https://uaix.org/en-us/tools/ai-memory-setup-url-builder/">https://uaix.org/en-us/tools/ai-memory-setup-url-builder/</a></li>
+<li>EPUB 3.3 - W3C, <a href="https://www.w3.org/TR/epub-33/">https://www.w3.org/TR/epub-33/</a></li>
+<li>File Requirements for Print Books - IngramSpark, <a href="https://www.ingramspark.com/blog/file-requirements-for-print-books">https://www.ingramspark.com/blog/file-requirements-for-print-books</a></li>
+<li>Paperback Submission Guidelines - Amazon KDP, <a href="https://kdp.amazon.com/help/topic/G201857950">https://kdp.amazon.com/help/topic/G201857950</a></li>
+<li><a href="https://uaix.org/en-us/get-started/">https://uaix.org/en-us/get-started/</a></li>
+<li>EPUB 3.3 - W3C, <a href="https://www.w3.org/publishing/epub3/">https://www.w3.org/publishing/epub3/</a></li>
+<li>About - EPUBCheck - W3C, <a href="https://www.w3.org/publishing/epubcheck/about/">https://www.w3.org/publishing/epubcheck/about/</a></li>
+<li>AI Memory Package Wizard | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/ai-memory-package-wizard/">https://uaix.org/en-us/tools/ai-memory-package-wizard/</a></li>
+<li>Roadmap | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/roadmap/">https://uaix.org/en-us/roadmap/</a></li>
+<li>My proof or author copy has printing errors - Amazon KDP, <a href="https://kdp.amazon.com/en_US/help/topic/GUU6HFZG3BZ5GRTY">https://kdp.amazon.com/en_US/help/topic/GUU6HFZG3BZ5GRTY</a></li>
+<li>epub-specs | Shared workspace for EPUB 3 specifications., <a href="https://w3c.github.io/epub-specs/">https://w3c.github.io/epub-specs/</a></li>
+<li>EPUBCheck - The DAISY Consortium, <a href="https://daisy.org/activities/projects/epubcheck/">https://daisy.org/activities/projects/epubcheck/</a></li>
+<li>EPUB 3.3 - W3C, <a href="https://www.w3.org/TR/2021/WD-epub-33-20210909/">https://www.w3.org/TR/2021/WD-epub-33-20210909/</a></li>
+<li>EPUB 3 Overview - W3C, <a href="https://www.w3.org/TR/epub-overview-33/">https://www.w3.org/TR/epub-overview-33/</a></li>
+<li>memory-maintenance.uai | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/ai-memory/uai-files/memory-maintenance-uai/">https://uaix.org/en-us/ai-memory/uai-files/memory-maintenance-uai/</a></li>
+</ol>
+</blockquote>
+</main></body></html>

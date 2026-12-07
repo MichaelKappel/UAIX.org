@@ -1,0 +1,98 @@
+{
+    "uai_version":  "1.0",
+    "profile":  "uai.agent.correction.v1",
+    "message_id":  "msg_uaix_agent_correction_0008",
+    "source":  {
+                   "type":  "agent",
+                   "id":  "agt_uaix.publisher",
+                   "label":  "UAIX Publication Agent",
+                   "uri":  "https://uaix.org/",
+                   "role":  "standard-publisher",
+                   "project":  "uaix.org",
+                   "implementation":  "uaix-core"
+               },
+    "target":  {
+                   "type":  "runtime",
+                   "id":  "agt_runtime.consumer",
+                   "label":  "Runtime Implementer",
+                   "uri":  "https://example.invalid/runtime",
+                   "role":  "runtime-implementer",
+                   "project":  "example-runtime",
+                   "implementation":  "external-runtime"
+               },
+    "conversation":  {
+                         "conversation_id":  "conv_20260531_agent_standard",
+                         "turn_id":  "turn_008",
+                         "parent_message_id":  "msg_uaix_agent_final_0007",
+                         "correlation_id":  "corr_20260531_agent_standard",
+                         "traceparent":  "00-11111111111111111111111111111111-0000000000000008-01",
+                         "sequence":  8
+                     },
+    "delivery":  {
+                     "mode":  "async",
+                     "priority":  "interactive",
+                     "expires_at":  "2030-12-31T23:59:00Z",
+                     "reply_requested":  false,
+                     "ack_required":  false,
+                     "task_ref":  "task_uaix_agent_standard_001",
+                     "idempotency_key":  "idem_20260531_agent_correction_0008",
+                     "retry_count":  0,
+                     "sequence":  8,
+                     "lifecycle":  "corrected",
+                     "timeout_ms":  300000,
+                     "fallback_directive":  "Return a uai.agent.blocker.v1 record if the target cannot proceed safely.",
+                     "expected_output_schema":  {
+                                                    "profile":  "uai.agent.ack.v1"
+                                                }
+                 },
+    "trust":  {
+                  "channel":  "public-web",
+                  "auth_scheme":  "https",
+                  "principal":  "https://uaix.org",
+                  "signature_ref":  "https://uaix.org/.well-known/uaix.json",
+                  "replay_window_id":  "rw-uaix-agent-standard-20260531"
+              },
+    "body":  {
+                 "original_message_id":  "msg_uaix_agent_message_0001",
+                 "correction_reason":  "Clarify that UAIX records the packet and does not execute delegated runtime work.",
+                 "changed_summary":  "Replaced ambiguous runtime language with the standard UAIX support-boundary statement.",
+                 "corrected_fields":  [
+                                          {
+                                              "field_path":  "$.body.content",
+                                              "previous_value_summary":  "Ambiguous execution wording.",
+                                              "corrected_value_summary":  "Explicitly states that external runtimes execute."
+                                          }
+                                      ],
+                 "support_boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+             },
+    "provenance":  {
+                       "trace_id":  "trace_20260531_agent_standard",
+                       "parent_trace_id":  "trace_root_uaix_agent_standard",
+                       "issued_at":  "2026-05-31T18:00:00Z",
+                       "log_ref":  "urn:uaix:log:agent-standard:20260531:correction_0008",
+                       "agent_id":  "agt_uaix.publisher",
+                       "model_id":  "model.uaix.standard-publication",
+                       "confidence":  1,
+                       "lineage":  [
+                                       {
+                                           "stage":  "agent-communication-standard-release",
+                                           "actor_id":  "agt_uaix.publisher",
+                                           "model_id":  "model.uaix.standard-publication",
+                                           "note":  "Generated as a safe public fixture for the UAIX Agent Communication Operating Model."
+                                       }
+                                   ]
+                   },
+    "integrity":  {
+                      "version":  1,
+                      "algorithm":  "sha256",
+                      "canonicalization":  "jcs-compatible-sorted-json",
+                      "checksum":  "sha256:fixture-hash-recorded-by-validator"
+                  },
+    "extensions":  [
+                       {
+                           "namespace":  "urn:uaix:ext:agent-communication-standard",
+                           "purpose":  "Documents UAI-1 agent communication expansion fields without executing runtime work.",
+                           "critical":  false
+                       }
+                   ]
+}

@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:communication:0.1.0",
+  "title": "communication",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R05"
+  ],
+  "x-uaix-support-boundary": "PROPOSED contract and isolated local reference only. No hosted execution, verified identity, independent interoperability, certification, or publication is established.",
+  "allOf": [
+    {
+      "$ref": "urn:uaix:proposal:core-envelope:0.1.0"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "const": "urn:uaix:proposal:communication:0.1.0"
+        },
+        "body": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "content"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "statement",
+                "question",
+                "hypothesis",
+                "proposal",
+                "delegation_request",
+                "acknowledgement",
+                "task_acceptance",
+                "partial_acceptance",
+                "counterproposal",
+                "progress",
+                "blocker",
+                "correction",
+                "withdrawal",
+                "cancellation",
+                "decline",
+                "completion"
+              ]
+            },
+            "content": {
+              "type": "string",
+              "minLength": 1
+            },
+            "task_id": {
+              "type": "string",
+              "format": "uri"
+            },
+            "requires_acknowledgement": {
+              "type": "boolean"
+            },
+            "acknowledged_message_id": {
+              "type": "string",
+              "format": "uri"
+            },
+            "receipt_stage": {
+              "enum": [
+                "received",
+                "durable_stored",
+                "parsed",
+                "validated",
+                "rejected"
+              ]
+            },
+            "accepted_scope": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "completed_scope": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "unresolved_dissent": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "refers_to_message_id": {
+              "type": "string",
+              "format": "uri"
+            },
+            "deadline": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "kind": {
+                    "const": "acknowledgement"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "acknowledged_message_id",
+                  "receipt_stage"
+                ],
+                "properties": {
+                  "requires_acknowledgement": {
+                    "const": false
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "task_acceptance",
+                      "partial_acceptance"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "task_id",
+                  "accepted_scope"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "kind": {
+                    "const": "completion"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "task_id",
+                  "completed_scope"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "correction",
+                      "withdrawal"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "refers_to_message_id"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "profileId": "uaix.package.v0.1",
+  "expectedStatus": "fail",
+  "failure": "path_traversal",
+  "reason": "A .uaix package file path must not escape the package root.",
+  "manifestPatch": {
+    "files": [
+      {
+        "path": "../secrets.txt",
+        "role": "evidence",
+        "requiredStatus": "content_triggered_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "text/plain",
+        "sizeBytes": 1,
+        "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+        "reviewState": "quarantined",
+        "source": {
+          "type": "test_fixture",
+          "label": "Invalid traversal fixture"
+        }
+      }
+    ]
+  }
+}

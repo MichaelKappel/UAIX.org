@@ -1,0 +1,212 @@
+{
+  "profile_id": "uai.agent.memory-proposal.v1",
+  "record_code": "UAI-AGENT-0005",
+  "title": "UAI Agent Memory Proposal v1",
+  "summary": "Canonical UAI-1 envelope memory proposal packet for reviewed candidate facts, source type, pending-review promotion status, secret rejection, and execution separation.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uai.agent.memory-proposal.v1",
+    "message_id": "msg_uaix_agent_memory_0005",
+    "source": {
+      "type": "agent",
+      "id": "agt_uaix.publisher",
+      "label": "UAIX Publication Agent",
+      "uri": "https://uaix.org/",
+      "role": "standard-publisher",
+      "project": "uaix.org",
+      "implementation": "uaix-core"
+    },
+    "target": {
+      "type": "runtime",
+      "id": "agt_runtime.consumer",
+      "label": "Runtime Implementer",
+      "uri": "https://example.invalid/runtime",
+      "role": "runtime-implementer",
+      "project": "example-runtime",
+      "implementation": "external-runtime"
+    },
+    "conversation": {
+      "conversation_id": "conv_20260531_agent_standard",
+      "turn_id": "turn_005",
+      "parent_message_id": "msg_uaix_agent_status_0003",
+      "correlation_id": "corr_20260531_agent_standard",
+      "traceparent": "00-11111111111111111111111111111111-0000000000000005-01",
+      "sequence": 5
+    },
+    "delivery": {
+      "mode": "async",
+      "priority": "interactive",
+      "expires_at": "2030-12-31T23:59:00Z",
+      "reply_requested": false,
+      "ack_required": false,
+      "task_ref": "task_uaix_agent_standard_001",
+      "idempotency_key": "idem_20260531_agent_memory_0005",
+      "retry_count": 0,
+      "sequence": 5,
+      "lifecycle": "received",
+      "timeout_ms": 300000,
+      "fallback_directive": "Return a uai.agent.blocker.v1 record if the target cannot proceed safely.",
+      "expected_output_schema": {
+        "profile": "uai.agent.ack.v1"
+      }
+    },
+    "trust": {
+      "channel": "public-web",
+      "auth_scheme": "https",
+      "principal": "https://uaix.org",
+      "signature_ref": "https://uaix.org/.well-known/uaix.json",
+      "replay_window_id": "rw-uaix-agent-standard-20260531"
+    },
+    "body": {
+      "proposal_id": "memprop_uaix_agent_standard_001",
+      "source_type": "current_context",
+      "proposed_facts": [
+        {
+          "fact": "UAIX agent communication profiles use the canonical UAI-1 envelope.",
+          "source_ref": "https://uaix.org/wp-json/uaix/v1/registry",
+          "confidence": "reviewed"
+        }
+      ],
+      "proposed_status": "pending_review",
+      "task_execution_separation": "memory_proposal_only",
+      "review_required": true,
+      "support_boundary": "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+    },
+    "provenance": {
+      "trace_id": "trace_20260531_agent_standard",
+      "parent_trace_id": "trace_root_uaix_agent_standard",
+      "issued_at": "2026-05-31T18:00:00Z",
+      "log_ref": "urn:uaix:log:agent-standard:20260531:memory_0005",
+      "agent_id": "agt_uaix.publisher",
+      "model_id": "model.uaix.standard-publication",
+      "confidence": 1,
+      "lineage": [
+        {
+          "stage": "agent-communication-standard-release",
+          "actor_id": "agt_uaix.publisher",
+          "model_id": "model.uaix.standard-publication",
+          "note": "Generated as a safe public fixture for the UAIX Agent Communication Operating Model."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 1,
+      "algorithm": "sha256",
+      "canonicalization": "jcs-compatible-sorted-json",
+      "checksum": "sha256:fixture-hash-recorded-by-validator"
+    },
+    "extensions": [
+      {
+        "namespace": "urn:uaix:ext:agent-communication-standard",
+        "purpose": "Documents UAI-1 agent communication expansion fields without executing runtime work.",
+        "critical": false
+      }
+    ]
+  },
+  "keyless_message": [
+    "1.0",
+    "uai.agent.memory-proposal.v1",
+    "msg_uaix_agent_memory_0005",
+    [
+      "agent",
+      "agt_uaix.publisher",
+      "UAIX Publication Agent",
+      "https://uaix.org/",
+      null,
+      "standard-publisher",
+      "uaix-core",
+      "uaix.org"
+    ],
+    [
+      "runtime",
+      "agt_runtime.consumer",
+      "Runtime Implementer",
+      "https://example.invalid/runtime",
+      null,
+      "runtime-implementer",
+      "external-runtime",
+      "example-runtime"
+    ],
+    [
+      "conv_20260531_agent_standard",
+      "turn_005",
+      "msg_uaix_agent_status_0003",
+      "00-11111111111111111111111111111111-0000000000000005-01",
+      5,
+      "corr_20260531_agent_standard"
+    ],
+    [
+      "async",
+      "interactive",
+      "2030-12-31T23:59:00Z",
+      false,
+      false,
+      "task_uaix_agent_standard_001",
+      "idem_20260531_agent_memory_0005",
+      0,
+      5,
+      "received",
+      300000,
+      "Return a uai.agent.blocker.v1 record if the target cannot proceed safely.",
+      {
+        "profile": "uai.agent.ack.v1"
+      }
+    ],
+    [
+      "public-web",
+      "https",
+      "https://uaix.org",
+      null,
+      "https://uaix.org/.well-known/uaix.json",
+      "rw-uaix-agent-standard-20260531"
+    ],
+    [
+      "memprop_uaix_agent_standard_001",
+      "current_context",
+      [
+        {
+          "fact": "UAIX agent communication profiles use the canonical UAI-1 envelope.",
+          "source_ref": "https://uaix.org/wp-json/uaix/v1/registry",
+          "confidence": "reviewed"
+        }
+      ],
+      "pending_review",
+      "memory_proposal_only",
+      true,
+      "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+    ],
+    [
+      "trace_20260531_agent_standard",
+      "trace_root_uaix_agent_standard",
+      "2026-05-31T18:00:00Z",
+      "urn:uaix:log:agent-standard:20260531:memory_0005",
+      "agt_uaix.publisher",
+      "model.uaix.standard-publication",
+      1,
+      [
+        [
+          "agent-communication-standard-release",
+          "agt_uaix.publisher",
+          "model.uaix.standard-publication",
+          "Generated as a safe public fixture for the UAIX Agent Communication Operating Model."
+        ]
+      ]
+    ],
+    [
+      1,
+      "sha256",
+      "jcs-compatible-sorted-json",
+      "sha256:fixture-hash-recorded-by-validator"
+    ],
+    [
+      [
+        "urn:uaix:ext:agent-communication-standard",
+        "Documents UAI-1 agent communication expansion fields without executing runtime work.",
+        false
+      ]
+    ]
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.agent.memory-proposal.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.memory-proposal.v1"
+}

@@ -1,0 +1,48 @@
+{
+  "format": "uaix.memory-setup-distribution.v1",
+  "skill": {
+    "url": "https://uaix.org/downloads/uaix-memory-setup-skill-v0.1.5.zip",
+    "sha256": "07001f1da152c68f58929b2131035ded27c15a8827d30c7434529a2f51eb5708",
+    "bytes": 39927,
+    "version": "0.1.5"
+  },
+  "plugin": {
+    "status": "prepared local review candidate; platform registration and review pending",
+    "directoryApproval": false,
+    "candidateVersion": "0.1.5"
+  },
+  "endpoint": "https://uaix.org/api/mcp/setup",
+  "privacy": "Public setup options only; user files remain in authorized host.",
+  "localValidation": {
+    "ordinaryProject": "reviewed inventory, exact URL anchors, protected baseline, declared references, limited secret scan; not full semantic validation",
+    "advancedPersona": "pinned native ZIP validator with canonical paths and readiness blockers; no source excerpts",
+    "remoteUpload": false
+  },
+  "advancedPersonaReview": {
+    "guide": "https://uaix.org/docs/project-types/advanced-persona-readiness.html",
+    "download": "https://uaix.org/downloads/uaix-advanced-persona-review-scaffold-v1.zip",
+    "sha256": "bf23a03ddfa7255ce8d2297750cf2b70cc36468b0307e9b984eb00e756a9b5af",
+    "bytes": 122499,
+    "legacyStarter": "activation_blocked; preserved unchanged",
+    "reviewScaffold": "structurally_valid_scaffold",
+    "activationReady": false,
+    "scope": "36 generic review records only, not a complete .uaix or project setup"
+  },
+  "agentOwnedSetup": {
+    "guide": "https://uaix.org/docs/project-types/agent-memory-setup.html",
+    "skillVersion": "0.1.5",
+    "projectFileAuthor": "receiving agent",
+    "projectZip": "optional; authored by receiving agent from reviewed project files",
+    "uaixPrivateFileProcessing": false,
+    "productionDeployed": false
+  },
+  "roleAuthoring": {
+    "guide": "https://uaix.org/docs/project-types/role-authoring.html",
+    "roleSetup": "agent-authored role records; prompt-first",
+    "workPrompt": "resolve approved role and active assignment",
+    "roleSeedCount": 36,
+    "bookRoleCount": 11,
+    "privateInputsToUaix": false,
+    "runtimeActivationTested": false
+  }
+}

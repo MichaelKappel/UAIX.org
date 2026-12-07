@@ -1,0 +1,51 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:epistemic-memory:0.1.0",
+  "examples": [
+    {
+      "id": "R11-contradictory-hypotheses",
+      "record": {
+        "profile": "uaix.proposal.epistemic-memory",
+        "version": "0.1.0",
+        "nodes": [
+          {
+            "node_id": "hypothesis-1",
+            "epistemic_type": "HYPOTHESIS",
+            "review_state": "candidate",
+            "content": "A small local index may improve retrieval.",
+            "access": "private",
+            "provenance": {
+              "source_id": "urn:example:synthetic-memory-study",
+              "source_revision": "example-1",
+              "author": "synthetic-participant",
+              "original_sha256": "1c9697d8769b04e1783f2e7808e12d5f90ace1e176705ad04c9d63832d85d948"
+            }
+          },
+          {
+            "node_id": "hypothesis-2",
+            "epistemic_type": "HYPOTHESIS",
+            "review_state": "candidate",
+            "content": "A larger index may preserve more rare sources.",
+            "access": "private",
+            "provenance": {
+              "source_id": "urn:example:synthetic-memory-study",
+              "source_revision": "example-2",
+              "author": "synthetic-participant",
+              "original_sha256": "77fc9e5d3623e9f196a23d17adaf085e4c50ea530fbffdc6594219780949b730"
+            }
+          }
+        ],
+        "relations": [
+          {
+            "from": "hypothesis-2",
+            "to": "hypothesis-1",
+            "kind": "contradicts",
+            "sign": -1
+          }
+        ],
+        "heads": {},
+        "history": []
+      }
+    }
+  ]
+}

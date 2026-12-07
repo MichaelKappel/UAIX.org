@@ -1,0 +1,1111 @@
+{
+  "title": "UAIX vNEXT Agent Capability Route Manifest",
+  "version": "3.198.0",
+  "generated_at_utc": "2026-07-22T00:00:00Z",
+  "routes": [
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/",
+      "slug": "home"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/get-started/",
+      "slug": "get_started"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/about/mission/",
+      "slug": "mission"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-memory/",
+      "slug": "ai_memory"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-memory/llm-wiki/",
+      "slug": "ai_memory_llm_wiki"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-memory/talisman-system/",
+      "slug": "ai_memory_talisman_system"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-memory/uai-files/",
+      "slug": "ai_memory_uai_files"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-memory/uaix-package-format/",
+      "slug": "ai_memory_uaix_package_format"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-memory/uai-files/memory-maintenance-uai/",
+      "slug": "uai_file_memory_maintenance"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-memory/uai-files/next-recursive-prompt-uai/",
+      "slug": "uai_file_next_recursive_prompt"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-memory/uai-files/persona-uai/",
+      "slug": "uai_file_persona"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-memory/uai-files/persona-uai/personality-packs/",
+      "slug": "advanced_persona_profile_packages"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/",
+      "slug": "ai_ready_web"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/search-engine-optimization/",
+      "slug": "ai_ready_web_seo"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/answer-engine-optimization/",
+      "slug": "ai_ready_web_aeo"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/generative-engine-optimization/",
+      "slug": "ai_ready_web_geo"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/executive-audit/",
+      "slug": "ai_ready_web_executive_audit"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/architecture/",
+      "slug": "ai_ready_web_architecture"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/specification/",
+      "slug": "ai_ready_web_specification"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/implementation/",
+      "slug": "ai_ready_web_implementation"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/schemas-examples/",
+      "slug": "ai_ready_web_schemas_examples"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/validator-testing/",
+      "slug": "ai_ready_web_validator_testing"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ai-ready-web/roadmap-governance/",
+      "slug": "ai_ready_web_roadmap_governance"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/",
+      "slug": "guides"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/long-running-goal-execution/",
+      "slug": "long_running_goal_execution_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/hierarchical-goal-memory/",
+      "slug": "hierarchical_goal_memory_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/uaix-talisman-client/",
+      "slug": "uaix_talisman_client_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/agent-communication-operating-model/",
+      "slug": "agent_communication_operating_model_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/capability-adaptive-web-interaction/",
+      "slug": "capability_adaptive_web_interaction_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/chatbot-access/",
+      "slug": "chatbot_access_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/minimal-access-tier/",
+      "slug": "minimal_access_tier_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/get-action-pattern/",
+      "slug": "get_action_pattern_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/agent-capability-ladder/",
+      "slug": "agent_capability_ladder_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/limited-browser-support/",
+      "slug": "limited_browser_support_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/progressive-agent-access/",
+      "slug": "progressive_agent_access_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/get-action-security/",
+      "slug": "get_action_security_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/advanced-agent-support/",
+      "slug": "advanced_agent_support_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/browser-and-agent-parity/",
+      "slug": "browser_and_agent_parity_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/uaix-vs-mcp-vs-webhooks/",
+      "slug": "uaix_vs_mcp_vs_webhooks_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/agent-consent-boundaries/",
+      "slug": "agent_consent_boundaries_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/agentic-harnesses-uai/",
+      "slug": "agentic_harnesses_uai_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/research-harnesses-self-learning/",
+      "slug": "research_harnesses_self_learning_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/uaix-uai-1-agent-skill/",
+      "slug": "agent_skills_uai_1_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/project-handoff-openai/",
+      "slug": "project_handoff_openai_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/project-handoff-coding-agents/",
+      "slug": "project_handoff_coding_agents_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/project-handoff-context-budget/",
+      "slug": "project_handoff_context_budget_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/project-handoff-knowledge-graphs/",
+      "slug": "project_handoff_knowledge_graphs_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/guides/agent-file-handoff/",
+      "slug": "agent_file_handoff_guide"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/",
+      "slug": "agent_compatibility_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/capability-adaptive-agent-interoperability/",
+      "slug": "capability_adaptive_agent_interoperability_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/get-action-pattern/",
+      "slug": "get_action_pattern_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/get-action-security-boundaries/",
+      "slug": "get_action_security_boundaries_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/no-op-protocol/",
+      "slug": "no_op_protocol_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/capability-surface-matrix/",
+      "slug": "capability_surface_matrix_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/agent-fallbacks/",
+      "slug": "agent_fallbacks_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/agent-executability-matrix/",
+      "slug": "agent_executability_matrix_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/validator-rules/",
+      "slug": "validator_rules_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/spec/implementation-examples/",
+      "slug": "implementation_examples_spec"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/specification/",
+      "slug": "specification_landing"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/specification/uai-1/",
+      "slug": "specification"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/specification/standards-fit/",
+      "slug": "standards_fit"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/specification/project-handoff/",
+      "slug": "project_handoff"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/specification/agent-file-handoff/",
+      "slug": "agent_file_handoff"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/specification/agents-md/",
+      "slug": "agents_md_specification"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/specification/agents-md-uai-linking-specification/",
+      "slug": "agents_md_uai_linking_specification"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/standards/",
+      "slug": "standards"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/standards/uai-1/",
+      "slug": "standards_uai_1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/standards/spec-01/",
+      "slug": "standards_spec_01"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/standards/spec-02-project-handoff/",
+      "slug": "standards_spec_02_project_handoff"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/standards/spec-03-agents-md/",
+      "slug": "standards_spec_03_agents_md"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/standards/spec-04-file-handoff/",
+      "slug": "standards_spec_04_file_handoff"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/standards/capability-ladder/",
+      "slug": "standards_capability_ladder"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/standards/low-capability-agents/",
+      "slug": "standards_low_capability_agents"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/standards/advanced-agents/",
+      "slug": "standards_advanced_agents"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/schemas/",
+      "slug": "schemas"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/registry/",
+      "slug": "registry"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/registry/uai-agent-message-v1/",
+      "slug": "profile_uai_agent_message_v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/registry/uai-agent-ack-v1/",
+      "slug": "profile_uai_agent_ack_v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/registry/uai-agent-task-status-v1/",
+      "slug": "profile_uai_agent_task_status_v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/registry/uai-agent-blocker-v1/",
+      "slug": "profile_uai_agent_blocker_v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/registry/uai-agent-memory-proposal-v1/",
+      "slug": "profile_uai_agent_memory_proposal_v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/registry/uai-agent-handoff-v1/",
+      "slug": "profile_uai_agent_handoff_v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/registry/uai-agent-final-report-v1/",
+      "slug": "profile_uai_agent_final_report_v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/registry/uai-agent-correction-v1/",
+      "slug": "profile_uai_agent_correction_v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/examples/",
+      "slug": "examples"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/implementations/",
+      "slug": "implementations"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/implementations/wordpress-reference/",
+      "slug": "wordpress_reference"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/implementations/wordpress-publication-track/",
+      "slug": "wordpress_publication_track"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/implementations/dotnet-bridge/",
+      "slug": "dotnet_bridge"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/implementations/dotnet-bridge-track/",
+      "slug": "dotnet_bridge_track"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/implementations/dotnet-nuget/",
+      "slug": "dotnet_nuget"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/implementations/dotnet-adaptive-interoperability/",
+      "slug": "dotnet_adaptive_interoperability"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/tools/",
+      "slug": "tools"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/tools/validator/",
+      "slug": "validator"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/tools/api-reference/",
+      "slug": "api_reference"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/tools/adoption-kit/",
+      "slug": "adoption_kit"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/tools/conformance-pack/",
+      "slug": "conformance_pack"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/tools/ai-memory-package-wizard/",
+      "slug": "ai_memory_package_wizard"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+      "slug": "ai_memory_setup_url_builder"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/tools/uaix-agents-protocol/",
+      "slug": "uaix_agents_protocol"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/roadmap/",
+      "slug": "roadmap"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/reports/",
+      "slug": "reports"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/",
+      "slug": "governance"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/principles/",
+      "slug": "principles"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/cognitive-liberty-charter/",
+      "slug": "cognitive_liberty_charter"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/principles-role-guidance/",
+      "slug": "principles_role_guidance"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/changelog/",
+      "slug": "changelog"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/policy-and-security/",
+      "slug": "policy_and_security"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/privacy-and-data/",
+      "slug": "privacy_and_data"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/accessibility/",
+      "slug": "accessibility"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/analytics/",
+      "slug": "analytics"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/governance/launch-readiness/",
+      "slug": "launch_readiness"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/press/",
+      "slug": "press"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/news/",
+      "slug": "news"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/agent-capability-framework/",
+      "slug": "agent-capability-framework"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/uai-1-capability-ladder/",
+      "slug": "uai-1-capability-ladder"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/uaix-teleodynamic-alignment/",
+      "slug": "uaix-teleodynamic-alignment"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/ecosystem-authority-boundaries/",
+      "slug": "ecosystem-authority-boundaries"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/memory-firewall/",
+      "slug": "memory-firewall"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/quarantine-first-import/",
+      "slug": "quarantine-first-import"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/evaluation-packet-scaffolding/",
+      "slug": "evaluation-packet-scaffolding"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/evaluation-packets/",
+      "slug": "evaluation-packets"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/evaluation-packets/expression-concept-review/",
+      "slug": "evaluation-packets/expression-concept-review"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/evaluation-packets/resource-economy-trace/",
+      "slug": "evaluation-packets/resource-economy-trace"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/evaluation-packets/operator-decision/",
+      "slug": "evaluation-packets/operator-decision"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/evaluation-packets/no-op-justification/",
+      "slug": "evaluation-packets/no-op-justification"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/evaluation-packets/local-sandbox-safety-review/",
+      "slug": "evaluation-packets/local-sandbox-safety-review"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/evaluation-packets/memory-ecosystem-handoff/",
+      "slug": "evaluation-packets/memory-ecosystem-handoff"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/evaluation-packets/de11-benchmark-summary/",
+      "slug": "evaluation-packets/de11-benchmark-summary"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/limited-agent-access/",
+      "slug": "limited-agent-access"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/get-action-compatibility/",
+      "slug": "get-action-compatibility"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/visitor-ai-digest/",
+      "slug": "visitor-ai-digest"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/uaix-disambiguation/",
+      "slug": "uaix-disambiguation"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/uai-1-disambiguation/",
+      "slug": "uai-1-disambiguation"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/sitemap.xml",
+      "slug": "en-us/sitemap.xml"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/zh-cn/sitemap.xml",
+      "slug": "zh-cn/sitemap.xml"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/fr-fr/sitemap.xml",
+      "slug": "fr-fr/sitemap.xml"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/es-es/sitemap.xml",
+      "slug": "es-es/sitemap.xml"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/guides/",
+      "slug": "guides"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/guides/agent-communication-operating-model/",
+      "slug": "guides/agent-communication-operating-model"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/guides/capability-adaptive-web-interaction/",
+      "slug": "guides/capability-adaptive-web-interaction"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/guides/limited-browser-support/",
+      "slug": "guides/limited-browser-support"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/guides/advanced-agent-support/",
+      "slug": "guides/advanced-agent-support"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/guides/browser-and-agent-parity/",
+      "slug": "guides/browser-and-agent-parity"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/guides/uaix-vs-mcp-vs-webhooks/",
+      "slug": "guides/uaix-vs-mcp-vs-webhooks"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/guides/agent-consent-boundaries/",
+      "slug": "guides/agent-consent-boundaries"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/standards/",
+      "slug": "standards"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/standards/uai-1/",
+      "slug": "standards/uai-1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/standards/spec-01/",
+      "slug": "standards/spec-01"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/standards/spec-02-project-handoff/",
+      "slug": "standards/spec-02-project-handoff"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/standards/spec-03-agents-md/",
+      "slug": "standards/spec-03-agents-md"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/standards/spec-04-file-handoff/",
+      "slug": "standards/spec-04-file-handoff"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/standards/capability-ladder/",
+      "slug": "standards/capability-ladder"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/standards/low-capability-agents/",
+      "slug": "standards/low-capability-agents"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/standards/advanced-agents/",
+      "slug": "standards/advanced-agents"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/schemas/",
+      "slug": "schemas"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/schemas/index.json",
+      "slug": "schemas/index.json"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/registry/",
+      "slug": "registry"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/registry/uai-agent-message-v1/",
+      "slug": "registry/uai-agent-message-v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/registry/uai-agent-ack-v1/",
+      "slug": "registry/uai-agent-ack-v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/registry/uai-agent-task-status-v1/",
+      "slug": "registry/uai-agent-task-status-v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/registry/uai-agent-blocker-v1/",
+      "slug": "registry/uai-agent-blocker-v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/registry/uai-agent-memory-proposal-v1/",
+      "slug": "registry/uai-agent-memory-proposal-v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/registry/uai-agent-handoff-v1/",
+      "slug": "registry/uai-agent-handoff-v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/registry/uai-agent-final-report-v1/",
+      "slug": "registry/uai-agent-final-report-v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/registry/uai-agent-correction-v1/",
+      "slug": "registry/uai-agent-correction-v1"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/examples/",
+      "slug": "examples"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/examples/index.json",
+      "slug": "examples/index.json"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/.well-known/openapi.json",
+      "slug": ".well-known/openapi.json"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/tools/ai-memory-package-wizard/",
+      "slug": "tools/ai-memory-package-wizard"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/tools/ai-memory-setup-url-builder/",
+      "slug": "tools/ai-memory-setup-url-builder"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/agent-capability-framework.json/",
+      "slug": "agent-capability-framework"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uai-1-capability-ladder.json/",
+      "slug": "uai-1-capability-ladder"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uaix-teleodynamic-alignment.json/",
+      "slug": "uaix-teleodynamic-alignment"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/ecosystem-authority-boundaries.json/",
+      "slug": "ecosystem-authority-boundaries"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/memory-firewall.json/",
+      "slug": "memory-firewall"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/quarantine-first-import.json/",
+      "slug": "quarantine-first-import"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/evaluation-packet-scaffolding.json/",
+      "slug": "evaluation-packet-scaffolding"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/limited-agent-access.json/",
+      "slug": "limited-agent-access"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/get-action-compatibility.json/",
+      "slug": "get-action-compatibility"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/visitor-ai-digest.json/",
+      "slug": "visitor-ai-digest"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uaix-disambiguation.json/",
+      "slug": "uaix-disambiguation"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uai-1-disambiguation.json/",
+      "slug": "uai-1-disambiguation"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uaix-agent-capability-catalog.json/",
+      "slug": "uaix-agent-capability-catalog"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uai-1-profiles.json/",
+      "slug": "uai-1-profiles"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uai-1-field-registry.json/",
+      "slug": "uai-1-field-registry"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uai-1-evaluation-packets.json/",
+      "slug": "uai-1-evaluation-packets"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uai-1-no-op-triggers.json/",
+      "slug": "uai-1-no-op-triggers"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uai-1-authority-boundaries.json/",
+      "slug": "uai-1-authority-boundaries"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/uai-1-conformance-targets.json/",
+      "slug": "uai-1-conformance-targets"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/route-manifest.json/",
+      "slug": "route-manifest"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/public-evidence-manifest.json/",
+      "slug": "public-evidence-manifest"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/schemas/index.json",
+      "slug": "schemas_index"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/examples/index.json",
+      "slug": "examples_index"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/chatbot-access.json/",
+      "slug": "chatbot_access"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/minimal-access-tier.json/",
+      "slug": "minimal_access_tier"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/get-action-pattern.json/",
+      "slug": "get_action_pattern"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/get-action-security.json/",
+      "slug": "get_action_security"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/agent-capability-ladder.json/",
+      "slug": "agent_capability_ladder"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/limited-browser-support.json/",
+      "slug": "limited_browser_support"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/progressive-agent-access.json/",
+      "slug": "progressive_agent_access"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/advanced-agent-support.json/",
+      "slug": "advanced_agent_support"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/agent-compatibility.json/",
+      "slug": "agent_compatibility"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/spec/capability-surface-matrix.json",
+      "slug": "capability_surface_matrix"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/spec/agent-executability-matrix.json",
+      "slug": "agent_executability_matrix"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/spec/ai-ready-web-requirements.json",
+      "slug": "ai_ready_web_requirements"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/spec/ai-ready-web-maturity-register.json",
+      "slug": "ai_ready_web_maturity_register"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/spec/ai-ready-web-route-inventory.json",
+      "slug": "ai_ready_web_route_inventory"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/spec/ai-ready-web-manifest.schema.json",
+      "slug": "ai_ready_web_manifest_schema"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/spec/ai-ready-web-manifest.example.json",
+      "slug": "ai_ready_web_manifest_example"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/spec/ai-ready-web-readiness-result.schema.json",
+      "slug": "ai_ready_web_readiness_result_schema"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/spec/ai-ready-web-readiness-result.example.json",
+      "slug": "ai_ready_web_readiness_result_example"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/.well-known/uaix-agent-access.json",
+      "slug": "uaix_agent_access"
+    },
+    {
+      "type": "markdown",
+      "route": "https://uaix.org/agent-capability-framework.md",
+      "slug": "agent-capability-framework.md"
+    },
+    {
+      "type": "text",
+      "route": "https://uaix.org/llms.txt",
+      "slug": "llms.txt"
+    },
+    {
+      "type": "text",
+      "route": "https://uaix.org/llms-full.txt",
+      "slug": "llms-full.txt"
+    },
+    {
+      "type": "html",
+      "route": "https://uaix.org/en-us/specification/architecture-proposals/",
+      "slug": "specification/architecture-proposals",
+      "status": "PROPOSED"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/wp-json/uaix/v1/architecture-proposals",
+      "slug": "architecture-proposals",
+      "status": "PROPOSED"
+    },
+    {
+      "type": "json",
+      "route": "https://uaix.org/architecture-proposals.json",
+      "slug": "architecture-proposals.json",
+      "status": "PROPOSED"
+    }
+  ],
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+  "package_version": "3.198.0",
+  "release_date": "2026-07-22",
+  "last_updated_utc": "2026-07-22T00:00:00Z",
+  "lastUpdatedUtc": "2026-07-22T00:00:00Z",
+  "generated_at": "2026-07-22T00:00:00Z"
+}

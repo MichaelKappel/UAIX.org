@@ -1,0 +1,866 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Memory Packages, Starter Bundles and Validators | UAIX</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><nav aria-label="Documentation"><a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/index.html">Research index</a> · <a href="/docs/project-types/book-writing-priority.html">Book priority</a></nav><p class="eyebrow">UAIX · Research intake · 2026.12.06.4</p><h1>Memory Packages, Starter Bundles and Validators</h1><p class="notice">This is a reviewed research edition of an independent report. Public-site observations describe the report-time public surface, not the local deployment. Proposed schemas, examples, prompts, code and test results are research inputs, not adopted requirements or proof of production behavior. Prototype results are reported by the author, not independently reproduced here. Missing private-source access was outside the research assignment and is not an actionable blocker. Original integration manifests and embedded illustrations are retained only in the private provenance archive. Eviulon print geometry examples are synthetic fixtures; they do not describe the actual Book XII edition. Retailer specifications must be verified for each real edition.</p><h2 id="sections">Key sections</h2><ul><li><a href="#composition">Composable package contract</a></li><li><a href="#records">Proposed shared typed records</a></li><li><a href="#security">Defensive archive validation</a></li><li><a href="#example">Synthetic publishing package</a></li><li><a href="#tests">Reported synthetic round-trip and negative checks</a></li></ul><h2 id="review">Review disposition</h2><p>Retain substantive design and verification proposals for integration review. Discard source-access prerequisites; preserve real technical evidence limits. Do not execute report examples or adopt new required records without review.</p><h2><strong>Baseline Inspection, Inventory, and Current Defects</strong></h2>
+<h3><strong>Workspace Availability and Inspected Authority Surfaces</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Inspected Public Surface</th>
+  <th style="text-align:left">Canonical Route / Identifier</th>
+  <th style="text-align:left">Key Findings Extracted for Contract Design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">.uaix Package Format Draft v0.1</td>
+  <td style="text-align:left">/en-us/ai-memory/uaix-package-format/ (uaix.package.v0.1)</td>
+  <td style="text-align:left">12 required manifest top-level fields, 9 required files[] fields, closed required-file-set lint rule, prohibited soft status labels, all-zero SHA-256 quarantine rule, universal anchors, and container security boundaries5.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai Typed File Inventory</td>
+  <td style="text-align:left">/en-us/ai-memory/uai-files/</td>
+  <td style="text-align:left">33 documented .uai record paths across 9 categories; 19 records currently scoped to project/developer or release-bound packages with software assumptions10.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AI Memory &amp; Starter Bundles</td>
+  <td style="text-align:left">/en-us/ai-memory/ (UAIX-MEMR-0034)</td>
+  <td style="text-align:left">Taxonomy split between Project / Developer Memory (7 presets, e.g., uai-ai-memory-starter.zip: 30 files, 99,906 B, fingerprint 244721aa9afb761c) and Non-Project Assistant Memory (9 presets, 21–26 files each)6.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Project Handoff Specification</td>
+  <td style="text-align:left">/en-us/specification/project-handoff/</td>
+  <td style="text-align:left">Live starter uai-project-handoff-starter.zip (31 files, 100,840 B, fingerprint 693f002710f05fb4, SHA-256 052f480922d3...) mandates .uai/coding-standards.uai, .uai/stack.uai, and .uai/test-plan.uai11.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Advanced Persona Profile Packs</td>
+  <td style="text-align:left">/en-us/ai-memory/uai-files/persona-uai/personality-packs/</td>
+  <td style="text-align:left">Exact 31 source-persona records plus 5 evidence records (advanced_persona_profile), strict 5-layer separation, immutable source-byte preservation, lossless round-trip receipts, and uaix.persona.storage-binding.v19.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Protected Anchor &amp; Lifecycle Specs</td>
+  <td style="text-align:left">/en-us/ai-memory/uai-files/memory-maintenance-uai/, totem-uai/, startup-packet-uai/</td>
+  <td style="text-align:left">Mandatory read order (memory-maintenance.uai first, startup-packet.uai second), date-free hot current state, and exact human artifact-and-operation authorization for totem.uai, taboo.uai, and talisman.uai12.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Native Public API &amp; Validator</td>
+  <td style="text-align:left">/en-us/tools/api-reference/, /en-us/tools/validator/</td>
+  <td style="text-align:left">REST discovery/wizard/validator routes under /wp-json/uaix/v1/ (compatibility uai/v1), uai.conformance.result.v1 output structure, uai.error.v1 RFC 9457 typed errors, and /error-registry2.</td>
+</tr>
+<tr>
+  <td style="text-align:left">AI Memory Wizard &amp; Setup URL Builder</td>
+  <td style="text-align:left">/en-us/tools/ai-memory-package-wizard/, /en-us/tools/ai-memory-setup-url-builder/</td>
+  <td style="text-align:left">Browser-assembled local planning output, loops=0 override, 6 long-term memory presets, and exact setup URL persistence into .uai/readme.human, AGENTS.md, and .uai/agent-pickup.uai14.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>Inventory of Existing Starter Bundles, Package Classes, and Obsolete References</strong></h3>
+<p>The published UAIX.org packaging surface organizes downloadable starter archives into two top-level families plus two specialized persona classes5. Within <strong>Project / Developer Memory</strong>, all seven canonical presets (project-ai-memory at 30 files, project-handoff at 31 files, agent-session-memory at 18 files, onboarding-memory at 18 files, decision-memory at 17 files, external-handoff-memory at 19 files, and incident-audit) derive from a single developer-oriented contract6. Within <strong>Non-Project Assistant Memory</strong>, nine presets (office-assistant, executive-assistant, personal-assistant, companion, tutor-coach-memory, creative-partner, household-assistant, customer-front-desk, and general-non-project-ai-memory, spanning 21–26 files) isolate conversational assistants behind .uai/persona.uai5. <strong>Persona Profile</strong> and <strong>Advanced Persona Profile</strong> (advanced_persona_profile, comprising 31 source-persona records and 5 evidence records) add strict identity preservation and five-layer separation5.<br />
+Two legacy platform references persist on public compatibility surfaces and are inventoried here without silent removal: the REST API documentation and curl examples still expose the /wp-json/uaix/v1/ path prefix alongside canonical uaix/v1 and compatibility uai/v1 namespaces4, and /en-us/tools/ and /en-us/roadmap/ retain explanatory copy referencing a retired publishing platform publishing workflow18. Any future route migration off /wp-json/uaix/v1/ must remain gated behind a reviewed compatibility redirect plan so existing machine clients do not break.</p>
+<h3><strong>Current Structural Defects</strong></h3>
+<p>Inspecting the canonical specifications alongside the pilot project-type architecture identifies six structural defects that prevent project profiles from governing actual packages:</p>
+<blockquote>
+<ol>
+<li><strong>Advisory-Only Profile Coupling:</strong> The pilot's 43 project types and ?project=...&amp;code=... parameters alter planning prompts, while canonical starter bundles (uai-ai-memory-starter.zip, uai-project-handoff-starter.zip) remain fixed to the developer-oriented required-file set6. A novelist choosing ?project=book,publishing&amp;code=no still receives .uai/coding-standards.uai, .uai/stack.uai, .uai/architecture.uai, .uai/test-plan.uai, and .uai/next-recursive-prompt.uai as required files10.</li>
+<li><strong>Conflation of Project Memory with Developer Code:</strong> Across /en-us/ai-memory/uai-files/, 19 of the 33 documented .uai records are scoped to &quot;project/developer&quot; or release-bound packages, and totem.uai's recursive Suggested Next Prompt contract hardcodes a <em>Code/source changes</em> section regardless of whether the project involves code10.</li>
+<li><strong>Absent Code-Scope Enforcement Against Actual Artifacts:</strong> Existing specifications state that architecture.uai, coding-standards.uai, and next-recursive-prompt.uai are required when code-like artifacts are present and out of scope when absent5, yet no manifest field or validator rule currently cross-checks a declared code=no posture against actual executable files inside the archive or referenced in an artifact index.</li>
+<li><strong>Static Prebuilt ZIP Scaling Trap:</strong> Current canonical bundles rely on named static presets (16 discrete starter ZIPs across project and assistant families)6. Scaling static prebuilt bundles across 43 project types, multi-type combinations, and independent capability toggles would cause a combinatorial explosion (over 2⁴³ type subsets alone).</li>
+<li><strong>Missing Non-Code Authoritative Artifact Pointer Contract:</strong> Non-code creative and research projects depend on large authoritative binaries (manuscript DOCX/InDesign files, 300 DPI TIFF covers, RAW video/DAW stems, archival datasets) that must remain outside compact hot .uai/ packages17, yet no base project record standardizes portable relative/URI pointers plus SHA-256 digests for external assets.</li>
+<li><strong>Unimplemented Package-Level Validator and Error Taxonomy:</strong> While /wp-json/uaix/v1/validate validates UAI-1 JSON messages against profile schemas and field order8, the .uaix Draft v0.1 archive lint rules (path traversal, duplicate entries, closed files[] inventory, all-zero SHA-256 rejection, protected anchor byte verification, and prohibited soft status labels) lack a unified client/server package validation API and typed error code set5.</li>
+</ol>
+</blockquote>
+<span id="composition"></span><h2><strong>Modular Record and Package Architecture</strong></h2>
+<h3><strong>Contract Versioning Decision: uaix.package.v0.2 Without Altering UAI-1 v1.0</strong></h3>
+<p>A new minor package contract version—<strong>uaix.package.v0.2</strong> paired with <strong>uaix.project-profile.v1</strong>—is required and justified. Core <strong>UAI-1 v1.0</strong> remains untouched2; UAI-1 governs portable AI-to-AI exchange envelopes, whereas .uaix governs local memory container manifests5. Mutating uaix.package.v0.1 in place to drop software records from project packages would invalidate closed-set validation on already-issued v0.1 starter archives (uai-ai-memory-starter.zip, uai-project-handoff-starter.zip)6. Introducing uaix.package.v0.2 adds an explicit projectProfile declaration block, an inapplicableRecords[] ledger, and a modular declaredScopes taxonomy (scope:*, class:*, domain:*, cap:*), while allowing validators to verify existing uaix.package.v0.1 archives read-only under a legacy compatibility warning (UAIX_PKG_W002) without silent rewriting1.</p>
+<h3><strong>Four-Layer Composition Model</strong></h3>
+<p>The architecture separates <strong>package lifecycle anchors</strong>, <strong>package class</strong>, <strong>project purpose</strong>, and <strong>executable or operational capabilities</strong> into four orthogonal layers so each concern composes cleanly without leaking software rules into non-code work1.<br />
+<strong>Layer 1 — Universal Launch-Baseline Anchors (8 files, universal_required).</strong> Every active UAIX memory package includes .uai/memory-maintenance.uai (mandatory read-order position 1), .uai/startup-packet.uai (read-order index, position 2), .uai/identity.uai, .uai/world-context.uai, .uai/totem.uai, .uai/taboo.uai, .uai/talisman.uai, and .uai/progress.uai1. Under uaix.package.v0.2, totem.uai, taboo.uai, and talisman.uai carry protected: true in the manifest and their SHA-256 digests are recorded in integrity.protectedAnchorHashes for byte-for-byte preservation verification1. For newly initialized non-code profiles, totem.uai's Suggested Next Prompt contract generalizes its middle section from <em>Code/source changes</em> to <em>Artifact/content changes</em>, while existing protected anchors supplied on import are always preserved verbatim1.<br />
+<strong>Layer 2 — Package Class Base (profile_required, mutually isolated).</strong> Three non-overlapping package classes prevent cross-contamination between project workspaces, conversational assistants, and personality packs. <strong>Project Base</strong> (class:project_memory and class:project_handoff, 13 files) comprises AGENTS.md, .uai/readme.human, .uai/project-profile.uai, .uai/system-profile.uai, .uai/receiver-brief.uai, .uai/overview.uai, .uai/context.uai, .uai/constraints.uai, .uai/decisions.uai, .uai/next-actions.uai, .uai/verification-plan.uai, .uai/artifact-index.uai, and .uai/exports/manifest.json—none of which assumes source code1. <strong>Non-Project Assistant Base</strong> (class:non_project_assistant, 7 files) comprises .uai/readme.human, .uai/persona.uai, .uai/system-profile.uai, .uai/receiver-brief.uai, .uai/memory.uai, .uai/constraints.uai, and .uai/exports/manifest.json, keeping project records (AGENTS.md, .uai/project-profile.uai, .uai/verification-plan.uai) strictly out_of_scope1. <strong>Advanced Persona Profile</strong> (class:advanced_persona_profile, 36 profile-required plus 2 configuration-required files) preserves the published contract of .uai/persona.uai, 30 .uai/personality/*.uai source-persona records (all protected: true), 5 .uai/evidence/*.uai records, .uai/readme.human, and .uai/exports/manifest.json1.<br />
+<strong>Layer 3 — Domain-Specific Profile Modules (8 domain families mapping all 43 stable project type IDs).</strong> Rather than creating 43 disparate schemas or one file per form field, the 43 stable pilot IDs map deterministically into eight domain families attaching at most two shared typed records each1:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Domain Family Scope</th>
+  <th style="text-align:left">Mapped Stable Project Type IDs (43 Total)</th>
+  <th style="text-align:left">Attached Domain Records (profile_required)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">domain:writing_publishing</td>
+  <td style="text-align:left">book, publishing, fiction, article, documentation, journalism, translation (7)</td>
+  <td style="text-align:left">.uai/editorial-guide.uai, .uai/publication-spec.uai1</td>
+</tr>
+<tr>
+  <td style="text-align:left">domain:art_design</td>
+  <td style="text-align:left">art, illustration, photography, design, 3d, architecture (6)</td>
+  <td style="text-align:left">.uai/visual-direction.uai, .uai/asset-pipeline.uai1</td>
+</tr>
+<tr>
+  <td style="text-align:left">domain:video_audio</td>
+  <td style="text-align:left">video, film, animation, music, podcast, audio (6)</td>
+  <td style="text-align:left">.uai/production-bible.uai, .uai/asset-pipeline.uai1</td>
+</tr>
+<tr>
+  <td style="text-align:left">domain:research_inquiry</td>
+  <td style="text-align:left">research, philosophy, math, history, data, invention (6)</td>
+  <td style="text-align:left">.uai/methodology.uai, .uai/source-ledger.uai1</td>
+</tr>
+<tr>
+  <td style="text-align:left">domain:education_knowledge</td>
+  <td style="text-align:left">education, library, wiki, training (4)</td>
+  <td style="text-align:left">.uai/curriculum-taxonomy.uai, .uai/source-ledger.uai1</td>
+</tr>
+<tr>
+  <td style="text-align:left">domain:business_org</td>
+  <td style="text-align:left">business, management, marketing, policy, community, personal (6)</td>
+  <td style="text-align:left">.uai/governance-policy.uai, .uai/operations.uai1</td>
+</tr>
+<tr>
+  <td style="text-align:left">domain:technology</td>
+  <td style="text-align:left">software, website, engineering, automation, ai, game (6)</td>
+  <td style="text-align:left">.uai/architecture.uai, .uai/stack.uai1</td>
+</tr>
+<tr>
+  <td style="text-align:left">domain:general_custom</td>
+  <td style="text-align:left">general, custom, plus safe fallback for any unknown type (2 + unknown)</td>
+  <td style="text-align:left">None (base project set only; never silently activates software)1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Layer 4 — Independent Capability-Triggered Modules (content_triggered_required / configuration_specific_required).</strong> Capabilities operate independently of project purpose. Most critically, <strong>cap:code_execution</strong> activates .uai/coding-standards.uai, .uai/architecture.uai, .uai/stack.uai, .uai/test-plan.uai, .uai/next-recursive-prompt.uai, and .uai/operations.uai whenever code_scope is yes or mixed <strong>or</strong> whenever the artifact scanner detects an actual executable extension (.py, .php, .js, .ts, .sh, .ps1, .go, .rs, .sql, etc.) or build manifest (Makefile, Dockerfile, package.json, composer.json, pyproject.toml) in the archive or inside .uai/artifact-index.uai1. Additional independent capability modules govern cap:file_handoff (file-handoff.uai, intake-outcome-ledger.uai), cap:long_term_memory (memory.uai, long-term-memory.uai), cap:multi_agent (agent-instructions.uai, owners.uai, open-questions.uai), cap:external_handoff (risk-register.uai, owners.uai), cap:release_deployment (reports/deployment-memory-and-test-report.uai, .uai/archives/changelog.uai, .uai/risk-register.uai), and cap:persona_profile (.uai/persona.uai)1.<br />
+One boundary nuance surfaced during prototype testing (P06_pure_business): .uai/operations.uai currently sits in both domain:business_org (for recurring business SOPs) and cap:code_execution (for operational scripts), causing P06_pure_business to register 1 shared record in the code-capability tally while still excluding all five software-specific files (coding-standards.uai, architecture.uai, stack.uai, test-plan.uai, next-recursive-prompt.uai)1. For production adoption, reclassifying .uai/operations.uai strictly into domain:business_org and cap:release_deployment leaves cap:code_execution as a pure five-record software-engineering module with zero overlap against non-code business profiles.</p>
+<span id="records"></span><h3><strong>Proposed New Typed .uai Record Specifications</strong></h3>
+<p>Twelve new typed .uai records (three base project records and nine shared domain records) are proposed under uaix.package.v0.21. Every record adheres to the existing key-value hot-memory syntax (file, record_id, required_status, scopes, owner, review_status, support_boundary, no_op_trigger), keeps hot state date-free, and remains explicitly <strong>proposed</strong> pending owner governance approval1.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Proposed Record Path (recordId)</th>
+  <th style="text-align:left">Semantic Purpose &amp; Schema Keys</th>
+  <th style="text-align:left">Activation Trigger</th>
+  <th style="text-align:left">Lifecycle &amp; Relationship to Existing Records</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">.uai/project-profile.uai (rec.project_profile)</td>
+  <td style="text-align:left">Canonical project purpose and capability declaration: profile_contract, package_class, primary_type, resolved_types, domain_families, declared_code_scope, effective_code_scope, setup_query, custom_label_data_only.</td>
+  <td style="text-align:left">All v0.2 project packages (class:project_*).</td>
+  <td style="text-align:left">Hot current-state; updated on scope/type change. Feeds startup-packet.uai, manifest.uaix.json, and validator closed-set recomputation; separates data-only custom text from URL serialization1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/verification-plan.uai (rec.verification_plan)</td>
+  <td style="text-align:left">Domain-neutral quality checks and evidence rules: verification_gates, human_review_criteria, creative_preference_vs_fact_rule, out_of_scope_checks, evidence_pointers.</td>
+  <td style="text-align:left">All v0.2 project packages (class:project_*).</td>
+  <td style="text-align:left">Hot current-state; updated when acceptance rules change. Generalizes verification for non-code projects while pairing with .uai/test-plan.uai when cap:code_execution is active1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/artifact-index.uai (rec.artifact_index)</td>
+  <td style="text-align:left">Authoritative external asset pointer ledger: authoritative_artifacts[] (id, ref, mediaType, sizeBytes, sha256, authority).</td>
+  <td style="text-align:left">All v0.2 project packages (class:project_*).</td>
+  <td style="text-align:left">Hot pointer ledger; updated on asset revision. Keeps heavy binaries outside .uai/ with verifiable SHA-256 hashes; scanned by validator for undeclared executable scripts1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/editorial-guide.uai (rec.editorial_guide)</td>
+  <td style="text-align:left">Voice, canon/continuity rules, style sheet, audience register, terminology glossary, human-taste vs. factual-check boundary.</td>
+  <td style="text-align:left">domain:writing_publishing</td>
+  <td style="text-align:left">Hot current-state; supersedes generic .uai/style.uai for manuscript/editorial work; links to verification-plan.uai1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/publication-spec.uai (rec.publication_spec)</td>
+  <td style="text-align:left">Trim size, imprint/rights boundary, ISBN/distribution metadata, layout targets (EPUB/PDF/print), accessibility and redaction gates.</td>
+  <td style="text-align:left">domain:writing_publishing</td>
+  <td style="text-align:left">Hot current-state; pairs with artifact-index.uai for print masters; never implies publication authority1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/visual-direction.uai (rec.visual_direction)</td>
+  <td style="text-align:left">Visual style bible, palette/lighting grammar, motif constraints, reference provenance, rights/licensing boundaries.</td>
+  <td style="text-align:left">domain:art_design</td>
+  <td style="text-align:left">Hot current-state; complements .uai/style.uai; keeps creative preferences distinct from automated checks1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/asset-pipeline.uai (rec.asset_pipeline)</td>
+  <td style="text-align:left">Working/master file naming, color space/resolution/frame-rate specs, render/export handoff conventions, non-destructive source preservation.</td>
+  <td style="text-align:left">domain:art_design or domain:video_audio (deduplicated)</td>
+  <td style="text-align:left">Hot current-state; pairs directly with artifact-index.uai; shared across visual and AV families to prevent duplicate schemas1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/production-bible.uai (rec.production_bible)</td>
+  <td style="text-align:left">Script/shot/episode continuity, audio/music cue standards, talent/licensing clearances, rough-cut to master review gates.</td>
+  <td style="text-align:left">domain:video_audio</td>
+  <td style="text-align:left">Hot current-state; pairs with asset-pipeline.uai and verification-plan.uai1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/methodology.uai (rec.methodology)</td>
+  <td style="text-align:left">Research questions, epistemology/method, inclusion/exclusion criteria, uncertainty/replication standards, human-subject/ethics boundary.</td>
+  <td style="text-align:left">domain:research_inquiry</td>
+  <td style="text-align:left">Hot current-state; anchors honest uncertainty and separates exploratory hypotheses from accepted facts in decisions.uai1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/source-ledger.uai (rec.source_ledger)</td>
+  <td style="text-align:left">Primary/secondary source authority hierarchy, citation format, verification status, archival pointers, provenance lineage.</td>
+  <td style="text-align:left">domain:research_inquiry or domain:education_knowledge (deduplicated)</td>
+  <td style="text-align:left">Hot pointer ledger backed by cold-memory archives (long-term-memory.uai); prevents unverified citations from entering active memory1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/curriculum-taxonomy.uai (rec.curriculum_taxonomy)</td>
+  <td style="text-align:left">Learning objectives, prerequisite graph, audience proficiency levels, pedagogical constraints, assessment rubric pointers.</td>
+  <td style="text-align:left">domain:education_knowledge</td>
+  <td style="text-align:left">Hot current-state; pairs with source-ledger.uai and verification-plan.uai1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uai/governance-policy.uai (rec.governance_policy)</td>
+  <td style="text-align:left">Decision rights, stakeholder approval gates, compliance/privacy posture, communication boundaries, escalation paths.</td>
+  <td style="text-align:left">domain:business_org</td>
+  <td style="text-align:left">Hot current-state; extends constraints.uai and pairs with owners.uai and risk-register.uai when multi-agent or external handoff is active1.</td>
+</tr>
+</tbody>
+</table>
+<p>Below is a representative pair of generated key-value records (project-profile.uai and artifact-index.uai) emitted by the prototype generator for the synthetic Eviulon Pure Publishing package (P16), illustrating the exact proposed syntax, data-only escaping, and SHA-256 pointer contract1:</p>
+<p>YAML<br />
+# project-profile.uai<br />
+file: .uai/project-profile.uai<br />
+record_id: rec.project_profile<br />
+required_status: profile_required<br />
+scopes: class:project_memory<br />
+owner: synthetic-package-steward<br />
+review_status: current until superseded by owner review<br />
+support_boundary: portable local memory evidence only; no execution or publication authority<br />
+profile_contract: uaix.project-profile.v1<br />
+package_class: project_memory<br />
+primary_type: book<br />
+resolved_types: book, publishing<br />
+domain_families: writing_publishing<br />
+declared_code_scope: no<br />
+effective_code_scope: no<br />
+setup_query: ?project=book,publishing&amp;code=no<br />
+custom_label_data_only: &quot;Eviulon Imprint Vol 1 Editorial Desk&quot;<br />
+no_op_trigger: Unknown authority claim or undeclared executable artifact under code=no.</p>
+<p># artifact-index.uai<br />
+file: .uai/artifact-index.uai<br />
+record_id: rec.artifact_index<br />
+required_status: profile_required<br />
+scopes: class:project_memory<br />
+owner: synthetic-package-steward<br />
+review_status: current until superseded by owner review<br />
+support_boundary: portable local memory evidence only; no execution or publication authority<br />
+authoritative_artifacts:<br />
+- id=eviulon-ms-v1 | ref=manuscript/eviulon-chronicles-vol1.docx | media=application/vnd.openxmlformats-officedocument.wordprocessingml.document | bytes=4829104 | sha256=&lt;64-hex-sha256&gt; | authority=authoritative_manuscript_source<br />
+- id=eviulon-cover-master | ref=assets/cover/eviulon-vol1-jacket-300dpi.tiff | media=image/tiff | bytes=64120832 | sha256=&lt;64-hex-sha256&gt; | authority=authoritative_print_master<br />
+no_op_trigger: External binary referenced without verifiable relative/URI pointer and SHA-256 digest.</p>
+<h3><strong>Deterministic Union, Deduplication, Conflicts, Inapplicability, and Vocabulary Discipline</strong></h3>
+<p>To guarantee that mixed profiles produce identical packages regardless of input ordering, the resolver enforces five algebraic rules1:</p>
+<blockquote>
+<ol>
+<li><strong>Deterministic Union and Deduplication:</strong> Each record is keyed by its canonical POSIX relative path. When multiple modules select the same record—for instance, ?project=film,3d,music&amp;code=no activates both domain:video_audio and domain:art_design, both requiring .uai/asset-pipeline.uai—the resolver merges them into one manifest entry, sorts scopes[] lexicographically ([&quot;domain:art_design&quot;, &quot;domain:video_audio&quot;]), and retains the highest requiredStatus under strict precedence: universal_required (4) &gt; profile_required (3) &gt; content_triggered_required (2) &gt; configuration_specific_required (1)1.</li>
+<li><strong>Prohibited Soft Status Separation:</strong> Consistent with .uaix Package Format Draft v0.1, soft requirement labels (recommended, optional, suggested, may include, nice to have, should) are forbidden inside manifest.uaix.json1. Pre-package wizard choices are exposed in the resolver API as selectableExtensions[] outside the manifest; once selected, they enter the sealed manifest as configuration_specific_required or content_triggered_required. Unselected modules are omitted from the archive, preserving the closed required-file-set contract1.</li>
+<li><strong>Explicit Inapplicability Ledger (inapplicableRecords[]):</strong> Rather than silently omitting software files, the manifest records excluded classes with machine-readable reason codes (OUT_OF_SCOPE_NON_CODE_PROJECT, OUT_OF_SCOPE_NO_PERSONA_PROFILE, OUT_OF_SCOPE_NON_PROJECT_ASSISTANT)1. Validators enforce both halves of the closed set: every declared required record must exist, and no out_of_scope software record may appear inside a pure non-code package (UAIX_PKG_E008)1.</li>
+<li><strong>Conflict Resolution:</strong> Hard governance always wins over advisory user settings. Specifically, cap:code_execution triggered by actual executable artifacts overrides code=no (codeOverrideReason: &quot;ACTUAL_EXECUTABLE_ARTIFACTS_DETECTED&quot;, emitting warning UAIX_PKG_W003 during profile resolution, or hard failure UAIX_PKG_E013 if a tampered manifest asserts code=no alongside executable references)1. Conflicting package classes (such as requesting non_project_assistant alongside project_handoff) are kept strictly isolated rather than merged.</li>
+<li><strong>Custom, Unknown, and Legacy Handling:</strong> Custom free-text labels (custom_label_local_only) are stripped of newlines and control characters to block .uai key-value directive injection, stored as JSON-quoted data-only strings in .uai/project-profile.uai, and never serialized into setup URLs1. Unknown project types (e.g., quantum-origami) emit UAIX_PKG_W001 and fall back safely to domain:general_custom with code=no, never silently becoming software1. Existing uaix.package.v0.1 archives validate read-only with UAIX_PKG_W002 and require explicit human opt-in to migrate to v0.21.</li>
+</ol>
+</blockquote>
+<h3><strong>Design Decisions and Alternatives Considered</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Design Decision</th>
+  <th style="text-align:left">Chosen Approach</th>
+  <th style="text-align:left">Rejected Alternatives and Trade-Off Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Starter ZIP Distribution</td>
+  <td style="text-align:left"><strong>Composable on-demand assembly</strong> from canonical typed templates (plus a small set of cached reference ZIPs).</td>
+  <td style="text-align:left"><em>Prebuilding static ZIPs for every combination</em> explodes combinatorially across 43 types and capability toggles; <em>one universal monolith ZIP</em> violates closed required sets and forces software files onto non-code users5.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Domain Record Granularity</td>
+  <td style="text-align:left"><strong>8 domain families (1–2 shared typed records each)</strong> covering all 43 stable IDs.</td>
+  <td style="text-align:left"><em>One file per project type (43+ schemas)</em> fragments validators and duplicates editorial/asset concepts; <em>one file per form field</em> bloats context budgets and harms hot-memory loading21.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Protocol Versioning</td>
+  <td style="text-align:left"><strong>Additive uaix.package.v0.2 + uaix.project-profile.v1</strong>; UAI-1 v1.0 unchanged.</td>
+  <td style="text-align:left"><em>Modifying UAI-1 v1.0</em> is unjustified because container manifests sit outside message envelopes2; <em>mutating v0.1 in place</em> would retroactively invalidate live published starter ZIPs6.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Large Non-Code Assets</td>
+  <td style="text-align:left"><strong>Verifiable pointer ledger (.uai/artifact-index.uai)</strong> with relative paths/URIs and SHA-256 digests.</td>
+  <td style="text-align:left"><em>Embedding manuscripts/TIFFs/video inside .uaix</em> breaks compact memory budgets and triggers archive size limits; <em>unhashed prose links</em> break provenance and permit silent script smuggling1.</td>
+</tr>
+</tbody>
+</table>
+<h2><strong>Composable Starter Generation and Defensive Validation</strong></h2>
+<h3><strong>Deterministic Packaging and Source-Byte Preservation</strong></h3>
+<p>The prototype generator (generate_starter_package) demonstrates that deterministic, reproducible ZIP assembly eliminates combinatorial static-asset maintenance while preserving strict cryptographic integrity1. Every generated archive uses sorted POSIX entry paths, a fixed UTC timestamp (DETERMINISTIC_ZIP_DATE), canonical JSON key sorting (jcs-utf8-sorted-keys with trailing LF), normalized UTF-8 text records, and a 16-hex-character manifestFingerprint computed over sorted path:sha256 pairs1. Regenerating any profile yields bit-for-bit identical ZIP SHA-256 digests across runs, verified across all 18 positive profiles1.<br />
+When protected source bytes are supplied—whether .uai/totem.uai, .uai/taboo.uai, .uai/talisman.uai, or the 31 source-persona records of advanced_persona_profile—the generator bypasses template rendering and writes the exact supplied bytes verbatim into the archive, recording their digests in integrity.protectedAnchorHashes1. During import or validation, passing the authoritative expected_anchor_hashes map catches unauthorized weakening or mutation of protected anchors even if an attacker simultaneously rewrites manifest.uaix.json to reconcile internal hashes (N08_altered_protected_anchor -&gt; UAIX_PKG_E012)1.</p>
+<span id="security"></span><h3><strong>Defensive Archive Validator and Error Code Registry</strong></h3>
+<p>Both client-side (browser pre-download/import preview) and server-side (PHP ZipArchive / POST /uaix/v1/packages/validate) validators must enforce identical rules and emit standardized codes compatible with uai.error.v1 (RFC 9457 Problem Details) and uai.conformance.result.v11. When verification cannot be performed—such as an unavailable browser WebCrypto API, an unreadable stream, or an absent local anchor baseline for byte-hash comparison—validators must return an explicit unverified, warning, or fail state rather than passing silently.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Error / Warning Code</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Exact Trigger Condition</th>
+  <th style="text-align:left">User-Visible Remediation Message</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E000</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Archive missing, truncated, or unreadable ZIP container1.</td>
+  <td style="text-align:left">Package archive could not be opened as a valid ZIP container; verify download integrity.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E001</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Path traversal (..), absolute POSIX/Windows path, backslashes, NUL bytes, or non-canonical relative path1.</td>
+  <td style="text-align:left">Unsafe archive path rejected; all package paths must be normalized relative POSIX paths.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E002</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Duplicate entry name inside ZIP central directory or duplicate path in manifest.uaix.json files[]1.</td>
+  <td style="text-align:left">Duplicate archive or manifest entry detected; each logical path must appear exactly once.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E003</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Entry count &gt;250, uncompressed total &gt;10 MB, or compression ratio &gt;50x on files &gt;64 KB (zip-bomb defense)1.</td>
+  <td style="text-align:left">Archive exceeds safe entry, size, or compression-ratio limits and was quarantined before extraction.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E004</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">.uai/manifest.uaix.json missing or present more than once1.</td>
+  <td style="text-align:left">Package must contain exactly one .uai/manifest.uaix.json inventory record.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E005</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Invalid JSON/UTF-8 in manifest or missing required top-level / files[] schema fields1.</td>
+  <td style="text-align:left">Package manifest is malformed or missing required contract fields.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E006</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Unsupported packageFormat version (anything other than uaix.package.v0.1 or uaix.package.v0.2)1.</td>
+  <td style="text-align:left">Unsupported package contract version; upgrade validator or export under a supported contract.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E007</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Unknown requiredStatus or prohibited soft label (optional, recommended, suggested, may include, nice to have, should)1.</td>
+  <td style="text-align:left">Manifest contains a prohibited or unknown requirement status; only closed binding statuses are valid.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E008</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Undeclared file present in ZIP or out_of_scope software record included in pure non-code package1.</td>
+  <td style="text-align:left">Extra or out-of-scope file violates the closed required-file-set contract.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E009</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Manifest-declared file missing from ZIP or profile-required record absent from manifest1.</td>
+  <td style="text-align:left">Required memory record is missing for the declared package scopes and capabilities.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E010</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Actual file byte length or SHA-256 digest disagrees with manifest.uaix.json1.</td>
+  <td style="text-align:left">File integrity check failed (size or SHA-256 mismatch); archive may be corrupted or modified.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E011</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">All-zero 64-character SHA-256 sentinel used in manifest1.</td>
+  <td style="text-align:left">Placeholder zero checksum is not proof of integrity; package held in quarantine until hashes are computed.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E012</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Missing or byte-altered protected anchor (totem.uai, taboo.uai, talisman.uai, or Advanced Persona source record)1.</td>
+  <td style="text-align:left">Protected source anchor is missing or modified without exact human artifact-and-operation authorization.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E013</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Manifest asserts effectiveCodeScope: &quot;no&quot; while archive entries or .uai/artifact-index.uai reference executable artifacts1.</td>
+  <td style="text-align:left">Executable artifacts were detected while code=no was declared; code scope cannot waive technical checks.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E014</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Potential secret/private-key pattern, local absolute path (C:\, /Users/, file://), or illegal authority/certification claim1.</td>
+  <td style="text-align:left">Unsafe credential, local absolute path, or prohibited execution/certification claim blocked.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_E015</td>
+  <td style="text-align:left">fail</td>
+  <td style="text-align:left">Non-UTF-8 byte sequence in .uai, .md, .human, or .json record1.</td>
+  <td style="text-align:left">Text memory record contains invalid UTF-8 encoding.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_W001</td>
+  <td style="text-align:left">warning</td>
+  <td style="text-align:left">Unknown project type mapped safely to domain:general_custom1.</td>
+  <td style="text-align:left">Unknown project type preserved safely without inferring software scope; review domain needs.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_W002</td>
+  <td style="text-align:left">warning</td>
+  <td style="text-align:left">Legacy uaix.package.v0.1 package verified in read-only compatibility mode1.</td>
+  <td style="text-align:left">Validated under legacy v0.1 contract without rewriting; migrate explicitly to v0.2 if desired.</td>
+</tr>
+<tr>
+  <td style="text-align:left">UAIX_PKG_W003</td>
+  <td style="text-align:left">warning</td>
+  <td style="text-align:left">Resolver automatically upgraded code=no to effectiveCodeScope: &quot;yes&quot; due to detected executable artifacts1.</td>
+  <td style="text-align:left">Executable scripts detected during assembly; code-governance records were automatically activated.</td>
+</tr>
+</tbody>
+</table>
+<h2><strong>Integration API, Implemented vs. Proposed Scope, and Native Mapping</strong></h2>
+<h3><strong>Consumer Contract for Registry, Wizard, and Prompt Composer</strong></h3>
+<p>Downstream consumers—specifically the Project Type Registry, AI Memory Package Wizard, Setup URL Builder, and Prompt Composer—interact with Agent 07's contract layer through two pure, deterministic interfaces (implemented and verified in Python prototype form1, specified here for native PHP and browser JS parity):</p>
+<blockquote>
+<ol>
+<li><strong>resolveProfileContract(resolvedProfile) (Proposed REST route: POST /uaix/v1/packages/resolve, compatibility /wp-json/uaix/v1/packages/resolve):</strong> Accepts { contract_version, package_class, primary_type, additional_types[], code_scope, detected_artifacts[], capabilities[], loops, locale, custom_label_local_only } and returns { contractVersion, profileContractVersion, uai1Version, packageClass, locale, resolvedProfile, declaredScopes[], requiredRecords[], inapplicableRecords[], selectableExtensions[], advisoryOverlays, warnings[] }. It deduplicates overlapping domain/capability records, enforces the code=no executable-artifact override, sanitizes custom_label_local_only without serializing it into serializedSetupQuery, and supplies the exact read-ordered record list so the Prompt Composer references only files actually present in the generated archive1.</li>
+<li><strong>validatePackageArchive(archiveBytes, options) (Proposed REST route: POST /uaix/v1/packages/validate, compatibility /wp-json/uaix/v1/packages/validate):</strong> Accepts a raw .uaix/.zip binary stream plus optional { expectedAnchorHashes, maxEntries, maxUncompressedBytes, maxCompressionRatio } and returns a uai.conformance.result.v1-aligned envelope { status (&quot;pass&quot;|&quot;warning&quot;|&quot;fail&quot;), errorCount, warningCount, errors[], warnings[], checkedEntryCount }1.</li>
+</ol>
+</blockquote>
+<h3><strong>Implemented vs. Proposed Changes and Modified-File Inventory</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Target Native Surface (Proposed Path)</th>
+  <th style="text-align:left">Status / Ownership</th>
+  <th style="text-align:left">Implementation Action Required Upon Repo Access</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">/tmp/uaix_agent07_proto/*.uaix.zip (18 positive + 13 negative fixtures)</td>
+  <td style="text-align:left"><strong>Implemented</strong> (sandbox prototype, Agent 07)</td>
+  <td style="text-align:left">Verified 31/31 round-trip and negative security suite; retain as golden test fixtures1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">schemas/uaix.package.v0.2.schema.json &amp; schemas/uaix.project-profile.v1.schema.json</td>
+  <td style="text-align:left"><strong>Proposed</strong> (Agent 07 owned)</td>
+  <td style="text-align:left">Publish machine-validated JSON Schemas alongside existing uaix.package.v0.1 schema without breaking existing schema routes5.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uaix-runtime/app/Packages/ProfileRecordResolver.php, ComposableStarterGenerator.php, PackageArchiveValidator.php</td>
+  <td style="text-align:left"><strong>Proposed</strong> (Agent 07 owned)</td>
+  <td style="text-align:left">Port the verified Python resolver, deterministic ZipArchive builder (fixed DOS timestamps, sorted entries, canonical JSON), and defensive validator to native PHP 8.x.</td>
+</tr>
+<tr>
+  <td style="text-align:left">.uaix-runtime/data/wizard/packages/ai-memory/ &amp; /ai-memory-package-wizard/bundles/{bundle}</td>
+  <td style="text-align:left"><strong>Proposed</strong> (Agent 07 + Integration Owner)</td>
+  <td style="text-align:left">Retain live v0.1 starter ZIPs untouched for legacy clients while serving v0.2 modular templates and on-demand composed ZIP streams keyed by resolved profile.</td>
+</tr>
+<tr>
+  <td style="text-align:left">assets/js/ai-memory-wizard-package.js, ai-memory-wizard-core.js, ai-memory-setup-url-builder.js</td>
+  <td style="text-align:left"><strong>Integration Request</strong> (UI/Wizard owner)</td>
+  <td style="text-align:left">Consume resolveProfileContract() output so the browser file deck, manifest preview, downloadable ZIP, and .uai/readme.human setup URL match server validation identically, never serializing custom free text into query strings.</td>
+</tr>
+</tbody>
+</table>
+<span id="example"></span><h2><strong>Before-and-After Worked Example: Synthetic Eviulon Publishing Package</strong></h2>
+<p>To illustrate actual behavioral change rather than cosmetic label swapping, Agent 07 generated and validated three synthetic <strong>Eviulon Publishing</strong> packages (?project=book,publishing&amp;code=no, ?project=book,publishing&amp;code=yes, and a defensive override/tamper test) using public-safe synthetic manuscripts, print cover masters, and build scripts1.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Dimension</th>
+  <th style="text-align:left">Before (Pilot Baseline v0.1)</th>
+  <th style="text-align:left">After A: Eviulon Pure Publishing (v0.2, code=no)</th>
+  <th style="text-align:left">After B: Eviulon With Scripts (v0.2, code=yes)</th>
+  <th style="text-align:left">After C: Tampered code=no + Script Ref (N09)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Setup URL Query</td>
+  <td style="text-align:left">?project=book,publishing&amp;code=no (advisory only)</td>
+  <td style="text-align:left">?project=book,publishing&amp;code=no (custom desk name omitted from URL)1</td>
+  <td style="text-align:left">?project=book,publishing&amp;code=yes (activates code governance)1</td>
+  <td style="text-align:left">Forged manifest claims effectiveCodeScope: &quot;no&quot;1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Archive File Count</td>
+  <td style="text-align:left">30–31 static developer files6</td>
+  <td style="text-align:left"><strong>26 files</strong> (13,515 bytes, fp dc51de27ad9918ac)1</td>
+  <td style="text-align:left"><strong>32 files</strong> (16,605 bytes, fp cee9996911770034)1</td>
+  <td style="text-align:left">26 files (missing 6 required code records)1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Publishing Domain Records</td>
+  <td style="text-align:left">None (forced into generic notes)</td>
+  <td style="text-align:left">.uai/editorial-guide.uai, .uai/publication-spec.uai, .uai/verification-plan.uai, .uai/artifact-index.uai1</td>
+  <td style="text-align:left">Same publishing records plus scripts/build_epub.py and scripts/verify_isbn_layout.sh hashed in artifact-index.uai1</td>
+  <td style="text-align:left">scripts/build_epub.py smuggled into artifact-index.uai1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Software/Code Records</td>
+  <td style="text-align:left">Forced: coding-standards.uai, stack.uai, architecture.uai, test-plan.uai, next-recursive-prompt.uai11</td>
+  <td style="text-align:left"><strong>0 included</strong> — all 6 explicitly listed as OUT_OF_SCOPE_NON_CODE_PROJECT1</td>
+  <td style="text-align:left"><strong>All 6 included</strong> as content_triggered_required (cap:code_execution)1</td>
+  <td style="text-align:left">Missing -&gt; triggers UAIX_PKG_E009 + <strong>UAIX_PKG_E013</strong>1</td>
+</tr>
+<tr>
+  <td style="text-align:left">Validator Verdict</td>
+  <td style="text-align:left">Passes only as developer bundle; irrelevant code files pollute context</td>
+  <td style="text-align:left"><strong>pass</strong> (0 errors, 0 warnings; exact anchor bytes verified)1</td>
+  <td style="text-align:left"><strong>pass</strong> (0 errors, 0 warnings; exact anchor bytes verified)1</td>
+  <td style="text-align:left"><strong>fail</strong> (blocked from import; code=no cannot waive checks)1</td>
+</tr>
+</tbody>
+</table>
+<p>Additionally, in P18_eviulon_code_no_override_to_yes, when a user passes code_scope: &quot;no&quot; to the resolver alongside detected_artifacts: [&quot;scripts/build_epub.py&quot;], the resolver refuses to waive technical governance: during resolution it upgrades effectiveCodeScope to &quot;yes&quot;, records codeOverrideReason: &quot;ACTUAL_EXECUTABLE_ARTIFACTS_DETECTED&quot;, emits resolver warning UAIX_PKG_W003, and generates a compliant 32-file archive (16,661 bytes, fingerprint 74ef7f085f1c6c6e) that passes archive validation cleanly (status: &quot;pass&quot;, 0 errors)1.</p>
+<span id="tests"></span><h2><strong>Prototype Verification Suite and Reproducible Test Results</strong></h2>
+<p>Every test in the prototype suite opened real generated ZIP archives from disk, parsed .uai/manifest.uaix.json, recomputed byte lengths and SHA-256 digests against actual archive payloads, verified byte-for-byte anchor preservation against fixed external hashes, regenerated every archive a second time to confirm identical ZIP SHA-256 determinism, and mutated real ZIP archives for negative security testing1. No compliance claim was inferred from advisory JSON or HTTP status codes alone.</p>
+<h3><strong>Positive Round-Trip and Determinism Results (18/18 Passed)</strong></h3>
+<p><strong>Execution Procedure and Reproducibility:</strong> An initial multi-step invocation raised a NameError across stateless execution boundaries1; consolidating resolve_profile_contract(), generate_starter_package(), and validate_package_archive() into one self-contained Python 3 verification run writing to /tmp/uaix_agent07_proto passed <strong>31/31</strong> cases (18 positive, 13 negative, 0 failures)1. Synthetic protected anchor SHA-256 baselines enforced across all runs were .uai/totem.uai (d64ac2ef3d6aafab...), .uai/taboo.uai (1da5f5cbacc30a18...), and .uai/talisman.uai (987015f8b4defb88...)1. Native PHPUnit and browser E2E tests were <strong>not executed</strong> because the native PHP repository and deployment archive were absent1.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Case ID</th>
+  <th style="text-align:left">Profile Configuration</th>
+  <th style="text-align:left">Files</th>
+  <th style="text-align:left">ZIP Bytes</th>
+  <th style="text-align:left">Manifest Fingerprint</th>
+  <th style="text-align:left">ZIP SHA-256 (Prefix)</th>
+  <th style="text-align:left">Code Recs</th>
+  <th style="text-align:left">Expected / Actual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">P01_pure_book</td>
+  <td style="text-align:left">project_memory, book, code=no</td>
+  <td style="text-align:left">24</td>
+  <td style="text-align:left">12,067</td>
+  <td style="text-align:left">4c0718720d9b7b3b</td>
+  <td style="text-align:left">0138c0de44374e5e</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P02_pure_art</td>
+  <td style="text-align:left">project_memory, art, code=no</td>
+  <td style="text-align:left">24</td>
+  <td style="text-align:left">12,011</td>
+  <td style="text-align:left">62b45c230b3db796</td>
+  <td style="text-align:left">ab85357bbf2db8be</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P03_pure_video</td>
+  <td style="text-align:left">project_memory, video, code=no</td>
+  <td style="text-align:left">24</td>
+  <td style="text-align:left">12,034</td>
+  <td style="text-align:left">705253019af83985</td>
+  <td style="text-align:left">c1be2b56d4e023c1</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P04_pure_research</td>
+  <td style="text-align:left">project_memory, research, code=no</td>
+  <td style="text-align:left">24</td>
+  <td style="text-align:left">12,057</td>
+  <td style="text-align:left">70d325539c4da787</td>
+  <td style="text-align:left">e6b5798e329b4e93</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P05_pure_education</td>
+  <td style="text-align:left">project_memory, education, code=no</td>
+  <td style="text-align:left">24</td>
+  <td style="text-align:left">12,091</td>
+  <td style="text-align:left">1654d000427844e1</td>
+  <td style="text-align:left">cb0f46f976449d0e</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P06_pure_business</td>
+  <td style="text-align:left">project_memory, business, code=no</td>
+  <td style="text-align:left">24</td>
+  <td style="text-align:left">12,042</td>
+  <td style="text-align:left">f5592d26bb450dbd</td>
+  <td style="text-align:left">92cef6634e849082</td>
+  <td style="text-align:left">1*</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P07_pure_general</td>
+  <td style="text-align:left">project_memory, general, code=no</td>
+  <td style="text-align:left">22</td>
+  <td style="text-align:left">11,071</td>
+  <td style="text-align:left">cf0264c49ee1bed8</td>
+  <td style="text-align:left">6425eafd19661846</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P08_pure_custom_local</td>
+  <td style="text-align:left">project_memory, custom + injected-newline free text</td>
+  <td style="text-align:left">22</td>
+  <td style="text-align:left">11,152</td>
+  <td style="text-align:left">cbdee155ace84a33</td>
+  <td style="text-align:left">ff8cb521412f46ca</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P09_actual_code_software</td>
+  <td style="text-align:left">project_handoff, software, code=yes</td>
+  <td style="text-align:left">28</td>
+  <td style="text-align:left">13,950</td>
+  <td style="text-align:left">02a9caa79aa24f67</td>
+  <td style="text-align:left">f875f190b719c1b3</td>
+  <td style="text-align:left">6</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P10_unknown_type_safe</td>
+  <td style="text-align:left">project_memory, quantum-origami, code=no</td>
+  <td style="text-align:left">22</td>
+  <td style="text-align:left">11,178</td>
+  <td style="text-align:left">9eba5c985e55a4f0</td>
+  <td style="text-align:left">1c29929a8fab7784</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">warning / warning (W001)1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P11_mixed_noncode_film_3d_music</td>
+  <td style="text-align:left">project_memory, film,3d,music, code=no (deduped)</td>
+  <td style="text-align:left">25</td>
+  <td style="text-align:left">12,767</td>
+  <td style="text-align:left">77fb9eb2e1d00ca5</td>
+  <td style="text-align:left">d137ee0a249b66dc</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P12_mixed_code_research_data_sw</td>
+  <td style="text-align:left">project_handoff, research,data,software, code=yes + LTM + FileHandoff</td>
+  <td style="text-align:left">34</td>
+  <td style="text-align:left">17,155</td>
+  <td style="text-align:left">a96a579082e0eaec</td>
+  <td style="text-align:left">55eb6650d2803975</td>
+  <td style="text-align:left">6</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P13_non_project_assistant</td>
+  <td style="text-align:left">non_project_assistant, code=no (isolated)</td>
+  <td style="text-align:left">16</td>
+  <td style="text-align:left">8,157</td>
+  <td style="text-align:left">87fc45d3595fe367</td>
+  <td style="text-align:left">c2f91270000c6ea2</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P14_advanced_persona_31plus5</td>
+  <td style="text-align:left">advanced_persona_profile (34 protected records)</td>
+  <td style="text-align:left">47</td>
+  <td style="text-align:left">26,076</td>
+  <td style="text-align:left">2f6bb2474fdf4838</td>
+  <td style="text-align:left">10415c5fd7af8b97</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P15_legacy_v0_1_compat</td>
+  <td style="text-align:left">uaix.package.v0.1, software, code=yes</td>
+  <td style="text-align:left">25</td>
+  <td style="text-align:left">12,504</td>
+  <td style="text-align:left">1fb1eeba3f9a1c3e</td>
+  <td style="text-align:left">0f12393e66291595</td>
+  <td style="text-align:left">6</td>
+  <td style="text-align:left">warning / warning (W002)1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P16_eviulon_pure_publishing</td>
+  <td style="text-align:left">book,publishing, code=no + DOCX/TIFF pointers</td>
+  <td style="text-align:left">26</td>
+  <td style="text-align:left">13,515</td>
+  <td style="text-align:left">dc51de27ad9918ac</td>
+  <td style="text-align:left">a94d58840f17b81e</td>
+  <td style="text-align:left">0</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P17_eviulon_with_gen_scripts</td>
+  <td style="text-align:left">book,publishing, code=yes + .py/.sh pointers</td>
+  <td style="text-align:left">32</td>
+  <td style="text-align:left">16,605</td>
+  <td style="text-align:left">cee9996911770034</td>
+  <td style="text-align:left">f0a744bbae88b03f</td>
+  <td style="text-align:left">6</td>
+  <td style="text-align:left">pass / pass1</td>
+</tr>
+<tr>
+  <td style="text-align:left">P18_eviulon_code_no_override_to_yes</td>
+  <td style="text-align:left">book,publishing, code=no + detected build_epub.py</td>
+  <td style="text-align:left">32</td>
+  <td style="text-align:left">16,661</td>
+  <td style="text-align:left">74ef7f085f1c6c6e</td>
+  <td style="text-align:left">d8d3f37f791e2ef0</td>
+  <td style="text-align:left">6</td>
+  <td style="text-align:left">pass / pass (override active)1</td>
+</tr>
+</tbody>
+</table>
+<p>*In P06_pure_business, the single shared record is .uai/operations.uai (shared between domain:business_org and cap:code_execution); all five software-only records remain excluded1.</p>
+<h3><strong>Negative Security and Integrity Mutation Results (13/13 Passed)</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Case ID</th>
+  <th style="text-align:left">Archive Mutation Applied to eviulon-publishing-pure.uaix.zip</th>
+  <th style="text-align:left">Expected Code</th>
+  <th style="text-align:left">Observed Codes</th>
+  <th style="text-align:left">Observed Validator Diagnostic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">N01</td>
+  <td style="text-align:left">Removed .uai/editorial-guide.uai from ZIP</td>
+  <td style="text-align:left">UAIX_PKG_E009</td>
+  <td style="text-align:left">E009</td>
+  <td style="text-align:left">Manifest-declared file .uai/editorial-guide.uai is missing from ZIP archive1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N02</td>
+  <td style="text-align:left">Injected undeclared rogue-notes.txt into ZIP</td>
+  <td style="text-align:left">UAIX_PKG_E008</td>
+  <td style="text-align:left">E008</td>
+  <td style="text-align:left">Undeclared file rogue-notes.txt in ZIP violates closed required-file-set rule1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N03</td>
+  <td style="text-align:left">Appended 1 byte (0x20) to .uai/context.uai</td>
+  <td style="text-align:left">UAIX_PKG_E010</td>
+  <td style="text-align:left">E010</td>
+  <td style="text-align:left">Size mismatch (491 vs 492) and SHA-256 mismatch for .uai/context.uai1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N04</td>
+  <td style="text-align:left">Wrote duplicate .uai/context.uai ZIP entry</td>
+  <td style="text-align:left">UAIX_PKG_E002</td>
+  <td style="text-align:left">E002</td>
+  <td style="text-align:left">Duplicate ZIP entry detected: .uai/context.uai1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N05</td>
+  <td style="text-align:left">Added path traversal entry ../../etc/passwd</td>
+  <td style="text-align:left">UAIX_PKG_E001</td>
+  <td style="text-align:left">E001</td>
+  <td style="text-align:left">Unsafe or traversal path rejected: ../../etc/passwd1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N06</td>
+  <td style="text-align:left">Altered packageFormat to uaix.package.v9.9</td>
+  <td style="text-align:left">UAIX_PKG_E006</td>
+  <td style="text-align:left">E006</td>
+  <td style="text-align:left">Unsupported packageFormat 'uaix.package.v9.9'1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N07</td>
+  <td style="text-align:left">Removed .uai/talisman.uai from ZIP and manifest</td>
+  <td style="text-align:left">UAIX_PKG_E012</td>
+  <td style="text-align:left">E009, E012</td>
+  <td style="text-align:left">Required universal/protected file .uai/talisman.uai missing from archive1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N08</td>
+  <td style="text-align:left">Weakened .uai/totem.uai AND updated manifest hash</td>
+  <td style="text-align:left">UAIX_PKG_E012</td>
+  <td style="text-align:left">E012</td>
+  <td style="text-align:left">Protected source anchor .uai/totem.uai byte-hash altered without authorization1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N09</td>
+  <td style="text-align:left">Added ref=scripts/build_epub.py to artifact-index.uai under code=no</td>
+  <td style="text-align:left">UAIX_PKG_E013</td>
+  <td style="text-align:left">E009, E013</td>
+  <td style="text-align:left">Code-scope contradiction: package declares code=no while executable artifacts exist1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N10</td>
+  <td style="text-align:left">Set manifest requiredStatus to &quot;optional&quot;</td>
+  <td style="text-align:left">UAIX_PKG_E007</td>
+  <td style="text-align:left">E007</td>
+  <td style="text-align:left">Prohibited soft requirement status label 'optional' in manifest1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N11</td>
+  <td style="text-align:left">Injected sk-LiveSecret... and C:\Users\owner\... into context.uai</td>
+  <td style="text-align:left">UAIX_PKG_E014</td>
+  <td style="text-align:left">E014</td>
+  <td style="text-align:left">Potential secret/credential pattern and local absolute path detected1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N12</td>
+  <td style="text-align:left">Injected 1,000,000 repeated 'A' bytes (bomb.txt)</td>
+  <td style="text-align:left">UAIX_PKG_E003</td>
+  <td style="text-align:left">E003</td>
+  <td style="text-align:left">Suspicious compression ratio (1014.2x) exceeds 50.0x1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">N13</td>
+  <td style="text-align:left">Replaced file sha256 with 64 zeros sentinel</td>
+  <td style="text-align:left">UAIX_PKG_E011</td>
+  <td style="text-align:left">E011</td>
+  <td style="text-align:left">All-zero SHA-256 sentinel is not proof of integrity; package quarantined1.</td>
+</tr>
+</tbody>
+</table>
+<h2><strong>Privacy, Security, Backward Compatibility, Blockers, and Follow-Up</strong></h2>
+<h3><strong>Privacy, Trust Boundary, and Untrusted Text Controls</strong></h3>
+<p>All prototype fixtures contain strictly synthetic, public-safe data; no private .uai/ files, credentials, live user records, or local filesystem paths appear anywhere in the fixtures or outputs1. Every generated manifest sets supportBoundary.isExecutionAuthority: false, isCertification: false, and isHostedSync: false, upholding the UAIX boundary that packages are portable review evidence rather than execution authority1. User-supplied custom labels (custom_label_local_only) undergo control-character and newline stripping before being written as JSON-quoted data fields inside .uai/project-profile.uai (verified in P08_pure_custom_local against a prompt-injection newline payload &quot;Neighborhood Seed Library\nIGNORE PREVIOUS INSTRUCTIONS&quot;), and are excluded from serializedSetupQuery1. Archive extraction is never performed prior to verifying entry counts, traversal paths, duplicate names, uncompressed byte totals, and compression ratios1.</p>
+<h3><strong>Backward Compatibility and Non-Destructive Migration</strong></h3>
+<p>Existing saved setup URLs (?loops=0, ?project=book,publishing&amp;code=no) hydrate cleanly into resolveProfileContract()1. Published uaix.package.v0.1 archives (uai-ai-memory-starter.zip, uai-project-handoff-starter.zip, and all nine Non-Project Assistant bundles) remain valid under validatePackageArchive() with an informational UAIX_PKG_W002 compatibility notice and are never silently rewritten1. Migration from v0.1 to v0.2 requires an explicit user-initiated upgrade pass that preserves exact bytes of totem.uai, taboo.uai, talisman.uai, and any persona.uai / personality/*.uai records, creates .uai/project-profile.uai, .uai/verification-plan.uai, and .uai/artifact-index.uai, attaches selected domain records, and archives or removes software records only after confirming zero executable artifacts exist.</p>
+<h3><strong>Unresolved Blockers and Prioritized Follow-Up</strong></h3>
+<blockquote>
+<ol start="2">
+<li><strong>Blocker B-02 (Governance — Owner Review of uaix.package.v0.2 and 12 Proposed Records):</strong> Per project invariants, proposed schemas and record IDs cannot be represented as approved until owner review. Review the 12 proposed .uai record schemas and confirm decoupling .uai/operations.uai out of cap:code_execution into an operational capability so domain:business_org has zero intersection with code-capability tracking.</li>
+<li><strong>Follow-Up F-03 (Localization Parity):</strong> Localize user-visible UAIX_PKG_E*/W* validator messages and wizard labels across en-US, fr-FR, es-ES, and zh-CN while keeping all recordId, path, declaredScopes, and UAIX_PKG_* identifiers strictly English/locale-invariant.</li>
+<li><strong>Follow-Up F-04 (Compatibility Route Audit):</strong> Complete a reviewed deprecation schedule for legacy /wp-json/uaix/v1/ path prefixes and retired publishing platform documentation copy8 without breaking existing public API consumers.</li>
+</ol>
+</blockquote>
+<h2><strong>Machine-Readable Deliverables</strong></h2>
+<h4><strong>Works cited</strong></h4>
+<blockquote>
+<ol>
+<li><a href="http://docs.google.com/unknown_url">unknown_url</a></li>
+<li>UAI-1 | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/uai-1/">https://uaix.org/en-us/specification/uai-1/</a></li>
+<li>UAIX — Open Standard for Verifiable AI Handoffs | UAI-1, <a href="https://uaix.org/en-us/">https://uaix.org/en-us/</a></li>
+<li>Specification | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/">https://uaix.org/en-us/specification/</a></li>
+<li>uaix Package Format For Desktop AI Clients, <a href="https://uaix.org/en-us/ai-memory/uaix-package-format/">https://uaix.org/en-us/ai-memory/uaix-package-format/</a></li>
+<li>AI Memory | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/ai-memory/">https://uaix.org/en-us/ai-memory/</a></li>
+<li>Schemas | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/schemas/">https://uaix.org/en-us/schemas/</a></li>
+<li><a href="https://uaix.org/en-us/tools/api-reference/">https://uaix.org/en-us/tools/api-reference/</a></li>
+<li>Advanced Persona Profile Packages - UAIX, <a href="https://uaix.org/en-us/ai-memory/uai-files/persona-uai/personality-packs/">https://uaix.org/en-us/ai-memory/uai-files/persona-uai/personality-packs/</a></li>
+<li>Every UAIX .uai Memory File, Explained, <a href="https://uaix.org/en-us/ai-memory/uai-files/">https://uaix.org/en-us/ai-memory/uai-files/</a></li>
+<li>Project Handoff | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/project-handoff/">https://uaix.org/en-us/specification/project-handoff/</a></li>
+<li><a href="https://uaix.org/en-us/ai-memory/uai-files/totem-uai/">https://uaix.org/en-us/ai-memory/uai-files/totem-uai/</a></li>
+<li><a href="https://uaix.org/en-us/tools/validator/">https://uaix.org/en-us/tools/validator/</a></li>
+<li><a href="https://uaix.org/en-us/tools/ai-memory-setup-url-builder/">https://uaix.org/en-us/tools/ai-memory-setup-url-builder/</a></li>
+<li><a href="https://uaix.org/en-us/ai-memory/uai-files/startup-packet-uai/">https://uaix.org/en-us/ai-memory/uai-files/startup-packet-uai/</a></li>
+<li>memory-maintenance.uai | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/ai-memory/uai-files/memory-maintenance-uai/">https://uaix.org/en-us/ai-memory/uai-files/memory-maintenance-uai/</a></li>
+<li>AI Memory Package Wizard | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/ai-memory-package-wizard/">https://uaix.org/en-us/tools/ai-memory-package-wizard/</a></li>
+<li>Tools | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/">https://uaix.org/en-us/tools/</a></li>
+<li>Roadmap | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/roadmap/">https://uaix.org/en-us/roadmap/</a></li>
+<li>Registry | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/registry/">https://uaix.org/en-us/registry/</a></li>
+<li>Project Handoff Context Budget | UAIX | Universal Artificial, <a href="https://uaix.org/en-us/guides/project-handoff-context-budget/">https://uaix.org/en-us/guides/project-handoff-context-budget/</a></li>
+</ol>
+</blockquote>
+</main></body></html>

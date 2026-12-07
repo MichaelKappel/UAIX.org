@@ -1,0 +1,44 @@
+{
+  "uai_version": "1.0",
+  "profile": "uaix.next-recursive-prompt.v1",
+  "schema_version": 1,
+  "activation_policy": {
+    "activation_rule": "Use for explainer or charter review feedback; human steering governs.",
+    "intake_precedence_rule": "Directly scan live intake and complete related new inputs before unrelated work.",
+    "regeneration_rule": "Derive this plan from current typed owners after accepted work.",
+    "next_prompt_visibility_rule": "Suggested Next Prompt includes Feature/improvement focus, Code/source changes and Automated tests/checks with concrete work or a bounded source-validation stop condition."
+  },
+  "next_loop": {
+    "objective": "Resolve concrete poster feedback.",
+    "Feature/improvement focus": "Preserve FULL VIDEO wording and click-to-load privacy.",
+    "Code/source changes": [
+      "Scan intake; read public-surface and thumbnail proof.",
+      "Edit the image/component/importer as needed; regenerate assets.",
+      "Preserve technical contracts and protected anchors."
+    ],
+    "Automated tests/checks": [
+      "Verify image hash, locale/keyboard/no-JS, responsive and Axe checks.",
+      "Check package bytes and clean source.",
+      "Without feedback or a defect, record no change and stop."
+    ],
+    "stop_condition": "Verify the correction or name the missing prerequisite.",
+    "separate_pending_work": "Human review, YouTube tracks and deployment require separate evidence.",
+    "final_response_contract": {
+      "must_include": [
+        "changed_behavior",
+        "checks_and_limits",
+        "next_detailed_suggested_prompt"
+      ]
+    }
+  },
+  "integrity": {
+    "source_of_truth": "Current typed .uai owners and source; this derived prompt grants no execution or publication authority."
+  },
+  "provenance": {
+    "derived_from": [
+      ".uai/public-surface.uai",
+      "resources/native/explainer-video.mjs",
+      "tests/Browser/explainer-video.spec.mjs"
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:artifacts-record:0.1.0",
+  "title": "Distinct source, canonical JSON and ciphertext integrity scopes",
+  "description": "Distinct source, canonical JSON and ciphertext integrity scopes",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R09"
+  ],
+  "x-uaix-support-boundary": "PROPOSED portable records and EXPERIMENTAL/REFERENCE local fixtures. No hosted runtime, cryptographic verification service, identity service, broker, or independent interoperability claim.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "proposal_version": {
+      "const": "0.1.0",
+      "type": "string"
+    },
+    "artifact_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "media_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "representation_layers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "integrity": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "algorithm": {
+            "const": "sha-256",
+            "type": "string"
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "original_bytes",
+              "canonical_json_rfc8785",
+              "ciphertext_bytes"
+            ]
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "preimage": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "algorithm",
+          "scope",
+          "size_bytes",
+          "sha256",
+          "preimage"
+        ]
+      }
+    },
+    "retrieval": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "uri": {
+            "type": "string",
+            "format": "uri"
+          },
+          "access": {
+            "type": "string",
+            "minLength": 1
+          },
+          "range_binding": {
+            "type": "string",
+            "enum": [
+              "http_rfc9110",
+              "none"
+            ]
+          },
+          "strong_etag": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "uri",
+          "access",
+          "range_binding",
+          "strong_etag"
+        ]
+      }
+    },
+    "derivations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source_artifact_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "derivative_artifact_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "attributed_to": {
+            "type": "string",
+            "minLength": 1
+          },
+          "differences": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "source_artifact_id",
+          "derivative_artifact_id",
+          "purpose",
+          "method",
+          "attributed_to",
+          "differences"
+        ]
+      }
+    },
+    "source_preservation": {
+      "const": "exact_original_bytes_within_authorized_storage",
+      "type": "string"
+    }
+  },
+  "required": [
+    "proposal_version",
+    "artifact_id",
+    "media_type",
+    "revision_id",
+    "representation_layers",
+    "integrity",
+    "retrieval",
+    "derivations",
+    "source_preservation"
+  ]
+}

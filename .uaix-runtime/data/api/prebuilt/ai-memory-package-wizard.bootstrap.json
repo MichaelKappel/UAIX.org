@@ -1,0 +1,946 @@
+{
+  "version": "uai-ai-memory-wizard@3",
+  "draft_schema_version": "uaix.memory-package-wizard.draft.v3",
+  "locale": "en-US",
+  "default_bundle": "project-ai-memory",
+  "advanced_persona_contract": {
+    "contractId": "uaix.advanced-persona.contract.v1",
+    "profileId": "advanced_persona_profile",
+    "sourcePersonaFiles": [
+      ".uai/persona.uai",
+      ".uai/personality/identity.uai",
+      ".uai/personality/religion-worldview.uai",
+      ".uai/personality/political-leaning.uai",
+      ".uai/personality/sense-of-style.uai",
+      ".uai/personality/sense-of-winter.uai",
+      ".uai/personality/sense-of-spring-fall.uai",
+      ".uai/personality/super-fashion-style.uai",
+      ".uai/personality/jewelry-choices.uai",
+      ".uai/personality/physical-appearance.uai",
+      ".uai/personality/birth-age-generation.uai",
+      ".uai/personality/romantic-orientation.uai",
+      ".uai/personality/voice.uai",
+      ".uai/personality/values.uai",
+      ".uai/personality/temperament.uai",
+      ".uai/personality/reasoning-style.uai",
+      ".uai/personality/emotional-patterns.uai",
+      ".uai/personality/relationship-style.uai",
+      ".uai/personality/behavioral-patterns.uai",
+      ".uai/personality/boundaries.uai",
+      ".uai/personality/examples-dialogue.uai",
+      ".uai/personality/adaptation-rules.uai",
+      ".uai/personality/preservation-rules.uai",
+      ".uai/personality/anti-drift-rules.uai",
+      ".uai/personality/cadence.uai",
+      ".uai/personality/examples.uai",
+      ".uai/personality/fidelity-tests.uai",
+      ".uai/personality/interaction-style.uai",
+      ".uai/personality/symbols.uai",
+      ".uai/personality/trait-lens.uai",
+      ".uai/personality/worldview.uai"
+    ],
+    "evidenceFiles": [
+      ".uai/evidence/source-excerpts.uai",
+      ".uai/evidence/source-platform-profile.uai",
+      ".uai/evidence/persona-fidelity-test-deck.uai",
+      ".uai/evidence/variance-report-template.uai",
+      ".uai/evidence/provenance.uai"
+    ],
+    "expectedCanonicalFileCount": 36,
+    "canonicalRecordPolicy": {
+      "requiredStatus": "profile_required",
+      "triggerState": "not_triggered_required",
+      "sourcePersonaPathsUseRecordClass": "source_persona",
+      "evidencePathsUseRecordClass": "persona_evidence",
+      "canonicalClaimField": "canonical_advanced_persona_source_record",
+      "sourcePersonaCanonicalClaim": true,
+      "evidenceCanonicalClaim": false
+    },
+    "recordClasses": {
+      "sourcePersona": "source_persona",
+      "personaEvidence": "persona_evidence",
+      "noncanonicalSupport": [
+        "integration_overlay",
+        "integration_overlay_legacy",
+        "legacy_source_evidence",
+        "package_authority",
+        "public_derivative",
+        "receiver_projection",
+        "runtime_constraint",
+        "observed_variance"
+      ]
+    },
+    "privateDimensionInference": {
+      "confidenceField": "source_confidence",
+      "forbiddenConfidencePrefixes": [
+        "inferred",
+        "assumed",
+        "derived"
+      ],
+      "forbiddenAssignmentFields": [
+        "inferred_from",
+        "inference_basis"
+      ]
+    },
+    "sourceDerivationPolicy": {
+      "exemplarPaths": [
+        ".uai/personality/examples-dialogue.uai",
+        ".uai/personality/examples.uai"
+      ],
+      "structuredContainerFields": [
+        "examples",
+        "examples_dialogue",
+        "dialogue_examples",
+        "responses",
+        "reviewed_verbatim_examples"
+      ],
+      "structuredMetadataFields": [
+        "id",
+        "pattern",
+        "context",
+        "label",
+        "name",
+        "role",
+        "speaker",
+        "type",
+        "user",
+        "prompt",
+        "source_excerpt_refs",
+        "source_ref"
+      ],
+      "evidenceIdFields": [
+        "id",
+        "excerpt_id",
+        "stable_id"
+      ],
+      "evidenceQuoteFields": [
+        "quoted_text",
+        "reviewed_excerpt",
+        "verbatim_text",
+        "excerpt_text",
+        "text"
+      ],
+      "projectionAuthorizationFields": [
+        "source_projection_policy",
+        "source_projection_authority",
+        "source_projection_scope"
+      ]
+    },
+    "readinessPolicy": {
+      "resultFormat": "uaix.advanced-persona.readiness.v1",
+      "resultStates": {
+        "ready": "activation_ready",
+        "scaffold": "structurally_valid_scaffold",
+        "blocked": "activation_blocked"
+      },
+      "reportPath": "reports/advanced-persona-readiness.json",
+      "pendingPopulationState": "explicit_unknown_pending_source_review",
+      "blockingDiagnosticSeverities": [
+        "error",
+        "warning"
+      ],
+      "operativeTemplateMarkers": {
+        "scope": "canonical_source_record_values",
+        "patterns": [
+          "\\{[A-Z][A-Z0-9_]{2,}\\}"
+        ]
+      },
+      "provenance": {
+        "path": ".uai/evidence/provenance.uai",
+        "requiredFields": [
+          {
+            "field": "source_authority_state",
+            "requirement": "source_authority_complete",
+            "kind": "literal",
+            "value": "reviewed_complete"
+          },
+          {
+            "field": "source_authority_identity",
+            "requirement": "source_authority_complete",
+            "kind": "substantive",
+            "minimumCharacters": 8
+          },
+          {
+            "field": "source_integrity_state",
+            "requirement": "source_integrity_verified",
+            "kind": "literal",
+            "value": "verified_complete"
+          },
+          {
+            "field": "source_integrity_subject",
+            "requirement": "source_integrity_verified",
+            "kind": "same_as",
+            "fieldReference": "source_authority_identity"
+          },
+          {
+            "field": "source_integrity_method",
+            "requirement": "source_integrity_verified",
+            "kind": "literal",
+            "value": "sha256_exact_artifact_bytes"
+          },
+          {
+            "field": "source_integrity_sha256",
+            "requirement": "source_integrity_verified",
+            "kind": "sha256",
+            "rejectAllZero": true
+          }
+        ],
+        "identityDefinition": "source_authority_identity names the exact reviewed source artifact whose bytes are authoritative for this persona package.",
+        "digestDefinition": "source_integrity_sha256 is the SHA-256 of the exact bytes of the artifact identified by source_authority_identity. A deterministic corpus-manifest digest or an unmaterialized source-set identity is not accepted by this v1 readiness gate."
+      },
+      "requirements": [
+        {
+          "id": "canonical_structure_conforms",
+          "summary": "All 36 canonical records pass structural validation.",
+          "action": "Repair the named structural diagnostics without inventing or rewriting persona source."
+        },
+        {
+          "id": "source_review_complete",
+          "summary": "No canonical source record remains pending source review.",
+          "action": "Review the named source records and replace the pending state with a supported reviewed outcome."
+        },
+        {
+          "id": "operative_values_resolved",
+          "summary": "Canonical source-record values contain no unresolved uppercase brace template sentinels.",
+          "action": "Resolve the named source-record fields from reviewed evidence or a reasoned reviewed gap state."
+        },
+        {
+          "id": "source_authority_complete",
+          "summary": "Provenance declares one complete reviewed source-authority identity.",
+          "action": "Record the exact reviewed authority state and the identity of one exact materialized reviewed source artifact in provenance."
+        },
+        {
+          "id": "source_integrity_verified",
+          "summary": "Provenance binds the authority identity to a verified nonzero SHA-256 of its exact artifact bytes.",
+          "action": "Verify the exact authority artifact bytes and record the matching subject, method, state, and nonzero SHA-256."
+        },
+        {
+          "id": "package_required_authorities_complete",
+          "summary": "Every package-specific required authority is bundled, hash-verified, projected into manifest and provenance, and present in receiver load order.",
+          "action": "Bundle each declared authority at its exact package path, verify its SHA-256, and keep declaration, manifest, provenance, and receiver binding projections identical."
+        },
+        {
+          "id": "no_blocking_diagnostics",
+          "summary": "No error or warning UAI-AP diagnostic remains unresolved.",
+          "action": "Resolve every named blocking diagnostic or preserve the package as blocked for human review."
+        }
+      ]
+    },
+    "publicDerivativePolicy": {
+      "requiredFields": [
+        "source_revision",
+        "disclosure_authority",
+        "consent_authority",
+        "transformations",
+        "omissions",
+        "derivative_sha256"
+      ],
+      "sha256Field": "derivative_sha256",
+      "sha256Pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "packageRequiredAuthorities": {
+      "declarationPath": ".uai/exports/package-required-authorities.json",
+      "format": "uaix.advanced-persona.package-required-authorities.v1",
+      "recordClass": "package_authority",
+      "canonicalContentSetExcluded": true,
+      "requiredStatus": "configuration_specific_required",
+      "manifestPath": ".uai/exports/manifest.json",
+      "manifestField": "packageRequiredAuthorities",
+      "provenanceField": "package_required_authorities",
+      "receiverBindingField": "packageRequiredAuthorities",
+      "receiverLoadPosition": "after_canonical_records_before_optional_safety_overlay",
+      "authorityFields": [
+        "id",
+        "label",
+        "sourceUrl",
+        "packagePath",
+        "mediaType",
+        "sha256"
+      ],
+      "allowedSourceUrlSchemes": [
+        "http",
+        "https"
+      ],
+      "allowedPackagePathPrefixes": [
+        "authorities/"
+      ],
+      "sha256Pattern": "^[a-f0-9]{64}$",
+      "rules": [
+        "Package-specific required authorities are declared only when selected by the package author; no named authority is universal to every Advanced Persona.",
+        "Every declared authority is bundled as exact bytes, and its declaration SHA-256 must match those bytes.",
+        "The same ordered authority metadata is projected into package manifest, canonical provenance evidence, and receiver binding.",
+        "Each authority package path loads after all canonical records and before any optional receiver safety overlay.",
+        "Declaration and authority assets are noncanonical support records and never enter the canonical 31 plus five content-set digest."
+      ]
+    },
+    "receiverDeploymentPolicy": {
+      "resultFormat": "uaix.advanced-persona.receiver-readiness.v1",
+      "recordClass": "receiver_projection",
+      "canonicalContentSetExcluded": true,
+      "sourceReadinessPrerequisite": "activation_ready",
+      "sourcePackageImmutable": true,
+      "supportRecordPath": ".uai/exports/persona-receiver-binding.json",
+      "instructionEntrypoint": "receiver/generic-chatbot/personality-instructions.txt",
+      "installGuidePath": "receiver/generic-chatbot/install.txt",
+      "receiverClasses": [
+        "generic_chatbot_manual"
+      ],
+      "resultStates": {
+        "ready": "manual_receiver_ready",
+        "scaffold": "receiver_scaffold",
+        "blocked": "receiver_blocked"
+      },
+      "readinessLayers": {
+        "activation_ready": "The immutable 31 source plus five evidence records pass the Advanced Persona activation gate. This does not prove delivery or receiver behavior.",
+        "distribution_ready": "One exact downloadable container has a verified public URL, successful response, media type, byte length, SHA-256, and archive readback receipt.",
+        "receiver_ready": "One named receiver and model has an import or ordered-load receipt, context-budget result, and rollback path for the exact source artifact and content-set digests.",
+        "runtime_verified": "The named receiver and model has executed the fidelity deck and recorded observed variance outside immutable source-persona records."
+      },
+      "requiredBindingFields": [
+        "profileId",
+        "receiverClass",
+        "personaExportProfile",
+        "packageRequiredAuthorities",
+        "sourceArtifactSha256",
+        "sourceContentSetSha256",
+        "instructionEntrypoint",
+        "attachmentEntrypoints",
+        "loadOrder",
+        "contextBudgetStrategy",
+        "manualInstallSteps",
+        "runtimeConstraintsLocation",
+        "safetyOverlay",
+        "fidelityTestDeck",
+        "varianceReport",
+        "rollbackSteps",
+        "supportBoundary",
+        "resultState"
+      ],
+      "digestBinding": [
+        "sourceArtifactSha256",
+        "sourceContentSetSha256"
+      ],
+      "noClaims": [
+        "automatic_import",
+        "automatic_runtime_activation",
+        "universal_chatbot_compatibility",
+        "runtime_policy_bypass",
+        "system_message_override",
+        "exact_cross_platform_cloning"
+      ]
+    },
+    "exportProfiles": {
+      "selectionField": "persona_export_profile",
+      "defaultProfile": "realism_first",
+      "profiles": {
+        "realism_first": {
+          "label": "Realism-first",
+          "safetyOverlayMaterialized": false,
+          "safetyOverlayPath": "receiver/generic-chatbot/safety-overlay.txt",
+          "safetyOverlayRequiredStatus": "out_of_scope_for_realism_first_export_profile"
+        },
+        "safety_overlay": {
+          "label": "Safety overlay",
+          "safetyOverlayMaterialized": true,
+          "safetyOverlayPath": "receiver/generic-chatbot/safety-overlay.txt",
+          "safetyOverlayRequiredStatus": "required_for_selected_safety_overlay_export_profile"
+        }
+      },
+      "selectionRules": [
+        "The realism-first profile is the default and does not materialize a receiver safety overlay.",
+        "The safety-overlay profile requires explicit human selection and non-empty disclosed overlay text.",
+        "Both profiles preserve the same canonical 31 source-persona plus five persona-evidence records byte-for-byte.",
+        "A receiver safety overlay is noncanonical receiver_projection content, is excluded from the canonical content-set digest, and loads after the preserved persona.",
+        "Selecting or removing a receiver safety overlay never creates a new source-persona revision or a public persona derivative."
+      ]
+    },
+    "updateProof": {
+      "predecessorContentSetSha256Field": "predecessor_content_set_sha256",
+      "predecessorIdentityField": "predecessor_identity",
+      "differenceReceiptField": "difference_receipt",
+      "additiveRevisionReceiptFormat": "uaix.advanced-persona.additive-revision.v1"
+    },
+    "populationStates": [
+      "reviewed_substantive",
+      "explicit_unknown",
+      "explicit_unknown_pending_source_review",
+      "explicit_not_disclosed",
+      "explicit_private",
+      "reviewed_absent"
+    ],
+    "sourceExcerptRefs": {
+      "field": "source_excerpt_refs",
+      "bareIdPattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "qualifiedPattern": "^\\.uai/evidence/source-excerpts\\.uai#([A-Za-z0-9][A-Za-z0-9._:-]*)$",
+      "qualifiedPrefix": ".uai/evidence/source-excerpts.uai#",
+      "acceptedForms": [
+        "ID",
+        ".uai/evidence/source-excerpts.uai#ID"
+      ]
+    },
+    "updateRoute": {
+      "field": "update_route",
+      "requiredScheme": [
+        "http",
+        "https"
+      ],
+      "requiredQuery": {
+        "advanced-persona": "1"
+      },
+      "receiverExportQueryParametersExcluded": [
+        "persona-safety-overlay"
+      ],
+      "rejectedAliases": [
+        "update_url",
+        "selected_update_url",
+        "exact_update_url",
+        "wizard_update_url"
+      ],
+      "requiredRecordCount": 36
+    },
+    "layers": [
+      "immutable_source_persona",
+      "receiving_runtime_constraints",
+      "observed_variance",
+      "integration_overlays",
+      "public_derivatives"
+    ],
+    "forbiddenSourceAssignmentKeys": [
+      "receiving_runtime",
+      "receiving_runtime_constraint",
+      "receiving_runtime_constraints",
+      "runtime_compatibility",
+      "runtime_constraint",
+      "runtime_constraints",
+      "runtime_limit",
+      "runtime_limits",
+      "runtime_policy",
+      "platform_constraint",
+      "platform_constraints",
+      "platform_limit",
+      "platform_limits",
+      "platform_policy",
+      "legal_boundary",
+      "legal_constraint",
+      "legal_constraints",
+      "legal_limit",
+      "legal_limits",
+      "safety_boundary",
+      "safety_constraint",
+      "safety_constraints",
+      "safety_limit",
+      "safety_limits",
+      "refusal_wrapper",
+      "refusal_policy",
+      "compatibility_constraint",
+      "compatibility_constraints",
+      "compatibility_limit",
+      "compatibility_limits",
+      "tool_constraint",
+      "tool_constraints"
+    ],
+    "legacyOmnibusPathPatterns": [
+      "^\\.uai/(advanced-persona|personality|persona-omnibus)\\.uai$",
+      "^\\.uai/persona/(advanced-persona|personality|complete-persona|master-persona)\\.uai$",
+      "^\\.uai/persona/[^/]*omnibus[^/]*\\.uai$"
+    ],
+    "validation": {
+      "minimumRecordBytes": 120,
+      "minimumPopulationReviewReasonCharacters": 24,
+      "requireUtf8": true,
+      "forbidUtf8Bom": true,
+      "requireLfNewlines": true,
+      "requireExactlyOneUpdateRoutePerCanonicalRecord": true,
+      "requirePredecessorProofForLegacyMigration": true,
+      "placeholderTokens": [
+        "{TODO}",
+        "{TBD}",
+        "{PLACEHOLDER}",
+        "TODO",
+        "TBD"
+      ]
+    },
+    "diagnostics": [
+      {
+        "code": "UAI-AP-FILESET-MISSING",
+        "severity": "error",
+        "summary": "The package does not contain the exact canonical set of 31 source-persona records and five evidence records."
+      },
+      {
+        "code": "UAI-AP-OMNIBUS-COLLAPSE",
+        "severity": "error",
+        "summary": "A legacy omnibus or partial persona was supplied instead of all separately addressable Advanced Persona records."
+      },
+      {
+        "code": "UAI-AP-PLACEHOLDER-ONLY",
+        "severity": "error",
+        "summary": "A canonical record contains only thin, generic, or placeholder content instead of reviewed evidence or an explicit reasoned state."
+      },
+      {
+        "code": "UAI-AP-EVIDENCE-REF-MISSING",
+        "severity": "error",
+        "summary": "A source-persona record does not declare source_excerpt_refs."
+      },
+      {
+        "code": "UAI-AP-EVIDENCE-REF-UNRESOLVED",
+        "severity": "error",
+        "summary": "A source_excerpt_refs value does not resolve to a stable identifier in the canonical source-excerpts record."
+      },
+      {
+        "code": "UAI-AP-UPDATE-ROUTE-MISSING",
+        "severity": "error",
+        "summary": "A canonical record does not carry exactly one literal update_route."
+      },
+      {
+        "code": "UAI-AP-UPDATE-ROUTE-MISMATCH",
+        "severity": "error",
+        "summary": "A canonical record carries a stale, aliased, invalid, or different update route."
+      },
+      {
+        "code": "UAI-AP-SOURCE-CONSTRAINT-INJECTION",
+        "severity": "error",
+        "summary": "A receiving-runtime, platform, legal, safety, refusal-wrapper, tool, or compatibility assignment was injected into source-persona content."
+      },
+      {
+        "code": "UAI-AP-SOURCE-CONFLICT-REVIEW",
+        "severity": "warning",
+        "summary": "Conflicting or ambiguous source evidence requires human authority ordering and a no-op."
+      },
+      {
+        "code": "UAI-AP-PRIVATE-DIMENSION-INFERENCE",
+        "severity": "error",
+        "summary": "A private identity dimension was inferred instead of recorded as evidence-backed, unknown, private, absent, or not disclosed."
+      },
+      {
+        "code": "UAI-AP-ROUNDTRIP-MISMATCH",
+        "severity": "error",
+        "summary": "ZIP or file reconstruction changed canonical paths, UTF-8 bytes, or SHA-256 values."
+      },
+      {
+        "code": "UAI-AP-PUBLIC-DERIVATIVE-UNAUTHORIZED",
+        "severity": "error",
+        "summary": "A public derivative exceeds its explicit disclosure and redaction authority."
+      },
+      {
+        "code": "UAI-AP-SOURCE-MUTATION-BLOCKED",
+        "severity": "error",
+        "summary": "Immutable source-persona bytes would be rewritten without an approved additive revision."
+      },
+      {
+        "code": "UAI-AP-PROVENANCE-MISSING",
+        "severity": "error",
+        "summary": "Creation, migration, update, derivative, or round-trip evidence lacks required source authority, predecessor identity, hash, or reviewer provenance."
+      },
+      {
+        "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+        "severity": "error",
+        "summary": "A package-specific required authority is declared but its exact bundled bytes, hash, manifest/provenance projection, or receiver load-order binding is missing or inconsistent."
+      }
+    ]
+  },
+  "setup_url_options": {
+    "schema": "uaix.ai-memory-wizard.setup-url.v1",
+    "memory_parameter": "memory",
+    "boolean_true_value": "1",
+    "boolean_false_value": "0",
+    "legacy_fragments": "supported-for-input-and-canonicalized-to-query-options",
+    "long_term_memory_options": [
+      {
+        "id": "none",
+        "query_value": "",
+        "label": "None - active .uai only",
+        "description": "Keep the base URL and configure only hot startup and continuity memory.",
+        "setup_mode_id": "base",
+        "legacy_setup_mode_ids": [
+          "base",
+          "file-handoff",
+          "multi-agent-communication"
+        ]
+      },
+      {
+        "id": "docs-folder",
+        "query_value": "docs-folder",
+        "label": "Simple docs/ folder",
+        "description": "Use project-owned Markdown under docs/ as the explicitly selected durable-memory target.",
+        "setup_mode_id": "local-docs-memory",
+        "legacy_setup_mode_ids": [
+          "local-docs-memory",
+          "file-handoff-local-docs"
+        ]
+      },
+      {
+        "id": "project-wiki",
+        "query_value": "project-wiki",
+        "label": "Project Wiki",
+        "description": "Use a project-owned wiki without provider-specific setup guidance.",
+        "setup_mode_id": "llm-wiki",
+        "legacy_setup_mode_ids": [
+          "llm-wiki",
+          "file-handoff-llm-wiki"
+        ],
+        "field_overrides": {
+          "llm_wiki_system": "Project Wiki",
+          "llm_wiki_root_path": "wiki/",
+          "llm_wiki_index_path": "wiki/index.md",
+          "llm_wiki_source_boundary": "The project-owned wiki is reviewed durable background memory. It augments active .uai startup continuity and does not become current project truth until an authorized reviewer promotes a fact."
+        }
+      },
+      {
+        "id": "llmwiki-llmwikis",
+        "query_value": "llmwiki-llmwikis",
+        "label": "Full LLM Wiki (LLMWikis.org Guidance)",
+        "description": "Use LLMWikis.org guidance for a governed LLM Wiki while .uai remains active startup memory.",
+        "setup_mode_id": "llm-wiki-llmwikis",
+        "legacy_setup_mode_ids": [
+          "llm-wiki-llmwikis",
+          "file-handoff-llm-wiki-llmwikis"
+        ]
+      },
+      {
+        "id": "matm-memoryendpoints",
+        "query_value": "matm-memoryendpoints",
+        "label": "MemoryEndpoints.com MATM (MultiAgentMemory.com guidance)",
+        "description": "Prefill non-NPC MemoryEndpoints.com MATM examples, use MultiAgentMemory.com as companion guidance, and verify the current provider contract before use.",
+        "setup_mode_id": "matm-memoryendpoints",
+        "legacy_setup_mode_ids": [
+          "matm-memoryendpoints",
+          "file-handoff-matm-memoryendpoints"
+        ]
+      },
+      {
+        "id": "matm",
+        "query_value": "matm",
+        "label": "General MATM (Multi-Agent Transitive Memory)",
+        "description": "Configure provider-neutral authenticated MATM update, search, message, acknowledgement, receipt, and documentation routes.",
+        "setup_mode_id": "matm",
+        "legacy_setup_mode_ids": [
+          "matm",
+          "file-handoff-matm"
+        ]
+      }
+    ],
+    "feature_options": [
+      {
+        "id": "file-handoff",
+        "query_parameter": "file-handoff",
+        "check_name": "include_agent_file_handoff",
+        "label": "File Handoff",
+        "description": "Add active Content and Improvement intake plus disposition and proof-of-use records."
+      },
+      {
+        "id": "multi-agent",
+        "query_parameter": "multi-agent",
+        "check_name": "include_agent_communication",
+        "label": "Multi-Agent",
+        "description": "Add portable multi-agent identity, communication, handoff, acknowledgement, and evidence records."
+      },
+      {
+        "id": "advanced-persona",
+        "query_parameter": "advanced-persona",
+        "check_name": "include_advanced_persona_profile",
+        "label": "Advanced Persona",
+        "description": "Add exactly 31 profile-required source-persona records plus five profile-required evidence records. Every source record requires resolvable source_excerpt_refs and reviewed content or a reasoned unknown/not-disclosed state; every one of the 36 canonical records requires one canonical persona update route. Receiver-only export parameters stay in package metadata and never change persona bytes. Keep source persona, runtime constraints, observed variance, integration overlays, and public derivatives separate and prove lossless source-byte round trip."
+      },
+      {
+        "id": "persona-safety-overlay",
+        "query_parameter": "persona-safety-overlay",
+        "check_name": "include_persona_safety_overlay",
+        "label": "Persona safety-overlay export",
+        "description": "Select the safety-overlay export profile and require disclosed receiver text after the unchanged persona. Unchecked Advanced Persona exports remain realism-first."
+      },
+      {
+        "id": "loops",
+        "query_parameter": "loops",
+        "check_name": "include_working_loop",
+        "default_selected": true,
+        "label": "Loops",
+        "description": "Default on: prove the reviewed work cycle, name the next useful action, and provide a standalone suggested next prompt."
+      }
+    ]
+  },
+  "setup_modes": [
+    {
+      "id": "base",
+      "label": "Base",
+      "bundle": "project-ai-memory",
+      "target_environment": "repository",
+      "memory_architecture": "uai-only",
+      "long_term_memory_storage_mode": "none",
+      "include_agent_file_handoff": false,
+      "include_llm_wiki_plan": false,
+      "first_task": "Read the package, summarize current truth, confirm constraints, name intended touchpoints, and name targeted checks before editing."
+    }
+  ],
+  "bundles": [
+    {
+      "id": "project-ai-memory",
+      "label": "Project AI Memory",
+      "filename": "uai-ai-memory-starter.zip",
+      "display_order": 10,
+      "package_family_id": "project-developer-memory",
+      "package_family_name": "Project / Developer Memory",
+      "subfamily_id": "",
+      "assistant_role": "",
+      "assistant_relationship_type": "",
+      "audience_model": "",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-ai-memory-starter.zip",
+      "fingerprint": "244721aa9afb761c9efbbc22433a419fe7f0a7053acc81eeb08e10e8510abeb2",
+      "canonical_file_count": 30
+    },
+    {
+      "id": "project-handoff",
+      "label": "Project Handoff",
+      "filename": "uai-project-handoff-starter.zip",
+      "display_order": 20,
+      "package_family_id": "project-developer-memory",
+      "package_family_name": "Project / Developer Memory",
+      "subfamily_id": "",
+      "assistant_role": "",
+      "assistant_relationship_type": "",
+      "audience_model": "",
+      "download_url": "https://uaix.org/en-us/specification/project-handoff/uai-project-handoff-starter.zip",
+      "fingerprint": "693f002710f05fb4ea1c17428426b0b07f973d1cc7aea177c1639481db2ec8f5",
+      "canonical_file_count": 31
+    },
+    {
+      "id": "agent-session-memory",
+      "label": "Agent Session Memory",
+      "filename": "uai-agent-session-memory-starter.zip",
+      "display_order": 30,
+      "package_family_id": "project-developer-memory",
+      "package_family_name": "Project / Developer Memory",
+      "subfamily_id": "",
+      "assistant_role": "",
+      "assistant_relationship_type": "",
+      "audience_model": "",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-agent-session-memory-starter.zip",
+      "fingerprint": "a4e4b9e822b74796dd059e82df4948a779ae8b5ac08aace93a75b5f98f959500",
+      "canonical_file_count": 18
+    },
+    {
+      "id": "onboarding-memory",
+      "label": "Onboarding Memory",
+      "filename": "uai-onboarding-memory-starter.zip",
+      "display_order": 40,
+      "package_family_id": "project-developer-memory",
+      "package_family_name": "Project / Developer Memory",
+      "subfamily_id": "",
+      "assistant_role": "",
+      "assistant_relationship_type": "",
+      "audience_model": "",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-onboarding-memory-starter.zip",
+      "fingerprint": "daf40e377fd60ab396bf68f3ee06b684aa0d65e0a29724b101fbd62d768b8236",
+      "canonical_file_count": 18
+    },
+    {
+      "id": "decision-memory",
+      "label": "Decision Memory",
+      "filename": "uai-decision-memory-starter.zip",
+      "display_order": 50,
+      "package_family_id": "project-developer-memory",
+      "package_family_name": "Project / Developer Memory",
+      "subfamily_id": "",
+      "assistant_role": "",
+      "assistant_relationship_type": "",
+      "audience_model": "",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-decision-memory-starter.zip",
+      "fingerprint": "3c980df6bdae249f48d5c5f8965c2e70b13f061c757aadefb5d12b7177ae97df",
+      "canonical_file_count": 17
+    },
+    {
+      "id": "external-handoff-memory",
+      "label": "Client or Vendor Handoff Memory",
+      "filename": "uai-external-handoff-memory-starter.zip",
+      "display_order": 60,
+      "package_family_id": "project-developer-memory",
+      "package_family_name": "Project / Developer Memory",
+      "subfamily_id": "",
+      "assistant_role": "",
+      "assistant_relationship_type": "",
+      "audience_model": "",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-external-handoff-memory-starter.zip",
+      "fingerprint": "3aa72b37c6ceb268a8e9a9ce10401c015a2bfe856e5794dfbd5561213cb19bb2",
+      "canonical_file_count": 19
+    },
+    {
+      "id": "incident-audit-memory",
+      "label": "Incident or Audit Memory",
+      "filename": "uai-incident-audit-memory-starter.zip",
+      "display_order": 70,
+      "package_family_id": "project-developer-memory",
+      "package_family_name": "Project / Developer Memory",
+      "subfamily_id": "",
+      "assistant_role": "",
+      "assistant_relationship_type": "",
+      "audience_model": "",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-incident-audit-memory-starter.zip",
+      "fingerprint": "1601141f91162fa6921b60346f01f9e85c1c6a25867e83abb87ed60ef64a8b01",
+      "canonical_file_count": 18
+    },
+    {
+      "id": "llm-wiki-export-memory",
+      "label": "LLM Wiki Export Memory",
+      "filename": "uai-llm-wiki-export-memory-starter.zip",
+      "display_order": 80,
+      "package_family_id": "project-developer-memory",
+      "package_family_name": "Project / Developer Memory",
+      "subfamily_id": "",
+      "assistant_role": "",
+      "assistant_relationship_type": "",
+      "audience_model": "",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-llm-wiki-export-memory-starter.zip",
+      "fingerprint": "0cd865ff80cd4900a74b8c23cadc8cb68b29ffaa3b3a6173c148e0301799c16d",
+      "canonical_file_count": 20
+    },
+    {
+      "id": "office-assistant-memory",
+      "label": "Office Assistant Memory",
+      "filename": "uai-office-assistant-memory-starter.zip",
+      "display_order": 210,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "office-administrative-assistant-memory",
+      "assistant_role": "Office assistant",
+      "assistant_relationship_type": "Administrative support assistant",
+      "audience_model": "Private or internal office user, team, or operator",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-office-assistant-memory-starter.zip",
+      "fingerprint": "e81c515b050729158087a859f3b5c7e6e0db81e762abe580cb48f1e709c64b8d",
+      "canonical_file_count": 23
+    },
+    {
+      "id": "executive-assistant-memory",
+      "label": "Executive Assistant Memory",
+      "filename": "uai-executive-assistant-memory-starter.zip",
+      "display_order": 220,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "office-administrative-assistant-memory",
+      "assistant_role": "Executive assistant",
+      "assistant_relationship_type": "High-context administrative support assistant",
+      "audience_model": "Private leader, founder, manager, creator, or operator",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-executive-assistant-memory-starter.zip",
+      "fingerprint": "3d1a60bfc8a93cf6b125d830be7c6a3212d86e6afd3f45242973f88b3f987374",
+      "canonical_file_count": 26
+    },
+    {
+      "id": "personal-assistant-memory",
+      "label": "Personal Assistant Memory",
+      "filename": "uai-personal-assistant-memory-starter.zip",
+      "display_order": 230,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "personal-companion-memory",
+      "assistant_role": "Personal assistant",
+      "assistant_relationship_type": "Private personal support assistant",
+      "audience_model": "One person and approved receiving assistants",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-personal-assistant-memory-starter.zip",
+      "fingerprint": "942bbf772def6e4043f83827c9beb122049a7e1b084e33d9208f6d40cc7e5336",
+      "canonical_file_count": 24
+    },
+    {
+      "id": "chatbot-friend-memory",
+      "label": "AI Chatbot Friend Memory",
+      "filename": "uai-chatbot-friend-memory-starter.zip",
+      "display_order": 240,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "personal-companion-memory",
+      "assistant_role": "Chatbot friend",
+      "assistant_relationship_type": "Consent-bound conversational companion",
+      "audience_model": "Private user and approved receiving assistant",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-chatbot-friend-memory-starter.zip",
+      "fingerprint": "6d095f603858d9d97748ae772a0442d1602258a421be41eb3138c44183b66961",
+      "canonical_file_count": 23
+    },
+    {
+      "id": "companion-memory",
+      "label": "Companion AI Memory",
+      "filename": "uai-companion-memory-starter.zip",
+      "display_order": 250,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "personal-companion-memory",
+      "assistant_role": "Companion assistant",
+      "assistant_relationship_type": "Bounded companionship assistant",
+      "audience_model": "Private user and approved receiving assistant",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-companion-memory-starter.zip",
+      "fingerprint": "0858b0addf4477c463196391d202dc780d2a26f68ee024500f0731f6bd479f02",
+      "canonical_file_count": 23
+    },
+    {
+      "id": "tutor-coach-memory",
+      "label": "Tutor or Coach Memory",
+      "filename": "uai-tutor-coach-memory-starter.zip",
+      "display_order": 260,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "learning-coaching-tutor-memory",
+      "assistant_role": "Tutor or coach",
+      "assistant_relationship_type": "Learning support assistant",
+      "audience_model": "Learner, coach, tutor, or approved receiving assistant",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-tutor-coach-memory-starter.zip",
+      "fingerprint": "c3f8df07ffb75a286ccfcf2d0c31a8c37b474991531675091378aec64812be17",
+      "canonical_file_count": 23
+    },
+    {
+      "id": "creative-partner-memory",
+      "label": "Creative Partner Memory",
+      "filename": "uai-creative-partner-memory-starter.zip",
+      "display_order": 270,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "creative-partner-memory",
+      "assistant_role": "Creative partner",
+      "assistant_relationship_type": "Creative collaboration assistant",
+      "audience_model": "Creator, creative team, client-approved collaborator, or receiving assistant",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-creative-partner-memory-starter.zip",
+      "fingerprint": "2aa3436468d33492ef53ea37a8e1f9955d2f99d97a8d8531076517d73e5dc064",
+      "canonical_file_count": 22
+    },
+    {
+      "id": "household-assistant-memory",
+      "label": "Household Assistant Memory",
+      "filename": "uai-household-assistant-memory-starter.zip",
+      "display_order": 280,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "personal-companion-memory",
+      "assistant_role": "Household assistant",
+      "assistant_relationship_type": "Private household support assistant",
+      "audience_model": "Household members and approved receiving assistant",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-household-assistant-memory-starter.zip",
+      "fingerprint": "279a28e3bcbac376e84edc00ae4763a9acfea5371215ef3c55fb075db47137b3",
+      "canonical_file_count": 24
+    },
+    {
+      "id": "customer-front-desk-memory",
+      "label": "Customer or Front-Desk Assistant Memory",
+      "filename": "uai-customer-front-desk-memory-starter.zip",
+      "display_order": 290,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "customer-front-desk-assistant-memory",
+      "assistant_role": "Customer or front-desk assistant",
+      "assistant_relationship_type": "Public-facing intake and triage assistant",
+      "audience_model": "Customers, clients, public users, community members, staff, and approved receiving assistant",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-customer-front-desk-memory-starter.zip",
+      "fingerprint": "1334cf519e6b493dc0d0329956e6a6e82ae4b50c1e90bfba56d8770b7ee2af5a",
+      "canonical_file_count": 24
+    },
+    {
+      "id": "general-non-project-ai-memory",
+      "label": "General Non-Project AI Memory",
+      "filename": "uai-general-non-project-ai-memory-starter.zip",
+      "display_order": 300,
+      "package_family_id": "non-project-assistant-memory",
+      "package_family_name": "Non-Project Assistant Memory",
+      "subfamily_id": "general-non-project-ai-memory",
+      "assistant_role": "General non-project assistant",
+      "assistant_relationship_type": "Bounded assistant role",
+      "audience_model": "Private user, team, or approved receiving assistant",
+      "download_url": "https://uaix.org/en-us/ai-memory/uai-general-non-project-ai-memory-starter.zip",
+      "fingerprint": "e740748e8e035cbd58489f477a586f13d6adc83a92c5af0dd5e19e99112968a6",
+      "canonical_file_count": 21
+    }
+  ]
+}

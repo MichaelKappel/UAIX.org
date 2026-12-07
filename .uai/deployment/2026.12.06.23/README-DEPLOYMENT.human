@@ -1,0 +1,19 @@
+# UAIX.org complete native root deployment — 2026.12.06.23
+
+Back up the live root, private data and hosting configuration. Extract all files including dot-directories to a clean staging document root; keep TLS, hosting rules, live private data and other services safe. Never serve the deployment ZIP itself. Preserve `.htaccess` restrictions for `.uai/`, `.uaix-runtime/`, and `docs/project-types/reports/`. Grant PHP minimum write access to `.uaix-runtime/var/cache/`; purge relevant page/CDN/OPcache. No production deployment performed.
+
+## Reviewed package intake pilot
+
+Portable skill v0.1.3 includes `scripts/reviewed_deck.py` and `references/reviewed-deck.md`. The local script verifies the exact reviewed ordinary-project final Wizard v2 ZIP and manifest inventory, exact setup URL anchors and explicit approved files. The plan identifies missing/unchanged/conflicting/preserved files. After separate authorization and a matching confirmation token, only missing files are exclusively created; existing bytes remain unchanged. Re-read final files. A different installed manifest/configuration requires separate reviewed reconciliation. No remote private-data handling, overwrite, automatic commit, full semantic validation or activation claim. Use exclusively controlled workspace; no cross-process transaction guarantee. The native Wizard still emits default archive paths, which the new pilot rejects; raw legacy starters, advanced persona and membership data require separate handling. Do not silently drop required paths. No new remote operations.
+
+## Persona verification boundary
+
+Executed the actual native model/persona record-exporter functions with synthetic form state, then the unchanged canonical validator. All 36 paths structurally pass; 31 source records pending and activationReady false. The legacy full generic persona archive includes placeholder integrity digests and binding claims, so do not merge the standalone corrected fragment and declare a full valid container. Original archives, previous corrected review fragment and source remain unchanged. Browser navigation to the local server was blocked by the environment, so no full browser-generated ZIP or actual receiver activation verified. Upstream editable source generator unavailable. No actual Eviulon data changed.
+
+## Local checks
+
+36 reviewed-deck tests, one native persona-generator fixture, 144 URL/mode parity comparisons, 31 prior local helper checks, 90 discovery checks, 88 setup MCP HTTP checks and 16 distribution/privacy checks: 406 total. All 43 typed memory hashes verified; 152 prior protected, report, Wizard code/validator and download files preserved exactly. Public sitemap: 684 entries. Local tests use synthetic fixtures, including actual native ZIP writer, real Git commit and fresh clone. Reproduction evidence is under protected `docs/project-types/reports/reviewed-package-evidence/`. Extract plugin candidate to a separate test folder; run `python test-reviewed-deck.py EXTRACTED_PLUGIN_ROOT`, `node test-native-persona-export.cjs`, `node test-url-parity.cjs`, `python test-local-review.py EXTRACTED_PLUGIN_ROOT`, `UAIX_TEST_BASE=STAGING_ORIGIN python test-discovery.py`, and `UAIX_TEST_BASE=STAGING_ORIGIN python test-setup-http.py`. Reset local staging quota between independent test suites if needed.
+
+## After deployment
+
+Check release 2026.12.06.23, public guide `/docs/project-types/reviewed-package-intake.html`, matching v0.1.3 skill download/checksum and `/memory-setup-distribution.json`, then unauthorized GET/HEAD denials for private paths. Verify actual HTTPS, proxy/logging privacy, live browser exports, canonical retention policy, complete semantic setup and platform registration independently. Plugin is an unregistered local candidate; no public directory approval or formal SDK certification. Existing setup-only MCP endpoint remains unchanged. Never upload private review archives or plans to UAIX. 

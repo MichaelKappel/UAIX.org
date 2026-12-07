@@ -1,0 +1,47 @@
+---
+uai: "1.0"
+type: matm-artifacts
+title: "MATM Artifact Interoperability"
+project: "UAIX.org"
+status: active
+---
+
+# MATM Artifact Interoperability
+
+## Exact Source And Derivatives
+
+Required for exchanged artifacts: stable identity, media type, byte length, original hash, language tag, source revision, producing activity/agent, derivation, sensitivity/access, retention and fallback limitations. Preserve original bytes. Unicode normalization, OCR, translation, text extraction and transcoding create labeled derivatives; preserve logical text order and source scripts. BCP 47 identifies language, not translation accuracy.
+
+Keep exact byte identity, semantic equivalence and model interpretation distinct. A hash validates known bytes, not meaning or provenance truth. Base64 round-trip is reversible when implemented correctly; size overhead is the issue. A content ID does not ensure retention, availability or privacy, and an ETag is not necessarily a cryptographic content hash.
+
+## Serialization And Mutation
+
+Declare the signing/canonicalization profile. RFC 8785 JCS operates on constrained JSON, preserves Unicode strings as supplied and does not mandate epoch timestamps. Reject duplicate keys, invalid surrogates and non-finite/unsupported numeric values before signing. JCS canonical JSON is not RDF graph canonicalization or semantic-equivalence proof. Use the declared timestamp datatype; do not insert integer timestamps into PROV date-time fields without an explicit compatible vocabulary.
+
+Patch operations require an exact parent/revision and atomic precondition+apply at the authoritative store. JSON Patch test alone cannot resolve distributed concurrency; Merge Patch or full replacement can fit correctly versioned scopes. Do not mandate universal replacement of serializers, PUT or merge operations.
+
+## Retrieval And Fallback
+
+Inline small bounded payloads; use authorized references for large/sensitive data. Verify destination/access, representation identity, range/content headers, total size and final digest. Resume only the same representation using validators such as If-Range when supported; a server may ignore Range and return 200. Partial bytes are not necessarily a valid PDF table or video frame; format indexes/decode context govern useful ranges.
+
+Fallbacks declare unsupported modality/language, derivative activity, expected loss and uncertainty. Recheck whether the derivative can satisfy acceptance criteria; do not treat OCR/translation as equivalent evidence or silently approve a high-consequence effect. See roadmap M08.
+
+## Evidence Routing
+
+For original wording, review decisions and primary-source corrections, use the [reviewed report map](../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md#matm-artifacts). Current UAIX source and these scoped decisions govern implementation.
+
+## Exact Preimages And Transfer Bindings
+
+Keep raw-byte digest, canonical JSON digest, comparison normalization, rendering, translation, summary and interpretation distinct. Record algorithm, representation, size and trusted expected digest. JCS preserves Unicode strings, uses defined escaping/number/key-order rules and does not prescribe timestamp formats. Binary/ciphertext hashes operate on raw bytes; canonical equality does not prove original-byte equality or authenticity.
+
+Use exact keyless registry/null/omission rules. A strong ETag need not be a hash. Pin upload bindings: tus and IETF resumable-upload drafts have distinct media/header contracts. Resume only the same representation and verify final length/digest. A host restriction is a separately attributed variance, never a silent author correction or persona rewrite.
+
+## Accessible Source-Preserving Interaction
+
+Plan semantic HTML/no-JS reading, keyboard focus/return, measured reflow, target sizing with documented exceptions, screen-reader status and device keyboard overlap tests. Prefer native editing; use grapheme segmentation where needed, preserve BiDi logical code points and avoid submission during IME composition. Grapheme segmentation is not line breaking. Preserve exact source copy/export separately from styled/translated views.
+
+Draft persistence needs explicit device/retention choices and honest save/failure status; browser storage and IME crash recovery are not absolute guarantees. Capture identity per operation and retain it on late responses. Private-room indicators, withdrawal stubs and local deletion describe verified scope only; never promise remote erasure or expose restricted originals in public DOM. Label provider restrictions from observed evidence, preserve recoverable input and avoid hidden viewpoint-based source rewriting.
+
+## Universal Project Types — Reviewed Design
+
+- **PT-09 Creative media and large artifacts:** Keep media originals external; use versioned references and digests, rights/consent and export specs; separate objective checks from aesthetic review. Do not claim media inspection when tools cannot render it. (accepted design direction; implementation pending). [Decision](../docs/project-types/integration-roadmap.html#pt-09); [Report 05 section](../docs/project-types/reports/05-creative-media/index.html#modules); [Report 05 section](../docs/project-types/reports/05-creative-media/index.html#verification); [Report 05 section](../docs/project-types/reports/05-creative-media/index.html#tool-limits); [Report 05 section](../docs/project-types/reports/05-creative-media/index.html#mixed).

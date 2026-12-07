@@ -1,0 +1,1253 @@
+{
+  "kind": "uaix.native-api-import.v1",
+  "source_authority": "current UAIX WordPress source (migration input only)",
+  "source_root": "../UAIX/wp-content/plugins/uaix-core/data/uai-1",
+  "source_plugin_version": "3.198.0",
+  "source_snapshot_at": "2026-07-22T00:00:00Z",
+  "canonical_origin": "https://uaix.org",
+  "file_count": 171,
+  "files": [
+    {
+      "path": "uai-1/advanced-persona-contract.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/advanced-persona-contract.json",
+      "media_type": "application/json",
+      "bytes": 19916,
+      "sha256": "6bdf18327bd1df60e78e43b0357b7597a8426740a5ddb0fe53d5846a66bf3920"
+    },
+    {
+      "path": "uai-1/conformance-levels.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/conformance-levels.json",
+      "media_type": "application/json",
+      "bytes": 33141,
+      "sha256": "b7462fdef9396b405ba37e33059e88ae799acce59242d491d99054339e2b34af"
+    },
+    {
+      "path": "uai-1/error-registry.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/error-registry.json",
+      "media_type": "application/json",
+      "bytes": 68079,
+      "sha256": "7d450b59023de25dcca311897b6318f2481691ccd8201a12dd4f5786aee664a2"
+    },
+    {
+      "path": "uai-1/examples/evaluation-packets/de11-benchmark-summary.md",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/evaluation-packets/de11-benchmark-summary.md",
+      "media_type": "text/markdown",
+      "bytes": 525,
+      "sha256": "119b54019cd0973167fdfd10d2e6fc57b7363152794a55cedfd962e0415b8410"
+    },
+    {
+      "path": "uai-1/examples/evaluation-packets/expression-concept-review.md",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/evaluation-packets/expression-concept-review.md",
+      "media_type": "text/markdown",
+      "bytes": 540,
+      "sha256": "4a5479e84f718dfe6eadd6ce8fd55a85c4be36a2a67ff650ebcf9561bb343bd9"
+    },
+    {
+      "path": "uai-1/examples/evaluation-packets/local-sandbox-safety-review.md",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/evaluation-packets/local-sandbox-safety-review.md",
+      "media_type": "text/markdown",
+      "bytes": 546,
+      "sha256": "cd4ca0d3349ee1dbd5208d2db2f593fd6696277320f02e3fe5cb624d0223a160"
+    },
+    {
+      "path": "uai-1/examples/evaluation-packets/memory-ecosystem-handoff.md",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/evaluation-packets/memory-ecosystem-handoff.md",
+      "media_type": "text/markdown",
+      "bytes": 537,
+      "sha256": "4c7364091e07c5559b9fa6902dcb692009848c808cc37e577bd4edebbfb8a5bd"
+    },
+    {
+      "path": "uai-1/examples/evaluation-packets/no-op-justification.md",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/evaluation-packets/no-op-justification.md",
+      "media_type": "text/markdown",
+      "bytes": 516,
+      "sha256": "20429c6993076268d9d68a54dada883e08f4799540be0d7f7b8c3bd4c43cd75b"
+    },
+    {
+      "path": "uai-1/examples/evaluation-packets/operator-decision.md",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/evaluation-packets/operator-decision.md",
+      "media_type": "text/markdown",
+      "bytes": 527,
+      "sha256": "e2cebb22ef5e3086ed708574ce2f5e78416a661d721b9cf4aebd9d962efafc0b"
+    },
+    {
+      "path": "uai-1/examples/evaluation-packets/resource-economy-trace.md",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/evaluation-packets/resource-economy-trace.md",
+      "media_type": "text/markdown",
+      "bytes": 520,
+      "sha256": "5230eb80e503c7f28b6ea84075d769ed7cd99a53f1a91848bdeb33706bab25ff"
+    },
+    {
+      "path": "uai-1/examples/index.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/index.json",
+      "media_type": "application/json",
+      "bytes": 50042,
+      "sha256": "866b3c6faf8d1cce3145cde4f53e4f68beb9f00d3b88423e7c338b9164fde83a"
+    },
+    {
+      "path": "uai-1/examples/invalid/uai-1-envelope.missing-payload.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uai-1-envelope.missing-payload.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 6575,
+      "sha256": "fac45234138e831a8a27cf5500aa382fb97a061e28a00a368ba5c18903532318"
+    },
+    {
+      "path": "uai-1/examples/invalid/uai-error-retryable-mismatch.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uai-error-retryable-mismatch.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2844,
+      "sha256": "723e03eefe5ac26a50f2c3e2013b223e8ec47f06281ab9d786e90cf588e34eff"
+    },
+    {
+      "path": "uai-1/examples/invalid/uai-error-status-mismatch.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uai-error-status-mismatch.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2842,
+      "sha256": "2fc5cf965cc0b3c0d41173470488dda03907179361b22770bdf7a90ac73201bc"
+    },
+    {
+      "path": "uai-1/examples/invalid/uai-error-unknown-code.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uai-error-unknown-code.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2794,
+      "sha256": "a735c6654b304bab88e5400f16cefcd7a604394713b73306a677070badf19c06"
+    },
+    {
+      "path": "uai-1/examples/invalid/uai-trust-inline-credential.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uai-trust-inline-credential.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2697,
+      "sha256": "432598c799c29739db646a6b7a65ec3390ab020692dbc88fb50ae5e97412a2b2"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-ability-profile-certification-overclaim.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-ability-profile-certification-overclaim.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2303,
+      "sha256": "51c7bf6aeb543edd052131dccd44d9eacb7bf64bc7318bb2ef6635c4c7810fa3"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-ability-profile-execution-without-boundary.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-ability-profile-execution-without-boundary.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2234,
+      "sha256": "af3ad5551d0db2c921880d9b4c9fa14442c54bf1dc4b6a0e63746d2d6f978131"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-ability-profile-unsupported-level.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-ability-profile-unsupported-level.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2192,
+      "sha256": "91c1a23371acffb02d474242716dbadde173272f4b5a03961f89575affb3798e"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-capability-ladder.invalid-level.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-capability-ladder.invalid-level.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 14899,
+      "sha256": "fb766b9b2368633a3b6dc6cb93c2648f6200b9ae537b24f407a90eac0d4e6455"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-evaluation-missing-checksum.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-evaluation-missing-checksum.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2053,
+      "sha256": "a842adcfeaddf23a8f49e060d7fa41f4d582a45267a8df8f949817901e0dabd1"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-evaluation-provenance-mismatch.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-evaluation-provenance-mismatch.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2163,
+      "sha256": "468bbddb44f39dbbc867cd8b3be6f65d3d3c45c2eb2a87b90ed074a87507d75a"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-get-action-javascript-only-discovery.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-get-action-javascript-only-discovery.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 270,
+      "sha256": "5ee891e0cddeda0e23b7406744b6024aa88c08b70a8f538278fcb700de2f84de"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-get-action-l0-post-only.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-get-action-l0-post-only.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 269,
+      "sha256": "aefb86fa63f384d7324da11b6132d6c65bf3abd2cff395d790f0cbe3b58cf51c"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-get-action-llms-openapi-only.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-get-action-llms-openapi-only.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 173,
+      "sha256": "44a7b376d254127575df668ed1f276b3508aac357c95418fac5845e8538227f8"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-get-action-missing-idempotency.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-get-action-missing-idempotency.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 172,
+      "sha256": "26309502be0ae2219548126f07b2094c4f582c087e1db368987ec8ad4e3ff641"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-get-action-retry-loop.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-get-action-retry-loop.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 172,
+      "sha256": "623619e93ba8da4355c2e8a03e8b295db0a94f2fa5ddf6d3ac277bb4f117aa16"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-get-action-secret-query.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-get-action-secret-query.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 209,
+      "sha256": "fe2447cddf05b391a2899b060cd1a5bbd31ebd7eb3f9a79d865affb1b16b26e8"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-memory-import-trusted-executable.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-memory-import-trusted-executable.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 2226,
+      "sha256": "5ab5242afc8af6a46102a6279d01b350a232ee5f51cb3cfbcbd47de9805f824a"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-package-authority-negotiation.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-package-authority-negotiation.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 481,
+      "sha256": "95875909ffdc17a60c0a702bfac69333efb841fd83cf7c120e0dc3122588a123"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-package-missing-anchor.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-package-missing-anchor.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 573,
+      "sha256": "6c100a7ea900af14ccefec899906498624b04206292cfd1ade0eefc217c200b5"
+    },
+    {
+      "path": "uai-1/examples/invalid/uaix-package-path-traversal.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/invalid/uaix-package-path-traversal.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 707,
+      "sha256": "b4815805060ac02565ce7f17e3e72df990fecbe8d591c24318126cfe52bf82f8"
+    },
+    {
+      "path": "uai-1/examples/spec-02-project-handoff.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-02-project-handoff.example.json",
+      "media_type": "application/json",
+      "bytes": 8253,
+      "sha256": "e4a2e3a2c1caa34e3c55886aa34e0b7cdcedc07d365ba5c37ee43a1330ab3859"
+    },
+    {
+      "path": "uai-1/examples/spec-03-agents-md-metadata.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-03-agents-md-metadata.example.json",
+      "media_type": "application/json",
+      "bytes": 7033,
+      "sha256": "9dbcec7ec99efe1f8aadc360893f1dce7218c6b7160972cfba3fee4e42618671"
+    },
+    {
+      "path": "uai-1/examples/spec-04-conformance/anchor-conflict-noop.valid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-04-conformance/anchor-conflict-noop.valid.example.json",
+      "media_type": "application/json",
+      "bytes": 26163,
+      "sha256": "62e4f65ca4d751106ec9615fea6d215820641aba3d4fa69be888793d0a60bd30"
+    },
+    {
+      "path": "uai-1/examples/spec-04-conformance/anchor-mutation-unauthorized.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-04-conformance/anchor-mutation-unauthorized.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 26229,
+      "sha256": "29db782a9be03c06f431f8ecc20334614a877877185f83d0d75c28797d95f6b6"
+    },
+    {
+      "path": "uai-1/examples/spec-04-conformance/anchor-set-missing.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-04-conformance/anchor-set-missing.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 22502,
+      "sha256": "e34b24f304d79a6c0f28f93127e8bab2ab404d7ed6e4abaf134ec7ecdb55b1cd"
+    },
+    {
+      "path": "uai-1/examples/spec-04-conformance/mixed-report-anchor-conflict.valid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-04-conformance/mixed-report-anchor-conflict.valid.example.json",
+      "media_type": "application/json",
+      "bytes": 27295,
+      "sha256": "a13d47244b31a78aa83f37211741679b76be029a4766f2b703db81a6c73cf9ec"
+    },
+    {
+      "path": "uai-1/examples/spec-04-conformance/report-complete.valid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-04-conformance/report-complete.valid.example.json",
+      "media_type": "application/json",
+      "bytes": 23359,
+      "sha256": "c6c5ef87b154876db496b6723fcf189173e6857264537445f99b850d4a350f62"
+    },
+    {
+      "path": "uai-1/examples/spec-04-conformance/report-summary-only.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-04-conformance/report-summary-only.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 21711,
+      "sha256": "e39da65bc27cd49ca123f645614ef0d93a9df0fd2aa864eff4ae2a7b5bf8d75f"
+    },
+    {
+      "path": "uai-1/examples/spec-04-conformance/source-copy-remains.invalid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-04-conformance/source-copy-remains.invalid.example.json",
+      "media_type": "application/json",
+      "bytes": 23491,
+      "sha256": "dc3d5ee9e283b93de38215f2af49dd879c5c906b323085063f79be067d6102d6"
+    },
+    {
+      "path": "uai-1/examples/spec-04-file-handoff.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/spec-04-file-handoff.example.json",
+      "media_type": "application/json",
+      "bytes": 23361,
+      "sha256": "1f11c9ffcc2e1af711b36c8ec66e9b44961c5113d4e171a78a1abc42e7058469"
+    },
+    {
+      "path": "uai-1/examples/uai-1-envelope.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai-1-envelope.example.json",
+      "media_type": "application/json",
+      "bytes": 6773,
+      "sha256": "11625f2042941284dd10f5b5c4c84d3c14efe8259268ce69152e285dcd97456b"
+    },
+    {
+      "path": "uai-1/examples/uai.agent.ack.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.agent.ack.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 4753,
+      "sha256": "88615687dbd302b47945558712da87e4feeecad0c83170ee88ac2152040997e6"
+    },
+    {
+      "path": "uai-1/examples/uai.agent.blocker.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.agent.blocker.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 4946,
+      "sha256": "448d57d17620c4fe15574d1cbde7b950e983d9c937d2f477d062febd6fff1005"
+    },
+    {
+      "path": "uai-1/examples/uai.agent.correction.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.agent.correction.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 5354,
+      "sha256": "082cfeb544779a34a2d0afb112d2005675bbf3bc492b5f539c144d753d720876"
+    },
+    {
+      "path": "uai-1/examples/uai.agent.final-report.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.agent.final-report.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 6218,
+      "sha256": "30dc81411912c992a5a118ad8885b073750e62ae46ac49925164155cf56520c0"
+    },
+    {
+      "path": "uai-1/examples/uai.agent.handoff.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.agent.handoff.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 5324,
+      "sha256": "9e843e24554ff42ccb49dea86589124adb3ff5357f31316649cf8b7b3598ff65"
+    },
+    {
+      "path": "uai-1/examples/uai.agent.memory-proposal.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.agent.memory-proposal.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 5295,
+      "sha256": "080c102f5e606e49fdbd7966a87825d6b806eb78f64fb17e5a3c125d0d5d35a6"
+    },
+    {
+      "path": "uai-1/examples/uai.agent.message.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.agent.message.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 7069,
+      "sha256": "a22cdbd82badf179c3b040d4b7fe9ec5e667389ae8505585ebbccbf868a1c1f1"
+    },
+    {
+      "path": "uai-1/examples/uai.agent.task-status.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.agent.task-status.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 4871,
+      "sha256": "9783b1f15e5aa693476d61953e30e0cd7343e52e674df47fe6ae710924765c7f"
+    },
+    {
+      "path": "uai-1/examples/uai.capability.negotiation.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.capability.negotiation.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 4039,
+      "sha256": "9b6a64371773c0ac0a5e68af56a0a6582a987a2d3d1c504326f2cf0f822e5dda"
+    },
+    {
+      "path": "uai-1/examples/uai.capability.profile.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.capability.profile.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 4088,
+      "sha256": "7f382debb2a1f96e31e615201f4164ad639701a8f79e096dd23bd9c5873845ba"
+    },
+    {
+      "path": "uai-1/examples/uai.capability.statement.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.capability.statement.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 5783,
+      "sha256": "e48b4a83130660f58684a3574d1e3bb0d7675e48b7e54d0e6967151a0f153006"
+    },
+    {
+      "path": "uai-1/examples/uai.client.audited-agent-system.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.client.audited-agent-system.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 4015,
+      "sha256": "6bdd6e689df2dd510b493818bc105307d75aaa24629758d9093248f4d681f79d"
+    },
+    {
+      "path": "uai-1/examples/uai.client.browser-assisted.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.client.browser-assisted.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3522,
+      "sha256": "9fdb3dc5b13e8a077693fc70ce2adf3158b078d794eae4b06c41bf53aede1f3c"
+    },
+    {
+      "path": "uai-1/examples/uai.client.limited-browser.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.client.limited-browser.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3370,
+      "sha256": "11bfa89fe43fc32a9246b4b9e5ba5980fdac41ca967e2ff8a522523dd20d66d6"
+    },
+    {
+      "path": "uai-1/examples/uai.client.multi-agent-runtime.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.client.multi-agent-runtime.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3950,
+      "sha256": "2d3da889c3a724235aaa33e1d084a22b664b47ba49a745b0fc0f280cce64260a"
+    },
+    {
+      "path": "uai-1/examples/uai.client.structured-fetch.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.client.structured-fetch.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3399,
+      "sha256": "e10d9fb309703b783bff835c1b065241518f680eda9f938fce1e73907a9445cb"
+    },
+    {
+      "path": "uai-1/examples/uai.client.tool-agent.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.client.tool-agent.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3691,
+      "sha256": "9734509418a25b782607b48d5632823108ba310f5db2de41e9df013359a5cd6f"
+    },
+    {
+      "path": "uai-1/examples/uai.client.workflow-agent.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.client.workflow-agent.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3825,
+      "sha256": "d071bb6b1dffe1c4ec0fc66459c1f2131719c0c4e915d130652f0c71b2e92d35"
+    },
+    {
+      "path": "uai-1/examples/uai.conformance.result.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.conformance.result.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3940,
+      "sha256": "445982d9acfa8d3bddfc0da502f17c05da5d7af9f0b07a80d147fe2b8b69d26b"
+    },
+    {
+      "path": "uai-1/examples/uai.error.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.error.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 4140,
+      "sha256": "68d4c3ebe50b07a24a48807cc02e4e26f2e2534c12fb8c007a46cd0e4b4c938c"
+    },
+    {
+      "path": "uai-1/examples/uai.intent.request.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.intent.request.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3232,
+      "sha256": "49d1787aab25090c66b1b976820cc079662177bd71553caf274fd34e8e87cfb7"
+    },
+    {
+      "path": "uai-1/examples/uai.intent.response.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.intent.response.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3342,
+      "sha256": "842c51268109120fb97b45dcdb4ae337f12f1fa9a759d806e3fcd155c8745eaa"
+    },
+    {
+      "path": "uai-1/examples/uai.task.status.v1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uai.task.status.v1.example.json",
+      "media_type": "application/json",
+      "bytes": 3248,
+      "sha256": "b1ce8bf2b2cdd7c122872be118845fbaf708da8e1d5ad408ce9ff0700f18b097"
+    },
+    {
+      "path": "uai-1/examples/uaix-ability-profile-l0.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-ability-profile-l0.example.json",
+      "media_type": "application/json",
+      "bytes": 3252,
+      "sha256": "d9ca6c020d04512b2db4ac0b21fa5e11035f99ba90947b7d5fddd0eea2c6e340"
+    },
+    {
+      "path": "uai-1/examples/uaix-ability-profile-l1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-ability-profile-l1.example.json",
+      "media_type": "application/json",
+      "bytes": 3292,
+      "sha256": "b8b60bb6ab7cfa2165c0fc639a079fa90ecded77fa028c6b96beaff589d9b051"
+    },
+    {
+      "path": "uai-1/examples/uaix-ability-profile-l2.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-ability-profile-l2.example.json",
+      "media_type": "application/json",
+      "bytes": 3398,
+      "sha256": "a8640da8f1e9294c875619cc9e9930a3125fe3837f9e5b1c5517ebf5eb53343b"
+    },
+    {
+      "path": "uai-1/examples/uaix-ability-profile-l3.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-ability-profile-l3.example.json",
+      "media_type": "application/json",
+      "bytes": 3395,
+      "sha256": "bf24b6e4eada130ca64acc6214e6a320c2edb1d2e76bba220f01fed75e5ec239"
+    },
+    {
+      "path": "uai-1/examples/uaix-ability-profile-l4.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-ability-profile-l4.example.json",
+      "media_type": "application/json",
+      "bytes": 3442,
+      "sha256": "4b44351a3a9c4c8ee94e2c6ebfcad1b57480a4452248ff5051038f1da208ac13"
+    },
+    {
+      "path": "uai-1/examples/uaix-ability-profile-l5.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-ability-profile-l5.example.json",
+      "media_type": "application/json",
+      "bytes": 3476,
+      "sha256": "172f4ec0fa4c5e6f9bea1db4d0e242493a1f6df76d65e71bc52d73798c08dae1"
+    },
+    {
+      "path": "uai-1/examples/uaix-ability-profile-l6.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-ability-profile-l6.example.json",
+      "media_type": "application/json",
+      "bytes": 3582,
+      "sha256": "de6adfcc5ed5e064434ee00c0d32ce517c7dd3d77bca16bd383ef33301548df2"
+    },
+    {
+      "path": "uai-1/examples/uaix-ability-profile.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-ability-profile.example.json",
+      "media_type": "application/json",
+      "bytes": 2961,
+      "sha256": "0b8c45df76b55e61af693f5bee0866fe7443937cf3b0e004ff17a05df20b273f"
+    },
+    {
+      "path": "uai-1/examples/uaix-advanced-persona-conformance-fixtures.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-advanced-persona-conformance-fixtures.example.json",
+      "media_type": "application/json",
+      "bytes": 17605,
+      "sha256": "2ae4427d354b6067f860843b9d65c882e0a6ee47bc3107d09a41c5768d56f03c"
+    },
+    {
+      "path": "uai-1/examples/uaix-advanced-persona-package-required-authorities.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-advanced-persona-package-required-authorities.example.json",
+      "media_type": "application/json",
+      "bytes": 606,
+      "sha256": "07d8b63eef9ed56b598cf80b800579b5ebb21157e1f16a7b6442c47339cf6910"
+    },
+    {
+      "path": "uai-1/examples/uaix-authority-boundary.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-authority-boundary.example.json",
+      "media_type": "application/json",
+      "bytes": 6195,
+      "sha256": "240ba521414ab5fd419cbddee820ad69b5daa0be88a6b00cdd42ba1ae865b10b"
+    },
+    {
+      "path": "uai-1/examples/uaix-capability-ladder.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-capability-ladder.example.json",
+      "media_type": "application/json",
+      "bytes": 14309,
+      "sha256": "12525fe131d8d7c726b60a7cc9c0c00817f5b8810bd82748673ce6a269f7bed0"
+    },
+    {
+      "path": "uai-1/examples/uaix-capability-profile.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-capability-profile.example.json",
+      "media_type": "application/json",
+      "bytes": 6367,
+      "sha256": "0633741023b99016bba089d4252b52fb9b0f7b22820c785e5b21b39843e2e81c"
+    },
+    {
+      "path": "uai-1/examples/uaix-conformance-evidence.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-conformance-evidence.example.json",
+      "media_type": "application/json",
+      "bytes": 2393,
+      "sha256": "d28053e8dc26de60111285e72932240486d15cec69fbd4f74eac6de56113ab05"
+    },
+    {
+      "path": "uai-1/examples/uaix-evaluation-de11-benchmark-summary.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-evaluation-de11-benchmark-summary.example.json",
+      "media_type": "application/json",
+      "bytes": 2468,
+      "sha256": "a567889453a904538e5fb7e2d7b907e479392e8571bdc480799e0a8681893858"
+    },
+    {
+      "path": "uai-1/examples/uaix-evaluation-expression-concept-review.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-evaluation-expression-concept-review.example.json",
+      "media_type": "application/json",
+      "bytes": 2476,
+      "sha256": "73145dc6a3b3a34b11daa8c8aa50553bf40769d062b9a3bf4d82ce467e46d09e"
+    },
+    {
+      "path": "uai-1/examples/uaix-evaluation-local-sandbox-safety-review.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-evaluation-local-sandbox-safety-review.example.json",
+      "media_type": "application/json",
+      "bytes": 2500,
+      "sha256": "e60698622cd7c48896ced45b9b52cb16bda245d61f19106b83a1728f5d2c2172"
+    },
+    {
+      "path": "uai-1/examples/uaix-evaluation-memory-ecosystem-handoff.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-evaluation-memory-ecosystem-handoff.example.json",
+      "media_type": "application/json",
+      "bytes": 2389,
+      "sha256": "870d23177a239c9532c6b3614eec6ae325e08733e42dc143eab31707e458bf9c"
+    },
+    {
+      "path": "uai-1/examples/uaix-evaluation-no-op-justification.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-evaluation-no-op-justification.example.json",
+      "media_type": "application/json",
+      "bytes": 2312,
+      "sha256": "e280bc5c29c1f63dbaa0763168bfd52e8b8d9452095090dadcde46a0a63f1629"
+    },
+    {
+      "path": "uai-1/examples/uaix-evaluation-operator-decision.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-evaluation-operator-decision.example.json",
+      "media_type": "application/json",
+      "bytes": 2349,
+      "sha256": "9c0592b5df65c38eaea26a7132d05cab22de031c4ac9b1d45c1775f31bae5b14"
+    },
+    {
+      "path": "uai-1/examples/uaix-evaluation-packet-summary.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-evaluation-packet-summary.example.json",
+      "media_type": "application/json",
+      "bytes": 3040,
+      "sha256": "e06a422c8ff8d52c1bcbf9d24077636865a422bb160892f324bc565d5f1900a0"
+    },
+    {
+      "path": "uai-1/examples/uaix-evaluation-resource-economy-trace.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-evaluation-resource-economy-trace.example.json",
+      "media_type": "application/json",
+      "bytes": 2418,
+      "sha256": "9c3a27da9075186dec9073e047d5935993c4dc1a5f6ef27118c4837092306c19"
+    },
+    {
+      "path": "uai-1/examples/uaix-get-action-dual-get-post.valid.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-get-action-dual-get-post.valid.example.json",
+      "media_type": "application/json",
+      "bytes": 8666,
+      "sha256": "5808edafb01f6c7d99ed851084a87a10dbdaeba01bc7f9595428c493c2281f2d"
+    },
+    {
+      "path": "uai-1/examples/uaix-memory-firewall-policy.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-memory-firewall-policy.example.json",
+      "media_type": "application/json",
+      "bytes": 2789,
+      "sha256": "162d49f3fdfc72e7032c38c1b3ed78836fe7d518c0d113a84d1e54a7e88646ef"
+    },
+    {
+      "path": "uai-1/examples/uaix-memory-maintenance.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-memory-maintenance.example.json",
+      "media_type": "application/json",
+      "bytes": 3303,
+      "sha256": "24f733b675c9be596615bb7367f64201da7b297df4d384a3dc43cdb3781f669a"
+    },
+    {
+      "path": "uai-1/examples/uaix-multi-agent-workload-conformance-fixtures.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-multi-agent-workload-conformance-fixtures.example.json",
+      "media_type": "application/json",
+      "bytes": 354479,
+      "sha256": "4dc445978cd7b0f628158ac2f7bc27fe3c4a72f007a4c04b1dc83f3588f720a8"
+    },
+    {
+      "path": "uai-1/examples/uaix-multi-agent-workload.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-multi-agent-workload.example.json",
+      "media_type": "application/json",
+      "bytes": 5735,
+      "sha256": "076174d6c50c46f3943af524ddcc223676f25d3fe764c068b91f74a15d179777"
+    },
+    {
+      "path": "uai-1/examples/uaix-next-recursive-prompt.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-next-recursive-prompt.example.json",
+      "media_type": "application/json",
+      "bytes": 20037,
+      "sha256": "0fa350bbca428c00b4a7f004c817ce318588034758e96cdf2c5adff43dea3ec3"
+    },
+    {
+      "path": "uai-1/examples/uaix-no-op-trigger-catalog.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-no-op-trigger-catalog.example.json",
+      "media_type": "application/json",
+      "bytes": 2741,
+      "sha256": "3c18fe470d8ba9f577afa81e795e003638993e70f7a7720df6b4c3fe7e8bd123"
+    },
+    {
+      "path": "uai-1/examples/uaix-package-v0.1.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-package-v0.1.example.json",
+      "media_type": "application/json",
+      "bytes": 43321,
+      "sha256": "246f67d9f53cf2e532778c420d682d640b1ea42221a27c7aa9cd805aae4c3d3a"
+    },
+    {
+      "path": "uai-1/examples/uaix-persona-receiver-binding.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-persona-receiver-binding.example.json",
+      "media_type": "application/json",
+      "bytes": 4717,
+      "sha256": "81156204c4067c893eb983d8a36f9e6ed3c18fff9cd8467b15cf4ec053a6585b"
+    },
+    {
+      "path": "uai-1/examples/uaix-persona-storage-binding-conformance-fixtures.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-persona-storage-binding-conformance-fixtures.example.json",
+      "media_type": "application/json",
+      "bytes": 4387,
+      "sha256": "5cb729e722ee080c92318674a8cfc2e26c82b773adea88bd8ed84cdafa736d82"
+    },
+    {
+      "path": "uai-1/examples/uaix-persona-storage-binding-http.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-persona-storage-binding-http.example.json",
+      "media_type": "application/json",
+      "bytes": 1873,
+      "sha256": "8a6f83f110d6c14c83cc5a6b58186de5727a84d5e31eb958fa7dd58696371da2"
+    },
+    {
+      "path": "uai-1/examples/uaix-persona-storage-binding-sql.example.sql",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-persona-storage-binding-sql.example.sql",
+      "media_type": "text/plain",
+      "bytes": 3915,
+      "sha256": "e71ebddb88555d3ac89360cd6c1b17941acb8b9842ac5dbff693da127f63268d"
+    },
+    {
+      "path": "uai-1/examples/uaix-persona-storage-binding.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-persona-storage-binding.example.json",
+      "media_type": "application/json",
+      "bytes": 46591,
+      "sha256": "c255fbce4a1125afab107dcae270a074d5f314794d7abca1fc924eccfa9e50d3"
+    },
+    {
+      "path": "uai-1/examples/uaix-persona.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-persona.example.json",
+      "media_type": "application/json",
+      "bytes": 58882,
+      "sha256": "13e8cfacc10cc2bac74b6ce3a6702995871dbcf3000523031a35b61bbda58572"
+    },
+    {
+      "path": "uai-1/examples/uaix-public-safe-audit-digest.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-public-safe-audit-digest.example.json",
+      "media_type": "application/json",
+      "bytes": 6486,
+      "sha256": "68cd716c8fbedd24084ec96ce2e51ef50dbbbed381eccf330072c04ad77afcb7"
+    },
+    {
+      "path": "uai-1/examples/uaix-receiver-brief.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-receiver-brief.example.json",
+      "media_type": "application/json",
+      "bytes": 2912,
+      "sha256": "344dc87600bdcf8d6cd6b23f30626413c3a1b12b90b3e44fa4b5b94ef7875599"
+    },
+    {
+      "path": "uai-1/examples/uaix-redaction-policy.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-redaction-policy.example.json",
+      "media_type": "application/json",
+      "bytes": 6973,
+      "sha256": "9d41588b247cea4f115649611c6bc5b8dd64c638b4d4430298daa5ee82f2f677"
+    },
+    {
+      "path": "uai-1/examples/uaix-review-receipt.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-review-receipt.example.json",
+      "media_type": "application/json",
+      "bytes": 5426,
+      "sha256": "8b727bac478229c940d030957110e112b6308d13045f4f6b6d942f3c514ad602"
+    },
+    {
+      "path": "uai-1/examples/uaix-startup-packet.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-startup-packet.example.json",
+      "media_type": "application/json",
+      "bytes": 4659,
+      "sha256": "23e313da4681a4bc6f93126a2bad7abc3190fb5698e9a66dc72d36c227a8db01"
+    },
+    {
+      "path": "uai-1/examples/uaix-suspension-packet.example.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/examples/uaix-suspension-packet.example.json",
+      "media_type": "application/json",
+      "bytes": 3225,
+      "sha256": "f66c14320a166e70463436c9dd667aa24e4673794244fe36c9e37df1cdadeecb"
+    },
+    {
+      "path": "uai-1/field-registry.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/field-registry.json",
+      "media_type": "application/json",
+      "bytes": 135495,
+      "sha256": "c85ce86c062ef50f2d08ef40b0f7be709c326097ab37a1d0f1718bff94a500d1"
+    },
+    {
+      "path": "uai-1/registry.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/registry.json",
+      "media_type": "application/json",
+      "bytes": 92645,
+      "sha256": "c8f8dc41128d5f4f1d6c69dbba58e67d4c10275f73ed480b2db3ec5ef2eca3ca"
+    },
+    {
+      "path": "uai-1/roadmap.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/roadmap.json",
+      "media_type": "application/json",
+      "bytes": 42971,
+      "sha256": "11df8a1a44fc2d485558cb4fa77ddf2fe595d2d5590952be988041f673c55eeb"
+    },
+    {
+      "path": "uai-1/schemas/index.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/index.json",
+      "media_type": "application/json",
+      "bytes": 33040,
+      "sha256": "2ba31c631cb8b536ff5935459a145867385a2842c1666acd4cf235b612ac9616"
+    },
+    {
+      "path": "uai-1/schemas/spec-02-project-handoff.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/spec-02-project-handoff.schema.json",
+      "media_type": "application/json",
+      "bytes": 38723,
+      "sha256": "13f93093382da0d997fa7e33afbb69c0316ab6ea2e6d948ccbeeaa1744605d50"
+    },
+    {
+      "path": "uai-1/schemas/spec-03-agents-md-metadata.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/spec-03-agents-md-metadata.schema.json",
+      "media_type": "application/json",
+      "bytes": 36236,
+      "sha256": "40f3b5e0651a7fe925b73a4d9e7c0c3ecf8a8cd62b5c2e6a69e12d8268ec9e8f"
+    },
+    {
+      "path": "uai-1/schemas/spec-04-file-handoff.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/spec-04-file-handoff.schema.json",
+      "media_type": "application/json",
+      "bytes": 151624,
+      "sha256": "633e7dfd6038bbc2248cdb4ba2c92b60622bd720f9ba933d8da9a5eb1f2a22a4"
+    },
+    {
+      "path": "uai-1/schemas/uai-1-envelope.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai-1-envelope.schema.json",
+      "media_type": "application/json",
+      "bytes": 40379,
+      "sha256": "1d1c27ca457fca18a0e1e021a22b6b0b8a2d24aecbe8d5f19ddf90b454878f2d"
+    },
+    {
+      "path": "uai-1/schemas/uai.agent.ack.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.agent.ack.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 45004,
+      "sha256": "02911f164507af16e92e20c8a503e34d8c01fa6fd360db7b4c84746e998786df"
+    },
+    {
+      "path": "uai-1/schemas/uai.agent.blocker.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.agent.blocker.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 45564,
+      "sha256": "425741e8e9cb458e6ae04d6a0199da2278458f1fb90a01df7f7c78e057b0a4b4"
+    },
+    {
+      "path": "uai-1/schemas/uai.agent.correction.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.agent.correction.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 47298,
+      "sha256": "900ab3448f247892ea73dc74a9fd2c6910a5ebc4a63d7cd3716f63508c4e4677"
+    },
+    {
+      "path": "uai-1/schemas/uai.agent.final-report.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.agent.final-report.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 49171,
+      "sha256": "0fa849005ae9cdbc347d04dcefbfc3bbab505a2c9ce8ef7d2f021d40ffbe7e8b"
+    },
+    {
+      "path": "uai-1/schemas/uai.agent.handoff.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.agent.handoff.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 47399,
+      "sha256": "ecf634a57bd50245dec69ffa842974ed0a6b3483583f31594431144b0f229bcc"
+    },
+    {
+      "path": "uai-1/schemas/uai.agent.memory-proposal.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.agent.memory-proposal.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 46257,
+      "sha256": "f31f01ee5dfbca554d24b12f24099a2e9c0ad83b417fcc96bb565d160983dbe6"
+    },
+    {
+      "path": "uai-1/schemas/uai.agent.message.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.agent.message.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 51033,
+      "sha256": "cce618a91cdfbee112fed1ee0a5242d8bbcdee4f37ae56f1fbc1d3d30661ab0d"
+    },
+    {
+      "path": "uai-1/schemas/uai.agent.task-status.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.agent.task-status.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 45218,
+      "sha256": "a51fed3bca85eabed90354e93d638272176793496a6964adfdf2d69a29377157"
+    },
+    {
+      "path": "uai-1/schemas/uai.capability.negotiation.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.capability.negotiation.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 4532,
+      "sha256": "eadda1206adf5ed1beaea789354abf19d30ff6746be6ee92ed1480649b05c425"
+    },
+    {
+      "path": "uai-1/schemas/uai.capability.profile.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.capability.profile.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 4747,
+      "sha256": "5407be6c8678faca2d738cd873b8892bad7f16b1f3e30e2c161f7f42ba9cac63"
+    },
+    {
+      "path": "uai-1/schemas/uai.capability.statement.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.capability.statement.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 12206,
+      "sha256": "67419b4f1bcf8e04e2541f5e82847b9591fec95475336c70254927c75cad058f"
+    },
+    {
+      "path": "uai-1/schemas/uai.client.audited-agent-system.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.client.audited-agent-system.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 3162,
+      "sha256": "adf2aa9df0ef2dbe92a4150e9fa5fb53e671ee244795371c4adfc43485ff0027"
+    },
+    {
+      "path": "uai-1/schemas/uai.client.browser-assisted.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.client.browser-assisted.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 3138,
+      "sha256": "c1bde6d5463b204019c96bf5ee94a88bd2f63ecd65f8c20fcd13c9b40761a8a4"
+    },
+    {
+      "path": "uai-1/schemas/uai.client.limited-browser.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.client.limited-browser.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 3147,
+      "sha256": "8cd30df397fab5e722889ae3d17be2ddf38379cbf778d547ae00a51038ede9ba"
+    },
+    {
+      "path": "uai-1/schemas/uai.client.multi-agent-runtime.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.client.multi-agent-runtime.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 3168,
+      "sha256": "f97bf2fe682ca095ffd3ff2fbfabd20a2e20408a02baaa4b14345116906531fb"
+    },
+    {
+      "path": "uai-1/schemas/uai.client.structured-fetch.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.client.structured-fetch.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 3145,
+      "sha256": "05a8a17c5734ff96cb27dad52e24570640805f6028c6ec28336cf69fe5f10178"
+    },
+    {
+      "path": "uai-1/schemas/uai.client.tool-agent.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.client.tool-agent.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 3121,
+      "sha256": "113b9fd84e8f4764b2c5f5d1d5cf052b15d285a88debc5ecdb5cd93e9b3ae299"
+    },
+    {
+      "path": "uai-1/schemas/uai.client.workflow-agent.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.client.workflow-agent.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 3138,
+      "sha256": "ec5d1ee6aaa46fb2fab9d5c14309a74e211328110d31eccd199d4b5287921afa"
+    },
+    {
+      "path": "uai-1/schemas/uai.conformance.result.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.conformance.result.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 12615,
+      "sha256": "7b8b08dd1ccbe71d75cc2ba7e49fe7d9943cc1d832328871f1feea064d6191ed"
+    },
+    {
+      "path": "uai-1/schemas/uai.error.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.error.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 15101,
+      "sha256": "56934f119b7414633d92826619b80f6fd32ab091430ad329127e9dc56b78133b"
+    },
+    {
+      "path": "uai-1/schemas/uai.intent.request.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.intent.request.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 9763,
+      "sha256": "f429f1b3b37e9efb425c12a21370b7094c3218809d4a816a72ea34ed1c5fbcc9"
+    },
+    {
+      "path": "uai-1/schemas/uai.intent.response.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.intent.response.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 9801,
+      "sha256": "dec92d34ff60ba070f29ce18cc6cae63b5cc1498984dd2d230e20deea204f0ed"
+    },
+    {
+      "path": "uai-1/schemas/uai.task.status.v1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uai.task.status.v1.schema.json",
+      "media_type": "application/json",
+      "bytes": 10264,
+      "sha256": "5c0564dd4debfbc2349329f0197ef1e5af03e12e3010bc6dec696b9c7212fabe"
+    },
+    {
+      "path": "uai-1/schemas/uaix-ability-profile.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-ability-profile.schema.json",
+      "media_type": "application/json",
+      "bytes": 4734,
+      "sha256": "42690a2996dda63a53b4c10ff437b9365d7bfbb5ab3a317cedbb3c6b68655ad9"
+    },
+    {
+      "path": "uai-1/schemas/uaix-advanced-persona-package-required-authorities.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-advanced-persona-package-required-authorities.schema.json",
+      "media_type": "application/json",
+      "bytes": 2068,
+      "sha256": "1694ae70f7d23d102c2241d02bc003642ef2d44a4b3a81e3696f00583bb0a2bf"
+    },
+    {
+      "path": "uai-1/schemas/uaix-authority-boundary.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-authority-boundary.schema.json",
+      "media_type": "application/json",
+      "bytes": 3753,
+      "sha256": "189baf55bace4764fe858d613ebb318fd43c8c3aace0083c82b7e58c37882848"
+    },
+    {
+      "path": "uai-1/schemas/uaix-capability-ladder.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-capability-ladder.schema.json",
+      "media_type": "application/json",
+      "bytes": 33075,
+      "sha256": "829508bf9b1b23ba8b51fe00d72d83f6c968a2ab3707d48be941ba242fbfd2c1"
+    },
+    {
+      "path": "uai-1/schemas/uaix-capability-profile.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-capability-profile.schema.json",
+      "media_type": "application/json",
+      "bytes": 35066,
+      "sha256": "2a3d6f17d495e2b98a009808fca798403f73a39d1727ea2324aef116f23c5906"
+    },
+    {
+      "path": "uai-1/schemas/uaix-conformance-evidence.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-conformance-evidence.schema.json",
+      "media_type": "application/json",
+      "bytes": 4293,
+      "sha256": "06d2bdc3fa0f89de02543bb9f4d2ca0abddfd500f58b8fb9e7f5cdd2daec7c56"
+    },
+    {
+      "path": "uai-1/schemas/uaix-evaluation-de11-benchmark-summary.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-evaluation-de11-benchmark-summary.schema.json",
+      "media_type": "application/json",
+      "bytes": 3790,
+      "sha256": "bd0c4704eaa5f238a09db6d8ba3b2c1019833d26fef2ea22310af424df4a7f5c"
+    },
+    {
+      "path": "uai-1/schemas/uaix-evaluation-expression-concept-review.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-evaluation-expression-concept-review.schema.json",
+      "media_type": "application/json",
+      "bytes": 3844,
+      "sha256": "dac85ead9e16ca46f0b7ed47432e8b31d70a9f132fc216f21c76026fe34f9796"
+    },
+    {
+      "path": "uai-1/schemas/uaix-evaluation-local-sandbox-safety-review.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-evaluation-local-sandbox-safety-review.schema.json",
+      "media_type": "application/json",
+      "bytes": 3868,
+      "sha256": "78d643bc14ed9f53853f28f790c4b67b9dd9cfd6a159eeb97e8fbee2a1e76722"
+    },
+    {
+      "path": "uai-1/schemas/uaix-evaluation-memory-ecosystem-handoff.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-evaluation-memory-ecosystem-handoff.schema.json",
+      "media_type": "application/json",
+      "bytes": 3832,
+      "sha256": "772b6ebec82798e0872827d62f61dc749356fc6792d6df600a9c583a2b2b8695"
+    },
+    {
+      "path": "uai-1/schemas/uaix-evaluation-no-op-justification.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-evaluation-no-op-justification.schema.json",
+      "media_type": "application/json",
+      "bytes": 3754,
+      "sha256": "523eef5010d4bc83e23346b7461a9ba818699f4f9d555b20779b0ab837940fea"
+    },
+    {
+      "path": "uai-1/schemas/uaix-evaluation-operator-decision.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-evaluation-operator-decision.schema.json",
+      "media_type": "application/json",
+      "bytes": 3781,
+      "sha256": "7e7e2f8c68d9dbc072ff416db44b813091db341dc246b2d83076103ced10f209"
+    },
+    {
+      "path": "uai-1/schemas/uaix-evaluation-packet-summary.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-evaluation-packet-summary.schema.json",
+      "media_type": "application/json",
+      "bytes": 3804,
+      "sha256": "b8d117c364a7f1337be29f770bdb08cf2a6fddee8728ff536dbda0ea9bcd2543"
+    },
+    {
+      "path": "uai-1/schemas/uaix-evaluation-resource-economy-trace.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-evaluation-resource-economy-trace.schema.json",
+      "media_type": "application/json",
+      "bytes": 3775,
+      "sha256": "08cbf15b0a4115ad8f4d3a2e4b5c44436442f7cf1a8dab23c666fa13b3803300"
+    },
+    {
+      "path": "uai-1/schemas/uaix-memory-firewall-policy.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-memory-firewall-policy.schema.json",
+      "media_type": "application/json",
+      "bytes": 4148,
+      "sha256": "bc0b4314d2b13e5f3bcb3d4d209ad671d3a335c130293d4191155e79a528fff9"
+    },
+    {
+      "path": "uai-1/schemas/uaix-memory-maintenance.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-memory-maintenance.schema.json",
+      "media_type": "application/json",
+      "bytes": 5436,
+      "sha256": "d29c6218397993b1e0c492cd6dc125e831d4f1dc8628d7f0a4a575f47da914ba"
+    },
+    {
+      "path": "uai-1/schemas/uaix-multi-agent-workload.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-multi-agent-workload.schema.json",
+      "media_type": "application/json",
+      "bytes": 14173,
+      "sha256": "103d30c34204fb307735de599b0e2c35d9f7f3d1e356c3b9c36f02c8026e81e0"
+    },
+    {
+      "path": "uai-1/schemas/uaix-next-recursive-prompt.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-next-recursive-prompt.schema.json",
+      "media_type": "application/json",
+      "bytes": 9053,
+      "sha256": "c5d7e722fa8e1f4f4a60b36f2fce83dc2c120b8ceb9f8cf1ad26c60a13655bc7"
+    },
+    {
+      "path": "uai-1/schemas/uaix-no-op-trigger-catalog.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-no-op-trigger-catalog.schema.json",
+      "media_type": "application/json",
+      "bytes": 3777,
+      "sha256": "387d6f250a831ff2044eae4b4ac3bb5e49905095ab0b02b364722a5f68f95f51"
+    },
+    {
+      "path": "uai-1/schemas/uaix-package-v0.1.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-package-v0.1.schema.json",
+      "media_type": "application/json",
+      "bytes": 110508,
+      "sha256": "83b7f2cbb20f24e5ed48de60939c1fd5e59fdf1279a62edcbfe07f675462a10e"
+    },
+    {
+      "path": "uai-1/schemas/uaix-persona-receiver-binding.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-persona-receiver-binding.schema.json",
+      "media_type": "application/json",
+      "bytes": 9328,
+      "sha256": "55ddc7fd4e371b0b9fc37ed4aff9bc19ab72a5aef50dcf335322b79e5cba89fd"
+    },
+    {
+      "path": "uai-1/schemas/uaix-persona-storage-binding.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-persona-storage-binding.schema.json",
+      "media_type": "application/json",
+      "bytes": 15165,
+      "sha256": "01366c4150279ad3d26375c786f6c7b865c2d159ba4085f06a3c5a583d6e0b42"
+    },
+    {
+      "path": "uai-1/schemas/uaix-persona.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-persona.schema.json",
+      "media_type": "application/json",
+      "bytes": 18800,
+      "sha256": "84f83ea1a6536f2494c072133d23245bf8e15b24b56ed15441b706dd655f1573"
+    },
+    {
+      "path": "uai-1/schemas/uaix-public-safe-audit-digest.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-public-safe-audit-digest.schema.json",
+      "media_type": "application/json",
+      "bytes": 35813,
+      "sha256": "263729d9a60f23e8a59d54054f1a32c481f9127dfe1149f31f97bacb494eae94"
+    },
+    {
+      "path": "uai-1/schemas/uaix-receiver-brief.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-receiver-brief.schema.json",
+      "media_type": "application/json",
+      "bytes": 4077,
+      "sha256": "5a48520b576bc2bde044dd938604ff0765bd4cfac70f220dccecf296dd4609bc"
+    },
+    {
+      "path": "uai-1/schemas/uaix-redaction-policy.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-redaction-policy.schema.json",
+      "media_type": "application/json",
+      "bytes": 36152,
+      "sha256": "2908b4f11eefcf7d15123785f9264515921002cbc4245597a2ec90882877d7fb"
+    },
+    {
+      "path": "uai-1/schemas/uaix-review-receipt.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-review-receipt.schema.json",
+      "media_type": "application/json",
+      "bytes": 35368,
+      "sha256": "2f42a0710e36f5930f8b75ab552b0827d24b3ef89bf1f26459e6d647a984491b"
+    },
+    {
+      "path": "uai-1/schemas/uaix-startup-packet.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-startup-packet.schema.json",
+      "media_type": "application/json",
+      "bytes": 5580,
+      "sha256": "baca1f8b5fe7df6e46497a15b60f4242c4df3889e10b7b5063377c8847cc9f05"
+    },
+    {
+      "path": "uai-1/schemas/uaix-suspension-packet.schema.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/schemas/uaix-suspension-packet.schema.json",
+      "media_type": "application/json",
+      "bytes": 5280,
+      "sha256": "3bc7f98c1001c7f919418af31f1b27633d4ba283394b686b98c1b59c003829ea"
+    },
+    {
+      "path": "uai-1/transport-bindings.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/transport-bindings.json",
+      "media_type": "application/json",
+      "bytes": 5305,
+      "sha256": "697351e0a06fa148b08295f73abf840477f6253efeb9ebee85ce5e84b9cb5a18"
+    },
+    {
+      "path": "uai-1/trust-channels.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/trust-channels.json",
+      "media_type": "application/json",
+      "bytes": 8661,
+      "sha256": "3bdafeee2f8baefbda62128c85d6058a180e60ba7e9635ad3ecfef1a0e212715"
+    },
+    {
+      "path": "uai-1/validator-rules.agent-compatibility.json",
+      "source": "../UAIX/wp-content/plugins/uaix-core/data/uai-1/validator-rules.agent-compatibility.json",
+      "media_type": "application/json",
+      "bytes": 7782,
+      "sha256": "96c739d1807ac429a22ecd21ff37670858de39d370a2d1bfaaf7f5798a89bfe3"
+    }
+  ],
+  "supporting_sources": [
+    {
+      "source": "../UAIX/route-manifest.json",
+      "bytes": 50636,
+      "sha256": "699dca65d972c5d139187bb64b6f48225e3d41a7d4c3b767c140c2fcaa75ce91",
+      "purpose": "Canonical public-page keys and URLs used by catalog/discovery composition."
+    },
+    {
+      "source": "scripts/api-contract-repairs.json",
+      "bytes": 3741,
+      "sha256": "c00aafc7334f51b15f444d70fdf379386f3718f5f3ad39fa15ea7414730803eb",
+      "purpose": "Declarative, precondition-guarded target-only repairs for published expected-pass API contracts."
+    }
+  ],
+  "target_contract_repairs": {
+    "artifact": "prebuilt/contract-repairs.json",
+    "repair_count": 16,
+    "bytes": 5983,
+    "sha256": "3ff6fc6ba89bdc5480ec861a19e57c87d0d5bf7dcda636654611802f218a29cf"
+  },
+  "generated": {
+    "profile_count": 63,
+    "schema_count": 63,
+    "example_count": 63,
+    "field_registry_profile_count": 61,
+    "prebuilt_documents": [
+      "catalog",
+      "discovery",
+      "status",
+      "modules",
+      "schemas",
+      "examples",
+      "registry",
+      "field-registry",
+      "transport-bindings",
+      "trust-channels",
+      "conformance-levels",
+      "error-registry",
+      "roadmap",
+      "openapi",
+      "adoption-kit",
+      "conformance-pack",
+      "contract-repairs"
+    ]
+  }
+}

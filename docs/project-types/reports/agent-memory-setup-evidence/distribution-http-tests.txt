@@ -1,0 +1,9 @@
+PASS private deny /docs/project-types/reports/agent-memory-setup-research.md
+PASS private deny /docs/project-types/reports/agent-memory-setup-brief.md
+PASS private deny /docs/project-types/reports/agent-memory-setup-evidence/local-review-tests.txt
+PASS private deny /.uai/index.uai
+PASS public skill exact bytes
+PASS public JSON exact bytes memory-setup-contract.json
+PASS public JSON exact bytes memory-setup-distribution.json
+PASS public JSON exact bytes public-operations.json
+TOTAL 8

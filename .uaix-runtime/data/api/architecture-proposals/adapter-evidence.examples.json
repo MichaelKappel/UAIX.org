@@ -1,0 +1,42 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:adapter-evidence:0.1.0",
+  "examples": [
+    {
+      "id": "R15-native-integer-id",
+      "record": {
+        "profile": "uaix.proposal.adapter-evidence",
+        "version": "0.1.0",
+        "native_protocol": "MCP",
+        "native_revision": "2024-11-05",
+        "session_id": "urn:example:session-a",
+        "message_id": "urn:example:message-7",
+        "native_id": 7,
+        "native_request_id": null,
+        "mapping_fidelity": "conditional",
+        "outcome": "tool_error",
+        "cancellation": "not_requested",
+        "native_error_code": null,
+        "export_selected": false
+      }
+    },
+    {
+      "id": "R15-cancellation-request",
+      "record": {
+        "profile": "uaix.proposal.adapter-evidence",
+        "version": "0.1.0",
+        "native_protocol": "MCP",
+        "native_revision": "2024-11-05",
+        "session_id": "urn:example:session-a",
+        "message_id": "urn:example:cancel-7",
+        "native_id": null,
+        "native_request_id": 7,
+        "mapping_fidelity": "conditional",
+        "outcome": "notification",
+        "cancellation": "requested",
+        "native_error_code": null,
+        "export_selected": false
+      }
+    }
+  ]
+}

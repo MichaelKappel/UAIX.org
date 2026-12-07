@@ -1,0 +1,1469 @@
+{
+  "schema": "uaix.native-public-assets.v1",
+  "authority": "Frozen migration inputs and reviewed native editorial assets",
+  "source_root_hint": "migration/source-inputs/assets",
+  "source_theme": "wp-content/themes/uaix-authority-theme",
+  "source_core_plugin": "wp-content/plugins/uaix-core",
+  "historical_upload_root": "wp-content/uploads",
+  "generated_by": "scripts/import-public-assets.mjs",
+  "entries": [
+    {
+      "source": "UAIX/wp-content/plugins/uaix-core/assets/css/protocol-surface.css",
+      "category": "browser-tool-style",
+      "bytes": 21558,
+      "sha256": "f89caa993e663bb64359dfe6b8030616ff694d78b54254b68802ad3a4cda6b90",
+      "repository_targets": [
+        "public/assets/css/protocol-surface.css",
+        "public/assets/css/uai-validator.css",
+        "resources/css/protocol-surface.css",
+        "resources/css/uai-validator.css"
+      ],
+      "public_urls": [
+        "/assets/css/protocol-surface.css",
+        "/assets/css/uai-validator.css"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/css/protocol-surface.css",
+          "public_url": "/assets/css/protocol-surface.css",
+          "transformation": "byte-identical-copy",
+          "bytes": 21558,
+          "sha256": "f89caa993e663bb64359dfe6b8030616ff694d78b54254b68802ad3a4cda6b90"
+        },
+        {
+          "repository_target": "public/assets/css/uai-validator.css",
+          "public_url": "/assets/css/uai-validator.css",
+          "transformation": "byte-identical-copy",
+          "bytes": 21558,
+          "sha256": "f89caa993e663bb64359dfe6b8030616ff694d78b54254b68802ad3a4cda6b90"
+        },
+        {
+          "repository_target": "resources/css/protocol-surface.css",
+          "public_url": null,
+          "transformation": "byte-identical-copy",
+          "bytes": 21558,
+          "sha256": "f89caa993e663bb64359dfe6b8030616ff694d78b54254b68802ad3a4cda6b90"
+        },
+        {
+          "repository_target": "resources/css/uai-validator.css",
+          "public_url": null,
+          "transformation": "byte-identical-copy",
+          "bytes": 21558,
+          "sha256": "f89caa993e663bb64359dfe6b8030616ff694d78b54254b68802ad3a4cda6b90"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/plugins/uaix-core/assets/js/advanced-persona-validator.js",
+      "category": "browser-tool-script",
+      "bytes": 95868,
+      "sha256": "f2d595499029206b51fd669d0e460bda1b2cfeb4d6156b7d910919ecf5c5f92a",
+      "repository_targets": [
+        "public/assets/js/advanced-persona-validator.js",
+        "resources/js/advanced-persona-validator.js"
+      ],
+      "public_urls": [
+        "/assets/js/advanced-persona-validator.js"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/js/advanced-persona-validator.js",
+          "public_url": "/assets/js/advanced-persona-validator.js",
+          "transformation": "native-advanced-persona",
+          "bytes": 98935,
+          "sha256": "1e877c64846c5391f7471e3aedd7c61af3a1db4a3c4d5dffc5066ae6119f752b"
+        },
+        {
+          "repository_target": "resources/js/advanced-persona-validator.js",
+          "public_url": null,
+          "transformation": "native-advanced-persona",
+          "bytes": 98935,
+          "sha256": "1e877c64846c5391f7471e3aedd7c61af3a1db4a3c4d5dffc5066ae6119f752b"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/plugins/uaix-core/assets/js/protocol-surface.js",
+      "category": "browser-tool-script",
+      "bytes": 1925,
+      "sha256": "0ff281d697e7d2f894e01f878c928850545cc067965fb1c2908bcab7fa832d48",
+      "repository_targets": [
+        "public/assets/js/protocol-surface.js",
+        "resources/js/protocol-surface.js"
+      ],
+      "public_urls": [
+        "/assets/js/protocol-surface.js"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/js/protocol-surface.js",
+          "public_url": "/assets/js/protocol-surface.js",
+          "transformation": "native-protocol-surface",
+          "bytes": 1925,
+          "sha256": "53a8f22683c279352ca50735449375b2279135d53944ee2c20c1cb9dd97e60cf"
+        },
+        {
+          "repository_target": "resources/js/protocol-surface.js",
+          "public_url": null,
+          "transformation": "native-protocol-surface",
+          "bytes": 1925,
+          "sha256": "53a8f22683c279352ca50735449375b2279135d53944ee2c20c1cb9dd97e60cf"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/plugins/uaix-core/assets/js/validator-workbench.js",
+      "category": "browser-tool-script",
+      "bytes": 39455,
+      "sha256": "10de3c1dd16b8e32a4c684f71aab34c72b6f06eee53c832832ef05b549f8c16e",
+      "repository_targets": [
+        "public/assets/js/uai-validator.js",
+        "public/assets/js/validator-workbench.js",
+        "resources/js/uai-validator.js",
+        "resources/js/validator-workbench.js"
+      ],
+      "public_urls": [
+        "/assets/js/uai-validator.js",
+        "/assets/js/validator-workbench.js"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/js/uai-validator.js",
+          "public_url": "/assets/js/uai-validator.js",
+          "transformation": "native-validator",
+          "bytes": 44757,
+          "sha256": "277eff41720f0838b21f2e59fb60ce0fa5915b08b4e8c06db57ba90fa26567dd"
+        },
+        {
+          "repository_target": "public/assets/js/validator-workbench.js",
+          "public_url": "/assets/js/validator-workbench.js",
+          "transformation": "native-validator",
+          "bytes": 44757,
+          "sha256": "277eff41720f0838b21f2e59fb60ce0fa5915b08b4e8c06db57ba90fa26567dd"
+        },
+        {
+          "repository_target": "resources/js/uai-validator.js",
+          "public_url": null,
+          "transformation": "native-validator",
+          "bytes": 44757,
+          "sha256": "277eff41720f0838b21f2e59fb60ce0fa5915b08b4e8c06db57ba90fa26567dd"
+        },
+        {
+          "repository_target": "resources/js/validator-workbench.js",
+          "public_url": null,
+          "transformation": "native-validator",
+          "bytes": 44757,
+          "sha256": "277eff41720f0838b21f2e59fb60ce0fa5915b08b4e8c06db57ba90fa26567dd"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/agent-skills/uaix-uai-1/references/evidence-workflow.md",
+      "category": "agent-skill-download-source",
+      "bytes": 1758,
+      "sha256": "2b60d1616d024b332e18e7816eb8751d57042ba139c243f36230ed853a8a77f4",
+      "repository_targets": [
+        "public/assets/agent-skills/uaix-uai-1/references/evidence-workflow.md"
+      ],
+      "public_urls": [
+        "/assets/agent-skills/uaix-uai-1/references/evidence-workflow.md"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/agent-skills/uaix-uai-1/references/evidence-workflow.md",
+          "public_url": "/assets/agent-skills/uaix-uai-1/references/evidence-workflow.md",
+          "transformation": "byte-identical-copy",
+          "bytes": 1758,
+          "sha256": "2b60d1616d024b332e18e7816eb8751d57042ba139c243f36230ed853a8a77f4"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/agent-skills/uaix-uai-1/references/route-map.md",
+      "category": "agent-skill-download-source",
+      "bytes": 1690,
+      "sha256": "3f8c703bc8bacdf1efc9ec5636e19b73009b5ebabb5b1701f61adc1f1c805267",
+      "repository_targets": [
+        "public/assets/agent-skills/uaix-uai-1/references/route-map.md"
+      ],
+      "public_urls": [
+        "/assets/agent-skills/uaix-uai-1/references/route-map.md"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/agent-skills/uaix-uai-1/references/route-map.md",
+          "public_url": "/assets/agent-skills/uaix-uai-1/references/route-map.md",
+          "transformation": "byte-identical-copy",
+          "bytes": 1690,
+          "sha256": "3f8c703bc8bacdf1efc9ec5636e19b73009b5ebabb5b1701f61adc1f1c805267"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/agent-skills/uaix-uai-1/references/support-boundaries.md",
+      "category": "agent-skill-download-source",
+      "bytes": 1689,
+      "sha256": "a286a93b4e1571325bb921b5df1de93f839bacf05ec29963fd3853251dde0876",
+      "repository_targets": [
+        "public/assets/agent-skills/uaix-uai-1/references/support-boundaries.md"
+      ],
+      "public_urls": [
+        "/assets/agent-skills/uaix-uai-1/references/support-boundaries.md"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/agent-skills/uaix-uai-1/references/support-boundaries.md",
+          "public_url": "/assets/agent-skills/uaix-uai-1/references/support-boundaries.md",
+          "transformation": "byte-identical-copy",
+          "bytes": 1689,
+          "sha256": "a286a93b4e1571325bb921b5df1de93f839bacf05ec29963fd3853251dde0876"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/agent-skills/uaix-uai-1/SKILL.md",
+      "category": "agent-skill-download-source",
+      "bytes": 4237,
+      "sha256": "d6cc49022f935cb7cbb2a3c7f653ccf2f897e39b9ae6293477e7aa7f1317d3e9",
+      "repository_targets": [
+        "public/assets/agent-skills/uaix-uai-1/SKILL.md"
+      ],
+      "public_urls": [
+        "/assets/agent-skills/uaix-uai-1/SKILL.md"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/agent-skills/uaix-uai-1/SKILL.md",
+          "public_url": "/assets/agent-skills/uaix-uai-1/SKILL.md",
+          "transformation": "byte-identical-copy",
+          "bytes": 4237,
+          "sha256": "d6cc49022f935cb7cbb2a3c7f653ccf2f897e39b9ae6293477e7aa7f1317d3e9"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/downloads/uai-memory-management-v3.198.0.zip",
+      "category": "download",
+      "bytes": 79241,
+      "sha256": "13c0425db3924ac62bb2ceeb3be2b31e93ecd0d8548ca6aa4deb8ddeac7358f8",
+      "repository_targets": [
+        "public/downloads/uai-memory-management-v3.198.0.zip"
+      ],
+      "public_urls": [
+        "/downloads/uai-memory-management-v3.198.0.zip"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/downloads/uai-memory-management-v3.198.0.zip",
+          "public_url": "/downloads/uai-memory-management-v3.198.0.zip",
+          "transformation": "byte-identical-copy",
+          "bytes": 79241,
+          "sha256": "13c0425db3924ac62bb2ceeb3be2b31e93ecd0d8548ca6aa4deb8ddeac7358f8"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/downloads/uai-memory-management-v3.198.0.zip.sha256",
+      "category": "download",
+      "bytes": 101,
+      "sha256": "5dc708aa02f0c5e02b0f88f4334041e3b6864fb739afe205d92e7835bf461451",
+      "repository_targets": [
+        "public/downloads/uai-memory-management-v3.198.0.zip.sha256"
+      ],
+      "public_urls": [
+        "/downloads/uai-memory-management-v3.198.0.zip.sha256"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/downloads/uai-memory-management-v3.198.0.zip.sha256",
+          "public_url": "/downloads/uai-memory-management-v3.198.0.zip.sha256",
+          "transformation": "byte-identical-copy",
+          "bytes": 101,
+          "sha256": "5dc708aa02f0c5e02b0f88f4334041e3b6864fb739afe205d92e7835bf461451"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/downloads/uaix-talisman-client-v3.198.0.zip",
+      "category": "download",
+      "bytes": 68652,
+      "sha256": "bf9bfb3ca0ac31c85afba814ba1cbd4ff21c266ea92a31a746aa775d031a7c88",
+      "repository_targets": [
+        "public/downloads/uaix-talisman-client-v3.198.0.zip"
+      ],
+      "public_urls": [
+        "/downloads/uaix-talisman-client-v3.198.0.zip"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/downloads/uaix-talisman-client-v3.198.0.zip",
+          "public_url": "/downloads/uaix-talisman-client-v3.198.0.zip",
+          "transformation": "byte-identical-copy",
+          "bytes": 68652,
+          "sha256": "bf9bfb3ca0ac31c85afba814ba1cbd4ff21c266ea92a31a746aa775d031a7c88"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/downloads/uaix-talisman-client-v3.198.0.zip.sha256",
+      "category": "download",
+      "bytes": 100,
+      "sha256": "04535e8a703033a1e6995dab94edea8e4f94aaaff978eb25c21a1dd28b561312",
+      "repository_targets": [
+        "public/downloads/uaix-talisman-client-v3.198.0.zip.sha256"
+      ],
+      "public_urls": [
+        "/downloads/uaix-talisman-client-v3.198.0.zip.sha256"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/downloads/uaix-talisman-client-v3.198.0.zip.sha256",
+          "public_url": "/downloads/uaix-talisman-client-v3.198.0.zip.sha256",
+          "transformation": "byte-identical-copy",
+          "bytes": 100,
+          "sha256": "04535e8a703033a1e6995dab94edea8e4f94aaaff978eb25c21a1dd28b561312"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/downloads/uaix-uai-1-agent-skill-v0.1.0.zip",
+      "category": "download",
+      "bytes": 4777,
+      "sha256": "2c654a1fbaa3646e4fb0b612eb036a2b3183ef7a9c3f4208fbcf12312f6dab1d",
+      "repository_targets": [
+        "public/downloads/uaix-uai-1-agent-skill-v0.1.0.zip"
+      ],
+      "public_urls": [
+        "/downloads/uaix-uai-1-agent-skill-v0.1.0.zip"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/downloads/uaix-uai-1-agent-skill-v0.1.0.zip",
+          "public_url": "/downloads/uaix-uai-1-agent-skill-v0.1.0.zip",
+          "transformation": "byte-identical-copy",
+          "bytes": 4777,
+          "sha256": "2c654a1fbaa3646e4fb0b612eb036a2b3183ef7a9c3f4208fbcf12312f6dab1d"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/downloads/uaix-uai-1-agent-skill-v0.1.0.zip.sha256",
+      "category": "download",
+      "bytes": 99,
+      "sha256": "6b68da456ec215f83dc846a740b6b7896c349e2fdfd2148aacda1dd0d1894e70",
+      "repository_targets": [
+        "public/downloads/uaix-uai-1-agent-skill-v0.1.0.zip.sha256"
+      ],
+      "public_urls": [
+        "/downloads/uaix-uai-1-agent-skill-v0.1.0.zip.sha256"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/downloads/uaix-uai-1-agent-skill-v0.1.0.zip.sha256",
+          "public_url": "/downloads/uaix-uai-1-agent-skill-v0.1.0.zip.sha256",
+          "transformation": "byte-identical-copy",
+          "bytes": 99,
+          "sha256": "6b68da456ec215f83dc846a740b6b7896c349e2fdfd2148aacda1dd0d1894e70"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/js/ai-memory-setup-url-builder.js",
+      "category": "browser-script",
+      "bytes": 10213,
+      "sha256": "372e1db5c2b8bd561cf6906d8c0f1d3154a88e99bba3b4ea73da5bcea3521b10",
+      "repository_targets": [
+        "public/assets/js/ai-memory-setup-url-builder.js",
+        "resources/js/ai-memory-setup-url-builder.js"
+      ],
+      "public_urls": [
+        "/assets/js/ai-memory-setup-url-builder.js"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/js/ai-memory-setup-url-builder.js",
+          "public_url": "/assets/js/ai-memory-setup-url-builder.js",
+          "transformation": "native-deployment-project-profile-patch",
+          "bytes": 12421,
+          "sha256": "a1b4a75d385aaea8be46438826bf52adc9d3da16949ee3c5362883ca1c37a542"
+        },
+        {
+          "repository_target": "resources/js/ai-memory-setup-url-builder.js",
+          "public_url": null,
+          "transformation": "native-setup-builder",
+          "bytes": 10306,
+          "sha256": "916c1a064e2a2af3190ffa7a20673e190a6e6808f8aea84da7371b053d32464b"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/js/ai-memory-wizard.js",
+      "category": "browser-script",
+      "bytes": 857277,
+      "sha256": "91f341a9e2544a884d89359a199ddafff61ec536a819e92c144a93aaa25d79c9",
+      "repository_targets": [
+        "public/assets/js/ai-memory-wizard-core.js",
+        "public/assets/js/ai-memory-wizard-modules.json",
+        "public/assets/js/ai-memory-wizard-package.js",
+        "public/assets/js/ai-memory-wizard-strings.bin",
+        "public/assets/js/ai-memory-wizard-strings.json",
+        "public/assets/js/ai-memory-wizard.js",
+        "public/assets/js/core/http.js",
+        "public/assets/js/memory-wizard/controller.js",
+        "public/assets/js/memory-wizard/exporters.js",
+        "public/assets/js/memory-wizard/model.js",
+        "public/assets/js/memory-wizard/package.js",
+        "public/assets/js/memory-wizard/persistence.js",
+        "public/assets/js/memory-wizard/persona-exporters.js",
+        "public/assets/js/memory-wizard/renderer.js",
+        "public/assets/js/memory-wizard/url-state.js",
+        "public/assets/js/memory-wizard/validation.js",
+        "resources/js/ai-memory-wizard-core.js",
+        "resources/js/ai-memory-wizard-modules.json",
+        "resources/js/ai-memory-wizard-package.js",
+        "resources/js/ai-memory-wizard-strings.bin",
+        "resources/js/ai-memory-wizard-strings.json",
+        "resources/js/ai-memory-wizard.js",
+        "resources/js/core/http.js",
+        "resources/js/memory-wizard/controller.js",
+        "resources/js/memory-wizard/exporters.js",
+        "resources/js/memory-wizard/model.js",
+        "resources/js/memory-wizard/package.js",
+        "resources/js/memory-wizard/persistence.js",
+        "resources/js/memory-wizard/persona-exporters.js",
+        "resources/js/memory-wizard/renderer.js",
+        "resources/js/memory-wizard/url-state.js",
+        "resources/js/memory-wizard/validation.js"
+      ],
+      "public_urls": [
+        "/assets/js/ai-memory-wizard-core.js",
+        "/assets/js/ai-memory-wizard-modules.json",
+        "/assets/js/ai-memory-wizard-package.js",
+        "/assets/js/ai-memory-wizard-strings.bin",
+        "/assets/js/ai-memory-wizard-strings.json",
+        "/assets/js/ai-memory-wizard.js",
+        "/assets/js/core/http.js",
+        "/assets/js/memory-wizard/controller.js",
+        "/assets/js/memory-wizard/exporters.js",
+        "/assets/js/memory-wizard/model.js",
+        "/assets/js/memory-wizard/package.js",
+        "/assets/js/memory-wizard/persistence.js",
+        "/assets/js/memory-wizard/persona-exporters.js",
+        "/assets/js/memory-wizard/renderer.js",
+        "/assets/js/memory-wizard/url-state.js",
+        "/assets/js/memory-wizard/validation.js"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/js/ai-memory-wizard-core.js",
+          "public_url": "/assets/js/ai-memory-wizard-core.js",
+          "transformation": "native-deployment-project-profile-patch",
+          "bytes": 44918,
+          "sha256": "aded044cf56a21cef90e0f7e771dfe94e1be2788b3bb7834bb4e9ce46f5512f7"
+        },
+        {
+          "repository_target": "public/assets/js/ai-memory-wizard-modules.json",
+          "public_url": "/assets/js/ai-memory-wizard-modules.json",
+          "transformation": "native-deployment-privacy-policy-patch",
+          "bytes": 120799,
+          "sha256": "012bf89ce519706fc4c50034d6d1578d64eb03e1c793d2861087c142e9276e05"
+        },
+        {
+          "repository_target": "public/assets/js/ai-memory-wizard-package.js",
+          "public_url": "/assets/js/ai-memory-wizard-package.js",
+          "transformation": "native-memory-wizard-package",
+          "bytes": 9942,
+          "sha256": "caa4123cfb8554f52892136884ad3c2456b9591f444e8a918c5af2a0c841e7d1"
+        },
+        {
+          "repository_target": "public/assets/js/ai-memory-wizard-strings.bin",
+          "public_url": "/assets/js/ai-memory-wizard-strings.bin",
+          "transformation": "native-memory-wizard-strings-compressed",
+          "bytes": 88949,
+          "sha256": "14f986555051a0a07e0a2922468181351c08167bb9bbae15bcc323e0fb5207c1"
+        },
+        {
+          "repository_target": "public/assets/js/ai-memory-wizard-strings.json",
+          "public_url": "/assets/js/ai-memory-wizard-strings.json",
+          "transformation": "native-memory-wizard-strings",
+          "bytes": 320567,
+          "sha256": "12f274b73b9f4b4769696864ec4f43ce73a592406941ab7ad4b9cd9c1440603f"
+        },
+        {
+          "repository_target": "public/assets/js/ai-memory-wizard.js",
+          "public_url": "/assets/js/ai-memory-wizard.js",
+          "transformation": "native-deployment-privacy-policy-patch",
+          "bytes": 7053,
+          "sha256": "032af56abd8c0e5109199b6aec92061c47c8db9e8a3a999e6325987b7b4cf881"
+        },
+        {
+          "repository_target": "public/assets/js/core/http.js",
+          "public_url": "/assets/js/core/http.js",
+          "transformation": "native-memory-wizard-http",
+          "bytes": 9061,
+          "sha256": "52141e7035c0aeb3f8d4474bf92030a1b60a5759abf8482d24243e87ee0b1764"
+        },
+        {
+          "repository_target": "public/assets/js/memory-wizard/controller.js",
+          "public_url": "/assets/js/memory-wizard/controller.js",
+          "transformation": "native-memory-wizard-module-controller",
+          "bytes": 40575,
+          "sha256": "8d8354766c2b99aeeba4ade88e7ab89a41b5b4afea71415dee7c994aac4bbb6d"
+        },
+        {
+          "repository_target": "public/assets/js/memory-wizard/exporters.js",
+          "public_url": "/assets/js/memory-wizard/exporters.js",
+          "transformation": "native-deployment-privacy-policy-patch",
+          "bytes": 150244,
+          "sha256": "7889e48060697a14af0dbf7bf680bb2fbf15bd2071aad136cdaf5a89eb53b7bb"
+        },
+        {
+          "repository_target": "public/assets/js/memory-wizard/model.js",
+          "public_url": "/assets/js/memory-wizard/model.js",
+          "transformation": "native-deployment-project-profile-patch",
+          "bytes": 201460,
+          "sha256": "92bcc2e6775ab05768fa2d6d132923a356453bf477d619d8096d3004c5ae7949"
+        },
+        {
+          "repository_target": "public/assets/js/memory-wizard/package.js",
+          "public_url": "/assets/js/memory-wizard/package.js",
+          "transformation": "native-memory-wizard-module-package-handling",
+          "bytes": 10171,
+          "sha256": "1d38bf9a1713412740cc5a93c8bdd1482084de31fd01df21f197ac917c5f61d5"
+        },
+        {
+          "repository_target": "public/assets/js/memory-wizard/persistence.js",
+          "public_url": "/assets/js/memory-wizard/persistence.js",
+          "transformation": "native-memory-wizard-module-persistence",
+          "bytes": 7686,
+          "sha256": "2a31131266d3629a7da888399270c5a7e93fda896ca52e4129142abcd2547d91"
+        },
+        {
+          "repository_target": "public/assets/js/memory-wizard/persona-exporters.js",
+          "public_url": "/assets/js/memory-wizard/persona-exporters.js",
+          "transformation": "native-memory-wizard-module-export-persona",
+          "bytes": 87643,
+          "sha256": "4ec5bb66547b6ab16e6bdbc00d1c488ac0b4d955bb70196238c0acd66b6d2513"
+        },
+        {
+          "repository_target": "public/assets/js/memory-wizard/renderer.js",
+          "public_url": "/assets/js/memory-wizard/renderer.js",
+          "transformation": "native-memory-wizard-module-rendering",
+          "bytes": 93228,
+          "sha256": "2ea37d8defa28f56745c753d0288567c124650e37c4f990f286a063bf2ad6e69"
+        },
+        {
+          "repository_target": "public/assets/js/memory-wizard/url-state.js",
+          "public_url": "/assets/js/memory-wizard/url-state.js",
+          "transformation": "native-deployment-project-profile-patch",
+          "bytes": 21394,
+          "sha256": "c513bae4bf05bf9f2321c35e525bfeec9a63ca8f210e820ca820468b97c8b7e6"
+        },
+        {
+          "repository_target": "public/assets/js/memory-wizard/validation.js",
+          "public_url": "/assets/js/memory-wizard/validation.js",
+          "transformation": "native-memory-wizard-module-validation",
+          "bytes": 42809,
+          "sha256": "3a361587a075c3073c2a458e45dce96ad9c1baeba5d905cbe422b7b1d9b14b95"
+        },
+        {
+          "repository_target": "resources/js/ai-memory-wizard-core.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-core",
+          "bytes": 44683,
+          "sha256": "5dd88dd6bf75383c37cdfe573f07f2d1354352e02840235336913c4711d1e127"
+        },
+        {
+          "repository_target": "resources/js/ai-memory-wizard-modules.json",
+          "public_url": null,
+          "transformation": "native-memory-wizard-modules",
+          "bytes": 120397,
+          "sha256": "8bee36251382e1fe24cf45f1b2035d9319743043978f35aa283e1d66ac523c86"
+        },
+        {
+          "repository_target": "resources/js/ai-memory-wizard-package.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-package",
+          "bytes": 9942,
+          "sha256": "caa4123cfb8554f52892136884ad3c2456b9591f444e8a918c5af2a0c841e7d1"
+        },
+        {
+          "repository_target": "resources/js/ai-memory-wizard-strings.bin",
+          "public_url": null,
+          "transformation": "native-memory-wizard-strings-compressed",
+          "bytes": 88949,
+          "sha256": "14f986555051a0a07e0a2922468181351c08167bb9bbae15bcc323e0fb5207c1"
+        },
+        {
+          "repository_target": "resources/js/ai-memory-wizard-strings.json",
+          "public_url": null,
+          "transformation": "native-memory-wizard-strings",
+          "bytes": 320567,
+          "sha256": "12f274b73b9f4b4769696864ec4f43ce73a592406941ab7ad4b9cd9c1440603f"
+        },
+        {
+          "repository_target": "resources/js/ai-memory-wizard.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-loader",
+          "bytes": 7053,
+          "sha256": "388a8f5f89f745e9a989bf78041058871b1b0e6414df56c918a8e8a7397893a1"
+        },
+        {
+          "repository_target": "resources/js/core/http.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-http",
+          "bytes": 9061,
+          "sha256": "52141e7035c0aeb3f8d4474bf92030a1b60a5759abf8482d24243e87ee0b1764"
+        },
+        {
+          "repository_target": "resources/js/memory-wizard/controller.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-module-controller",
+          "bytes": 40575,
+          "sha256": "8d8354766c2b99aeeba4ade88e7ab89a41b5b4afea71415dee7c994aac4bbb6d"
+        },
+        {
+          "repository_target": "resources/js/memory-wizard/exporters.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-module-export-documents",
+          "bytes": 149417,
+          "sha256": "d2469286168c83173a8dd99d93b3492e1d211a76ffb94a495291b2d36b9a823d"
+        },
+        {
+          "repository_target": "resources/js/memory-wizard/model.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-module-model",
+          "bytes": 201296,
+          "sha256": "a93d5eda80fdbd21728766308cab5c9715355bdc5596acf42817c5c6701bd2d6"
+        },
+        {
+          "repository_target": "resources/js/memory-wizard/package.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-module-package-handling",
+          "bytes": 10171,
+          "sha256": "1d38bf9a1713412740cc5a93c8bdd1482084de31fd01df21f197ac917c5f61d5"
+        },
+        {
+          "repository_target": "resources/js/memory-wizard/persistence.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-module-persistence",
+          "bytes": 7686,
+          "sha256": "2a31131266d3629a7da888399270c5a7e93fda896ca52e4129142abcd2547d91"
+        },
+        {
+          "repository_target": "resources/js/memory-wizard/persona-exporters.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-module-export-persona",
+          "bytes": 87643,
+          "sha256": "4ec5bb66547b6ab16e6bdbc00d1c488ac0b4d955bb70196238c0acd66b6d2513"
+        },
+        {
+          "repository_target": "resources/js/memory-wizard/renderer.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-module-rendering",
+          "bytes": 93228,
+          "sha256": "2ea37d8defa28f56745c753d0288567c124650e37c4f990f286a063bf2ad6e69"
+        },
+        {
+          "repository_target": "resources/js/memory-wizard/url-state.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-module-url-serialization",
+          "bytes": 21306,
+          "sha256": "461802697d8f90680f1c457733b04a4c06c7471308ab0e881c66c52158bee14b"
+        },
+        {
+          "repository_target": "resources/js/memory-wizard/validation.js",
+          "public_url": null,
+          "transformation": "native-memory-wizard-module-validation",
+          "bytes": 42809,
+          "sha256": "3a361587a075c3073c2a458e45dce96ad9c1baeba5d905cbe422b7b1d9b14b95"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/js/navigation.js",
+      "category": "browser-script",
+      "bytes": 11206,
+      "sha256": "7360f7259d2338455395b2a2612aa3269f05fe9c9cd779ab9fefc4677de62870",
+      "repository_targets": [
+        "public/assets/js/navigation.js",
+        "resources/js/navigation.js"
+      ],
+      "public_urls": [
+        "/assets/js/navigation.js"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/js/navigation.js",
+          "public_url": "/assets/js/navigation.js",
+          "transformation": "native-navigation",
+          "bytes": 13027,
+          "sha256": "3a2ff2f8353b5b178cbd0c7083e703190118c2e33e3c24e468eb9bfdebd26f96"
+        },
+        {
+          "repository_target": "resources/js/navigation.js",
+          "public_url": null,
+          "transformation": "native-navigation",
+          "bytes": 13027,
+          "sha256": "3a2ff2f8353b5b178cbd0c7083e703190118c2e33e3c24e468eb9bfdebd26f96"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/apple-touch-icon.png",
+      "category": "brand-or-press",
+      "bytes": 31809,
+      "sha256": "2690ec21db5d32944e22b4425f9f9f1c4e1d2d0ef18b2faa87b4af62f087e911",
+      "repository_targets": [
+        "public/assets/press/apple-touch-icon.png"
+      ],
+      "public_urls": [
+        "/assets/press/apple-touch-icon.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/apple-touch-icon.png",
+          "public_url": "/assets/press/apple-touch-icon.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 31809,
+          "sha256": "2690ec21db5d32944e22b4425f9f9f1c4e1d2d0ef18b2faa87b4af62f087e911"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/favicon-16.png",
+      "category": "brand-or-press",
+      "bytes": 768,
+      "sha256": "54ec7b6eb79d78057f5b64e73f881f9dc49c36c0acccf860554d02af5d6e1fe3",
+      "repository_targets": [
+        "public/assets/press/favicon-16.png"
+      ],
+      "public_urls": [
+        "/assets/press/favicon-16.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/favicon-16.png",
+          "public_url": "/assets/press/favicon-16.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 768,
+          "sha256": "54ec7b6eb79d78057f5b64e73f881f9dc49c36c0acccf860554d02af5d6e1fe3"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/favicon-32.png",
+      "category": "brand-or-press",
+      "bytes": 2218,
+      "sha256": "2e8348db77c1a0d9acdb7a7a8e7c87056e0181af34e6353f505d7df5b8ad85de",
+      "repository_targets": [
+        "public/assets/press/favicon-32.png"
+      ],
+      "public_urls": [
+        "/assets/press/favicon-32.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/favicon-32.png",
+          "public_url": "/assets/press/favicon-32.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 2218,
+          "sha256": "2e8348db77c1a0d9acdb7a7a8e7c87056e0181af34e6353f505d7df5b8ad85de"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/apple-touch-icon.png",
+      "category": "brand-or-press",
+      "bytes": 31160,
+      "sha256": "90977444d2f1dbe00e9b0319297f35c694530beee22583c6abaad044e5be77d4",
+      "repository_targets": [
+        "public/assets/press/transparent/apple-touch-icon.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/apple-touch-icon.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/apple-touch-icon.png",
+          "public_url": "/assets/press/transparent/apple-touch-icon.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 31160,
+          "sha256": "90977444d2f1dbe00e9b0319297f35c694530beee22583c6abaad044e5be77d4"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/favicon-16.png",
+      "category": "brand-or-press",
+      "bytes": 756,
+      "sha256": "b4f8c43a767b6ebb0148cf87b56da05abe2085bf89bbbc5e2e414a836aa5f757",
+      "repository_targets": [
+        "public/assets/press/transparent/favicon-16.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/favicon-16.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/favicon-16.png",
+          "public_url": "/assets/press/transparent/favicon-16.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 756,
+          "sha256": "b4f8c43a767b6ebb0148cf87b56da05abe2085bf89bbbc5e2e414a836aa5f757"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/favicon-32.png",
+      "category": "brand-or-press",
+      "bytes": 2093,
+      "sha256": "7139a3a54f7a1d9465b6dd1d26d8dcdb6ad74f25371bca0442ae3aa72e065b91",
+      "repository_targets": [
+        "public/assets/press/transparent/favicon-32.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/favicon-32.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/favicon-32.png",
+          "public_url": "/assets/press/transparent/favicon-32.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 2093,
+          "sha256": "7139a3a54f7a1d9465b6dd1d26d8dcdb6ad74f25371bca0442ae3aa72e065b91"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/favicon.ico",
+      "category": "brand-or-press",
+      "bytes": 9159,
+      "sha256": "892130efd9535de77e86544776b9b49bd4048d9edf263d2786a7c47e4452f09b",
+      "repository_targets": [
+        "public/assets/press/transparent/favicon.ico"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/favicon.ico"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/favicon.ico",
+          "public_url": "/assets/press/transparent/favicon.ico",
+          "transformation": "byte-identical-copy",
+          "bytes": 9159,
+          "sha256": "892130efd9535de77e86544776b9b49bd4048d9edf263d2786a7c47e4452f09b"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/uaix-lockup-640.png",
+      "category": "brand-or-press",
+      "bytes": 124738,
+      "sha256": "096d6e148190b07faadd6c575a85e5d1c1721d62cc2cd488b68182fe72f0d1b4",
+      "repository_targets": [
+        "public/assets/press/transparent/uaix-lockup-640.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/uaix-lockup-640.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/uaix-lockup-640.png",
+          "public_url": "/assets/press/transparent/uaix-lockup-640.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 124738,
+          "sha256": "096d6e148190b07faadd6c575a85e5d1c1721d62cc2cd488b68182fe72f0d1b4"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/uaix-lockup-master.png",
+      "category": "brand-or-press",
+      "bytes": 309023,
+      "sha256": "099a31c4e2554a4b91e209e5b308d2a3c2862ee99c24a1835df126475093cdaf",
+      "repository_targets": [
+        "public/assets/press/transparent/uaix-lockup-master.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/uaix-lockup-master.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/uaix-lockup-master.png",
+          "public_url": "/assets/press/transparent/uaix-lockup-master.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 309023,
+          "sha256": "099a31c4e2554a4b91e209e5b308d2a3c2862ee99c24a1835df126475093cdaf"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/uaix-logo-primary.png",
+      "category": "brand-or-press",
+      "bytes": 531178,
+      "sha256": "63ffd456ec5e96b27d2203ee32bc05a43084d0306510adb60b4c165b9230bf72",
+      "repository_targets": [
+        "public/assets/press/transparent/uaix-logo-primary.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/uaix-logo-primary.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/uaix-logo-primary.png",
+          "public_url": "/assets/press/transparent/uaix-logo-primary.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 531178,
+          "sha256": "63ffd456ec5e96b27d2203ee32bc05a43084d0306510adb60b4c165b9230bf72"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/uaix-shield-master.png",
+      "category": "brand-or-press",
+      "bytes": 360815,
+      "sha256": "9c79e1791dcf6fe4bbc530bd318bb2b35ae5aa4bc81f7d3d250a271d64684c7e",
+      "repository_targets": [
+        "public/assets/press/transparent/uaix-shield-master.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/uaix-shield-master.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/uaix-shield-master.png",
+          "public_url": "/assets/press/transparent/uaix-shield-master.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 360815,
+          "sha256": "9c79e1791dcf6fe4bbc530bd318bb2b35ae5aa4bc81f7d3d250a271d64684c7e"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/uaix-shield-thumbnail-128.png",
+      "category": "brand-or-press",
+      "bytes": 18348,
+      "sha256": "675c2c65602ad71eb4d6b6f18b30d2d8b9ed5d113d74f88193c432e47264fdef",
+      "repository_targets": [
+        "public/assets/press/transparent/uaix-shield-thumbnail-128.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/uaix-shield-thumbnail-128.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/uaix-shield-thumbnail-128.png",
+          "public_url": "/assets/press/transparent/uaix-shield-thumbnail-128.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 18348,
+          "sha256": "675c2c65602ad71eb4d6b6f18b30d2d8b9ed5d113d74f88193c432e47264fdef"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/uaix-shield-thumbnail-192.png",
+      "category": "brand-or-press",
+      "bytes": 34637,
+      "sha256": "1f50574e4f237e0d30f3fb2ac6f0124115964bebb4e9d328b4eff4792e5ad84e",
+      "repository_targets": [
+        "public/assets/press/transparent/uaix-shield-thumbnail-192.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/uaix-shield-thumbnail-192.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/uaix-shield-thumbnail-192.png",
+          "public_url": "/assets/press/transparent/uaix-shield-thumbnail-192.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 34637,
+          "sha256": "1f50574e4f237e0d30f3fb2ac6f0124115964bebb4e9d328b4eff4792e5ad84e"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/uaix-shield-thumbnail-512.png",
+      "category": "brand-or-press",
+      "bytes": 170765,
+      "sha256": "2372932b0d6d2ea10ec09d179c71ee7c6d502e1dfa436fb62200d8adcc6a1531",
+      "repository_targets": [
+        "public/assets/press/transparent/uaix-shield-thumbnail-512.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/uaix-shield-thumbnail-512.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/uaix-shield-thumbnail-512.png",
+          "public_url": "/assets/press/transparent/uaix-shield-thumbnail-512.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 170765,
+          "sha256": "2372932b0d6d2ea10ec09d179c71ee7c6d502e1dfa436fb62200d8adcc6a1531"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/transparent/uaix-shield-thumbnail-64.png",
+      "category": "brand-or-press",
+      "bytes": 6256,
+      "sha256": "70dbb66e036dde2648c80bc94e5f958e4cb417fb117c3c80e1516b5aa6773277",
+      "repository_targets": [
+        "public/assets/press/transparent/uaix-shield-thumbnail-64.png"
+      ],
+      "public_urls": [
+        "/assets/press/transparent/uaix-shield-thumbnail-64.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/transparent/uaix-shield-thumbnail-64.png",
+          "public_url": "/assets/press/transparent/uaix-shield-thumbnail-64.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 6256,
+          "sha256": "70dbb66e036dde2648c80bc94e5f958e4cb417fb117c3c80e1516b5aa6773277"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/uaix-lockup-640.png",
+      "category": "brand-or-press",
+      "bytes": 124738,
+      "sha256": "096d6e148190b07faadd6c575a85e5d1c1721d62cc2cd488b68182fe72f0d1b4",
+      "repository_targets": [
+        "public/assets/press/uaix-lockup-640.png"
+      ],
+      "public_urls": [
+        "/assets/press/uaix-lockup-640.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/uaix-lockup-640.png",
+          "public_url": "/assets/press/uaix-lockup-640.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 124738,
+          "sha256": "096d6e148190b07faadd6c575a85e5d1c1721d62cc2cd488b68182fe72f0d1b4"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/uaix-lockup-master.png",
+      "category": "brand-or-press",
+      "bytes": 309036,
+      "sha256": "0e426f232c10e846ccc0a627bef9ba3c0971a891cee3b4f696471faab3a3b54a",
+      "repository_targets": [
+        "public/assets/press/uaix-lockup-master.png"
+      ],
+      "public_urls": [
+        "/assets/press/uaix-lockup-master.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/uaix-lockup-master.png",
+          "public_url": "/assets/press/uaix-lockup-master.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 309036,
+          "sha256": "0e426f232c10e846ccc0a627bef9ba3c0971a891cee3b4f696471faab3a3b54a"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/uaix-logo-primary.png",
+      "category": "brand-or-press",
+      "bytes": 214484,
+      "sha256": "bf39d354676401ff983f8363084aef27d8f0dab73bad7c4f4d475e3ba672a2c4",
+      "repository_targets": [
+        "public/assets/press/uaix-logo-primary.png"
+      ],
+      "public_urls": [
+        "/assets/press/uaix-logo-primary.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/uaix-logo-primary.png",
+          "public_url": "/assets/press/uaix-logo-primary.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 214484,
+          "sha256": "bf39d354676401ff983f8363084aef27d8f0dab73bad7c4f4d475e3ba672a2c4"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/uaix-shield-master.png",
+      "category": "brand-or-press",
+      "bytes": 375074,
+      "sha256": "aa95506e89670acb13209f2309304edba343069ace1dbdd39659fe5538b1fed4",
+      "repository_targets": [
+        "public/assets/press/uaix-shield-master.png"
+      ],
+      "public_urls": [
+        "/assets/press/uaix-shield-master.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/uaix-shield-master.png",
+          "public_url": "/assets/press/uaix-shield-master.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 375074,
+          "sha256": "aa95506e89670acb13209f2309304edba343069ace1dbdd39659fe5538b1fed4"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/uaix-shield-thumbnail-128.png",
+      "category": "brand-or-press",
+      "bytes": 18816,
+      "sha256": "3864b5841b3c69234ff8fcbf6ef12f8bbb9021ad82de160f79f73ef80c7136d4",
+      "repository_targets": [
+        "public/assets/press/uaix-shield-thumbnail-128.png"
+      ],
+      "public_urls": [
+        "/assets/press/uaix-shield-thumbnail-128.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/uaix-shield-thumbnail-128.png",
+          "public_url": "/assets/press/uaix-shield-thumbnail-128.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 18816,
+          "sha256": "3864b5841b3c69234ff8fcbf6ef12f8bbb9021ad82de160f79f73ef80c7136d4"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/uaix-shield-thumbnail-192.png",
+      "category": "brand-or-press",
+      "bytes": 35748,
+      "sha256": "785768469aa8e71efe06de4b38b11ee7d414c9e6e46f6d96892f92c6697a0fe9",
+      "repository_targets": [
+        "public/assets/press/uaix-shield-thumbnail-192.png"
+      ],
+      "public_urls": [
+        "/assets/press/uaix-shield-thumbnail-192.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/uaix-shield-thumbnail-192.png",
+          "public_url": "/assets/press/uaix-shield-thumbnail-192.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 35748,
+          "sha256": "785768469aa8e71efe06de4b38b11ee7d414c9e6e46f6d96892f92c6697a0fe9"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/uaix-shield-thumbnail-512.png",
+      "category": "brand-or-press",
+      "bytes": 177613,
+      "sha256": "b4c08961f92b90b26536e2e7672a662c19fea0cfc5223680ed69887f5a965437",
+      "repository_targets": [
+        "public/assets/press/uaix-shield-thumbnail-512.png"
+      ],
+      "public_urls": [
+        "/assets/press/uaix-shield-thumbnail-512.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/uaix-shield-thumbnail-512.png",
+          "public_url": "/assets/press/uaix-shield-thumbnail-512.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 177613,
+          "sha256": "b4c08961f92b90b26536e2e7672a662c19fea0cfc5223680ed69887f5a965437"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/press/uaix-shield-thumbnail-64.png",
+      "category": "brand-or-press",
+      "bytes": 6399,
+      "sha256": "ce69e80fd67cdc820034f3f7bd3c8b6a1ffb04eb0b4689fff950a364b94dec7e",
+      "repository_targets": [
+        "public/assets/press/uaix-shield-thumbnail-64.png"
+      ],
+      "public_urls": [
+        "/assets/press/uaix-shield-thumbnail-64.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/press/uaix-shield-thumbnail-64.png",
+          "public_url": "/assets/press/uaix-shield-thumbnail-64.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 6399,
+          "sha256": "ce69e80fd67cdc820034f3f7bd3c8b6a1ffb04eb0b4689fff950a364b94dec7e"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/promos/uai-for-agents-wizard-transparent.png",
+      "category": "promotional-image",
+      "bytes": 357608,
+      "sha256": "ba2ea32f74f4e5b9c8eb06938c2aeae2be7dc5259e9a930db98fb72bdd4cc50b",
+      "repository_targets": [
+        "public/assets/promos/uai-for-agents-wizard-transparent.png"
+      ],
+      "public_urls": [
+        "/assets/promos/uai-for-agents-wizard-transparent.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/promos/uai-for-agents-wizard-transparent.png",
+          "public_url": "/assets/promos/uai-for-agents-wizard-transparent.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 357608,
+          "sha256": "ba2ea32f74f4e5b9c8eb06938c2aeae2be7dc5259e9a930db98fb72bdd4cc50b"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/promos/uai-for-agents-wizard.jpg",
+      "category": "promotional-image",
+      "bytes": 57961,
+      "sha256": "e3882b931ebd78af0f608d375065ab1fb13bb5c7a1938572108cdac96c82ff8c",
+      "repository_targets": [
+        "public/assets/promos/uai-for-agents-wizard.jpg"
+      ],
+      "public_urls": [
+        "/assets/promos/uai-for-agents-wizard.jpg"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/promos/uai-for-agents-wizard.jpg",
+          "public_url": "/assets/promos/uai-for-agents-wizard.jpg",
+          "transformation": "byte-identical-copy",
+          "bytes": 57961,
+          "sha256": "e3882b931ebd78af0f608d375065ab1fb13bb5c7a1938572108cdac96c82ff8c"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/promos/uai-human-wizard-transparent.png",
+      "category": "promotional-image",
+      "bytes": 266914,
+      "sha256": "39d1e99509d34d29a216699f3e3dc0771a52759f21ee1d8d41e4bcb73b6dd97a",
+      "repository_targets": [
+        "public/assets/promos/uai-human-wizard-transparent.png"
+      ],
+      "public_urls": [
+        "/assets/promos/uai-human-wizard-transparent.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/promos/uai-human-wizard-transparent.png",
+          "public_url": "/assets/promos/uai-human-wizard-transparent.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 266914,
+          "sha256": "39d1e99509d34d29a216699f3e3dc0771a52759f21ee1d8d41e4bcb73b6dd97a"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/promos/uai-human-wizard.jpg",
+      "category": "promotional-image",
+      "bytes": 37331,
+      "sha256": "32b3794c1cd0b5e1b9862125935b2d6cf7e2794939c4f6aeae55b73438bf13fe",
+      "repository_targets": [
+        "public/assets/promos/uai-human-wizard.jpg"
+      ],
+      "public_urls": [
+        "/assets/promos/uai-human-wizard.jpg"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/promos/uai-human-wizard.jpg",
+          "public_url": "/assets/promos/uai-human-wizard.jpg",
+          "transformation": "byte-identical-copy",
+          "bytes": 37331,
+          "sha256": "32b3794c1cd0b5e1b9862125935b2d6cf7e2794939c4f6aeae55b73438bf13fe"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/seo/uaix-search-preview-1200x1200.png",
+      "category": "seo-image",
+      "bytes": 368362,
+      "sha256": "af57482e8a2056a536c1fb1c2463506a04e0b04bd299ce3f29f898609d4e6fc0",
+      "repository_targets": [
+        "public/assets/seo/uaix-search-preview-1200x1200.png"
+      ],
+      "public_urls": [
+        "/assets/seo/uaix-search-preview-1200x1200.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/seo/uaix-search-preview-1200x1200.png",
+          "public_url": "/assets/seo/uaix-search-preview-1200x1200.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 368362,
+          "sha256": "af57482e8a2056a536c1fb1c2463506a04e0b04bd299ce3f29f898609d4e6fc0"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/seo/uaix-search-preview-1200x630.png",
+      "category": "seo-image",
+      "bytes": 215645,
+      "sha256": "ab0f6bec8d5feb5843abab4752f3f7c694edadd0b9f6bdacbe338097fec02124",
+      "repository_targets": [
+        "public/assets/seo/uaix-search-preview-1200x630.png"
+      ],
+      "public_urls": [
+        "/assets/seo/uaix-search-preview-1200x630.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/seo/uaix-search-preview-1200x630.png",
+          "public_url": "/assets/seo/uaix-search-preview-1200x630.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 215645,
+          "sha256": "ab0f6bec8d5feb5843abab4752f3f7c694edadd0b9f6bdacbe338097fec02124"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/seo/uaix-search-preview-1200x900.png",
+      "category": "seo-image",
+      "bytes": 300334,
+      "sha256": "8af329fa5090646408245da50de6cd3af6042bd29991c76008dd31a29dca322e",
+      "repository_targets": [
+        "public/assets/seo/uaix-search-preview-1200x900.png"
+      ],
+      "public_urls": [
+        "/assets/seo/uaix-search-preview-1200x900.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/seo/uaix-search-preview-1200x900.png",
+          "public_url": "/assets/seo/uaix-search-preview-1200x900.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 300334,
+          "sha256": "8af329fa5090646408245da50de6cd3af6042bd29991c76008dd31a29dca322e"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/assets/seo/uaix-search-preview-1600x900.png",
+      "category": "seo-image",
+      "bytes": 338219,
+      "sha256": "0cd3ffb4f9fa943f1b3faadf31a9a282bbb55f4a444c7b9d6c870a7587e99b71",
+      "repository_targets": [
+        "public/assets/seo/uaix-search-preview-1600x900.png"
+      ],
+      "public_urls": [
+        "/assets/seo/uaix-search-preview-1600x900.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/seo/uaix-search-preview-1600x900.png",
+          "public_url": "/assets/seo/uaix-search-preview-1600x900.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 338219,
+          "sha256": "0cd3ffb4f9fa943f1b3faadf31a9a282bbb55f4a444c7b9d6c870a7587e99b71"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/themes/uaix-authority-theme/style.css",
+      "category": "site-style",
+      "bytes": 208654,
+      "sha256": "a632522ddd70a1efc0a94d65b899791924cdfa8549c9172d0005e2c81bed4687",
+      "repository_targets": [
+        "public/assets/css/site.css",
+        "resources/css/site.css"
+      ],
+      "public_urls": [
+        "/assets/css/site.css"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/css/site.css",
+          "public_url": "/assets/css/site.css",
+          "transformation": "native-site-css",
+          "bytes": 206487,
+          "sha256": "0e06f81ed9537e86c18cf8db9bab704aeec15782eb2cb1e87dedf41aa17c6026"
+        },
+        {
+          "repository_target": "resources/css/site.css",
+          "public_url": null,
+          "transformation": "native-site-css",
+          "bytes": 206487,
+          "sha256": "0e06f81ed9537e86c18cf8db9bab704aeec15782eb2cb1e87dedf41aa17c6026"
+        }
+      ]
+    },
+    {
+      "source": "UAIX/wp-content/uploads/2026/04/uaix-shield-master-1-150x150.png",
+      "category": "historical-upload",
+      "bytes": 23973,
+      "sha256": "6dc1ae3e757bf1aaecca1cffc0d5891e9fb840035003df564c5ca20ef0a03559",
+      "repository_targets": [],
+      "public_urls": [],
+      "outputs": []
+    },
+    {
+      "source": "UAIX/wp-content/uploads/2026/04/uaix-shield-master-1-232x300.png",
+      "category": "historical-upload",
+      "bytes": 52289,
+      "sha256": "f8a9e022e5668101a5b1d33daae03dc4eb6263e3ff204fa059739e86e26b1ccf",
+      "repository_targets": [],
+      "public_urls": [],
+      "outputs": []
+    },
+    {
+      "source": "UAIX/wp-content/uploads/2026/04/uaix-shield-master-1.png",
+      "category": "historical-upload",
+      "bytes": 375074,
+      "sha256": "aa95506e89670acb13209f2309304edba343069ace1dbdd39659fe5538b1fed4",
+      "repository_targets": [],
+      "public_urls": [],
+      "outputs": []
+    },
+    {
+      "source": "UAIX/wp-content/uploads/2026/04/uaix-shield-master-150x150.png",
+      "category": "historical-upload",
+      "bytes": 23973,
+      "sha256": "6dc1ae3e757bf1aaecca1cffc0d5891e9fb840035003df564c5ca20ef0a03559",
+      "repository_targets": [],
+      "public_urls": [],
+      "outputs": []
+    },
+    {
+      "source": "UAIX/wp-content/uploads/2026/04/uaix-shield-master-232x300.png",
+      "category": "historical-upload",
+      "bytes": 52289,
+      "sha256": "f8a9e022e5668101a5b1d33daae03dc4eb6263e3ff204fa059739e86e26b1ccf",
+      "repository_targets": [],
+      "public_urls": [],
+      "outputs": []
+    },
+    {
+      "source": "UAIX/wp-content/uploads/2026/04/uaix-shield-master.png",
+      "category": "historical-upload",
+      "bytes": 375074,
+      "sha256": "aa95506e89670acb13209f2309304edba343069ace1dbdd39659fe5538b1fed4",
+      "repository_targets": [],
+      "public_urls": [],
+      "outputs": []
+    },
+    {
+      "source": "resources/native/uaix-explainer-thumbnail.png",
+      "category": "native-editorial-image",
+      "bytes": 1839163,
+      "sha256": "c07c0492485a89c3708233376c1f814e6cbf59adf4488ca8de734a21ba430fe1",
+      "repository_targets": [
+        "public/assets/images/uaix-explainer-thumbnail-c07c0492485a89c3.png"
+      ],
+      "public_urls": [
+        "/assets/images/uaix-explainer-thumbnail-c07c0492485a89c3.png"
+      ],
+      "outputs": [
+        {
+          "repository_target": "public/assets/images/uaix-explainer-thumbnail-c07c0492485a89c3.png",
+          "public_url": "/assets/images/uaix-explainer-thumbnail-c07c0492485a89c3.png",
+          "transformation": "byte-identical-copy",
+          "bytes": 1839163,
+          "sha256": "c07c0492485a89c3708233376c1f814e6cbf59adf4488ca8de734a21ba430fe1"
+        }
+      ]
+    }
+  ],
+  "deployment_patch": "2026.12.06.3"
+}

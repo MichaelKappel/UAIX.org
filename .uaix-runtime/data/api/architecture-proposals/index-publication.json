@@ -1,0 +1,18 @@
+[
+  {
+    "id": "architecture-publication",
+    "file": "publication.json",
+    "kind": "publication",
+    "status": "PROPOSED",
+    "report_ids": ["R01", "R02", "R03", "R04", "R05", "R06", "R07", "R08", "R09", "R10", "R11", "R12", "R13", "R14", "R15"],
+    "description": "Canonical human proposal copy and localized interface summaries; normative English source and explicit current/proposed boundaries."
+  },
+  {
+    "id": "architecture-conformance-pack",
+    "file": "conformance-pack.json",
+    "kind": "conformance-pack",
+    "status": "EXPERIMENTAL/REFERENCE",
+    "report_ids": ["R01", "R02", "R03", "R04", "R05", "R06", "R07", "R08", "R09", "R10", "R11", "R12", "R13", "R14", "R15"],
+    "description": "Reviewable local reference sources, schemas and fixtures with exact byte digests and execution commands. Expected cases are separate from actual test receipts."
+  }
+]

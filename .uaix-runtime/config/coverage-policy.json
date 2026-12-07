@@ -1,0 +1,177 @@
+{
+  "kind": "uaix.php-coverage-policy.v1",
+  "sourceRoot": "app",
+  "minimums": {
+    "linePercent": 80,
+    "branchPercent": 80,
+    "coveredPaths": 1
+  },
+  "environmentOverrides": {
+    "linePercent": "UAIX_MIN_PHP_COVERAGE",
+    "branchPercent": "UAIX_MIN_PHP_BRANCH_COVERAGE"
+  },
+  "criticalClasses": [
+    {
+      "class": "Uaix\\Application",
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 8
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\JsonRequestParser",
+      "minimumBranchPercent": 85,
+      "minimumCoveredPaths": 10
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\ValidationService",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 10
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\Validation\\AgentCommunicationValidationPolicy",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 85,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\Validation\\CapabilityAdaptiveValidationPolicy",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\Validation\\ConformanceRecordFactory",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\Validation\\GeneralValidationPolicy",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 85,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\Validation\\MessageNormalizer",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\Validation\\PolicySupport",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\Validation\\PolicyValidationPipeline",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 85,
+      "minimumCoveredPaths": 3
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\Validation\\SchemaValueValidator",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Domain\\Api\\Validation\\Spec04FileHandoffValidationPolicy",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 85,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Http\\ClientIpResolver",
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 3
+    },
+    {
+      "class": "Uaix\\Http\\Controller\\ApiController",
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 10
+    },
+    {
+      "class": "Uaix\\Http\\RateLimit\\FileRateLimiter",
+      "minimumLinePercent": 90,
+      "minimumBranchPercent": 90,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Http\\Request",
+      "minimumBranchPercent": 85,
+      "minimumCoveredPaths": 10
+    },
+    {
+      "class": "Uaix\\Http\\Response",
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 10
+    },
+    {
+      "class": "Uaix\\Http\\Router",
+      "minimumBranchPercent": 85,
+      "minimumCoveredPaths": 3
+    },
+    {
+      "class": "Uaix\\Http\\SecurityHeaders",
+      "minimumBranchPercent": 100,
+      "minimumCoveredPaths": 1
+    },
+    {
+      "class": "Uaix\\Support\\IntegrityBoundRuntime",
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Support\\Json",
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 5
+    },
+    {
+      "class": "Uaix\\Support\\SafeNativeCall",
+      "minimumBranchPercent": 80,
+      "minimumCoveredPaths": 3
+    }
+  ],
+  "criticalWorkflows": [
+    {
+      "id": "request-routing-and-error-boundary",
+      "classes": [
+        "Uaix\\Application",
+        "Uaix\\Http\\Request",
+        "Uaix\\Http\\Response",
+        "Uaix\\Http\\Router",
+        "Uaix\\Http\\SecurityHeaders"
+      ]
+    },
+    {
+      "id": "public-api-validation-boundary",
+      "classes": [
+        "Uaix\\Domain\\Api\\JsonRequestParser",
+        "Uaix\\Domain\\Api\\ValidationService",
+        "Uaix\\Domain\\Api\\Validation\\AgentCommunicationValidationPolicy",
+        "Uaix\\Domain\\Api\\Validation\\CapabilityAdaptiveValidationPolicy",
+        "Uaix\\Domain\\Api\\Validation\\ConformanceRecordFactory",
+        "Uaix\\Domain\\Api\\Validation\\GeneralValidationPolicy",
+        "Uaix\\Domain\\Api\\Validation\\MessageNormalizer",
+        "Uaix\\Domain\\Api\\Validation\\PolicySupport",
+        "Uaix\\Domain\\Api\\Validation\\PolicyValidationPipeline",
+        "Uaix\\Domain\\Api\\Validation\\SchemaValueValidator",
+        "Uaix\\Domain\\Api\\Validation\\Spec04FileHandoffValidationPolicy",
+        "Uaix\\Http\\Controller\\ApiController"
+      ]
+    },
+    {
+      "id": "client-identity-and-rate-limit-boundary",
+      "classes": ["Uaix\\Http\\ClientIpResolver", "Uaix\\Http\\RateLimit\\FileRateLimiter"]
+    },
+    {
+      "id": "integrity-bound-runtime-io",
+      "classes": [
+        "Uaix\\Support\\IntegrityBoundRuntime",
+        "Uaix\\Support\\Json",
+        "Uaix\\Support\\SafeNativeCall"
+      ]
+    }
+  ]
+}

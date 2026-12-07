@@ -1,0 +1,19 @@
+{
+    "release_date":  "2026-07-22",
+    "support_boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+    "safety_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win.",
+    "title":  "UAIX Limited Browser Support",
+    "status":  "active",
+    "package_version":  "3.198.0",
+    "last_updated_utc":  "2026-07-22T00:00:00Z",
+    "human_page":  "https://uaix.org/en-us/guides/limited-browser-support/",
+    "minimal_access_tier":  "https://uaix.org/en-us/guides/minimal-access-tier/",
+    "required_fallbacks":  [
+                               "static_html",
+                               "sitemap",
+                               "llms_txt",
+                               "compact_json",
+                               "plain_links"
+                           ],
+    "boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+}

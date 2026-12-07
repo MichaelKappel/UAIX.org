@@ -1,0 +1,387 @@
+{
+  "release": "2026.12.06.4",
+  "status": "design guidance, not adopted protocol",
+  "recommendations": [
+    {
+      "id": "PT-01",
+      "priority": "P0",
+      "owner": "architecture.uai",
+      "title": "Separate purpose, code evidence, memory and collaboration",
+      "decision": "Preserve stable 43 IDs; separate declared purpose, evidence, capabilities, required-set and validated state. Unknown is not software; observed executable artifacts activate scoped code QA, not a grant of execution.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "01",
+          "url": "/docs/project-types/reports/01-registry-architecture/index.html#registry"
+        },
+        {
+          "agent": "01",
+          "url": "/docs/project-types/reports/01-registry-architecture/index.html#resolution"
+        },
+        {
+          "agent": "06",
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#taxonomy"
+        }
+      ]
+    },
+    {
+      "id": "PT-02",
+      "priority": "P0",
+      "owner": "public-surface.uai",
+      "title": "Project-first site and wizard",
+      "decision": "Use shared selector in Step 1 and URL Builder; create data-driven locale-aware directory and per-type pages; preserve nine-step navigation, existing URL semantics, draft restore and accessibility.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "02",
+          "url": "/docs/project-types/reports/02-website-experience/index.html#wizard"
+        },
+        {
+          "agent": "02",
+          "url": "/docs/project-types/reports/02-website-experience/index.html#pages"
+        },
+        {
+          "agent": "02",
+          "url": "/docs/project-types/reports/02-website-experience/index.html#state"
+        },
+        {
+          "agent": "02",
+          "url": "/docs/project-types/reports/02-website-experience/index.html#accessibility"
+        }
+      ]
+    },
+    {
+      "id": "PT-03",
+      "priority": "P0",
+      "owner": "context.uai",
+      "title": "Book and series workflow first",
+      "decision": "Support new or existing fiction/nonfiction, outline, chapters, series editions, manuscript authority and revision permissions, research citations and authorial style. Distinguish locked prose from layout derivatives.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#book"
+        },
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#fiction"
+        },
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#records"
+        }
+      ]
+    },
+    {
+      "id": "PT-04",
+      "priority": "P0",
+      "owner": "handoff-pattern.uai",
+      "title": "Domain-aware prompt composition",
+      "decision": "Compose Create, Update, Resume and Handoff from project purpose, evidence, capabilities and selected behavior. Use standalone prompts; no unavailable private prerequisites; preserve real authority boundaries, explicit unknown, loops and anchors.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "03",
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#composer"
+        },
+        {
+          "agent": "03",
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#trust"
+        },
+        {
+          "agent": "03",
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#book-prompt"
+        },
+        {
+          "agent": "03",
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#mixed-book"
+        }
+      ]
+    },
+    {
+      "id": "PT-05",
+      "priority": "P0",
+      "owner": "test-plan.uai",
+      "title": "Book publication verification",
+      "decision": "Verify source hashes and editorial changes separately from print geometry, PDF margins, page count, embedded fonts, EPUB integrity, metadata and rights. Use retailer/edition-specific rules; require real proof for acceptance. Synthetic Book XII figures are not actual edition data.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#print"
+        },
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#epub"
+        },
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#layout"
+        },
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#fixtures"
+        }
+      ]
+    },
+    {
+      "id": "PT-06",
+      "priority": "P0",
+      "owner": "architecture.uai",
+      "title": "Consolidate record proposals before registration",
+      "decision": "Writing report proposes manuscript-manifest/editorial-glossary/citation-evidence; package report proposes shared editorial and artifact records; media report proposes asset inventory, rights, continuity, and export records. Resolve overlap by semantic ownership and reuse first; no new canonical mandatory files yet.",
+      "state": "open schema reconciliation; no normative adoption",
+      "evidence": [
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#records"
+        },
+        {
+          "agent": "05",
+          "url": "/docs/project-types/reports/05-creative-media/index.html#modules"
+        },
+        {
+          "agent": "07",
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#records"
+        }
+      ]
+    },
+    {
+      "id": "PT-07",
+      "priority": "P0",
+      "owner": "architecture.uai",
+      "title": "Versioned composable package contract",
+      "decision": "Preserve v0.1 and existing starters; evaluate proposed v0.2 composition and deterministic union, explicit closed file requirements and defensive validator with profile-aware errors. No adoption until contract, generator and validator parity.",
+      "state": "proposal for review; no normative adoption",
+      "evidence": [
+        {
+          "agent": "07",
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#composition"
+        },
+        {
+          "agent": "07",
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#security"
+        },
+        {
+          "agent": "01",
+          "url": "/docs/project-types/reports/01-registry-architecture/index.html#composition"
+        }
+      ]
+    },
+    {
+      "id": "PT-08",
+      "priority": "P0",
+      "owner": "public-surface.uai",
+      "title": "Book landing and guided setups",
+      "decision": "Feature book writing and publishing as first end-to-end project guide; distinguish creating a manuscript, editing, translation, cover design, print/EPUB release. Provide shareable non-sensitive setup link and clear planning-pilot limitation.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#pages"
+        },
+        {
+          "agent": "02",
+          "url": "/docs/project-types/reports/02-website-experience/index.html#pages"
+        },
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#publishing"
+        }
+      ]
+    },
+    {
+      "id": "PT-09",
+      "priority": "P1",
+      "owner": "matm-artifacts.uai",
+      "title": "Creative media and large artifacts",
+      "decision": "Keep media originals external; use versioned references and digests, rights/consent and export specs; separate objective checks from aesthetic review. Do not claim media inspection when tools cannot render it.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "05",
+          "url": "/docs/project-types/reports/05-creative-media/index.html#modules"
+        },
+        {
+          "agent": "05",
+          "url": "/docs/project-types/reports/05-creative-media/index.html#verification"
+        },
+        {
+          "agent": "05",
+          "url": "/docs/project-types/reports/05-creative-media/index.html#tool-limits"
+        },
+        {
+          "agent": "05",
+          "url": "/docs/project-types/reports/05-creative-media/index.html#mixed"
+        }
+      ]
+    },
+    {
+      "id": "PT-10",
+      "priority": "P1",
+      "owner": "matm-learning-verification.uai",
+      "title": "Research, education and other project profiles",
+      "decision": "Preserve epistemic evidence classes, dissent and negative findings; evaluate Universal Discovery Relay as voluntary verifiable research handoff. Separate wiki work product from long-term memory; treat custom descriptions as local data.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "06",
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#modules"
+        },
+        {
+          "agent": "06",
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#relay"
+        },
+        {
+          "agent": "06",
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#wiki"
+        },
+        {
+          "agent": "06",
+          "url": "/docs/project-types/reports/06-research-and-general/index.html#custom"
+        }
+      ]
+    },
+    {
+      "id": "PT-11",
+      "priority": "P0",
+      "owner": "public-surface.uai",
+      "title": "Human and machine discovery parity",
+      "decision": "Publish matching page guides, prompts, digests, API discovery and localization notices; stable identifiers across locales. No confidential details in shareable URLs, logs or public discovery. Candidate translations not certified.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "08",
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#docs"
+        },
+        {
+          "agent": "08",
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#discovery"
+        },
+        {
+          "agent": "08",
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#locale"
+        },
+        {
+          "agent": "03",
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#parity"
+        }
+      ]
+    },
+    {
+      "id": "PT-12",
+      "priority": "P0",
+      "owner": "test-plan.uai",
+      "title": "Integrated release gates",
+      "decision": "Trace all 43 types and mixed, unknown, legacy cases across UI, generated files and validation. Run real browser and package readback separately from reference tests; retain Apache private-memory denial and anchor preservation checks.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "08",
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#qa"
+        },
+        {
+          "agent": "08",
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#release"
+        },
+        {
+          "agent": "08",
+          "url": "/docs/project-types/reports/08-documentation-and-qa/index.html#trace"
+        },
+        {
+          "agent": "07",
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#tests"
+        },
+        {
+          "agent": "03",
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#tests"
+        }
+      ]
+    },
+    {
+      "id": "PT-13",
+      "priority": "P1",
+      "owner": "context.uai",
+      "title": "Writing specialties without immediate ID proliferation",
+      "decision": "Use nonfiction, poetry, scriptwriting, technical writing and editing subprofiles or roles initially. Review creative additions comics, sound-design, motion-graphics and performance separately; do not silently rename existing IDs.",
+      "state": "proposed taxonomy policy; existing registry unchanged",
+      "evidence": [
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#book"
+        },
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#translation"
+        },
+        {
+          "agent": "05",
+          "url": "/docs/project-types/reports/05-creative-media/index.html#taxonomy"
+        }
+      ]
+    },
+    {
+      "id": "PT-14",
+      "priority": "P0",
+      "owner": "constraints.uai",
+      "title": "Permission and information boundaries",
+      "decision": "Profiles, URLs, prompts and hashes grant no permissions. Do not copy private text to public discovery; custom descriptions are local data; preserve source authority, human approval where required, and protected anchor bytes.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "01",
+          "url": "/docs/project-types/reports/01-registry-architecture/index.html#resolution"
+        },
+        {
+          "agent": "03",
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#trust"
+        },
+        {
+          "agent": "07",
+          "url": "/docs/project-types/reports/07-packages-and-validators/index.html#security"
+        },
+        {
+          "agent": "05",
+          "url": "/docs/project-types/reports/05-creative-media/index.html#verification"
+        }
+      ]
+    },
+    {
+      "id": "PT-15",
+      "priority": "P0",
+      "owner": "file-handoff.uai",
+      "title": "Editorial handoff scope",
+      "decision": "Transfer only authorized source pointers, version hashes, chapter/edition scope, pending evidence and review criteria. A layout-only correction must not change locked manuscript prose or silently release the book.",
+      "state": "accepted design direction; implementation pending",
+      "evidence": [
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#layout"
+        },
+        {
+          "agent": "04",
+          "url": "/docs/project-types/reports/04-writing-and-publishing/index.html#prompt"
+        },
+        {
+          "agent": "03",
+          "url": "/docs/project-types/reports/03-prompt-generation/index.html#book-prompt"
+        }
+      ]
+    }
+  ],
+  "implementation_update": {
+    "deployment_version": "2026.12.06.8",
+    "status": "book planning workspace implemented in candidate; canonical adoption pending",
+    "workspace": "/docs/project-types/book-workspace/index.html",
+    "verification": "local Node and HTTP; browser blocked"
+  },
+  "book_memory_root": {
+    "release": "2026.12.06.8",
+    "guide": "/docs/project-types/book-memory-root.html",
+    "active_root": ".uai/",
+    "shared_namespace": ".uai/books/shared/",
+    "intake_namespace": ".uai/books/intake/",
+    "status": "root-memory guidance and staged planning ZIP implemented; canonical hierarchical import/validation pending"
+  },
+  "deployment_version": "2026.12.06.15"
+}

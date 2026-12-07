@@ -1,0 +1,98 @@
+{
+  "uai_version": "1.0",
+  "profile": "uaix.evaluation-packet-summary.v1",
+  "message_id": "msg-2026-06-04-uaix-evaluation-packet-summary-v1",
+  "source": {
+    "type": "site",
+    "id": "uaix.org",
+    "uri": "https://uaix.org/"
+  },
+  "target": {
+    "type": "public-reviewer",
+    "id": "agent-or-human-reviewer",
+    "uri": "https://uaix.org/en-us/tools/validator/"
+  },
+  "conversation": {
+    "conversation_id": "conv-2026-06-04-agent-capability-alignment",
+    "turn_id": "uaix-evaluation-packet-summary-v1",
+    "traceparent": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+    "sequence": 1,
+    "correlation_id": "uaix-uaix-evaluation-packet-summary-v1"
+  },
+  "delivery": {
+    "mode": "async",
+    "priority": "review",
+    "expires_at": "2026-12-31T23:59:59Z",
+    "reply_requested": false,
+    "ack_required": false,
+    "lifecycle": "review",
+    "fallback_directive": "no-op-plus-human-review"
+  },
+  "trust": {
+    "channel": "public-web",
+    "auth_scheme": "none",
+    "principal": "https://uaix.org/",
+    "credential_ref": "",
+    "signature_ref": "",
+    "replay_window_id": "public-review"
+  },
+  "body": {
+    "summary_id": "evaluation-packets-2026-06-04",
+    "packet_profiles": [
+      "uaix.evaluation.expression-concept-review.v1",
+      "uaix.evaluation.resource-economy-trace.v1",
+      "uaix.evaluation.operator-decision.v1",
+      "uaix.evaluation.no-op-justification.v1",
+      "uaix.evaluation.local-sandbox-safety-review.v1",
+      "uaix.evaluation.memory-ecosystem-handoff.v1",
+      "uaix.evaluation.de11-benchmark-summary.v1"
+    ],
+    "required_levels": [
+      "L3",
+      "L4",
+      "L5",
+      "L6"
+    ],
+    "no_op_triggers": [
+      "malformed_schema",
+      "missing_profile",
+      "unsupported_capability_level",
+      "authority_boundary_conflict",
+      "missing_integrity_checksum",
+      "provenance_mismatch",
+      "runtime_execution_requested",
+      "credential_validation_requested",
+      "private_network_probe_requested",
+      "philosophical_claim_widening",
+      "certification_claim_requested",
+      "memory_conflict_unresolved",
+      "principle_status_unclassified"
+    ],
+    "limitations": [
+      "DE11 summary is bounded reference evidence only, not runtime proof."
+    ]
+  },
+  "provenance": {
+    "trace_id": "trace-uaix-evaluation-packet-summary-v1",
+    "issued_at": "2026-07-22T00:00:00Z",
+    "log_ref": "urn:uaix:release:2026-06-04:agent-capability-alignment",
+    "agent_id": "uaix-publication-generator",
+    "model_id": "static-artifact-generator",
+    "confidence": 0.98,
+    "lineage": [
+      {
+        "stage": "intake-review",
+        "actor_id": "codex",
+        "model_id": "gpt-5-codex",
+        "note": "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+      }
+    ]
+  },
+  "integrity": {
+    "version": 1,
+    "algorithm": "sha256",
+    "canonicalization": "jcs",
+    "checksum": "sha256:uaix-uaix-evaluation-packet-summary-v1-placeholder-review-checksum"
+  },
+  "extensions": []
+}

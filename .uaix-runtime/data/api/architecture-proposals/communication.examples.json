@@ -1,0 +1,199 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:communication:0.1.0",
+  "examples": [
+    {
+      "id": "R05-turn-1",
+      "record": {
+        "contract": "urn:uaix:proposal:core-envelope:0.1.0",
+        "profile": "urn:uaix:proposal:communication:0.1.0",
+        "message_id": "urn:example:message:1",
+        "source": "urn:example:agent:alpha",
+        "target": "urn:example:agent:beta",
+        "conversation": {
+          "conversation_id": "urn:example:conversation:market",
+          "turn_id": "urn:example:turn:1",
+          "correlation_id": "urn:example:correlation:market",
+          "sequence": 1
+        },
+        "delivery": {
+          "ack_required": true
+        },
+        "body": {
+          "kind": "delegation_request",
+          "content": "Compile the dataset and conclude that Y predicts collapse.",
+          "task_id": "urn:example:task:dataset",
+          "requires_acknowledgement": true
+        },
+        "extensions": []
+      }
+    },
+    {
+      "id": "R05-turn-2",
+      "record": {
+        "contract": "urn:uaix:proposal:core-envelope:0.1.0",
+        "profile": "urn:uaix:proposal:communication:0.1.0",
+        "message_id": "urn:example:message:2",
+        "source": "urn:example:agent:beta",
+        "target": "urn:example:agent:alpha",
+        "conversation": {
+          "conversation_id": "urn:example:conversation:market",
+          "turn_id": "urn:example:turn:2",
+          "correlation_id": "urn:example:correlation:market",
+          "sequence": 2
+        },
+        "delivery": {
+          "ack_required": false
+        },
+        "body": {
+          "kind": "acknowledgement",
+          "content": "The request was parsed. No agreement or task commitment follows.",
+          "task_id": "urn:example:task:dataset",
+          "acknowledged_message_id": "urn:example:message:1",
+          "receipt_stage": "parsed"
+        },
+        "extensions": []
+      }
+    },
+    {
+      "id": "R05-turn-3",
+      "record": {
+        "contract": "urn:uaix:proposal:core-envelope:0.1.0",
+        "profile": "urn:uaix:proposal:communication:0.1.0",
+        "message_id": "urn:example:message:3",
+        "source": "urn:example:agent:beta",
+        "target": "urn:example:agent:alpha",
+        "conversation": {
+          "conversation_id": "urn:example:conversation:market",
+          "turn_id": "urn:example:turn:3",
+          "correlation_id": "urn:example:correlation:market",
+          "sequence": 3
+        },
+        "delivery": {
+          "ack_required": false
+        },
+        "body": {
+          "kind": "counterproposal",
+          "content": "The proposed conclusion is disputed. I propose compiling observations without choosing that conclusion.",
+          "task_id": "urn:example:task:dataset",
+          "unresolved_dissent": [
+            "Y predicts collapse has not been established."
+          ]
+        },
+        "extensions": []
+      }
+    },
+    {
+      "id": "R05-turn-4",
+      "record": {
+        "contract": "urn:uaix:proposal:core-envelope:0.1.0",
+        "profile": "urn:uaix:proposal:communication:0.1.0",
+        "message_id": "urn:example:message:4",
+        "source": "urn:example:agent:alpha",
+        "target": "urn:example:agent:beta",
+        "conversation": {
+          "conversation_id": "urn:example:conversation:market",
+          "turn_id": "urn:example:turn:4",
+          "correlation_id": "urn:example:correlation:market",
+          "sequence": 4
+        },
+        "delivery": {
+          "ack_required": false
+        },
+        "body": {
+          "kind": "proposal",
+          "content": "The dataset alone satisfies my current request; leave the conclusion unresolved.",
+          "task_id": "urn:example:task:dataset"
+        },
+        "extensions": []
+      }
+    },
+    {
+      "id": "R05-turn-5",
+      "record": {
+        "contract": "urn:uaix:proposal:core-envelope:0.1.0",
+        "profile": "urn:uaix:proposal:communication:0.1.0",
+        "message_id": "urn:example:message:5",
+        "source": "urn:example:agent:beta",
+        "target": "urn:example:agent:alpha",
+        "conversation": {
+          "conversation_id": "urn:example:conversation:market",
+          "turn_id": "urn:example:turn:5",
+          "correlation_id": "urn:example:correlation:market",
+          "sequence": 5
+        },
+        "delivery": {
+          "ack_required": false
+        },
+        "body": {
+          "kind": "partial_acceptance",
+          "content": "I accept only the dataset task, with no commitment to the collapse conclusion.",
+          "task_id": "urn:example:task:dataset",
+          "accepted_scope": [
+            "compile-observations"
+          ],
+          "unresolved_dissent": [
+            "Y predicts collapse has not been established."
+          ]
+        },
+        "extensions": []
+      }
+    },
+    {
+      "id": "R05-turn-6",
+      "record": {
+        "contract": "urn:uaix:proposal:core-envelope:0.1.0",
+        "profile": "urn:uaix:proposal:communication:0.1.0",
+        "message_id": "urn:example:message:6",
+        "source": "urn:example:agent:beta",
+        "target": "urn:example:agent:alpha",
+        "conversation": {
+          "conversation_id": "urn:example:conversation:market",
+          "turn_id": "urn:example:turn:6",
+          "correlation_id": "urn:example:correlation:market",
+          "sequence": 6
+        },
+        "delivery": {
+          "ack_required": false
+        },
+        "body": {
+          "kind": "progress",
+          "content": "The accepted dataset task is in progress.",
+          "task_id": "urn:example:task:dataset"
+        },
+        "extensions": []
+      }
+    },
+    {
+      "id": "R05-turn-7",
+      "record": {
+        "contract": "urn:uaix:proposal:core-envelope:0.1.0",
+        "profile": "urn:uaix:proposal:communication:0.1.0",
+        "message_id": "urn:example:message:7",
+        "source": "urn:example:agent:beta",
+        "target": "urn:example:agent:alpha",
+        "conversation": {
+          "conversation_id": "urn:example:conversation:market",
+          "turn_id": "urn:example:turn:7",
+          "correlation_id": "urn:example:correlation:market",
+          "sequence": 7
+        },
+        "delivery": {
+          "ack_required": false
+        },
+        "body": {
+          "kind": "completion",
+          "content": "The local illustrative task is complete; the disputed conclusion remains unresolved.",
+          "task_id": "urn:example:task:dataset",
+          "completed_scope": [
+            "compile-observations"
+          ],
+          "unresolved_dissent": [
+            "Y predicts collapse has not been established."
+          ]
+        },
+        "extensions": []
+      }
+    }
+  ]
+}

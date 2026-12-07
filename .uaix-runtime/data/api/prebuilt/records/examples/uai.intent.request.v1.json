@@ -1,0 +1,210 @@
+{
+  "profile_id": "uai.intent.request.v1",
+  "record_code": "UAI-REGI-0001",
+  "title": "UAI Intent Request v1",
+  "summary": "Request an explicit outcome or async task against a declared subject using the full UAI-1 envelope, trust metadata, and reviewable delivery controls.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uai.intent.request.v1",
+    "message_id": "msg-2026-04-22-0001",
+    "source": {
+      "type": "agent",
+      "id": "agent.alpha",
+      "label": "Agent Alpha",
+      "uri": "https://agents.alpha.example/runtime",
+      "did": "did:web:agents.alpha.example",
+      "role": "requesting-agent",
+      "implementation": "alpha-runtime-2.4.1"
+    },
+    "target": {
+      "type": "service",
+      "id": "uaix.gateway",
+      "label": "UAIX Gateway",
+      "uri": "https://uaix.org/wp-json/uaix/v1/discovery",
+      "did": "did:web:uaix.org",
+      "role": "public-record-gateway",
+      "implementation": "uaix-core-0.4.0"
+    },
+    "conversation": {
+      "conversation_id": "conv-2026-04-22-uaix-001",
+      "turn_id": "turn-001",
+      "traceparent": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+      "sequence": 1
+    },
+    "delivery": {
+      "mode": "async",
+      "priority": "interactive",
+      "expires_at": "2026-04-22T16:05:00Z",
+      "reply_requested": true,
+      "ack_required": true
+    },
+    "trust": {
+      "channel": "credentialed",
+      "auth_scheme": "did+vc",
+      "principal": "did:web:agents.alpha.example",
+      "credential_ref": "https://agents.alpha.example/credentials/uai-interop.json",
+      "signature_ref": "https://agents.alpha.example/signatures/msg-2026-04-22-0001.jws",
+      "replay_window_id": "rw-2026-04-22-0001",
+      "trust_profile": "uai.trust.did-vc-reference.v1",
+      "verification_status": "not_verified",
+      "credential_status": "not_checked",
+      "verifier_ref": "https://agents.alpha.example/verifiers/uai-trust-policy.json",
+      "trust_root_ref": "https://agents.alpha.example/.well-known/uai.json",
+      "proof_ref": "https://agents.alpha.example/signatures/msg-2026-04-22-0001.jws",
+      "replay_policy_ref": "https://agents.alpha.example/trust/replay-policy.json",
+      "verification_checked_at": "2026-04-22T16:00:00Z",
+      "verification_expires_at": "2026-04-22T16:05:00Z",
+      "assurance_level": "reference_only"
+    },
+    "body": {
+      "intent": "resolve-profile",
+      "subject": "uai.task.status.v1",
+      "requested_profile": "uai.task.status.v1",
+      "parameters": {
+        "include_schema": true,
+        "include_example": true,
+        "include_field_registry": true
+      },
+      "constraints": [
+        "public-record-only",
+        "trace-linked",
+        "validator-ready"
+      ],
+      "response_profile": "uai.intent.response.v1"
+    },
+    "provenance": {
+      "trace_id": "trace-7f3a2d",
+      "parent_trace_id": "trace-root-uaix-2026",
+      "issued_at": "2026-04-22T16:00:00Z",
+      "log_ref": "urn:uaix:log:2026:0001",
+      "agent_id": "agent.alpha",
+      "model_id": "model.alpha.reasoner-2",
+      "confidence": 0.98,
+      "lineage": [
+        {
+          "stage": "request-composition",
+          "actor_id": "agent.alpha",
+          "model_id": "model.alpha.reasoner-2",
+          "note": "Requested the async task-status profile and matching field registry."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 2,
+      "algorithm": "sha256",
+      "canonicalization": "jcs",
+      "checksum": "sha256:dd8a9d16c9226cc9d1f4888a4d2bbcbf06b5b4b8"
+    },
+    "extensions": [
+      {
+        "namespace": "urn:uaix:ext:delivery",
+        "purpose": "Explicit async request handling and expiry semantics.",
+        "critical": false
+      }
+    ]
+  },
+  "keyless_message": [
+    "1.0",
+    "uai.intent.request.v1",
+    "msg-2026-04-22-0001",
+    [
+      "agent",
+      "agent.alpha",
+      "Agent Alpha",
+      "https://agents.alpha.example/runtime",
+      "did:web:agents.alpha.example",
+      "requesting-agent",
+      "alpha-runtime-2.4.1"
+    ],
+    [
+      "service",
+      "uaix.gateway",
+      "UAIX Gateway",
+      "https://uaix.org/wp-json/uaix/v1/discovery",
+      "did:web:uaix.org",
+      "public-record-gateway",
+      "uaix-core-0.4.0"
+    ],
+    [
+      "conv-2026-04-22-uaix-001",
+      "turn-001",
+      null,
+      "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+      1
+    ],
+    [
+      "async",
+      "interactive",
+      "2026-04-22T16:05:00Z",
+      true,
+      true
+    ],
+    [
+      "credentialed",
+      "did+vc",
+      "did:web:agents.alpha.example",
+      "https://agents.alpha.example/credentials/uai-interop.json",
+      "https://agents.alpha.example/signatures/msg-2026-04-22-0001.jws",
+      "rw-2026-04-22-0001",
+      "uai.trust.did-vc-reference.v1",
+      "not_verified",
+      "not_checked",
+      "https://agents.alpha.example/verifiers/uai-trust-policy.json",
+      "https://agents.alpha.example/.well-known/uai.json",
+      "https://agents.alpha.example/signatures/msg-2026-04-22-0001.jws",
+      "https://agents.alpha.example/trust/replay-policy.json",
+      "2026-04-22T16:00:00Z",
+      "2026-04-22T16:05:00Z",
+      "reference_only"
+    ],
+    [
+      "resolve-profile",
+      "uai.task.status.v1",
+      "uai.task.status.v1",
+      {
+        "include_schema": true,
+        "include_example": true,
+        "include_field_registry": true
+      },
+      [
+        "public-record-only",
+        "trace-linked",
+        "validator-ready"
+      ],
+      "uai.intent.response.v1"
+    ],
+    [
+      "trace-7f3a2d",
+      "trace-root-uaix-2026",
+      "2026-04-22T16:00:00Z",
+      "urn:uaix:log:2026:0001",
+      "agent.alpha",
+      "model.alpha.reasoner-2",
+      0.98,
+      [
+        [
+          "request-composition",
+          "agent.alpha",
+          "model.alpha.reasoner-2",
+          "Requested the async task-status profile and matching field registry."
+        ]
+      ]
+    ],
+    [
+      2,
+      "sha256",
+      "jcs",
+      "sha256:dd8a9d16c9226cc9d1f4888a4d2bbcbf06b5b4b8"
+    ],
+    [
+      [
+        "urn:uaix:ext:delivery",
+        "Explicit async request handling and expiry semantics.",
+        false
+      ]
+    ]
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.intent.request.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.intent.request.v1"
+}

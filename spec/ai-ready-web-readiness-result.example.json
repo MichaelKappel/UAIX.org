@@ -1,0 +1,121 @@
+{
+  "profileId": "uaix.ai-ready-web.readiness-result.v1",
+  "version": "1.0.0",
+  "generatedAtUtc": "2026-06-27T00:00:00Z",
+  "siteUrl": "https://uaix.org/",
+  "assessedProfiles": [
+    "ARW-F0",
+    "ARW-F1",
+    "ARW-F2"
+  ],
+  "summary": {
+    "status": "pass_with_warnings",
+    "score": 86,
+    "manualReviewRequired": true,
+    "publicationStatus": "Source-ready example. Live publication still requires production package build, upload, root discovery refresh, and live verification."
+  },
+  "checks": [
+    {
+      "id": "discovery-static-assets",
+      "requirementId": "ARW-020",
+      "category": "discovery",
+      "status": "pass",
+      "evidence": [
+        "robots.txt",
+        "sitemap.xml",
+        ".well-known/uaix.json",
+        "llms.txt"
+      ],
+      "notes": "Local source assets parse and point to canonical UAIX routes."
+    },
+    {
+      "id": "ai-ready-machine-files",
+      "requirementId": "ARW-023",
+      "category": "discovery",
+      "status": "pass",
+      "evidence": [
+        "spec/ai-ready-web-requirements.json",
+        "spec/ai-ready-web-maturity-register.json",
+        "spec/ai-ready-web-route-inventory.json"
+      ],
+      "notes": "Route inventory and program assets are source-added."
+    },
+    {
+      "id": "aeo-geo-ethical-guidance",
+      "requirementId": "ARW-026",
+      "category": "discovery",
+      "status": "pass",
+      "evidence": [
+        "https://uaix.org/en-us/ai-ready-web/answer-engine-optimization/",
+        "https://uaix.org/en-us/ai-ready-web/generative-engine-optimization/",
+        "spec/ai-ready-web-route-inventory.json",
+        "spec/ai-ready-web-maturity-register.json"
+      ],
+      "notes": "Source adds dedicated AEO/GEO guidance and blocks cloaking, hidden bot-only text, keyword stuffing, fake citations, prompt injection, and ranking guarantees."
+    },
+    {
+      "id": "target-site-implementation-contract",
+      "requirementId": "ARW-027",
+      "category": "discovery",
+      "status": "pass",
+      "evidence": [
+        "AI-Ready Web page contract",
+        "Document dossier guidance",
+        "llms.txt",
+        ".well-known/uaix.json",
+        "spec/ai-ready-web-manifest.example.json",
+        "target-site artifact checklist"
+      ],
+      "notes": "Guidance tells visiting agents to audit and implement the strategy on the user's target site or repository, create or align manifest, .well-known, route inventory, readiness result, robots, sitemap, llms, structured data, support boundaries, tests, and package/root-file output when applicable, and not to copy UAIX content or create a page about UAIX guidance unless explicitly asked."
+    },
+    {
+      "id": "support-boundary-scan",
+      "requirementId": "ARW-002",
+      "category": "governance",
+      "status": "pass",
+      "evidence": [
+        "AI-Ready Web pages",
+        "machine artifacts",
+        "static discovery test"
+      ],
+      "notes": "Artifacts include no certification, endorsement, runtime, credential-validation, safety-proof, or consciousness-proof boundary."
+    },
+    {
+      "id": "live-source-version-drift",
+      "requirementId": "ARW-051",
+      "category": "operations",
+      "status": "warning",
+      "evidence": [
+        "2026-06-21 live sample found live .well-known/uaix.json behind local source discovery",
+        "Current source has advanced since the dated sample",
+        "Fresh package build, root discovery refresh, cache clear, and live re-sample are required before claiming live-complete status"
+      ],
+      "notes": "Do not claim the AI-Ready Web program or NuGet inventory is live-complete until publish output is refreshed from current source, root discovery is replaced, caches clear, and post-upload checks pass."
+    },
+    {
+      "id": "rest-method-mismatch-problem-details",
+      "requirementId": "ARW-033",
+      "category": "api",
+      "status": "warning",
+      "evidence": [
+        "Live POST /wp-json/uaix/v1/catalog returned 404 JSON",
+        "Source fix added 405 Problem Details normalization for known UAIX REST routes"
+      ],
+      "notes": "Rebuild and publish uaix-core before treating unsupported-method Problem Details as live-fixed."
+    }
+  ],
+  "blockers": [],
+  "warnings": [
+    "Manual accessibility, translation, and live route verification are still required before production publication.",
+    "The live/source version-drift finding is dated evidence from 2026-06-21 and must be re-sampled after the next package build, upload, root discovery refresh, and cache clear.",
+    "Live unsupported POST /wp-json/uaix/v1/catalog still needs the source 405 Problem Details fix published."
+  ],
+  "skippedChecks": [
+    {
+      "id": "manual-screen-reader-review",
+      "reason": "Source implementation pass cannot complete manual assistive-technology review.",
+      "residualRisk": "A later production-readiness pass should check keyboard, screen-reader, mobile, and translated page behavior."
+    }
+  ],
+  "supportBoundary": "This readiness result is evidence for review. It is not UAIX certification, endorsement, runtime execution authority, credential validation, safety proof, or proof of agent intelligence."
+}

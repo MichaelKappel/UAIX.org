@@ -1,0 +1,36 @@
+PASS en-us/ai-memory-setup-url-builder: 43 types plus unspecified; 43 additional options; no-cache
+PASS en-us/ai-memory-setup-url-builder: all new project scripts returned exact current bytes
+PASS en-us/ai-memory-package-wizard: 43 types plus unspecified; 43 additional options; no-cache
+PASS en-us/ai-memory-package-wizard: all new project scripts returned exact current bytes
+PASS fr-fr/ai-memory-setup-url-builder: 43 types plus unspecified; 43 additional options; no-cache
+PASS fr-fr/ai-memory-setup-url-builder: all new project scripts returned exact current bytes
+PASS fr-fr/ai-memory-package-wizard: 43 types plus unspecified; 43 additional options; no-cache
+PASS fr-fr/ai-memory-package-wizard: all new project scripts returned exact current bytes
+PASS es-es/ai-memory-setup-url-builder: 43 types plus unspecified; 43 additional options; no-cache
+PASS es-es/ai-memory-setup-url-builder: all new project scripts returned exact current bytes
+PASS es-es/ai-memory-package-wizard: 43 types plus unspecified; 43 additional options; no-cache
+PASS es-es/ai-memory-package-wizard: all new project scripts returned exact current bytes
+PASS zh-cn/ai-memory-setup-url-builder: 43 types plus unspecified; 43 additional options; no-cache
+PASS zh-cn/ai-memory-setup-url-builder: all new project scripts returned exact current bytes
+PASS zh-cn/ai-memory-package-wizard: 43 types plus unspecified; 43 additional options; no-cache
+PASS zh-cn/ai-memory-package-wizard: all new project scripts returned exact current bytes
+PASS GET /.uai/identity.uai 403
+PASS HEAD /.uai/identity.uai 403
+PASS GET /.UAI/identity.uai 403
+PASS HEAD /.UAI/identity.uai 403
+PASS GET /%2euai/identity.uai 403
+PASS HEAD /%2euai/identity.uai 403
+PASS GET /docs/project-types/reports/04-writing-and-publishing/index.html 403
+PASS HEAD /docs/project-types/reports/04-writing-and-publishing/index.html 403
+PASS GET /docs/project-types/report-index.json 403
+PASS HEAD /docs/project-types/report-index.json 403
+PASS GET /.uaix-runtime/DEPLOYMENT-MANIFEST.json 403
+PASS HEAD /.uaix-runtime/DEPLOYMENT-MANIFEST.json 403
+PASS GET /UAIX.org-v2026.12.06.10-root-deployment.zip 403
+PASS HEAD /UAIX.org-v2026.12.06.10-root-deployment.zip 403
+PASS GET /.well-known/uai.json 200
+PASS HEAD /.well-known/uai.json 200
+PASS GET /uaix-release.json 200
+PASS HEAD /uaix-release.json 200
+PASS GET /docs/project-types/book-workspace/index.html 200
+PASS HEAD /docs/project-types/book-workspace/index.html 200

@@ -1,0 +1,104 @@
+{
+  "kind": "uaix.native-api-contract-repair-report.v1",
+  "authority": "Published registry entries whose expected_status is pass and their paired example fixtures",
+  "source_policy": "The WordPress source snapshot remains byte-identical under data/api/uai-1; repaired native records are generated under data/api/prebuilt.",
+  "repair_count": 16,
+  "repairs": [
+    {
+      "profile_id": "uaix.ability-profile.v1",
+      "category": "shared-schema-specialization",
+      "reason": "The registry publishes a pass fixture under a shared schema file; the native profile record specializes its identifier discriminator.",
+      "path": "properties.profile.const"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l0.v1",
+      "category": "shared-schema-specialization",
+      "reason": "The registry publishes a pass fixture under a shared schema file; the native profile record specializes its identifier discriminator.",
+      "path": "properties.profile.const"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l1.v1",
+      "category": "shared-schema-specialization",
+      "reason": "The registry publishes a pass fixture under a shared schema file; the native profile record specializes its identifier discriminator.",
+      "path": "properties.profile.const"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l2.v1",
+      "category": "shared-schema-specialization",
+      "reason": "The registry publishes a pass fixture under a shared schema file; the native profile record specializes its identifier discriminator.",
+      "path": "properties.profile.const"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l3.v1",
+      "category": "shared-schema-specialization",
+      "reason": "The registry publishes a pass fixture under a shared schema file; the native profile record specializes its identifier discriminator.",
+      "path": "properties.profile.const"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l4.v1",
+      "category": "shared-schema-specialization",
+      "reason": "The registry publishes a pass fixture under a shared schema file; the native profile record specializes its identifier discriminator.",
+      "path": "properties.profile.const"
+    },
+    {
+      "profile_id": "uaix.ability-profile.l5.v1",
+      "category": "shared-schema-specialization",
+      "reason": "The registry publishes a pass fixture under a shared schema file; the native profile record specializes its identifier discriminator.",
+      "path": "properties.profile.const"
+    },
+    {
+      "profile_id": "uaix.package.v0.1",
+      "category": "schema-derived-profile-discriminator",
+      "reason": "This published profile-native record declares its canonical identifier outside the envelope profile field.",
+      "path": "profileId"
+    },
+    {
+      "profile_id": "uaix.persona.storage-binding.v1",
+      "category": "declared-schema-repair",
+      "reason": "The published expected-pass storage-binding example carries reviewed dimension metadata on canonical path rows. The companion persona schema and this schema's storage-record definition establish the value domains, but path_registry_record omitted those properties while closing additional properties.",
+      "path": "$defs.path_registry_record.properties.depth_level_0_to_10"
+    },
+    {
+      "profile_id": "uaix.persona.storage-binding.v1",
+      "category": "declared-schema-repair",
+      "reason": "The published expected-pass storage-binding example carries reviewed dimension metadata on canonical path rows. The companion persona schema and this schema's storage-record definition establish the value domains, but path_registry_record omitted those properties while closing additional properties.",
+      "path": "$defs.path_registry_record.properties.source_confidence"
+    },
+    {
+      "profile_id": "uaix.persona.storage-binding.v1",
+      "category": "declared-schema-repair",
+      "reason": "The published expected-pass storage-binding example carries reviewed dimension metadata on canonical path rows. The companion persona schema and this schema's storage-record definition establish the value domains, but path_registry_record omitted those properties while closing additional properties.",
+      "path": "$defs.path_registry_record.properties.disclosure_boundary"
+    },
+    {
+      "profile_id": "uaix.persona.storage-binding.v1",
+      "category": "declared-schema-repair",
+      "reason": "The published expected-pass storage-binding example carries reviewed dimension metadata on canonical path rows. The companion persona schema and this schema's storage-record definition establish the value domains, but path_registry_record omitted those properties while closing additional properties.",
+      "path": "$defs.path_registry_record.properties.depth_confidence_split"
+    },
+    {
+      "profile_id": "uaix.persona.storage-binding.v1",
+      "category": "schema-derived-profile-discriminator",
+      "reason": "This published profile-native record declares its canonical identifier outside the envelope profile field.",
+      "path": "profileId"
+    },
+    {
+      "profile_id": "uaix.advanced-persona.receiver-readiness.v1",
+      "category": "schema-derived-profile-discriminator",
+      "reason": "This published profile-native record declares its canonical identifier outside the envelope profile field.",
+      "path": "profileId"
+    },
+    {
+      "profile_id": "uaix.advanced-persona.package-required-authorities.v1",
+      "category": "schema-derived-profile-discriminator",
+      "reason": "This published profile-native record declares its canonical identifier outside the envelope profile field.",
+      "path": "format"
+    },
+    {
+      "profile_id": "uaix.capability-ladder.v1",
+      "category": "declared-schema-repair",
+      "reason": "The published pass example defines levels as the ordered L0-L6 collection, while the source schema incorrectly declares levels as a string.",
+      "path": "properties.body.properties.levels"
+    }
+  ]
+}

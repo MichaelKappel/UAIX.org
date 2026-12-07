@@ -1,0 +1,142 @@
+Options -ExecCGI -Includes -Indexes -MultiViews
+DirectoryIndex index.php
+
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_headers.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_mime.c>
+    Require all denied
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Private project memory: deny before redirects and public-file shortcuts.
+    RewriteRule (^|/)\.uai(?:/|$) - [F,L,NC]
+    RewriteRule (^|/)[^/]*\.uai(?:/|$) - [F,L,NC]
+
+    # Private research reports and source index: deny before redirects and public-file shortcuts.
+    RewriteRule ^docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$)) - [F,L,NC]
+
+    # These rules must precede the existing-file shortcut. The root-deployable
+    # archive keeps all nonpublic application files below .uaix-runtime. Legacy
+    # private roots are denied so a partial extraction cannot expose source.
+    RewriteRule ^(?:\.uaix-runtime|app|bootstrap|config|content|data|resources|var)(?:/|$) - [R=404,L,NC]
+    RewriteRule (^|/)UAIX\.org-.*\.zip(?:\.sha256)?(?:/|$) - [F,L,NC]
+    RewriteRule ^(?:DEPLOYMENT-MANIFEST\.json|UAIX-NoWordPress-v[0-9]+\.[0-9]+\.[0-9]+-root-deployable(?:\.manifest\.json|\.zip(?:\.sha256)?))$ - [R=404,L,NC]
+    RewriteRule (?:^|/)\.(?!well-known(?:/|$)) - [R=404,L,NC]
+
+    RewriteCond %{HTTP_HOST} !^(?:(?:www\.)?(?:uaix|uiax)\.org|localhost|127\.0\.0\.1)(?::\d+)?$ [NC]
+    RewriteRule ^ - [F,L]
+
+    RewriteCond %{HTTP_HOST} ^(?:www\.uaix\.org|(?:www\.)?uiax\.org)(?::\d+)?$ [NC]
+    RewriteRule ^ https://uaix.org%{REQUEST_URI} [R=301,L,NE]
+
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP_HOST} ^uaix\.org(?::\d+)?$ [NC]
+    RewriteRule ^ https://uaix.org%{REQUEST_URI} [R=301,L,NE]
+
+    # Compatibility redirects for retired public asset URLs (no application files).
+    RewriteRule ^wp\-content/plugins/uaix\-core/assets/css/protocol\-surface\.css$ /assets/css/protocol-surface.css [R=301,L,NE]
+    RewriteRule ^wp\-content/plugins/uaix\-core/assets/js/advanced\-persona\-validator\.js$ /assets/js/advanced-persona-validator.js [R=301,L,NE]
+    RewriteRule ^wp\-content/plugins/uaix\-core/assets/js/protocol\-surface\.js$ /assets/js/protocol-surface.js [R=301,L,NE]
+    RewriteRule ^wp\-content/plugins/uaix\-core/assets/js/validator\-workbench\.js$ /assets/js/validator-workbench.js [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/agent\-skills/uaix\-uai\-1/SKILL\.md$ /assets/agent-skills/uaix-uai-1/SKILL.md [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/agent\-skills/uaix\-uai\-1/references/evidence\-workflow\.md$ /assets/agent-skills/uaix-uai-1/references/evidence-workflow.md [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/agent\-skills/uaix\-uai\-1/references/route\-map\.md$ /assets/agent-skills/uaix-uai-1/references/route-map.md [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/agent\-skills/uaix\-uai\-1/references/support\-boundaries\.md$ /assets/agent-skills/uaix-uai-1/references/support-boundaries.md [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/downloads/uai\-memory\-management\-v3\.198\.0\.zip$ /downloads/uai-memory-management-v3.198.0.zip [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/downloads/uai\-memory\-management\-v3\.198\.0\.zip\.sha256$ /downloads/uai-memory-management-v3.198.0.zip.sha256 [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/downloads/uaix\-talisman\-client\-v3\.198\.0\.zip$ /downloads/uaix-talisman-client-v3.198.0.zip [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/downloads/uaix\-talisman\-client\-v3\.198\.0\.zip\.sha256$ /downloads/uaix-talisman-client-v3.198.0.zip.sha256 [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/downloads/uaix\-uai\-1\-agent\-skill\-v0\.1\.0\.zip$ /downloads/uaix-uai-1-agent-skill-v0.1.0.zip [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/downloads/uaix\-uai\-1\-agent\-skill\-v0\.1\.0\.zip\.sha256$ /downloads/uaix-uai-1-agent-skill-v0.1.0.zip.sha256 [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/js/ai\-memory\-setup\-url\-builder\.js$ /assets/js/ai-memory-setup-url-builder.js [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/js/ai\-memory\-wizard\.js$ /assets/js/ai-memory-wizard.js [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/js/navigation\.js$ /assets/js/navigation.js [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/apple\-touch\-icon\.png$ /assets/press/apple-touch-icon.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/favicon\-16\.png$ /assets/press/favicon-16.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/favicon\-32\.png$ /assets/press/favicon-32.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/apple\-touch\-icon\.png$ /assets/press/transparent/apple-touch-icon.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/favicon\-16\.png$ /assets/press/transparent/favicon-16.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/favicon\-32\.png$ /assets/press/transparent/favicon-32.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/favicon\.ico$ /assets/press/transparent/favicon.ico [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/uaix\-lockup\-640\.png$ /assets/press/transparent/uaix-lockup-640.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/uaix\-lockup\-master\.png$ /assets/press/transparent/uaix-lockup-master.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/uaix\-logo\-primary\.png$ /assets/press/transparent/uaix-logo-primary.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/uaix\-shield\-master\.png$ /assets/press/transparent/uaix-shield-master.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/uaix\-shield\-thumbnail\-128\.png$ /assets/press/transparent/uaix-shield-thumbnail-128.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/uaix\-shield\-thumbnail\-192\.png$ /assets/press/transparent/uaix-shield-thumbnail-192.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/uaix\-shield\-thumbnail\-512\.png$ /assets/press/transparent/uaix-shield-thumbnail-512.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/transparent/uaix\-shield\-thumbnail\-64\.png$ /assets/press/transparent/uaix-shield-thumbnail-64.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/uaix\-lockup\-640\.png$ /assets/press/uaix-lockup-640.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/uaix\-lockup\-master\.png$ /assets/press/uaix-lockup-master.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/uaix\-logo\-primary\.png$ /assets/press/uaix-logo-primary.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/uaix\-shield\-master\.png$ /assets/press/uaix-shield-master.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/uaix\-shield\-thumbnail\-128\.png$ /assets/press/uaix-shield-thumbnail-128.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/uaix\-shield\-thumbnail\-192\.png$ /assets/press/uaix-shield-thumbnail-192.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/uaix\-shield\-thumbnail\-512\.png$ /assets/press/uaix-shield-thumbnail-512.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/press/uaix\-shield\-thumbnail\-64\.png$ /assets/press/uaix-shield-thumbnail-64.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/promos/uai\-for\-agents\-wizard\-transparent\.png$ /assets/promos/uai-for-agents-wizard-transparent.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/promos/uai\-for\-agents\-wizard\.jpg$ /assets/promos/uai-for-agents-wizard.jpg [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/promos/uai\-human\-wizard\-transparent\.png$ /assets/promos/uai-human-wizard-transparent.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/promos/uai\-human\-wizard\.jpg$ /assets/promos/uai-human-wizard.jpg [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/seo/uaix\-search\-preview\-1200x1200\.png$ /assets/seo/uaix-search-preview-1200x1200.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/seo/uaix\-search\-preview\-1200x630\.png$ /assets/seo/uaix-search-preview-1200x630.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/seo/uaix\-search\-preview\-1200x900\.png$ /assets/seo/uaix-search-preview-1200x900.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/assets/seo/uaix\-search\-preview\-1600x900\.png$ /assets/seo/uaix-search-preview-1600x900.png [R=301,L,NE]
+    RewriteRule ^wp\-content/themes/uaix\-authority\-theme/style\.css$ /assets/css/site.css [R=301,L,NE]
+    RewriteRule ^wp\-content/uploads/2026/04/uaix\-shield\-master\-1\-150x150\.png$ /assets/press/uaix-shield-master.png [R=301,L,NE]
+    RewriteRule ^wp\-content/uploads/2026/04/uaix\-shield\-master\-1\-232x300\.png$ /assets/press/uaix-shield-master.png [R=301,L,NE]
+    RewriteRule ^wp\-content/uploads/2026/04/uaix\-shield\-master\-1\.png$ /assets/press/uaix-shield-master.png [R=301,L,NE]
+    RewriteRule ^wp\-content/uploads/2026/04/uaix\-shield\-master\-150x150\.png$ /assets/press/uaix-shield-master.png [R=301,L,NE]
+    RewriteRule ^wp\-content/uploads/2026/04/uaix\-shield\-master\-232x300\.png$ /assets/press/uaix-shield-master.png [R=301,L,NE]
+    RewriteRule ^wp\-content/uploads/2026/04/uaix\-shield\-master\.png$ /assets/press/uaix-shield-master.png [R=301,L,NE]
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+<FilesMatch "(?i)^(?!index\.php$).*\.(?:bak|conf|env|inc|ini|log|phar|php[0-9]*|phps|phtml|sqlite3?)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "(?i)^(?:DEPLOYMENT-MANIFEST\.json|UAIX-NoWordPress-v[0-9]+\.[0-9]+\.[0-9]+-root-deployable(?:\.manifest\.json|\.zip(?:\.sha256)?))$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "(?i)\.uai$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+AddType application/octet-stream .bin
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "accelerometer=(), browsing-topics=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    Header always unset X-Powered-By
+    Header always set Cache-Control "private, no-store" "expr=%{REQUEST_URI} =~ m#(?:^|/)(?:\.uai(?:/|$)|[^/]*\.uai(?:/|$))|^/docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$))#i"
+    Header always set X-Robots-Tag "noindex, nofollow, noarchive" "expr=%{REQUEST_URI} =~ m#(?:^|/)(?:\.uai(?:/|$)|[^/]*\.uai(?:/|$))|^/docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$))#i"
+
+    <FilesMatch "(?i)\.(?:json|md|sha256|sql|txt)$">
+        Header set Access-Control-Allow-Origin "*"
+        Header set Cache-Control "public, max-age=300, stale-while-revalidate=86400"
+        Header set Content-Security-Policy "default-src 'none'; frame-ancestors 'none'; sandbox"
+    </FilesMatch>
+
+    <FilesMatch "(?i)\.(?:bin|css|gif|ico|jpe?g|js|png|svg|webp|woff2?|zip)$">
+        Header set Access-Control-Allow-Origin "*"
+        Header set Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+    </FilesMatch>
+</IfModule>

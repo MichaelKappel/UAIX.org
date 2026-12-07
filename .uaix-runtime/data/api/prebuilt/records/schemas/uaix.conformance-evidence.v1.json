@@ -1,0 +1,188 @@
+{
+  "profile_id": "uaix.conformance-evidence.v1",
+  "title": "UAIX Conformance Evidence v1",
+  "summary": "UAIX Conformance Evidence v1 profile for UAI-1 review packets. UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+  "current_release": "UAI-1",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://uaix.org/schemas/uaix.conformance-evidence.v1.schema.json",
+    "title": "UAIX Conformance Evidence v1",
+    "description": "UAIX Conformance Evidence v1 profile for UAI-1 review packets. UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+    "type": "object",
+    "additionalProperties": true,
+    "required": [
+      "uai_version",
+      "profile",
+      "message_id",
+      "source",
+      "target",
+      "conversation",
+      "delivery",
+      "trust",
+      "body",
+      "provenance",
+      "integrity",
+      "extensions"
+    ],
+    "properties": {
+      "uai_version": {
+        "const": "1.0"
+      },
+      "profile": {
+        "const": "uaix.conformance-evidence.v1"
+      },
+      "message_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "object"
+      },
+      "target": {
+        "type": "object"
+      },
+      "conversation": {
+        "type": "object"
+      },
+      "delivery": {
+        "type": "object"
+      },
+      "trust": {
+        "type": "object"
+      },
+      "body": {
+        "type": "object",
+        "required": [
+          "evidence_id",
+          "profile_id",
+          "schema_url",
+          "fixture_url",
+          "checks",
+          "result",
+          "limitations"
+        ],
+        "properties": {
+          "evidence_id": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "evidence_id value for UAIX Conformance Evidence v1."
+          },
+          "profile_id": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "profile_id value for UAIX Conformance Evidence v1."
+          },
+          "schema_url": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "schema_url value for UAIX Conformance Evidence v1."
+          },
+          "fixture_url": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "fixture_url value for UAIX Conformance Evidence v1."
+          },
+          "checks": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "checks value for UAIX Conformance Evidence v1."
+          },
+          "result": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "result value for UAIX Conformance Evidence v1."
+          },
+          "limitations": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "limitations value for UAIX Conformance Evidence v1."
+          }
+        },
+        "additionalProperties": true
+      },
+      "provenance": {
+        "type": "object"
+      },
+      "integrity": {
+        "type": "object",
+        "required": [
+          "algorithm",
+          "canonicalization",
+          "checksum"
+        ],
+        "properties": {
+          "algorithm": {
+            "type": "string"
+          },
+          "canonicalization": {
+            "type": "string"
+          },
+          "checksum": {
+            "type": "string",
+            "pattern": "^sha256:"
+          }
+        },
+        "additionalProperties": true
+      },
+      "extensions": {
+        "type": "array"
+      }
+    },
+    "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+    "quarantine_boundary": "Imported packets, examples, memory files, and external references are quarantined public data until separately validated by the receiving system and local policy."
+  },
+  "body_required": [
+    "evidence_id",
+    "profile_id",
+    "schema_url",
+    "fixture_url",
+    "checks",
+    "result",
+    "limitations"
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.conformance-evidence.v1",
+  "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.conformance-evidence.v1",
+  "registry_route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.conformance-evidence.v1"
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uaix:proposal:resource-ledger:0.1.0",
+  "title": "resource-ledger proposal 0.1.0",
+  "description": "Single-process integer-unit accounting snapshot. Conservation, concurrency/replay and settlement semantics require the reference checks; no distributed, financial or capacity guarantee follows from schema validity.",
+  "x-uaix-status": "PROPOSED",
+  "x-uaix-source-reports": [
+    "R12"
+  ],
+  "x-uaix-support-boundary": "Selectable research/reference artifact. Not stable UAI-1, authorization enforcement, hosted execution, independent interoperability or live service evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile",
+    "version",
+    "revision",
+    "unit",
+    "total",
+    "available",
+    "spent",
+    "allocations"
+  ],
+  "properties": {
+    "profile": {
+      "const": "uaix.proposal.resource-ledger"
+    },
+    "version": {
+      "const": "0.1.0"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "total": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$"
+    },
+    "available": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$"
+    },
+    "spent": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$"
+    },
+    "allocations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "allocation_id",
+          "state",
+          "ceiling",
+          "charge",
+          "refunded",
+          "commitment_ref",
+          "capacity_ref",
+          "settlement_ref"
+        ],
+        "properties": {
+          "allocation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "enum": [
+              "allocated",
+              "reserved",
+              "unknown",
+              "settled"
+            ]
+          },
+          "ceiling": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$"
+          },
+          "charge": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$"
+          },
+          "refunded": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)$"
+          },
+          "commitment_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "capacity_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "settlement_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

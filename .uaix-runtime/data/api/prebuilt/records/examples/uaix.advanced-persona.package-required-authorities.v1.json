@@ -1,0 +1,26 @@
+{
+  "profile_id": "uaix.advanced-persona.package-required-authorities.v1",
+  "record_code": "UAIX-ACF-6228",
+  "title": "UAIX Advanced Persona Package Required Authorities v1",
+  "summary": "Package-specific noncanonical authority declaration binding exact bundled bytes, source URLs, media types, SHA-256 values, provenance, manifest readiness, and receiver load order without changing the universal 31 source plus five evidence record set.",
+  "expected_status": "pass",
+  "message": {
+    "format": "uaix.advanced-persona.package-required-authorities.v1",
+    "recordClass": "package_authority",
+    "canonicalContentSetExcluded": true,
+    "requiredStatus": "configuration_specific_required",
+    "packageRequiredAuthorities": [
+      {
+        "id": "generic-reviewed-authority",
+        "label": "Generic reviewed authority",
+        "sourceUrl": "https://example.org/authorities/generic-reviewed-authority",
+        "packagePath": "authorities/generic-reviewed-authority.txt",
+        "mediaType": "text/plain",
+        "sha256": "46392c7869b35145b20433981f898da55c09752d9d3808411baf3ba700df5b27"
+      }
+    ]
+  },
+  "keyless_message": [],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.advanced-persona.package-required-authorities.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.advanced-persona.package-required-authorities.v1"
+}

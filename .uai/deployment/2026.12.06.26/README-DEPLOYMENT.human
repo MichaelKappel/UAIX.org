@@ -1,0 +1,17 @@
+# UAIX.org complete native root deployment — 2026.12.06.26
+
+## Wizard usability and conditional controls
+
+Native Wizard CSS plus rendering and validation module overlay; all nine steps checked. Native compact checkboxes and radios, left-aligned labels with helper text, keyboard focus, 44px choice rows and responsive progress. Persona/overlay/authority fields, no-code profile view, required credential rules, mandatory review policies, selected Wiki/MATM and optional goal panels are scoped to actual configuration. No generic project ZIP action added. Existing project configuration, model and exports remain unchanged; legacy generator is not an approved installation flow. Original four localized templates and canonical public wizard data remain byte-identical. New localized strings require native-speaker review.
+
+## Deployment
+
+Back up the live document root, private data, configuration and other services. Extract all files including dot directories into a clean staging document root. Never serve the deployment ZIP. Preserve TLS/host configuration and `.htaccess` protections. Give PHP minimum necessary write permissions to `.uaix-runtime/var/cache/`; purge page/CDN/OPcache. The stylesheet uses a fresh content hash, the loader URL uses 2026.12.06.26 and the changed modules use new SHA-256 cache keys and SHA-384 integrity attributes. Open the Wizard on a clean browser session, confirm all nine steps, test Advanced Persona overlay off/on, a non-code book project, selected Wiki/MATM and optional goals; verify each locale and private path denials. Verify actual URL, local draft and copy behavior. No production deployment performed.
+
+## Verification
+
+1035 local checks/comparisons/groups, including 35 offline Chromium interaction checks through all nine steps and 40 locale checks. Browser network navigation is blocked by the environment; fixture loads actual Apache HTML, CSS, JS and exact local catalog/bundle JSON into Chromium, stubbing HTTP and history. Actual loader network behavior, URL hydration, saved-draft persistence, full accessibility compliance and production browser acceptance remain unverified. Desktop 1354px and mobile 390px screenshots in `.uai/deployment/2026.12.06.26/`. Existing prompt, URL, setup MCP, discovery, book and role regressions passed. 13 loader URL/SRI pairs verified. All 43 typed memory hashes and 224 prior protected/reference files verified. Scripts and results are in the private deployment folder. Upstream editable generator is unavailable; native overlay must be carried into upstream source. Public plugin and skill unchanged (v0.1.5). No external actions or user project ZIP generation.
+
+## Remaining review
+
+Separate legacy software-only terminology and raw archive default from actual agent-authored setup; preserve closed canonical contracts while reconciling those defaults. See protected report `docs/project-types/reports/wizard-control-ux.html`. Verify actual production browser before claiming live correction.

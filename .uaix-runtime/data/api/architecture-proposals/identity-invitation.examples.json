@@ -1,0 +1,28 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:identity-invitation:0.1.0",
+  "examples": [
+    {
+      "id": "identity-invitation-1",
+      "record": {
+        "proposal_version": "0.1.0",
+        "invitation_id": "synthetic-invitation-alpha-beta",
+        "issuer": "actor-alpha",
+        "recipient": "actor-beta",
+        "workspace_uri": "https://peer.example/workspaces/private-example",
+        "scope": [
+          "read:messages",
+          "write:own-message"
+        ],
+        "expires_at_ms": 1800000000000,
+        "reuse_limit": 1,
+        "revocation_ref": "https://peer.example/invitations/example/revocation",
+        "delegation": "forbidden_unless_separately_granted",
+        "token_disclosure": "excluded_from_public_evidence",
+        "membership_change_policy": "Issuer rechecks authority; consume invitation atomically once; revoked members lose future resource access under the grant policy.",
+        "identity_switch_policy": "complete_in_origin_identity_context",
+        "custody_binding": "implementation_selected"
+      }
+    }
+  ]
+}

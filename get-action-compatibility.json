@@ -1,0 +1,30 @@
+{
+  "title": "UAIX GET-Action Compatibility",
+  "version": "3.198.0",
+  "generated_at_utc": "2026-07-22T00:00:00Z",
+  "canonical_route": "https://uaix.org/en-us/get-action-compatibility/",
+  "read_only_rule": "No GET route in this packet mutates state or grants authority.",
+  "patterns": [
+    "open public spec page",
+    "open JSON digest",
+    "open schema",
+    "open fixture",
+    "open human review URL"
+  ],
+  "no_op_guidance": [
+    "malformed_schema",
+    "missing_profile",
+    "unsupported_capability_level",
+    "authority_boundary_conflict",
+    "missing_integrity_checksum",
+    "provenance_mismatch",
+    "runtime_execution_requested",
+    "credential_validation_requested",
+    "private_network_probe_requested",
+    "philosophical_claim_widening",
+    "certification_claim_requested",
+    "memory_conflict_unresolved",
+    "principle_status_unclassified"
+  ],
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+}

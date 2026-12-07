@@ -1,0 +1,37 @@
+PASS actual Wizard ZIP writer full synthetic deck inventory
+PASS preview no project writes
+PASS wrong confirmation
+PASS Create exclusive write/readback
+PASS all exact bytes read back
+PASS Create over existing memory
+PASS Git clone exact full reviewed deck
+PASS repeated Update is no-op
+PASS protected conflict must be explicitly preserved
+PASS ordinary conflict cannot be silently overwritten
+PASS reviewed preservation + missing record addition
+PASS protected and unrelated knowledge preserved
+PASS stale base token blocked
+PASS concurrent bytes preserved
+PASS partial write failure
+PASS partial write rollback
+PASS exact archive inventory approval required
+PASS stale archive bytes rejected
+PASS mismatched update URL
+PASS legacy raw starter not admitted
+PASS unsafe/out-of-scope ../escape
+PASS unsafe/out-of-scope .git/config
+PASS unsafe/out-of-scope .uai/archives/old.uai
+PASS unsafe/out-of-scope .uai/membership/roles.uai
+PASS unsafe/out-of-scope .uai/CON.txt
+PASS unsafe/out-of-scope .uai/bad?.uai
+PASS case or hierarchy conflict .uai/Case/a.uai
+PASS case or hierarchy conflict .uai/a
+PASS case or hierarchy conflict .uai/INDEX.uai
+PASS ZIP symlink rejected
+PASS duplicate ZIP member rejected
+PASS manifest missing declared path
+PASS unselected docs target
+PASS persona deck routed to separate review
+PASS destination symlink rejected
+PASS CLI preview returns review token
+TOTAL 36

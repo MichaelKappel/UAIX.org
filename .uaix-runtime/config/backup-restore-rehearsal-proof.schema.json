@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/backup-restore-rehearsal-proof.schema.json",
+  "title": "UAIX backup restore rehearsal proof",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "generatedAt",
+    "status",
+    "releaseId",
+    "sourceRevision",
+    "imageDigest",
+    "stagingOrigin",
+    "policy",
+    "artifacts",
+    "isolatedRestore",
+    "manifestVerification",
+    "verificationAttestation"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "kind": {
+      "const": "uaix.backup-restore-rehearsal-proof.v2"
+    },
+    "generatedAt": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "status": {
+      "const": "passed"
+    },
+    "releaseId": {
+      "$ref": "#/$defs/releaseId"
+    },
+    "sourceRevision": {
+      "$ref": "#/$defs/sourceRevision"
+    },
+    "imageDigest": {
+      "$ref": "#/$defs/imageDigest"
+    },
+    "stagingOrigin": {
+      "$ref": "#/$defs/httpsOrigin"
+    },
+    "policy": {
+      "$ref": "#/$defs/policy"
+    },
+    "artifacts": {
+      "$ref": "#/$defs/artifacts"
+    },
+    "isolatedRestore": {
+      "$ref": "#/$defs/isolatedRestore"
+    },
+    "manifestVerification": {
+      "$ref": "#/$defs/manifestVerification"
+    },
+    "verificationAttestation": {
+      "$ref": "#/$defs/artifact"
+    }
+  },
+  "$defs": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "sourceRevision": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "imageDigest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "releaseId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]{2,127}$"
+    },
+    "httpsOrigin": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[A-Za-z0-9.-]+(?::[1-9][0-9]{0,4})?/$"
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "environment",
+        "isolatedRestoreRequired",
+        "productionWritesAllowed",
+        "maximumRestoreDurationMs",
+        "maximumRpoSeconds",
+        "exactManifestRequired",
+        "maximumArchiveBytes",
+        "maximumManifestBytes"
+      ],
+      "properties": {
+        "environment": {
+          "const": "staging"
+        },
+        "isolatedRestoreRequired": {
+          "const": true
+        },
+        "productionWritesAllowed": {
+          "const": false
+        },
+        "maximumRestoreDurationMs": {
+          "const": 900000
+        },
+        "maximumRpoSeconds": {
+          "const": 0
+        },
+        "exactManifestRequired": {
+          "const": true
+        },
+        "maximumArchiveBytes": {
+          "const": 17179869184
+        },
+        "maximumManifestBytes": {
+          "const": 67108864
+        }
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["backupArchive", "backupManifest", "restoredManifest"],
+      "properties": {
+        "backupArchive": {
+          "$ref": "#/$defs/artifact"
+        },
+        "backupManifest": {
+          "$ref": "#/$defs/artifact"
+        },
+        "restoredManifest": {
+          "$ref": "#/$defs/artifact"
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "createdAt", "bytes", "sha256"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048,
+          "pattern": "^(?!/)(?!.*\\\\)(?!.*(?:^|/)\\.\\.?(?:/|$))[^/]+(?:/[^/]+)*$"
+        },
+        "createdAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "isolatedRestore": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target",
+        "startedAt",
+        "completedAt",
+        "durationMs",
+        "networkIsolated",
+        "productionWrites",
+        "rpoSeconds",
+        "exitCode"
+      ],
+      "properties": {
+        "target": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512,
+          "pattern": "^isolated://[A-Za-z0-9._/-]+$"
+        },
+        "startedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "completedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "durationMs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 900000
+        },
+        "networkIsolated": {
+          "const": true
+        },
+        "productionWrites": {
+          "const": 0
+        },
+        "rpoSeconds": {
+          "const": 0
+        },
+        "exitCode": {
+          "const": 0
+        }
+      }
+    },
+    "manifestVerification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "expectedSha256",
+        "restoredSha256",
+        "expectedEntries",
+        "restoredEntries",
+        "missingEntries",
+        "unexpectedEntries",
+        "mismatchedEntries",
+        "exactMatch"
+      ],
+      "properties": {
+        "expectedSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "restoredSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "expectedEntries": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "restoredEntries": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "missingEntries": {
+          "const": 0
+        },
+        "unexpectedEntries": {
+          "const": 0
+        },
+        "mismatchedEntries": {
+          "const": 0
+        },
+        "exactMatch": {
+          "const": true
+        }
+      }
+    }
+  }
+}

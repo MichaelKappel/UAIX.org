@@ -1,0 +1,1110 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Project-First Website and Setup Experience | UAIX</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><nav aria-label="Documentation"><a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/index.html">Research index</a> · <a href="/docs/project-types/book-writing-priority.html">Book priority</a></nav><p class="eyebrow">UAIX · Research intake · 2026.12.06.4</p><h1>Project-First Website and Setup Experience</h1><p class="notice">This is a reviewed research edition of an independent report. Public-site observations describe the report-time public surface, not the local deployment. Proposed schemas, examples, prompts, code and test results are research inputs, not adopted requirements or proof of production behavior. Prototype results are reported by the author, not independently reproduced here. Missing private-source access was outside the research assignment and is not an actionable blocker. Original integration manifests and embedded illustrations are retained only in the private provenance archive.</p><h2 id="sections">Key sections</h2><ul><li><a href="#wizard">Project-first placement within the nine-step wizard</a></li><li><a href="#pages">Data-driven project directory and individual pages</a></li><li><a href="#state">Shared URL hydration and state contract</a></li><li><a href="#accessibility">Mobile, accessibility and no-JS behavior</a></li><li><a href="#walkthroughs">Worked onboarding scenarios</a></li></ul><h2 id="review">Review disposition</h2><p>Retain substantive design and verification proposals for integration review. Discard source-access prerequisites; preserve real technical evidence limits. Do not execute report examples or adopt new required records without review.</p><p>Three governing invariants anchor every page, label, and adapter in this package. First, <strong>project purpose, memory mode, and actual code scope remain strictly orthogonal</strong>: choosing book or art never prevents declaring scripts or macros, and setting code=no never waives code-bearing requirements when executable artifacts are declared or present7. Second, <strong>closed canonical requirements are visually and linguistically separated from advisory project guidance</strong>: UI copy never implies that canonical starter ZIPs are domain-specific until verified and never applies prohibited soft requirement terms (recommended, optional, suggested, may include, nice to have, should) to canonical package-requirement lists11. Third, <strong>privacy boundaries are enforced by construction</strong>: custom free-text descriptions, project names, owner details, and Create/Update prompt intent stay strictly local and are never serialized into shareable setup URLs2.</p>
+<h2><strong>1. Baseline Inspection, Environment Scope, and Blockers</strong></h2>
+<p>The live public site operates as a native PHP publication (Native PHP publication · no retired publishing platform runtime) aligned with application version 3.198.0 and UAI-1 v1.01. Live public routes inspected across the four locales establish the verified user-facing baseline, while the private deployment ZIP, editable source tree, and local browser runner remain external blockers recorded explicitly below.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Artifact / Surface</th>
+  <th style="text-align:left">Location / Identifier</th>
+  <th style="text-align:left">Inspection Status</th>
+  <th style="text-align:left">Evidence &amp; Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Live Homepage (EN, ES)</td>
+  <td style="text-align:left">/en-us/, /es-es/</td>
+  <td style="text-align:left"><strong>Inspected live</strong></td>
+  <td style="text-align:left">Full 16-section layout, header navigation, locale switcher, hero CTAs, visual entry paths, and legacy references extracted3.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Live Setup URL Builder (EN, ZH)</td>
+  <td style="text-align:left">/en-us/tools/ai-memory-setup-url-builder/ (UAIX-TOOL-6477), /zh-cn/tools/ai-memory-setup-url-builder/</td>
+  <td style="text-align:left"><strong>Inspected live</strong></td>
+  <td style="text-align:left">All 5 form groups, 6 long-term memory targets, 5 setup behaviors, Create/Update prompt controls, loops=0 contract, and untranslated ZH strings extracted2.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Live Package Wizard (EN)</td>
+  <td style="text-align:left">/en-us/tools/ai-memory-package-wizard/ (UAIX-TOOL-0064)</td>
+  <td style="text-align:left"><strong>Partially inspected live</strong></td>
+  <td style="text-align:left">All 9 step headers, Preset/Basics/Collaboration/Operations/Active Memory/Review controls, required-file triggers, and starter ZIP names extracted; one direct automated fetch of full interactive DOM returned an access block7.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Live AI Memory &amp; Package Format</td>
+  <td style="text-align:left">/en-us/ai-memory/, /fr-fr/ai-memory/, /en-us/ai-memory/uaix-package-format/ (UAIX-MEMR-2480), /en-us/ai-memory/uai-files/</td>
+  <td style="text-align:left"><strong>Inspected live</strong></td>
+  <td style="text-align:left">All 18 starter bundles with file counts, trust boundaries, hot vs. cold memory taxonomy, universal 8-file core, 31+5 Advanced Persona contract, and banned soft requirement terms extracted8.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Live Tools, Guides &amp; Specs</td>
+  <td style="text-align:left">/en-us/tools/ (UAIX-TOOL-0059), /en-us/guides/long-running-goal-execution/, /en-us/specification/project-handoff/, /en-us/specification/agent-file-handoff/, /en-us/tools/api-reference/</td>
+  <td style="text-align:left"><strong>Inspected live</strong></td>
+  <td style="text-align:left">Non-code scope rules, CSP header baseline (default-src 'self', per-response nonce, zero inline scripts/handlers), Step 7 Follow Goals guide, and /wp-json/uaix/v1/* routes verified1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Real Browser &amp; Node Test Runtime</td>
+  <td style="text-align:left">Playwright / Chromium / Node test runner</td>
+  <td style="text-align:left"><strong>Blocked (no tool runtime)</strong></td>
+  <td style="text-align:left">No shell or browser runtime available; runnable Playwright E2E and Node unit scripts are provided in Section 7 for immediate execution upon checkout.</td>
+</tr>
+</tbody>
+</table>
+<h2><strong>2. Workstream 1: Site Walkthrough, Defect Inventory, and Nine-Step Placement</strong></h2>
+<p>Walking the live site from a non-developer's perspective—such as a novelist organizing a trilogy, a filmmaker coordinating post-production, or an independent historian structuring archival research—exposes a deep structural mismatch. Across the <strong>43 pilot project types spanning 8 domain groups</strong>, <strong>37 types (86.0%) represent non-technology domains</strong>, whereas only 6 types (14.0%) belong to technology. Despite that distribution, the live public site frames UAIX almost exclusively as a software-engineering and protocol-validation toolkit, labeling every active project bundle under the family Project / Developer Memory3.<br />
+Because the 18 canonical starter bundles encode lifecycle and trust boundaries—ranging from decision-memory (17 files) to project-handoff (31 files) and spanning 10 non-project assistant bundles (21–26 files)—attempting to turn 43 project types into 43 separate starter bundles would fracture the closed package contract8. Project purpose must operate as a composable layer alongside memory mode and code scope.</p>
+<h3><strong>2.1 Current Surface Audit, Redundant Fields, and Defect Inventory</strong></h3>
+<p>Inspection of the live Homepage, header navigation, Tools Directory, AI Memory Taxonomy, Setup URL Builder, and nine-step Package Wizard surfaces <strong>15 concrete usability, developer-bias, redundancy, localization, and legacy-hygiene defects</strong>. Each item cites its observed route and section so the integration team can verify and resolve it cleanly.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">ID</th>
+  <th style="text-align:left">Route &amp; Section</th>
+  <th style="text-align:left">Severity</th>
+  <th style="text-align:left">Observed Defect &amp; Reproducible Example</th>
+  <th style="text-align:left">Impact on Non-Software Users &amp; Invariants</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>DEF-01</strong></td>
+  <td style="text-align:left">/en-us/ (Hero &amp; Guided Entry)</td>
+  <td style="text-align:left"><strong>High</strong></td>
+  <td style="text-align:left">Homepage leads with protocol/developer framing (<em>&quot;Works alongside MCP, A2A, and existing AI frameworks&quot;</em>, <em>&quot;Developer Handoff Framing&quot;</em>, uai.intent.request.v1 JSON payload) and provides zero visible entry point for books, art, video, research, education, or custom work3.</td>
+  <td style="text-align:left">Non-technical visitors assume UAIX applies only to software engineering and exit before reaching setup tools.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-02</strong></td>
+  <td style="text-align:left">/en-us/ai-memory/ &amp; /fr-fr/ai-memory/ (Taxonomy Table)</td>
+  <td style="text-align:left"><strong>High</strong></td>
+  <td style="text-align:left">All 8 active project bundles (project-ai-memory, project-handoff, decision-memory, onboarding-memory, etc.) are grouped under <strong>Project / Developer Memory</strong> (Mémoire de projet/développeur)8.</td>
+  <td style="text-align:left">Conflates having an active project with writing code, violating the project-purpose vs. code-scope separation invariant.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-03</strong></td>
+  <td style="text-align:left">/en-us/tools/ai-memory-package-wizard/ (Step 1: Preset — General Non-Project AI Memory)</td>
+  <td style="text-align:left"><strong>High</strong></td>
+  <td style="text-align:left">Under General Non-Project AI Memory, live help text states: <em>&quot;Use when a project is active and context must persist across many AI sessions without turning the bundle into a full knowledge base&quot;</em>7.</td>
+  <td style="text-align:left">Direct copy contradiction: a non-project preset instructs users to pick it when a project is active.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-04</strong></td>
+  <td style="text-align:left">/en-us/tools/ai-memory-setup-url-builder/ (Form &amp; Prompt Intent)</td>
+  <td style="text-align:left"><strong>High</strong></td>
+  <td style="text-align:left">No project-type selector or code-scope control appears on the live builder; Create a new setup hardcodes software language: <em>&quot;Inspect the repository deeply... populate them from current code and project evidence&quot;</em> and <em>&quot;infers the actual project stack&quot;</em>2.</td>
+  <td style="text-align:left">Generates code-centric Create prompts even for non-code work, nudging agents to invent a software stack.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-05</strong></td>
+  <td style="text-align:left">/en-us/tools/ai-memory-package-wizard/ (Step 3: Collaboration &amp; Step 4: Operations)</td>
+  <td style="text-align:left"><strong>High</strong></td>
+  <td style="text-align:left">Unconditionally exposes developer-only fields and examples: Project layout: Single site or codebase memory package / Visual Studio solution memory package, <em>&quot;A disk folder alone may not appear in Solution Explorer...&quot;</em>, <em>&quot;For programming-related use, include automated testing&quot;</em>, Deployment &amp; Operations, Package rollback path, and PHP / retired publishing platform composer.json, wp-content/7.</td>
+  <td style="text-align:left">Overwhelms novelists, artists, and educators with irrelevant IDE, deployment, and rollback fields.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-06</strong></td>
+  <td style="text-align:left">/en-us/ &amp; /en-us/tools/ai-memory-package-wizard/ (Step Count Mismatch)</td>
+  <td style="text-align:left"><strong>Medium</strong></td>
+  <td style="text-align:left">Homepage &quot;Build First&quot; lists 7 conceptual stages (<em>Choose, Review, Protocol, Guard, Brief, Long memory, Export</em>)3, whereas the live Package Wizard uses <strong>9 numbered steps</strong> (<em>1 Preset, 2 Basics, 3 Collaboration, 4 Operations, 5 Credentials, 6 Governance, 7 Active Memory, 8 Receiver, 9 Review &amp; Export</em>)7.</td>
+  <td style="text-align:left">Creates mental-model friction between homepage expectations and the actual wizard stepper.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-07</strong></td>
+  <td style="text-align:left">Header Navigation &amp; /en-us/tools/ (Naming Split &amp; Redundant Nav Links)</td>
+  <td style="text-align:left"><strong>Medium</strong></td>
+  <td style="text-align:left">Header nav uses <strong>AI Memory Wizard</strong>, the page heading and directory use <strong>AI Memory Package Wizard</strong>, and the hero CTA uses <strong>Build an AI Memory Package</strong>3. Simultaneously, 8 guide links (Agent Communication, Capability Ladder, Agentic Harness Guide, Research Harnesses, OpenAI Guide, Follow Goals Guide, Coding Agents Guide, Context Budget Guide) are duplicated verbatim across both AI Memory and Guides menus, while GET-Action Pattern and GET-Action Security appear across three menus (Guides, Agent Access, Agent Compatibility)3.</td>
+  <td style="text-align:left">Inflates navigation cognitive load and fragments tool recognition across three different names.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-08</strong></td>
+  <td style="text-align:left">/en-us/tools/ai-memory-setup-url-builder/ (Dense Protocol Jargon)</td>
+  <td style="text-align:left"><strong>Medium</strong></td>
+  <td style="text-align:left">Advanced Persona checkbox help text embeds raw validator parameters (source_excerpt_refs, population_state, reviewed_substantive, explicit_unknown_pending_source_review, --readiness activation) directly inside the main form label block2.</td>
+  <td style="text-align:left">Intimidates general users configuring everyday project memory; technical schema constraints belong inside progressive disclosure.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-09</strong></td>
+  <td style="text-align:left">/zh-cn/tools/ai-memory-setup-url-builder/ (Missing Localization)</td>
+  <td style="text-align:left"><strong>Medium</strong></td>
+  <td style="text-align:left">Persona safety-overlay export title and description, plus the entire description under 高级角色 (Advanced Persona), appear as raw untranslated English without lang=&quot;en&quot; markup4.</td>
+  <td style="text-align:left">Breaks four-locale parity and causes screen-reader pronunciation failures in Simplified Chinese.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-10</strong></td>
+  <td style="text-align:left">/es-es/ (Partial Localization, Mojibake &amp; Locale Path Drift)</td>
+  <td style="text-align:left"><strong>Medium</strong></td>
+  <td style="text-align:left">Live Spanish homepage retains multiple English headings and cards (<em>Protocol, Guard, Brief, Export, Four-step proof path, Schemas, registry, and field order, Build the package in the browser</em>) and exhibits character corruption (Optimizaci?n para motores de respuesta) in top navigation5. Separately, a stray /es-us/ path appears on implementations/retired publishing platform-reference/17.</td>
+  <td style="text-align:left">Degrades trust, readability, and screen-reader fidelity for Spanish-speaking visitors.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-11</strong></td>
+  <td style="text-align:left">/en-us/tools/ai-memory-package-wizard/ (Step 1: Overlapping Code Triggers vs. Code Scope)</td>
+  <td style="text-align:left"><strong>Medium</strong></td>
+  <td style="text-align:left">Step 1 relies on a single checkbox (<em>&quot;Requires coding standards for code, scripts, formulas, macros, APIs, database queries, plugins, or executable workflows&quot;</em>7) without an explicit `code=auto</td>
+  <td style="text-align:left">yes</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-12</strong></td>
+  <td style="text-align:left">/en-us/tools/ &amp; /en-us/ai-memory/ (General vs. Project Discovery)</td>
+  <td style="text-align:left"><strong>Medium</strong></td>
+  <td style="text-align:left">The 10 Non-Project Assistant bundles (creative-partner-memory, tutor-coach-memory, personal-assistant-memory, general-non-project-ai-memory, etc.) sit below project/developer presets instead of appearing as a clear peer track7.</td>
+  <td style="text-align:left">Visitors seeking an ongoing companion, tutor, or general assistant struggle to separate it from deliverable-bound project setups.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-13</strong></td>
+  <td style="text-align:left">/en-us/tools/ai-memory-package-wizard/ (No-JS / Direct Crawl Resilience)</td>
+  <td style="text-align:left"><strong>Medium</strong></td>
+  <td style="text-align:left">Direct automated non-interactive retrieval of the wizard's full step DOM failed on one inspection pass7, indicating heavy dependence on client-side assembly7.</td>
+  <td style="text-align:left">Risks conflicting with UAIX's published AI-Ready Web rule: <em>&quot;Keep critical content in server-rendered HTML; do not require JavaScript for primary facts, forms, or policy text&quot;</em>18.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-14</strong></td>
+  <td style="text-align:left">/en-us/tools/ai-memory-package-wizard/ (Redundant Durable-Memory Selection)</td>
+  <td style="text-align:left"><strong>Low</strong></td>
+  <td style="text-align:left">Durable-memory targets (docs/, LLM Wiki, MATM) are configured in the Setup URL Builder and re-exposed across Step 1 (Preset), Step 3 (Collaboration &amp; Architecture memory shape), and Step 7 (Active Memory)2.</td>
+  <td style="text-align:left">Repeating durable-memory choices across three wizard screens causes non-technical users to wonder if earlier selections were ignored; Steps 3 and 7 should display a compact summary badge when already hydrated from the URL.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>DEF-15</strong></td>
+  <td style="text-align:left">Sitewide Legacy retired publishing platform Inventory</td>
+  <td style="text-align:left"><strong>Low (Governance)</strong></td>
+  <td style="text-align:left">Live native PHP pages still reference retired publishing platform Publication Track (/en-us/implementations/retired publishing platform-reference/, UAIX-IMPL-0057), UAI Memory Management retired publishing platform admin package, UAIX Agents Protocol dogfood route, /wp-json/uaix/v1/* REST endpoints, and Roadmap wording citing <em>&quot;scripted and smoke-tested through the retired publishing platform publishing workflow&quot;</em>1.</td>
+  <td style="text-align:left">Published compatibility endpoints (/wp-json/uaix/v1/*) and historical records must remain intact until a reviewed migration, but zero new setup UI or dependencies may introduce retired retired publishing platform assumptions.</td>
+</tr>
+</tbody>
+</table>
+<span id="wizard"></span><h3><strong>2.2 Nine-Step Wizard Placement Decision: Alternatives and Trade-Offs</strong></h3>
+<p>A foundational UX decision is where project-type selection belongs relative to the existing nine-step AI Memory Package Wizard (1 Preset, 2 Basics, 3 Collaboration, 4 Operations, 5 Credentials, 6 Governance, 7 Active Memory, 8 Receiver, 9 Review &amp; Export)7.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Option</th>
+  <th style="text-align:left">Architectural Shape</th>
+  <th style="text-align:left">Pros</th>
+  <th style="text-align:left">Cons &amp; Compatibility Risks</th>
+  <th style="text-align:left">Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Option A: Insert New Step 1 (10-Step Wizard)</strong></td>
+  <td style="text-align:left">Shift Preset to Step 2, Basics to Step 3, ..., Active Memory / Follow Goals to Step 8, Review &amp; Export to Step 10.</td>
+  <td style="text-align:left">Grants Project Type its own dedicated full-screen step.</td>
+  <td style="text-align:left"><strong>Breaks published guides</strong> citing exact step numbers (for example, <em>&quot;In Step 7, open Alternative: Follow Goals&quot;</em>6), breaks deep bookmarks, and expands an already long 9-step form to 10 steps.</td>
+  <td style="text-align:left"><strong>Reject</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Option B: Embed in Step 1 (Preset) with Progressive Disclosure + Pre-Entry Routes</strong></td>
+  <td style="text-align:left">Preserve the exact 9-step numbering. Structure <strong>Step 1 (Project &amp; Preset)</strong> into three stacked cards: (1) Setup Track (Project Setup vs. General / Non-Project Setup), (2) Shared uaix-project-selector + Independent Code Scope, and (3) Memory Mode / Canonical Starter Bundle + Required-File Fact Triggers. Conditionally adapt labels and collapse developer-only controls in Steps 3 and 4 behind &lt;details&gt; accordions when code=no.</td>
+  <td style="text-align:left">Preserves all Step 1–9 documentation references6; shares one exact component with Setup URL Builder; preserves localStorage draft structures; lets visitors arriving from /projects/book/ review a collapsed hydrated summary card in Step 1; keeps General/Non-Project equally prominent.</td>
+  <td style="text-align:left">Requires disciplined visual hierarchy inside Step 1 so the initial view stays scannable (addressed by collapsing the 43-type grid behind a compact summary bar whenever a valid ?project= is hydrated).</td>
+  <td style="text-align:left"><strong>Select</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Option C: Mandatory Pre-Wizard Interstitial Gate</strong></td>
+  <td style="text-align:left">Force all visitors through a separate chooser screen before /tools/ai-memory-package-wizard/ can render.</td>
+  <td style="text-align:left">Minimalist first screen.</td>
+  <td style="text-align:left">Breaks direct tool links (?loops=1, ?advanced-persona=13), disrupts agent-generated update URLs written into AGENTS.md, .uai/readme.human, and .uai/agent-pickup.uai2, and adds an unnecessary navigation hop.</td>
+  <td style="text-align:left"><strong>Reject</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Under <strong>Option B</strong>, non-software users never confront irrelevant software boilerplate in Steps 3 and 4. When code=no and the primary type is non-technology (such as book or art), Step 3 (Collaboration) tucks IDE workspace choices (Visual Studio solution memory package7) into a collapsed &lt;details&gt; accordion labeled <em>&quot;Software Workspace Layout (for codebases and IDEs)&quot;</em>, and Step 4 (Operations) reframes its visible heading from <em>&quot;Deployment &amp; Operations&quot;</em>7 to <em>&quot;Workflow, Review &amp; Recovery Checks&quot;</em>—relabelling Package rollback path to <em>&quot;Revision &amp; Recovery Plan&quot;</em> while leaving underlying export schema keys unchanged.</p>
+<span id="pages"></span><h2><strong>3. Workstream 2: Route and Information Architecture</strong></h2>
+<p>To avoid maintaining 43 repetitive, drift-prone hand-written HTML landing pages while upholding UAIX's clean locale-prefixed route standard (<em>&quot;Public launch routes are clean locale-prefixed paths. Query-string URLs are not the public launch surface&quot;</em>19), UAIX.org should serve project discovery through a <strong>single data-driven PHP router and template pair</strong> backed by assets/project-types/project-types.json.<br />
+This architecture supports the complete lifecycle—discovering project types, browsing the 8 domain groups, inspecting a domain guide, launching preconfigured into either setup tool, selecting primary plus up to 3 additional types, configuring independent code scope and memory/collaboration options, previewing canonical versus advisory effects, generating the handoff, and <strong>revisiting saved choices</strong>. Revisiting saved choices operates along two clean, non-conflicting paths: local browser sessions restore seamlessly via the wizard's existing localStorage draft mechanism (which stores both URL-safe selections and local-only custom text)7, while cross-device or team revisits reload the exact shareable update URL written into .uai/readme.human, AGENTS.md, and .uai/agent-pickup.uai2 without exposing private local notes.</p>
+<h3><strong>3.1 Stable Route Table, Canonical Links, and Migration Plan</strong></h3>
+<p>Every public route adheres to UAIX's locale-prefixed convention (/{locale}/... where {locale} ∈ {en-us, fr-fr, es-es, zh-cn})3. Query strings are strictly reserved for <strong>interactive setup state hydration</strong> on the Setup URL Builder and Package Wizard rather than serving as crawlable landing pages19.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Surface</th>
+  <th style="text-align:left">Canonical Public Route Pattern</th>
+  <th style="text-align:left">Rendering Architecture</th>
+  <th style="text-align:left">rel=&quot;canonical&quot; &amp; Migration Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Homepage</strong></td>
+  <td style="text-align:left">/{locale}/</td>
+  <td style="text-align:left">Native PHP template (views/home.php) adding a Project-First entry strip directly above the Visual Entry Paths</td>
+  <td style="text-align:left">Unchanged canonical URL; preserves existing hero CTAs and AI Memory Package Wizard / Setup URL Builder entry cards3.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Project Directory &amp; Group Browser</strong></td>
+  <td style="text-align:left">/{locale}/projects/</td>
+  <td style="text-align:left">Single data-driven native PHP template (views/projects-directory.php) reading project-types.json; server-renders all 8 group &lt;section id=&quot;group-{id}&quot;&gt; blocks plus a distinct #non-project peer card</td>
+  <td style="text-align:left">Self-referencing canonical /{locale}/projects/. Pilot static route /uaix-project-types.html returns <strong>HTTP 301</strong> (or &lt;link rel=&quot;canonical&quot;&gt; + migration notice if static hosting applies) to /en-us/projects/.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Domain Group View (Bookmarkable Filter)</strong></td>
+  <td style="text-align:left">/{locale}/projects/#group-{group-id}</td>
+  <td style="text-align:left">Progressive enhancement: clicking a group tab updates #group-{group-id} and filters in JS; no-JS users jump cleanly to the server-rendered &lt;section&gt; anchor</td>
+  <td style="text-align:left">Canonical resolves to /{locale}/projects/ to avoid thin duplicate SEO pages across 8 groups.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Project Type Detail Guide (43 Types)</strong></td>
+  <td style="text-align:left">/{locale}/projects/{type-id}/ (e.g., /en-us/projects/book/, /fr-fr/projects/art/)</td>
+  <td style="text-align:left"><strong>Single dynamic native PHP controller/template</strong> (views/project-type-detail.php) rendering any valid ID from the 43-ID registry; invalid {type-id} returns HTTP 404 with a search/directory recovery view (never redirects silently to software)</td>
+  <td style="text-align:left">Self-referencing canonical /{locale}/projects/{type-id}/ with hreflang alternates across all 4 locales. Automatically surfaced in sitemap.xml, /{locale}/sitemap.xml, and llms.txt11.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>General / Non-Project Setup</strong></td>
+  <td style="text-align:left">/{locale}/ai-memory/#non-project and direct tool entry /{locale}/tools/ai-memory-package-wizard/?setup=general&amp;loops=1</td>
+  <td style="text-align:left">Visible peer path in primary nav, Project Directory, Setup URL Builder, and Wizard Step 1</td>
+  <td style="text-align:left">Preserves all 10 existing Non-Project Assistant canonical bundles (office-assistant-memory, creative-partner-memory, general-non-project-ai-memory, etc.)9.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Setup URL Builder</strong></td>
+  <td style="text-align:left">/{locale}/tools/ai-memory-setup-url-builder/</td>
+  <td style="text-align:left">Native PHP template (UAIX-TOOL-6477) mounting shared uaix-project-selector above Long-term memory and Setup behaviors2</td>
+  <td style="text-align:left">Canonical remains query-less /{locale}/tools/ai-memory-setup-url-builder/; hydrates ?project=...&amp;code=... alongside all existing parameters (loops, advanced-persona, etc.)2.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Package Wizard</strong></td>
+  <td style="text-align:left">/{locale}/tools/ai-memory-package-wizard/</td>
+  <td style="text-align:left">Native PHP template (UAIX-TOOL-0064) mounting shared uaix-project-selector inside Step 1 (Preset)7</td>
+  <td style="text-align:left">Canonical remains query-less /{locale}/tools/ai-memory-package-wizard/; preserves ?loops=1, ?loops=0, ?advanced-persona=1, legacy fragments, and exact update URL write-back to AGENTS.md, .uai/readme.human, and .uai/agent-pickup.uai2.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Legacy Compatibility Routes</strong></td>
+  <td style="text-align:left">/wp-json/uaix/v1/*, /en-us/implementations/retired publishing platform-reference/, /es-us/*</td>
+  <td style="text-align:left">Preserved read-only compatibility layer until owner-reviewed deprecation</td>
+  <td style="text-align:left">Zero silent breakage; /es-us/* logged as an integration request to confirm whether it should 301-redirect to /es-es/*1.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>3.2 Plain-Language Mental Model: Project Type vs. Memory Mode vs. Code Scope</strong></h3>
+<p>Visitors on the current site cannot easily tell whether &quot;Project Handoff,&quot; &quot;LLM Wiki,&quot; &quot;Book,&quot; and &quot;Coding Standards&quot; are competing presets or independent layers2. Both the Project Directory and Step 1 of the Wizard should display a compact three-row plain-language explainer separating those three decisions.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Dimension</th>
+  <th style="text-align:left">Plain-Language Question</th>
+  <th style="text-align:left">Examples</th>
+  <th style="text-align:left">What It Actually Changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>1. Project Type</strong> (Primary + up to 3 Additional)</td>
+  <td style="text-align:left"><em>What are you making or doing?</em></td>
+  <td style="text-align:left">Book + Publishing, Art, Video, Research, Software, Custom</td>
+  <td style="text-align:left">Adapts plain-language planning prompts, domain terminology, and advisory review checklists. <strong>Never forces code requirements or manufactures unreviewed canonical bundles.</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>2. Code &amp; Executable Scope</strong> (auto / no / yes)</td>
+  <td style="text-align:left"><em>Does this project contain actual code, scripts, formulas, or automated workflows?</em></td>
+  <td style="text-align:left">No code (novel manuscript, painting), Includes code (data scripts, FFmpeg pipeline, web app), Auto (follows type default without assuming code for unknown or custom work)</td>
+  <td style="text-align:left">Governs whether code-bearing canonical files (.uai/coding-standards.uai, .uai/architecture.uai, .uai/test-plan.uai, .uai/next-recursive-prompt.uai) are triggered11. Selecting No code <strong>cannot</strong> waive checks when actual code is declared or present.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>3. Memory Mode &amp; Behaviors</strong> (Canonical Bundle + Durable Target)</td>
+  <td style="text-align:left"><em>How should AI and humans store, share, and hand off memory over time?</em></td>
+  <td style="text-align:left">Project AI Memory (ongoing work), Project Handoff (ownership transfer), General / Non-Project Assistant (ongoing companion/tutor), plus Long-term memory (docs/, LLM Wiki, MATM), File Handoff, Multi-Agent, Loops2</td>
+  <td style="text-align:left">Determines the <strong>closed canonical required file set</strong>, trust boundary, and exact canonical starter ZIP contract8.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>3.3 Navigation Menu Refinement</strong></h3>
+<p>Because the live header navigation already houses 10 top-level categories (<em>Get Started, AI-Ready Web, AI Memory, Guides, Agent Access, Agent Compatibility, Specification, Implementations, Governance, Tools</em>) with substantial link duplication across AI Memory, Guides, Agent Access, and Agent Compatibility3, adding an 11th top-level dropdown would increase clutter. Instead, Agent 02 recommends three targeted, backward-compatible navigation refinements:</p>
+<blockquote>
+<ol>
+<li><strong>Surface Project Types (/{locale}/projects/)</strong> as the lead quick-entry link inside both Get Started and the AI Memory dropdown—paired directly beside <strong>General / Non-Project Assistants</strong> (/{locale}/ai-memory/#non-project) so non-project users have equal visibility3.</li>
+<li><strong>Standardize tool labels across Header Nav, Tools Directory, and Homepage</strong> to <strong>AI Memory Package Wizard</strong> (short mobile nav label: <strong>Package Wizard</strong>) and <strong>AI Memory Setup URL Builder</strong> (short label: <strong>Setup URL Builder</strong>), resolving the live three-way naming drift3.</li>
+<li><strong>De-duplicate repeated guide links</strong> in a coordinated follow-up with documentation owners by keeping memory-harness links authoritative under AI Memory and referencing them via a single <em>&quot;See AI Memory Guides →&quot;</em> footer row inside Guides rather than duplicating all eight links verbatim3.</li>
+</ol>
+</blockquote>
+<span id="state"></span><h2><strong>4. Workstream 3: Shared Selection Component, State Contract, and URL Hydration</strong></h2>
+<p>Both the Setup URL Builder (/tools/ai-memory-setup-url-builder/) and Step 1 of the Package Wizard (/tools/ai-memory-package-wizard/) mount the <strong>exact same UI component (uaix-project-selector)</strong> and <strong>exact same pure URL adapter (uaix-project-url-adapter.js)</strong>. Component parity ensures that any URL built in the Builder hydrates identically inside the Wizard, that the Wizard's <em>&quot;Change setup in URL Builder&quot;</em> link7 round-trips cleanly without dropping selections, and that privacy and accessibility guarantees stay synchronized across both tools.</p>
+<h3><strong>4.1 Unified State Contract and URL Serialization Rules</strong></h3>
+<p>The shared UI adapter maintains one canonical state object (UaixProjectSelectionState) and notifies the host page through DOM CustomEvents (uaix:project-state-change). Standard URLSearchParams serialization encodes commas as %2C (producing ?project=book%2Cpublishing&amp;code=no), while the parser accepts both literal commas (?project=book,publishing) and percent-encoded commas (%2C) identically so hand-typed and machine-generated links round-trip cleanly.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">State Property</th>
+  <th style="text-align:left">Type &amp; Allowed Values</th>
+  <th style="text-align:left">Serialized in Share URL?</th>
+  <th style="text-align:left">Hydration &amp; Validation Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">setupTrack</td>
+  <td style="text-align:left">'project' | 'general_non_project'</td>
+  <td style="text-align:left">Yes (setup=general only when general_non_project; omitted for default project)</td>
+  <td style="text-align:left">Switches cleanly between the 43 project types and the 10 Non-Project Assistant bundles without erasing other local fields9.</td>
+</tr>
+<tr>
+  <td style="text-align:left">primaryType</td>
+  <td style="text-align:left">One of 43 stable IDs or null</td>
+  <td style="text-align:left">Yes — first token in project= (e.g., project=book)</td>
+  <td style="text-align:left">Trimmed, lowercased, validated against the 43-ID registry. Empty input yields null (neutral state, never coerced to software).</td>
+</tr>
+<tr>
+  <td style="text-align:left">additionalTypes</td>
+  <td style="text-align:left">Array of 0–3 unique stable IDs excluding primaryType</td>
+  <td style="text-align:left">Yes — comma-separated after primary (project=book,publishing)</td>
+  <td style="text-align:left">Deduplicated; preserves order for deterministic round-trips.</td>
+</tr>
+<tr>
+  <td style="text-align:left">unknownIds</td>
+  <td style="text-align:left">Array of sanitized strings (max 10 items, max 40 chars each)</td>
+  <td style="text-align:left">Retained in transient warning banner; <strong>stripped on clean copy</strong></td>
+  <td style="text-align:left">Never silently mapped to software. Rendered via textContent in an accessible role=&quot;alert&quot; banner with one-click <em>&quot;Use Custom Project Instead&quot;</em> or <em>&quot;Dismiss&quot;</em> controls.</td>
+</tr>
+<tr>
+  <td style="text-align:left">codeScope</td>
+  <td style="text-align:left">'auto' | 'yes' | 'no'</td>
+  <td style="text-align:left">Yes (code=yes or code=no; omitted when 'auto')</td>
+  <td style="text-align:left">Independent of project=. If the user picks code=no <strong>and</strong> checks <em>&quot;Requires coding standards for code, scripts, formulas, macros...&quot;</em> in Step 17, the UI blocks silent waiver and raises an explicit conflict notice showing that declared executable artifacts keep code-bearing files required11.</td>
+</tr>
+<tr>
+  <td style="text-align:left">domainHints</td>
+  <td style="text-align:left">Key-value map of optional domain clarifiers (e.g., output_medium, review_stage)</td>
+  <td style="text-align:left"><strong>No</strong> (local draft &amp; preview only)</td>
+  <td style="text-align:left">Shown only when useful via progressive disclosure; every prompt defaults to explicit <em>&quot;Skip / Unknown&quot;</em> so users are never forced to invent missing facts.</td>
+</tr>
+<tr>
+  <td style="text-align:left">customDescription</td>
+  <td style="text-align:left">Free text string (max 500 chars)</td>
+  <td style="text-align:left"><strong>NEVER</strong> (local browser draft &amp; local preview only)</td>
+  <td style="text-align:left">Unconditionally stripped by the URL serializer and guarded by automated unit and Playwright tests asserting zero leakage into copied URLs, window.location, or written update URLs.</td>
+</tr>
+<tr>
+  <td style="text-align:left">promptIntent</td>
+  <td style="text-align:left">'create' | 'update' (Builder only)</td>
+  <td style="text-align:left"><strong>NEVER</strong> (existing invariant preserved2)</td>
+  <td style="text-align:left">Modifies generated agent prompt instructions only; never alters the generated Setup URL.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>4.2 Dual-Tool and Nine-Step State-to-Surface Mapping</strong></h3>
+<p>To verify that project purpose adapts guidance meaningfully without mutating canonical contracts or leaking private values, the matrix below traces all five configuration layers across the Setup URL Builder and Steps 1–9 of the Package Wizard.</p>
+<span id="accessibility"></span><h3><strong>4.3 Accessibility, Mobile Behavior, No-JS Fallback, and Live Preview Rationale</strong></h3>
+<p>Keyboard and screen-reader accessibility follows WCAG 2.2 AA standards throughout the shared selector. The search bar uses role=&quot;searchbox&quot; paired with aria-controls and aria-describedby, the 8 domain group filter tabs implement roving tabindex (ArrowLeft/ArrowRight, Home/End) using role=&quot;tablist&quot; and role=&quot;tab&quot;, and every selectable project-type tile renders as a native &lt;button type=&quot;button&quot; aria-pressed=&quot;true|false&quot;&gt; with a high-contrast 3px focus ring rather than a clickable &lt;div&gt;. An aria-live=&quot;polite&quot; status region announces state changes concisely (for example, <em>&quot;Primary project set to Book. Additional type added: Publishing. Code scope: No code. Shareable URL updated.&quot;</em>).<br />
+On mobile viewports (320px–767px), the 8 domain filter pills scroll horizontally with scroll-snap affordances and minimum 44×44px touch targets. Once a user arrives via a preconfigured URL (such as /projects/book/ → Builder or Wizard), the 43-type grid collapses automatically into a compact <em>&quot;Selected Project Summary&quot;</em> card with a <em>&quot;Change project type&quot;</em> button so mobile users do not have to scroll past 43 items to reach Long-term memory or Step 2. The Live Effect Preview renders as a collapsible &lt;details&gt; disclosure immediately above the primary action bar.<br />
+For no-JS users and asset-load failures—honoring UAIX's published AI-Ready Web requirement to keep critical forms usable in server-rendered HTML18—the native PHP partial server-renders a &lt;noscript&gt; (and baseline progressive-enhancement) &lt;form method=&quot;GET&quot; action=&quot;/{locale}/tools/ai-memory-package-wizard/&quot;&gt; containing an &lt;optgroup&gt;-grouped &lt;select name=&quot;project&quot;&gt; covering all 43 types alongside radio buttons for code=auto|no|yes. If an asynchronous fetch for project-types.json fails at runtime, the controller falls back cleanly to a server-embedded &lt;script type=&quot;application/json&quot; data-uaix-project-types-fallback&gt; payload carrying the page's per-response CSP nonce1, or restores the native &lt;select&gt; with a non-blocking banner stating <em>&quot;Interactive search is unavailable. Standard project selection remains active.&quot;</em><br />
+Finally, the Live Effect Preview answers <strong>why</strong> each effect appears and separates <strong>Canonical Package Contract</strong> from <strong>Advisory Project Guidance</strong> without using any of UAIX's prohibited soft requirement status words (recommended, optional, suggested, may include, nice to have, should)11:</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Preview Category</th>
+  <th style="text-align:left">Status Classification</th>
+  <th style="text-align:left">Plain-Language &quot;Why&quot; Shown to the User</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Code Checks &amp; Code-Bearing Records</strong></td>
+  <td style="text-align:left"><strong>Canonical (Required For / Out of Scope)</strong></td>
+  <td style="text-align:left">Explains whether .uai/coding-standards.uai, .uai/architecture.uai, .uai/test-plan.uai, and .uai/next-recursive-prompt.uai are Required For the package (because code=yes or the Step 1 executable-content trigger is checked) or Out of Scope (code=no with no executable artifacts)11. Explicitly states that code=no cannot waive checks for actual code.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Core &amp; Profile Records</strong></td>
+  <td style="text-align:left"><strong>Canonical (Universal Required / Required For)</strong></td>
+  <td style="text-align:left">Lists the 8 universal files (including protected anchors totem.uai, taboo.uai, talisman.uai) plus memory-mode records (e.g., .uai/long-term-memory.uai for docs/ or LLM Wiki, .uai/file-handoff.uai for File Handoff)11. Notes transparently that canonical starter ZIPs remain governed by the closed required-file contract until verified domain profiles exist.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Permissions &amp; Delegated Authority</strong></td>
+  <td style="text-align:left"><strong>Canonical (Required For when declared) + Advisory Guardrail</strong></td>
+  <td style="text-align:left">Explains that selecting a project type <strong>never grants tool access, posting authority, or publication rights</strong>; permission and credential-inventory files become Required For only when declared in Step 1 content triggers or Step 57.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Domain Review &amp; Human-vs-Fact Separation</strong></td>
+  <td style="text-align:left"><strong>Advisory Guidance (Guidance Only)</strong></td>
+  <td style="text-align:left">Explains why the selected domain emphasizes specific review habits (such as editorial voice continuity for book, binary asset pointers/hashes for art/video, or hot-vs-cold source provenance for research) while keeping human creative preferences strictly separate from factual verification and automated test results.</td>
+</tr>
+</tbody>
+</table>
+<h2><strong>5. Workstream 4: Production Copy, Centralized 4-Locale Keys, and Six Worked Walkthroughs</strong></h2>
+<p>All UI strings are centralized under a proposed locale-key interface (ui.project_first.*) consumed by native PHP templates and JS adapters, while project-type names and domain summaries are consumed from the registry via label_key and summary_key rather than editing registry or documentation files directly. Every string verified verbatim on the live public site is tagged [VERIFIED LIVE], whereas every newly authored non-English string is explicitly tagged [PROPOSED — UNREVIEWED] so no unapproved translation is represented as published authority.</p>
+<h3><strong>5.1 Actual Page Copy (en-US Master)</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Surface</th>
+  <th style="text-align:left">Element / Control</th>
+  <th style="text-align:left">Exact Copy / Label / Action Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Homepage Strip</strong> (/en-us/)</td>
+  <td style="text-align:left">Eyebrow &amp; Heading</td>
+  <td style="text-align:left">Start With Your Project — <strong>Portable AI memory for any kind of work.</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Homepage Strip</strong></td>
+  <td style="text-align:left">Lead Paragraph</td>
+  <td style="text-align:left">Whether you are writing a book, creating art, producing video, researching a theory, organizing a business, or building software, UAIX helps people and AI systems pick up where you left off—without losing decisions, boundaries, or voice.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Homepage Strip</strong></td>
+  <td style="text-align:left">Example Start Buttons</td>
+  <td style="text-align:left">Book &amp; Publishing (/en-us/projects/book/ · direct wizard: ?project=book,publishing&amp;code=no&amp;loops=1) · Art &amp; Design (/en-us/projects/art/) · Video &amp; Audio (/en-us/projects/video/) · Research &amp; Theory (/en-us/projects/research/) · Software &amp; Systems (/en-us/projects/software/) · Custom Project (?project=custom&amp;code=no&amp;loops=1)</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Homepage Strip</strong></td>
+  <td style="text-align:left">Peer &amp; Directory Links</td>
+  <td style="text-align:left">Not working on a project? → <strong>Start a General / Non-Project Assistant Setup</strong> (?setup=general&amp;loops=1) · <strong>Browse all 43 project types →</strong> (/en-us/projects/)</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Project Directory</strong> (/en-us/projects/)</td>
+  <td style="text-align:left">H1 &amp; Lead Copy</td>
+  <td style="text-align:left"><strong>Choose what you are working on</strong> — Select a project type to see practical setup guidance, review expectations, and whether code checks apply. Combine a primary type with up to three additional types—or start a general non-project setup.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Project Directory</strong></td>
+  <td style="text-align:left">Plain-Language Explainer</td>
+  <td style="text-align:left">Project type describes what you are making (such as a novel, documentary, or dataset). Memory mode describes how context is stored and handed off (such as ongoing Project AI Memory, a formal Project Handoff, or a General Assistant). They work independently.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Project Directory</strong></td>
+  <td style="text-align:left">Group Filter Bar &amp; Peer Card</td>
+  <td style="text-align:left">Filters: All (43) · Writing &amp; Publishing (7) · Art &amp; Design (6) · Video &amp; Audio (6) · Research (6) · Education &amp; Knowledge (4) · Business &amp; Organization (6) · Technology (6) · General &amp; Custom (2). Peer Card: <strong>General or Assistant Memory (No Active Project)</strong> — Use when you want a persistent companion, tutor, creative partner, or personal assistant across sessions without binding memory to one project deliverable. Button: Open General Setup.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Type Detail Guide</strong> (/en-us/projects/{type-id}/)</td>
+  <td style="text-align:left">Header, Notice &amp; CTAs</td>
+  <td style="text-align:left">Breadcrumb: Home / Projects / {Group Label} / {Type Label}. H1: <strong>{Type Label} Setup Guide</strong>. Badge: Default code scope: {No code by default | Includes code by default | Depends on your workflow} — changeable at any time. Notice: This guide provides advisory planning guidance for {Type Label} projects. Canonical starter bundles follow UAIX's closed required-file contract and do not grant tool access, publication rights, or new protocol compliance. CTAs: <strong>Start in Package Wizard</strong> (?project={type-id}&amp;code={default-code}&amp;loops=1) and <strong>Build Shareable Agent URL</strong> (?project={type-id}&amp;code={default-code}&amp;loops=1).</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Shared Selector</strong> (Builder &amp; Wizard Step 1)</td>
+  <td style="text-align:left">Search &amp; Primary/Additional Help</td>
+  <td style="text-align:left">Legend: <strong>Project Purpose &amp; Code Scope</strong>. Search label: Find a project type (placeholder: Search by work type (e.g., book, illustration, podcast, research, software)...). Help: Choose one primary project type. You may add up to three additional types if your project spans disciplines (for example, Book + Publishing or Research + Data).</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Shared Selector</strong></td>
+  <td style="text-align:left">Code Scope Controls</td>
+  <td style="text-align:left">Legend: <strong>Code &amp; executable scope</strong>. Options: Auto (follow selected project) (<em>&quot;Uses the project type's default posture without assuming code for custom or unknown types.&quot;</em>) · No code or scripts (<em>&quot;Focuses review on sources, creative intent, and human checks. Does not waive code checks if executable files exist.&quot;</em>) · Includes code, scripts, or formulas (<em>&quot;Activates code-bearing review guidance and aligns with coding standards, architecture, and test-plan records.&quot;</em>).</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Shared Selector</strong></td>
+  <td style="text-align:left">Local-Only Custom Input</td>
+  <td style="text-align:left">Label: <strong>Describe your project in your own words (local only)</strong>. Privacy Badge: Private to this browser — never added to shareable URLs. Help: Used only to tailor your local planning preview and draft. Clear your browser draft anytime.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Shared Selector</strong></td>
+  <td style="text-align:left">Domain Clarifiers (Progressive)</td>
+  <td style="text-align:left">Shown only when a type defines clarifiers; every control includes an explicit default option: Skip / Unknown — decide later.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Shared Selector</strong></td>
+  <td style="text-align:left">Error &amp; Recovery States</td>
+  <td style="text-align:left"><strong>Mixed unknown (?project=mystery,book)</strong>: Unrecognized project type &quot;mystery&quot; was ignored for safety. Valid selection &quot;Book&quot; is kept, and your setup was not changed to Software. [Buttons: Dismiss · Use Custom Project Instead]. <strong>All unknown (?project=xyz123)</strong>: Unrecognized project type &quot;xyz123&quot;. Choose a project type below or select Custom Project so your setup stays accurate. <strong>Code conflict (code=no + coding trigger)</strong>: Code scope conflict: You selected &quot;No code or scripts&quot;, but you also declared executable artifacts in Content Triggers. Because actual code cannot be waived by a label, code-bearing canonical files remain Required For this package until you resolve the conflict. <strong>Zero search matches</strong>: No built-in project type matched &quot;{query}&quot;. Choose Custom Project to describe your work locally without forcing it into a preset.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Final Review</strong> (Wizard Step 9)</td>
+  <td style="text-align:left">Summary Card &amp; Honesty Notice</td>
+  <td style="text-align:left">Heading: <strong>Project Context &amp; Contract Boundary</strong>. Rows: Setup track · Primary &amp; additional types · Declared code scope · Canonical bundle family · Shareable update URL (excludes local custom notes). Notice: Review before sharing: Generated files are local planning outputs. Project-type guidance shapes planning text and checklists; canonical starter ZIP contents remain governed by the closed required-file contract shown below. Human creative preferences are kept separate from factual verification and automated test results.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>5.2 Centralized Four-Locale Translation Key Matrix</strong></h3>
+<p>Verified live strings are preserved verbatim2. New keys default to en-US with explicit &lt;span lang=&quot;en-US&quot;&gt; fallback wrapping whenever a locale catalog marks a key missing or unreviewed; all non-English drafts below are flagged [PROPOSED — UNREVIEWED] for human editorial review.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Translation Key</th>
+  <th style="text-align:left">en-US (Master)</th>
+  <th style="text-align:left">fr-FR</th>
+  <th style="text-align:left">es-ES</th>
+  <th style="text-align:left">zh-CN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">ui.nav.wizard</td>
+  <td style="text-align:left">AI Memory Package Wizard [VERIFIED LIVE]7</td>
+  <td style="text-align:left">Assistant de paquet de mémoire IA [VERIFIED LIVE]9</td>
+  <td style="text-align:left">Asistente de paquete de memoria de IA [VERIFIED LIVE]5</td>
+  <td style="text-align:left">AI 记忆包向导 [VERIFIED LIVE]4</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.nav.url_builder</td>
+  <td style="text-align:left">AI Memory Setup URL Builder [VERIFIED LIVE]2</td>
+  <td style="text-align:left">Générateur d’URL de configuration de la mémoire IA [VERIFIED LIVE]9</td>
+  <td style="text-align:left">Generador de URL de configuración de memoria de IA [VERIFIED LIVE]5</td>
+  <td style="text-align:left">AI 记忆设置 URL 生成器 [VERIFIED LIVE]4</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.nav.projects</td>
+  <td style="text-align:left">Project Types [PROPOSED]</td>
+  <td style="text-align:left">Types de projets [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Tipos de proyecto [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">项目类型 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.home.project_heading</td>
+  <td style="text-align:left">Portable AI memory for any kind of work. [PROPOSED]</td>
+  <td style="text-align:left">Une mémoire IA portable pour tout type de travail. [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Memoria de IA portable para cualquier tipo de trabajo. [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">适用于各类工作的可移植 AI 记忆。 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.selector.purpose_label</td>
+  <td style="text-align:left">Project Purpose [PROPOSED]</td>
+  <td style="text-align:left">Objectif du projet [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Propósito del proyecto [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">项目目标 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.selector.code_scope_label</td>
+  <td style="text-align:left">Code &amp; executable scope [PROPOSED]</td>
+  <td style="text-align:left">Portée du code et des éléments exécutables [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Alcance de código y ejecutables [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">代码与可执行范围 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.selector.code_no</td>
+  <td style="text-align:left">No code or scripts [PROPOSED]</td>
+  <td style="text-align:left">Sans code ni scripts [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Sin código ni scripts [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">无代码或脚本 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.selector.code_yes</td>
+  <td style="text-align:left">Includes code, scripts, or formulas [PROPOSED]</td>
+  <td style="text-align:left">Inclut du code, des scripts ou des formules [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Incluye código, scripts o fórmulas [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">包含代码、脚本或公式 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.selector.custom_privacy_badge</td>
+  <td style="text-align:left">Private to this browser — never added to shareable URLs [PROPOSED]</td>
+  <td style="text-align:left">Privé dans ce navigateur — jamais ajouté aux URL partageables [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Privado en este navegador — nunca se añade a las URL compartibles [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">仅限当前浏览器本地保存——绝不写入可共享 URL [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.selector.general_track</td>
+  <td style="text-align:left">General / Non-Project Setup [PROPOSED]</td>
+  <td style="text-align:left">Configuration générale hors projet [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Configuración general sin proyecto [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">通用 / 非项目设置 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.preview.canonical_heading</td>
+  <td style="text-align:left">Canonical Required Files [PROPOSED]</td>
+  <td style="text-align:left">Fichiers canoniques requis [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Archivos canónicos obligatorios [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">规范必需文件 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.preview.advisory_heading</td>
+  <td style="text-align:left">Advisory Project Guidance [PROPOSED]</td>
+  <td style="text-align:left">Conseils consultatifs du projet [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Guía orientativa del proyecto [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">项目参考指导 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">ui.error.unknown_type</td>
+  <td style="text-align:left">Unrecognized project type &quot;{id}&quot; was ignored for safety. [PROPOSED]</td>
+  <td style="text-align:left">Le type de projet non reconnu « {id} » a été ignoré par sécurité. [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">Se ignoró el tipo de proyecto no reconocido «{id}» por seguridad. [PROPOSED — UNREVIEWED]</td>
+  <td style="text-align:left">出于安全考虑，已忽略未识别的项目类型“{id}”。 [PROPOSED — UNREVIEWED]</td>
+</tr>
+<tr>
+  <td style="text-align:left">registry.type.{id}.* (43 types)</td>
+  <td style="text-align:left">Consumed via project-types.json (en-US pilot strings)</td>
+  <td style="text-align:left">[MISSING — FALLBACK TO en-US WITH lang=&quot;en-US&quot;]</td>
+  <td style="text-align:left">[MISSING — FALLBACK TO en-US WITH lang=&quot;en-US&quot;]</td>
+  <td style="text-align:left">[MISSING — FALLBACK TO en-US WITH lang=&quot;en-US&quot;]</td>
+</tr>
+</tbody>
+</table>
+<span id="walkthroughs"></span><h3><strong>5.3 Six End-to-End Before/After Worked Walkthroughs</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Walkthrough</th>
+  <th style="text-align:left">Before (Live Baseline Friction)</th>
+  <th style="text-align:left">After (Proposed Flow &amp; Exact Shareable URL)</th>
+  <th style="text-align:left">Local-Only Fields (Never in URL)</th>
+  <th style="text-align:left">Live Effect Preview (Canonical vs. Advisory)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>1. Book + Publishing</strong> (Novelist preparing manuscript &amp; release plan)</td>
+  <td style="text-align:left">Homepage centers on MCP/A2A and JSON envelopes; Setup URL Builder Create prompt tells agents to <em>&quot;inspect the repository deeply... infer the actual project stack&quot;</em>; Wizard Step 3 shows Visual Studio solution layout2.</td>
+  <td style="text-align:left">Clicks Book &amp; Publishing on homepage → views /en-us/projects/book/ → opens Builder or Wizard hydrated with <strong>?project=book,publishing&amp;code=no&amp;loops=1</strong>. Adds Simple docs/ durable memory (&amp;long_term=docs). Step 3 collapses IDE layout; Step 4 reframes as <em>Workflow, Review &amp; Recovery Checks</em>.</td>
+  <td style="text-align:left">Project name (The Glass Harbor), author name, manuscript note, prompt_intent=create.</td>
+  <td style="text-align:left"><strong>Canonical (Required For)</strong>: Universal 8 files + project-ai-memory closed set + .uai/long-term-memory.uai (docs/ target); code-bearing files Out of Scope11. <strong>Advisory</strong>: Canon/character continuity checklist, editorial voice boundary, separation of creative preferences from factual checks.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>2. Art</strong> (Illustrator organizing visual concepts &amp; exhibition prep)</td>
+  <td style="text-align:left">Must choose between Project / Developer Memory or Creative Partner Memory with no non-code deliverable or binary asset-pointer guidance8.</td>
+  <td style="text-align:left">Picks Art from /en-us/projects/#group-art → launches <strong>?project=art&amp;code=no&amp;loops=1</strong>. Optional clarifier asks <em>Primary medium</em> with explicit Skip / Unknown default.</td>
+  <td style="text-align:left">Studio name, exhibition schedule, local NAS path note.</td>
+  <td style="text-align:left"><strong>Canonical (Required For)</strong>: Universal 8 files + selected memory mode; coding standards Out of Scope. <strong>Advisory</strong>: Keep high-resolution artwork in authoritative locations with pointers and hashes rather than bloating .uai/; keep aesthetic taste separate from factual claims.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>3. Video</strong> (Documentary editor combining non-code cuts with FFmpeg scripts)</td>
+  <td style="text-align:left">No video entry point; cannot separate editorial story review from scripted render pipelines2.</td>
+  <td style="text-align:left">Starts from /en-us/projects/video/ with <strong>?project=video&amp;code=no&amp;loops=1</strong>. Toggles Code Scope to <strong>Includes code</strong> because the edit workflow uses Python/FFmpeg render scripts → URL updates cleanly to <strong>?project=video&amp;code=yes&amp;loops=1</strong>.</td>
+  <td style="text-align:left">Documentary title, interview transcript references.</td>
+  <td style="text-align:left"><strong>Canonical (Required For)</strong>: Switching to code=yes moves .uai/coding-standards.uai, .uai/architecture.uai, .uai/test-plan.uai, and .uai/next-recursive-prompt.uai from Out of Scope to Required For11. <strong>Advisory</strong>: Media asset pointer hygiene + render script verification without treating editorial story cuts as software specs.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>4. Research</strong> (Academic team analyzing archival datasets with Python notebooks)</td>
+  <td style="text-align:left">Research Harnesses guide exists in deep nav, but Wizard presents generic codebase/PHP examples3.</td>
+  <td style="text-align:left">Selects primary Research + additional Data with Includes code → <strong>?project=research,data&amp;code=yes&amp;long_term=llm_wiki&amp;loops=1</strong>. Step 7 highlights cold-memory separation (LLM Wiki informative vs. hot .uai accepted truth)8.</td>
+  <td style="text-align:left">Grant ID, private institutional archive notes.</td>
+  <td style="text-align:left"><strong>Canonical (Required For)</strong>: Universal 8 files + code-bearing 4 files + .uai/long-term-memory.uai pointer ledger11. <strong>Advisory</strong>: Source provenance, explicit unknown/uncertainty logging, separation of raw research trails (cold) from promoted conclusions (hot)15.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>5. Software</strong> (Engineering team handing off a native PHP service)</td>
+  <td style="text-align:left">Works today, but all existing query parameters and Step 7 Follow Goals flows must remain unbroken2.</td>
+  <td style="text-align:left">Picks Software (code=yes default) + File Handoff + Multi-Agent → <strong>?project=software&amp;code=yes&amp;file_handoff=1&amp;multi_agent=1&amp;loops=1</strong>. Legacy URLs without project= (?loops=1, ?advanced-persona=1&amp;loops=110) hydrate identically.</td>
+  <td style="text-align:left">Repo name, team roster, credential inventory (kept out of URL and warned against secrets8).</td>
+  <td style="text-align:left"><strong>Canonical (Required For)</strong>: Universal 8 files + code-bearing 4 files + .uai/file-handoff.uai + multi-agent identity/evidence records2. <strong>Advisory</strong>: Concrete source roots, test commands, rollback path, and multi-agent write-scope serialization7.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>6. Custom</strong> (Community oral-history archive &amp; neighborhood festival planning)</td>
+  <td style="text-align:left">Forces user into Project / Developer Memory or leaves them guessing; lacks a local-only free-text description field2.</td>
+  <td style="text-align:left">Selects Custom with code=no → <strong>?project=custom&amp;code=no&amp;loops=1</strong>. Types <em>&quot;Oral history archive and neighborhood festival planning&quot;</em> inside the dashed Local only box. Copied share URL is strictly https://uaix.org/en-us/tools/ai-memory-package-wizard/?project=custom&amp;code=no&amp;loops=1 — <strong>zero private text leaked</strong>.</td>
+  <td style="text-align:left">Custom description (Oral history archive...), volunteer contact notes.</td>
+  <td style="text-align:left"><strong>Canonical (Required For)</strong>: Universal 8 files + selected memory mode; never silently coerced to software. <strong>Advisory</strong>: Non-code provenance, privacy minimization for raw personal data8, and explicit human review checkpoints.</td>
+</tr>
+</tbody>
+</table>
+<h2><strong>6. Workstream 5: Implementation Blueprint, Contracts, and Machine-Readable Fixtures</strong></h2>
+<h3><strong>6.1 Owned File Inventory (Proposed vs. Prototype Status)</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Owned Path (Proposed Native Layout)</th>
+  <th style="text-align:left">Status</th>
+  <th style="text-align:left">Role &amp; Security / CSP Posture</th>
+  <th style="text-align:left">Integration Contract</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">views/partials/home-project-entry.php</td>
+  <td style="text-align:left"><strong>Proposal (spec complete)</strong></td>
+  <td style="text-align:left">Server-rendered homepage project-first strip + quick-start links across 4 locales; zero inline JS/CSS1</td>
+  <td style="text-align:left">Consumes UaixProjectTypesViewModel::getFeaturedTypes($locale)andUaixI18n::t($key, $locale).</td>
+</tr>
+<tr>
+  <td style="text-align:left">views/projects-directory.php</td>
+  <td style="text-align:left"><strong>Proposal (spec complete)</strong></td>
+  <td style="text-align:left">Data-driven /{locale}/projects/ directory &amp; 8-group browser + General/Non-Project peer card</td>
+  <td style="text-align:left">Server-renders all 43 types grouped by 8 categories from project-types.json for crawlers and no-JS visitors18.</td>
+</tr>
+<tr>
+  <td style="text-align:left">views/project-type-detail.php</td>
+  <td style="text-align:left"><strong>Proposal (spec complete)</strong></td>
+  <td style="text-align:left">Single dynamic template serving all 43 /{locale}/projects/{type-id}/ routes</td>
+  <td style="text-align:left">Validates $typeIdagains{t}^{[}a-z0-9-]+$ and registry membership; returns HTTP 404 recovery view for unknown IDs.</td>
+</tr>
+<tr>
+  <td style="text-align:left">views/partials/project-selector-component.php</td>
+  <td style="text-align:left"><strong>Proposal (spec complete)</strong></td>
+  <td style="text-align:left">Server-rendered accessible markup + &lt;noscript&gt; GET fallback shared by Builder and Wizard Step 1</td>
+  <td style="text-align:left">Accepts $context ('url_builder' | 'package_wizard') and $hydratedState; escapes dynamic text via htmlspecialchars(..., ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8').</td>
+</tr>
+<tr>
+  <td style="text-align:left">assets/js/uaix-project-url-adapter.js</td>
+  <td style="text-align:left"><strong>Prototype (code delivered below)</strong></td>
+  <td style="text-align:left">Pure ES module URL parser, validator, privacy-enforcing serializer, and history.replaceState sync</td>
+  <td style="text-align:left">Exports parseSelectionFromSearch, serializeSelectionToSearch, resolveWithFallback. Preserves all unrelated/legacy query params verbatim.</td>
+</tr>
+<tr>
+  <td style="text-align:left">assets/js/uaix-project-selector.js</td>
+  <td style="text-align:left"><strong>Proposal (spec complete)</strong></td>
+  <td style="text-align:left">Shared accessible UI controller (search, roving-tabindex group tabs, primary+additional chips, code-scope toggle, local-only custom box, live Advisory vs. Canonical preview)</td>
+  <td style="text-align:left">Emits uaix:project-state-change. Uses textContent exclusively (zero innerHTML on user/URL text).</td>
+</tr>
+<tr>
+  <td style="text-align:left">assets/css/uaix-project-selector.css</td>
+  <td style="text-align:left"><strong>Proposal (spec complete)</strong></td>
+  <td style="text-align:left">Stylesheet extending UAIX design tokens (contrast ≥4.5:1, ≥44×44px touch targets, prefers-reduced-motion, 3px high-contrast focus rings)</td>
+  <td style="text-align:left">Scoped .uaix-ps-* namespace to avoid regressions in pilot profile.css or wizard styles.</td>
+</tr>
+<tr>
+  <td style="text-align:left">fixtures/project-selection-cases.json</td>
+  <td style="text-align:left"><strong>Prototype (delivered below)</strong></td>
+  <td style="text-align:left">Machine-readable edge-case fixtures (valid, mixed unknown, XSS attempt, legacy, general, custom privacy)</td>
+  <td style="text-align:left">Consumed by unit and Playwright test suites.</td>
+</tr>
+<tr>
+  <td style="text-align:left">tests/browser/project-setup-experience.spec.js</td>
+  <td style="text-align:left"><strong>Prototype (delivered below)</strong></td>
+  <td style="text-align:left">Runnable Playwright E2E test script covering all acceptance criteria</td>
+  <td style="text-align:left">Executes against local native PHP checkout (UAIX_BASE_URL).</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>6.2 Reference URL Hydration &amp; Serialization Adapter (assets/js/uaix-project-url-adapter.js)</strong></h3>
+<p>JavaScript<br />
+/**<br />
+* uaix-project-url-adapter.js — Owned by Agent 02<br />
+* Pure, CSP-safe URL hydration and serialization for Setup URL Builder &amp; Package Wizard.<br />
+* Invariant: Private/local fields (customDescription, promptIntent, projectName, owner)<br />
+* are NEVER read from or written to shareable URLs.<br />
+*/<br />
+export const MAX_ADDITIONAL_TYPES = 3;<br />
+export const ALLOWED_CODE_SCOPES = new Set(['auto', 'yes', 'no']);</p>
+<p>export const PRIVATE_LOCAL_ONLY_KEYS = new Set([<br />
+'custom', 'custom_text', 'custom_description', 'customDescription',<br />
+'prompt_intent', 'promptIntent', 'project_name', 'projectName',<br />
+'owner', 'credentials', 'draft'<br />
+]);</p>
+<p>export function parseSelectionFromSearch(searchString, validTypeIdsSet) {<br />
+const params = new URLSearchParams(searchString || '');<br />
+const rawSetup = (params.get('setup') || '').trim().toLowerCase();<br />
+const setupTrack = rawSetup === 'general' ? 'general_non_project' : 'project';</p>
+<p>const rawCode = (params.get('code') || 'auto').trim().toLowerCase();<br />
+const codeScope = ALLOWED_CODE_SCOPES.has(rawCode) ? rawCode : 'auto';<br />
+const invalidCodeWarning = params.has('code') &amp;&amp; !ALLOWED_CODE_SCOPES.has(rawCode)<br />
+? rawCode.slice(0, 32)<br />
+: null;</p>
+<p>const rawProject = params.get('project') || '';<br />
+const tokens = rawProject<br />
+.split(',')<br />
+.map((t) =&gt; t.trim().toLowerCase())<br />
+.filter(Boolean);</p>
+<p>const validOrdered = [];<br />
+const unknownIds = [];</p>
+<p>for (const token of tokens) {<br />
+if (validTypeIdsSet.has(token)) {<br />
+if (!validOrdered.includes(token)) {<br />
+validOrdered.push(token);<br />
+}<br />
+} else if (unknownIds.length &lt; 10) {<br />
+const safeToken = token.replace(/[^\w-]/g, '').slice(0, 40) || 'invalid';<br />
+if (!unknownIds.includes(safeToken)) {<br />
+unknownIds.push(safeToken);<br />
+}<br />
+}<br />
+}</p>
+<p>return {<br />
+setupTrack,<br />
+primaryType: validOrdered[0] || null,<br />
+additionalTypes: validOrdered.slice(1, 1 + MAX_ADDITIONAL_TYPES),<br />
+unknownIds,<br />
+codeScope,<br />
+invalidCodeWarning,<br />
+customDescription: ''<br />
+};<br />
+}</p>
+<p>export function serializeSelectionToSearch(state, currentSearchString) {<br />
+const params = new URLSearchParams(currentSearchString || '');</p>
+<p>for (const key of PRIVATE_LOCAL_ONLY_KEYS) {<br />
+params.delete(key);<br />
+}</p>
+<p>if (state.setupTrack === 'general_non_project') {<br />
+params.set('setup', 'general');<br />
+params.delete('project');<br />
+params.delete('code');<br />
+} else {<br />
+params.delete('setup');<br />
+const types = [];<br />
+if (state.primaryType) types.push(state.primaryType);<br />
+if (Array.isArray(state.additionalTypes)) {<br />
+for (const id of state.additionalTypes.slice(0, MAX_ADDITIONAL_TYPES)) {<br />
+if (id &amp;&amp; !types.includes(id)) types.push(id);<br />
+}<br />
+}<br />
+if (types.length &gt; 0) {<br />
+params.set('project', types.join(','));<br />
+} else {<br />
+params.delete('project');<br />
+}</p>
+<pre><code>if (state.codeScope \=== 'yes' \|\| state.codeScope \=== 'no') {  
+  params.set('code', state.codeScope);  
+} else {  
+  params.delete('code');  
+}  </code></pre>
+<p>}</p>
+<p>const serialized = params.toString();<br />
+return serialized ? `?${serialized}` : '';<br />
+}</p>
+<p>/**<br />
+* Minimal provisional local resolver adapter consumed when pilot registry.js is unavailable.<br />
+* Never coerces unknown or custom types to code-bearing software.<br />
+*/<br />
+export function resolveWithFallback(state, registryAdapter, hasDeclaredExecutableTrigger = false) {<br />
+const effectiveCodeRequired =<br />
+state.codeScope === 'yes' ||<br />
+hasDeclaredExecutableTrigger ||<br />
+(state.codeScope === 'auto' &amp;&amp;<br />
+Boolean(registryAdapter?.isDefaultCodeBearing?.(state.primaryType)));</p>
+<p>const codeScopeConflict = state.codeScope === 'no' &amp;&amp; hasDeclaredExecutableTrigger;</p>
+<p>return {<br />
+canonicalCodeFilesStatus: effectiveCodeRequired ? 'Required For' : 'Out of Scope',<br />
+codeScopeConflict,<br />
+advisorySummary: registryAdapter?.getAdvisorySummary?.(state) || {<br />
+classification: 'Advisory Guidance',<br />
+canonicalZipUnchanged: true,<br />
+types: [state.primaryType, ...(state.additionalTypes || [])].filter(Boolean)<br />
+}<br />
+};<br />
+}</p>
+<h3><strong>6.3 Machine-Readable Verification Fixtures (fixtures/project-selection-cases.json)</strong></h3>
+<p>JSON<br />
+{<br />
+&quot;schema_version&quot;: &quot;agent02.fixtures.v1&quot;,<br />
+&quot;pilot_type_count&quot;: 43,<br />
+&quot;cases&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;book_publishing_nocode&quot;,<br />
+&quot;input_search&quot;: &quot;?project=book,publishing&amp;code=no&amp;loops=1&quot;,<br />
+&quot;local_custom_text&quot;: &quot;Confidential trilogy outline&quot;,<br />
+&quot;expected_state&quot;: {<br />
+&quot;setupTrack&quot;: &quot;project&quot;,<br />
+&quot;primaryType&quot;: &quot;book&quot;,<br />
+&quot;additionalTypes&quot;: [&quot;publishing&quot;],<br />
+&quot;unknownIds&quot;: [],<br />
+&quot;codeScope&quot;: &quot;no&quot;<br />
+},<br />
+&quot;expected_shareable_search&quot;: &quot;?loops=1&amp;project=book%2Cpublishing&amp;code=no&quot;,<br />
+&quot;must_not_contain_in_url&quot;: [&quot;Confidential&quot;, &quot;trilogy&quot;, &quot;customDescription&quot;]<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;unknown_id_mixed_with_valid&quot;,<br />
+&quot;input_search&quot;: &quot;?project=not_real_type,art&amp;code=no&quot;,<br />
+&quot;expected_state&quot;: {<br />
+&quot;setupTrack&quot;: &quot;project&quot;,<br />
+&quot;primaryType&quot;: &quot;art&quot;,<br />
+&quot;additionalTypes&quot;: [],<br />
+&quot;unknownIds&quot;: [&quot;not_real_type&quot;],<br />
+&quot;codeScope&quot;: &quot;no&quot;<br />
+},<br />
+&quot;must_not_coerce_to&quot;: &quot;software&quot;<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;all_unknown_ids_safe_empty&quot;,<br />
+&quot;input_search&quot;: &quot;?project=&lt;script&gt;alert(1)&lt;/script&gt;,unknown99&quot;,<br />
+&quot;expected_state&quot;: {<br />
+&quot;setupTrack&quot;: &quot;project&quot;,<br />
+&quot;primaryType&quot;: null,<br />
+&quot;additionalTypes&quot;: [],<br />
+&quot;unknownIds&quot;: [&quot;scriptalert1script&quot;, &quot;unknown99&quot;],<br />
+&quot;codeScope&quot;: &quot;auto&quot;<br />
+},<br />
+&quot;must_not_coerce_to&quot;: &quot;software&quot;<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;legacy_advanced_persona_preserved&quot;,<br />
+&quot;input_search&quot;: &quot;?advanced-persona=1&amp;loops=1&quot;,<br />
+&quot;expected_state&quot;: {<br />
+&quot;setupTrack&quot;: &quot;project&quot;,<br />
+&quot;primaryType&quot;: null,<br />
+&quot;additionalTypes&quot;: [],<br />
+&quot;unknownIds&quot;: [],<br />
+&quot;codeScope&quot;: &quot;auto&quot;<br />
+},<br />
+&quot;expected_shareable_search&quot;: &quot;?advanced-persona=1&amp;loops=1&quot;<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;general_non_project_track&quot;,<br />
+&quot;input_search&quot;: &quot;?setup=general&amp;loops=0&quot;,<br />
+&quot;expected_state&quot;: {<br />
+&quot;setupTrack&quot;: &quot;general_non_project&quot;,<br />
+&quot;primaryType&quot;: null,<br />
+&quot;additionalTypes&quot;: [],<br />
+&quot;unknownIds&quot;: [],<br />
+&quot;codeScope&quot;: &quot;auto&quot;<br />
+},<br />
+&quot;expected_shareable_search&quot;: &quot;?setup=general&amp;loops=0&quot;<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;custom_with_private_description&quot;,<br />
+&quot;input_search&quot;: &quot;?project=custom&amp;code=no&amp;loops=1&quot;,<br />
+&quot;local_custom_text&quot;: &quot;Private neighborhood oral history archive with donor names&quot;,<br />
+&quot;expected_state&quot;: {<br />
+&quot;setupTrack&quot;: &quot;project&quot;,<br />
+&quot;primaryType&quot;: &quot;custom&quot;,<br />
+&quot;additionalTypes&quot;: [],<br />
+&quot;unknownIds&quot;: [],<br />
+&quot;codeScope&quot;: &quot;no&quot;<br />
+},<br />
+&quot;must_not_contain_in_url&quot;: [&quot;Private&quot;, &quot;donor&quot;, &quot;oral&quot;]<br />
+}<br />
+]<br />
+}</p>
+<h2><strong>7. Verification Plan, Runnable Browser Tests, and Accessibility Findings</strong></h2>
+<p>Because neither a local headless browser binary nor a Node runtime is available in this environment, <strong>zero automated tests or browser runs have been executed</strong>; no HTTP 200 status check is claimed as an interaction pass. The table and runnable Playwright test suite below define the exact commands, expected results, and assertions required once the integration owner mounts the native PHP checkout.</p>
+<h3><strong>7.1 Test Execution Matrix</strong></h3>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Test Suite</th>
+  <th style="text-align:left">Exact Command</th>
+  <th style="text-align:left">Scope Covered</th>
+  <th style="text-align:left">Expected Outcome</th>
+  <th style="text-align:left">Current Result / Blocker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Unit: URL Hydration, Privacy &amp; Conflict Guard</strong></td>
+  <td style="text-align:left">node --test tests/unit/uaix-project-url-adapter.test.mjs</td>
+  <td style="text-align:left">All 6 cases in fixtures/project-selection-cases.json, deduplication, XSS token stripping, legacy param preservation (loops=0, advanced-persona=1), code=no + executable trigger conflict flag, zero private text in serialized URLs</td>
+  <td style="text-align:left">All assertions pass (0 failures)</td>
+  <td style="text-align:left"><strong>Blocked (no shell/Node runtime)</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>E2E: Full Dual-Tool &amp; Navigation Suite</strong></td>
+  <td style="text-align:left">npx playwright test tests/browser/project-setup-experience.spec.js --project=chromium</td>
+  <td style="text-align:left">All <strong>11 spec cases</strong> across Homepage → /projects/ → /projects/book/ → Builder → Wizard round-trip, live preview mutation, back/forward/reload, draft persistence, mobile, 4 locales, and no-JS fallback</td>
+  <td style="text-align:left">All 11 spec cases pass</td>
+  <td style="text-align:left"><strong>Blocked (no browser runtime)</strong></td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>E2E Subset: Keyboard &amp; Mobile (375×812)</strong></td>
+  <td style="text-align:left">`npx playwright test tests/browser/project-setup-experience.spec.js --grep &quot;@a11y</td>
+  <td style="text-align:left">@mobile&quot;`</td>
+  <td style="text-align:left">Tab/Shift+Tab order, keyboard search + selection, aria-live announcements, zero horizontal page overflow at 375px width (1 focused case)</td>
+  <td style="text-align:left">1 focused case passes with zero critical axe-core violations</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>E2E Subset: Four-Locale &amp; No-JS Fallback</strong></td>
+  <td style="text-align:left">`npx playwright test tests/browser/project-setup-experience.spec.js --grep &quot;@i18n</td>
+  <td style="text-align:left">@nojs&quot;`</td>
+  <td style="text-align:left">/en-us/, /fr-fr/, /es-es/, /zh-cn/ preserve stable English IDs in URLs (4 cases); javaScriptEnabled: false submits &lt;select name=&quot;project&quot;&gt; cleanly via GET (1 case)</td>
+  <td style="text-align:left">All 5 subset cases pass</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>7.2 Runnable Playwright Browser Test Script (tests/browser/project-setup-experience.spec.js)</strong></h3>
+<p>JavaScript<br />
+import { test, expect } from '@playwright/test';</p>
+<p>const BASE = process.env.UAIX_BASE_URL || 'http://127.0.0.1:8080';<br />
+const LOCALES = ['en-us', 'fr-fr', 'es-es', 'zh-cn'];</p>
+<p>test.describe('Agent 02 — Project-First Setup Experience', () =&gt; {<br />
+test('Book + Publishing round-trip from Homepage through Builder and Wizard', async ({ page }) =&gt; {<br />
+await page.goto(`${BASE}/en-us/`);<br />
+await page.getByRole('link', { name: /Book &amp; Publishing/i }).click();<br />
+await expect(page).toHaveURL(/\/en-us\/projects\/book\//);</p>
+<pre><code>await page.getByRole('link', { name: /Build Shareable Agent URL/i }).click();  
+await expect(page).toHaveURL(/\\/en-us\\/tools\\/ai-memory-setup-url-builder\\/\\?.\*project=book/);
+
+await page.getByRole('searchbox', { name: /Find a project type/i }).fill('publishing');  
+await page.getByRole('button', { name: /Publishing/i }).click();  
+const urlOutput \= page.locator('\[data-uaix-generated-url\]');  
+await expect(urlOutput).toHaveValue(/project=book(%2C\|,)publishing/);  
+await expect(urlOutput).toHaveValue(/code=no/);  
+await expect(page.locator('\[data-uaix-preview-advisory\]')).toContainText(/Publishing/i);
+
+await page.getByRole('link', { name: /Open configured wizard/i }).click();  
+await expect(page).toHaveURL(/\\/en-us\\/tools\\/ai-memory-package-wizard\\/\\?.\*project=book/);  
+await expect(page.locator('\[data-uaix-selected-primary\]')).toHaveAttribute('data-type-id', 'book');  </code></pre>
+<p>});</p>
+<p>test('Custom free text stays local-only and never leaks into copied URL', async ({ page }) =&gt; {<br />
+const secretNote = 'PRIVATE_NOVEL_TITLE_DO_NOT_SHARE_991';<br />
+await page.goto(`${BASE}/en-us/tools/ai-memory-setup-url-builder/?project=custom&amp;code=no`);<br />
+await page.getByLabel(/Describe your project in your own words/i).fill(secretNote);</p>
+<pre><code>const generatedUrl \= await page.locator('\[data-uaix-generated-url\]').inputValue();  
+expect(generatedUrl).not.toContain(secretNote);  
+expect(generatedUrl).not.toContain('custom\_description');  
+expect(page.url()).not.toContain(secretNote);
+
+await page.reload();  
+await expect(page.getByLabel(/Describe your project in your own words/i)).toHaveValue(secretNote);  
+expect(page.url()).not.toContain(secretNote);  </code></pre>
+<p>});</p>
+<p>test('Unknown IDs warn safely without coercing to software', async ({ page }) =&gt; {<br />
+await page.goto(`${BASE}/en-us/tools/ai-memory-package-wizard/?project=totally_unknown,art&amp;code=no`);<br />
+const alert = page.getByRole('alert');<br />
+await expect(alert).toContainText('totally_unknown');<br />
+await expect(page.locator('[data-uaix-selected-primary]')).toHaveAttribute('data-type-id', 'art');<br />
+await expect(page.locator('[data-uaix-selected-primary]')).not.toHaveAttribute('data-type-id', 'software');<br />
+});</p>
+<p>test('Code=no cannot silently waive coding standards when code trigger is checked', async ({ page }) =&gt; {<br />
+await page.goto(`${BASE}/en-us/tools/ai-memory-package-wizard/?project=book&amp;code=no`);<br />
+await page.getByLabel(/Requires coding standards for code, scripts/i).check();<br />
+await expect(page.getByRole('alert')).toContainText(/Code scope conflict/i);<br />
+await expect(page.locator('[data-uaix-preview-canonical]')).toContainText('.uai/coding-standards.uai');<br />
+});</p>
+<p>test('Legacy URLs and Back/Forward navigation preserve state', async ({ page }) =&gt; {<br />
+await page.goto(`${BASE}/en-us/tools/ai-memory-package-wizard/?advanced-persona=1&amp;loops=1`);<br />
+await expect(page).toHaveURL(/advanced-persona=1/);<br />
+await page.getByRole('button', { name: /Research/i }).click();<br />
+await expect(page).toHaveURL(/project=research/);<br />
+await expect(page).toHaveURL(/advanced-persona=1/);<br />
+await page.goBack();<br />
+await expect(page).not.toHaveURL(/project=research/);<br />
+await page.goForward();<br />
+await expect(page).toHaveURL(/project=research/);<br />
+});</p>
+<p>test('@a11y @mobile Keyboard navigation and 375px mobile viewport have zero overflow', async ({ page }) =&gt; {<br />
+await page.setViewportSize({ width: 375, height: 812 });<br />
+await page.goto(`${BASE}/en-us/tools/ai-memory-setup-url-builder/`);<br />
+const hasOverflow = await page.evaluate(<br />
+() =&gt; document.documentElement.scrollWidth &gt; document.documentElement.clientWidth<br />
+);<br />
+expect(hasOverflow).toBe(false);</p>
+<pre><code>const search \= page.getByRole('searchbox', { name: /Find a project type/i });  
+await search.focus();  
+await page.keyboard.type('video');  
+await page.keyboard.press('Tab');  
+await page.keyboard.press('Enter');  
+await expect(page.locator('\[aria-live=&quot;polite&quot;\]')).toContainText(/Video/i);  </code></pre>
+<p>});</p>
+<p>for (const locale of LOCALES) {<br />
+test(`@i18n Stable project IDs persist across locale ${locale}`, async ({ page }) =&gt; {<br />
+await page.goto(`${BASE}/${locale}/tools/ai-memory-setup-url-builder/?project=book,publishing&amp;code=no`);<br />
+await expect(page.locator('[data-uaix-generated-url]')).toHaveValue(<br />
+new RegExp(`/${locale}/tools/ai-memory-package-wizard/\\?.*project=book(%2C|,)publishing`)<br />
+);<br />
+});<br />
+}</p>
+<p>test.describe('@nojs Progressive enhancement without JavaScript', () =&gt; {<br />
+test.use({ javaScriptEnabled: false });<br />
+test('Fallback GET form submits project type cleanly', async ({ page }) =&gt; {<br />
+await page.goto(`${BASE}/en-us/tools/ai-memory-setup-url-builder/`);<br />
+await page.locator('select[name=&quot;project&quot;]').selectOption('research');<br />
+await page.locator('input[name=&quot;code&quot;][value=&quot;no&quot;]').check();<br />
+await page.getByRole('button', { name: /Continue to Wizard/i }).click();<br />
+await expect(page).toHaveURL(/\/en-us\/tools\/ai-memory-package-wizard\/\?.*project=research.*code=no/);<br />
+});<br />
+});<br />
+});</p>
+<h3><strong>7.3 Accessibility Findings (Live Audit vs. Remediated Design)</strong></h3>
+<p>Live site inspection identified four concrete accessibility gaps. First, embedding dense schema parameters (source_excerpt_refs, population_state, --readiness activation) directly inside checkbox descriptions in the Setup URL Builder degrades cognitive accessibility under WCAG 3.1.52. Second, leaving untranslated English descriptions inside /zh-cn/ and /es-es/ pages without lang=&quot;en&quot; attributes violates WCAG 3.1.2 (Language of Parts), causing assistive technologies to misread English words with Chinese or Spanish pronunciation rules4. Third, character encoding corruption (Optimizaci?n) in Spanish navigation links degrades screen-reader comprehension5. Fourth, client-heavy wizard step rendering risks failing keyboard and no-JS parity (WCAG 4.1.2) when JavaScript is restricted or unavailable7.<br />
+The Agent 02 design addresses all four findings structurally: every intentional English fallback string is wrapped in &lt;span lang=&quot;en-US&quot;&gt;, Advanced Persona schema internals move inside progressive &lt;details&gt; disclosure, all interactive type selectors use native &lt;button aria-pressed&gt; elements with aria-live=&quot;polite&quot; feedback and ≥44×44px touch targets, and both setup tools preserve full server-rendered &lt;noscript&gt; GET form parity.</p>
+<h2><strong>8. Privacy, Security, Backward Compatibility, and Follow-Up Priorities</strong></h2>
+<h3><strong>8.1 Privacy, Security, and Governance Boundaries</strong></h3>
+<p>UAIX enforces a strict response-header baseline (Content-Security-Policy: default-src 'self'; object-src 'none'; frame-ancestors 'self') with per-response nonces strictly for structured data and zero inline scripts, styles, or event handlers1. Accordingly, uaix-project-selector.js, uaix-project-url-adapter.js, and uaix-project-selector.css load exclusively as external 'self' assets with zero inline onclick or style handlers. Untrusted query parameters (?project=...) and local custom descriptions are never interpolated into innerHTML; they are escaped on the server, written via textContent on the client, and explicitly fenced as user-supplied context rather than executable instructions. Project-type selection never reads or exposes private .uai/ directories, never alters protected instruction anchors (.uai/totem.uai, .uai/taboo.uai, .uai/talisman.uai7), and never claims tool permissions, publication authority, UAI-1 conformance, or domain-specific canonical ZIP contents until separately reviewed and published11.</p>
+<h3><strong>8.2 Backward Compatibility Posture</strong></h3>
+<p>All 18 existing canonical starter bundles, their closed required-file contracts, and their downloadable ZIP filenames remain untouched8. Existing query parameters (?loops=1, ?loops=0, ?advanced-persona=1, durable-memory parameters, and legacy setup fragments) continue to hydrate and round-trip verbatim alongside the new ?project= and ?code= parameters2. Preserving the exact Step 1–9 wizard sequence protects existing guides such as Step 7 Follow Goals6, while legacy /wp-json/uaix/v1/* endpoints and historical retired publishing platform reference records remain intact and inventoried until an authorized deprecation migration1.</p>
+<h3><strong>8.3 Prioritized Follow-Up List</strong></h3>
+<blockquote>
+<ol start="2">
+<li><strong>P1 — Remediate live low-risk copy defects (DEF-03 and DEF-10)</strong>: Correct the contradictory <em>&quot;Use when a project is active...&quot;</em> text under General Non-Project AI Memory in Step 17 and repair the Optimizaci?n mojibake on /es-es/5.</li>
+<li><strong>P1 — Reconcile sibling integration requests</strong>: Finalize the project-types.json metadata/i18n contract with the Registry owner (INT-02-01) and bind non-code Create/Update prompt wording with the Prompt Composition owner (INT-02-02).</li>
+<li><strong>P2 — Complete native four-locale editorial review</strong>: Review all [PROPOSED — UNREVIEWED] translation keys in Section 5.2, localize the untranslated Advanced Persona strings on /zh-cn/tools/ai-memory-setup-url-builder/ and English cards on /es-es/4, and verify whether /es-us/17 should 301-redirect to /es-es/.</li>
+<li><strong>P3 — Canonical domain-profile review (outside Agent 02 scope)</strong>: Keep Advisory Guidance labels clearly separated from Canonical Required Files unless and until a reviewed canonical specification introduces verified domain-specific starter bundles.</li>
+</ol>
+</blockquote>
+<h4><strong>Works cited</strong></h4>
+<blockquote>
+<ol>
+<li>API Reference | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/api-reference/">https://uaix.org/en-us/tools/api-reference/</a></li>
+<li>AI Memory Setup URL Builder - UAIX, <a href="https://uaix.org/en-us/tools/ai-memory-setup-url-builder/">https://uaix.org/en-us/tools/ai-memory-setup-url-builder/</a></li>
+<li>UAIX — Open Standard for Verifiable AI Handoffs | UAI-1, <a href="https://uaix.org/en-us/">https://uaix.org/en-us/</a></li>
+<li><a href="https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/">https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/</a></li>
+<li><a href="https://uaix.org/es-es/">https://uaix.org/es-es/</a></li>
+<li>Using UAIX Memory Files with OpenAI Follow Goals, <a href="https://uaix.org/en-us/guides/project-handoff-openai-follow-goals/">https://uaix.org/en-us/guides/project-handoff-openai-follow-goals/</a></li>
+<li>AI Memory Package Wizard | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/ai-memory-package-wizard/">https://uaix.org/en-us/tools/ai-memory-package-wizard/</a></li>
+<li><a href="https://uaix.org/en-us/ai-memory/">https://uaix.org/en-us/ai-memory/</a></li>
+<li><a href="https://uaix.org/fr-fr/ai-memory/">https://uaix.org/fr-fr/ai-memory/</a></li>
+<li>Advanced Persona Profile Packages - UAIX, <a href="https://uaix.org/en-us/ai-memory/uai-files/persona-uai/personality-packs/">https://uaix.org/en-us/ai-memory/uai-files/persona-uai/personality-packs/</a></li>
+<li>uaix Package Format For Desktop AI Clients, <a href="https://uaix.org/en-us/ai-memory/uaix-package-format/">https://uaix.org/en-us/ai-memory/uaix-package-format/</a></li>
+<li>Specification | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/">https://uaix.org/en-us/specification/</a></li>
+<li>Tools | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/">https://uaix.org/en-us/tools/</a></li>
+<li>Every UAIX .uai Memory File, Explained, <a href="https://uaix.org/en-us/ai-memory/uai-files/">https://uaix.org/en-us/ai-memory/uai-files/</a></li>
+<li><a href="https://uaix.org/en-us/guides/long-running-goal-execution/">https://uaix.org/en-us/guides/long-running-goal-execution/</a></li>
+<li>Agent File Handoff Specification | UAIX, <a href="https://uaix.org/en-us/specification/agent-file-handoff/">https://uaix.org/en-us/specification/agent-file-handoff/</a></li>
+<li>retired publishing platform Publication Track | UAIX | Universal Artificial Intelligence, [https://uaix.org/es-us/implementations/retired publishing platform-reference/](https://uaix.org/es-us/implementations/retired publishing platform-reference/)</li>
+<li>AI-Ready Web Volume 4: Implementation - UAIX, <a href="https://uaix.org/en-us/ai-ready-web/implementation/">https://uaix.org/en-us/ai-ready-web/implementation/</a></li>
+<li>Roadmap | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/roadmap/">https://uaix.org/en-us/roadmap/</a></li>
+<li>retired publishing platform Publication Track | UAIX | Universal Artificial Intelligence, [https://uaix.org/en-us/implementations/retired publishing platform-reference/](https://uaix.org/en-us/implementations/retired publishing platform-reference/)</li>
+</ol>
+</blockquote>
+</main></body></html>

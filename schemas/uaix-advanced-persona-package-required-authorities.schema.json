@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/uaix.advanced-persona.package-required-authorities.v1.schema.json",
+  "title": "UAIX Advanced Persona Package Required Authorities v1",
+  "description": "Package-specific noncanonical authorities whose exact bundled bytes are required by one Advanced Persona package. No named authority is universal.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "recordClass",
+    "canonicalContentSetExcluded",
+    "requiredStatus",
+    "packageRequiredAuthorities"
+  ],
+  "properties": {
+    "format": {
+      "const": "uaix.advanced-persona.package-required-authorities.v1"
+    },
+    "recordClass": {
+      "const": "package_authority"
+    },
+    "canonicalContentSetExcluded": {
+      "const": true
+    },
+    "requiredStatus": {
+      "const": "configuration_specific_required"
+    },
+    "packageRequiredAuthorities": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/packageRequiredAuthority"
+      }
+    }
+  },
+  "$defs": {
+    "packageRequiredAuthority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "sourceUrl",
+        "packagePath",
+        "mediaType",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]{1,127}$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceUrl": {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$"
+        },
+        "packagePath": {
+          "type": "string",
+          "pattern": "^authorities/(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$"
+        },
+        "mediaType": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9!#$&^_.+-]+/[A-Za-z0-9!#$&^_.+-]+$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    }
+  }
+}

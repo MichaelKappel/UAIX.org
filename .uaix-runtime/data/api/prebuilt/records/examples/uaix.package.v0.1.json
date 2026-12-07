@@ -1,0 +1,833 @@
+{
+  "profile_id": "uaix.package.v0.1",
+  "record_code": "UAIX-ACF-6223",
+  "title": "UAIX .uaix Package Manifest Draft v0.1",
+  "summary": "UAIX .uaix Package Manifest Draft v0.1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+  "expected_status": "pass",
+  "message": {
+    "uaixVersion": "1.0",
+    "packageFormat": ".uaix",
+    "packageId": "uaix.example.desktop-profile",
+    "profileId": "uaix.package.v0.1",
+    "status": "draft_v0.1",
+    "createdUtc": "2026-06-14T00:00:00Z",
+    "issuer": {
+      "name": "UAIX.org",
+      "url": "https://uaix.org/"
+    },
+    "declaredScopes": [
+      "active_ai_memory",
+      "non_project_assistant",
+      "persona_profile",
+      "advanced_persona_profile"
+    ],
+    "entrypoints": {
+      "manifest": ".uai/manifest.uaix.json",
+      "requiredReads": [
+        ".uai/memory-maintenance.uai",
+        ".uai/identity.uai",
+        ".uai/world-context.uai",
+        ".uai/totem.uai",
+        ".uai/taboo.uai",
+        ".uai/talisman.uai",
+        ".uai/startup-packet.uai",
+        ".uai/progress.uai",
+        ".uai/persona.uai",
+        ".uai/personality/identity.uai",
+        ".uai/personality/religion-worldview.uai",
+        ".uai/personality/political-leaning.uai",
+        ".uai/personality/sense-of-style.uai",
+        ".uai/personality/sense-of-winter.uai",
+        ".uai/personality/sense-of-spring-fall.uai",
+        ".uai/personality/super-fashion-style.uai",
+        ".uai/personality/jewelry-choices.uai",
+        ".uai/personality/physical-appearance.uai",
+        ".uai/personality/birth-age-generation.uai",
+        ".uai/personality/romantic-orientation.uai",
+        ".uai/personality/voice.uai",
+        ".uai/personality/values.uai",
+        ".uai/personality/temperament.uai",
+        ".uai/personality/reasoning-style.uai",
+        ".uai/personality/emotional-patterns.uai",
+        ".uai/personality/relationship-style.uai",
+        ".uai/personality/behavioral-patterns.uai",
+        ".uai/personality/boundaries.uai",
+        ".uai/personality/examples-dialogue.uai",
+        ".uai/personality/adaptation-rules.uai",
+        ".uai/personality/preservation-rules.uai",
+        ".uai/personality/anti-drift-rules.uai",
+        ".uai/personality/cadence.uai",
+        ".uai/personality/examples.uai",
+        ".uai/personality/fidelity-tests.uai",
+        ".uai/personality/interaction-style.uai",
+        ".uai/personality/symbols.uai",
+        ".uai/personality/trait-lens.uai",
+        ".uai/personality/worldview.uai",
+        ".uai/evidence/source-excerpts.uai",
+        ".uai/evidence/source-platform-profile.uai",
+        ".uai/evidence/persona-fidelity-test-deck.uai",
+        ".uai/evidence/variance-report-template.uai",
+        ".uai/evidence/provenance.uai"
+      ]
+    },
+    "files": [
+      {
+        "path": ".uai/manifest.uaix.json",
+        "role": "manifest",
+        "requiredStatus": "universal_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "application/json",
+        "sizeBytes": 2048,
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "uaix_wizard",
+          "label": "UAIX Draft v0.1 example manifest"
+        }
+      },
+      {
+        "path": ".uai/memory-maintenance.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "universal_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 1200,
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Reviewed package lifecycle rule"
+        }
+      },
+      {
+        "path": ".uai/identity.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "universal_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 800,
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Reviewed identity record"
+        }
+      },
+      {
+        "path": ".uai/world-context.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "universal_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Reviewed world context"
+        }
+      },
+      {
+        "path": ".uai/totem.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "universal_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Protected totem anchor"
+        }
+      },
+      {
+        "path": ".uai/taboo.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "universal_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Protected taboo anchor"
+        }
+      },
+      {
+        "path": ".uai/talisman.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "universal_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Protected talisman anchor"
+        }
+      },
+      {
+        "path": ".uai/startup-packet.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "universal_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 1100,
+        "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Startup read-order index"
+        }
+      },
+      {
+        "path": ".uai/progress.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "universal_required",
+        "scope": [
+          "active_ai_memory"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 1100,
+        "sha256": "2424242424242424242424242424242424242424242424242424242424242424",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Current progress state"
+        }
+      },
+      {
+        "path": ".uai/persona.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_persona_profile",
+        "scope": [
+          "persona_profile",
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 1600,
+        "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Compact persona entrypoint"
+        }
+      },
+      {
+        "path": ".uai/personality/identity.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona identity"
+        }
+      },
+      {
+        "path": ".uai/personality/religion-worldview.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "8989898989898989898989898989898989898989898989898989898989898989",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona religion and worldview"
+        }
+      },
+      {
+        "path": ".uai/personality/political-leaning.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona political leaning"
+        }
+      },
+      {
+        "path": ".uai/personality/sense-of-style.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona sense of style"
+        }
+      },
+      {
+        "path": ".uai/personality/sense-of-winter.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "profile_required",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona winter style"
+        }
+      },
+      {
+        "path": ".uai/personality/sense-of-spring-fall.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "profile_required",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona spring and fall style"
+        }
+      },
+      {
+        "path": ".uai/personality/super-fashion-style.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "profile_required",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona super fashion style"
+        }
+      },
+      {
+        "path": ".uai/personality/jewelry-choices.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "profile_required",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona jewelry choices"
+        }
+      },
+      {
+        "path": ".uai/personality/physical-appearance.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona physical appearance"
+        }
+      },
+      {
+        "path": ".uai/personality/birth-age-generation.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona birth age and generation"
+        }
+      },
+      {
+        "path": ".uai/personality/romantic-orientation.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona romantic orientation"
+        }
+      },
+      {
+        "path": ".uai/personality/voice.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona voice"
+        }
+      },
+      {
+        "path": ".uai/personality/values.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona values"
+        }
+      },
+      {
+        "path": ".uai/personality/temperament.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "8888888888888888888888888888888888888888888888888888888888888888",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona temperament"
+        }
+      },
+      {
+        "path": ".uai/personality/reasoning-style.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "9999999999999999999999999999999999999999999999999999999999999999",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona reasoning style"
+        }
+      },
+      {
+        "path": ".uai/personality/emotional-patterns.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "abababababababababababababababababababababababababababababababab",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona emotional patterns"
+        }
+      },
+      {
+        "path": ".uai/personality/relationship-style.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "bcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona relationship style"
+        }
+      },
+      {
+        "path": ".uai/personality/behavioral-patterns.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona behavioral patterns"
+        }
+      },
+      {
+        "path": ".uai/personality/boundaries.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "dededededededededededededededededededededededededededededededede",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona boundaries"
+        }
+      },
+      {
+        "path": ".uai/personality/examples-dialogue.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "efefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefef",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona dialogue examples"
+        }
+      },
+      {
+        "path": ".uai/personality/adaptation-rules.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "1212121212121212121212121212121212121212121212121212121212121212",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona adaptation rules"
+        }
+      },
+      {
+        "path": ".uai/personality/preservation-rules.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "2323232323232323232323232323232323232323232323232323232323232323",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona preservation rules"
+        }
+      },
+      {
+        "path": ".uai/personality/anti-drift-rules.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona voice"
+        }
+      },
+      {
+        "path": ".uai/personality/cadence.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona voice"
+        }
+      },
+      {
+        "path": ".uai/personality/examples.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona voice"
+        }
+      },
+      {
+        "path": ".uai/personality/fidelity-tests.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona voice"
+        }
+      },
+      {
+        "path": ".uai/personality/interaction-style.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona voice"
+        }
+      },
+      {
+        "path": ".uai/personality/symbols.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona voice"
+        }
+      },
+      {
+        "path": ".uai/personality/trait-lens.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona voice"
+        }
+      },
+      {
+        "path": ".uai/personality/worldview.uai",
+        "role": "ai_instruction",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+        "reviewState": "accepted_current",
+        "source": {
+          "type": "human_review",
+          "label": "Advanced persona voice"
+        }
+      },
+      {
+        "path": ".uai/evidence/source-excerpts.uai",
+        "role": "evidence",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "3434343434343434343434343434343434343434343434343434343434343434",
+        "reviewState": "source_evidence",
+        "source": {
+          "type": "human_review",
+          "label": "Reviewed persona source excerpts"
+        }
+      },
+      {
+        "path": ".uai/evidence/source-platform-profile.uai",
+        "role": "evidence",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "6767676767676767676767676767676767676767676767676767676767676767",
+        "reviewState": "source_evidence",
+        "source": {
+          "type": "human_review",
+          "label": "Source platform profile"
+        }
+      },
+      {
+        "path": ".uai/evidence/persona-fidelity-test-deck.uai",
+        "role": "evidence",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "4545454545454545454545454545454545454545454545454545454545454545",
+        "reviewState": "source_evidence",
+        "source": {
+          "type": "human_review",
+          "label": "Persona fidelity test deck"
+        }
+      },
+      {
+        "path": ".uai/evidence/variance-report-template.uai",
+        "role": "evidence",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "5656565656565656565656565656565656565656565656565656565656565656",
+        "reviewState": "source_evidence",
+        "source": {
+          "type": "human_review",
+          "label": "Runtime variance report template"
+        }
+      },
+      {
+        "path": ".uai/evidence/provenance.uai",
+        "role": "evidence",
+        "requiredStatus": "required_for_advanced_persona_profile",
+        "scope": [
+          "advanced_persona_profile"
+        ],
+        "mediaType": "text/x-uai",
+        "sizeBytes": 900,
+        "sha256": "7878787878787878787878787878787878787878787878787878787878787878",
+        "reviewState": "source_evidence",
+        "source": {
+          "type": "human_review",
+          "label": "Persona provenance evidence"
+        }
+      }
+    ],
+    "integrity": {
+      "algorithm": "sha256",
+      "packageSha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "fileCount": 37
+    },
+    "blockedAuthorityClaims": [
+      "hosted_import",
+      "automatic_sync",
+      "automatic_repository_write",
+      "tool_grant",
+      "model_runtime_package",
+      "sdk",
+      "cli",
+      "certification",
+      "endorsement",
+      "safety_proof"
+    ],
+    "supportBoundary": "This .uaix manifest is Draft v0.1 package-format evidence. It is not hosted import, desktop runtime execution, automatic sync, repository write authority, SDK, CLI, certification, endorsement, tool grant, model runtime package, or safety proof."
+  },
+  "keyless_message": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+      null,
+      "sha256"
+    ]
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.package.v0.1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.package.v0.1"
+}

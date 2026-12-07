@@ -1,0 +1,35 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:identity-invitation:0.1.0",
+  "binding": "uaix-lossless-keyless/0.1",
+  "examples": [
+    {
+      "id": "identity-invitation-1",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:identity-invitation:0.1.0",
+        "11111111111111",
+        [
+          "0.1.0",
+          "synthetic-invitation-alpha-beta",
+          "actor-alpha",
+          "actor-beta",
+          "https://peer.example/workspaces/private-example",
+          [
+            "read:messages",
+            "write:own-message"
+          ],
+          1800000000000,
+          1,
+          "https://peer.example/invitations/example/revocation",
+          "forbidden_unless_separately_granted",
+          "excluded_from_public_evidence",
+          "Issuer rechecks authority; consume invitation atomically once; revoked members lose future resource access under the grant policy.",
+          "complete_in_origin_identity_context",
+          "implementation_selected"
+        ],
+        {}
+      ]
+    }
+  ]
+}

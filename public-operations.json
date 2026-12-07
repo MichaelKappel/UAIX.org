@@ -1,0 +1,1443 @@
+{
+  "format": "uaix.public-operations.v1",
+  "version": "1.1.0",
+  "scope": "public advisory; no private context, permission grants, project writes or execution of agents",
+  "tools": [
+    {
+      "name": "uaix_list_public_answers",
+      "title": "List reviewed UAIX answers",
+      "description": "List reviewed public questions and citation destinations.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "registrySha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "answers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "question": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "question",
+                "url",
+                "status"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "registrySha256",
+          "answers"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_lookup_public_answer",
+      "title": "Look up a reviewed UAIX answer",
+      "description": "Match exact public question, ID or reviewed alias. Do not send private information.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "enum": [
+              "matched",
+              "no_match"
+            ]
+          },
+          "answerId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "registrySha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "sourceUrl": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "supportingSourceUrl": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "answer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "implementationStatus": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "execution": {
+            "const": "public-read-only"
+          }
+        },
+        "required": [
+          "status",
+          "answerId",
+          "registrySha256",
+          "sourceUrl",
+          "supportingSourceUrl",
+          "answer",
+          "implementationStatus",
+          "execution"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_list_project_types",
+      "title": "List project types",
+      "description": "Discover available project planning types; no project configuration is applied.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "catalogSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "execution": {
+            "const": "public-advisory-only"
+          },
+          "projectTypes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "book",
+                    "publishing",
+                    "fiction",
+                    "article",
+                    "documentation",
+                    "journalism",
+                    "translation",
+                    "art",
+                    "illustration",
+                    "photography",
+                    "design",
+                    "3d",
+                    "architecture",
+                    "video",
+                    "film",
+                    "animation",
+                    "music",
+                    "podcast",
+                    "audio",
+                    "research",
+                    "philosophy",
+                    "math",
+                    "history",
+                    "data",
+                    "invention",
+                    "education",
+                    "library",
+                    "wiki",
+                    "training",
+                    "business",
+                    "management",
+                    "marketing",
+                    "policy",
+                    "community",
+                    "personal",
+                    "software",
+                    "website",
+                    "engineering",
+                    "automation",
+                    "ai",
+                    "game",
+                    "general",
+                    "custom"
+                  ]
+                },
+                "label": {
+                  "type": "string"
+                },
+                "group": {
+                  "type": "string"
+                },
+                "artifacts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "verification": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "code_expected": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "id",
+                "label",
+                "group",
+                "artifacts",
+                "verification",
+                "code_expected"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "catalogSha256",
+          "execution",
+          "projectTypes"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_describe_project_type",
+      "title": "Describe a project type",
+      "description": "Retrieve a public project type by stable catalog ID.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectTypeId": {
+            "type": "string",
+            "enum": [
+              "book",
+              "publishing",
+              "fiction",
+              "article",
+              "documentation",
+              "journalism",
+              "translation",
+              "art",
+              "illustration",
+              "photography",
+              "design",
+              "3d",
+              "architecture",
+              "video",
+              "film",
+              "animation",
+              "music",
+              "podcast",
+              "audio",
+              "research",
+              "philosophy",
+              "math",
+              "history",
+              "data",
+              "invention",
+              "education",
+              "library",
+              "wiki",
+              "training",
+              "business",
+              "management",
+              "marketing",
+              "policy",
+              "community",
+              "personal",
+              "software",
+              "website",
+              "engineering",
+              "automation",
+              "ai",
+              "game",
+              "general",
+              "custom"
+            ]
+          }
+        },
+        "required": [
+          "projectTypeId"
+        ],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "catalogSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "execution": {
+            "const": "public-advisory-only"
+          },
+          "projectType": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "book",
+                  "publishing",
+                  "fiction",
+                  "article",
+                  "documentation",
+                  "journalism",
+                  "translation",
+                  "art",
+                  "illustration",
+                  "photography",
+                  "design",
+                  "3d",
+                  "architecture",
+                  "video",
+                  "film",
+                  "animation",
+                  "music",
+                  "podcast",
+                  "audio",
+                  "research",
+                  "philosophy",
+                  "math",
+                  "history",
+                  "data",
+                  "invention",
+                  "education",
+                  "library",
+                  "wiki",
+                  "training",
+                  "business",
+                  "management",
+                  "marketing",
+                  "policy",
+                  "community",
+                  "personal",
+                  "software",
+                  "website",
+                  "engineering",
+                  "automation",
+                  "ai",
+                  "game",
+                  "general",
+                  "custom"
+                ]
+              },
+              "label": {
+                "type": "string"
+              },
+              "group": {
+                "type": "string"
+              },
+              "artifacts": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "verification": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "code_expected": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "label",
+              "group",
+              "artifacts",
+              "verification",
+              "code_expected"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "catalogSha256",
+          "execution",
+          "projectType"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_list_member_types",
+      "title": "List member types",
+      "description": "Discover public reusable role seeds; these are not installed roles or permissions.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "catalogSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "execution": {
+            "const": "public-advisory-only"
+          },
+          "memberTypes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "book.author",
+                    "book.continuity",
+                    "book.copyeditor",
+                    "book.developmental_editor",
+                    "book.illustrator",
+                    "book.librarian",
+                    "book.production",
+                    "book.proofreader",
+                    "book.publication_qa",
+                    "book.researcher",
+                    "book.translator",
+                    "business.analyst",
+                    "business.operations",
+                    "common.accessibility",
+                    "common.architect",
+                    "common.coordinator",
+                    "common.qa",
+                    "common.researcher",
+                    "common.steward",
+                    "education.curriculum",
+                    "education.instructor",
+                    "engineering.designer",
+                    "media.artist",
+                    "media.audio",
+                    "media.director",
+                    "media.editor",
+                    "media.rights",
+                    "research.evidence_reviewer",
+                    "research.investigator",
+                    "research.methodologist",
+                    "research.replication",
+                    "software.architect",
+                    "software.developer",
+                    "software.qa",
+                    "software.release",
+                    "software.security"
+                  ]
+                },
+                "label": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "label"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "catalogSha256",
+          "execution",
+          "memberTypes"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_describe_member_type",
+      "title": "Describe a member type",
+      "description": "Retrieve public role guidance as a reviewable seed, not project authority.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "roleId": {
+            "type": "string",
+            "enum": [
+              "book.author",
+              "book.continuity",
+              "book.copyeditor",
+              "book.developmental_editor",
+              "book.illustrator",
+              "book.librarian",
+              "book.production",
+              "book.proofreader",
+              "book.publication_qa",
+              "book.researcher",
+              "book.translator",
+              "business.analyst",
+              "business.operations",
+              "common.accessibility",
+              "common.architect",
+              "common.coordinator",
+              "common.qa",
+              "common.researcher",
+              "common.steward",
+              "education.curriculum",
+              "education.instructor",
+              "engineering.designer",
+              "media.artist",
+              "media.audio",
+              "media.director",
+              "media.editor",
+              "media.rights",
+              "research.evidence_reviewer",
+              "research.investigator",
+              "research.methodologist",
+              "research.replication",
+              "software.architect",
+              "software.developer",
+              "software.qa",
+              "software.release",
+              "software.security"
+            ]
+          }
+        },
+        "required": [
+          "roleId"
+        ],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "catalogSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "execution": {
+            "const": "public-advisory-only"
+          },
+          "memberType": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "book.author",
+                  "book.continuity",
+                  "book.copyeditor",
+                  "book.developmental_editor",
+                  "book.illustrator",
+                  "book.librarian",
+                  "book.production",
+                  "book.proofreader",
+                  "book.publication_qa",
+                  "book.researcher",
+                  "book.translator",
+                  "business.analyst",
+                  "business.operations",
+                  "common.accessibility",
+                  "common.architect",
+                  "common.coordinator",
+                  "common.qa",
+                  "common.researcher",
+                  "common.steward",
+                  "education.curriculum",
+                  "education.instructor",
+                  "engineering.designer",
+                  "media.artist",
+                  "media.audio",
+                  "media.director",
+                  "media.editor",
+                  "media.rights",
+                  "research.evidence_reviewer",
+                  "research.investigator",
+                  "research.methodologist",
+                  "research.replication",
+                  "software.architect",
+                  "software.developer",
+                  "software.qa",
+                  "software.release",
+                  "software.security"
+                ]
+              },
+              "label": {
+                "type": "string"
+              },
+              "responsibilities": {
+                "type": "string"
+              },
+              "intended_work": {
+                "type": "string"
+              },
+              "verification_and_limits": {
+                "type": "string"
+              },
+              "compatible_types": {
+                "type": "string"
+              },
+              "read_order": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "label",
+              "responsibilities",
+              "intended_work",
+              "verification_and_limits",
+              "compatible_types"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "catalogSha256",
+          "execution",
+          "memberType"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_get_work_prompt_template",
+      "title": "Get a role activation template",
+      "description": "Generate a generic placeholder-only work template. Fill private project, member, assignment, task and scope locally; no data upload or role installation.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "roleId": {
+            "type": "string",
+            "enum": [
+              "book.author",
+              "book.continuity",
+              "book.copyeditor",
+              "book.developmental_editor",
+              "book.illustrator",
+              "book.librarian",
+              "book.production",
+              "book.proofreader",
+              "book.publication_qa",
+              "book.researcher",
+              "book.translator",
+              "business.analyst",
+              "business.operations",
+              "common.accessibility",
+              "common.architect",
+              "common.coordinator",
+              "common.qa",
+              "common.researcher",
+              "common.steward",
+              "education.curriculum",
+              "education.instructor",
+              "engineering.designer",
+              "media.artist",
+              "media.audio",
+              "media.director",
+              "media.editor",
+              "media.rights",
+              "research.evidence_reviewer",
+              "research.investigator",
+              "research.methodologist",
+              "research.replication",
+              "software.architect",
+              "software.developer",
+              "software.qa",
+              "software.release",
+              "software.security"
+            ]
+          }
+        },
+        "required": [
+          "roleId"
+        ],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "catalogSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "execution": {
+            "const": "public-advisory-only"
+          },
+          "roleId": {
+            "type": "string",
+            "enum": [
+              "book.author",
+              "book.continuity",
+              "book.copyeditor",
+              "book.developmental_editor",
+              "book.illustrator",
+              "book.librarian",
+              "book.production",
+              "book.proofreader",
+              "book.publication_qa",
+              "book.researcher",
+              "book.translator",
+              "business.analyst",
+              "business.operations",
+              "common.accessibility",
+              "common.architect",
+              "common.coordinator",
+              "common.qa",
+              "common.researcher",
+              "common.steward",
+              "education.curriculum",
+              "education.instructor",
+              "engineering.designer",
+              "media.artist",
+              "media.audio",
+              "media.director",
+              "media.editor",
+              "media.rights",
+              "research.evidence_reviewer",
+              "research.investigator",
+              "research.methodologist",
+              "research.replication",
+              "software.architect",
+              "software.developer",
+              "software.qa",
+              "software.release",
+              "software.security"
+            ]
+          },
+          "template": {
+            "type": "string"
+          },
+          "setupUrl": {
+            "type": "string"
+          },
+          "workBuilderUrl": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "catalogSha256",
+          "execution",
+          "roleId",
+          "template",
+          "setupUrl",
+          "workBuilderUrl"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_get_memory_configuration",
+      "title": "Discover memory configuration",
+      "description": "Read the public canonical setup option projection. No user information accepted.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "executionPerformedByUAIX": {
+            "const": false
+          },
+          "acceptsPrivateFiles": {
+            "const": false
+          },
+          "configuration": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "executionPerformedByUAIX",
+          "acceptsPrivateFiles",
+          "configuration"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_resolve_memory_setup",
+      "title": "Resolve memory setup URL",
+      "description": "Resolve bounded public choices only; Create and Update share URL semantics. Update requires explicit reviewed memory and all feature switches. Never send project text, files, paths or identity.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "create",
+              "update"
+            ]
+          },
+          "memory": {
+            "type": "string",
+            "enum": [
+              "none",
+              "docs-folder",
+              "project-wiki",
+              "llmwiki-llmwikis",
+              "matm-memoryendpoints",
+              "matm"
+            ]
+          },
+          "features": {
+            "type": "object",
+            "properties": {
+              "file-handoff": {
+                "type": "boolean"
+              },
+              "multi-agent": {
+                "type": "boolean"
+              },
+              "advanced-persona": {
+                "type": "boolean"
+              },
+              "persona-safety-overlay": {
+                "type": "boolean"
+              },
+              "loops": {
+                "type": "boolean"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "projectTypes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "book",
+                "publishing",
+                "fiction",
+                "article",
+                "documentation",
+                "journalism",
+                "translation",
+                "art",
+                "illustration",
+                "photography",
+                "design",
+                "3d",
+                "architecture",
+                "video",
+                "film",
+                "animation",
+                "music",
+                "podcast",
+                "audio",
+                "research",
+                "philosophy",
+                "math",
+                "history",
+                "data",
+                "invention",
+                "education",
+                "library",
+                "wiki",
+                "training",
+                "business",
+                "management",
+                "marketing",
+                "policy",
+                "community",
+                "personal",
+                "software",
+                "website",
+                "engineering",
+                "automation",
+                "ai",
+                "game",
+                "general",
+                "custom"
+              ]
+            },
+            "uniqueItems": true,
+            "maxItems": 43
+          },
+          "codeScope": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "yes",
+              "no"
+            ]
+          },
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en-us",
+              "zh-cn",
+              "fr-fr",
+              "es-es"
+            ]
+          }
+        },
+        "required": [
+          "mode"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "mode": {
+                  "const": "update"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "memory",
+                "features"
+              ],
+              "properties": {
+                "features": {
+                  "type": "object",
+                  "properties": {
+                    "file-handoff": {
+                      "type": "boolean"
+                    },
+                    "multi-agent": {
+                      "type": "boolean"
+                    },
+                    "advanced-persona": {
+                      "type": "boolean"
+                    },
+                    "persona-safety-overlay": {
+                      "type": "boolean"
+                    },
+                    "loops": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "file-handoff",
+                    "multi-agent",
+                    "advanced-persona",
+                    "persona-safety-overlay",
+                    "loops"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "codeScope"
+              ]
+            },
+            "then": {
+              "required": [
+                "projectTypes"
+              ],
+              "properties": {
+                "projectTypes": {
+                  "minItems": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "features"
+              ],
+              "properties": {
+                "features": {
+                  "required": [
+                    "persona-safety-overlay"
+                  ],
+                  "properties": {
+                    "persona-safety-overlay": {
+                      "const": true
+                    }
+                  }
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "features": {
+                  "required": [
+                    "advanced-persona"
+                  ],
+                  "properties": {
+                    "advanced-persona": {
+                      "const": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "executionPerformedByUAIX": {
+            "const": false
+          },
+          "acceptsPrivateFiles": {
+            "const": false
+          },
+          "contractVersion": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "create",
+              "update"
+            ]
+          },
+          "canonicalSetupUrl": {
+            "type": "string"
+          },
+          "memory": {
+            "type": "string",
+            "enum": [
+              "none",
+              "docs-folder",
+              "project-wiki",
+              "llmwiki-llmwikis",
+              "matm-memoryendpoints",
+              "matm"
+            ]
+          },
+          "features": {
+            "type": "object",
+            "properties": {
+              "file-handoff": {
+                "type": "boolean"
+              },
+              "multi-agent": {
+                "type": "boolean"
+              },
+              "advanced-persona": {
+                "type": "boolean"
+              },
+              "persona-safety-overlay": {
+                "type": "boolean"
+              },
+              "loops": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "file-handoff",
+              "multi-agent",
+              "advanced-persona",
+              "persona-safety-overlay",
+              "loops"
+            ],
+            "additionalProperties": false
+          },
+          "projectTypes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "book",
+                "publishing",
+                "fiction",
+                "article",
+                "documentation",
+                "journalism",
+                "translation",
+                "art",
+                "illustration",
+                "photography",
+                "design",
+                "3d",
+                "architecture",
+                "video",
+                "film",
+                "animation",
+                "music",
+                "podcast",
+                "audio",
+                "research",
+                "philosophy",
+                "math",
+                "history",
+                "data",
+                "invention",
+                "education",
+                "library",
+                "wiki",
+                "training",
+                "business",
+                "management",
+                "marketing",
+                "policy",
+                "community",
+                "personal",
+                "software",
+                "website",
+                "engineering",
+                "automation",
+                "ai",
+                "game",
+                "general",
+                "custom"
+              ]
+            }
+          },
+          "codeScope": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en-us",
+              "zh-cn",
+              "fr-fr",
+              "es-es"
+            ]
+          },
+          "startingSetupMode": {
+            "type": "string"
+          },
+          "startingBundle": {
+            "type": "string"
+          },
+          "bundleShardUrl": {
+            "type": "string"
+          },
+          "wizardClientUrl": {
+            "type": "string"
+          },
+          "guidanceUrl": {
+            "type": "string"
+          },
+          "requiredAgentCapabilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "boundary": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "executionPerformedByUAIX",
+          "acceptsPrivateFiles",
+          "contractVersion",
+          "mode",
+          "canonicalSetupUrl",
+          "memory",
+          "features",
+          "projectTypes",
+          "codeScope",
+          "locale",
+          "startingSetupMode",
+          "startingBundle",
+          "bundleShardUrl",
+          "wizardClientUrl",
+          "guidanceUrl",
+          "requiredAgentCapabilities",
+          "boundary"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_get_memory_bundle",
+      "title": "Get canonical starter inventory",
+      "description": "Return allowlisted starter metadata and per-file digests; use public shard and canonical profile rules locally. Does not generate or install a project.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bundleId": {
+            "type": "string",
+            "enum": [
+              "project-ai-memory",
+              "project-handoff",
+              "agent-session-memory",
+              "onboarding-memory",
+              "decision-memory",
+              "external-handoff-memory",
+              "incident-audit-memory",
+              "llm-wiki-export-memory",
+              "office-assistant-memory",
+              "executive-assistant-memory",
+              "personal-assistant-memory",
+              "chatbot-friend-memory",
+              "companion-memory",
+              "tutor-coach-memory",
+              "creative-partner-memory",
+              "household-assistant-memory",
+              "customer-front-desk-memory",
+              "general-non-project-ai-memory"
+            ]
+          }
+        },
+        "required": [
+          "bundleId"
+        ],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "executionPerformedByUAIX": {
+            "const": false
+          },
+          "acceptsPrivateFiles": {
+            "const": false
+          },
+          "bundle": {
+            "type": "object"
+          },
+          "shardUrl": {
+            "type": "string"
+          },
+          "shardSha256": {
+            "type": "string"
+          },
+          "httpResponseSha256": {
+            "type": "string"
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "bytes": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": [
+                "path",
+                "bytes",
+                "sha256"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "boundary": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "executionPerformedByUAIX",
+          "acceptsPrivateFiles",
+          "bundle",
+          "shardUrl",
+          "shardSha256",
+          "httpResponseSha256",
+          "files",
+          "boundary"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "uaix_get_setup_guidance",
+      "title": "Get local setup and validation guidance",
+      "description": "Return Create or Update receiving-agent procedure, including local validation. No private inputs or remote writes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "create",
+              "update"
+            ]
+          }
+        },
+        "required": [
+          "mode"
+        ],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "executionPerformedByUAIX": {
+            "const": false
+          },
+          "acceptsPrivateFiles": {
+            "const": false
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "create",
+              "update"
+            ]
+          },
+          "guidanceUrl": {
+            "type": "string"
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "validation": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "requiredAgentCapabilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "executionPerformedByUAIX",
+          "acceptsPrivateFiles",
+          "mode",
+          "guidanceUrl",
+          "steps",
+          "validation",
+          "requiredAgentCapabilities"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "workTemplate": [
+    "Activate the approved role {roleId} for the existing project identified locally as [PROJECT].",
+    "Read the current authorized project-root .uai/ startup instructions and shared memory; resolve the approved role definition and any current member/assignment binding. The public seed is not project authority.",
+    "Work assignment: [TASK]. Authorized scope: [SCOPE]. Member/assignment (if applicable): [MEMBER / ASSIGNMENT]. Expected revision: [REVISION]. Fill these placeholders locally before sending to the receiving agent.",
+    "Verify Multi-Agent, current revision, actual authorization and role scope. If role missing, pause role-dependent work and direct the user to https://uaix.org/docs/project-types/project-member-setup.html ; choose the exact role and apply only a reviewed additive update to the existing root .uai/ memory. Share through authorized source control, then revalidate and resume. If Multi-Agent off or unknown, verify and explicitly update via https://uaix.org/en-us/tools/ai-memory-setup-url-builder/ with owner approval. If access unavailable, report separately; do not infer role absence.",
+    "Do not rerun initial setup, enroll a member, grant permissions, publish, deploy, commit or push by implication. Follow the stored project role, shared continuity, scoped deliverables and verification; preserve protected anchors and private reports. Keep project-specific information local.",
+    "Resolve one approved role version and, for a bound task, one active assignment; unbound briefs require explicit task-level authorization without invented membership; check exact artifact identity, base revision, access, acceptance criteria and independence. Never union role permissions or bypass a stale base. Use the project-stored role-specific instructions, not public seeds as authority. Separate findings, proposals, approval and application. Stop when role guidance, binding or evidence is missing; ask for reviewed reconciliation. Keep one authoritative root, and author actual project files locally; no UAIX-generated project ZIP is required. Return scoped deliverables, actual verification evidence and unresolved issues; maintain only accepted useful knowledge in its existing owner."
+  ],
+  "setupUrl": "https://uaix.org/docs/project-types/project-member-setup.html",
+  "workBuilderUrl": "https://uaix.org/docs/project-types/existing-project-work-prompt.html"
+}

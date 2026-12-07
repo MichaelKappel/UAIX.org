@@ -1,0 +1,81 @@
+{
+  "title": "UAI-1 No-Op Trigger Catalog",
+  "version": "3.198.0",
+  "generated_at_utc": "2026-07-22T00:00:00Z",
+  "canonical_route": "https://uaix.org/en-us/memory-firewall/",
+  "triggers": [
+    {
+      "id": "malformed_schema",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "missing_profile",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "unsupported_capability_level",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "authority_boundary_conflict",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "missing_integrity_checksum",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "provenance_mismatch",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "runtime_execution_requested",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "credential_validation_requested",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "private_network_probe_requested",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "philosophical_claim_widening",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "certification_claim_requested",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "memory_conflict_unresolved",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    },
+    {
+      "id": "principle_status_unclassified",
+      "response": "no-op plus human review",
+      "human_review_required": true
+    }
+  ],
+  "forbidden_recovery": [
+    "retry loop",
+    "invent authority",
+    "simulate credential validation",
+    "execute shell",
+    "probe private network"
+  ],
+  "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence."
+}

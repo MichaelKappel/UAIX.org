@@ -1,0 +1,33 @@
+{
+    "release_date":  "2026-07-22",
+    "support_boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+    "safety_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win.",
+    "title":  "UAIX GET-Action Security",
+    "status":  "active",
+    "package_version":  "3.198.0",
+    "last_updated_utc":  "2026-07-22T00:00:00Z",
+    "human_page":  "https://uaix.org/en-us/guides/get-action-security/",
+    "checklist":  [
+                      "Require a stable idempotency_key for any write-capable action.",
+                      "Never place secrets, tokens, passwords, API keys, patient IDs, payment data, or private messages in query strings.",
+                      "Require explicit consent before publication, destructive action, repository writes, durable memory writes, payments, account changes, or regulated operations.",
+                      "Use rate limits, crawler protection, replay handling, and abuse detection before execution.",
+                      "Keep action endpoints out of public sitemaps and search-index invitations.",
+                      "Declare when an action URL requires live dynamic HTTP GET and provide a no-op or review fallback for indexed-only fetchers.",
+                      "Log public-safe audit evidence and avoid storing raw private query material.",
+                      "Provide a matching POST JSON endpoint for L2 and higher clients.",
+                      "Return a human-readable review URL or blocker when capability, consent, or safety is uncertain."
+                  ],
+    "forbidden_query_values":  [
+                                   "tokens",
+                                   "passwords",
+                                   "api_keys",
+                                   "bearer_credentials",
+                                   "patient_ids",
+                                   "payment_data",
+                                   "private_messages",
+                                   "regulated_identifiers"
+                               ],
+    "safe_default":  "Return a public review URL or blocker and require POST JSON or human approval before execution.",
+    "boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+}

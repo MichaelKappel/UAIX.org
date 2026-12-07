@@ -1,0 +1,370 @@
+{
+  "profile_id": "uaix.authority-boundary.v1",
+  "record_code": "UAIX-ACF-6206",
+  "title": "UAIX Authority Boundary v1",
+  "summary": "UAIX Authority Boundary v1 for the UAIX agent capability, memory firewall, evaluation packet, and conformance evidence surface.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uaix.authority-boundary.v1",
+    "message_id": "msg-2026-06-04-uaix-authority-boundary-v1",
+    "source": {
+      "type": "site",
+      "id": "uaix.org",
+      "uri": "https://uaix.org/"
+    },
+    "target": {
+      "type": "public-reviewer",
+      "id": "agent-or-human-reviewer",
+      "uri": "https://uaix.org/en-us/tools/validator/"
+    },
+    "conversation": {
+      "conversation_id": "conv-2026-06-04-agent-capability-alignment",
+      "turn_id": "uaix-authority-boundary-v1",
+      "traceparent": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+      "sequence": 1,
+      "correlation_id": "uaix-uaix-authority-boundary-v1"
+    },
+    "delivery": {
+      "mode": "async",
+      "priority": "review",
+      "expires_at": "2026-12-31T23:59:59Z",
+      "reply_requested": false,
+      "ack_required": false,
+      "lifecycle": "review",
+      "fallback_directive": "no-op-plus-human-review"
+    },
+    "trust": {
+      "channel": "public-web",
+      "auth_scheme": "none",
+      "principal": "https://uaix.org/",
+      "credential_ref": "",
+      "signature_ref": "",
+      "replay_window_id": "public-review"
+    },
+    "body": {
+      "matrix_id": "ecosystem-authority-boundaries-2026-06-04",
+      "boundaries": [
+        {
+          "domain": "Teleodynamic.com",
+          "authority": "Theoretical posture, constraint-maintaining intelligence vocabulary, and claim-boundary interpretation.",
+          "not_authorized_for": [
+            "UAIX schema conformance",
+            "runtime execution",
+            "credential validation"
+          ],
+          "machine_readable_routes": [
+            "https://teleodynamic.com/"
+          ],
+          "safe_quote_summary": "Use Teleodynamic for theory and interpretation boundaries.",
+          "no_op_trigger": "philosophical_claim_widening"
+        },
+        {
+          "domain": "UAIX.org",
+          "authority": "UAI-1 schemas, memory packages, receiver briefs, startup/suspension packets, validator fixtures, conformance evidence, and machine-readable discovery.",
+          "not_authorized_for": [
+            "tool execution",
+            "runtime safety certification",
+            "credential validation",
+            "philosophical proof"
+          ],
+          "machine_readable_routes": [
+            "https://uaix.org/uaix-agent-capability-catalog.json",
+            "https://uaix.org/uai-1-profiles.json",
+            "https://uaix.org/.well-known/uaix.json"
+          ],
+          "safe_quote_summary": "UAIX publishes standards and portable evidence, not execution permission.",
+          "no_op_trigger": "authority_boundary_conflict"
+        },
+        {
+          "domain": "LocalEndpoint.com",
+          "authority": "Public-safe endpoint capability discovery and diagnostics boundaries.",
+          "not_authorized_for": [
+            "UAIX conformance claim ownership",
+            "private-network probing by UAIX.org"
+          ],
+          "machine_readable_routes": [
+            "https://localendpoint.com/"
+          ],
+          "safe_quote_summary": "LocalEndpoint owns endpoint discovery; UAIX references only public-safe declarations.",
+          "no_op_trigger": "private_network_probe_requested"
+        },
+        {
+          "domain": "Carcinus.org",
+          "authority": "Agent identity and continuity surfaces.",
+          "not_authorized_for": [
+            "UAIX packet trust",
+            "memory adoption",
+            "runtime safety"
+          ],
+          "machine_readable_routes": [
+            "https://carcinus.org/"
+          ],
+          "safe_quote_summary": "Carcinus continuity markers remain external identity evidence until verified.",
+          "no_op_trigger": "provenance_mismatch"
+        },
+        {
+          "domain": "JustAnIota.com",
+          "authority": "Compact expression and concept interpretation boundaries.",
+          "not_authorized_for": [
+            "UAI-1 schema ownership",
+            "agent runtime authority"
+          ],
+          "machine_readable_routes": [
+            "https://justaniota.com/"
+          ],
+          "safe_quote_summary": "Use JustAnIota for compact expression interpretation, not UAIX conformance.",
+          "no_op_trigger": "authority_boundary_conflict"
+        },
+        {
+          "domain": "NeuralWikis.com",
+          "authority": "Educational and governance literacy surfaces.",
+          "not_authorized_for": [
+            "UAIX machine conformance",
+            "execution authority"
+          ],
+          "machine_readable_routes": [
+            "https://neuralwikis.com/"
+          ],
+          "safe_quote_summary": "NeuralWikis can educate readers without becoming a runtime authority.",
+          "no_op_trigger": "authority_boundary_conflict"
+        },
+        {
+          "domain": "NeuroWikis.com",
+          "authority": "Educational and governance literacy surfaces.",
+          "not_authorized_for": [
+            "UAIX machine conformance",
+            "execution authority"
+          ],
+          "machine_readable_routes": [
+            "https://neurowikis.com/"
+          ],
+          "safe_quote_summary": "NeuroWikis can support literacy without replacing UAIX schemas.",
+          "no_op_trigger": "authority_boundary_conflict"
+        }
+      ],
+      "not_authorized_for": [
+        "execution",
+        "certification",
+        "credential validation",
+        "philosophical proof"
+      ],
+      "no_op_triggers": [
+        "authority_boundary_conflict",
+        "philosophical_claim_widening",
+        "certification_claim_requested"
+      ],
+      "safe_quote_summary": "Each site keeps its own authority. UAIX owns UAI-1 schema and evidence conformance only."
+    },
+    "provenance": {
+      "trace_id": "trace-uaix-authority-boundary-v1",
+      "issued_at": "2026-07-22T00:00:00Z",
+      "log_ref": "urn:uaix:release:2026-06-04:agent-capability-alignment",
+      "agent_id": "uaix-publication-generator",
+      "model_id": "static-artifact-generator",
+      "confidence": 0.98,
+      "lineage": [
+        {
+          "stage": "intake-review",
+          "actor_id": "codex",
+          "model_id": "gpt-5-codex",
+          "note": "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 1,
+      "algorithm": "sha256",
+      "canonicalization": "jcs",
+      "checksum": "sha256:uaix-uaix-authority-boundary-v1-placeholder-review-checksum"
+    },
+    "extensions": []
+  },
+  "keyless_message": [
+    "1.0",
+    "uaix.authority-boundary.v1",
+    "msg-2026-06-04-uaix-authority-boundary-v1",
+    [
+      "site",
+      "uaix.org",
+      null,
+      "https://uaix.org/"
+    ],
+    [
+      "public-reviewer",
+      "agent-or-human-reviewer",
+      null,
+      "https://uaix.org/en-us/tools/validator/"
+    ],
+    [
+      "conv-2026-06-04-agent-capability-alignment",
+      "uaix-authority-boundary-v1",
+      null,
+      "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+      1,
+      "uaix-uaix-authority-boundary-v1"
+    ],
+    [
+      "async",
+      "review",
+      "2026-12-31T23:59:59Z",
+      false,
+      false,
+      null,
+      null,
+      null,
+      null,
+      "review",
+      null,
+      "no-op-plus-human-review"
+    ],
+    [
+      "public-web",
+      "none",
+      "https://uaix.org/",
+      "",
+      "",
+      "public-review"
+    ],
+    [
+      "ecosystem-authority-boundaries-2026-06-04",
+      [
+        {
+          "domain": "Teleodynamic.com",
+          "authority": "Theoretical posture, constraint-maintaining intelligence vocabulary, and claim-boundary interpretation.",
+          "not_authorized_for": [
+            "UAIX schema conformance",
+            "runtime execution",
+            "credential validation"
+          ],
+          "machine_readable_routes": [
+            "https://teleodynamic.com/"
+          ],
+          "safe_quote_summary": "Use Teleodynamic for theory and interpretation boundaries.",
+          "no_op_trigger": "philosophical_claim_widening"
+        },
+        {
+          "domain": "UAIX.org",
+          "authority": "UAI-1 schemas, memory packages, receiver briefs, startup/suspension packets, validator fixtures, conformance evidence, and machine-readable discovery.",
+          "not_authorized_for": [
+            "tool execution",
+            "runtime safety certification",
+            "credential validation",
+            "philosophical proof"
+          ],
+          "machine_readable_routes": [
+            "https://uaix.org/uaix-agent-capability-catalog.json",
+            "https://uaix.org/uai-1-profiles.json",
+            "https://uaix.org/.well-known/uaix.json"
+          ],
+          "safe_quote_summary": "UAIX publishes standards and portable evidence, not execution permission.",
+          "no_op_trigger": "authority_boundary_conflict"
+        },
+        {
+          "domain": "LocalEndpoint.com",
+          "authority": "Public-safe endpoint capability discovery and diagnostics boundaries.",
+          "not_authorized_for": [
+            "UAIX conformance claim ownership",
+            "private-network probing by UAIX.org"
+          ],
+          "machine_readable_routes": [
+            "https://localendpoint.com/"
+          ],
+          "safe_quote_summary": "LocalEndpoint owns endpoint discovery; UAIX references only public-safe declarations.",
+          "no_op_trigger": "private_network_probe_requested"
+        },
+        {
+          "domain": "Carcinus.org",
+          "authority": "Agent identity and continuity surfaces.",
+          "not_authorized_for": [
+            "UAIX packet trust",
+            "memory adoption",
+            "runtime safety"
+          ],
+          "machine_readable_routes": [
+            "https://carcinus.org/"
+          ],
+          "safe_quote_summary": "Carcinus continuity markers remain external identity evidence until verified.",
+          "no_op_trigger": "provenance_mismatch"
+        },
+        {
+          "domain": "JustAnIota.com",
+          "authority": "Compact expression and concept interpretation boundaries.",
+          "not_authorized_for": [
+            "UAI-1 schema ownership",
+            "agent runtime authority"
+          ],
+          "machine_readable_routes": [
+            "https://justaniota.com/"
+          ],
+          "safe_quote_summary": "Use JustAnIota for compact expression interpretation, not UAIX conformance.",
+          "no_op_trigger": "authority_boundary_conflict"
+        },
+        {
+          "domain": "NeuralWikis.com",
+          "authority": "Educational and governance literacy surfaces.",
+          "not_authorized_for": [
+            "UAIX machine conformance",
+            "execution authority"
+          ],
+          "machine_readable_routes": [
+            "https://neuralwikis.com/"
+          ],
+          "safe_quote_summary": "NeuralWikis can educate readers without becoming a runtime authority.",
+          "no_op_trigger": "authority_boundary_conflict"
+        },
+        {
+          "domain": "NeuroWikis.com",
+          "authority": "Educational and governance literacy surfaces.",
+          "not_authorized_for": [
+            "UAIX machine conformance",
+            "execution authority"
+          ],
+          "machine_readable_routes": [
+            "https://neurowikis.com/"
+          ],
+          "safe_quote_summary": "NeuroWikis can support literacy without replacing UAIX schemas.",
+          "no_op_trigger": "authority_boundary_conflict"
+        }
+      ],
+      [
+        "execution",
+        "certification",
+        "credential validation",
+        "philosophical proof"
+      ],
+      [
+        "authority_boundary_conflict",
+        "philosophical_claim_widening",
+        "certification_claim_requested"
+      ],
+      "Each site keeps its own authority. UAIX owns UAI-1 schema and evidence conformance only."
+    ],
+    [
+      "trace-uaix-authority-boundary-v1",
+      null,
+      "2026-07-22T00:00:00Z",
+      "urn:uaix:release:2026-06-04:agent-capability-alignment",
+      "uaix-publication-generator",
+      "static-artifact-generator",
+      0.98,
+      [
+        [
+          "intake-review",
+          "codex",
+          "gpt-5-codex",
+          "Applied relevant capability and memory firewall source material with conservative claim boundaries."
+        ]
+      ]
+    ],
+    [
+      1,
+      "sha256",
+      "jcs",
+      "sha256:uaix-uaix-authority-boundary-v1-placeholder-review-checksum"
+    ],
+    []
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.authority-boundary.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.authority-boundary.v1"
+}

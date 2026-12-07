@@ -1,0 +1,31 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:diagnostic-evidence:0.1.0",
+  "examples": [
+    {
+      "id": "R13-selective-local-evidence",
+      "record": {
+        "profile": "uaix.proposal.diagnostic-evidence",
+        "version": "0.1.0",
+        "records": [
+          {
+            "evidence_id": "synthetic-progress-example",
+            "domain": "task_progress",
+            "observation_time": "2000-01-01T00:00:00Z",
+            "implementation": "synthetic-example-only",
+            "observer": "synthetic-participant",
+            "method": "self_report",
+            "scope": "Illustrative fixture; no measurement performed",
+            "result": "NOT TESTED",
+            "reason": "Example, not test output",
+            "limitations": [
+              "No live participant contacted"
+            ],
+            "evidence_refs": [],
+            "retention": "Local fixture retained with source; export selected by participant"
+          }
+        ]
+      }
+    }
+  ]
+}

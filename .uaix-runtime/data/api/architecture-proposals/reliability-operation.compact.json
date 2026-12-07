@@ -1,0 +1,43 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:reliability-operation:0.1.0",
+  "binding": "uaix-lossless-keyless/0.1",
+  "examples": [
+    {
+      "id": "reliability-operation-1",
+      "record": [
+        "uaix-lossless-keyless/0.1",
+        "urn:uaix:proposal:reliability-operation:0.1.0",
+        "111111111111111111",
+        [
+          "0.1.0",
+          "operation-example",
+          "message-example",
+          [
+            "attempt-original",
+            "attempt-renewed"
+          ],
+          "tenant-example",
+          "actor-example",
+          "https://peer.example/resources/example",
+          "synthetic-operation-example",
+          "b7fa20b091048658186dee1178b3977e92f9f8ad97ee029f0a31e369ddf61ffd",
+          "SHA-256 of RFC 8785 JSON {action,parameters,target}; identity, tenant and operation contract scope the key separately. A deployment must pin its complete preimage.",
+          0,
+          "unknown",
+          60000,
+          "reconcile_before_replay",
+          null,
+          "https://peer.example/operations/example",
+          [
+            "local resource",
+            "local receipt",
+            "local outbox insertion"
+          ],
+          "at_least_once"
+        ],
+        {}
+      ]
+    }
+  ]
+}

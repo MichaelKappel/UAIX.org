@@ -1,0 +1,408 @@
+{
+  "profile_id": "uai.capability.statement.v1",
+  "record_code": "UAI-REGI-0003",
+  "title": "UAI Capability Statement v1",
+  "summary": "Publish capability, endpoint, security, async workflow, and extension-support metadata so adjacent systems can resolve what an implementation actually supports.",
+  "expected_status": "pass",
+  "message": {
+    "uai_version": "1.0",
+    "profile": "uai.capability.statement.v1",
+    "message_id": "msg-2026-04-22-0003",
+    "source": {
+      "type": "service",
+      "id": "uaix.gateway",
+      "label": "UAIX Gateway",
+      "uri": "https://uaix.org/wp-json/uaix/v1/discovery",
+      "did": "did:web:uaix.org",
+      "role": "capability-publisher",
+      "implementation": "uaix-core-0.4.0"
+    },
+    "target": {
+      "type": "public-record",
+      "id": "uaix.registry",
+      "label": "UAIX Registry",
+      "uri": "https://uaix.org/en-us/registry/",
+      "did": "did:web:uaix.org",
+      "role": "public-standards-record",
+      "implementation": "uaix-authority-theme-2.1.0"
+    },
+    "conversation": {
+      "conversation_id": "conv-2026-04-22-uaix-capability-001",
+      "turn_id": "turn-001",
+      "sequence": 1
+    },
+    "delivery": {
+      "mode": "event",
+      "priority": "routine",
+      "expires_at": "2026-05-22T00:00:00Z",
+      "reply_requested": false,
+      "ack_required": false
+    },
+    "trust": {
+      "channel": "signed-envelope",
+      "auth_scheme": "jws",
+      "principal": "did:web:uaix.org",
+      "credential_ref": "https://uaix.org/.well-known/uai.json",
+      "signature_ref": "https://uaix.org/signatures/msg-2026-04-22-0003.jws",
+      "replay_window_id": "rw-2026-04-22-0003",
+      "trust_profile": "uai.trust.signed-envelope-reference.v1",
+      "verification_status": "not_verified",
+      "credential_status": "not_checked",
+      "verifier_ref": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+      "trust_root_ref": "https://uaix.org/.well-known/uai.json",
+      "proof_ref": "https://uaix.org/signatures/msg-2026-04-22-0003.jws",
+      "replay_policy_ref": "https://uaix.org/wp-json/uaix/v1/trust-channels#replay-window",
+      "verification_checked_at": "2026-04-22T16:00:07Z",
+      "verification_expires_at": "2026-05-22T00:00:00Z",
+      "assurance_level": "reference_only"
+    },
+    "body": {
+      "capability_id": "uaix.gateway.discovery",
+      "version": "1.1.0",
+      "operations": [
+        "resolve-profile",
+        "publish-capability",
+        "validate-message"
+      ],
+      "input_profiles": [
+        "uai.intent.request.v1",
+        "uai.capability.statement.v1",
+        "uai.agent.message.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.task-status.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.memory-proposal.v1",
+        "uai.agent.handoff.v1",
+        "uai.agent.final-report.v1",
+        "uai.agent.correction.v1"
+      ],
+      "output_profiles": [
+        "uai.intent.response.v1",
+        "uai.error.v1",
+        "uai.conformance.result.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.final-report.v1"
+      ],
+      "async_profiles": [
+        "uai.task.status.v1"
+      ],
+      "security_schemes": [
+        {
+          "id": "did-vc",
+          "type": "credentialed",
+          "binding": "did+vc over HTTPS"
+        },
+        {
+          "id": "jws-envelope",
+          "type": "signed-envelope",
+          "binding": "detached JWS reference"
+        }
+      ],
+      "transport_bindings": [
+        "https-json-envelope.v1",
+        "https-json-keyless.v1"
+      ],
+      "conformance_levels": [
+        "L1-core-envelope",
+        "L2-profile-validation",
+        "L3-trust-and-integrity",
+        "L4-public-record-publisher",
+        "L5-agent-communication-profiles",
+        "L6-reliable-delegation-idempotency-correlation",
+        "L7-capability-negotiation"
+      ],
+      "error_codes": [
+        "invalid_message",
+        "unknown_profile",
+        "auth_required",
+        "task_not_found",
+        "conformance_failed",
+        "capability_not_supported",
+        "idempotency_required",
+        "invalid_correlation_id",
+        "memory_secret_detected",
+        "cold_memory_promotion_blocked",
+        "blocker_requires_human_review",
+        "final_report_incomplete"
+      ],
+      "endpoints": [
+        {
+          "kind": "discovery",
+          "url": "https://uaix.org/wp-json/uaix/v1/discovery",
+          "method": "GET"
+        },
+        {
+          "kind": "validate",
+          "url": "https://uaix.org/wp-json/uaix/v1/validate",
+          "method": "POST"
+        },
+        {
+          "kind": "field-registry",
+          "url": "https://uaix.org/wp-json/uaix/v1/field-registry",
+          "method": "GET"
+        },
+        {
+          "kind": "transport-bindings",
+          "url": "https://uaix.org/wp-json/uaix/v1/transport-bindings",
+          "method": "GET"
+        },
+        {
+          "kind": "trust-channels",
+          "url": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+          "method": "GET"
+        },
+        {
+          "kind": "conformance-levels",
+          "url": "https://uaix.org/wp-json/uaix/v1/conformance-levels",
+          "method": "GET"
+        },
+        {
+          "kind": "error-registry",
+          "url": "https://uaix.org/wp-json/uaix/v1/error-registry",
+          "method": "GET"
+        }
+      ],
+      "extension_namespaces": [
+        "urn:uaix:ext:delivery",
+        "urn:uaix:ext:evidence"
+      ],
+      "implementation_tracks": [
+        "WordPress Publication Track",
+        ".NET Bridge Track"
+      ]
+    },
+    "provenance": {
+      "trace_id": "trace-7f3a2d",
+      "issued_at": "2026-04-22T16:00:07Z",
+      "log_ref": "urn:uaix:log:2026:0003",
+      "agent_id": "uaix.gateway",
+      "model_id": "model.uaix.discovery-1",
+      "confidence": 1,
+      "lineage": [
+        {
+          "stage": "capability-publication",
+          "actor_id": "uaix.gateway",
+          "model_id": "model.uaix.discovery-1",
+          "note": "Published current discovery, validation, transport, trust, conformance, and field-registry surfaces."
+        }
+      ]
+    },
+    "integrity": {
+      "version": 2,
+      "algorithm": "sha256",
+      "canonicalization": "jcs",
+      "checksum": "sha256:72bb178efc2221fb5c9d50bcb1fdab37d4ca2f4d"
+    },
+    "extensions": [
+      {
+        "namespace": "urn:uaix:ext:evidence",
+        "purpose": "Links machine-readable capability claims to public implementation evidence.",
+        "critical": false
+      }
+    ]
+  },
+  "keyless_message": [
+    "1.0",
+    "uai.capability.statement.v1",
+    "msg-2026-04-22-0003",
+    [
+      "service",
+      "uaix.gateway",
+      "UAIX Gateway",
+      "https://uaix.org/wp-json/uaix/v1/discovery",
+      "did:web:uaix.org",
+      "capability-publisher",
+      "uaix-core-0.4.0"
+    ],
+    [
+      "public-record",
+      "uaix.registry",
+      "UAIX Registry",
+      "https://uaix.org/en-us/registry/",
+      "did:web:uaix.org",
+      "public-standards-record",
+      "uaix-authority-theme-2.1.0"
+    ],
+    [
+      "conv-2026-04-22-uaix-capability-001",
+      "turn-001",
+      null,
+      null,
+      1
+    ],
+    [
+      "event",
+      "routine",
+      "2026-05-22T00:00:00Z",
+      false,
+      false
+    ],
+    [
+      "signed-envelope",
+      "jws",
+      "did:web:uaix.org",
+      "https://uaix.org/.well-known/uai.json",
+      "https://uaix.org/signatures/msg-2026-04-22-0003.jws",
+      "rw-2026-04-22-0003",
+      "uai.trust.signed-envelope-reference.v1",
+      "not_verified",
+      "not_checked",
+      "https://uaix.org/wp-json/uaix/v1/trust-channels",
+      "https://uaix.org/.well-known/uai.json",
+      "https://uaix.org/signatures/msg-2026-04-22-0003.jws",
+      "https://uaix.org/wp-json/uaix/v1/trust-channels#replay-window",
+      "2026-04-22T16:00:07Z",
+      "2026-05-22T00:00:00Z",
+      "reference_only"
+    ],
+    [
+      "uaix.gateway.discovery",
+      "1.1.0",
+      [
+        "resolve-profile",
+        "publish-capability",
+        "validate-message"
+      ],
+      [
+        "uai.intent.request.v1",
+        "uai.capability.statement.v1",
+        "uai.agent.message.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.task-status.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.memory-proposal.v1",
+        "uai.agent.handoff.v1",
+        "uai.agent.final-report.v1",
+        "uai.agent.correction.v1"
+      ],
+      [
+        "uai.intent.response.v1",
+        "uai.error.v1",
+        "uai.conformance.result.v1",
+        "uai.agent.ack.v1",
+        "uai.agent.blocker.v1",
+        "uai.agent.final-report.v1"
+      ],
+      [
+        "uai.task.status.v1"
+      ],
+      [
+        {
+          "id": "did-vc",
+          "type": "credentialed",
+          "binding": "did+vc over HTTPS"
+        },
+        {
+          "id": "jws-envelope",
+          "type": "signed-envelope",
+          "binding": "detached JWS reference"
+        }
+      ],
+      [
+        "https-json-envelope.v1",
+        "https-json-keyless.v1"
+      ],
+      [
+        "L1-core-envelope",
+        "L2-profile-validation",
+        "L3-trust-and-integrity",
+        "L4-public-record-publisher",
+        "L5-agent-communication-profiles",
+        "L6-reliable-delegation-idempotency-correlation",
+        "L7-capability-negotiation"
+      ],
+      [
+        "invalid_message",
+        "unknown_profile",
+        "auth_required",
+        "task_not_found",
+        "conformance_failed",
+        "capability_not_supported",
+        "idempotency_required",
+        "invalid_correlation_id",
+        "memory_secret_detected",
+        "cold_memory_promotion_blocked",
+        "blocker_requires_human_review",
+        "final_report_incomplete"
+      ],
+      [
+        {
+          "kind": "discovery",
+          "url": "https://uaix.org/wp-json/uaix/v1/discovery",
+          "method": "GET"
+        },
+        {
+          "kind": "validate",
+          "url": "https://uaix.org/wp-json/uaix/v1/validate",
+          "method": "POST"
+        },
+        {
+          "kind": "field-registry",
+          "url": "https://uaix.org/wp-json/uaix/v1/field-registry",
+          "method": "GET"
+        },
+        {
+          "kind": "transport-bindings",
+          "url": "https://uaix.org/wp-json/uaix/v1/transport-bindings",
+          "method": "GET"
+        },
+        {
+          "kind": "trust-channels",
+          "url": "https://uaix.org/wp-json/uaix/v1/trust-channels",
+          "method": "GET"
+        },
+        {
+          "kind": "conformance-levels",
+          "url": "https://uaix.org/wp-json/uaix/v1/conformance-levels",
+          "method": "GET"
+        },
+        {
+          "kind": "error-registry",
+          "url": "https://uaix.org/wp-json/uaix/v1/error-registry",
+          "method": "GET"
+        }
+      ],
+      [
+        "urn:uaix:ext:delivery",
+        "urn:uaix:ext:evidence"
+      ],
+      [
+        "WordPress Publication Track",
+        ".NET Bridge Track"
+      ]
+    ],
+    [
+      "trace-7f3a2d",
+      null,
+      "2026-04-22T16:00:07Z",
+      "urn:uaix:log:2026:0003",
+      "uaix.gateway",
+      "model.uaix.discovery-1",
+      1,
+      [
+        [
+          "capability-publication",
+          "uaix.gateway",
+          "model.uaix.discovery-1",
+          "Published current discovery, validation, transport, trust, conformance, and field-registry surfaces."
+        ]
+      ]
+    ],
+    [
+      2,
+      "sha256",
+      "jcs",
+      "sha256:72bb178efc2221fb5c9d50bcb1fdab37d4ca2f4d"
+    ],
+    [
+      [
+        "urn:uaix:ext:evidence",
+        "Links machine-readable capability claims to public implementation evidence.",
+        false
+      ]
+    ]
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/examples/uai.capability.statement.v1",
+  "schema_route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uai.capability.statement.v1"
+}

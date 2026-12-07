@@ -1,0 +1,133 @@
+---
+uai: "1.0"
+type: report-synthesis
+title: "Report-Derived Current Design"
+project: "UAIX.org"
+status: active
+---
+
+# Report-Derived Current Design
+
+Required for work based on MATM research. This file routes current accepted design; report summaries, per-file dispositions and historical claims live in AIWikis.
+
+For runtime verification, follow [Advanced Persona](architecture.uai#advanced-persona) and require the UAIX baseline T01–T22 plus every package-added case declared by the package.
+
+## Architecture Publication
+
+The [architecture update](../docs/architecture-update/README.md) implements a separately labeled proposal catalog, public technical guidance, local reference fixtures, validation-layer reporting and IME-safe wizard input. The [architecture decisions](../docs/architecture-update/decisions.md) preserve conflicts and protected source authority. Current v1 schemas remain unchanged; proposed records and local test results do not establish hosted runtimes or independent interoperability. Full per-report reviews and preservation evidence are routed through [intake outcomes](intake-outcome-ledger.uai).
+
+| Current topic | Owning hot memory | Next source work |
+| --- | --- | --- |
+| Discovery, compatibility and bounded selection | [Capabilities](matm-capabilities.uai#discovery-contract) | M01 |
+| Delegation, events, cursor recovery and synchronization | [Coordination](matm-coordination.uai#asynchronous-recovery) | M02 |
+| Idempotency, ambiguous effects, replay and compensation | [Execution](matm-execution.uai#ambiguous-outcomes) | M03 |
+| Typed knowledge, promotion, conflict and provenance | [Memory](matm-memory.uai#promotion-and-conflict) | M04 |
+| Identity, delegated authority, injection and privacy lifecycle | [Security/privacy](matm-security-privacy.uai#authority-and-instruction-boundary) | M05 |
+| Budget conservation, efficiency and health/result evidence | [Resources/observability](matm-resources-observability.uai#budget-conservation) | M06 |
+| Skill admission, independent checks, dissent and partial results | [Learning/verification](matm-learning-verification.uai#result-evidence) | M07 |
+| Exact artifacts, Unicode, serialization and fallback | [Artifacts](matm-artifacts.uai#exact-source-and-derivatives) | M08 |
+
+The [roadmap](../docs/matm-evidence-roadmap.md) contains implementation gaps and testable acceptance cases. Current rules distinguish evidence from permission, correctness, actual external effects and live publication. Research benchmarks and guarantees do not establish product capability.
+
+For original sources and the exact reasons guidance was adapted or rejected, follow the [AIWikis report review](../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md). Existing Advanced Persona and advanced-workload decisions remain in [architecture](architecture.uai), with historical dogfood/release evidence in [long-term memory](long-term-memory.uai).
+
+## Native Report Ownership
+
+All fifteen exact originals are controlled by this target. Each report below maps to its complete 260-row native owner register; prototype results remain historical.
+
+- [R01 UAIX Protocol Architecture Review](<../docs/architecture-update/reports/UAIX Protocol Architecture Review.md>).
+- [R02 UAIX Capability Schema Redesign](<../docs/architecture-update/reports/UAIX Capability Schema Redesign.md>).
+- [R03 Autonomous Agent Interaction Architecture](<../docs/architecture-update/reports/Autonomous Agent Interaction Architecture.md>).
+- [R04 Decentralized Website Agent Discovery Model](<../docs/architecture-update/reports/Decentralized Website Agent Discovery Model.md>).
+- [R05 Agent Communication Semantics Architecture](<../docs/architecture-update/reports/Agent Communication Semantics Architecture.md>).
+- [R06 Reliable Distributed Retries and Revisions](<../docs/architecture-update/reports/Reliable Distributed Retries and Revisions.md>).
+- [R07 Autonomous Agent Error Recovery Design](<../docs/architecture-update/reports/Autonomous Agent Error Recovery Design.md>).
+- [R08 Asynchronous Agent Collaboration Architecture](<../docs/architecture-update/reports/Asynchronous Agent Collaboration Architecture.md>).
+- [R09 UAIX Artifact Exchange Contract](<../docs/architecture-update/reports/UAIX Artifact Exchange Contract.md>).
+- [R10 UAIX Identity Collaboration Architecture](<../docs/architecture-update/reports/UAIX Identity Collaboration Architecture.md>).
+- [R11 Autonomous AI Memory Architecture Draft](<../docs/architecture-update/reports/Autonomous AI Memory Architecture Draft.md>).
+- [R12 Agent Resource Coordination Design](<../docs/architecture-update/reports/Agent Resource Coordination Design.md>).
+- [R13 UAIX Privacy Observability Architecture](<../docs/architecture-update/reports/UAIX Privacy Observability Architecture.md>).
+- [R14 UAIX Accessibility Interaction Design](<../docs/architecture-update/reports/UAIX Accessibility Interaction Design.md>).
+- [R15 UAIX Interoperability Test Suite Design](<../docs/architecture-update/reports/UAIX Interoperability Test Suite Design.md>).
+
+## Universal Project Type Expansion — Reviewed Research
+
+All eight reports have reviewed public derivatives. [Report index](../docs/project-types/index.html) and [recommendation register](../docs/project-types/recommendation-register.json) carry design dispositions and source section anchors. Book writing has first priority. Public observations are report-time evidence; reported prototype runs are not independent native verification; new record sets, routes and contracts remain proposals.
+
+- [Report 01 — Registry and Profile Architecture](../docs/project-types/reports/01-registry-architecture/index.html#sections).
+- [Report 02 — Project-First Website and Setup Experience](../docs/project-types/reports/02-website-experience/index.html#sections).
+- [Report 03 — Prompt Composition and Agent Onboarding](../docs/project-types/reports/03-prompt-generation/index.html#sections).
+- [Report 04 — Writing, Books, Publishing and Translation](../docs/project-types/reports/04-writing-and-publishing/index.html#sections).
+- [Report 05 — Creative Media Profiles](../docs/project-types/reports/05-creative-media/index.html#sections).
+- [Report 06 — Research, Education, Business and Other Profiles](../docs/project-types/reports/06-research-and-general/index.html#sections).
+- [Report 07 — Memory Packages, Starter Bundles and Validators](../docs/project-types/reports/07-packages-and-validators/index.html#sections).
+- [Report 08 — Documentation, Discovery, Localization and QA](../docs/project-types/reports/08-documentation-and-qa/index.html#sections).
+
+## Project member research — integrated proposal
+
+Six independent reports; 30 source recommendations reconciled into 12 design decisions. Full reports and section links in [private research index](../docs/project-types/reports/project-members/index.html); [integrated strategy](../docs/project-types/reports/project-members/strategy.html), [register](../docs/project-types/reports/project-members/recommendation-register.json). These are proposals and synthetic acceptance criteria, not implemented, verified runtime or approved new package contracts. No source-access complaints to scrub. Book-first, ordinary membership separate from advanced workloads.
+
+[Report 01 — Decision summary](../docs/project-types/reports/project-members/01-role-taxonomy-and-lifecycle.html#decision-summary) · [Report 02 — Decision summary](../docs/project-types/reports/project-members/02-role-memory-records-and-package-contracts.html#decision-summary) · [Report 03 — Decision summary](../docs/project-types/reports/project-members/03-website-pages-and-member-setup-ux.html#decision-summary) · [Report 04 — Decision summary](../docs/project-types/reports/project-members/04-role-aware-prompt-composer.html#decision-summary) · [Report 05 — Decision summary](../docs/project-types/reports/project-members/05-human-ai-coordination-and-authority.html#decision-summary) · [Report 06 — Decision summary](../docs/project-types/reports/project-members/06-domain-role-playbooks-and-acceptance.html#decision-summary).
+
+## Engine-neutral discovery and agent interoperability
+
+Engine-neutral research: standards-backed foundations and experimental adapter roadmap; no evidence of live rankings or protocol conformance. [Research section](../docs/project-types/reports/engine-neutral-discovery.html#sources).
+
+## Public answer registry and evaluation
+
+Current public-answer implementation and cross-engine methodology are documented with official IndexNow, Bing and Google references. They supplement the earlier engine-neutral research without changing its original report. External citation results are not measured.
+
+[Focused strategy](../docs/project-types/reports/answer-registry-evaluation.html#sources).
+
+## Bounded AG-UI public answer pilot
+
+AG-UI implementation report cites official 1.0 HTTP/SSE, lifecycle, text/state and schema references; keep its actual evidence and restrictions separate from earlier proposals.
+
+[Focused implementation strategy](../docs/project-types/reports/ag-ui-reference-pilot.html#sources).
+
+## Shared public knowledge and modern MCP reference
+
+MCP implementation report records published modern revision, stateless metadata, HTTP binding, tools/resources, current error codes and actual bounded tests. Distinguish from older draft and legacy handshake assumptions.
+
+[Focused implementation strategy](../docs/project-types/reports/mcp-public-knowledge-pilot.html#sources).
+
+## Public operation contracts — current implementation
+
+Public operation strategy records actual shared service and limited tool implementation; full private prompt execution remains out of scope.
+
+[Focused implementation report](../docs/project-types/reports/public-operation-contracts.html#architecture).
+
+## Portable AI Memory Setup — current integration
+
+New report confirms thin stateless setup integration. Existing native MCP and Wizard reused, not recreated. Report examples are not canonical enums; source-derived projection used. Original report/brief retained in protected docs, with implementation evidence and explicit blockers.
+
+[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#executive-summary).
+
+## Setup integration follow-up — 2026.12.06.21
+
+Additional supplied research corroborates portable skill and stateless public MCP. The current native publication already implements the core. New implementation adds offline checks and explicit anonymous authentication; proposed routes, legacy publication stack and test scenarios are not authoritative.
+
+[Focused follow-up](../docs/project-types/reports/agent-memory-setup-followup.html#architecture).
+
+## Advanced Persona structural readiness — 2026.12.06.22
+
+Legacy public starter has 36 canonical paths and 73 diagnostics (72 missing record_class/canonical-source declarations, one provenance check). Original source bytes and all existing packages remain untouched. Upstream generator unavailable.
+
+[Focused implementation](../docs/project-types/reports/advanced-persona-readiness.html#root-cause).
+
+## Agent-owned project setup
+
+Owner direction supersedes ZIP-first roadmap. Preserve prior research and verification evidence; validate source facts and project-specific authoring guidance rather than treating generator output as completed setup.
+
+[Owner direction and implementation](../docs/project-types/reports/agent-owned-setup.html#direction).
+
+## Agent-authored project roles
+
+Role authoring guide derives from existing role seed catalog and protected project-member research; the guide is advisory and not project authority. Detailed book-specific checks belong in the receiving project’s approved role memory.
+
+[Focused implementation and role authoring evidence](../docs/project-types/reports/agent-authored-roles.html#implementation).
+
+## Wizard control usability
+
+Wizard UX audit corrected full-width nested checkbox and context-inappropriate controls without changing canonical packages or agent-owned memory. [Private Wizard UX audit](../docs/project-types/reports/wizard-control-ux.html#root-cause).

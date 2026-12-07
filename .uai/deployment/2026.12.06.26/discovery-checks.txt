@@ -1,0 +1,92 @@
+PASS public catalog correct release and no unsupported callable endpoints
+PASS public HTML parity /uaix-project-types.html
+PASS public HTML parity /docs/project-types/index.html
+PASS public HTML parity /docs/project-types/book-workspace/index.html
+PASS public HTML parity /docs/project-types/book-writing-priority.html
+PASS public HTML parity /docs/project-types/book-memory-root.html
+PASS public HTML parity /docs/project-types/book-memory-audit.html
+PASS public HTML parity /docs/project-types/private-memory-access.html
+PASS public HTML parity /docs/project-types/integration-roadmap.html
+PASS public HTML parity /docs/project-types/project-member-strategy.html
+PASS public HTML parity /docs/project-types/project-member-setup.html
+PASS public HTML parity /docs/project-types/existing-project-work-prompt.html
+PASS public HTML parity /docs/project-types/role-memory-pilot.html
+PASS public HTML parity /docs/project-types/agent-discovery.html
+PASS public HTML parity /docs/project-types/authoritative-answers.html
+PASS public HTML parity /docs/project-types/ag-ui-public-answer.html
+PASS public HTML parity /docs/project-types/mcp-public-knowledge.html
+PASS public HTML parity /docs/project-types/public-operations.html
+PASS public HTML parity /docs/project-types/agent-memory-setup.html
+PASS public HTML parity /docs/project-types/advanced-persona-readiness.html
+PASS public HTML parity /docs/project-types/reviewed-package-intake.html
+PASS public HTML parity /docs/project-types/role-authoring.html
+PASS sitemap index includes supplemental and four locale maps
+PASS valid XML unique public URLs /en-us/sitemap.xml
+PASS valid XML unique public URLs /zh-cn/sitemap.xml
+PASS valid XML unique public URLs /fr-fr/sitemap.xml
+PASS valid XML unique public URLs /es-es/sitemap.xml
+PASS valid XML unique public URLs /sitemap-project-tools.xml
+PASS supplemental sitemap exactly matches catalog
+PASS all locale sitemap alternates listed and reciprocal
+PASS native route /en-us/
+PASS indexed route canonical /en-us/
+PASS native route /en-us/specification/
+PASS indexed route canonical /en-us/specification/
+PASS native route /en-us/tools/ai-memory-setup-url-builder/
+PASS indexed route canonical /en-us/tools/ai-memory-setup-url-builder/
+PASS native route /en-us/tools/ai-memory-package-wizard/
+PASS indexed route canonical /en-us/tools/ai-memory-package-wizard/
+PASS native route /fr-fr/
+PASS indexed route canonical /fr-fr/
+PASS native route /fr-fr/specification/
+PASS noindex route excluded /fr-fr/specification/
+PASS native route /fr-fr/tools/ai-memory-setup-url-builder/
+PASS indexed route canonical /fr-fr/tools/ai-memory-setup-url-builder/
+PASS native route /fr-fr/tools/ai-memory-package-wizard/
+PASS indexed route canonical /fr-fr/tools/ai-memory-package-wizard/
+PASS native route /es-es/
+PASS indexed route canonical /es-es/
+PASS native route /es-es/specification/
+PASS noindex route excluded /es-es/specification/
+PASS native route /es-es/tools/ai-memory-setup-url-builder/
+PASS indexed route canonical /es-es/tools/ai-memory-setup-url-builder/
+PASS native route /es-es/tools/ai-memory-package-wizard/
+PASS indexed route canonical /es-es/tools/ai-memory-package-wizard/
+PASS native route /zh-cn/
+PASS indexed route canonical /zh-cn/
+PASS native route /zh-cn/specification/
+PASS noindex route excluded /zh-cn/specification/
+PASS native route /zh-cn/tools/ai-memory-setup-url-builder/
+PASS indexed route canonical /zh-cn/tools/ai-memory-setup-url-builder/
+PASS native route /zh-cn/tools/ai-memory-package-wizard/
+PASS indexed route canonical /zh-cn/tools/ai-memory-package-wizard/
+PASS deny OAI-SearchBot /.uai/index.uai
+PASS deny OAI-SearchBot /docs/project-types/reports/engine-neutral-discovery.md
+PASS deny OAI-SearchBot /docs/project-types/reports/engine-neutral-discovery.html
+PASS deny Claude-SearchBot /.uai/index.uai
+PASS deny Claude-SearchBot /docs/project-types/reports/engine-neutral-discovery.md
+PASS deny Claude-SearchBot /docs/project-types/reports/engine-neutral-discovery.html
+PASS deny Bingbot /.uai/index.uai
+PASS deny Bingbot /docs/project-types/reports/engine-neutral-discovery.md
+PASS deny Bingbot /docs/project-types/reports/engine-neutral-discovery.html
+PASS deny Googlebot /.uai/index.uai
+PASS deny Googlebot /docs/project-types/reports/engine-neutral-discovery.md
+PASS deny Googlebot /docs/project-types/reports/engine-neutral-discovery.html
+PASS deny PerplexityBot /.uai/index.uai
+PASS deny PerplexityBot /docs/project-types/reports/engine-neutral-discovery.md
+PASS deny PerplexityBot /docs/project-types/reports/engine-neutral-discovery.html
+PASS deny UnknownCrawler /.uai/index.uai
+PASS deny UnknownCrawler /docs/project-types/reports/engine-neutral-discovery.md
+PASS deny UnknownCrawler /docs/project-types/reports/engine-neutral-discovery.html
+PASS private HEAD /.uai/index.uai
+PASS private HEAD /docs/project-types/reports/engine-neutral-discovery.md
+PASS private HEAD /docs/project-types/report-index.json
+PASS private HEAD /.uaix-runtime/bootstrap/app.php
+PASS private HEAD /UAIX.org-v2026.12.06.26-root-deployment.zip
+PASS robots generic policy + private exclusions + sitemap
+PASS discovery catalog/guide cross-link /llms.txt
+PASS discovery catalog/guide cross-link /llms-full.txt
+PASS discovery catalog/guide cross-link /visitor-ai-digest.json
+PASS discovery catalog/guide cross-link /uaix-release.json
+PASS discovery catalog/guide cross-link /en-us/
+TOTAL 91 {'/en-us/sitemap.xml': 216, '/zh-cn/sitemap.xml': 172, '/fr-fr/sitemap.xml': 138, '/es-es/sitemap.xml': 138, '/sitemap-project-tools.xml': 21}

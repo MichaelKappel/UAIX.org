@@ -1,0 +1,14 @@
+PASS default profile valid
+PASS invalid schema and unknown field rejected
+PASS empty formats rejected
+PASS layout-only and paperback/EPUB checks
+PASS series and source unknowns
+PASS pure prose not software; mixed scope conditional
+PASS independent report neutralizes private source dependency and edit scope
+PASS translation preserves source edition
+PASS stable registry IDs and legacy selections
+PASS native guidance carries book brief without changing registry
+PASS untrusted text stays JSON data
+PASS no publication readiness implied
+PASS SHA-256 planning ZIP generated
+Total 13 tests passed

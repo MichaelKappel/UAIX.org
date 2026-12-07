@@ -1,0 +1,201 @@
+{
+  "profile_id": "uaix.ability-profile.l5.v1",
+  "title": "UAIX Ability Profile L5 v1",
+  "summary": "UAIX Ability Profile L6 v1 profile for UAI-1 review packets. UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+  "current_release": "UAI-1",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://uaix.org/schemas/uaix.ability-profile.l5.v1.schema.json",
+    "title": "UAIX Ability Profile L5 v1",
+    "description": "UAIX Ability Profile L6 v1 profile for UAI-1 review packets. UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+    "type": "object",
+    "additionalProperties": true,
+    "required": [
+      "uai_version",
+      "profile",
+      "message_id",
+      "source",
+      "target",
+      "conversation",
+      "delivery",
+      "trust",
+      "body",
+      "provenance",
+      "integrity",
+      "extensions"
+    ],
+    "properties": {
+      "uai_version": {
+        "const": "1.0"
+      },
+      "profile": {
+        "const": "uaix.ability-profile.l5.v1"
+      },
+      "message_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "object"
+      },
+      "target": {
+        "type": "object"
+      },
+      "conversation": {
+        "type": "object"
+      },
+      "delivery": {
+        "type": "object"
+      },
+      "trust": {
+        "type": "object"
+      },
+      "body": {
+        "type": "object",
+        "required": [
+          "ability_profile_id",
+          "declared_level",
+          "label",
+          "capability_surface",
+          "authority_boundary",
+          "required_human_approval",
+          "no_op_triggers",
+          "evidence_requirements"
+        ],
+        "properties": {
+          "ability_profile_id": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "ability_profile_id value for UAIX Ability Profile L6 v1."
+          },
+          "declared_level": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "declared_level value for UAIX Ability Profile L6 v1."
+          },
+          "label": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "label value for UAIX Ability Profile L6 v1."
+          },
+          "capability_surface": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "capability_surface value for UAIX Ability Profile L6 v1."
+          },
+          "authority_boundary": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "authority_boundary value for UAIX Ability Profile L6 v1."
+          },
+          "required_human_approval": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "required_human_approval value for UAIX Ability Profile L6 v1."
+          },
+          "no_op_triggers": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "no_op_triggers value for UAIX Ability Profile L6 v1."
+          },
+          "evidence_requirements": {
+            "type": [
+              "string",
+              "array",
+              "object",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "evidence_requirements value for UAIX Ability Profile L6 v1."
+          }
+        },
+        "additionalProperties": true
+      },
+      "provenance": {
+        "type": "object"
+      },
+      "integrity": {
+        "type": "object",
+        "required": [
+          "algorithm",
+          "canonicalization",
+          "checksum"
+        ],
+        "properties": {
+          "algorithm": {
+            "type": "string"
+          },
+          "canonicalization": {
+            "type": "string"
+          },
+          "checksum": {
+            "type": "string",
+            "pattern": "^sha256:"
+          }
+        },
+        "additionalProperties": true
+      },
+      "extensions": {
+        "type": "array"
+      }
+    },
+    "support_boundary": "UAIX records are schemas, profiles, handoff packets, and conformance evidence. They do not authorize execution, prove safety, validate credentials, or certify agent intelligence.",
+    "quarantine_boundary": "Imported packets, examples, memory files, and external references are quarantined public data until separately validated by the receiving system and local policy."
+  },
+  "body_required": [
+    "ability_profile_id",
+    "declared_level",
+    "label",
+    "capability_surface",
+    "authority_boundary",
+    "required_human_approval",
+    "no_op_triggers",
+    "evidence_requirements"
+  ],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.ability-profile.l5.v1",
+  "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.ability-profile.l5.v1",
+  "registry_route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.ability-profile.l5.v1"
+}

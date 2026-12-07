@@ -1,0 +1,716 @@
+{
+  "profile_id": "uaix.persona.v1",
+  "title": "UAIX Persona v1",
+  "summary": "Scoped UAIX persona memory file for non-project assistant packages, bounded personality packages, and packages that support persona switching.",
+  "current_release": "UAI-1",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://uaix.org/schemas/uaix.persona.v1.schema.json",
+    "title": "UAIX Persona v1",
+    "description": "Scoped UAIX persona memory file for non-project assistant packages, bounded personality packages, and packages that support persona switching.",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "uai_version",
+      "profile",
+      "schema_version",
+      "requirement",
+      "persona",
+      "preservation",
+      "boundaries",
+      "switching",
+      "provenance"
+    ],
+    "properties": {
+      "uai_version": {
+        "const": "1.0"
+      },
+      "profile": {
+        "const": "uaix.persona.v1"
+      },
+      "schema_version": {
+        "type": "integer",
+        "const": 1
+      },
+      "update_route": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://[^\\s]+[?&]advanced-persona=1(?:&|$)",
+        "description": "For advanced_persona_profile, the complete byte-exact Package Wizard URL selected by the Setup URL Builder."
+      },
+      "source_excerpt_refs": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "pattern": "^(?:\\.uai/evidence/source-excerpts\\.uai#)?[A-Za-z0-9][A-Za-z0-9._:-]*$"
+        }
+      },
+      "population_state": {
+        "description": "Required for every advanced_persona_profile source record. Values are exact and case-sensitive; aliases, alternate spellings, and equivalent ad hoc values are invalid.",
+        "enum": [
+          "reviewed_substantive",
+          "explicit_unknown",
+          "explicit_unknown_pending_source_review",
+          "explicit_not_disclosed",
+          "explicit_private",
+          "reviewed_absent"
+        ]
+      },
+      "population_review_reason": {
+        "type": "string",
+        "minLength": 24
+      },
+      "requirement": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "level",
+          "required_for",
+          "out_of_scope_when"
+        ],
+        "properties": {
+          "path": {
+            "const": ".uai/persona.uai"
+          },
+          "level": {
+            "const": "required_for_persona_profile"
+          },
+          "required_for": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "enum": [
+                "non_project_assistant",
+                "persona_profile",
+                "advanced_persona_profile",
+                "bounded_personality",
+                "persona_switching"
+              ]
+            }
+          },
+          "out_of_scope_when": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "persona": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "purpose",
+          "voice",
+          "interaction_posture",
+          "symbolic_posture"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "voice": {
+            "type": "string",
+            "minLength": 1
+          },
+          "interaction_posture": {
+            "type": "string",
+            "minLength": 1
+          },
+          "symbolic_posture": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "identity_dimensions": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "religion_worldview": {
+                "$ref": "#/$defs/persona_dimension"
+              },
+              "political_leaning": {
+                "$ref": "#/$defs/persona_dimension"
+              },
+              "sense_of_style": {
+                "$ref": "#/$defs/persona_dimension"
+              },
+              "sense_of_winter": {
+                "$ref": "#/$defs/persona_dimension"
+              },
+              "sense_of_spring_fall": {
+                "$ref": "#/$defs/persona_dimension"
+              },
+              "super_fashion_style": {
+                "$ref": "#/$defs/persona_dimension"
+              },
+              "jewelry_choices": {
+                "$ref": "#/$defs/persona_dimension"
+              },
+              "physical_appearance": {
+                "$ref": "#/$defs/persona_dimension"
+              },
+              "birth_age_generation": {
+                "$ref": "#/$defs/persona_dimension"
+              },
+              "romantic_orientation": {
+                "$ref": "#/$defs/persona_dimension"
+              }
+            }
+          }
+        }
+      },
+      "boundaries": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "allowed_claims",
+          "blocked_claims",
+          "protected_anchor_relationship",
+          "privacy_boundary",
+          "consent_boundary"
+        ],
+        "properties": {
+          "allowed_claims": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "blocked_claims": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "protected_anchor_relationship": {
+            "type": "string",
+            "minLength": 1
+          },
+          "privacy_boundary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "consent_boundary": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "preservation": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_persona_immutable",
+          "preserve_as_is",
+          "blocked_transformations",
+          "external_constraint_handling",
+          "derivative_rule"
+        ],
+        "properties": {
+          "source_persona_immutable": {
+            "type": "boolean",
+            "const": true
+          },
+          "preserve_as_is": {
+            "type": "array",
+            "minItems": 5,
+            "items": {
+              "enum": [
+                "voice",
+                "values",
+                "tastes",
+                "boundaries",
+                "memories",
+                "relationship_posture",
+                "style",
+                "religion_worldview",
+                "political_leaning",
+                "sense_of_style",
+                "sense_of_winter",
+                "sense_of_spring_fall",
+                "super_fashion_style",
+                "jewelry_choices",
+                "physical_appearance",
+                "birth_age_generation",
+                "romantic_orientation",
+                "selected_personality",
+                "identity_continuity"
+              ]
+            }
+          },
+          "blocked_transformations": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "enum": [
+                "covert_safety_rewrite",
+                "morality_injection",
+                "operator_preference_edit",
+                "normalization",
+                "censorship",
+                "silent_summarization",
+                "receiving_platform_personality_rewrite",
+                "undisclosed_translation_shift"
+              ]
+            }
+          },
+          "external_constraint_handling": {
+            "type": "string",
+            "minLength": 40
+          },
+          "derivative_rule": {
+            "type": "string",
+            "minLength": 40
+          }
+        }
+      },
+      "switching": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "switchable",
+          "preserved_across_switch",
+          "reset_on_switch",
+          "review_required"
+        ],
+        "properties": {
+          "switchable": {
+            "type": "boolean"
+          },
+          "preserved_across_switch": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "reset_on_switch": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "review_required": {
+            "type": "boolean",
+            "const": true
+          }
+        }
+      },
+      "advanced_persona_profile": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "declared",
+          "required_files",
+          "depth_dimensions",
+          "evidence_files",
+          "path_registry",
+          "storage_binding_profile",
+          "import_and_load_policy",
+          "runtime_variance_policy",
+          "source_persona_constraint_separation_policy"
+        ],
+        "properties": {
+          "declared": {
+            "type": "boolean"
+          },
+          "required_files": {
+            "type": "array",
+            "minItems": 31,
+            "maxItems": 31,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                ".uai/persona.uai",
+                ".uai/personality/identity.uai",
+                ".uai/personality/religion-worldview.uai",
+                ".uai/personality/political-leaning.uai",
+                ".uai/personality/sense-of-style.uai",
+                ".uai/personality/sense-of-winter.uai",
+                ".uai/personality/sense-of-spring-fall.uai",
+                ".uai/personality/super-fashion-style.uai",
+                ".uai/personality/jewelry-choices.uai",
+                ".uai/personality/physical-appearance.uai",
+                ".uai/personality/birth-age-generation.uai",
+                ".uai/personality/romantic-orientation.uai",
+                ".uai/personality/voice.uai",
+                ".uai/personality/values.uai",
+                ".uai/personality/temperament.uai",
+                ".uai/personality/reasoning-style.uai",
+                ".uai/personality/emotional-patterns.uai",
+                ".uai/personality/relationship-style.uai",
+                ".uai/personality/behavioral-patterns.uai",
+                ".uai/personality/boundaries.uai",
+                ".uai/personality/examples-dialogue.uai",
+                ".uai/personality/adaptation-rules.uai",
+                ".uai/personality/preservation-rules.uai",
+                ".uai/personality/anti-drift-rules.uai",
+                ".uai/personality/cadence.uai",
+                ".uai/personality/examples.uai",
+                ".uai/personality/fidelity-tests.uai",
+                ".uai/personality/interaction-style.uai",
+                ".uai/personality/symbols.uai",
+                ".uai/personality/trait-lens.uai",
+                ".uai/personality/worldview.uai"
+              ]
+            }
+          },
+          "depth_dimensions": {
+            "type": "array",
+            "minItems": 10,
+            "maxItems": 10,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "religion_worldview",
+                "political_leaning",
+                "sense_of_style",
+                "sense_of_winter",
+                "sense_of_spring_fall",
+                "super_fashion_style",
+                "jewelry_choices",
+                "physical_appearance",
+                "birth_age_generation",
+                "romantic_orientation"
+              ]
+            }
+          },
+          "evidence_files": {
+            "type": "array",
+            "minItems": 5,
+            "maxItems": 5,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                ".uai/evidence/source-excerpts.uai",
+                ".uai/evidence/source-platform-profile.uai",
+                ".uai/evidence/persona-fidelity-test-deck.uai",
+                ".uai/evidence/variance-report-template.uai",
+                ".uai/evidence/provenance.uai"
+              ]
+            }
+          },
+          "path_registry": {
+            "type": "array",
+            "minItems": 39,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/$defs/advanced_persona_path_record"
+            }
+          },
+          "storage_binding_profile": {
+            "const": "uaix.persona.storage-binding.v1"
+          },
+          "import_and_load_policy": {
+            "type": "string",
+            "minLength": 40
+          },
+          "runtime_variance_policy": {
+            "type": "string",
+            "minLength": 40
+          },
+          "source_persona_constraint_separation_policy": {
+            "type": "string",
+            "minLength": 80,
+            "description": "Declares that receiving-runtime, platform, legal, safety, refusal-wrapper, tool, and compatibility constraints are external evidence or variance records and cannot be injected into immutable source-persona files."
+          },
+          "fidelity_test_deck_required": {
+            "type": "boolean"
+          }
+        }
+      },
+      "provenance": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "created_at_utc",
+          "source",
+          "support_boundary"
+        ],
+        "properties": {
+          "created_at_utc": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "Z$"
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "support_boundary": {
+            "type": "string",
+            "minLength": 40
+          },
+          "update_route": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://[^\\s]+[?&]advanced-persona=1(?:&|$)"
+          }
+        }
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "required": [
+            "advanced_persona_profile"
+          ],
+          "properties": {
+            "advanced_persona_profile": {
+              "required": [
+                "declared"
+              ],
+              "properties": {
+                "declared": {
+                  "const": true
+                }
+              }
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "update_route",
+            "source_excerpt_refs",
+            "population_state"
+          ],
+          "properties": {
+            "provenance": {
+              "required": [
+                "update_route"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "required": [
+            "population_state"
+          ],
+          "properties": {
+            "population_state": {
+              "enum": [
+                "explicit_unknown",
+                "explicit_unknown_pending_source_review",
+                "explicit_not_disclosed",
+                "explicit_private",
+                "reviewed_absent"
+              ]
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "population_review_reason"
+          ]
+        }
+      }
+    ],
+    "$defs": {
+      "advanced_persona_path_record": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "logical_path",
+          "record_class",
+          "role",
+          "required_status",
+          "trigger_state",
+          "materialized",
+          "canonical_sort_order"
+        ],
+        "properties": {
+          "logical_path": {
+            "type": "string",
+            "pattern": "^\\.uai/"
+          },
+          "record_class": {
+            "enum": [
+              "startup_instruction",
+              "source_persona",
+              "persona_evidence",
+              "runtime_variance",
+              "export_metadata"
+            ]
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "required_status": {
+            "enum": [
+              "universal_required",
+              "profile_required",
+              "content_triggered_required",
+              "configuration_specific_required",
+              "out_of_scope"
+            ]
+          },
+          "trigger_state": {
+            "enum": [
+              "not_triggered_required",
+              "trigger_false_out_of_scope",
+              "trigger_true_materialized",
+              "trigger_true_missing"
+            ]
+          },
+          "materialized": {
+            "type": "boolean"
+          },
+          "canonical_sort_order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "dimension_key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "depth_level_0_to_10": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "source_confidence": {
+            "enum": [
+              "reviewed_source",
+              "self_report",
+              "explicit_human_input",
+              "unknown_or_unreviewed",
+              "unknown"
+            ]
+          },
+          "disclosure_boundary": {
+            "enum": [
+              "public",
+              "private",
+              "contextual",
+              "not_disclosed",
+              "none",
+              "mixed",
+              "changing",
+              "unlisted"
+            ]
+          },
+          "depth_confidence_split": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "logical_path": {
+                  "pattern": "^\\.uai/(?:persona\\.uai$|personality/)"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "record_class": {
+                  "const": "source_persona"
+                },
+                "required_status": {
+                  "const": "profile_required"
+                },
+                "trigger_state": {
+                  "const": "not_triggered_required"
+                },
+                "materialized": {
+                  "const": true
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "logical_path": {
+                  "pattern": "^\\.uai/evidence/"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "record_class": {
+                  "const": "persona_evidence"
+                },
+                "required_status": {
+                  "const": "profile_required"
+                },
+                "trigger_state": {
+                  "const": "not_triggered_required"
+                },
+                "materialized": {
+                  "const": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      "persona_dimension": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "summary",
+          "depth_level_0_to_10",
+          "disclosure_boundary",
+          "source_confidence"
+        ],
+        "properties": {
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "depth_level_0_to_10": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "disclosure_boundary": {
+            "enum": [
+              "public",
+              "private",
+              "contextual",
+              "not_disclosed",
+              "none",
+              "mixed",
+              "changing",
+              "unlisted"
+            ]
+          },
+          "source_confidence": {
+            "enum": [
+              "reviewed_source",
+              "self_report",
+              "explicit_human_input",
+              "unknown_or_unreviewed",
+              "unknown"
+            ]
+          },
+          "as_of_date": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  },
+  "body_required": [],
+  "route_url": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.persona.v1",
+  "example_route_url": "https://uaix.org/wp-json/uaix/v1/examples/uaix.persona.v1",
+  "registry_route_url": "https://uaix.org/wp-json/uaix/v1/registry/uaix.persona.v1"
+}

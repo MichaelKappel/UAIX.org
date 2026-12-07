@@ -1,0 +1,674 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Registry and Profile Architecture | UAIX</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><nav aria-label="Documentation"><a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/index.html">Research index</a> · <a href="/docs/project-types/book-writing-priority.html">Book priority</a></nav><p class="eyebrow">UAIX · Research intake · 2026.12.06.4</p><h1>Registry and Profile Architecture</h1><p class="notice">This is a reviewed research edition of an independent report. Public-site observations describe the report-time public surface, not the local deployment. Proposed schemas, examples, prompts, code and test results are research inputs, not adopted requirements or proof of production behavior. Prototype results are reported by the author, not independently reproduced here. Missing private-source access was outside the research assignment and is not an actionable blocker. Original integration manifests and embedded illustrations are retained only in the private provenance archive.</p><h2 id="sections">Key sections</h2><ul><li><a href="#registry">Canonical registry, module schemas and stable identifiers</a></li><li><a href="#resolution">Deterministic project resolution and independent code scope</a></li><li><a href="#composition">Cross-discipline module contract</a></li></ul><h2 id="review">Review disposition</h2><p>Retain substantive design and verification proposals for integration review. Discard source-access prerequisites; preserve real technical evidence limits. Do not execute report examples or adopt new required records without review.</p><h2><strong>Deliverable 1: AGENT-01-REPORT.md</strong></h2>
+<h3><strong>1. Baseline Provenance, Inspected Surfaces, and Explicit Blockers</strong></h3>
+<p>To anchor every interface in verified UAIX.org contracts, live public canonical records from the 3.198.0 native surface were audited alongside freshly validated Agent 01 reference artifacts.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Surface / Artifact</th>
+  <th style="text-align:left">Status in Session</th>
+  <th style="text-align:left">Observed Version / Fingerprint</th>
+  <th style="text-align:left">Key Contract Verified</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">uaix.org/en-us/tools/api-reference/</td>
+  <td style="text-align:left">Inspected (live public)</td>
+  <td style="text-align:left">App 3.198.0, OpenAPI 3.1.0, canonical uaix/v1, compat uai/v13</td>
+  <td style="text-align:left">Confirms retired publishing platform-free native API routes (/catalog, /registry, /field-registry, /ai-memory-package-wizard/client, /bundles/{bundle}) alongside /wp-json/uaix/v1/* compatibility paths3.</td>
+</tr>
+<tr>
+  <td style="text-align:left">uaix.org/en-us/tools/ai-memory-setup-url-builder/</td>
+  <td style="text-align:left">Inspected (live public)</td>
+  <td style="text-align:left">Record UAIX-TOOL-64772</td>
+  <td style="text-align:left">Confirms loops=0 explicit one-shot rule, 6 durable memory targets, File Handoff, Multi-Agent, Advanced Persona (31+5 records), Create/Update URL equivalence, and script[data-ai-digest]2.</td>
+</tr>
+<tr>
+  <td style="text-align:left">uaix.org/en-us/ai-memory/uaix-package-format/</td>
+  <td style="text-align:left">Inspected (live public)</td>
+  <td style="text-align:left">.uaix Draft v0.14</td>
+  <td style="text-align:left">Confirms closed required-file-set rule, 5 strict status tokens (universal_required, profile_required, content_triggered_required, configuration_specific_required, out_of_scope), and manifest files array contract4.</td>
+</tr>
+<tr>
+  <td style="text-align:left">uaix.org/en-us/ai-memory/uai-files/</td>
+  <td style="text-align:left">Inspected (live public)</td>
+  <td style="text-align:left">Record UAIX-MEMR-22995</td>
+  <td style="text-align:left">Confirms exact .uai/ file paths, universal anchors (totem.uai, taboo.uai, talisman.uai), code-bearing triggers, and the no-op conflict rule when applying coding-standards.uai to no-code assistants5.</td>
+</tr>
+<tr>
+  <td style="text-align:left">uaix.org/en-us/registry/ and /specification/architecture-proposals/</td>
+  <td style="text-align:left">Inspected (live public)</td>
+  <td style="text-align:left">UAI-1 v1.0; Proposals 0.1.0 (PROPOSED)7</td>
+  <td style="text-align:left">Confirms UAI-REGI-*, UAIX-ACF-*, UAIX-CAPSTD-* IDs, field-order governance, capability-vector separation, and strict non-execution / non-permission boundaries7.</td>
+</tr>
+<tr>
+  <td style="text-align:left">uaix.project-type-registry.schema.v1.json</td>
+  <td style="text-align:left">Validated prototype</td>
+  <td style="text-align:left">SHA-256 6f4b7785d4e4e7531</td>
+  <td style="text-align:left">Draft 2020-12 meta-schema verified; enforces zero-permission and zero-auto-codebase invariants1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">uaix.project-profile-module.schema.v1.json</td>
+  <td style="text-align:left">Validated prototype</td>
+  <td style="text-align:left">SHA-256 5300530f7ac8e48d1</td>
+  <td style="text-align:left">Draft 2020-12 meta-schema verified; validated against a positive mod.writing.book.v1 record and 4 negative schema mutations1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">uaix.resolved-project-profile.schema.v1.json</td>
+  <td style="text-align:left">Validated prototype</td>
+  <td style="text-align:left">SHA-256 8e1ce9f54cee12411</td>
+  <td style="text-align:left">Draft 2020-12 meta-schema verified; validated across all 13 test groups and 16 matrix outputs1.</td>
+</tr>
+<tr>
+  <td style="text-align:left">project-types.v1.json (43-type registry)</td>
+  <td style="text-align:left">Validated prototype</td>
+  <td style="text-align:left">SHA-256 ae324268531ec3361</td>
+  <td style="text-align:left">All 43 baseline IDs, 8 groups, 16 capabilities, and 34 legacy aliases validated with 0 errors1.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>2. Audit of Current Registry Architecture, Consumers, and Defect Analysis</strong></h3>
+<p>Auditing the published UAIX.org 3.198.0 ecosystem highlights a clear boundary between UAIX's mature package/exchange standards and the newer 43-type project planning pilot. The live site already enforces strict machine-readable contracts for <strong>UAI-1 v1.0 message profiles</strong> (/registry, /field-registry, /schemas)3, <strong>canonical AI Memory starter bundles</strong> (spanning both Project/Developer families such as project-ai-memory and project-handoff and Non-Project Assistant families including office-assistant-memory, executive-assistant-memory, personal-assistant-memory, creative-partner-memory, household-assistant-memory, customer-front-desk-memory, and general-non-project-ai-memory)10, and <strong>Advanced Persona Profile packages</strong> (?advanced-persona=1&amp;loops=1, materializing 31 profile-required source records plus 5 evidence records)2.<br />
+Across the two query consumers—the <strong>AI Memory Setup URL Builder</strong> (UAIX-TOOL-6477) and the <strong>AI Memory Package Wizard</strong> (UAIX-TOOL-0064)2—and the .uaix package contract4, five architectural defects arise when generalizing from software repositories to all human-AI collaborations:</p>
+<blockquote>
+<ol>
+<li><strong>Conflation of Five Distinct State Layers (ai-memory-setup-url-builder Create prompt &amp; Wizard):</strong> In the current published Setup URL Builder Create-prompt rules, agents are directed to &quot;inspect the repository deeply and infer the actual stack&quot; and populate .uai/architecture.uai, .uai/coding-standards.uai, and .uai/test-plan.uai2. Without separating <strong>declared intent</strong> (?project=...&amp;code=...), <strong>advisory capability hints</strong> (from the type registry), <strong>discovered workspace evidence</strong> (inspected files), <strong>canonical required checks</strong> (.uaix closed file set), and <strong>final validated profile</strong>, non-software work such as ?project=book,publishing&amp;code=no or ?project=game risks either silent software coercion or allowing code=no to waive checks when generation scripts actually exist.</li>
+<li><strong>Non-Project Memory Mode Collision Risk (uaix-package-format &amp; uai-files):</strong> Live documentation explicitly flags applying .uai/coding-standards.uai to a no-code assistant package before code-like artifacts are declared or detected as a <strong>no-op conflict state</strong>5, while simultaneously requiring code-bearing assistant packages to include the 4-file code-bearing set4. Any naive resolver that defaults an omitted ?project= parameter to a project profile before checking preset=, bundle=, or advanced-persona= would corrupt non-project assistant and Advanced Persona workflows.</li>
+<li><strong>Legacy Compatibility References to Retired Platform Surfaces (api-reference, ai-memory-package-wizard, UAIX-IMPL-0057):</strong> Live public 3.198.0 pages document the native API as a &quot;retired publishing platform-free compatibility API&quot; under canonical namespace uaix/v1, yet retain /wp-json/uaix/v1/* compatibility paths, legacy Wizard delivery-surface options (retired publishing platform theme, retired publishing platform plugin), and the retired publishing platform Publication Track record (UAIX-IMPL-0057)3. Following UAIX operating boundaries, these legacy references are inventoried rather than silently removed or extended, and Agent 01 introduces zero retired-platform dependencies.</li>
+<li><strong>Untrusted Custom Free Text and URL Leakage Surface (AGENTS.md, .uai/readme.human, .uai/agent-pickup.uai):</strong> Because the Wizard writes the exact loaded setup URL verbatim into AGENTS.md, .uai/readme.human, and .uai/agent-pickup.uai2, failing to strip legacy private query keys (?custom=..., ?notes=..., ?prompt=...) leaks private project descriptions into portable files. Likewise, rendering unsanitized local custom text containing HTML tags, Unicode bidirectional overrides (\u202e), YAML frontmatter fences (---), or @uai[...] link directives risks both XSS and instruction injection.</li>
+</ol>
+</blockquote>
+<p>Enforcing this five-layer separation resolves the pilot's central ambiguity: user selections express <strong>purpose and intent</strong>, the registry supplies <strong>domain-specific advisory hints</strong>, and workspace inspection establishes <strong>discovered facts</strong>. Only declared facts and observed facts govern the canonical .uaix closed required file set, while domain modules tailor onboarding, prompts, and memory organization without inflating required file counts or implying runtime authority1.</p>
+<span id="registry"></span><h3><strong>3. Canonical Versioned Registry Schema Specification (uaix.project-type-registry.v1)</strong></h3>
+<p>To move the 43-type pilot into a strict, extensible domain model without proliferating ad hoc files, Agent 01 defines uaix.project-type-registry.v1 (Draft 2020-12 JSON Schema, SHA-256 6f4b7785d4e4e753)1. Every architectural invariant is encoded directly into the JSON Schema grammar so malformed or policy-violating registry changes fail closed during validation rather than leaking into production UI or packages.<br />
+All 43 baseline project type IDs (^[a-z0-9][a-z0-9-]{0,31}$) are permanent and locale-independent across en-US, fr-FR, es-ES, and zh-CN1. Human-readable labels and summaries resolve through stable keys (project_type.&lt;id&gt;.label, project_type.&lt;id&gt;.summary) paired with authoritative English fallbacks (fallback_label_en, fallback_summary_en), aligning directly with UAIX's localization integrity rule that keeps en-US normative wherever translations are unreviewed1. At the registry root, authority.grants_permissions is locked to false; every entry in capabilities[] locks grants_permission: false; and every entry's capability_hints object locks both advisory_only: true and auto_infer_codebase: false1. Any edit attempting to auto-infer a codebase or grant permissions fails schema validation immediately1.<br />
+Ownership and lifecycle governance are declared machine-readably inside governance: semantic versioning governs breaking schema changes (major, requiring a reviewed migration plan), additive types/aliases/optional fields (minor), and non-breaking copy or metadata fixes (patch); retired IDs are never reused and remain resolvable with status: &quot;deprecated&quot; or &quot;split&quot; plus replaced_by[] targets for at least two minor releases; legacy synonyms resolve deterministically through legacy_id_aliases (34 mapped aliases in 1.0.0-rc.1, such as novel -&gt; fiction, docs -&gt; documentation, arch -&gt; architecture, dev -&gt; software, and other -&gt; custom1) while recording the mapping in diagnostics; and optional domain extensions are restricted to entry.extensions under namespaced ^x_[a-z0-9]+_[a-z0-9_]{1,40}$ keys that cannot weaken permissions or UAI-1 invariants1.<br />
+Even within the <strong>Technology</strong> group (6 types), four entries (website, engineering, ai, game) carry a common rather than core code hint because a wireframe plan, hardware requirements specification, AI evaluation rubric, or tabletop/narrative game design document frequently exists without executable source code1. Across the 43-type catalog, 22 types (51.2%) recommend SHA-256 asset pointers so multi-gigabyte creative, media, CAD, or dataset binaries stay outside active .uai/ memory, and 21 types (48.8%) designate human creative review as primary so subjective editorial or artistic taste is never reported as an automated test pass or failure1.</p>
+<h4><strong>Minimal Valid Registry Example (Excerpt of Validated project-types.v1.json)</strong></h4>
+<p>The minimal excerpt below illustrates the exact schema shape verified against uaix.project-type-registry.schema.v1.json (showing two representative types; all 43 types passed Draft 2020-12 validation in1 and are inventoried in Section 8).</p>
+<p>JSON<br />
+{<br />
+&quot;schema_id&quot;: &quot;uaix.project-type-registry.v1&quot;,<br />
+&quot;schema_version&quot;: &quot;1.0.0&quot;,<br />
+&quot;registry_version&quot;: &quot;1.0.0-rc.1&quot;,<br />
+&quot;status&quot;: &quot;proposed&quot;,<br />
+&quot;compat_uai_version&quot;: &quot;1.0&quot;,<br />
+&quot;authority&quot;: {<br />
+&quot;owner&quot;: &quot;UAIX.org Registry &amp; Profile Architecture (Agent 01)&quot;,<br />
+&quot;source_of_truth_path&quot;: &quot;src/registry/project-types.v1.json (compiled to assets/project-types/project-types.json)&quot;,<br />
+&quot;normative_locale&quot;: &quot;en-US&quot;,<br />
+&quot;grants_permissions&quot;: false<br />
+},<br />
+&quot;governance&quot;: {<br />
+&quot;id_immutability_policy&quot;: &quot;All 43 baseline project type IDs are permanent and immutable across translations; IDs are never reused after deprecation.&quot;,<br />
+&quot;semver_rules&quot;: {<br />
+&quot;major&quot;: &quot;Breaking schema shape change or removal of a required field; requires reviewed migration plan.&quot;,<br />
+&quot;minor&quot;: &quot;Backward-compatible addition of new project types, aliases, optional fields, or capability hints.&quot;,<br />
+&quot;patch&quot;: &quot;Non-breaking copy corrections, fallback summaries, or non-normative metadata fixes.&quot;<br />
+},<br />
+&quot;deprecation_window_policy&quot;: &quot;Deprecated IDs remain resolvable with status='deprecated' and replaced_by pointers for at least two minor releases and never silently fail.&quot;,<br />
+&quot;alias_resolution_policy&quot;: &quot;Legacy aliases resolve deterministically to canonical IDs and record the mapping in diagnostics without silently mutating user intent.&quot;,<br />
+&quot;extension_namespace_policy&quot;: &quot;Optional extensions must live under entry.extensions using x_&lt;domain&gt;_&lt;key&gt; keys and may never weaken permissions_boundary or UAI-1 invariants.&quot;<br />
+},<br />
+&quot;supported_locales&quot;: [&quot;en-US&quot;, &quot;fr-FR&quot;, &quot;es-ES&quot;, &quot;zh-CN&quot;],<br />
+&quot;groups&quot;: [<br />
+{&quot;id&quot;: &quot;writing-publishing&quot;, &quot;label_key&quot;: &quot;project_group.writing_publishing.label&quot;, &quot;fallback_label_en&quot;: &quot;Writing &amp; Publishing&quot;, &quot;order&quot;: 1},<br />
+{&quot;id&quot;: &quot;technology&quot;, &quot;label_key&quot;: &quot;project_group.technology.label&quot;, &quot;fallback_label_en&quot;: &quot;Technology&quot;, &quot;order&quot;: 7}<br />
+],<br />
+&quot;capabilities&quot;: [<br />
+{&quot;id&quot;: &quot;cap.editorial.manuscript&quot;, &quot;category&quot;: &quot;artifact&quot;, &quot;summary_en&quot;: &quot;Structured manuscript, chapter, or long-form editorial revision tracking.&quot;, &quot;requires_evidence_to_activate&quot;: false, &quot;grants_permission&quot;: false},<br />
+{&quot;id&quot;: &quot;cap.code.executable_artifacts&quot;, &quot;category&quot;: &quot;execution_code&quot;, &quot;summary_en&quot;: &quot;Source code, build scripts, macros, queries, or executable workflows verified by evidence or explicit declaration.&quot;, &quot;requires_evidence_to_activate&quot;: true, &quot;grants_permission&quot;: false}<br />
+],<br />
+&quot;project_types&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;book&quot;,<br />
+&quot;status&quot;: &quot;active&quot;,<br />
+&quot;label_key&quot;: &quot;project_type.book.label&quot;,<br />
+&quot;fallback_label_en&quot;: &quot;Book&quot;,<br />
+&quot;group&quot;: &quot;writing-publishing&quot;,<br />
+&quot;summary_key&quot;: &quot;project_type.book.summary&quot;,<br />
+&quot;fallback_summary_en&quot;: &quot;Long-form authored book project from outline and drafting through editorial review.&quot;,<br />
+&quot;domain_module_ids&quot;: [&quot;mod.writing.book.v1&quot;, &quot;mod.writing.core.v1&quot;],<br />
+&quot;artifact_roles&quot;: [&quot;manuscript&quot;, &quot;outline&quot;, &quot;style_sheet&quot;, &quot;editorial_notes&quot;],<br />
+&quot;workflow_stages&quot;: [&quot;concept&quot;, &quot;outline&quot;, &quot;drafting&quot;, &quot;revision&quot;, &quot;copyedit&quot;, &quot;final_manuscript&quot;],<br />
+&quot;capability_hints&quot;: {<br />
+&quot;advisory_only&quot;: true,<br />
+&quot;code_likelihood&quot;: &quot;none&quot;,<br />
+&quot;auto_infer_codebase&quot;: false,<br />
+&quot;suggested_capabilities&quot;: [&quot;cap.editorial.manuscript&quot;, &quot;cap.editorial.citation_provenance&quot;],<br />
+&quot;large_asset_pointers_recommended&quot;: false,<br />
+&quot;human_creative_review_primary&quot;: true,<br />
+&quot;prohibited_inferences&quot;: [&quot;assume_codebase_without_evidence&quot;, &quot;conflate_creative_preference_with_automated_test&quot;]<br />
+},<br />
+&quot;discovery_questions&quot;: [&quot;q.book.audience_and_scope&quot;, &quot;q.book.manuscript_authority_location&quot;],<br />
+&quot;verification_profile_refs&quot;: [&quot;verify.writing.editorial.v1&quot;]<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;game&quot;,<br />
+&quot;status&quot;: &quot;active&quot;,<br />
+&quot;label_key&quot;: &quot;project_type.game.label&quot;,<br />
+&quot;fallback_label_en&quot;: &quot;Game&quot;,<br />
+&quot;group&quot;: &quot;technology&quot;,<br />
+&quot;summary_key&quot;: &quot;project_type.game.summary&quot;,<br />
+&quot;fallback_summary_en&quot;: &quot;Video games, tabletop/board games, game design documents, mechanics, assets, and optional game code.&quot;,<br />
+&quot;domain_module_ids&quot;: [&quot;mod.tech.game.v1&quot;, &quot;mod.art.core.v1&quot;],<br />
+&quot;artifact_roles&quot;: [&quot;game_design_doc&quot;, &quot;rules_or_mechanics&quot;, &quot;asset_manifest&quot;, &quot;playtest_log&quot;],<br />
+&quot;workflow_stages&quot;: [&quot;concept&quot;, &quot;game_design_doc&quot;, &quot;prototyping&quot;, &quot;playtesting&quot;, &quot;production&quot;, &quot;release_prep&quot;],<br />
+&quot;capability_hints&quot;: {<br />
+&quot;advisory_only&quot;: true,<br />
+&quot;code_likelihood&quot;: &quot;common&quot;,<br />
+&quot;auto_infer_codebase&quot;: false,<br />
+&quot;suggested_capabilities&quot;: [&quot;cap.creative.design_spec&quot;, &quot;cap.creative.visual_assets&quot;, &quot;cap.creative.av_production&quot;],<br />
+&quot;large_asset_pointers_recommended&quot;: true,<br />
+&quot;human_creative_review_primary&quot;: true,<br />
+&quot;prohibited_inferences&quot;: [&quot;assume_codebase_without_evidence&quot;, &quot;store_large_binaries_in_hot_memory&quot;]<br />
+},<br />
+&quot;discovery_questions&quot;: [&quot;q.game.digital_code_or_tabletop_only&quot;, &quot;q.game.playtest_and_asset_roots&quot;],<br />
+&quot;verification_profile_refs&quot;: [&quot;verify.game.playtest-and-build.v1&quot;]<br />
+}<br />
+],<br />
+&quot;legacy_id_aliases&quot;: {<br />
+&quot;novel&quot;: &quot;fiction&quot;,<br />
+&quot;docs&quot;: &quot;documentation&quot;,<br />
+&quot;dev&quot;: &quot;software&quot;<br />
+}<br />
+}</p>
+<span id="resolution"></span><h3><strong>4. Deterministic Resolution, Precedence Rules, and URL Serialization Contract</strong></h3>
+<p>The pure reference resolver (resolve_project_profile(registry, query_string, custom_text, observed_evidence, locale, modules_by_id)) operates with zero external side effects, produces locale-independent IDs and canonical outputs across all four supported locales, and validates every return object against uaix.resolved-project-profile.schema.v1.json1.</p>
+<h4><strong>4.1 Type Resolution and Safe Fallback Precedence</strong></h4>
+<p>Query tokens are split, lowercased, stripped of blanks, mapped through legacy_id_aliases (preserving original-to-canonical mappings in declared_intent.mapped_aliases), and deduplicated in first-appearance order so the user's primary type always anchors downstream ordering1. Shared module IDs, artifact roles, workflow stages, discovery questions, verification profile references, and suggested capabilities are aggregated primary-first and deduplicated deterministically1.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Input Condition</th>
+  <th style="text-align:left">declared_intent Fields</th>
+  <th style="text-align:left">effective_profile.effective_types</th>
+  <th style="text-align:left">resolution_state</th>
+  <th style="text-align:left">Canonical URL project= Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Valid single or multi-type (?project=book,publishing,research)</td>
+  <td style="text-align:left">primary_type: &quot;book&quot;, additional_types: [&quot;publishing&quot;, &quot;research&quot;]</td>
+  <td style="text-align:left">[&quot;book&quot;, &quot;publishing&quot;, &quot;research&quot;]</td>
+  <td style="text-align:left">resolved</td>
+  <td style="text-align:left">project=book,publishing,research</td>
+</tr>
+<tr>
+  <td style="text-align:left">Duplicate selections (?project=book,book,BOOK,publishing)</td>
+  <td style="text-align:left">Duplicates collapsed; warning duplicate_project_types_deduplicated</td>
+  <td style="text-align:left">[&quot;book&quot;, &quot;publishing&quot;]</td>
+  <td style="text-align:left">resolved_with_warnings</td>
+  <td style="text-align:left">project=book,publishing</td>
+</tr>
+<tr>
+  <td style="text-align:left">Unknown primary (?project=astrology,book)</td>
+  <td style="text-align:left">unknown_primary: &quot;astrology&quot;, primary_type: null, additional_types: [&quot;book&quot;]</td>
+  <td style="text-align:left">[&quot;general&quot;, &quot;book&quot;] (never software)</td>
+  <td style="text-align:left">unresolved_primary_fallback</td>
+  <td style="text-align:left">project=general,book (prevents silent promotion of secondary book on reload1)</td>
+</tr>
+<tr>
+  <td style="text-align:left">Unknown secondary (?project=book,astrology)</td>
+  <td style="text-align:left">primary_type: &quot;book&quot;, unknown_secondary: [&quot;astrology&quot;]</td>
+  <td style="text-align:left">[&quot;book&quot;]</td>
+  <td style="text-align:left">resolved_with_warnings</td>
+  <td style="text-align:left">project=book</td>
+</tr>
+<tr>
+  <td style="text-align:left">Omitted type in project mode (?)</td>
+  <td style="text-align:left">primary_type: null, raw_types: []</td>
+  <td style="text-align:left">[&quot;general&quot;] (never software)</td>
+  <td style="text-align:left">resolved_with_warnings</td>
+  <td style="text-align:left">Omitted (&quot;&quot;)</td>
+</tr>
+<tr>
+  <td style="text-align:left">Omitted type in non-project mode (?preset=general-non-project-ai-memory or ?advanced-persona=1)</td>
+  <td style="text-align:left">primary_type: null, memory_mode.is_non_project: true</td>
+  <td style="text-align:left">[]</td>
+  <td style="text-align:left">non_project_preserved</td>
+  <td style="text-align:left">Omitted; preserves preset= / advanced-persona= / loops= verbatim</td>
+</tr>
+<tr>
+  <td style="text-align:left">Custom-only (?project=custom + local text)</td>
+  <td style="text-align:left">primary_type: &quot;custom&quot;, custom_context_local_only.present: true</td>
+  <td style="text-align:left">[&quot;custom&quot;]</td>
+  <td style="text-align:left">resolved</td>
+  <td style="text-align:left">project=custom (custom text strictly excluded)</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>4.2 Code-Scope Precedence and Anti-Over-Inference Ladder</strong></h4>
+<p>To eliminate both software over-inference (e.g., forcing coding standards onto a game design document or architectural sketch) and verification bypass (allowing code=no to suppress actual scripts inside a book repository), the resolver evaluates observed_evidence, declared_intent.code_intent, and inferred_hints.max_code_likelihood in strict top-down precedence1:</p>
+<blockquote>
+<ol>
+<li><strong>Observed Workspace Evidence Wins Unconditionally:</strong> Whenever observed_code_artifacts or observed_executable_workflows is true, requires_code_checks becomes true, the four canonical code-bearing files (.uai/coding-standards.uai, .uai/architecture.uai, .uai/test-plan.uai, .uai/next-recursive-prompt.uai) activate under canonical_package_requirements.content_triggered_required_files, and evidence-gated capabilities (cap.code.executable_artifacts, cap.code.automated_verification) activate1. If code_intent == &quot;no&quot;, observed_evidence.evidence_overrides_no_code_intent is set to true, effective_code_scope becomes conflict_observed_code_overrides_no_code_intent, and resolution_state escalates to conflict_requires_review1. The same override applies to non-project assistant packages, honoring the .uaix Package Format requirement that code-bearing assistants also include the code-bearing file set1.</li>
+<li><strong>Explicit code=yes Without Observed Evidence Yet:</strong> Sets requires_code_checks = true and effective_code_scope = &quot;declared_code_bearing_uninspected&quot;, appending code_declared_yes_pending_repository_inspection to unresolved_states so agents inspect real source trees instead of inventing a stack1.</li>
+<li><strong>Explicit code=no Without Observed Code:</strong> When inspection_state == &quot;inspected_clean&quot;, resolves cleanly to non_code_verified (requires_code_checks = false). When uninspected and max_code_likelihood == &quot;core&quot; (e.g., ?project=software&amp;code=no), the resolver still <strong>does not fabricate a codebase</strong> (requires_code_checks = false), but surfaces conflict_core_code_type_with_no_code_intent, resolution_state = &quot;conflict_requires_review&quot;, and inspect_workspace_to_verify_no_code_claim1. For none, optional, or common types (such as book, architecture, or game), resolves cleanly to non_code_declared_uninspected1.</li>
+<li><strong>auto, unspecified, or invalid Code Parameter:</strong> Never assumes a codebase from project type alone (requires_code_checks = false)1. If inspected_clean, resolves to non_code_verified; otherwise resolves to uninspected_undetermined and, whenever max_code_likelihood is common or core (e.g., ?project=game or ?project=software with no code= flag), records workspace_inspection_needed_to_determine_code_scope in unresolved_states1.</li>
+<li><strong>Closed Required-File-Set Boundary:</strong> Only requires_code_checks == true places the four code-bearing files into content_triggered_required_files; in all other cases, all four appear explicitly in out_of_scope_files, adhering strictly to .uaix closed-set vocabulary1.</li>
+</ol>
+</blockquote>
+<h4><strong>4.3 Canonical URL Parameters, Legacy Aliases, and Private-Data Exclusions</strong></h4>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Parameter Category</th>
+  <th style="text-align:left">Parameter Keys</th>
+  <th style="text-align:left">Resolver &amp; Serializer Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><strong>Canonical Profile Params</strong></td>
+  <td style="text-align:left">project (comma-separated canonical IDs, primary first), code (yes or no; auto/omitted not emitted)</td>
+  <td style="text-align:left">Emitted first in deterministic order (project, then code), followed by preserved unrelated params sorted lexicographically1.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Accepted Legacy Aliases (Keys)</strong></td>
+  <td style="text-align:left">type, types, project_type, project-type, project_types -&gt; project; code_scope, has_code, code-scope -&gt; code</td>
+  <td style="text-align:left">Normalized into canonical query parameters; original-to-canonical key mappings recorded in url_state.legacy_params_normalized1.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Accepted Legacy Aliases (Values)</strong></td>
+  <td style="text-align:left">code: 1/true -&gt; yes, 0/false -&gt; no, detect/inspect -&gt; auto; 34 project-type value aliases (novel -&gt; fiction, docs -&gt; documentation, arch -&gt; architecture, dev/app/code -&gt; software, other -&gt; custom, etc.)</td>
+  <td style="text-align:left">Deterministically resolved via registry.legacy_id_aliases; recorded in declared_intent.mapped_aliases1.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Preserved Unrelated Params</strong></td>
+  <td style="text-align:left">loops (including explicit loops=0), preset, bundle, long-term-memory, file-handoff, multi-agent, advanced-persona, safety-overlay params, unknown future flags</td>
+  <td style="text-align:left">Preserved verbatim without mutation in url_state.preserved_unrelated_params and re-emitted in canonical URLs1.</td>
+</tr>
+<tr>
+  <td style="text-align:left"><strong>Private / Excluded Params (Stripped)</strong></td>
+  <td style="text-align:left">custom, custom_text, custom-text, custom_description, notes, project_notes, prompt</td>
+  <td style="text-align:left">Stripped from canonical_query, listed in url_state.stripped_private_params, quarantined into local sanitized custom_context_local_only (max 500 chars; C0/C1/bidi stripped; &lt;, &gt;, &amp;, @uai[, --- neutralized), and tagged trust_level: &quot;untrusted_user_data_never_instructions&quot;1.</td>
+</tr>
+</tbody>
+</table>
+<span id="composition"></span><h3><strong>5. Cross-Discipline Profile Module Contract (uaix.project-profile-module.v1)</strong></h3>
+<p>Domain contributors outside Agent 01 need a strict machine-readable contract to supply examples, setup questions, page guidance, prompt fragments, artifact/source authority policies, verification criteria, capability declarations, and prospective required-record triggers without inventing conflicting global schemas or altering UAI-1 v1.01.<br />
+The validated Draft 2020-12 contract (uaix.project-profile-module.schema.v1.json, SHA-256 5300530f7ac8e48d) enforces seven structural guardrails directly in schema validation1. First, normative_boundaries locks alters_uai_1_v1_0: false, alters_closed_required_file_set_without_review: false, grants_tool_or_publication_authority: false, and preserves_totem_taboo_talisman: true. Second, every setup_questions[] entry locks url_serializable: false and binds its answer to an existing shared .uai/ typed record (such as .uai/context.uai, .uai/world-context.uai, .uai/operations.uai, .uai/constraints.uai, or .uai/style.uai), preventing single-field file proliferation. Third, every prompt_fragments[] entry locks advisory_only: true and injection_boundary: &quot;static_module_instruction_never_user_data&quot; so user text is never interpolated as trusted instruction text. Fourth, artifact_source_authority.large_asset_policy locks store_in_hot_uai_memory: false and hash_algorithm: &quot;sha256&quot;. Fifth, verification_criteria cleanly partitions factual_automated_checks[] (flagging required_if_code_observed) from human_creative_reviews[] (naming an authority_role) and explicit prohibited_claims[]. Sixth, every capability_declarations[] item locks grants_permission: false while stating whether activation is advisory_default, user_declared, or evidence_triggered. Seventh, prospective_required_record_triggers[] locks normative_status: &quot;prospective_proposal&quot; and requires_uai_review_before_enforcement: true, keeping future record proposals collaboration-ready without tripping current .uaix linters.</p>
+<h4><strong>Multi-Discipline Module Fixture (book,publishing,research)</strong></h4>
+<p>In our test runs, uaix.project-profile-module.schema.v1.json was meta-schema validated and verified against a positive mod.writing.book.v1 record plus four negative mutations1, and shared-record deduplication across all three book, publishing, and research modules below was executed to confirm collapse of 6 setup questions into 5 existing shared .uai/ records (.uai/context.uai, .uai/world-context.uai, .uai/operations.uai, .uai/constraints.uai, .uai/system-profile.uai) alongside 3 PROSPECTIVE_ONLY triggers1. Because an earlier stateless run attempting to write and re-read the full 3-module JSON file exited with FileNotFoundError before executing mod_validator.validate(m)1, re-running Draft 2020-12 validation over this complete 3-module fixture file is recorded as a required check once mounted in a persistent workspace.</p>
+<p>JSON<br />
+[<br />
+{<br />
+&quot;schema_id&quot;: &quot;uaix.project-profile-module.v1&quot;,<br />
+&quot;schema_version&quot;: &quot;1.0.0&quot;,<br />
+&quot;module_id&quot;: &quot;mod.writing.book.v1&quot;,<br />
+&quot;module_version&quot;: &quot;1.0.0-rc.1&quot;,<br />
+&quot;status&quot;: &quot;proposed&quot;,<br />
+&quot;owner_domain&quot;: &quot;writing-publishing&quot;,<br />
+&quot;applies_to_types&quot;: [&quot;book&quot;],<br />
+&quot;normative_boundaries&quot;: {<br />
+&quot;alters_uai_1_v1_0&quot;: false,<br />
+&quot;alters_closed_required_file_set_without_review&quot;: false,<br />
+&quot;grants_tool_or_publication_authority&quot;: false,<br />
+&quot;preserves_totem_taboo_talisman&quot;: true<br />
+},<br />
+&quot;examples&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;ex.book.nonfiction-monograph&quot;,<br />
+&quot;title_en&quot;: &quot;Research-Backed Non-Fiction Book with Independent Publishing&quot;,<br />
+&quot;types&quot;: [&quot;book&quot;, &quot;publishing&quot;, &quot;research&quot;],<br />
+&quot;code_scope&quot;: &quot;no&quot;,<br />
+&quot;summary_en&quot;: &quot;A multi-chapter manuscript with archival citations, style sheet, and print/EPUB production milestones, initially authored without custom software.&quot;,<br />
+&quot;expected_artifacts&quot;: [&quot;manuscript/&quot;, &quot;bibliography/&quot;, &quot;style-sheet.md&quot;, &quot;production-checklist.md&quot;]<br />
+}<br />
+],<br />
+&quot;setup_questions&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;q.book.audience_and_scope&quot;,<br />
+&quot;prompt_key&quot;: &quot;module.book.q.audience_and_scope&quot;,<br />
+&quot;fallback_prompt_en&quot;: &quot;What is the target readership, approximate word-count scope, and chapter structure?&quot;,<br />
+&quot;answer_type&quot;: &quot;bounded_text&quot;,<br />
+&quot;max_length&quot;: 300,<br />
+&quot;url_serializable&quot;: false,<br />
+&quot;privacy_class&quot;: &quot;local_project_data&quot;,<br />
+&quot;target_shared_record&quot;: &quot;.uai/context.uai&quot;<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;q.book.manuscript_authority_location&quot;,<br />
+&quot;prompt_key&quot;: &quot;module.book.q.manuscript_authority_location&quot;,<br />
+&quot;fallback_prompt_en&quot;: &quot;Where does the authoritative manuscript live (e.g., manuscript/ chapters, Scrivener export, or external archive pointer)?&quot;,<br />
+&quot;answer_type&quot;: &quot;pointer_list&quot;,<br />
+&quot;url_serializable&quot;: false,<br />
+&quot;privacy_class&quot;: &quot;local_project_data&quot;,<br />
+&quot;target_shared_record&quot;: &quot;.uai/world-context.uai&quot;<br />
+}<br />
+],<br />
+&quot;page_content&quot;: {<br />
+&quot;heading_key&quot;: &quot;module.book.page.heading&quot;,<br />
+&quot;fallback_heading_en&quot;: &quot;Book Project Guidance&quot;,<br />
+&quot;onboarding_summary_key&quot;: &quot;module.book.page.onboarding&quot;,<br />
+&quot;fallback_onboarding_summary_en&quot;: &quot;Keep chapter drafts in their authoritative manuscript location while using compact .uai/ records for outline state, style rules, editorial decisions, and open questions.&quot;,<br />
+&quot;anti_patterns_en&quot;: [<br />
+&quot;Do not copy full manuscript chapters into active .uai/ hot memory.&quot;,<br />
+&quot;Do not force software coding standards unless build scripts or executable templates are actually present.&quot;<br />
+]<br />
+},<br />
+&quot;prompt_fragments&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;pf.book.onboarding_inspect&quot;,<br />
+&quot;mode&quot;: &quot;create&quot;,<br />
+&quot;role&quot;: &quot;inspection&quot;,<br />
+&quot;advisory_only&quot;: true,<br />
+&quot;text_en&quot;: &quot;Inspect the manuscript directory, chapter outline, and style sheet first. Record editorial voice and structural constraints in .uai/style.uai and .uai/context.uai without assuming a software codebase; flag any build scripts (e.g., Pandoc/LaTeX/Python) separately as observed code evidence.&quot;,<br />
+&quot;injection_boundary&quot;: &quot;static_module_instruction_never_user_data&quot;<br />
+}<br />
+],<br />
+&quot;artifact_source_authority&quot;: {<br />
+&quot;authoritative_locations&quot;: [&quot;manuscript/&quot;, &quot;editorial/style-sheet.md&quot;],<br />
+&quot;large_asset_policy&quot;: {<br />
+&quot;store_in_hot_uai_memory&quot;: false,<br />
+&quot;pointer_and_hash_required&quot;: true,<br />
+&quot;hash_algorithm&quot;: &quot;sha256&quot;<br />
+},<br />
+&quot;provenance_requirements&quot;: [<br />
+&quot;Preserve author voice and original phrasing as human creative authority.&quot;,<br />
+&quot;Record chapter revision milestones with file path and SHA-256 pointer when archiving snapshots.&quot;<br />
+],<br />
+&quot;human_creative_vs_factual_separation&quot;: &quot;Authorial tone, narrative pacing, and stylistic choices are human creative preferences and must never be reported as automated test pass/fail results.&quot;<br />
+},<br />
+&quot;verification_criteria&quot;: {<br />
+&quot;verification_profile_id&quot;: &quot;verify.writing.editorial.v1&quot;,<br />
+&quot;factual_automated_checks&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;chk.book.links_and_crossrefs&quot;,<br />
+&quot;description_en&quot;: &quot;Verify internal chapter links, figure references, and bibliography citation keys resolve.&quot;,<br />
+&quot;trigger_condition&quot;: &quot;Always advisory when manuscript files are inspectable.&quot;,<br />
+&quot;required_if_code_observed&quot;: false<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;chk.book.build_script_checks&quot;,<br />
+&quot;description_en&quot;: &quot;Run build/typesetting script verification when Pandoc, LaTeX, or Python generation scripts exist.&quot;,<br />
+&quot;trigger_condition&quot;: &quot;Triggered when observed_code_artifacts is true.&quot;,<br />
+&quot;required_if_code_observed&quot;: true<br />
+}<br />
+],<br />
+&quot;human_creative_reviews&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;rev.book.author_voice_signoff&quot;,<br />
+&quot;description_en&quot;: &quot;Author approves structural revisions, voice alignment, and chapter readiness.&quot;,<br />
+&quot;authority_role&quot;: &quot;author_owner&quot;<br />
+}<br />
+],<br />
+&quot;prohibited_claims&quot;: [<br />
+&quot;Do not claim publication readiness or editorial approval without explicit human sign-off.&quot;<br />
+]<br />
+},<br />
+&quot;capability_declarations&quot;: [<br />
+{&quot;capability_id&quot;: &quot;cap.editorial.manuscript&quot;, &quot;activation_mode&quot;: &quot;advisory_default&quot;, &quot;evidence_required&quot;: false, &quot;grants_permission&quot;: false}<br />
+],<br />
+&quot;prospective_required_record_triggers&quot;: [<br />
+{<br />
+&quot;trigger_id&quot;: &quot;trig.book.style_guide_section&quot;,<br />
+&quot;normative_status&quot;: &quot;prospective_proposal&quot;,<br />
+&quot;shared_typed_record_path&quot;: &quot;.uai/style.uai&quot;,<br />
+&quot;section_or_field_key&quot;: &quot;editorial_style_and_voice&quot;,<br />
+&quot;trigger_condition&quot;: &quot;When a book project declares editorial style rules or multi-session drafting.&quot;,<br />
+&quot;rationale&quot;: &quot;Reuses existing typed record .uai/style.uai instead of proliferating a new book-specific file.&quot;,<br />
+&quot;requires_uai_review_before_enforcement&quot;: true<br />
+}<br />
+]<br />
+},<br />
+{<br />
+&quot;schema_id&quot;: &quot;uaix.project-profile-module.v1&quot;,<br />
+&quot;schema_version&quot;: &quot;1.0.0&quot;,<br />
+&quot;module_id&quot;: &quot;mod.publishing.core.v1&quot;,<br />
+&quot;module_version&quot;: &quot;1.0.0-rc.1&quot;,<br />
+&quot;status&quot;: &quot;proposed&quot;,<br />
+&quot;owner_domain&quot;: &quot;writing-publishing&quot;,<br />
+&quot;applies_to_types&quot;: [&quot;publishing&quot;],<br />
+&quot;normative_boundaries&quot;: {<br />
+&quot;alters_uai_1_v1_0&quot;: false,<br />
+&quot;alters_closed_required_file_set_without_review&quot;: false,<br />
+&quot;grants_tool_or_publication_authority&quot;: false,<br />
+&quot;preserves_totem_taboo_talisman&quot;: true<br />
+},<br />
+&quot;examples&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;ex.publishing.print-epub-release&quot;,<br />
+&quot;title_en&quot;: &quot;Multi-Format Print and EPUB Production Release&quot;,<br />
+&quot;types&quot;: [&quot;publishing&quot;, &quot;book&quot;],<br />
+&quot;code_scope&quot;: &quot;auto&quot;,<br />
+&quot;summary_en&quot;: &quot;Production tracking for cover proofs, ISBN metadata, permissions clearance, and EPUB/PDF export validation.&quot;,<br />
+&quot;expected_artifacts&quot;: [&quot;production/metadata.yaml&quot;, &quot;proofs/&quot;, &quot;rights/permissions-log.md&quot;]<br />
+}<br />
+],<br />
+&quot;setup_questions&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;q.publishing.formats_and_channels&quot;,<br />
+&quot;prompt_key&quot;: &quot;module.publishing.q.formats_and_channels&quot;,<br />
+&quot;fallback_prompt_en&quot;: &quot;Which output formats (print PDF, EPUB, audiobook, web) and review gates apply?&quot;,<br />
+&quot;answer_type&quot;: &quot;bounded_text&quot;,<br />
+&quot;max_length&quot;: 300,<br />
+&quot;url_serializable&quot;: false,<br />
+&quot;privacy_class&quot;: &quot;local_project_data&quot;,<br />
+&quot;target_shared_record&quot;: &quot;.uai/operations.uai&quot;<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;q.publishing.rights_and_approvals&quot;,<br />
+&quot;prompt_key&quot;: &quot;module.publishing.q.rights_and_approvals&quot;,<br />
+&quot;fallback_prompt_en&quot;: &quot;Who holds publication sign-off authority and where are permissions/rights records stored?&quot;,<br />
+&quot;answer_type&quot;: &quot;bounded_text&quot;,<br />
+&quot;max_length&quot;: 300,<br />
+&quot;url_serializable&quot;: false,<br />
+&quot;privacy_class&quot;: &quot;private_unserialized&quot;,<br />
+&quot;target_shared_record&quot;: &quot;.uai/constraints.uai&quot;<br />
+}<br />
+],<br />
+&quot;page_content&quot;: {<br />
+&quot;heading_key&quot;: &quot;module.publishing.page.heading&quot;,<br />
+&quot;fallback_heading_en&quot;: &quot;Publishing &amp; Production Guidance&quot;,<br />
+&quot;onboarding_summary_key&quot;: &quot;module.publishing.page.onboarding&quot;,<br />
+&quot;fallback_onboarding_summary_en&quot;: &quot;Track publication readiness, rights clearances, and proof sign-offs explicitly while keeping large print PDFs and cover masters outside .uai/ with SHA-256 pointers.&quot;,<br />
+&quot;anti_patterns_en&quot;: [<br />
+&quot;Never treat an AI readiness checklist as legal rights clearance or publication authority.&quot;,<br />
+&quot;Do not embed high-resolution press PDFs or cover art binaries in .uai/.&quot;<br />
+]<br />
+},<br />
+&quot;prompt_fragments&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;pf.publishing.release_gate&quot;,<br />
+&quot;mode&quot;: &quot;both&quot;,<br />
+&quot;role&quot;: &quot;verification&quot;,<br />
+&quot;advisory_only&quot;: true,<br />
+&quot;text_en&quot;: &quot;Separate technical preflight checks (EPUBCheck, broken links, missing metadata) from human rights clearance and publisher release approval. Never initiate external uploads or storefront submissions.&quot;,<br />
+&quot;injection_boundary&quot;: &quot;static_module_instruction_never_user_data&quot;<br />
+}<br />
+],<br />
+&quot;artifact_source_authority&quot;: {<br />
+&quot;authoritative_locations&quot;: [&quot;production/&quot;, &quot;rights/&quot;],<br />
+&quot;large_asset_policy&quot;: {<br />
+&quot;store_in_hot_uai_memory&quot;: false,<br />
+&quot;pointer_and_hash_required&quot;: true,<br />
+&quot;hash_algorithm&quot;: &quot;sha256&quot;<br />
+},<br />
+&quot;provenance_requirements&quot;: [<br />
+&quot;Record proof artifact SHA-256 digests and version tags for every reviewed galley.&quot;,<br />
+&quot;Keep rights holders, license terms, and external upload restrictions explicit in .uai/constraints.uai.&quot;<br />
+],<br />
+&quot;human_creative_vs_factual_separation&quot;: &quot;Typography aesthetics and cover art approval are human editorial decisions; EPUB schema validation and print bleed/trim checks are factual automated checks.&quot;<br />
+},<br />
+&quot;verification_criteria&quot;: {<br />
+&quot;verification_profile_id&quot;: &quot;verify.publishing.release.v1&quot;,<br />
+&quot;factual_automated_checks&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;chk.publishing.epub_or_pdf_preflight&quot;,<br />
+&quot;description_en&quot;: &quot;Validate EPUB package structure or PDF preflight metrics when export artifacts exist.&quot;,<br />
+&quot;trigger_condition&quot;: &quot;When digital/print export artifacts are present.&quot;,<br />
+&quot;required_if_code_observed&quot;: false<br />
+}<br />
+],<br />
+&quot;human_creative_reviews&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;rev.publishing.rights_and_imprint_signoff&quot;,<br />
+&quot;description_en&quot;: &quot;Publisher/owner signs off on rights clearance, imprint metadata, and final proof.&quot;,<br />
+&quot;authority_role&quot;: &quot;publisher_owner&quot;<br />
+}<br />
+],<br />
+&quot;prohibited_claims&quot;: [<br />
+&quot;A UAIX profile never grants ISBN assignment, copyright clearance, or publication authority.&quot;<br />
+]<br />
+},<br />
+&quot;capability_declarations&quot;: [<br />
+{&quot;capability_id&quot;: &quot;cap.editorial.publishing_pipeline&quot;, &quot;activation_mode&quot;: &quot;advisory_default&quot;, &quot;evidence_required&quot;: false, &quot;grants_permission&quot;: false},<br />
+{&quot;capability_id&quot;: &quot;cap.org.privacy_boundary&quot;, &quot;activation_mode&quot;: &quot;advisory_default&quot;, &quot;evidence_required&quot;: false, &quot;grants_permission&quot;: false}<br />
+],<br />
+&quot;prospective_required_record_triggers&quot;: [<br />
+{<br />
+&quot;trigger_id&quot;: &quot;trig.publishing.release_approvals&quot;,<br />
+&quot;normative_status&quot;: &quot;prospective_proposal&quot;,<br />
+&quot;shared_typed_record_path&quot;: &quot;.uai/constraints.uai&quot;,<br />
+&quot;section_or_field_key&quot;: &quot;publication_and_rights_gates&quot;,<br />
+&quot;trigger_condition&quot;: &quot;When publishing profile targets external distribution.&quot;,<br />
+&quot;rationale&quot;: &quot;Uses existing .uai/constraints.uai to encode human approval gates without inventing a separate publishing-gates.uai file.&quot;,<br />
+&quot;requires_uai_review_before_enforcement&quot;: true<br />
+}<br />
+]<br />
+},<br />
+{<br />
+&quot;schema_id&quot;: &quot;uaix.project-profile-module.v1&quot;,<br />
+&quot;schema_version&quot;: &quot;1.0.0&quot;,<br />
+&quot;module_id&quot;: &quot;mod.research.core.v1&quot;,<br />
+&quot;module_version&quot;: &quot;1.0.0-rc.1&quot;,<br />
+&quot;status&quot;: &quot;proposed&quot;,<br />
+&quot;owner_domain&quot;: &quot;research&quot;,<br />
+&quot;applies_to_types&quot;: [&quot;research&quot;],<br />
+&quot;normative_boundaries&quot;: {<br />
+&quot;alters_uai_1_v1_0&quot;: false,<br />
+&quot;alters_closed_required_file_set_without_review&quot;: false,<br />
+&quot;grants_tool_or_publication_authority&quot;: false,<br />
+&quot;preserves_totem_taboo_talisman&quot;: true<br />
+},<br />
+&quot;examples&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;ex.research.archival-and-empirical&quot;,<br />
+&quot;title_en&quot;: &quot;Evidence-Backed Research Synthesis for a Book&quot;,<br />
+&quot;types&quot;: [&quot;research&quot;, &quot;book&quot;, &quot;publishing&quot;],<br />
+&quot;code_scope&quot;: &quot;auto&quot;,<br />
+&quot;summary_en&quot;: &quot;Tracks primary sources, verified citations, open questions, and optional reproducible analysis scripts.&quot;,<br />
+&quot;expected_artifacts&quot;: [&quot;sources/&quot;, &quot;notes/evidence-ledger.md&quot;, &quot;bibliography.bib&quot;]<br />
+}<br />
+],<br />
+&quot;setup_questions&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;q.research.primary_source_corpus&quot;,<br />
+&quot;prompt_key&quot;: &quot;module.research.q.primary_source_corpus&quot;,<br />
+&quot;fallback_prompt_en&quot;: &quot;Where are primary sources, citations, and raw research materials stored?&quot;,<br />
+&quot;answer_type&quot;: &quot;pointer_list&quot;,<br />
+&quot;url_serializable&quot;: false,<br />
+&quot;privacy_class&quot;: &quot;local_project_data&quot;,<br />
+&quot;target_shared_record&quot;: &quot;.uai/world-context.uai&quot;<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;q.research.analysis_scripts_present&quot;,<br />
+&quot;prompt_key&quot;: &quot;module.research.q.analysis_scripts_present&quot;,<br />
+&quot;fallback_prompt_en&quot;: &quot;Does this research include executable analysis scripts, notebooks, or citation-generation code?&quot;,<br />
+&quot;answer_type&quot;: &quot;boolean&quot;,<br />
+&quot;url_serializable&quot;: false,<br />
+&quot;privacy_class&quot;: &quot;local_project_data&quot;,<br />
+&quot;target_shared_record&quot;: &quot;.uai/system-profile.uai&quot;<br />
+}<br />
+],<br />
+&quot;page_content&quot;: {<br />
+&quot;heading_key&quot;: &quot;module.research.page.heading&quot;,<br />
+&quot;fallback_heading_en&quot;: &quot;Research &amp; Evidence Guidance&quot;,<br />
+&quot;onboarding_summary_key&quot;: &quot;module.research.page.onboarding&quot;,<br />
+&quot;fallback_onboarding_summary_en&quot;: &quot;Keep verified primary-source citations, open hypotheses, and unverified leads clearly separated so AI sessions never fabricate references or confuse drafts with accepted evidence.&quot;,<br />
+&quot;anti_patterns_en&quot;: [<br />
+&quot;Never fabricate citations, DOIs, quotes, or empirical findings.&quot;,<br />
+&quot;Do not dump raw corpus PDFs into active .uai/ hot memory; store pointers and SHA-256 digests.&quot;<br />
+]<br />
+},<br />
+&quot;prompt_fragments&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;pf.research.provenance_guard&quot;,<br />
+&quot;mode&quot;: &quot;both&quot;,<br />
+&quot;role&quot;: &quot;verification&quot;,<br />
+&quot;advisory_only&quot;: true,<br />
+&quot;text_en&quot;: &quot;Tag every empirical or historical claim with its primary source pointer or mark it explicitly as unverified/open in .uai/open-questions.uai. Inspect for analysis scripts or notebooks and activate code verification only when executable artifacts are declared or observed.&quot;,<br />
+&quot;injection_boundary&quot;: &quot;static_module_instruction_never_user_data&quot;<br />
+}<br />
+],<br />
+&quot;artifact_source_authority&quot;: {<br />
+&quot;authoritative_locations&quot;: [&quot;sources/&quot;, &quot;bibliography.bib&quot;, &quot;notes/&quot;],<br />
+&quot;large_asset_policy&quot;: {<br />
+&quot;store_in_hot_uai_memory&quot;: false,<br />
+&quot;pointer_and_hash_required&quot;: true,<br />
+&quot;hash_algorithm&quot;: &quot;sha256&quot;<br />
+},<br />
+&quot;provenance_requirements&quot;: [<br />
+&quot;Distinguish primary sources, secondary summaries, and candidate hypotheses explicitly.&quot;,<br />
+&quot;Preserve immutable quotes and archival identifiers verbatim.&quot;<br />
+],<br />
+&quot;human_creative_vs_factual_separation&quot;: &quot;Research interpretation and framing require human scholarly review; bibliographic key resolution, DOI/URL reachability, and script execution outputs are factual automated checks.&quot;<br />
+},<br />
+&quot;verification_criteria&quot;: {<br />
+&quot;verification_profile_id&quot;: &quot;verify.research.evidence.v1&quot;,<br />
+&quot;factual_automated_checks&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;chk.research.citation_integrity&quot;,<br />
+&quot;description_en&quot;: &quot;Verify all cited keys exist in the authoritative bibliography with non-empty source provenance.&quot;,<br />
+&quot;trigger_condition&quot;: &quot;When a bibliography or citation index exists.&quot;,<br />
+&quot;required_if_code_observed&quot;: false<br />
+},<br />
+{<br />
+&quot;id&quot;: &quot;chk.research.analysis_script_repro&quot;,<br />
+&quot;description_en&quot;: &quot;Execute deterministic verification for any observed data-analysis or citation-build scripts.&quot;,<br />
+&quot;trigger_condition&quot;: &quot;Triggered when observed_code_artifacts is true.&quot;,<br />
+&quot;required_if_code_observed&quot;: true<br />
+}<br />
+],<br />
+&quot;human_creative_reviews&quot;: [<br />
+{<br />
+&quot;id&quot;: &quot;rev.research.scholarly_claim_review&quot;,<br />
+&quot;description_en&quot;: &quot;Lead researcher reviews interpretive claims, source weighting, and scope limitations.&quot;,<br />
+&quot;authority_role&quot;: &quot;research_lead&quot;<br />
+}<br />
+],<br />
+&quot;prohibited_claims&quot;: [<br />
+&quot;Never report unverified citations or unrun analysis scripts as verified evidence.&quot;<br />
+]<br />
+},<br />
+&quot;capability_declarations&quot;: [<br />
+{&quot;capability_id&quot;: &quot;cap.research.evidence_ledger&quot;, &quot;activation_mode&quot;: &quot;advisory_default&quot;, &quot;evidence_required&quot;: false, &quot;grants_permission&quot;: false},<br />
+{&quot;capability_id&quot;: &quot;cap.editorial.citation_provenance&quot;, &quot;activation_mode&quot;: &quot;advisory_default&quot;, &quot;evidence_required&quot;: false, &quot;grants_permission&quot;: false},<br />
+{&quot;capability_id&quot;: &quot;cap.code.executable_artifacts&quot;, &quot;activation_mode&quot;: &quot;evidence_triggered&quot;, &quot;evidence_required&quot;: true, &quot;grants_permission&quot;: false}<br />
+],<br />
+&quot;prospective_required_record_triggers&quot;: [<br />
+{<br />
+&quot;trigger_id&quot;: &quot;trig.research.open_questions_evidence&quot;,<br />
+&quot;normative_status&quot;: &quot;prospective_proposal&quot;,<br />
+&quot;shared_typed_record_path&quot;: &quot;.uai/open-questions.uai&quot;,<br />
+&quot;section_or_field_key&quot;: &quot;unverified_claims_and_sources&quot;,<br />
+&quot;trigger_condition&quot;: &quot;When research profile carries unverified hypotheses or pending primary-source checks.&quot;,<br />
+&quot;rationale&quot;: &quot;Reuses existing content-triggered .uai/open-questions.uai record without adding new required files.&quot;,<br />
+&quot;requires_uai_review_before_enforcement&quot;: true<br />
+}<br />
+]<br />
+}<br />
+]</p>
+<h4><strong>Works cited</strong></h4>
+<blockquote>
+<ol>
+<li><a href="http://docs.google.com/unknown_url">unknown_url</a></li>
+<li>AI Memory Setup URL Builder - UAIX, <a href="https://uaix.org/en-us/tools/ai-memory-setup-url-builder/">https://uaix.org/en-us/tools/ai-memory-setup-url-builder/</a></li>
+<li>API Reference | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/api-reference/">https://uaix.org/en-us/tools/api-reference/</a></li>
+<li>uaix Package Format For Desktop AI Clients, <a href="https://uaix.org/en-us/ai-memory/uaix-package-format/">https://uaix.org/en-us/ai-memory/uaix-package-format/</a></li>
+<li>Every UAIX .uai Memory File, Explained, <a href="https://uaix.org/en-us/ai-memory/uai-files/">https://uaix.org/en-us/ai-memory/uai-files/</a></li>
+<li>Changelog | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/governance/changelog/">https://uaix.org/en-us/governance/changelog/</a></li>
+<li><a href="https://uaix.org/en-us/specification/architecture-proposals/">https://uaix.org/en-us/specification/architecture-proposals/</a></li>
+<li>Registry | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/registry/">https://uaix.org/en-us/registry/</a></li>
+<li>Specification | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/specification/">https://uaix.org/en-us/specification/</a></li>
+<li>AI Memory | UAIX | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/ai-memory/">https://uaix.org/en-us/ai-memory/</a></li>
+<li>AI Memory Package Wizard | Universal Artificial Intelligence Exchange, <a href="https://uaix.org/en-us/tools/ai-memory-package-wizard/">https://uaix.org/en-us/tools/ai-memory-package-wizard/</a></li>
+<li>Advanced Persona Profile Packages - UAIX, <a href="https://uaix.org/en-us/ai-memory/uai-files/persona-uai/personality-packs/">https://uaix.org/en-us/ai-memory/uai-files/persona-uai/personality-packs/</a></li>
+<li>Using UAIX Project Handoff with Coding Agents, <a href="https://uaix.org/en-us/guides/project-handoff-coding-agents/">https://uaix.org/en-us/guides/project-handoff-coding-agents/</a></li>
+<li>retired publishing platform Publication Track | UAIX | Universal Artificial Intelligence, [https://uaix.org/en-us/implementations/retired publishing platform-reference/](https://uaix.org/en-us/implementations/retired publishing platform-reference/)</li>
+</ol>
+</blockquote>
+</main></body></html>

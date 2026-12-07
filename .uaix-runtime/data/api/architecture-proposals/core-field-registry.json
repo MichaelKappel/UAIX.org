@@ -1,0 +1,178 @@
+{
+  "status": "PROPOSED",
+  "version": "0.1.0",
+  "keyed_only": true,
+  "compact_encoding": "NOT SUPPORTED by this proposal; no stable UAI-1 field positions are reassigned.",
+  "records": [
+    {
+      "schema_id": "urn:uaix:proposal:core-envelope:0.1.0",
+      "file": "core-envelope.schema.json",
+      "fields": [
+        "contract",
+        "profile",
+        "message_id",
+        "source",
+        "target",
+        "body",
+        "conversation",
+        "delivery",
+        "integrity",
+        "extensions"
+      ],
+      "required": [
+        "contract",
+        "profile",
+        "message_id",
+        "source",
+        "target",
+        "body"
+      ],
+      "body_fields": [],
+      "definitions": "Field types, meanings, presence rules and constraints are defined by the referenced canonical schema; these listed names assign no compact positions.",
+      "composition": null
+    },
+    {
+      "schema_id": "urn:uaix:proposal:capability-vectors:0.1.0",
+      "file": "capability-vectors.schema.json",
+      "fields": [
+        "profile",
+        "proposal_version",
+        "participant",
+        "capability_vectors",
+        "evidence",
+        "legacy_source"
+      ],
+      "required": [
+        "profile",
+        "proposal_version",
+        "participant",
+        "capability_vectors",
+        "evidence"
+      ],
+      "body_fields": [],
+      "definitions": "Field types, meanings, presence rules and constraints are defined by the referenced canonical schema; these listed names assign no compact positions.",
+      "composition": null
+    },
+    {
+      "schema_id": "urn:uaix:proposal:communication:0.1.0",
+      "file": "communication.schema.json",
+      "fields": [
+        "contract",
+        "profile",
+        "message_id",
+        "source",
+        "target",
+        "body",
+        "conversation",
+        "delivery",
+        "integrity",
+        "extensions"
+      ],
+      "required": [
+        "contract",
+        "profile",
+        "message_id",
+        "source",
+        "target",
+        "body"
+      ],
+      "body_fields": [
+        "kind",
+        "content",
+        "task_id",
+        "requires_acknowledgement",
+        "acknowledged_message_id",
+        "receipt_stage",
+        "accepted_scope",
+        "completed_scope",
+        "unresolved_dissent",
+        "refers_to_message_id",
+        "deadline"
+      ],
+      "definitions": "Field types, meanings, presence rules and constraints are defined by the referenced canonical schema; these listed names assign no compact positions.",
+      "composition": "Core envelope plus communication body; root field requirements inherit from core-envelope.schema.json."
+    },
+    {
+      "schema_id": "urn:uaix:proposal:http-interaction:0.1.0",
+      "file": "http-interaction.schema.json",
+      "fields": [
+        "contract",
+        "operation_id",
+        "resource",
+        "method",
+        "path",
+        "discovery_path",
+        "readback_path",
+        "authentication",
+        "required_scope",
+        "request_schema",
+        "content_type",
+        "idempotency",
+        "revision_precondition",
+        "success_status",
+        "error_representation",
+        "retention",
+        "cancellation",
+        "preview"
+      ],
+      "required": [
+        "contract",
+        "operation_id",
+        "resource",
+        "method",
+        "path",
+        "discovery_path",
+        "readback_path",
+        "authentication",
+        "required_scope",
+        "request_schema",
+        "content_type",
+        "idempotency",
+        "revision_precondition",
+        "success_status",
+        "error_representation",
+        "retention",
+        "cancellation",
+        "preview"
+      ],
+      "body_fields": [],
+      "definitions": "Field types, meanings, presence rules and constraints are defined by the referenced canonical schema; these listed names assign no compact positions.",
+      "composition": null
+    },
+    {
+      "schema_id": "urn:uaix:proposal:peer-discovery:0.1.0",
+      "file": "peer-discovery.schema.json",
+      "fields": [
+        "contract",
+        "origin",
+        "manifest_uri",
+        "capability_schema",
+        "schema_sources",
+        "published_routes",
+        "cache",
+        "mirrors",
+        "dns_txt",
+        "local_discovery",
+        "private_metadata",
+        "authorization_freshness",
+        "extensions"
+      ],
+      "required": [
+        "contract",
+        "origin",
+        "manifest_uri",
+        "capability_schema",
+        "schema_sources",
+        "published_routes",
+        "cache",
+        "mirrors",
+        "private_metadata",
+        "authorization_freshness",
+        "extensions"
+      ],
+      "body_fields": [],
+      "definitions": "Field types, meanings, presence rules and constraints are defined by the referenced canonical schema; these listed names assign no compact positions.",
+      "composition": null
+    }
+  ]
+}

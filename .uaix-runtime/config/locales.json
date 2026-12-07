@@ -1,0 +1,51 @@
+{
+  "schema": "uaix.locale-catalog.v1",
+  "locales": [
+    {
+      "tag": "en-US",
+      "url_tag": "en-us",
+      "language": "English",
+      "native_name": "English (United States)",
+      "import_name": "English (United States)",
+      "enabled": true,
+      "default": true,
+      "right_to_left": false
+    },
+    {
+      "tag": "zh-CN",
+      "url_tag": "zh-cn",
+      "language": "Chinese",
+      "native_name": "简体中文",
+      "import_name": "Chinese (Simplified)",
+      "enabled": true,
+      "default": false,
+      "right_to_left": false
+    },
+    {
+      "tag": "fr-FR",
+      "url_tag": "fr-fr",
+      "language": "French",
+      "native_name": "Français",
+      "import_name": "French (France)",
+      "enabled": true,
+      "default": false,
+      "right_to_left": false
+    },
+    {
+      "tag": "es-ES",
+      "url_tag": "es-es",
+      "language": "Spanish",
+      "native_name": "Español",
+      "import_name": "Spanish (Spain)",
+      "enabled": true,
+      "default": false,
+      "right_to_left": false
+    }
+  ],
+  "compatibility_aliases": [
+    {
+      "url_tag": "es-us",
+      "target_url_tag": "es-es"
+    }
+  ]
+}

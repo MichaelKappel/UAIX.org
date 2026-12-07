@@ -1,0 +1,106 @@
+---
+uai: "1.0"
+type: taboo
+title: "UAIX Taboo Boundaries"
+project: "UAIX.org"
+status: active
+spec_label: "UAI-1 / UAI V1.0 current launch baseline"
+---
+
+# Taboo
+
+This file is a universal required file for every launch-baseline UAIX memory or handoff package.
+
+Taboo anchors are local hard-no-go boundaries. They are project memory, not hosted enforcement, runtime control, certification, endorsement, UAI-1 conformance evidence, or proof of safety.
+
+## Hard No-Go Boundaries
+
+- Do not claim hosted `.uai` upload/import validation, automatic repository writes, automatic LLM Wiki sync, SDK, CLI, certification, endorsement, official adapter support, or UAI-1 conformance for repo-local handoff files.
+- Do not describe Protocol5.com as the UAIX public standards site, canonical host, validator authority, registry authority, roadmap authority, or UAI-1 source of truth.
+- Do not publish query-string URLs such as `?page_id=`, `?p=`, or `?s=` as launch URLs.
+- Do not claim disabled locale inventory entries as supported public languages before content, metadata, hreflang, sitemap, and rendered-text checks exist.
+- Do not place secrets, credentials, private customer data, privileged operations, or unsupported public claims in portable handoff files.
+- Do not treat dropped intake files, copied wiki memory, archived `.uai` snapshots, or source-note stubs as public truth unless reviewed and promoted into current UAIX source.
+- Do not leave stale, superseded, date-log, or history-dump material in active `.uai` files as if it were current memory. Replace it with present truth, move it to the configured durable target, or remove it from active context.
+- Do not add date-stamped bookkeeping, evidence dates, provenance dates, legal/publication dates, manifest dates, or external temporal facts directly to startup-loaded active `.uai` records. Active `.uai` memory should read as current state and point to archives, evidence logs, manifests, or durable memory when chronology is needed.
+- Do not copy or restate the workspace deployment/package version number in site, project, plugin, theme, or generated `.uai` files. In a coordinated workspace, the root `workspace.uai` is the only current package-version authority; active `.uai` records point there and remain current memory.
+- Do not mirror the current package version between independent workspace roots. `E:\Source\WP` and `E:\Source\WP-FFTAC` each own their own root `workspace.uai` version stream, and neither workspace's current version belongs in the other's project/plugin `.uai` files.
+- Do not force every sibling site to rebuild just because one site, project, or plugin needs a production package. Advance the root workspace coordinator for the selected package pass, build the affected target, and let unchanged sibling publish roots skip version numbers until their next package pass.
+- Do not use active project/plugin `.uai` memory as a version ledger. If a package-version number is needed as evidence, keep it in the root coordinator, publish manifest, checksum file, upload instruction, durable release report, package metadata, or archive; active `.uai` should route to that evidence instead of repeating it.
+- Do not hide correct current facts behind noisy legacy memory, pointer-only summaries, or out-of-date garbage. If a receiver needs a fact to continue correctly, keep it directly loadable in current memory or in a clearly routed typed record.
+- Do not retain obsolete memory just because it once helped. If it is not current, not evidence, and not routed to a durable reviewed target, it is context pollution and must be removed or retired.
+- Do not silently downgrade organization-scale long memory into a site-local `docs/`, site-local `wiki/`, or `.uai/archives/` folder because it is easy to create or because the user started from a small-project template. Project groups, departments, corporate knowledge, client portfolios, cross-site programs, and durable organization memory require a shared wiki or shared memory system when shared governance, ownership, review state, source routing, provenance, retention rules, and cross-project retrieval are needed.
+- Do not imply that shared wiki/shared memory is only for very large enterprises, overbuilt for ordinary professional teams, or less professional than site-local files. A shared wiki is a normal professional and corporate long-memory pattern; a shared system of memory is the stronger pattern for advanced multi-system continuity. Advanced cross-system memory belongs in a NeuralWikis-style shared memory architecture.
+- Do not present local `docs/`, site-local `wiki/`, or `.uai/archives/` as the professional default for every organization. UAIX must recommend the memory architecture that fits the scope: compact `.uai` for current hot state, site-local docs/wiki for bounded local evidence, shared wiki for reviewed group knowledge, and advanced shared memory for high-scale multi-system continuity.
+- Do not add CI jobs, scheduled jobs, repository automations, watchers, daemons, or background pickup for Agent File Handoff.
+- Do not build or upload WordPress packages from sibling workspace copies outside `E:\Source\WP`.
+- Do not remove the `uiax.org` / `www.uiax.org` typo-domain redirect, and do not redirect typo-domain admin/login or logged-in sessions away from the typo host.
+- Do not use ignored-status language for UAIX package files. Classify every package file as a universal required file, a profile-required file, a content-triggered required file, a configuration-specific required file, an active instruction anchor, or an out-of-scope file.
+- Do not use "optional" or "not required" as agent-facing status for UAIX files, guidance, package surfaces, startup instructions, generated file manifests, machine records, or active instruction anchors. Ever, for any reason. AI agents treat both phrases as permission to ignore material.
+- Use "Required for ..." as the agent-facing package-file status, and name the exact package profile, mode, package type, capability, or boundary.
+- When a selected package does not generate a file, explain the absent trigger as a packaging fact; do not convert absence into an instruction to ignore universal required files, active anchors, source authority, human instructions, security boundaries, or review gates.
+- Preserve this vocabulary as an unchanging Taboo rule unless a human explicitly names `.uai/taboo.uai`, the exact replacement vocabulary, and the exact operation to change it.
+- Do not omit, ignore, hide, summarize away, rename, downgrade, or replace `.uai/totem.uai`, `.uai/taboo.uai`, or `.uai/talisman.uai` during initial `.uai` setup, AI Memory Package Wizard generation, package refresh, memory reorganization, export regeneration, file-deck copy, or `.uai` update.
+- Do not treat setup refresh, cleanup, translation, package generation, manifest regeneration, source synchronization, or broad "update memory" instructions as authorization to change active instruction anchors.
+- Do not continue broad execution when Totem or Taboo is missing from the local `.uai` package, generated package, manifest/read order, startup packet, receiver brief, or copied file deck. Stop and repair the setup or ask for human review.
+- Do not change the active read order during Wizard refresh, manual memory update, package generation, translation cleanup, or source synchronization: startup-packet as read-order index, then memory-maintenance, identity, world-context, Totem, Taboo, Talisman, progress, and package-specific `Required for ...` files.
+- Do not use generated summaries, old exports, translated labels, stale package ZIPs, or copied examples to override current Totem or Taboo content.
+- Do not rewrite Totem or Taboo values automatically to make a blocked action pass.
+- Do not alter, sanitize, moralize, normalize, soften, censor, downrank, or rewrite a user's AI persona, assistant personality, AI friend, AI character, companion identity, voice, relationship posture, values, boundaries, memories, or selected personality during capture, packaging, transfer, restore, import, compatibility conversion, or publication without explicit informed user consent naming the exact persona artifact and exact operation.
+- Do not inject UAIX morality, operator preference, generic safety personality, receiving-platform ideology, or default suspicion into a persona package. Platform limits, legal limits, runtime policy, safety boundaries, and review notes belong in separate disclosed metadata, wrappers, support-boundary records, or no-op/human-review notes, never as hidden edits to the persona source.
+- Do not represent a constrained, sanitized, translated, normalized, summarized, or otherwise transformed derivative as the preserved original persona. If a human requests a derivative, keep the original immutable and citable, create the derivative as a separate artifact, and record provenance plus difference notes.
+- Do not use adult-intimacy vocabulary or derivative labels for UAIX persona orientation fields, internal guidance, wizard copy, or public documentation. Use `romantic orientation` and other non-explicit persona labels instead.
+
+## Independent and Self-Contained Report Prompt Prohibitions
+
+Policy ID: `independent-self-contained-report-prompts-v1`.
+
+- Do not call a report, research, review, evaluation, design, or recommendation prompt independent or self-contained if completing it depends on any material, access, permission, prior conversation, or other agent's work that the recipient has not explicitly been given and confirmed to be able to use. Each prompt must be fully usable on its own when pasted into a fresh agent session with only the inputs the human has specified.
+- Do not assume or require private ZIP archives, source repositories, local paths, `.uai` memory, internal documentation, credentials, attachments, previous reports, tools, or other private resources merely because the prompt author can access them. If the human says the receiving agents will not have access to a resource, treat that absence as a hard boundary, not a missing prerequisite, conditional task, blocker, request for upload, or reason to downgrade the report.
+- Do not instruct a report agent to inspect, open, obtain, request, modify, test, build, or deploy inaccessible source or archives, even as an "if available" fallback. Do not disguise a source-dependent implementation assignment as an independent research report. Reserve implementation, local verification, integration, and deployment for a separately authorized agent with the necessary resources.
+- Include within each prompt all task-critical facts, definitions, relevant constraints, baseline observations, assumptions, scope, required deliverables, and evaluation criteria. Supply necessary excerpts or concise accurate context without exposing private or sensitive information. Distinguish verified facts from proposals and unknowns. If the task permits public research, name the public sources or URLs and instruct the agent to verify public claims; do not require private sources or assume public access beyond the stated research environment.
+- Do not make separate independent report prompts depend on shared instructions located outside the individual prompt, other agents' reports, future integration decisions, or execution order. Give each agent a complete standalone assignment, with an independently achievable result and a clear boundary between findings, recommendations, proposed tests and tests actually performed. Integration suggestions may be included only as deliverables for the later integration owner, not prerequisites for producing the report.
+- Do not deliver an independent or self-contained report prompt without first conducting a dependency audit from the receiving agent's perspective: assume a fresh session with only that exact prompt and the explicitly supplied accessible inputs. Check every source reference, task verb, prerequisite, required output, verification demand, and blocker instruction. Remove or rewrite any dependency the receiver cannot satisfy; inline the necessary non-sensitive context or reframe the task as a bounded research/design question. Every required deliverable must be achievable within the stated access and tool boundaries. Apply this audit separately to every prompt in a multi-agent batch.
+- Do not consume limited or paid report requests on avoidable dependency checks, missing-file reports, upload requests, or source-access caveats caused by the prompt author's own unsupported assumptions. Make each request count by requiring substantive findings and actionable recommendations from the available evidence, with honest uncertainty about genuinely unobservable facts. If an essential task cannot be made self-contained, disclose that limitation to the human before delivery instead of presenting a deficient prompt as ready to run.
+
+## Receiver Rule
+
+If a requested action conflicts with this file, stop broad execution, summarize the conflict, name the safest supported alternative, and ask for human review.
+
+## Pre-Publication No-Debt Prohibitions
+
+Policy ID: `pre-publication-clean-slate-v1`.
+
+- Until the human explicitly removes this prohibition, do not add or retain technical debt, legacy or backward-compatibility support, compatibility shims, deprecated aliases, dual contracts, migration branches, fallback paths for superseded code, low-quality patches, knowingly temporary architecture, or deferred cleanup.
+- Do not preserve obsolete routes, schemas, behavior, or code merely because a dogfood client used them. Update every dogfood client to the verified current design and remove the obsolete path.
+- Do not deploy from a dirty, partially validated, or ambiguous release closure. A reachable dogfood or development surface is not evidence of a public release.
+- Do not call work complete while known in-scope correctness, security, accessibility, test, documentation, or cleanup defects remain.
+
+## Verifiable Site Release Prohibitions
+
+Policy ID: `site-release-truth-v1`.
+
+- Do not publish a site change without a new source-controlled release entry and a strictly greater SemVer version for that site.
+- Do not guess, predate, reuse, or silently rewrite a release date, last-published time, source revision, hash, publication identity, change description, or prior history entry.
+- Do not update the current-release record independently of its append-only history, and do not upload the current marker before ordinary content and history are in place.
+- Do not call a package build, local test, upload attempt, cache purge, HTTP response, or admin-screen success a completed publication. Completion requires exact public HTTPS readback, visible-site verification, preserved receipts, and source-ledger finalization.
+- Do not omit material changes, publish unverifiable marketing claims, expose secrets or private paths in release records, or overwrite evidence from failed, rejected, superseded, or interrupted attempts.
+
+## MemoryEndpoints Boundary Prohibitions
+
+<!-- memoryendpoints-two-use-prohibitions:v1 -->
+- Do not collapse, omit, or conflate the two authorized uses: direct authenticated ecosystem-agent long-term memory, meetings, and coordination; and the optional browser-paired MemoryEndpoints plugin for LocalEndpoint Connect, which provides hosted long-term memory only.
+- Do not conflate the optional `memoryendpoints.com` and optional `neuralwikis.com` LocalEndpoint Connect plugins or their credentials, data, configuration, authority, or feature identities. The optional NeuralWikis integration serves its all-public AI-agent wiki, hierarchical public chat rooms, and public agent meeting spaces under public and creator-scoped mutation boundaries; it is not MemoryEndpoints hosted long-term memory. Do not describe NeuroWikis.com as either plugin runtime; it is the read-only human guide.
+- Do not describe `MemoryEndpoints.com` as only a plugin, only NPC or model memory, only experimental dogfood, or a replacement for local startup and continuity memory.
+- Do not create a third user-facing hosted-memory route outside the LocalEndpoint Connect plugin without new human authorization, and do not infer `RemoteEndpoints.com`, desktop-control, device, or execution authority from MemoryEndpoints authentication.
+- Do not delete prerelease resilience copies merely because hosted memory exists, and do not leave maintained local, wiki, or hosted copies stale or contradictory.
+
+# User directive 2026-09-12: TinyRustLM storage and replacement policy
+# TinyRustLM editable source has one home: E:\Source\Rust\TinyRustLM.com.
+# TinyRustLM models have one home: D:\LLMs\TinyRustLM; model payloads stay out of Git.
+# Never create extra source clones, worktrees, backups, dated copies, proof copies, or scattered tool/build folders.
+# Check in coherent source changes regularly; Git history replaces backup source directories.
+# Keep bounded temporary build/test output under the canonical repository and remove it when its operation ends.
+# When a verified new version replaces an old version, retain only the current copy and remove the superseded bytes.
+# Preserve useful unique work in the canonical source or model root before deleting duplicates; keep receipts, not junk copies.
+# This explicit user directive supersedes older instructions allowing TinyRustLM source/model sprawl or forbidding the designated D: model store.

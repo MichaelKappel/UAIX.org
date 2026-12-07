@@ -1,0 +1,38 @@
+{
+    "release_date":  "2026-07-22",
+    "support_boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+    "safety_boundary":  "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win.",
+    "title":  "UAIX Progressive Agent Access",
+    "status":  "active",
+    "package_version":  "3.198.0",
+    "last_updated_utc":  "2026-07-22T00:00:00Z",
+    "human_page":  "https://uaix.org/en-us/guides/progressive-agent-access/",
+    "tiers":  [
+                  {
+                      "tier":  "minimal_access",
+                      "method":  "GET",
+                      "behavior":  "Return code and public URL only; no mutation."
+                  },
+                  {
+                      "tier":  "get_action_fallback",
+                      "method":  "GET",
+                      "behavior":  "Required for bounded idempotent action fallback configuration with consent and audit controls."
+                  },
+                  {
+                      "tier":  "post_json",
+                      "method":  "POST",
+                      "behavior":  "Preferred L2+ structured endpoint for rich requests, auth, validation, and errors."
+                  },
+                  {
+                      "tier":  "advanced_manifest",
+                      "method":  "GET",
+                      "behavior":  "Resolve schemas, examples, discovery, conformance, and evidence manifests."
+                  },
+                  {
+                      "tier":  "memory_or_handoff",
+                      "method":  "review",
+                      "behavior":  "Move durable claims through Project Handoff, Agent File Handoff, review receipts, and final reports."
+                  }
+              ],
+    "boundary":  "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+}

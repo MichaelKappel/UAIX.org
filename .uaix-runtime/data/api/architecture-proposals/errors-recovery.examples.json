@@ -1,0 +1,222 @@
+{
+  "status": "EXPERIMENTAL/REFERENCE",
+  "schema_id": "urn:uaix:proposal:errors-recovery:0.1.0",
+  "examples": [
+    {
+      "id": "errors-recovery-1",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "condition": "malformed_request",
+        "origin": "protocol",
+        "http_status": 400,
+        "workflow_state": "isolated_noop",
+        "retryable": true,
+        "field_pointer": "",
+        "schema_pointer": "",
+        "actions": [
+          {
+            "action": "correct_field",
+            "preconditions": [
+              "Recheck resource authority and the operation contract."
+            ],
+            "delay_ms": 0
+          }
+        ],
+        "completed_work_refs": []
+      }
+    },
+    {
+      "id": "errors-recovery-2",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "condition": "unsupported_format",
+        "origin": "endpoint",
+        "http_status": 415,
+        "workflow_state": "isolated_noop",
+        "retryable": true,
+        "field_pointer": "",
+        "schema_pointer": "",
+        "actions": [
+          {
+            "action": "negotiate_representation",
+            "preconditions": [
+              "Recheck resource authority and the operation contract."
+            ],
+            "delay_ms": 0
+          }
+        ],
+        "completed_work_refs": []
+      }
+    },
+    {
+      "id": "errors-recovery-3",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "condition": "unavailable_tool",
+        "origin": "endpoint",
+        "http_status": 503,
+        "workflow_state": "isolated_noop",
+        "retryable": true,
+        "field_pointer": "",
+        "schema_pointer": "",
+        "actions": [
+          {
+            "action": "select_authorized_alternative",
+            "preconditions": [
+              "Recheck resource authority and the operation contract."
+            ],
+            "delay_ms": 0
+          }
+        ],
+        "completed_work_refs": []
+      }
+    },
+    {
+      "id": "errors-recovery-4",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "condition": "missing_permission",
+        "origin": "endpoint",
+        "http_status": 403,
+        "workflow_state": "isolated_noop",
+        "retryable": false,
+        "field_pointer": "",
+        "schema_pointer": "",
+        "actions": [
+          {
+            "action": "isolate_and_report",
+            "preconditions": [
+              "Recheck resource authority and the operation contract."
+            ],
+            "delay_ms": 0
+          }
+        ],
+        "completed_work_refs": []
+      }
+    },
+    {
+      "id": "errors-recovery-5",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "condition": "expired_credential",
+        "origin": "endpoint",
+        "http_status": 401,
+        "workflow_state": "isolated_noop",
+        "retryable": true,
+        "field_pointer": "",
+        "schema_pointer": "",
+        "actions": [
+          {
+            "action": "renew_grant",
+            "preconditions": [
+              "Recheck resource authority and the operation contract."
+            ],
+            "delay_ms": 0
+          }
+        ],
+        "completed_work_refs": []
+      }
+    },
+    {
+      "id": "errors-recovery-6",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "condition": "stale_revision",
+        "origin": "endpoint",
+        "http_status": 412,
+        "workflow_state": "isolated_noop",
+        "retryable": true,
+        "field_pointer": "",
+        "schema_pointer": "",
+        "actions": [
+          {
+            "action": "synchronize_revision",
+            "preconditions": [
+              "Recheck resource authority and the operation contract."
+            ],
+            "delay_ms": 0
+          }
+        ],
+        "completed_work_refs": []
+      }
+    },
+    {
+      "id": "errors-recovery-7",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "condition": "exhausted_allocation",
+        "origin": "endpoint",
+        "http_status": 429,
+        "workflow_state": "isolated_noop",
+        "retryable": true,
+        "field_pointer": "",
+        "schema_pointer": "",
+        "actions": [
+          {
+            "action": "wait_for_dependency",
+            "preconditions": [
+              "Recheck resource authority and the operation contract."
+            ],
+            "delay_ms": 0
+          }
+        ],
+        "completed_work_refs": []
+      }
+    },
+    {
+      "id": "errors-recovery-8",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "condition": "dependency_failure",
+        "origin": "endpoint",
+        "http_status": 503,
+        "workflow_state": "isolated_noop",
+        "retryable": true,
+        "field_pointer": "",
+        "schema_pointer": "",
+        "actions": [
+          {
+            "action": "wait_for_dependency",
+            "preconditions": [
+              "Recheck resource authority and the operation contract."
+            ],
+            "delay_ms": 0
+          }
+        ],
+        "completed_work_refs": []
+      }
+    },
+    {
+      "id": "errors-recovery-9",
+      "record": {
+        "proposal_version": "0.1.0",
+        "operation_id": "operation-example",
+        "condition": "unknown_outcome",
+        "origin": "host",
+        "http_status": 504,
+        "workflow_state": "isolated_noop",
+        "retryable": false,
+        "field_pointer": "",
+        "schema_pointer": "",
+        "actions": [
+          {
+            "action": "readback",
+            "preconditions": [
+              "Recheck resource authority and the operation contract."
+            ],
+            "delay_ms": 0
+          }
+        ],
+        "completed_work_refs": []
+      }
+    }
+  ]
+}

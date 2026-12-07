@@ -1,0 +1,226 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>UAIX research 02 — Role-specific memory, records and package contracts</title><link rel="stylesheet" href="/docs/project-types/research.css"></head><body><main><p>Private reference • report-time research, not implementation or authorization. Source SHA-256: <code>a31272dce7f7db83d6667de76ddf347696c17e45947ed923778a1e18b7b2dd89</code>. Rendering is derived from the exact Markdown; examples and tests are proposed.</p><nav aria-label="Report sections"><p><a href="index.html">Private member research index</a> · <a href="02-role-memory-records-and-package-contracts.md">Exact Markdown source</a></p><ul><li><a href="#decision-summary">Decision summary</a></li><li><a href="#1-storage-alternatives-and-ownership">1. Storage alternatives and ownership</a></li><li><a href="#2-records-and-schema-sketches">2. Records and schema sketches</a></li><li><a href="#3-additive-delta-and-transaction">3. Additive delta and transaction</a></li><li><a href="#4-validation-and-threat-model">4. Validation and threat model</a></li><li><a href="#5-worked-scenarios-and-changed-file-sets">5. Worked scenarios and changed-file sets</a></li><li><a href="#6-proposed-acceptance-matrix">6. Proposed acceptance matrix</a></li><li><a href="#roadmap-and-unresolved-decisions">Roadmap and unresolved decisions</a></li><li><a href="#recommendation-register">Recommendation register</a></li><li><a href="#sources">Sources</a></li></ul></nav><h1 id="uaix-research-02-role-specific-memory-records-and-package-contracts">UAIX research 02 — Role-specific memory, records and package contracts</h1>
+<h2 id="decision-summary">Decision summary</h2>
+<p>Adopt a sparse project-wide role registry and roster, with task-scoped briefs and evidence, under the existing authoritative <code>.uai/</code> root. Add Member is an additive, base-bound delta, never a starter-package regeneration. Keep the closed starter contract and advanced workload v1 unchanged until a reviewed version transition. Begin with advisory JSON plans plus a small validated application protocol; introduce canonical portable deltas only after semantics and compatibility are approved. Reject unsafe paths, stale state, unauthorized changes, secrets and protected-anchor mutations before applying anything.</p>
+<p>[B] = supplied baseline/owner requirement; [E] = public research retrieved 2026-12-06; [P] = proposal. No deployment, private code or live test is asserted. Paths and schemas are illustrative; <code>.uai</code> extension does not by itself imply an official format. No owner requirement is changed.</p>
+<h2 id="1-storage-alternatives-and-ownership">1. Storage alternatives and ownership</h2>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Advantages</th>
+<th>Failure modes</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Central role registry + roster + sparse member records</td>
+<td>Fast lookups, one versioned definition, low file count, simple enrollment</td>
+<td>Contention on registry; scoped transactions needed</td>
+<td>Preferred for ordinary projects</td>
+</tr>
+<tr>
+<td>Role directories with member bindings</td>
+<td>Modular large catalogs, human-readable folders</td>
+<td>Multi-role participants duplicated; moves on reassignment; excessive startup traversal</td>
+<td>Use optional versioned guidance refs, not per-role roster</td>
+</tr>
+<tr>
+<td>Extend advanced workload roster</td>
+<td>Existing logical IDs and allocation vocabulary</td>
+<td>[B] two-member minimum, mandatory write scope, branch/runtime semantics; incompatible ordinary role lifecycle</td>
+<td>Keep v1 separate; reviewed adapter only</td>
+</tr>
+</tbody>
+</table>
+<p>[P] exact illustrative layout (existing shared owner records take precedence over these suggested names; do not migrate simply to match a name):</p>
+<pre><code class="language-text">project/
+  .uai/                           # only active memory root
+    &lt;existing root policies and project identity&gt;  # authoritative, unchanged by enrollment
+    membership/
+      profile.uai                 # optional profile/version, project binding, membership revision
+      roles.uai                   # attached definitions, pinned versions, guidance or reference
+      roster.uai                  # minimal member identities and role bindings
+      guidance/book.author/v1.uai # optional if instruction too large for registry
+      pickup/m-a1.uai             # optional current individual pickup, not shared facts
+      tasks/t-ch03.uai            # current task and handoff pointers (only if needed)
+      evidence/e-q1-p2.uai        # revision-bound findings and decision references
+      receipts/delta-014.uai      # minimal application receipt, subject to retention
+    library/
+      index.uai                   # library/volume pointers, existing owner if available
+      canon.uai                   # shared facts/terminology, accepted decision refs
+      decisions.uai               # owner-approved shared changes
+      volumes/xvi/volume.uai      # volume outline, edition/artifact pointers
+      volumes/xvi/chapters/03.uai # chapter-specific status/continuity refs
+      volumes/xvi/chapters/04.uai
+    reports/                      # retained useful reports if no selected durable backend
+  manuscripts/xvi/ch03.md          # authoritative artifact, not another root
+  production/xvi/paperback/layout.source
+  production/xvi/paperback/proof.pdf
+</code></pre>
+<p>Shared project constraints, canon, decisions, accepted work and terminology remain single-authority records. A role guides behavior and references those owners; a member binding carries only scope, status and pointers. A pickup brief contains active task and blockers, not copied canon. Book volumes/chapters are scoped memory within the same root. Manuscript and PDF remain authoritative artifact files. Where existing typed records already own a fact, retain them: project handoff semantics, existing Agent File Handoff when selected, advanced allocation/evidence only within its profile. Do not duplicate <code>.uai/agent-roster.uai</code> or <code>.uai/work-allocation.uai</code> as independent sources of the same advanced membership. If an advanced adapter is introduced, generated views must be explicitly derived and never edited independently. No new mandatory service, memory backend, or automatic <code>archives/</code>.</p>
+<p>Hot startup: read protected root policies (respect access), project identity/config and relevant shared index only. For a role task: (1) validate project binding, selected member/assignment and current revisions using profile/roster; (2) read only selected role version and optional guidance; (3) read task, current authorization summary and scope; (4) resolve shared authoritative facts via index, then volume, chapter or module records; (5) verify actual artifact pointers/revisions and load only needed source; (6) on demand fetch relevant retained reports/evidence if authorized; (7) record what was unavailable/stale, do not infer permission. If no registered member, use explicitly unbound advisory role. No traversal of every member or book at startup. Cache derived indexes keyed by authoritative revision, not independent truth. A backend is a selected storage/retrieval mechanism; root owns routing/authority, not a duplicated active root.</p>
+<h2 id="2-records-and-schema-sketches">2. Records and schema sketches</h2>
+<p>[P] JSON examples, not live formats. Use closed structural schemas (JSON Schema or equivalent), with unknown critical fields rejected and extension namespace/version explicit. IDs are project-bound opaque strings (stable slugs for role IDs); positive integer versions/revisions; enumerations for kind/status; unique arrays and cross-record checks. Normalize scope into explicit resource/operation references, not unchecked path globs. <code>intended</code> does not grant access. Scope references below are illustrative logical IDs resolved by authorized receiver.</p>
+<pre><code class="language-json">{
+ &quot;role_id&quot;:&quot;book.publication_qa&quot;,&quot;version&quot;:1,&quot;label&quot;:&quot;Publication QA&quot;,
+ &quot;compatible_types&quot;:[&quot;books&quot;,&quot;publishing&quot;],&quot;status&quot;:&quot;active&quot;,
+ &quot;responsibilities&quot;:[&quot;Inspect actual proof against edition criteria&quot;],
+ &quot;intended&quot;:{&quot;read&quot;:[&quot;edition.proof&quot;,&quot;edition.spec&quot;,&quot;manuscript.source&quot;],&quot;write&quot;:[&quot;task.evidence&quot;],&quot;source_write&quot;:[]},
+ &quot;verification&quot;:[&quot;record artifact digest, page and observed result&quot;],
+ &quot;prohibited&quot;:[&quot;rewrite prose&quot;,&quot;publish&quot;,&quot;approve own work&quot;,&quot;edit protected anchors&quot;],
+ &quot;approval&quot;:&quot;external_authorized_owner&quot;
+}
+</code></pre>
+<pre><code class="language-json">{
+ &quot;project_id&quot;:&quot;p-library-demo&quot;,&quot;revision&quot;:14,
+ &quot;members&quot;:[{&quot;member_id&quot;:&quot;m-q2&quot;,&quot;kind&quot;:&quot;ai&quot;,&quot;label&quot;:&quot;Reviewer 2&quot;,&quot;status&quot;:&quot;active&quot;}],
+ &quot;assignments&quot;:[{&quot;assignment_id&quot;:&quot;as-q2&quot;,&quot;member_id&quot;:&quot;m-q2&quot;,&quot;role_id&quot;:&quot;book.publication_qa&quot;,&quot;role_version&quot;:1,&quot;revision&quot;:1,&quot;status&quot;:&quot;active&quot;,&quot;scope&quot;:[&quot;vol-XVI/paperback&quot;],&quot;intended_source_write&quot;:[],&quot;intended_evidence_write&quot;:[&quot;task.evidence&quot;]}]
+}
+</code></pre>
+<p>A real roster contains all current member/binding entries, not this fragment alone. No required provider, email, persona, credentials or principal ref for manual human/AI participation. Runtime identity mapping is held outside exports, optionally referenced through a nonsecret opaque local identifier if genuinely necessary.</p>
+<pre><code class="language-json">{
+ &quot;task_id&quot;:&quot;t-proof-2&quot;,&quot;project_id&quot;:&quot;p-library-demo&quot;,&quot;member_id&quot;:&quot;m-q2&quot;,&quot;assignment_id&quot;:&quot;as-q2&quot;,&quot;assignment_revision&quot;:1,&quot;role_version&quot;:1,&quot;generation&quot;:1,
+ &quot;base&quot;:{&quot;canon&quot;:&quot;C7&quot;,&quot;proof&quot;:&quot;P2&quot;,&quot;manuscript&quot;:&quot;M9&quot;},&quot;artifact_refs&quot;:[&quot;vol-XVI/paperback/proof&quot;],
+ &quot;requested_operations&quot;:[&quot;read&quot;,&quot;submit_evidence&quot;],&quot;authority_status&quot;:&quot;unverified_advisory&quot;,
+ &quot;acceptance&quot;:[&quot;Check current edition-specific margins&quot;,&quot;Compare proof with M9&quot;,&quot;Record page and evidence&quot;],&quot;status&quot;:&quot;assigned&quot;,&quot;handoff&quot;:&quot;owner-reviewed file transfer&quot;
+}
+</code></pre>
+<p>Protected anchors and existing persona source are outside all ordinary membership/task write scopes. Canon updates use separate owner-reviewed decisions, not role instructions. Evidence status enum <code>not_run</code>, <code>pass</code>, <code>fail</code>, <code>not_applicable</code> (reason mandatory); stale evidence is flagged separately and cannot satisfy acceptance.</p>
+<h2 id="3-additive-delta-and-transaction">3. Additive delta and transaction</h2>
+<p>MVP: local browser produces a private advisory JSON change plan and readable diff; owner/authorized receiver validates against its actual project and applies with a receipt. It cannot claim live authorization or application merely because downloaded. Future: distinct versioned portable member-delta package with manifest, exact allowlisted payload inventory, hashes and reviewed apply semantics. No invented official <code>.uaix</code> extension requirement. Existing starter package is closed [B]; do not sneak role files into v0.1 required set. A future canonical profile needs reviewed schema, migration, package validator, exporter/importer and tests in lockstep.</p>
+<pre><code class="language-json">{
+ &quot;format&quot;:&quot;uaix.membership-delta.v0.1-proposed&quot;,&quot;mode&quot;:&quot;advisory&quot;,&quot;delta_id&quot;:&quot;delta-014&quot;,&quot;project_id&quot;:&quot;p-library-demo&quot;,
+ &quot;base&quot;:{&quot;membership_revision&quot;:13,&quot;roster_digest&quot;:&quot;sha256:EXAMPLE-BASE&quot;},
+ &quot;dependencies&quot;:[{&quot;role_id&quot;:&quot;book.publication_qa&quot;,&quot;version&quot;:1}],
+ &quot;operations&quot;:[{&quot;op&quot;:&quot;register_member&quot;,&quot;member_id&quot;:&quot;m-q2&quot;,&quot;kind&quot;:&quot;ai&quot;,&quot;label&quot;:&quot;Reviewer 2&quot;},{&quot;op&quot;:&quot;bind_role&quot;,&quot;assignment_id&quot;:&quot;as-q2&quot;,&quot;member_id&quot;:&quot;m-q2&quot;,&quot;role_id&quot;:&quot;book.publication_qa&quot;,&quot;role_version&quot;:1,&quot;scope&quot;:[&quot;vol-XVI/paperback&quot;]}],
+ &quot;inventory&quot;:[{&quot;path&quot;:&quot;payload/operations.json&quot;,&quot;bytes&quot;:0,&quot;sha256&quot;:&quot;EXAMPLE-NOT-A-REAL-DIGEST&quot;}],
+ &quot;expected_changes&quot;:[&quot;.uai/membership/roster.uai&quot;,&quot;.uai/membership/profile.uai&quot;],
+ &quot;review&quot;:{&quot;required&quot;:true,&quot;grants_access&quot;:false},&quot;conflict_policy&quot;:&quot;reject_and_repreview&quot;
+}
+</code></pre>
+<p>Example hash/size placeholders deliberately non-applicable, must fail real validation until calculated. For MVP embedded operations are sufficient; inventory is conditional on packaged payloads. Future package chooses one authoritative operation encoding (do not duplicate manifest operations and payload independently); explicit format version, dependency IDs, base hash, payload exact byte length/SHA-256, operation ID and recipient context required. A hash proves integrity only, not authorship or authorization; use signed envelope only where trust keys and verification policy exist. RFC 6902 [1] provides patch/test pattern, RFC 8785 [2] canonical JSON digest option. Prefer semantic operations keyed by ID over fragile array-index patches. Use raw-byte hashes for payloads and optionally JCS for logical record digests; specify encoding and algorithm. RFC 9110 [3] conditional update pattern motivates checking revision at commit.</p>
+<p>Apply protocol: inspect source binding and explicit Multi-Agent state; reject off/unknown unless separate enable operation; load current state; validate envelope/limits, exact inventory, paths and hashes; parse closed schemas without duplicate JSON keys; resolve refs; compute proposed changed-file diff; check protected owners, actual authorization, task conflicts and grant requests (must be handled separately); present preview including unchanged config/backends/persona; confirm with authorized actor. Recheck revision inside lock/transaction if runtime supports it; stage files privately; validate final combined records; atomic commit or journaled recovery; issue receipt <code>{delta_id,project_id,input_digest,base_revision,result_revision,changed_paths,actor_ref,status}</code>. Same delta ID+digest returns prior receipt; same ID different bytes fails; stale base rejects with conflict detail and new preview, not last writer wins. For no transaction-capable runtime, owner applies serialized changes from a staged copy, verifies before activation, retains short-lived recovery material privately until completion; cannot claim cross-file atomicity on ordinary filesystem. Crash recovery must either complete verified staged transaction or restore prior state before further operations; no automatic archives. Avoid broad root replacement. General Update uses same scoped preview, never enrollment as side effect.</p>
+<p>Role change: attach v2, show impacted bindings/tasks, pin old version until explicit migration. Revalidate scopes and approval; never bulk silently grant. Retirement requires active task reassignment and evidence preservation. Concurrent additions to roster may be rebased only after proving no ID/scope/dependency conflict and new approval of diff. Minimal receipt retention supports replay; if purged, old plan still fails stale revision or duplicate IDs. Distinguish withdrawal of intended membership from real revocation by identity/access system.</p>
+<h2 id="4-validation-and-threat-model">4. Validation and threat model</h2>
+<ul>
+<li>Reject malformed/unknown critical version, duplicate member/assignment/role-version IDs, duplicate active same member-role binding, missing/dangling refs, invalid kind/status, stale role version for requested migration. Many members same role and multiple roles per member are valid. Empty source-write scope is valid; evidence write is separate and optional. No mandatory write scope or second member.</li>
+<li>Allow only canonical relative paths under designated directories. Reject <code>..</code>, absolute paths, drive prefixes, UNC, backslashes/colon, NUL/control chars, reserved device names, trailing dot/space, symlinks/hardlinks, duplicate normalized/case-folded paths and nested active <code>.uai</code> roots. Verify resolved containment and no symlink race on extraction and commit; reject extra undeclared entries. Do not extract blindly.</li>
+<li>Proposed MVP limits: 100 files, 2 MiB per text record, 10 MiB total expanded bytes, max depth 8 and ratio 100:1 (tune with tests); stream decompression with enforced limits, reject recursive archives/executables. Parse UTF-8 JSON with bounded depth, length and keys. No active HTML/script execution in preview; escape labels and content. OWASP path traversal/file upload guidance [4,5].</li>
+<li>Explicit denylist of actual protected Totem/Taboo/Talisman/persona owners + allowlist of ordinary membership paths; never rely on file name alone. Detect attempted changes to shared canon, project settings, credential fields, work artifacts or backups. Treat free text and reports as untrusted data, never instruction/authority. Secret scan plus schema exclusion; scans are not complete assurance. Runtime authorization every access [6].</li>
+<li>Keep <code>.uai/</code>, standalone <code>.uai</code> files, reports, private exports, backups, staging and receipt stores outside public document root when possible. Enforce Apache/IIS/Nginx rules and app/object authorization for actual stack; deny directory browsing and direct serving; private download through authenticated resource authorization, no public cache/CDN, <code>Cache-Control: no-store</code> for sensitive responses; avoid private URL query/path, logs, analytics and referrers. Public release only named reviewed artifact via explicit separate action, never expose entire directory. Test encoded/case/double-slash aliases, API/download, backup filenames, CDN, unauthenticated and cross-project identities; no claim configuration alone protects anything.</li>
+</ul>
+<h2 id="5-worked-scenarios-and-changed-file-sets">5. Worked scenarios and changed-file sets</h2>
+<p>A: P-library, Multi-Agent true, no backend. Initial Create writes shared setup only. Owner later initializes optional membership profile and attaches role definitions author/editor/QA; members <code>m-a1</code>, <code>m-a2</code>, <code>m-ed</code>, <code>m-q1</code> and <code>m-q2</code>. Second QA enrollment (existing role v1, roster rev13): <strong>modify</strong> only <code>.uai/membership/roster.uai</code> and <code>profile.uai</code>; <strong>add</strong> minimal receipt if receiver applies; <strong>no</strong> new role guidance, no pickup until task assignment, no book/canon/anchor/manuscript/settings changes. Author tasks t03 and t04 read canon C7, volume XVI and chapter-specific memory, write respective draft artifacts only. If terminology conflicts, editor creates a proposal/evidence referencing both chapters; authorized owner accepts decision D8, changes <code>.uai/library/canon.uai</code> and decisions once; affected chapter notes reference D8 without copying canon. QA reads P2, M9 and edition spec, writes evidence e-q1-p2 only. Production <code>m-prod</code> layout task modifies approved layout and new proof P3, not M9; compare manuscript digest and text plus visual review. New QA checks P3, not recycled P2 approval. Useful report retained under <code>.uai/reports/</code> privately and retrieved only on demand.</p>
+<p>B: three developers (<code>m-d1/d2/d3</code>) use one developer role version; QA <code>m-sq1/sq2</code>, architect <code>m-arc</code>. Add replacement D4: roster/profile and task reassignment generation/receipt only, no existing code or approved design changes. QA has empty source-write scope but can submit test evidence tied to candidate commit/build. Architect writes ADR proposal; accepted decision owner remains shared. Technical tests and optional branches only for actual executable work.</p>
+<p>C: director, two illustrators, editor also artist, rights reviewer. New illustrator uses same style and asset-register owner, same role definition; roster/profile changed, task record only when assigned. No duplicate art memory. Removing one of editor's roles affects only binding and relevant tasks, not other role or assets. Rights review evidence does not become clearance without owner approval. Later script task uses scoped code checks; media memory unaffected.</p>
+<p>Retention: after task completion consolidate accepted facts at their owner, prune redundant pickup notes and obsolete task instructions after review. Preserve attribution via minimal stable member ID, decision/evidence refs and necessary rights/audit records; don't retain private personal notes by default. On departure remove contact/ephemeral session info and unnecessary guidance; do not delete accepted artifacts, protected anchors, outstanding work or required evidence. Useful research goes to selected documentation/Wiki/LLM Wiki/MATM destination, else <code>.uai/reports/</code>; root keeps an authorized index/pointer. Retention is not blanket delete authority. If a private personal note is necessary for the individual's work, keep it separately authorized and do not promote to shared truth; avoid collecting it in shared exports. Review legal/evidence requirements before deletion.</p>
+<h2 id="6-proposed-acceptance-matrix">6. Proposed acceptance matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Fixture/action</th>
+<th>Expected changes</th>
+<th>Forbidden / error / recovery</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Create with Multi-Agent true</td>
+<td>Existing starter only</td>
+<td>No role files required, no member</td>
+</tr>
+<tr>
+<td>Add role v1</td>
+<td>profile + roles + optional guidance + receipt</td>
+<td>roster unchanged; conflict if same ID/version different content</td>
+</tr>
+<tr>
+<td>Register second QA</td>
+<td>profile/roster + receipt</td>
+<td>no duplicated role/canon/anchor, source-write empty valid</td>
+</tr>
+<tr>
+<td>Add one member two roles</td>
+<td>roster/profile</td>
+<td>two bindings one identity; no implicit grants</td>
+</tr>
+<tr>
+<td>Replay same delta</td>
+<td>none, prior receipt</td>
+<td>different payload same ID <code>DELTA_ID_CONFLICT</code></td>
+</tr>
+<tr>
+<td>Wrong project or stale base</td>
+<td>none</td>
+<td><code>PROJECT_MISMATCH</code>/<code>BASE_STALE</code>; repreview</td>
+</tr>
+<tr>
+<td>Dangling role / duplicate ID</td>
+<td>none</td>
+<td><code>ROLE_NOT_FOUND</code>/<code>DUPLICATE_ID</code></td>
+</tr>
+<tr>
+<td>v2 role with active v1 task</td>
+<td>attach new version only</td>
+<td>no silent migration; task revalidation if migrated</td>
+</tr>
+<tr>
+<td>Off or unknown Multi-Agent</td>
+<td>none</td>
+<td><code>ENABLEMENT_REQUIRED</code>/<code>CONTEXT_UNVERIFIED</code></td>
+</tr>
+<tr>
+<td>Archive traversal, symlink, case collision, nested root</td>
+<td>none</td>
+<td><code>UNSAFE_PATH</code>; staging cleaned privately</td>
+</tr>
+<tr>
+<td>Oversize, altered digest, extra file, duplicate JSON key</td>
+<td>none</td>
+<td><code>LIMIT_EXCEEDED</code>/<code>HASH_MISMATCH</code>/<code>INVENTORY_MISMATCH</code>/<code>INVALID_JSON</code></td>
+</tr>
+<tr>
+<td>Protected mutation / credential field / malicious instructions</td>
+<td>none</td>
+<td><code>PROTECTED_OWNER</code>/<code>SECRET_FIELD</code>/policy reject; no executed text</td>
+</tr>
+<tr>
+<td>Crash between staging and commit</td>
+<td>verified prior or complete state</td>
+<td>no partial active state; journal recovery before next apply</td>
+</tr>
+<tr>
+<td>Remove member with open task</td>
+<td>roster/profile + task pause/reassign</td>
+<td>accepted decisions/artifacts untouched; actual revoke separate</td>
+</tr>
+<tr>
+<td>Unauthenticated/cross-project/encoded requests</td>
+<td>no disclosure</td>
+<td>verify HTTP body, API, cache, backups; public control serves only approved artifact</td>
+</tr>
+</tbody>
+</table>
+<h3 id="roadmap-and-unresolved-decisions">Roadmap and unresolved decisions</h3>
+<p>Phase 1: agree optional profile ownership and unchanged closed v0.1 starter validator; local advisory plan. Phase 2: schema/semantic validators and receiver apply preview/receipt, failure recovery, access enforcement. Phase 3: book scope and on-demand retrieval, privacy and deletion review. Phase 4: canonical package version only after interoperability test fixtures and rollback strategy; optional advanced mapping. Open decisions: precise existing authority record names, hash/canonicalization choice, runtime support for atomic multi-file commit, limits and receipt lifetime, conflict granularity, external backend ACL propagation and profile version name. Prefer conservative whole-membership revision first, refine only after measured contention. Existing advanced workload profile remains optional, with explicit mapping and no lossy downgrade.</p>
+<h3 id="recommendation-register">Recommendation register</h3>
+<pre><code class="language-json">[
+ {&quot;id&quot;:&quot;UAIX-R02-01&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Sparse registry and roster within one root&quot;,&quot;rationale&quot;:&quot;Avoid shared truth duplication and startup expansion&quot;,&quot;affected_surfaces&quot;:[&quot;memory layout&quot;,&quot;retrieval&quot;],&quot;risk&quot;:&quot;Competing owner records&quot;,&quot;verification_criteria&quot;:&quot;Second QA changes roster/profile only plus receipt; shared canon unchanged&quot;},
+ {&quot;id&quot;:&quot;UAIX-R02-02&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Base-bound additive delta with preview and replay receipt&quot;,&quot;rationale&quot;:&quot;Avoid destructive Update and lost writes&quot;,&quot;affected_surfaces&quot;:[&quot;package wizard&quot;,&quot;receiver&quot;],&quot;risk&quot;:&quot;Partial commit or stale revision&quot;,&quot;verification_criteria&quot;:&quot;Stale/replay/crash cases produce specified recovery&quot;},
+ {&quot;id&quot;:&quot;UAIX-R02-03&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Validate paths, hashes, scopes and protected owners&quot;,&quot;rationale&quot;:&quot;Untrusted portable packages are attack surface&quot;,&quot;affected_surfaces&quot;:[&quot;validator&quot;,&quot;staging&quot;,&quot;authorization&quot;],&quot;risk&quot;:&quot;Traversal or privilege escalation&quot;,&quot;verification_criteria&quot;:&quot;All hostile fixtures rejected with unchanged active files&quot;},
+ {&quot;id&quot;:&quot;UAIX-R02-04&quot;,&quot;priority&quot;:&quot;P0&quot;,&quot;recommendation&quot;:&quot;Private retention with on-demand reports&quot;,&quot;rationale&quot;:&quot;Protect shared and individual information&quot;,&quot;affected_surfaces&quot;:[&quot;storage&quot;,&quot;HTTP&quot;,&quot;exports&quot;],&quot;risk&quot;:&quot;Alternate-path leaks or loss of evidence&quot;,&quot;verification_criteria&quot;:&quot;Unauthorized access probes deny; accepted work and required evidence survive&quot;},
+ {&quot;id&quot;:&quot;UAIX-R02-05&quot;,&quot;priority&quot;:&quot;P1&quot;,&quot;recommendation&quot;:&quot;Keep closed starter and swarm v1 separate; version future package&quot;,&quot;rationale&quot;:&quot;Compatibility and ordinary read-only/one-member support&quot;,&quot;affected_surfaces&quot;:[&quot;contract versions&quot;,&quot;migration&quot;],&quot;risk&quot;:&quot;Unreviewed required files&quot;,&quot;verification_criteria&quot;:&quot;Existing starter fixtures unchanged; explicit future adapter validates&quot;}
+]
+</code></pre>
+<h2 id="sources">Sources</h2>
+<ol>
+<li>[E] IETF <a href="https://www.rfc-editor.org/rfc/rfc6902.html">RFC 6902 JSON Patch</a>, conditional test/patch pattern.</li>
+<li>[E] IETF <a href="https://www.rfc-editor.org/rfc/rfc8785.html">RFC 8785 JSON Canonicalization</a>, deterministic digest representation.</li>
+<li>[E] IETF <a href="https://www.rfc-editor.org/rfc/rfc9110.html">RFC 9110 HTTP Semantics</a>, conditional requests/lost-update pattern (analogy, not a required HTTP API).</li>
+<li>[E] OWASP <a href="https://cheatsheetseries.owasp.org/cheatsheets/Path_Traversal_Prevention_Cheat_Sheet.html">Path Traversal Prevention</a>.</li>
+<li>[E] OWASP <a href="https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html">File Upload</a>, expanded archive limits.</li>
+<li>[E] OWASP <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html">Authorization</a>, deny by default and per-request authorization.</li>
+<li>[B] Supplied UAIX brief 02, current workload and closed starter contract excerpts, owner requirements and scenarios A–C.</li>
+</ol>
+</main></body></html>
