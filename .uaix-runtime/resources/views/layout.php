@@ -217,7 +217,7 @@ $renderItems = static function (
         </div>
         <div class="site-footer__columns">
             <div class="site-footer__column"><h2><?= $escape($t('Core Record')) ?></h2><?php $renderItems(array_slice($navigation->group('primary'), 0, 8)); ?></div>
-            <div class="site-footer__column"><h2><?= $escape($t('Governance and About')) ?></h2><?php $renderItems($navigation->group('footer')); ?></div>
+            <div class="site-footer__column"><h2><?= $escape($t('Governance and About')) ?></h2><?php $renderItems($navigation->group('footer')); ?><p><a href="<?= $escape($url('governance/source-and-contributions')) ?>"><?= $escape((['en-US' => 'Source and Contributions', 'fr-FR' => 'Code source et contributions', 'es-ES' => 'Código fuente y contribuciones', 'zh-CN' => '源代码与贡献'])[$locale->tag] ?? 'Source and Contributions') ?></a></p></div>
             <div class="site-footer__column">
                 <h2><?= $escape($t('Public interfaces')) ?></h2>
                 <ul>
@@ -234,7 +234,7 @@ $renderItems = static function (
             </div>
         </div>
     </div>
-    <div class="site-footer__meta"><div class="uaix-container site-footer__meta-inner"><p><?= $escape($t('UAIX is the public standards and publication site for UAI and the current UAI-1 release.')) ?></p><p>Native PHP publication · deployment 2026.12.06.26 · <a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/agent-discovery.html" lang="en">Agent discovery (English)</a> · <a href="/docs/project-types/authoritative-answers.html" lang="en">Authoritative answers (English)</a></p></div></div>
+    <div class="site-footer__meta"><div class="uaix-container site-footer__meta-inner"><p><?= $escape($t('UAIX is the public standards and publication site for UAI and the current UAI-1 release.')) ?></p><p>Native PHP publication · deployment <?= $escape((string) ($site['deployment_version'] ?? '2026.12.06.50')) ?> · <a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/agent-discovery.html" lang="en">Agent discovery (English)</a> · <a href="/docs/project-types/authoritative-answers.html" lang="en">Authoritative answers (English)</a></p></div></div>
 </footer>
 <script src="/assets/js/navigation.js?v=<?= $escape((string) ($site['navigation_asset_version'] ?? '')) ?>" defer></script>
 </body>

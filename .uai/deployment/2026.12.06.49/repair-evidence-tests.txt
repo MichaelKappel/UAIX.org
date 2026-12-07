@@ -1,0 +1,33 @@
+PASS degraded candidate rejected
+PASS hand-authored expected candidate accepted
+PASS summary only rejected
+PASS changed report same filename rejected
+PASS missing source section rejected
+PASS broken owner backlink rejected
+PASS protected overwrite rejected
+PASS configuration reset rejected
+PASS stale continuation rejected
+PASS startup cannot locate owner rejected
+PASS stale progress rejected
+PASS returned vs persisted mismatch rejected
+PASS missing source rejected
+PASS unselected archive rejected
+PASS explicit disabled Loops preserved
+PASS silent continuation with Loops off rejected
+PASS fresh Git checkout satisfies fixture evidence checks
+PASS fresh checkout remains unchanged
+PASS public verification guide digest matches contract
+PASS repair guide links completion checks
+PASS completion semantics visible in plain text
+PASS /agent-discovery.json repair evidence discovery parity
+PASS /visitor-ai-digest.json repair evidence discovery parity
+PASS /uaix-release.json repair evidence discovery parity
+PASS /.well-known/uaix.json repair evidence discovery parity
+PASS /.well-known/ai-agent.json repair evidence discovery parity
+PASS /.well-known/uai.json repair evidence discovery parity
+PASS /.well-known/uaix-agent-access.json repair evidence discovery parity
+PASS GET private fixture denied
+PASS HEAD private fixture denied
+PASS GET private fixture denied
+PASS HEAD private fixture denied
+TOTAL 32

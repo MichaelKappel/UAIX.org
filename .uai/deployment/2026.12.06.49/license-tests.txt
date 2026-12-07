@@ -1,0 +1,36 @@
+PASS /LICENSE.txt exact served file and content type
+PASS /NOTICE.txt exact served file and content type
+PASS /license-policy.json exact served file and content type
+PASS output permission
+PASS source contribution and platform restrictions
+PASS legacy rights and interoperability
+PASS URL-only unchanged
+PASS already-public source /assets/js/ai-memory-setup-url-builder.js
+PASS already-public source /assets/js/memory-wizard/controller.js
+PASS already-public source /assets/js/memory-wizard/renderer.js
+PASS en-us localized governance and rights links
+PASS fr-fr localized governance and rights links
+PASS es-es localized governance and rights links
+PASS zh-cn localized governance and rights links
+PASS native readiness after content regeneration
+PASS GET private path denied /.uai/deployment/2026.12.06.49/ua49_edit.py
+PASS HEAD private path denied /.uai/deployment/2026.12.06.49/ua49_edit.py
+PASS GET private path denied /.uaix-runtime/content/runtime/manifest.json
+PASS HEAD private path denied /.uaix-runtime/content/runtime/manifest.json
+PASS GET private path denied /UAIX.org-v2026.12.06.49-root-deployment.zip
+PASS HEAD private path denied /UAIX.org-v2026.12.06.49-root-deployment.zip
+PASS create actual served guidance hash
+PASS add-agent-type actual served guidance hash
+PASS add-project-type actual served guidance hash
+PASS update actual served guidance hash
+PASS restore-from-handoff actual served guidance hash
+PASS reinforce-and-clean-for-pre-handoff actual served guidance hash
+PASS totem protected bytes unchanged
+PASS taboo protected bytes unchanged
+PASS talisman protected bytes unchanged
+PASS downloads/ unchanged 38 files
+PASS spec/ unchanged 9 files
+PASS schemas/ unchanged 60 files
+PASS examples/ unchanged 98 files
+PASS assets/agent-setup-guidance/ unchanged 19 files
+PASS all runtime record/index fingerprints 833

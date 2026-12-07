@@ -1,0 +1,58 @@
+PASS create independent process URL/full-prompt retrieval and public selection parity
+PASS create original URL preserved and private input absent
+PASS create explicit feature states in optional prompt
+PASS add-agent-type independent process URL/full-prompt retrieval and public selection parity
+PASS add-agent-type original URL preserved and private input absent
+PASS add-project-type independent process URL/full-prompt retrieval and public selection parity
+PASS add-project-type original URL preserved and private input absent
+PASS update independent process URL/full-prompt retrieval and public selection parity
+PASS update original URL preserved and private input absent
+PASS restore-from-handoff independent process URL/full-prompt retrieval and public selection parity
+PASS restore-from-handoff original URL preserved and private input absent
+PASS reinforce-and-clean-for-pre-handoff independent process URL/full-prompt retrieval and public selection parity
+PASS reinforce-and-clean-for-pre-handoff original URL preserved and private input absent
+PASS create-configured independent process URL/full-prompt retrieval and public selection parity
+PASS create-configured original URL preserved and private input absent
+PASS create-configured explicit feature states in optional prompt
+PASS add-agent-catalog independent process URL/full-prompt retrieval and public selection parity
+PASS add-agent-catalog original URL preserved and private input absent
+PASS add-agent-custom independent process URL/full-prompt retrieval and public selection parity
+PASS add-agent-custom original URL preserved and private input absent
+PASS add-project-custom independent process URL/full-prompt retrieval and public selection parity
+PASS add-project-custom original URL preserved and private input absent
+PASS update-specific independent process URL/full-prompt retrieval and public selection parity
+PASS update-specific original URL preserved and private input absent
+PASS loops=1&loops=0 rejected, no private data reflected in digest
+PASS loops%5B%5D=1 rejected, no private data reflected in digest
+PASS project=book,book rejected, no private data reflected in digest
+PASS project=missing rejected, no private data reflected in digest
+PASS code=no rejected, no private data reflected in digest
+PASS persona-safety-overlay=1 rejected, no private data reflected in digest
+PASS memory=PRIVATE_SENTINEL rejected, no private data reflected in digest
+PASS loops=bad rejected, no private data reflected in digest
+PASS project=book&code=bad rejected, no private data reflected in digest
+PASS en-us visible no-JS configuration parity
+PASS fr-fr visible no-JS configuration parity
+PASS es-es visible no-JS configuration parity
+PASS zh-cn visible no-JS configuration parity
+PASS homepage image destination promise preserved
+PASS GET denied by actual local Apache /.uai/totem.uai
+PASS HEAD denied by actual local Apache /.uai/totem.uai
+PASS GET denied by actual local Apache /.uai/exports/manifest.json
+PASS HEAD denied by actual local Apache /.uai/exports/manifest.json
+PASS GET denied by actual local Apache /.uaix-runtime/DEPLOYMENT-MANIFEST.json
+PASS HEAD denied by actual local Apache /.uaix-runtime/DEPLOYMENT-MANIFEST.json
+PASS GET denied by actual local Apache /docs/project-types/reports/agent-memory-setup-research.md
+PASS HEAD denied by actual local Apache /docs/project-types/reports/agent-memory-setup-research.md
+PASS GET denied by actual local Apache /.uai/deployment/2026.12.06.48/synthetic-generated-cases.json
+PASS HEAD denied by actual local Apache /.uai/deployment/2026.12.06.48/synthetic-generated-cases.json
+PASS GET denied by actual local Apache /%2euai/totem.uai
+PASS HEAD denied by actual local Apache /%2euai/totem.uai
+PASS /agent-discovery.json exact agent-entry mirror
+PASS /visitor-ai-digest.json exact agent-entry mirror
+PASS /uaix-release.json exact agent-entry mirror
+PASS /.well-known/uaix.json exact agent-entry mirror
+PASS /.well-known/ai-agent.json exact agent-entry mirror
+PASS /.well-known/uai.json exact agent-entry mirror
+PASS /.well-known/uaix-agent-access.json exact agent-entry mirror
+TOTAL 57

@@ -25,6 +25,7 @@ DirectoryIndex index.php
     # private roots are denied so a partial extraction cannot expose source.
     RewriteRule ^(?:\.uaix-runtime|app|bootstrap|config|content|data|resources|var)(?:/|$) - [R=404,L,NC]
     RewriteRule (^|/)UAIX\.org-.*\.zip(?:\.sha256)?(?:/|$) - [F,L,NC]
+    RewriteRule (^|/)UAIX-source-review-candidate-.*\.zip(?:\.sha256)?(?:/|$) - [F,L,NC]
     RewriteRule ^(?:DEPLOYMENT-MANIFEST\.json|UAIX-NoWordPress-v[0-9]+\.[0-9]+\.[0-9]+-root-deployable(?:\.manifest\.json|\.zip(?:\.sha256)?))$ - [R=404,L,NC]
     RewriteRule (?:^|/)\.(?!well-known(?:/|$)) - [R=404,L,NC]
 

@@ -1,0 +1,51 @@
+PASS en-us six operations
+PASS en-us one URL and one prompt action
+PASS en-us discovery and loops defaults
+PASS fr-fr six operations
+PASS fr-fr one URL and one prompt action
+PASS fr-fr discovery and loops defaults
+PASS es-es six operations
+PASS es-es one URL and one prompt action
+PASS es-es discovery and loops defaults
+PASS zh-cn six operations
+PASS zh-cn one URL and one prompt action
+PASS zh-cn discovery and loops defaults
+PASS server rendered URL selection ?loops=1
+PASS server rendered URL selection ?memory=docs-folder&multi-agent=1&loops=0&project=book&code=no
+PASS server rendered URL selection ?project=book&code=no&loops=0
+PASS server rendered URL selection ?loops=bad&project=bad&private=SECRET
+PASS create visible URL and full prompt
+PASS create copy URL only
+PASS create copy full prompt
+PASS add-agent-type visible URL and full prompt
+PASS add-agent-type copy URL only
+PASS add-agent-type copy full prompt
+PASS add-agent-type direct guidance available
+PASS add-project-type visible URL and full prompt
+PASS add-project-type copy URL only
+PASS add-project-type copy full prompt
+PASS add-project-type direct guidance available
+PASS update visible URL and full prompt
+PASS update copy URL only
+PASS update copy full prompt
+PASS update direct guidance available
+PASS restore-from-handoff visible URL and full prompt
+PASS restore-from-handoff copy URL only
+PASS restore-from-handoff copy full prompt
+PASS restore-from-handoff handoff-only controls and guidance
+PASS restore-from-handoff direct guidance available
+PASS reinforce-and-clean-for-pre-handoff visible URL and full prompt
+PASS reinforce-and-clean-for-pre-handoff copy URL only
+PASS reinforce-and-clean-for-pre-handoff copy full prompt
+PASS reinforce-and-clean-for-pre-handoff handoff-only controls and guidance
+PASS reinforce-and-clean-for-pre-handoff direct guidance available
+PASS default URL loops on
+PASS changed create options encoded
+PASS catalog role encoded; target stays private
+PASS custom role not in URL
+PASS add project public type encoded
+PASS custom description remains private
+PASS update notes remain private
+PASS no page script errors
+PASS direct builder operation restore-from-handoff
+PASS direct builder operation reinforce-and-clean-for-pre-handoff

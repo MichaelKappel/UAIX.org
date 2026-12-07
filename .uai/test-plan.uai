@@ -208,3 +208,17 @@ The advanced roster uses project-aware advisory type options and templates, with
 ## Wizard live preview and draft downloads
 
 Manual users can inspect current configuration and advisory file templates at any step, download configuration JSON, an individual text preview, or a non-installable indexed draft ZIP. Do not bypass review, generate finished project memory on UAIX, upload private data, or infer authority. Actual project memory remains agent-authored. [Wizard live draft preview](../docs/project-types/reports/wizard-draft-preview.html#implementation).
+
+## Setup form authority
+
+The setup form is the single human prompt generator for six intents. Each always exposes an independently copyable configured URL (sufficient by itself) and an optional full prompt containing the same URL. No competing generic prompts. New Create defaults to project discovery, active memory only, Loops on; existing operations preserve reviewed configuration. Handoff uses existing project evidence, not Create settings. Private free text stays local or in the optional prompt, never in URLs. [Setup form authority](../docs/project-types/reports/setup-form-authority.html#implementation).
+
+- URL-only acceptance: compare exact original URL public selections and optional prompt, verify visible/JSON parity, reject ambiguous selectors, test local report/Loops/restore fixtures, and require independent receiving-agent runs before claiming end-to-end execution.
+
+## License acceptance
+
+Check public license and scope notice, machine policy and all four localized governance routes. Preserve separate licenses, output reuse, independent interoperability and URL-only access. Verify native content integrity and private archive denial. Legal ownership audit, native-speaker review and independent receiving-agent acceptance remain separate gates.
+
+## Source review acceptance
+
+Check all four localized source pages, policy/footer links, exact already-public source bytes, candidate allowlist, ZIP integrity, private access, and explicit approval boundary. Do not certify ownership or independent agent outcomes without evidence.

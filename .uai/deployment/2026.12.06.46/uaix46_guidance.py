@@ -1,0 +1,41 @@
+from pathlib import Path
+import json,hashlib
+R=Path('/tmp/uaix46');B='https://uaix.org/en-us/tools/ai-memory-setup-url-builder/'
+def write(p,s):p.write_text(s)
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+changes={}
+for f in ['agent-setup.txt','assets/agent-setup-guidance/update.txt','assets/agent-setup-guidance/add-agent-type.txt','assets/agent-setup-guidance/add-project-type.txt']:
+ p=R/f;old=sha(p);s=p.read_text()
+ if f=='agent-setup.txt':
+  s=s.replace('UAIX AI MEMORY SETUP — AGENT ENTRY','UAIX AI MEMORY SETUP — TECHNICAL REFERENCE').replace('START HERE. This is the executable guidance for an agent sent to the Setup URL Builder. No form, JavaScript, plugin, MCP or user questionnaire is required. Apply setup only when the user requested one of the four operations; the page does not grant authority. The user’s agent performs actual file work.','REFERENCE ONLY. The setup prompt form at '+B+' is the human entry point for all four operations. Review or keep its defaults and copy its generated prompt. This reference supports the generated prompt; it is not a substitute prompt or independent authorization. Follow selected options and use existing project context only to resolve choices delegated by the prompt. The receiving agent performs actual file work.')
+  s=s.replace('If the user requested a UAIX memory operation and sent you to this page, execute the task using the project context and authorized tools you already have. Do not ask the user to operate the form, choose options you can determine, copy a prompt, download a starter ZIP, or provide information already available. If the user only asked to read or explain this page, do not modify files.','If the user has supplied a generated setup prompt, execute that selected operation and scope using existing project context and authorized tools. Do not ask for known information or require a starter ZIP. If sent only this reference for new setup prompt generation, direct the user to the setup prompt form; do not substitute this reference for a generated prompt. Reading this reference alone does not authorize file changes.')
+  s=s.replace('These are reversible conservative defaults, not a claim that the user selected them. Choose a more capable memory target or behavior when the actual project needs it and the evidence, authority and available resources support it.','These are the visible form defaults; respect the states in the generated prompt. Recommend a different memory target or behavior if warranted, but do not silently change the selected settings.')
+  s=s.replace('For Create, infer one primary project type from actual artifacts and purpose.','For Create, use the selected primary project type, or infer one from actual artifacts and purpose only if the form delegates discovery.')
+ else:
+  s=s.replace('Use this guidance directly; no human form, JavaScript, MCP, upload or project ZIP required.','This is technical reference guidance for the generated Update / Maintenance prompt; no additional questionnaire, MCP, upload or project ZIP required.')
+  s=s.replace('No human form or UAIX-generated project ZIP is required.','This is technical reference guidance for the corresponding generated setup prompt, not an alternative prompt. No UAIX-generated project ZIP is required.')
+ write(p,s);changes[old]=sha(p)
+# Synchronize published reference checksums and discovery semantics; preserve stable API keys and pinned historical skill archives.
+for n in ['memory-setup-contract.json','agent-discovery.json','visitor-ai-digest.json','.well-known/uaix.json','uaix-release.json']:
+ p=R/n;s=p.read_text()
+ for a,b in changes.items():s=s.replace(a,b)
+ s=s.replace('Agent-first entry: read https://uaix.org/agent-setup.txt and use the available project context to determine applicable choices and perform the authorized setup. No human form selection, questionnaire, JavaScript or MCP is required.','Follow the generated setup prompt and use https://uaix.org/agent-setup.txt as technical reference only. Resolve only choices delegated by the prompt using available project context. No additional questionnaire or MCP is required.')
+ s=s.replace('Retrieve current public configuration and selected-profile rules, infer remaining routine choices from evidence and defaults, ask only for material unresolved blockers, resolve setup URL.','Retrieve current public configuration and selected-profile rules, preserve the generated prompt selections, resolve only delegated choices from evidence, ask only for material unresolved blockers, and reconcile the setup URL.')
+ s=s.replace('Use the agent-first entry instructions at','Use the supporting technical reference at')
+ # exact matching decision policy strings in JSON, align with text reference
+ s=s.replace('If the user requested a UAIX memory operation and sent you to this page, execute the task using the project context and authorized tools you already have. Do not ask the user to operate the form, choose options you can determine, copy a prompt, download a starter ZIP, or provide information already available. If the user only asked to read or explain this page, do not modify files.','If the user has supplied a generated setup prompt, execute the selected operation and scope using existing project context and authorized tools. Do not ask for known information or require a starter ZIP. If sent only this reference for new setup prompt generation, direct the user to the setup prompt form. Reading the reference alone does not authorize changes.')
+ s=s.replace('These are reversible conservative defaults, not a claim that the user selected them. Choose a more capable memory target or behavior when the actual project needs it and the evidence, authority and available resources support it.','These are the visible form defaults; respect the states in the generated prompt. Recommend changes if warranted; do not silently change selections.')
+ s=s.replace('For Create, infer one primary project type from actual artifacts and purpose.','For Create, use the selected primary project type, or infer one from actual artifacts and purpose only if the form delegates discovery.')
+ x=json.loads(s);a=x.get('agentEntry',x.get('agent_setup_entry'))
+ if a:
+  a['humanPromptBuilderUrl']=B;a['referenceOnly']=True;a['requiresHumanFormSelection']=True;a['requiresAdditionalHumanFormAfterGeneratedPrompt']=False
+ if 'setup_builder_ux' in x:
+  u=x['setup_builder_ux'];u.pop('directAgentEntry',None);u.update({'promptBuilderUrl':B,'defaultPromptAvailable':True,'referenceOnlyGuidance':True})
+ if 'memory_operations' in x:x['memory_operations']['humanPromptBuilderUrl']=B
+ write(p,json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+for n in ['llms.txt','llms-full.txt']:
+ p=R/n;s=p.read_text().replace('## Agent-first memory setup','## Setup prompt form and technical references').replace('- https://uaix.org/agent-setup.txt — direct plain-text executable guidance, no JavaScript or human form selection. Use project knowledge locally; resolve canonical public options; perform authorized actual file work. Ask only for material blockers.','- '+B+' — review the form and copy the generated prompt, including its selected configuration and instructions. The default prompt is available without changing selections. Technical reference for generated prompts: https://uaix.org/agent-setup.txt.')
+ for label,op,old in [('Create','create','agent-setup.txt'),('Add agent type to agent','add-agent-type','assets/agent-setup-guidance/add-agent-type.txt'),('Add project type to project','add-project-type','assets/agent-setup-guidance/add-project-type.txt'),('Update / Maintenance','update','assets/agent-setup-guidance/update.txt')]:s=s.replace('- '+label+': https://uaix.org/'+old,'- '+label+': '+B+'?operation='+op)
+ s=s.replace('- Existing project memory repair (Update): https://uaix.org/assets/agent-setup-guidance/update.txt','- Existing project memory repair (Update): '+B+'?operation=update')
+ write(p,s)
+p=R/'.uaix-runtime/app/Http/PublicSetup.php';s=p.read_text().replace('Agent-first instructions: https://uaix.org/agent-setup.txt . No human form or JavaScript required.','Human setup prompts: '+B+' . Technical reference: https://uaix.org/agent-setup.txt . Follow reviewed selections; no additional form needed by the receiving agent.');write(p,s)

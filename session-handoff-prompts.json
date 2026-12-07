@@ -5,19 +5,24 @@
   "prompts": [
     {
       "id": "finish-project",
-      "label": "Finish and verify project",
+      "label": "Reinforce and Clean for Pre-Handoff",
       "purpose": "End a chat, integrate reports, clean and verify memory, and return a new verified ZIP when closing an archive.",
       "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
-      "sha256": "8c622242d01d608ebce581caa2ecc70c872b250302c3ded06a29dcad8c67383c",
-      "execution": "receiving-agent-only"
+      "sha256": "0981791a1f3d12eb6ad16bd8b56b31e99b60d4ac487d00a4418d48430b0c77b5",
+      "execution": "receiving-agent-only",
+      "builderOperation": "reinforce-and-clean-for-pre-handoff",
+      "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"
     },
     {
       "id": "open-project",
-      "label": "Open and resume project",
+      "label": "Restore from Handoff",
       "purpose": "Start a fresh chat or agent using a project ZIP or folder with existing .uai memory.",
       "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/open-project.txt",
-      "sha256": "842bb634c3b22516c872b847ba2875af6e6374da9cda0fcef8e836b5732d9290",
-      "execution": "receiving-agent-only"
+      "sha256": "29e7bb60a54a8399a769e80b5308ce059142163f1d86422bd2ee4e69bb5aa7d2",
+      "execution": "receiving-agent-only",
+      "builderOperation": "restore-from-handoff",
+      "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff"
     }
-  ]
+  ],
+  "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/"
 }

@@ -58,17 +58,15 @@ if (is_string($requestedOperation) && in_array($requestedOperation, array_column
     aria-label="<?= $attribute($translate('AI Memory Setup URL Builder')) ?>"
 >
     <?php
-    $agentEntryLabels = [
-        'en-us' => ['AI agents: use existing project context and set up memory directly. No form required.', 'Agent setup instructions'],
-        'fr-fr' => ['Agents IA : utilisez le contexte du projet et configurez directement la mémoire. Aucun formulaire requis.', 'Instructions pour les agents'],
-        'es-es' => ['Agentes de IA: usen el contexto del proyecto y configuren la memoria directamente. No se requiere formulario.', 'Instrucciones para agentes'],
-        'zh-cn' => ['AI 代理：使用现有项目上下文直接设置记忆，无需填写表单。', '代理设置说明'],
+    $flowLabels = [
+        'en-us' => ['Review the form and keep or change its defaults. Give your AI agent the generated URL alone, or copy the optional full prompt with the same URL and detailed instructions.', 'Create defaults: let the agent identify the project, active memory only, Loops on, other behaviors off. Loops completes each reviewed cycle and proposes one bounded next action and a standalone next prompt for your approval; it does not run in the background. Turn Loops off for deliberately one-shot work.', 'Only the URL is required. Private notes, custom descriptions or agent names are included only in the optional prompt; give those separately in your agent conversation if needed.'],
+        'fr-fr' => ['Vérifiez le formulaire et ses valeurs par défaut. Donnez uniquement l’URL générée à votre agent IA, ou copiez le prompt complet facultatif avec la même URL et les instructions.', 'Par défaut : identification du projet par l’agent, mémoire active uniquement, boucles activées, autres options désactivées. Les boucles proposent une prochaine action limitée et un prompt à approuver, sans exécution en arrière-plan. Désactivez-les pour une tâche unique.', 'Seule l’URL est nécessaire. Les notes privées, descriptions et noms restent dans le prompt facultatif ou votre conversation.'],
+        'es-es' => ['Revisa el formulario y sus valores predeterminados. Envía solo la URL generada a tu agente de IA, o copia el prompt completo opcional con la misma URL e instrucciones.', 'Por defecto: el agente identifica el proyecto, solo memoria activa, bucles activados y las demás opciones desactivadas. Los bucles proponen una acción limitada y un siguiente prompt para tu aprobación, sin ejecución en segundo plano. Desactívalos para una tarea única.', 'Solo se requiere la URL. Las notas privadas, descripciones y nombres van únicamente en el prompt opcional o tu conversación.'],
+        'zh-cn' => ['请查看表单并保留或修改默认选项。只需将生成的网址交给 AI 代理，也可复制包含同一网址和详细说明的可选完整提示词。', '默认：由代理识别项目、仅活动记忆、启用循环、其他选项关闭。循环在每个审核周期后提出一个有限的下一步操作和待批准的独立提示词，不会在后台运行。单次任务可关闭循环。', '只需网址。私密备注、自定义描述和代理名称仅在可选提示词或您的代理对话中提供。'],
     ];
-    $agentEntry = $agentEntryLabels[strtolower((string) ($locale->tag ?? 'en-us'))] ?? $agentEntryLabels['en-us'];
+    $flow = $flowLabels[strtolower((string) ($locale->tag ?? 'en-us'))] ?? $flowLabels['en-us'];
     ?>
-    <p class="uaix-memory-wizard__hint" data-agent-setup-entry><?= Escaper::html($agentEntry[0]) ?> <a href="/agent-setup.txt" data-agent-setup-instructions><?= Escaper::html($agentEntry[1]) ?></a> · <a href="/memory-setup-contract.json">JSON</a></p>
-    <details class="uaix-memory-wizard__hint"><summary><?= $text('Direct agent operation links') ?></summary><?php foreach ($agentContract['operations'] as $op): ?><a href="<?= $attribute($op['guidanceUrl']) ?>"><?= $text($op['label']) ?></a> · <?php endforeach; ?></details>
-    <p class="uaix-memory-wizard__hint" data-session-handoff-links><a href="/docs/project-types/session-handoff-prompts.html#finish-project">Finish and verify project</a> · <a href="/docs/project-types/session-handoff-prompts.html#open-project">Open and resume project</a></p>
+    <p class="uaix-memory-wizard__hint" data-setup-form-flow><?= Escaper::html($flow[0]) ?></p>
     <div class="uaix-memory-wizard__setup-url-composer" data-memory-setup-url-controls>
         <?php
         $simpleLabels = [
@@ -113,9 +111,10 @@ if (is_string($requestedOperation) && in_array($requestedOperation, array_column
         </fieldset>
 
         <div data-create-only>
+        <p class="uaix-memory-wizard__hint" data-setup-defaults><?= Escaper::html($flow[1]) ?></p>
         <fieldset class="uaix-project-selector" data-uaix-project-selector data-simple-project-selector data-project-controls-state="pending">
             <legend><?= $slabel(0) ?></legend>
-            <select aria-label="<?= $attribute($sl[0]) ?>" data-project-primary><option value=""><?= $slabel(34) ?></option><option value="__discover__"><?= $slabel(1) ?></option><?php $projectOptions(); ?></select>
+            <select aria-label="<?= $attribute($sl[0]) ?>" data-project-primary><option value="__discover__" selected><?= $slabel(1) ?></option><?php $projectOptions(); ?></select>
             <label data-simple-custom hidden><?= $slabel(8) ?><input data-project-custom maxlength="240" autocomplete="off"></label>
             <details class="uaix-simple-details" data-simple-project-more hidden><summary><?= $slabel(2) ?></summary>
 
@@ -225,49 +224,35 @@ if (is_string($requestedOperation) && in_array($requestedOperation, array_column
             <label data-add-project-custom-row hidden><?= $slabel(8) ?><input data-add-project-custom maxlength="240" autocomplete="off" disabled></label>
             <small><?= $text('Your existing project type and settings are preserved.') ?></small>
         </fieldset>
+        <p data-handoff-only hidden class="uaix-memory-wizard__hint"><?= $text('Use the attached project handoff or authorized workspace. Recover its existing settings; no new project configuration is needed.') ?></p>
         <div data-project-gated-controls hidden inert>
         <label class="uaix-memory-wizard__setup-url-output">
-            <span data-create-output-label><?= $text('Agent setup URL') ?></span><span data-update-output-label hidden><?= $text('Agent instruction link') ?></span>
-            <span class="uaix-memory-wizard__setup-url-copy-row">
-                <input
-                    type="url"
-                    readonly
-                    data-memory-setup-url
-                    value=""
-                >
-                <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-url disabled>
-                    <span data-create-output-label><?= $text('Copy setup URL') ?></span><span data-update-output-label hidden><?= Escaper::html($ul[3]) ?></span>
-                </button>
-            </span>
-            <small data-create-output-label><?= $text('This exact URL is written to .uai/readme.human, AGENTS.md, and .uai/agent-pickup.uai so future updates do not require guessing.') ?></small><small data-update-output-label hidden><?= $text('Send the link for agent-led discovery, or copy the prompt to include your selections.') ?></small>
+            <span><?= $text('Agent setup URL') ?></span>
+            <input type="url" readonly data-memory-setup-url value="">
+            <small><?= Escaper::html($flow[2]) ?></small>
         </label>
-
-        <label class="uaix-memory-setup-url-builder__prompt-output">
-            <span><?= $text('Tailored agent prompt') ?></span>
-            <textarea readonly rows="24" wrap="soft" spellcheck="false" data-memory-setup-prompt></textarea>
-            
-        </label>
-
         <div class="uaix-memory-setup-url-builder__actions">
-            <a
-                class="uaix-memory-setup-url-builder__open"
-                data-memory-open-wizard
-                aria-disabled="true"
-            ><?= $text('Open configured wizard') ?></a>
-            <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-prompt disabled>
-                <?= $text('Copy prompt') ?>
-            </button>
-            <p class="uaix-memory-wizard__hint uaix-memory-setup-url-builder__status" aria-live="polite">
-                <span data-memory-setup-url-status></span>
-                <span data-memory-setup-prompt-status></span>
-            </p>
+            <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-url disabled><?= $slabel(31) ?></button>
+            <span aria-live="polite" data-memory-setup-url-status></span>
         </div>
+        <label class="uaix-memory-setup-url-builder__prompt-output">
+            <span><?= $text('Tailored agent prompt') ?> (<?= $text('optional') ?>)</span>
+            <textarea readonly rows="24" wrap="soft" spellcheck="false" data-memory-setup-prompt></textarea>
+        </label>
+        <div class="uaix-memory-setup-url-builder__actions">
+            <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-prompt disabled><?= $text('Copy prompt') ?></button>
+            <span aria-live="polite" data-memory-setup-prompt-status></span>
+        </div>
+        <details class="uaix-memory-wizard__hint" data-setup-url-reference>
+            <summary><?= $text('Advanced wizard') ?></summary>
+            <a class="uaix-memory-setup-url-builder__open" data-memory-open-wizard aria-disabled="true"><?= $text('Open configured wizard') ?></a>
+        </details>
         </div>
     </div>
-<p><a href="/docs/project-types/agent-memory-setup.html">UAIX Memory Setup for compatible AI agents</a></p></section>
-<p class="uaix-project-type-documentation"><a href="/uaix-project-types.html">Universal project types</a> · <a href="/assets/project-types/project-types.json">Project type registry (JSON)</a> · deployment 2026.12.06.39</p>
+</section>
+<p class="uaix-project-type-documentation"><a href="/uaix-project-types.html">Universal project types</a> · <a href="/assets/project-types/project-types.json">Project type registry (JSON)</a> · deployment 2026.12.06.50</p>
 <link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.39">
 <script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/native-interface.js?v=2026.12.06.39" defer></script>
-<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.39" defer></script>
+<script src="/assets/project-types/native-interface.js?v=2026.12.06.47" defer></script>
+<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.48" defer></script>

@@ -208,8 +208,8 @@ final class PageController
                 'After choosing the URL options, open the',
                 'to complete package metadata, credential inventory, source authority, receiver guidance, review, and export.',
             ], [
-                'Send your agent to this page to configure AI memory from existing project context.',
-                'The form is optional: agents can follow the direct setup instructions without human selections.',
+                'Review the setup form and copy its generated prompt into your AI agent.',
+                'Keep or change the defaults; the generated prompt includes the appropriate configuration and instructions.',
                 'verify actual agent-authored files by exact path, byte, and hash readback where applicable',
                 'For optional advanced reference guidance, open the',
                 'for applicable profile requirements. The receiving agent authors and validates the actual project files in the authorized environment.',

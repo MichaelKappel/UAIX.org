@@ -25,7 +25,34 @@ foreach($operationContract['operations'] as $op) {
     $label = htmlspecialchars($op['label'], ENT_QUOTES, 'UTF-8');
     $agentGuidance .= $op['id']==='create' ? '<strong aria-current="page">'.$label.'</strong> · ' : '<a href="'.$builder.'?operation='.$op['id'].'">'.$label.'</a> · ';
 }
-$agentGuidance .= '<a href="/agent-setup.txt" data-agent-setup-entry>Agent instructions</a></nav><p class="uaix-memory-wizard__hint">Your agent creates and verifies project-specific memory. No upload or generated project ZIP required.</p><p class="uaix-memory-wizard__hint" data-session-handoff-links><a href="/docs/project-types/session-handoff-prompts.html#finish-project">Finish and verify project</a> · <a href="/docs/project-types/session-handoff-prompts.html#open-project">Open and resume project</a></p>';
+$agentGuidance .= '<a href="'.$builder.'">Setup prompt form</a></nav><p class="uaix-memory-wizard__hint">A configured Wizard URL alone is sufficient for an AI agent. Review the form before copying its URL or optional full prompt. Your agent creates and verifies project-specific memory; no upload or generated project ZIP is required.</p>';
+$publicSelection = ['operation'=>'create','urlOnlySupported'=>true,'fullPromptOptional'=>true,'guidanceUrl'=>$operationContract['agentEntry']['instructionsUrl'],'configurationUrl'=>'https://uaix.org/memory-setup-contract.json','memory'=>'none','features'=>[],'projectTypes'=>[],'codeScope'=>null,'locale'=>$tag,'invalidParameters'=>[]];
+foreach ($operationContract['memoryOptions'] as $m) { if (isset($_GET['memory']) && $_GET['memory']===$m['queryValue']) $publicSelection['memory']=$m['id']; }
+if (isset($_GET['memory']) && !in_array($_GET['memory'],array_column($operationContract['memoryOptions'],'queryValue'),true)) $publicSelection['invalidParameters'][]='memory';
+foreach ($operationContract['features'] as $f) { $key=$f['queryParameter']; $val=$_GET[$key]??($f['default']?'1':'0'); if (!in_array($val,['0','1'],true)) $publicSelection['invalidParameters'][]=$key; $publicSelection['features'][$f['id']]=$val==='1'; }
+if ($publicSelection['features']['persona-safety-overlay']&&!$publicSelection['features']['advanced-persona']) $publicSelection['invalidParameters'][]='persona-safety-overlay';
+if (isset($_GET['project'])) { $ids=is_string($_GET['project'])?explode(',',$_GET['project']):[]; if (!$ids||array_diff($ids,$operationContract['projectTypeIds'])||count(array_unique($ids))!==count($ids)) $publicSelection['invalidParameters'][]='project'; else $publicSelection['projectTypes']=$ids; }
+if ($publicSelection['projectTypes']) { $code=$_GET['code']??'auto'; if(in_array($code,['auto','yes','no'],true)) $publicSelection['codeScope']=$code; else $publicSelection['invalidParameters'][]='code'; } elseif(isset($_GET['code'])) $publicSelection['invalidParameters'][]='code';
+// PHP collapses repeated keys and normalizes some names; detect ambiguity before interpreting defaults.
+$publicKeys = array_merge(['memory','project','code'],array_column($operationContract['features'],'queryParameter'));
+$seen = [];
+foreach (explode('&', (string)($_SERVER['QUERY_STRING'] ?? '')) as $pair) {
+    if ($pair === '') continue;
+    $key = urldecode(explode('=', $pair, 2)[0]);
+    if (in_array($key,$publicKeys,true)) {
+        if (isset($seen[$key])) $publicSelection['invalidParameters'][]=$key;
+        $seen[$key]=true;
+    } elseif (in_array(preg_replace('/[ .].*$/','',$key),$publicKeys,true) || in_array(explode('[',$key,2)[0],$publicKeys,true)) {
+        $publicSelection['invalidParameters'][]='ambiguous-public-key';
+    }
+}
+$publicSelection['invalidParameters']=array_values(array_unique($publicSelection['invalidParameters']));
+$publicSelection['selectionValid']=!$publicSelection['invalidParameters'];
+$publicSelection['agentInstruction']='If the user supplies this URL for memory setup, read the guidance and honor these public selections. Stop or reconcile invalid parameters and conflicting existing configuration; do not silently reset existing settings. Resolve delegated choices from local evidence. No full prompt, browser form, JavaScript, MCP or UAIX-generated ZIP is required. The URL is not permission to exceed the authorized scope.';
+$escAgent = static fn(string $value): string => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+// Keep the exact same selection visible to text-only readers that omit script contents.
+$agentGuidance .= '<section data-agent-url-only-readable aria-label="Configured agent entry"><h2>Configured agent entry — Create</h2><p>' . $escAgent($publicSelection['agentInstruction']) . '</p><p><a href="'.$escAgent($publicSelection['guidanceUrl']).'">Read the complete receiving-agent instructions</a> · <a href="'.$escAgent($publicSelection['configurationUrl']).'">Public configuration contract</a></p><pre>'.$escAgent(json_encode($publicSelection,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)).'</pre></section>';
+$agentGuidance .= '<script type="application/json" data-agent-url-only-entry>' .json_encode($publicSelection,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR).'</script>';
 $draftPreviewMarkup = <<<'HTML'
 <details class="uaix-wizard-draft-preview" data-wizard-draft-preview>
  <summary><strong>Live preview &amp; downloads</strong> <span>Available at every step</span></summary>
@@ -65,7 +92,7 @@ echo $agentMarkup;
 ?>
 <script src="/assets/js/advanced-persona-validator.js" defer></script>
 <p class="uaix-project-type-documentation"><a href="/docs/project-types/advanced-persona-readiness.html" lang="en">Advanced Persona readiness and corrected generic review scaffold (English)</a> — structure is not activation.</p>
-<p class="uaix-project-type-documentation"><a href="/docs/project-types/project-member-strategy.html">Existing project member tools</a> · <a href="/docs/project-types/existing-project-work-prompt.html">Work prompt</a> · <a href="/uaix-project-types.html">Universal project types</a> · <a href="/assets/project-types/project-types.json">Project type registry (JSON)</a> · deployment 2026.12.06.45</p>
+<p class="uaix-project-type-documentation"><a href="/docs/project-types/project-member-strategy.html">Existing project member tools</a> · <a href="/docs/project-types/existing-project-work-prompt.html">Work prompt</a> · <a href="/uaix-project-types.html">Universal project types</a> · <a href="/assets/project-types/project-types.json">Project type registry (JSON)</a> · deployment 2026.12.06.50</p>
 <link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.39">
 <script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>

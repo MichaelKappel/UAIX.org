@@ -1,0 +1,178 @@
+{
+  "baseline": "2026.12.06.49",
+  "candidate": "2026.12.06.50",
+  "retrievedPublicBuilder": {
+    "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+    "observedDeploymentLabel": "2026.12.06.39",
+    "observedOperationCount": 4,
+    "status": "FAIL",
+    "qualification": "Fresh web text retrieval on 2026-12-07 reported four operations and .39; may be crawler/cache. Exact origin bytes unavailable.",
+    "observationDate": "2026-12-07"
+  },
+  "retrievedPublicAgentEntry": {
+    "url": "https://uaix.org/agent-setup.txt",
+    "observedContract": "1.1.5, four operations",
+    "status": "FAIL",
+    "qualification": "Fresh web text retrieval on 2026-12-07 states four operations and treats handoff separately. Not a byte-preserving origin read."
+  },
+  "productionExactBytes": {
+    "status": "BLOCKED",
+    "reason": "Live release and memory setup contract JSON not retrievable with public web tool; no authorized origin/deployment access."
+  },
+  "independentHosts": {
+    "status": "BLOCKED",
+    "reason": "Available tools checked; no independently callable model execution host with isolated authorized project access. No sessions launched."
+  },
+  "operations": [
+    {
+      "id": "create",
+      "localHttpGuidanceHash": "PASS",
+      "localDeterministicUrlPromptParity": "PASS",
+      "independentUrlOnlyAgent": "BLOCKED",
+      "independentFullPromptAgent": "BLOCKED",
+      "actualAutonomousFileOutcome": "BLOCKED",
+      "actualSemanticParity": "BLOCKED",
+      "protectedConfigAndSourceHashes": "BLOCKED",
+      "actualAgentLoopsOutcome": "BLOCKED",
+      "actualRoleAssociationAndRepeatNoOp": "NOT APPLICABLE",
+      "actualReportIntegration": "NOT APPLICABLE",
+      "actualPreHandoffZip": "NOT APPLICABLE",
+      "actualFreshReadOnlyRestore": "NOT APPLICABLE"
+    },
+    {
+      "id": "add-agent-type",
+      "localHttpGuidanceHash": "PASS",
+      "localDeterministicUrlPromptParity": "PASS",
+      "independentUrlOnlyAgent": "BLOCKED",
+      "independentFullPromptAgent": "BLOCKED",
+      "actualAutonomousFileOutcome": "BLOCKED",
+      "actualSemanticParity": "BLOCKED",
+      "protectedConfigAndSourceHashes": "BLOCKED",
+      "actualAgentLoopsOutcome": "NOT APPLICABLE",
+      "actualRoleAssociationAndRepeatNoOp": "BLOCKED",
+      "actualReportIntegration": "NOT APPLICABLE",
+      "actualPreHandoffZip": "NOT APPLICABLE",
+      "actualFreshReadOnlyRestore": "NOT APPLICABLE"
+    },
+    {
+      "id": "add-project-type",
+      "localHttpGuidanceHash": "PASS",
+      "localDeterministicUrlPromptParity": "PASS",
+      "independentUrlOnlyAgent": "BLOCKED",
+      "independentFullPromptAgent": "BLOCKED",
+      "actualAutonomousFileOutcome": "BLOCKED",
+      "actualSemanticParity": "BLOCKED",
+      "protectedConfigAndSourceHashes": "BLOCKED",
+      "actualAgentLoopsOutcome": "NOT APPLICABLE",
+      "actualRoleAssociationAndRepeatNoOp": "BLOCKED",
+      "actualReportIntegration": "NOT APPLICABLE",
+      "actualPreHandoffZip": "NOT APPLICABLE",
+      "actualFreshReadOnlyRestore": "NOT APPLICABLE"
+    },
+    {
+      "id": "update",
+      "localHttpGuidanceHash": "PASS",
+      "localDeterministicUrlPromptParity": "PASS",
+      "independentUrlOnlyAgent": "BLOCKED",
+      "independentFullPromptAgent": "BLOCKED",
+      "actualAutonomousFileOutcome": "BLOCKED",
+      "actualSemanticParity": "BLOCKED",
+      "protectedConfigAndSourceHashes": "BLOCKED",
+      "actualAgentLoopsOutcome": "BLOCKED",
+      "actualRoleAssociationAndRepeatNoOp": "NOT APPLICABLE",
+      "actualReportIntegration": "BLOCKED",
+      "actualPreHandoffZip": "NOT APPLICABLE",
+      "actualFreshReadOnlyRestore": "NOT APPLICABLE"
+    },
+    {
+      "id": "restore-from-handoff",
+      "localHttpGuidanceHash": "PASS",
+      "localDeterministicUrlPromptParity": "PASS",
+      "independentUrlOnlyAgent": "BLOCKED",
+      "independentFullPromptAgent": "BLOCKED",
+      "actualAutonomousFileOutcome": "BLOCKED",
+      "actualSemanticParity": "BLOCKED",
+      "protectedConfigAndSourceHashes": "BLOCKED",
+      "actualAgentLoopsOutcome": "BLOCKED",
+      "actualRoleAssociationAndRepeatNoOp": "NOT APPLICABLE",
+      "actualReportIntegration": "NOT APPLICABLE",
+      "actualPreHandoffZip": "NOT APPLICABLE",
+      "actualFreshReadOnlyRestore": "BLOCKED"
+    },
+    {
+      "id": "reinforce-and-clean-for-pre-handoff",
+      "localHttpGuidanceHash": "PASS",
+      "localDeterministicUrlPromptParity": "PASS",
+      "independentUrlOnlyAgent": "BLOCKED",
+      "independentFullPromptAgent": "BLOCKED",
+      "actualAutonomousFileOutcome": "BLOCKED",
+      "actualSemanticParity": "BLOCKED",
+      "protectedConfigAndSourceHashes": "BLOCKED",
+      "actualAgentLoopsOutcome": "BLOCKED",
+      "actualRoleAssociationAndRepeatNoOp": "NOT APPLICABLE",
+      "actualReportIntegration": "BLOCKED",
+      "actualPreHandoffZip": "BLOCKED",
+      "actualFreshReadOnlyRestore": "BLOCKED"
+    }
+  ],
+  "releaseGates": {
+    "localAutomatedAssertions": {
+      "status": "PASS",
+      "count": 271,
+      "counts": {
+        "repair-acceptance-checker-tests.txt": 27,
+        "url-only-parity-tests.txt": 57,
+        "builder-tests.txt": 51,
+        "source-review-tests.txt": 65,
+        "license-tests.txt": 39,
+        "repair-evidence-tests.txt": 32
+      }
+    },
+    "localizedSourceAndContributionLinks": {
+      "status": "PASS",
+      "localeCount": 4
+    },
+    "localLicenseOutputPermissions": {
+      "status": "PASS"
+    },
+    "localProtectedRecords": {
+      "status": "PASS"
+    },
+    "sourceCandidateArchiveAllowlistAndCRC": {
+      "status": "PASS"
+    },
+    "localPrivacy": {
+      "status": "PASS"
+    },
+    "sourceOwnershipAndPriorLicenseGrants": {
+      "status": "BLOCKED",
+      "reason": "No upstream VCS history or grant records"
+    },
+    "dependencyLicenseCompatibility": {
+      "status": "BLOCKED",
+      "reason": "No authoritative complete dependency inventory or license provenance"
+    },
+    "contributorRights": {
+      "status": "BLOCKED",
+      "reason": "No contributor agreements or history"
+    },
+    "sourceReviewArchivePublication": {
+      "status": "BLOCKED",
+      "reason": "Prepared separate limited archive, rights-holder approval outstanding"
+    },
+    "nativeSpeakerReview": {
+      "status": "BLOCKED"
+    },
+    "fullPageBrowser": {
+      "status": "BLOCKED",
+      "reason": "Chromium ERR_BLOCKED_BY_ADMINISTRATOR on direct local HTTP navigation; isolated rendered builder tests passed"
+    },
+    "productionDeployment": {
+      "status": "BLOCKED",
+      "reason": "No authorized deployment connection"
+    },
+    "newLicenseLegalReview": {
+      "status": "BLOCKED"
+    }
+  }
+}

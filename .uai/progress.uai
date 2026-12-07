@@ -10,13 +10,17 @@ status: active
 
 ## Current priority
 
-Wizard live preview and draft downloads are available throughout all steps; actual project memory remains agent-authored and final review remains separate. [Wizard live draft preview](../docs/project-types/reports/wizard-draft-preview.html#implementation). Next: full staged browser acceptance of draft and roster behavior, then independent agent handoff acceptance after public delivery. Full page browser navigation was blocked by the environment; isolated control and ZIP tests passed.
+The setup form is the single human prompt generator for six intents. Each always exposes an independently copyable configured URL (sufficient by itself) and an optional full prompt containing the same URL. No competing generic prompts. New Create defaults to project discovery, active memory only, Loops on; existing operations preserve reviewed configuration. Handoff uses existing project evidence, not Create settings. Private free text stays local or in the optional prompt, never in URLs. Verify staged delivery and independent receiving-agent execution.
+
+## Licensing and release acceptance
+
+UAIX platform licensing is Source-Available under [LICENSE.txt](../LICENSE.txt), with unrestricted ordinary generated-output reuse, private source review and contributions, and no unauthorized platform clones or production services. Respect previously granted GPL and third-party rights and open interoperability; full source distribution requires file-level ownership review. Do not publish the private root archive. Independent receiving-agent acceptance and production byte-hash comparison are blocked in this environment; see the current deployment evidence.
 
 ## Current Memory State
 
 Hot memory is organized by current topic and read order. Accepted MATM requirements have typed owners, actionable source/evidence acceptance criteria and bidirectional report links. The native repository owns the full architecture report corpus; AIWikis retains archival originals, detailed historical dispositions, prior test runs and pre-compaction snapshots. [Intake outcome routing](intake-outcome-ledger.uai) resolves the complete review and preservation proof; always re-enumerate the live buckets for new work.
 
-## Open Source Work
+## Source and Interoperability Work
 
 The [fifteen-report architecture update](../docs/architecture-update/README.md) now has native proposal publication, schema/reference fixtures, browser corrections and completed local source/Node/PHP/route checks. The former active WordPress folder is retired with its accepted source/history preserved. Use the exact recommendation dispositions and [migration boundary](../docs/architecture-update/migration.md) for future adoption. Preserve current v1/protected source; independent implementation exchanges and full human accessibility review need their own evidence.
 
@@ -148,3 +152,9 @@ The receiving-agent acceptance kit is ready; 27 local checker tests passed, not 
 ## Additive agent-type lifecycle (2026.12.06.39)
 
 Add Agent Type extends the approved set one type per operation (existing identical association is a no-op). Multiple types coexist. No setup-time activation or permission union. Individual work prompt selects one active type per assignment, resolves approved revision and actual scope. Multi-Agent required; Create role-neutral. [Owner direction and evidence](../docs/project-types/reports/additive-agent-types.html#lifecycle).
+
+- URL-only parity audit: six operations retained; visible server-rendered Create digest, duplicate-public-key rejection, and explicit custom-role sentinel added. Independent agent acceptance remains blocked until actual external agents can execute the fixtures.
+
+## Source review release 2026.12.06.50
+
+Added localized Source and Contributions pages and footer links, and prepared a narrowly allowlisted review candidate outside the deployment root. Ownership, contributor rights, dependency compatibility and publication approval remain blocked pending upstream evidence. The independent-agent gate remains blocked; public retrieval still shows .39 and four operations. Preserve private memory and URL-only support.

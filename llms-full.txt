@@ -321,25 +321,32 @@ These informational answers link to public sources and are not execution grants.
 
 - Project-specific role authoring: https://uaix.org/docs/project-types/role-authoring.html — Teach the receiving agent to author reusable project-specific role instructions from actual project evidence. Ordinary work prompts activate the approved role; UAIX does not create user project files or packages.
 
-## Agent-first memory setup
-- https://uaix.org/agent-setup.txt — direct plain-text executable guidance, no JavaScript or human form selection. Use project knowledge locally; resolve canonical public options; perform authorized actual file work. Ask only for material blockers.
+## Setup prompt form and technical references
+- https://uaix.org/en-us/tools/ai-memory-setup-url-builder/ — review the form and copy the configured URL alone or optional full prompt with selected configuration and instructions. The default prompt is available without changing selections. Technical reference for both URL-only and full-prompt paths: https://uaix.org/agent-setup.txt.
 - https://uaix.org/memory-setup-contract.json — canonical option vocabulary and agent-entry discovery; MCP optional.
 
-- Existing project memory repair (Update): https://uaix.org/assets/agent-setup-guidance/update.txt — restore memory structure, report distribution, Loops and pickup; preserve reviewed configuration.
+- Existing project memory repair (Update): https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=update — restore memory structure, report distribution, Loops and pickup; preserve reviewed configuration.
 - Existing-project repair evidence and completion checks: https://uaix.org/assets/agent-setup-guidance/repair-verification.txt
 
-## Four memory operations
-- Create: https://uaix.org/agent-setup.txt
-- Add agent type to agent: https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt
-- Add project type to project: https://uaix.org/assets/agent-setup-guidance/add-project-type.txt
-- Update / Maintenance: https://uaix.org/assets/agent-setup-guidance/update.txt
+## Six memory operations
+- Create: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=create
+- Add agent type to agent: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type
+- Add project type to project: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-project-type
+- Update / Maintenance: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=update
+- Restore from Handoff: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff
+- Reinforce and Clean for Pre-Handoff: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff
 
 Add Agent Type extends one existing agent by one approved type at a time, preserving its other types. Each individual work prompt selects the one active type for its assignment; no setup-time activation or permission union. See https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt.
 
-Individual work prompts select exactly one approved type for the assignment, verify definition and required association separately, and expire the active type at task completion. Direct task guidance: https://uaix.org/assets/agent-setup-guidance/individual-work.txt. Missing association or definition: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type. This is not a fifth setup operation.
+Individual work prompts select exactly one approved type for the assignment, verify definition and required association separately, and expire the active type at task completion. Direct task guidance: https://uaix.org/assets/agent-setup-guidance/individual-work.txt. Missing association or definition: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type. Individual work is not a setup operation.
 
-## Project handoff prompts (not setup operations)
-- https://uaix.org/docs/project-types/session-handoff-prompts.html — copy either prompt.
+## Project handoff operations (same builder; not configuration changes)
+- https://uaix.org/docs/project-types/session-handoff-prompts.html — opens the corresponding operation in the unified builder; copy its URL alone or optional full prompt.
 - https://uaix.org/assets/agent-setup-guidance/finish-project.txt — finish and verify.
 - https://uaix.org/assets/agent-setup-guidance/open-project.txt — fresh pickup.
 - https://uaix.org/session-handoff-prompts.json — prompt index.
+
+## Licensing
+UAIX Source-Available platform policy: https://uaix.org/LICENSE.txt and https://uaix.org/license-policy.json. User-specific generated outputs may be freely reused commercially. Source review and contributions are allowed; unauthorized platform clones and production deployments are restricted. Prior and third-party rights remain intact. URL-only agent setup remains supported.
+
+Source and Contributions: https://uaix.org/en-us/governance/source-and-contributions/ — review selected public code and submit patches; no private root archive.

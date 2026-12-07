@@ -171,3 +171,7 @@ The advanced roster uses project-aware advisory type options and templates, with
 ## Wizard live preview and draft downloads
 
 Manual users can inspect current configuration and advisory file templates at any step, download configuration JSON, an individual text preview, or a non-installable indexed draft ZIP. Do not bypass review, generate finished project memory on UAIX, upload private data, or infer authority. Actual project memory remains agent-authored. [Wizard live draft preview](../docs/project-types/reports/wizard-draft-preview.html#implementation).
+
+## Setup form authority
+
+The setup form is the single human prompt generator for six intents. Each always exposes an independently copyable configured URL (sufficient by itself) and an optional full prompt containing the same URL. No competing generic prompts. New Create defaults to project discovery, active memory only, Loops on; existing operations preserve reviewed configuration. Handoff uses existing project evidence, not Create settings. Private free text stays local or in the optional prompt, never in URLs. [Setup form authority](../docs/project-types/reports/setup-form-authority.html#implementation).

@@ -173,7 +173,7 @@
   }
   function buildExistingUpdatePrompt(root, options, entryUrl) {
     const request = root.querySelector("[data-update-request]").value.trim();
-    return ["Refresh and repair the existing UAIX AI memory for this project. Use the project knowledge you already have and your authorized tools. Read " + entryUrl + " and apply the following workflow. No human form, generated ZIP, upload or MCP connection is required.",
+    return ["Refresh and repair the existing UAIX AI memory for this project. Use the project knowledge you already have and your authorized tools. Read " + entryUrl + " and apply the following workflow. Follow the operation and scope selected in this generated prompt. No generated ZIP, upload or MCP connection is required.",
       request ? "Specific user request (local task scope, not automatic permission): " + request : "No configuration change requested. Perform a full memory health check and repair.",
       ...options.agent_update.steps].join("\n\n");
   }
@@ -200,9 +200,11 @@
     lines.push("");
     lines.push(String(labels.setup_url || ""));
     lines.push(String(setupUrl || ""));
+    lines.push("This is the complete setup prompt generated from the user's reviewed form. Follow its selected configuration. Read the exact supplied URL and its receiving-agent guidance; public selections are identical in both paths. Use https://uaix.org/agent-setup.txt and https://uaix.org/memory-setup-contract.json as technical references for both the URL-only and optional full-prompt paths, not permission to override selections. Resolve only choices delegated by the form; preserve existing settings if a conflict is found and report it before changing them.");
+    lines.push("Selected behavior states: " + (options.feature_options || []).map(f => f.id + "=" + (featureSelected(root,f) ? "1" : "0")).join(", ") + ".");
     lines.push("");
     lines.push(String(labels.task_mode || "Task mode") + ": " + String(mode.label || modeId));
-    lines.push(nonCode ? (modeId === "update" ? "Update the existing project memory; preserve reviewed configuration and source authority." : "Create or normalize the selected project memory from actual work artifacts, not a presumed codebase.") : String(mode.opening || ""));
+    lines.push(nonCode ? (modeId === "update" ? "Update the existing project memory; preserve reviewed configuration and source authority." : "Create project memory only after verifying setup is absent; if it already exists, preserve it and use authorized Update instead. Inspect actual work artifacts, not a presumed codebase.") : String(mode.opening || ""));
     lines.push(String(mode.merge_rule || ""));
     lines.push("The receiving agent authors and maintains the actual project-specific memory in the authorized user environment. UAIX supplies public configuration, reference specifications and guidance only. Do not download or generate a UAIX project ZIP as a prerequisite. Create or update the actual files from inspected evidence. If the user explicitly needs a ZIP for handoff, the receiving agent prepares it locally from the reviewed project-specific files, with actual integrity and privacy checks. No private data goes to UAIX.");
     lines.push("Preserve protected anchors, exact source persona and the existing update URL unless explicitly authorized otherwise.");
@@ -314,10 +316,21 @@
       const target = mode()==="add-agent-type" ? addAgent : addProject;
       const value = sel => target.querySelector(sel).value.trim();
       let request = mode()==="add-agent-type" ? ["Existing agent (local target): "+(value("[data-add-agent-target]")||"Identify from context"), "Requested role: "+(value("[data-add-agent-role]")==="__custom__"?value("[data-add-agent-custom]"):value("[data-add-agent-role]"))] : ["Requested additional project type: "+(value("[data-add-project-type]")||"Determine from authorized task"),value("[data-add-project-type]")==="custom"?"Local description: "+value("[data-add-project-custom]"):""];
-      return [operation().label+". Read "+url+". Use existing project context and authorized tools; no form or ZIP required.", ...request.filter(Boolean), ...options.agent_operations.workflows[mode()]].join("\n\n");
+      return [operation().label+". Read "+url+". Honor the original URL public selections and any additional local task context in this optional prompt. Use existing project context and authorized tools; no generated ZIP required.", ...request.filter(Boolean), ...options.agent_operations.workflows[mode()]].join("\n\n");
     }
-    const currentUrl = () => existing() ? (isUpdate()?updateEntryUrl(options):operation().guidanceUrl) : buildWizardUrl(root, options);
-    const currentPrompt = url => existing() ? (isUpdate()?buildExistingUpdatePrompt(root, options, url):extensionPrompt(url)) : buildAgentPrompt(root, options, url);
+    const isHandoff = () => !!(operation() && operation().operationKind === "session-handoff");
+    function currentUrl() {
+      if (!existing()) return buildWizardUrl(root, options);
+      const url = new URL(operation().guidanceUrl);
+      if (mode()==="add-agent-type") {const id=addAgent.querySelector("[data-add-agent-role]").value;if(id)url.searchParams.set("role",id);}
+      if (mode()==="add-project-type") {const id=addProject.querySelector("[data-add-project-type]").value;if(id)url.searchParams.set("project",id);}
+      return url.toString();
+    }
+    function currentPrompt(url) {
+      if (!existing()) return buildAgentPrompt(root, options, url);
+      if (isHandoff()) return [operation().label+". Read "+url+". Use the existing authorized project or supplied handoff; preserve its approved configuration.", ...options.agent_operations.workflows[mode()]].join("\n\n");
+      return isUpdate()?buildExistingUpdatePrompt(root, options, url):extensionPrompt(url);
+    }
     const primary = root.querySelector("[data-project-primary]");
     function canRender() {
       if (!gated) return true;
@@ -338,7 +351,10 @@
         if(addProject){const custom=addProject.querySelector("[data-add-project-type]").value==="custom";addProject.querySelector("[data-add-project-custom-row]").hidden=!custom;addProject.querySelector("[data-add-project-custom]").disabled=addProject.hidden||!custom;}
         root.querySelectorAll("[data-create-output-label]").forEach(el=>el.hidden=updating);
         root.querySelectorAll("[data-update-output-label]").forEach(el=>el.hidden=!updating);
+        const handoff = root.querySelector("[data-handoff-only]"); if(handoff)handoff.hidden=!isHandoff();
         if (openLink) openLink.hidden=updating;
+        const reference = root.querySelector("[data-setup-url-reference]");
+        if (reference) { reference.hidden=updating; reference.inert=updating; }
       }
       syncRoleOptions(root, options);
       if (gated) {
@@ -382,7 +398,7 @@
     if (window.UAIXNativeProject) window.UAIXNativeProject.mount(root, controls, false);
     setSelectionFromLocation(root, options);
     const requestedOperation = new URLSearchParams(window.location.search).get("operation");
-    if (["create","update","add-agent-type","add-project-type"].includes(requestedOperation)) { const radio=root.querySelector('[data-memory-prompt-mode="'+requestedOperation+'"]'); if(radio)radio.checked=true; }
+    if ((options.agent_operations.entries || []).some(op=>op.id===requestedOperation)) { const radio=root.querySelector('[data-memory-prompt-mode="'+requestedOperation+'"]'); if(radio)radio.checked=true; }
     render();
     if (window.UAIXNativeProject) window.UAIXNativeProject.ready(root);
     if(root.querySelector("[data-simple-project-selector]")){
@@ -407,6 +423,7 @@
         }).catch(function () {
           if (status) {
             status.textContent = root.getAttribute("data-copy-failed") || "Copy unavailable";
+            if(output){output.focus();output.select();}
           }
         });
       });

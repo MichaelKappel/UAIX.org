@@ -156,23 +156,23 @@
   },
   "counts": {
     "en-US": {
-      "authoritative": 210,
+      "authoritative": 211,
       "reviewed": 0,
       "availability_notice": 0
     },
     "zh-CN": {
       "authoritative": 0,
-      "reviewed": 174,
+      "reviewed": 175,
       "availability_notice": 36
     },
     "fr-FR": {
       "authoritative": 0,
-      "reviewed": 140,
+      "reviewed": 141,
       "availability_notice": 70
     },
     "es-ES": {
       "authoritative": 0,
-      "reviewed": 140,
+      "reviewed": 141,
       "availability_notice": 70
     }
   },
@@ -4023,6 +4023,24 @@
       "es-ES": {
         "status": "availability_notice",
         "source": "generated-availability-notice"
+      }
+    },
+    "page:governance/source-and-contributions": {
+      "en-US": {
+        "status": "authoritative",
+        "source": "native-release-overlay"
+      },
+      "fr-FR": {
+        "status": "reviewed",
+        "source": "native-release-overlay; translation review pending"
+      },
+      "es-ES": {
+        "status": "reviewed",
+        "source": "native-release-overlay; translation review pending"
+      },
+      "zh-CN": {
+        "status": "reviewed",
+        "source": "native-release-overlay; translation review pending"
       }
     }
   }
