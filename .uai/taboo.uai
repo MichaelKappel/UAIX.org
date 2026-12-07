@@ -104,3 +104,10 @@ Policy ID: `site-release-truth-v1`.
 # When a verified new version replaces an old version, retain only the current copy and remove the superseded bytes.
 # Preserve useful unique work in the canonical source or model root before deleting duplicates; keep receipts, not junk copies.
 # This explicit user directive supersedes older instructions allowing TinyRustLM source/model sprawl or forbidding the designated D: model store.
+
+## Unified Human Prompt Interface Prohibitions
+
+- Do not link human users to underdeveloped pages, standalone setup prompt composers, raw agent instruction files, or competing one-off prompt pages. All six memory setup, maintenance and handoff intents must use the localized AI Memory Setup URL Builder as the single human-facing prompt interface.
+- Do not generate agent URLs that bypass the builder or lose the selected operation or public form options. Opening the same generated URL in a fresh human browser must populate the selected intent and public controls and display the corresponding complete optional prompt in its textarea. Private free text must never enter the URL; explain that it must be supplied separately if needed.
+- Do not require a full prompt, another human form, JavaScript, MCP, or a generated project ZIP for URL-only agent execution. Keep independently copyable URLs and the optional prompt visible for every intent. Agent-only reference data may remain machine-readable and directly retrievable, but must not compete with or distract from the human form.
+- Do not confuse an existing-project repair or handoff with Create defaults. Preserve reviewed existing settings and keep Loops on by default for new Create work. Verify fresh-browser URL round trips and non-JavaScript receiving-agent guidance before release.
