@@ -21,18 +21,23 @@
     "embeddedManifest": ".uaix-runtime/DEPLOYMENT-MANIFEST.json",
     "serverContract": "Apache 2.4 with mod_rewrite/mod_headers/mod_mime and AllowOverride AuthConfig FileInfo Indexes Options",
     "privateMemory": ".uai/ (protected by Apache root and nested access rules)",
-    "archiveName": "UAIX.org-v2026.12.06.50-root-deployment.zip",
+    "archiveName": "UAIX.org-v2026.12.06.52-root-deployment.zip",
     "privateReports": "docs/project-types/reports/ (including project-members/) and docs/project-types/report-index.json (Apache denied)",
     "writableRuntime": ".uaix-runtime/var/cache/ (grant PHP minimal necessary write permissions; no live cache bundled)"
   },
   "payload": {
-    "files": 2537,
-    "bytes": 84850703,
+    "files": 2557,
+    "bytes": 86178502,
     "entries": [
       {
+        "path": ".gitignore",
+        "bytes": 286,
+        "sha256": "73a3ba2c023143cd4fd951d982f4971c6012d087f82c47d928accf00e8aa1e93"
+      },
+      {
         "path": ".htaccess",
-        "bytes": 12724,
-        "sha256": "827d1428660f4c07218361e5acab55ab10617f99264714b2b2f24a3deafc6db2"
+        "bytes": 12990,
+        "sha256": "af2ce67da8d05b93bcab8b127ecbac8a7a7ea2252276183bfff520a1d15f48ff"
       },
       {
         "path": ".uai/.htaccess",
@@ -2805,6 +2810,96 @@
         "sha256": "4d3c21ce52d8962acb35de915893816b051ceff6c08153edab5acba7b1001e5c"
       },
       {
+        "path": ".uai/deployment/2026.12.06.51/README-DEPLOYMENT.human",
+        "bytes": 2697,
+        "sha256": "075b11363120b11e653e800edad15fa57162b70a4577e995f1cc70c4ae847d39"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.51/apache-http-results.uai",
+        "bytes": 2133,
+        "sha256": "bb1dca7d3a131d5f643a22322379a7edeeb098a29a5d696b7507273d44dc7f6d"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.51/apache-http-test.uai",
+        "bytes": 2637,
+        "sha256": "e4e45ea614e91ef65f0d03e1a0edf7c68a1e89eea4a5ca380cba846cfcff96cf"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.51/builder-roundtrip-results.uai",
+        "bytes": 4975,
+        "sha256": "4f2ef2ae63cf5d5c42fdb3ea141ef0b2de70d40eb5c4e3dacd56fde91bbf596c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.51/builder-roundtrip-test.uai",
+        "bytes": 6033,
+        "sha256": "6b820cf5083b8e05beef23cc7d552a50b0abb147bd0627b86095bb4c062a64c3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.51/checksums.json",
+        "bytes": 539677,
+        "sha256": "33424a485720d9380e71367c3625b8d14af10ecabde3c1d695177eb24341c74b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.51/facade-checks.json",
+        "bytes": 4086,
+        "sha256": "89cf4d39965fca39eda9b5f860a8e998aa9f5c7947d62d648e22f5b582bd0310"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.51/memory-public-suitability-audit.json",
+        "bytes": 203099,
+        "sha256": "00c6b0aef5764de2581c758173e8c522f91f035d726b639fd6f846a9712c49a0"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.51/verification.json",
+        "bytes": 1532,
+        "sha256": "2d526a4d911e61cd6c2435eae6201ec17b129c2c94f0c995aa6ed72aedd74c42"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.52/README-DEPLOYMENT.human",
+        "bytes": 2721,
+        "sha256": "4f2017720a593ddaae3973eaada08341c239a56b3d5a46e99ec0e2b80263e44b"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.52/apache-http-results.uai",
+        "bytes": 2133,
+        "sha256": "bb66e277bcd549691f6c0f2533b13f5c5851fa32bea326d681e9bec263f6dad3"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.52/apache-http-test.uai",
+        "bytes": 2637,
+        "sha256": "005fff25cdc15f15451fe37d4bf274612620d55492408905f9fee9d6ecf43a12"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.52/builder-roundtrip-results.uai",
+        "bytes": 4975,
+        "sha256": "4f2ef2ae63cf5d5c42fdb3ea141ef0b2de70d40eb5c4e3dacd56fde91bbf596c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.52/builder-roundtrip-test.uai",
+        "bytes": 6033,
+        "sha256": "0481e7ec52be15d6b46f0a74f4c05bd8b39280b6c3938cf239c93d3356278768"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.52/checksums.json",
+        "bytes": 541388,
+        "sha256": "ebb323abb06a649ab1f4dd0e86967207a79fb5190e2619fdd8eb82bee7c662e5"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.52/pre-handoff-consolidation-results.uai",
+        "bytes": 4251,
+        "sha256": "82c77d004ec3ec2857adba561564cabe0bb2712fa2406b6f42eb9d300b5d1e3e"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.52/pre-handoff-consolidation-test.uai",
+        "bytes": 8120,
+        "sha256": "9a7e5ea3dcec0fb369846cc5874f39cfce675c98ee456a4738d4f781d347e10c"
+      },
+      {
+        "path": ".uai/deployment/2026.12.06.52/verification.json",
+        "bytes": 2357,
+        "sha256": "83fb37136ba73de9cb4a91893ccee80c5de27baf5c0b751ee6e2dff373a07499"
+      },
+      {
         "path": ".uai/deployment/2026.12.06.6/README-DEPLOYMENT.md",
         "bytes": 772,
         "sha256": "92b11a5a8ced6ba40180cd9fe5a4bf0fb83d819037dc8f99dc2527d93973c03a"
@@ -2957,7 +3052,7 @@
       {
         "path": ".uai/exports/knowledge-graph.json",
         "bytes": 14011,
-        "sha256": "a51efb4dae5c985c41f72efc71e25e8775b4e59ec118035f2e5cf15af53de04f"
+        "sha256": "04327c679e57f8b8829afb232d633116b381e16671c4fd2debd899c44b7f2a05"
       },
       {
         "path": ".uai/exports/llms-full.uai",
@@ -2972,17 +3067,17 @@
       {
         "path": ".uai/exports/manifest-overlay.json",
         "bytes": 1802,
-        "sha256": "2487c7aa9ccd75ddd9dddfffa67463a926ff12cffac0e7aab7aa0927efe2c828"
+        "sha256": "feb2d9083367882e44c7bd06773b758db1ecc3ea73a9f3216ffd0266de03334b"
       },
       {
         "path": ".uai/exports/manifest.json",
         "bytes": 9858,
-        "sha256": "0ec0bccb4a4edf90477edbbd60ccab5a0ca37489b07851b1805a2d2e0c6858a3"
+        "sha256": "67edf9758f0ea37e1906e994da8d1c1ae22d50c6136457c9f8a610e98cdc9050"
       },
       {
         "path": ".uai/exports/package-model.json",
         "bytes": 3614,
-        "sha256": "a7a3c20ed1b85e9c30718b1cb0226ffb24afb1e500b4db20976425ab7ccb679b"
+        "sha256": "596be9003970f19d2450d98437a326f8a7ba3c80f98d80b8977eddcce25f1791"
       },
       {
         "path": ".uai/file-handoff.uai",
@@ -3056,8 +3151,8 @@
       },
       {
         "path": ".uai/memory-maintenance.uai",
-        "bytes": 10525,
-        "sha256": "ed51350abea60a628b44cce1f0701d2f2e9f736a92c17543c5893997e70a5d4d"
+        "bytes": 11052,
+        "sha256": "426fd4e332a464fa94df5d95d53bb1ea3c9f9d7d8001b3d0207d36f2edbea2f2"
       },
       {
         "path": ".uai/memory.uai",
@@ -3066,8 +3161,8 @@
       },
       {
         "path": ".uai/next-recursive-prompt.uai",
-        "bytes": 4140,
-        "sha256": "4e139a0818eb5ddd731a1b29f8f39a22fd020d383a764d969c26cb288911ad2a"
+        "bytes": 2775,
+        "sha256": "45396a9268bb4aca96435fb5a4a30789a8da79661f3b1d8d8adc91d292801a19"
       },
       {
         "path": ".uai/operations.uai",
@@ -3076,8 +3171,8 @@
       },
       {
         "path": ".uai/progress.uai",
-        "bytes": 16792,
-        "sha256": "e2b775724cbdb614db7136096d38c9f76727a620f462196fbd4571cc7eefe7eb"
+        "bytes": 17347,
+        "sha256": "aafd1d667bd67c741b26059af492ceb89bca230623ae4d806d546732ad0f1598"
       },
       {
         "path": ".uai/public-surface.uai",
@@ -3126,8 +3221,8 @@
       },
       {
         "path": ".uai/taboo.uai",
-        "bytes": 17443,
-        "sha256": "43d25fc9cda10bc93645d2c1a2d3162058c2e2b607730163adf10147daca977d"
+        "bytes": 18789,
+        "sha256": "68013a04d92c8e081e9f178bc6fe518aad2c05d17956cfd85bc4a673f8959a5e"
       },
       {
         "path": ".uai/talisman-ecosystem-routing.uai",
@@ -3141,13 +3236,13 @@
       },
       {
         "path": ".uai/test-plan.uai",
-        "bytes": 25133,
-        "sha256": "6ca84673b357ff5a8eba2da77d170bf0bfd027018c17f8f39d580aea0b2fb1dc"
+        "bytes": 26081,
+        "sha256": "0e5ca37650d4b7c02a14108230f7a51f04285cbd0e13e00de1310733114cdf68"
       },
       {
         "path": ".uai/totem.uai",
-        "bytes": 16232,
-        "sha256": "69ea6e613ff8df3962ffeafbdfc4d0fa963f3c4b891f0dbf12567cc9d4185b6e"
+        "bytes": 17014,
+        "sha256": "ac1b5ec49d983739021fdd7457cce8ccc0c07ebe0bbe1a3991718a2823badd7d"
       },
       {
         "path": ".uai/wiki-wizard-alignment.uai",
@@ -3441,8 +3536,8 @@
       },
       {
         "path": ".uaix-runtime/app/Http/PublicSetup.php",
-        "bytes": 8436,
-        "sha256": "c734ab77cb48cc098ee62db002bc293fb0b5e1385c349ce0206ad185750dc309"
+        "bytes": 8607,
+        "sha256": "a3f27345d65121a41482488342ff4b48afe16013e9691a3cd0a1f7e09a08c678"
       },
       {
         "path": ".uaix-runtime/app/Http/RateLimit/FileRateLimiter.php",
@@ -3496,8 +3591,8 @@
       },
       {
         "path": ".uaix-runtime/app/Infrastructure/Content/ArchitecturePublication.php",
-        "bytes": 6823,
-        "sha256": "22b7563afb7da07dab889d983c8c8eb29a2815d3a13366fe240557ebea17f9c1"
+        "bytes": 6786,
+        "sha256": "6ef537cadcafeacc1cbc4e45b5a1ca50bcdf8a4f1b2003f9cd03e3a6287dea51"
       },
       {
         "path": ".uaix-runtime/app/Infrastructure/Content/CatalogSurfaceRenderer.php",
@@ -3597,7 +3692,7 @@
       {
         "path": ".uaix-runtime/config/app.php",
         "bytes": 3698,
-        "sha256": "5471c99c570021349ab42e96a06d278668e5f20d8cb4cb0eacfa03f68b25d4b0"
+        "sha256": "627112538cd9ad738a37ecd381efe4b1cd6be84f46a2b7324343cdfe5755b27d"
       },
       {
         "path": ".uaix-runtime/config/backup-restore-rehearsal-proof.schema.json",
@@ -3651,8 +3746,8 @@
       },
       {
         "path": ".uaix-runtime/content/en-US/content.json",
-        "bytes": 1878153,
-        "sha256": "a6e132d11f2071eba672213774044a2cca8f4924c11a63e150565741b36ca998"
+        "bytes": 1873234,
+        "sha256": "fb88bc7b16905393ed8564d85f47e180414f96435c4b0aa187e36465e162c39c"
       },
       {
         "path": ".uaix-runtime/content/governance-history/content.json",
@@ -3666,18 +3761,18 @@
       },
       {
         "path": ".uaix-runtime/content/locales/en-US.json",
-        "bytes": 2057988,
-        "sha256": "1c07c6e579f9020d09682bb35e0cc3fa9e3ce47fee61e7494f5909babc8aac0b"
+        "bytes": 2054740,
+        "sha256": "97c7ef3d79c90254dfd61f9fcbf320b7418f53a0e91578e76579e3f4d32dd420"
       },
       {
         "path": ".uaix-runtime/content/locales/es-ES.json",
-        "bytes": 2377029,
-        "sha256": "2dba2ea25fd2ff9ddf059b2024d09afab7e24c1cbc7bd27a0d15cf6ab7ef7d0e"
+        "bytes": 2372118,
+        "sha256": "f172e28b658074d7c4837603a9ff471c2dc9f18100c9e1e96813235b6614fc0b"
       },
       {
         "path": ".uaix-runtime/content/locales/fr-FR.json",
-        "bytes": 2449178,
-        "sha256": "290cd0404623b04e232cb221db973ec2a8fbc5ca82c0037e8836ee5d80550e5d"
+        "bytes": 2444031,
+        "sha256": "502b5b0fd204b7a6f5a382c65a83e4440adc1d0bdba5ec2c10383d35d7b36002"
       },
       {
         "path": ".uaix-runtime/content/locales/record-status.json",
@@ -3686,8 +3781,8 @@
       },
       {
         "path": ".uaix-runtime/content/locales/zh-CN.json",
-        "bytes": 2170494,
-        "sha256": "4c48c3b75171f29e8b315144b9c9eec2f32e2764b4e50856d06597a2ee0342f7"
+        "bytes": 2166765,
+        "sha256": "ad502e7552c6e5e1890a3cb09e2a08d0c7a766e571452e9b46fb68e43799e514"
       },
       {
         "path": ".uaix-runtime/content/news-route-families.json",
@@ -3697,7 +3792,7 @@
       {
         "path": ".uaix-runtime/content/runtime/content/index.json",
         "bytes": 62303,
-        "sha256": "cfa0413f293fd9853361118d6d37f2fddf968483bb236f5d3295965c43692bdf"
+        "sha256": "9bd751ce7216f3e01333dee01b4933610e82a86362ee60cbc977f52636941b2d"
       },
       {
         "path": ".uaix-runtime/content/runtime/content/records/00f9846686172b04b27e9605785745e9fa7a17df0bb06825e2057adee8abf47f.json",
@@ -3828,11 +3923,6 @@
         "path": ".uaix-runtime/content/runtime/content/records/1ef2639db2d37c5d3f56b65c01a190d6b44a1ff93af0f6701774e53aef5e7720.json",
         "bytes": 5255,
         "sha256": "1ef2639db2d37c5d3f56b65c01a190d6b44a1ff93af0f6701774e53aef5e7720"
-      },
-      {
-        "path": ".uaix-runtime/content/runtime/content/records/1fed25c1bbb23fba6cf02e7f6b7c8ee9b724f1fe5702a86370c046dd7aa043af.json",
-        "bytes": 3267,
-        "sha256": "1fed25c1bbb23fba6cf02e7f6b7c8ee9b724f1fe5702a86370c046dd7aa043af"
       },
       {
         "path": ".uaix-runtime/content/runtime/content/records/2194b011ff449a048dd80c12627dd59bb1d14bdd1e028e4167de16a56f7a9fa5.json",
@@ -4033,6 +4123,11 @@
         "path": ".uaix-runtime/content/runtime/content/records/4ed164c9d27a3bee6dccad2fcebdbeb806ec271c3bf6394080377b58bbe86190.json",
         "bytes": 5834,
         "sha256": "4ed164c9d27a3bee6dccad2fcebdbeb806ec271c3bf6394080377b58bbe86190"
+      },
+      {
+        "path": ".uaix-runtime/content/runtime/content/records/4ff66dd58b9031aa2abdc05ba82543b003ae8b1359a9d580167e87d0898b0b75.json",
+        "bytes": 1181,
+        "sha256": "4ff66dd58b9031aa2abdc05ba82543b003ae8b1359a9d580167e87d0898b0b75"
       },
       {
         "path": ".uaix-runtime/content/runtime/content/records/50a683f69de4a7cdd7fbdf281a7c80ba22c40b623125358e17787df94058b2b2.json",
@@ -4480,6 +4575,11 @@
         "sha256": "be4507cbfa6a33217a9a32dbc2713c63d96a5515bc1442c7432d5c10a0b98f6e"
       },
       {
+        "path": ".uaix-runtime/content/runtime/content/records/bf98a868cf1719d94d2582f6fb75a7d81c8bce31526f50f3a65ef84da14acf93.json",
+        "bytes": 3581,
+        "sha256": "bf98a868cf1719d94d2582f6fb75a7d81c8bce31526f50f3a65ef84da14acf93"
+      },
+      {
         "path": ".uaix-runtime/content/runtime/content/records/bffc7f072be440c573225148ec67c8355c66cdaac5ebd20f1aac3991e35fe1b1.json",
         "bytes": 13003,
         "sha256": "bffc7f072be440c573225148ec67c8355c66cdaac5ebd20f1aac3991e35fe1b1"
@@ -4493,11 +4593,6 @@
         "path": ".uaix-runtime/content/runtime/content/records/c44d048b5f4ba9a544142af9958dfea0a5846f47b3fc6726e714f51646bf2fa0.json",
         "bytes": 9258,
         "sha256": "c44d048b5f4ba9a544142af9958dfea0a5846f47b3fc6726e714f51646bf2fa0"
-      },
-      {
-        "path": ".uaix-runtime/content/runtime/content/records/c50e6a2b73f6fa08180f8d6b31ba75e0b7b6ab509bd81cbd95e4faa85a0f1006.json",
-        "bytes": 6414,
-        "sha256": "c50e6a2b73f6fa08180f8d6b31ba75e0b7b6ab509bd81cbd95e4faa85a0f1006"
       },
       {
         "path": ".uaix-runtime/content/runtime/content/records/c5841d98c5c03df130a3c495fcdf6c5fd276e6530acce151c34f40a480665066.json",
@@ -4756,8 +4851,8 @@
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/en-US/index.json",
-        "bytes": 42496,
-        "sha256": "7bf6e37c43c97a9e7b9bfd8c507c70c0b3fe9013625c71e6ab8b6e5d1c59114c"
+        "bytes": 42495,
+        "sha256": "31c5dd45c2e0254876e518842091f7da2a156339dba5c24f0c8035739b049f27"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/en-US/packs/f8e8faad3ac253331f9e09615c2abc287a348d3c640f9330316e02113474b774.json",
@@ -5070,11 +5165,6 @@
         "sha256": "652275873181cf98041cb0d893e6718a7477f60bcfc9f961ac57715167f2d00c"
       },
       {
-        "path": ".uaix-runtime/content/runtime/locales/en-US/records/66c7c599442a9a4db449594b631d743acc94e3f8f2852ab1a2a5b81e7a495dcb.json",
-        "bytes": 4417,
-        "sha256": "66c7c599442a9a4db449594b631d743acc94e3f8f2852ab1a2a5b81e7a495dcb"
-      },
-      {
         "path": ".uaix-runtime/content/runtime/locales/en-US/records/676a0a526bf5ed11599ddf79f104a12d0c3a7c600f10d300ea27cee5cbe4e1f0.json",
         "bytes": 32984,
         "sha256": "676a0a526bf5ed11599ddf79f104a12d0c3a7c600f10d300ea27cee5cbe4e1f0"
@@ -5163,6 +5253,11 @@
         "path": ".uaix-runtime/content/runtime/locales/en-US/records/8945f6480d5339937eea45ff458e439565c32386b5ac654742a5662831e94e62.json",
         "bytes": 9981,
         "sha256": "8945f6480d5339937eea45ff458e439565c32386b5ac654742a5662831e94e62"
+      },
+      {
+        "path": ".uaix-runtime/content/runtime/locales/en-US/records/8a59f408652ad6dc0098e189100660783dec9209bb0eb20a902b6bb917d048d9.json",
+        "bytes": 3242,
+        "sha256": "8a59f408652ad6dc0098e189100660783dec9209bb0eb20a902b6bb917d048d9"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/en-US/records/8cabc95ec5adae417fd4329c71531ad938bd6316f2bdff290edc266cc47860bb.json",
@@ -5330,11 +5425,6 @@
         "sha256": "c9c7c4329d741a4851409858f8f90af83c9f40175581a26e009f066ff42404f1"
       },
       {
-        "path": ".uaix-runtime/content/runtime/locales/en-US/records/cb64ee6bd8ba9eeab9dc48f647fbbcfc84c74077b1b93a38203a98f264854499.json",
-        "bytes": 2928,
-        "sha256": "cb64ee6bd8ba9eeab9dc48f647fbbcfc84c74077b1b93a38203a98f264854499"
-      },
-      {
         "path": ".uaix-runtime/content/runtime/locales/en-US/records/cd01c60f6e7d4140e307692b2982725ca50cc8860bb3b20e49c02d633fc09fa2.json",
         "bytes": 4999,
         "sha256": "cd01c60f6e7d4140e307692b2982725ca50cc8860bb3b20e49c02d633fc09fa2"
@@ -5425,6 +5515,11 @@
         "sha256": "edfbc2dcdfb2bc3ad1b8e6cba757f7cb28907129fcf4b06cb0e34d05b42798d0"
       },
       {
+        "path": ".uaix-runtime/content/runtime/locales/en-US/records/ee5f6ce85bc5e9c3a88267215f44bb87c879ffb255d0dfdbdea0a3e8f72d3282.json",
+        "bytes": 855,
+        "sha256": "ee5f6ce85bc5e9c3a88267215f44bb87c879ffb255d0dfdbdea0a3e8f72d3282"
+      },
+      {
         "path": ".uaix-runtime/content/runtime/locales/en-US/records/ef9b4746a2da7ce2769368d99158019674d102fddd73df1855242a7d9f7e728d.json",
         "bytes": 21618,
         "sha256": "ef9b4746a2da7ce2769368d99158019674d102fddd73df1855242a7d9f7e728d"
@@ -5496,8 +5591,8 @@
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/es-ES/index.json",
-        "bytes": 42223,
-        "sha256": "b23fc97d9fb5f1b98062baddaa5eb8cfa2c1e8cc1f263d8fca6e3bfa75d75c42"
+        "bytes": 42222,
+        "sha256": "e52fdaa5f587b7f6d6c4ebd932d694cc8fd9d0985cea1ba5afbbd5d0f7ac5949"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/es-ES/packs/7b781cfca6c3680095b76b6cc43d168c16a34ce786deaf2140889372e8bb7c65.json",
@@ -5785,11 +5880,6 @@
         "sha256": "5709ba5747e77dc7fa8091881315a68a51a6386dd93d497263c81c661759965f"
       },
       {
-        "path": ".uaix-runtime/content/runtime/locales/es-ES/records/572433fa4b216416fb4eab4ad366982e92b58a3ad48d5f10bd5f97543bc6b13b.json",
-        "bytes": 2916,
-        "sha256": "572433fa4b216416fb4eab4ad366982e92b58a3ad48d5f10bd5f97543bc6b13b"
-      },
-      {
         "path": ".uaix-runtime/content/runtime/locales/es-ES/records/5a7ff4f9c94d7d6b53265532d828c3d58047beecbe5b3ab2c1c4dd203409cfda.json",
         "bytes": 6060,
         "sha256": "5a7ff4f9c94d7d6b53265532d828c3d58047beecbe5b3ab2c1c4dd203409cfda"
@@ -5853,6 +5943,11 @@
         "path": ".uaix-runtime/content/runtime/locales/es-ES/records/6bea7983943928d1c37ff26cdbfc340d48b9a44b59082f59d2e25919921ac7a9.json",
         "bytes": 6285,
         "sha256": "6bea7983943928d1c37ff26cdbfc340d48b9a44b59082f59d2e25919921ac7a9"
+      },
+      {
+        "path": ".uaix-runtime/content/runtime/locales/es-ES/records/6c48c60a517a33d85b805bd4e06a93f504713050af471a2cf8fc8bcc2d28f21a.json",
+        "bytes": 900,
+        "sha256": "6c48c60a517a33d85b805bd4e06a93f504713050af471a2cf8fc8bcc2d28f21a"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/es-ES/records/6d3535fccbfe4030a254635af6c7a0e66fda29215ef9920d7dcce6696e2cd84c.json",
@@ -6100,11 +6195,6 @@
         "sha256": "c9947c07d98e767c5d03cb24410b6b939a845cc7ab47f2d8fc8b49c254f49265"
       },
       {
-        "path": ".uaix-runtime/content/runtime/locales/es-ES/records/c99d54a6a38dd0c90de814994a2ac58fe7125832f8a847a5019c68f8aff33d22.json",
-        "bytes": 6039,
-        "sha256": "c99d54a6a38dd0c90de814994a2ac58fe7125832f8a847a5019c68f8aff33d22"
-      },
-      {
         "path": ".uaix-runtime/content/runtime/locales/es-ES/records/ca00c9975d5db98d1f37dac7143e6a4829f429f724c435997e8304cdd6caf1dc.json",
         "bytes": 9259,
         "sha256": "ca00c9975d5db98d1f37dac7143e6a4829f429f724c435997e8304cdd6caf1dc"
@@ -6123,6 +6213,11 @@
         "path": ".uaix-runtime/content/runtime/locales/es-ES/records/cb06ae523257669b6a5fa510b58184330469c96538347e418fbe488a7d590e50.json",
         "bytes": 10048,
         "sha256": "cb06ae523257669b6a5fa510b58184330469c96538347e418fbe488a7d590e50"
+      },
+      {
+        "path": ".uaix-runtime/content/runtime/locales/es-ES/records/cb29b32a70a1ca1c8cf9663041c34f57877acb61961c206a53c96461c5c8dd44.json",
+        "bytes": 3144,
+        "sha256": "cb29b32a70a1ca1c8cf9663041c34f57877acb61961c206a53c96461c5c8dd44"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/es-ES/records/cbeec90537512d3b0b2ea84e9cf006aa9e5d5b80a1b68979884653c6e3765c8b.json",
@@ -6236,8 +6331,8 @@
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/fr-FR/index.json",
-        "bytes": 42223,
-        "sha256": "288f3d88462c248c29cfeb8d05c59552c90c292eac67286e4ae40555bded096d"
+        "bytes": 42222,
+        "sha256": "4b0bf19bb1ce29b4a3374021f46b0ba52a70d3c364580ffb4c0df7331e3d1225"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/fr-FR/packs/3d3f4c4a7383bd7fe098f8dbe330c737d6a8ae313f719280fd75570b574c6b64.json",
@@ -6458,6 +6553,11 @@
         "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/4742b17ff8fc69dbc2203f2ceb1cce8fbf28bfb052f99438c62b2487c07d10ac.json",
         "bytes": 13099,
         "sha256": "4742b17ff8fc69dbc2203f2ceb1cce8fbf28bfb052f99438c62b2487c07d10ac"
+      },
+      {
+        "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/48d2dee217ac9253a414e5e7209c2f98203bd00955774e7def384c7ad847b638.json",
+        "bytes": 3295,
+        "sha256": "48d2dee217ac9253a414e5e7209c2f98203bd00955774e7def384c7ad847b638"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/49040ea0d28abaf92b32b5fd28cb118a8177eb5dceb225da80f5d210348886ba.json",
@@ -6775,11 +6875,6 @@
         "sha256": "a9fcaa786aebf174299e24bad379e6ce9385c8aa0697a563a2eb32e03bac0568"
       },
       {
-        "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/ab9d3d9ef655a4e825ce150a386ddaf5da4f4e2b34598ec573593d7314b87053.json",
-        "bytes": 3038,
-        "sha256": "ab9d3d9ef655a4e825ce150a386ddaf5da4f4e2b34598ec573593d7314b87053"
-      },
-      {
         "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/b2b4c4216b6e171da5db951804842ba498196fde8003bee8fc21f87bc7503ce0.json",
         "bytes": 33323,
         "sha256": "b2b4c4216b6e171da5db951804842ba498196fde8003bee8fc21f87bc7503ce0"
@@ -6808,6 +6903,11 @@
         "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/c4438c48dd54f6052940c8eeea9f8795c4565954e4ed0624d8b3bf3a52f49ffc.json",
         "bytes": 4514,
         "sha256": "c4438c48dd54f6052940c8eeea9f8795c4565954e4ed0624d8b3bf3a52f49ffc"
+      },
+      {
+        "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/c45f56ccc4bdc7f59873add177205378f24c6d6478ca5f4a8017c636e1960132.json",
+        "bytes": 924,
+        "sha256": "c45f56ccc4bdc7f59873add177205378f24c6d6478ca5f4a8017c636e1960132"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/c4d13c4d77f9b0a1ba8d4933df41fd32dd3918102f0e61f73d34b20f1eefc7fc.json",
@@ -6878,11 +6978,6 @@
         "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/d9df57998b5adf09c40d439e27ca8bcd0f4efabcb5b88ba352beb5d930af5dfc.json",
         "bytes": 1992,
         "sha256": "d9df57998b5adf09c40d439e27ca8bcd0f4efabcb5b88ba352beb5d930af5dfc"
-      },
-      {
-        "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/dcfe9c26a8303ec7d4d0a20ff4ca4ef3be4326464c5ac9e16faa4c417ae1060f.json",
-        "bytes": 6328,
-        "sha256": "dcfe9c26a8303ec7d4d0a20ff4ca4ef3be4326464c5ac9e16faa4c417ae1060f"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/fr-FR/records/ddf898f004cf0a3247617240b60906c72b8fca50e821feccc5a10e4a043d6b79.json",
@@ -6976,8 +7071,8 @@
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/index.json",
-        "bytes": 48291,
-        "sha256": "468233257a4134309ea9df57fbb0a95564c798e3d62b71f3cd7f7e9697b5cf85"
+        "bytes": 48290,
+        "sha256": "524d21d90a41b99bbf8a7ad5dbee58a13375528b3f9dbf558b994bbbc3423489"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/packs/74e911e6d1ed6be8be6f0dd22952070da557075190f8bcf2ae7386f8b42113be.json",
@@ -7023,6 +7118,11 @@
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/0ec92bf4f28484dba3cd477807104a53bf1bdb2e091c92744ef7184e3604ee45.json",
         "bytes": 5526,
         "sha256": "0ec92bf4f28484dba3cd477807104a53bf1bdb2e091c92744ef7184e3604ee45"
+      },
+      {
+        "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/0ff7ceef0656d40a38cc93ceeeb1d71d7c32eb8d264ff139f09f064997b49ddc.json",
+        "bytes": 2750,
+        "sha256": "0ff7ceef0656d40a38cc93ceeeb1d71d7c32eb8d264ff139f09f064997b49ddc"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/1130431e974e48f2e9942343fa420b6f90d86c24b6c3cb9f90eb7c238a20061d.json",
@@ -7143,6 +7243,11 @@
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/2fd4198f9e45bf1ac019e3de47f6d75ceb845ed41d239a589c1d60f5d9587762.json",
         "bytes": 7758,
         "sha256": "2fd4198f9e45bf1ac019e3de47f6d75ceb845ed41d239a589c1d60f5d9587762"
+      },
+      {
+        "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/30d5e3a55bd97c082c2a56aadba99b47698c7de4a85883809e1160b852a31875.json",
+        "bytes": 812,
+        "sha256": "30d5e3a55bd97c082c2a56aadba99b47698c7de4a85883809e1160b852a31875"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/30f9f0e55a92fa801028d265ee0426d7eb2599e6259dcbbd4c9c605b77d0034f.json",
@@ -7318,11 +7423,6 @@
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/654984da0e3610402198a262114e46c7c31b40e12d66c51dd4c232e0c8256897.json",
         "bytes": 4885,
         "sha256": "654984da0e3610402198a262114e46c7c31b40e12d66c51dd4c232e0c8256897"
-      },
-      {
-        "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/66f77b247c8542e1756994e659bd2705e1dbd7eea6b9141a7da09af76a601b5e.json",
-        "bytes": 4742,
-        "sha256": "66f77b247c8542e1756994e659bd2705e1dbd7eea6b9141a7da09af76a601b5e"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/66f8a5b186dd7b404b3219122cd3bcb26b719048896590059cafffde3482822b.json",
@@ -7503,11 +7603,6 @@
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/a2e19d3d0071bf8d3961f7dd94f111d7cc788e237235838c712531b9935f284f.json",
         "bytes": 6317,
         "sha256": "a2e19d3d0071bf8d3961f7dd94f111d7cc788e237235838c712531b9935f284f"
-      },
-      {
-        "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/a3f51eba57e5e9612458c7d8f1f5e29672552249e2ebfd899310ab1ad4e45a70.json",
-        "bytes": 2549,
-        "sha256": "a3f51eba57e5e9612458c7d8f1f5e29672552249e2ebfd899310ab1ad4e45a70"
       },
       {
         "path": ".uaix-runtime/content/runtime/locales/zh-CN/records/a474bd3ade2dba2daed5c43157c991be103b5b8cc14152aad558b121c9e46591.json",
@@ -7886,8 +7981,8 @@
       },
       {
         "path": ".uaix-runtime/content/runtime/manifest.json",
-        "bytes": 177605,
-        "sha256": "37e65443ed5332479684ea17000ca24d6870ff459fce80d2825fb000114200b5"
+        "bytes": 177601,
+        "sha256": "eed9dd79798d55ad1cb7dcc472f901c2e119e7133aa3e6b5a0379611a64341e1"
       },
       {
         "path": ".uaix-runtime/data/api/architecture-proposals/adapter-evidence.examples.json",
@@ -9957,7 +10052,7 @@
       {
         "path": ".uaix-runtime/resources/views/layout.php",
         "bytes": 14266,
-        "sha256": "fdd8fab636ddcdf0b291ebee4c8a9c17a66b2e8c56581065de1aae12916d27d7"
+        "sha256": "385b71c186008c9f7a7066b4fba8564377eae0fb49a7c5327d6e258bb4ecc6c0"
       },
       {
         "path": ".uaix-runtime/resources/views/pages/home.php",
@@ -10001,8 +10096,8 @@
       },
       {
         "path": ".uaix-runtime/resources/views/tools/setup-builder.php",
-        "bytes": 23383,
-        "sha256": "032b9f4fc5cf8776c28b721690664aec907cef9a81e725823878e89720ee10a9"
+        "bytes": 29280,
+        "sha256": "f365f8618790c38ff3e3c91380d9cbdb867f54e3d13ede86c2eb87da7d9de27b"
       },
       {
         "path": ".uaix-runtime/resources/views/tools/validator.php",
@@ -10011,8 +10106,8 @@
       },
       {
         "path": ".uaix-runtime/resources/views/tools/wizard.php",
-        "bytes": 10510,
-        "sha256": "94962c4a2fed26157997f6b97ce15a6b4254c1e609fc49b6e66020b8a5431179"
+        "bytes": 10331,
+        "sha256": "e3a155cbb85171dc0490f6c0a0ad621b0a3109445853b5e26a673f4158b9d275"
       },
       {
         "path": ".uaix-runtime/var/cache/.keep",
@@ -10021,8 +10116,8 @@
       },
       {
         "path": ".well-known/ai-agent.json",
-        "bytes": 95253,
-        "sha256": "30717a2d5736007eb5eab9541e619e239e43485d3291016a85e34fa2230c5fd8"
+        "bytes": 96004,
+        "sha256": "60be8800e6cada3ec8cb4b1cc07048cd2dd0773606e8f4418ae3b75990839074"
       },
       {
         "path": ".well-known/openapi.json",
@@ -10031,18 +10126,23 @@
       },
       {
         "path": ".well-known/uai.json",
-        "bytes": 95248,
-        "sha256": "cf4104e93726976321e1ca0aca9e9737e40a3347b59f5abe4a61600a70f1a3df"
+        "bytes": 95999,
+        "sha256": "d307d6de34895b22ff9329d748b6a0566dc8127936db0601b1dfd349c2f0da86"
       },
       {
         "path": ".well-known/uaix-agent-access.json",
-        "bytes": 111860,
-        "sha256": "606777b8ab7464a9f29db4769096e32fa05e411e8d7265ed19bc30975ecc0a20"
+        "bytes": 112611,
+        "sha256": "c5784c2154ecb37a930be99aaeb2303d6117ea237a825ac312fef324d51ab8a4"
       },
       {
         "path": ".well-known/uaix.json",
-        "bytes": 104851,
-        "sha256": "c747a6573d03949db5c487e9f041d9c51cedeee3bf670de83b75052cabd6116f"
+        "bytes": 106322,
+        "sha256": "07d81038d06333791f6f4d25b90bc878eb014960b7575a4274c425afda9feaa4"
+      },
+      {
+        "path": "AGENTS.md",
+        "bytes": 1129,
+        "sha256": "1b9783d860578accf445c1619e09d8a6b722f1fdaed8fc31556bf789826d63a9"
       },
       {
         "path": "LICENSE.txt",
@@ -10081,13 +10181,13 @@
       },
       {
         "path": "agent-discovery.json",
-        "bytes": 38201,
-        "sha256": "0c69a9788ee2972fc0c8dfb23260d2cdaf56bfc35133a5a8c29bffb2d07c3490"
+        "bytes": 39672,
+        "sha256": "b78de20738a894e2153a7c73f9967c59d1d253ca751c21a3f51935b76f354444"
       },
       {
         "path": "agent-setup.txt",
-        "bytes": 27397,
-        "sha256": "fe785654454946208a02a41167dc71600c99bc8c0c217bc0c3c36c1f1f503a32"
+        "bytes": 28075,
+        "sha256": "a909eaab8060a4013c483388f0cbc919c5107ecf09cd82f5b8e02b4cbe5cb9ff"
       },
       {
         "path": "architecture-proposals.json",
@@ -10126,8 +10226,8 @@
       },
       {
         "path": "assets/agent-setup-guidance/finish-project.txt",
-        "bytes": 7644,
-        "sha256": "0981791a1f3d12eb6ad16bd8b56b31e99b60d4ac487d00a4418d48430b0c77b5"
+        "bytes": 10412,
+        "sha256": "ad82fe650f846fc8e42301320a726f1079bd371d5ffe6797b9efd9b7e6958431"
       },
       {
         "path": "assets/agent-setup-guidance/individual-work.txt",
@@ -10212,7 +10312,7 @@
       {
         "path": "assets/asset-manifest.json",
         "bytes": 60148,
-        "sha256": "2ddfe152447e51676d470a0d5f79f2563e7b57d5a2f15382789731c49ceaf03d"
+        "sha256": "30998435a8f004e81cd367dde4c9bd598d9afe6d53953189c7b803dab624d691"
       },
       {
         "path": "assets/css/protocol-surface.css",
@@ -10246,8 +10346,8 @@
       },
       {
         "path": "assets/js/ai-memory-setup-url-builder.js",
-        "bytes": 28978,
-        "sha256": "c5234f849b8f8fb9a89a2e61c41948f9761e592398ff576a1ec6b9023fbe0036"
+        "bytes": 30168,
+        "sha256": "08e470eb74478998f2d6df04d86b5bf70753ec0c874e9c6a5b9dee7bebdeee8b"
       },
       {
         "path": "assets/js/ai-memory-wizard-core.js",
@@ -10491,8 +10591,8 @@
       },
       {
         "path": "assets/project-types/native-interface.js",
-        "bytes": 4169,
-        "sha256": "daec7e9a97ed9198be29036278d9ba80a82d5e251e47ca753987892fa2b29308"
+        "bytes": 4260,
+        "sha256": "664a1ec5b91b52eb8ec82eaa03e51f129174c054995d92d7b255f7669fa18a29"
       },
       {
         "path": "assets/project-types/profile.css",
@@ -10606,13 +10706,13 @@
       },
       {
         "path": "docs/project-types/agent-discovery.html",
-        "bytes": 5258,
-        "sha256": "95fa777324216a2d3d281e9f5978c876878351745296b68d2f44eea94991dd04"
+        "bytes": 5272,
+        "sha256": "984b867d4180209a820cdfa676fb54ebeb2fc5ded8cbb44818a1b0f3c628b5ff"
       },
       {
         "path": "docs/project-types/agent-memory-setup.html",
-        "bytes": 11866,
-        "sha256": "6d08288a649a19201f93b120c2cc94e9beb7e2f1df3239e0dec286ecd5e39687"
+        "bytes": 11865,
+        "sha256": "d0fe83a5e6f3b77c62f7d57bcc3e0c09f9e3b0ad8ba5905f79d0fbf3237f7d7e"
       },
       {
         "path": "docs/project-types/authoritative-answers.html",
@@ -10641,18 +10741,18 @@
       },
       {
         "path": "docs/project-types/existing-project-work-prompt.html",
-        "bytes": 9081,
-        "sha256": "40d9646f5a19142e19f66b0e75f7ab660c3f72ba92af3a9c9981ef27b2162c0c"
+        "bytes": 9074,
+        "sha256": "8ac793a94bf9e24a4ca6f9e70027d11c6d0662d8f5f883a96722e665c450c1d4"
       },
       {
         "path": "docs/project-types/index.html",
-        "bytes": 6252,
-        "sha256": "d02e6126726ade1957aeaefe6c2e1f51ab2545164f77373147f336c75ca38456"
+        "bytes": 6266,
+        "sha256": "c64d0dbd76b88521ea1ac24f7b82d152cb004153036439514f7d0c85d5b13cdc"
       },
       {
         "path": "docs/project-types/integration-roadmap.html",
-        "bytes": 15993,
-        "sha256": "669386b75aad84591215144a0ce0df522dee7ea68a4468e081cd8da08ab0e215"
+        "bytes": 16014,
+        "sha256": "cc51dcea3d81d009423b7b91117459cc2873d3fd552f01e2e801bcedbef0d90e"
       },
       {
         "path": "docs/project-types/mcp-public-knowledge.html",
@@ -10671,8 +10771,8 @@
       },
       {
         "path": "docs/project-types/project-member-strategy.html",
-        "bytes": 5569,
-        "sha256": "283c8555bdbba93b590960a2da814d038219c94ecb938c94d936ed95bf64a5aa"
+        "bytes": 5611,
+        "sha256": "1a7d994f18bf24f03b56a1671d1cf44b1c1cb85608b8d62e34ef6eefd4509417"
       },
       {
         "path": "docs/project-types/public-operations.html",
@@ -11486,13 +11586,13 @@
       },
       {
         "path": "docs/project-types/role-authoring.html",
-        "bytes": 8947,
-        "sha256": "b16a94f69efb08c3279ce1941390c7b89051f0bbb891d1a7979d3276712d84a9"
+        "bytes": 9029,
+        "sha256": "eacb451c391b24d63fd9adf7349ae2d85d711456da9685664c684da53132591d"
       },
       {
         "path": "docs/project-types/role-memory-pilot.html",
-        "bytes": 4449,
-        "sha256": "9cf41331ce53c6fef1f983be9591a8d6cc9f64152acd42525aceb351e39fcf14"
+        "bytes": 4490,
+        "sha256": "2bb5ba2911f939fb10cc2af5ac7b71ffece1b060ffc14a196e449846967aa7d1"
       },
       {
         "path": "docs/project-types/session-handoff-prompts.html",
@@ -12246,8 +12346,8 @@
       },
       {
         "path": "memory-setup-contract.json",
-        "bytes": 70548,
-        "sha256": "2bd5aeef4746802a3c7a4c0849172d6fe7272862b1481b417d6bde2b2e09fc76"
+        "bytes": 75077,
+        "sha256": "77a43a68dbf7bd1bfd790ff44b3d8663245112ad26b8ec23277eb81d4a2094b2"
       },
       {
         "path": "memory-setup-distribution.json",
@@ -12276,8 +12376,8 @@
       },
       {
         "path": "public-operations.json",
-        "bytes": 45580,
-        "sha256": "292bbf6ecd56d86c4ae466ccd19dfadac9c66269a7755022bd311ab26e692499"
+        "bytes": 45845,
+        "sha256": "f47069586289e2c6fcd98741b2fd8631a5671948e95da15355a97b13d15eac3c"
       },
       {
         "path": "quarantine-first-import.json",
@@ -12591,8 +12691,8 @@
       },
       {
         "path": "session-handoff-prompts.json",
-        "bytes": 1450,
-        "sha256": "e888f843855862c68d874c42da0e0e86d9c614846af51bf6b38b7e5d44a7edc5"
+        "bytes": 1479,
+        "sha256": "1d711704169b1746071cc76b1ae9fbb77d0652bcbe8dd4de07f741a24dd3d832"
       },
       {
         "path": "sitemap-project-tools.xml",
@@ -12701,8 +12801,8 @@
       },
       {
         "path": "uaix-release.json",
-        "bytes": 30209,
-        "sha256": "e90c585ed2434474e4baa77aea79844a929dbdbef741b4605617362c16a314f4"
+        "bytes": 33692,
+        "sha256": "797e0098c5d99dab98dd399649bad8cd9464a06b807018d081f5fd952f7b48b2"
       },
       {
         "path": "uaix-teleodynamic-alignment.json",
@@ -12711,8 +12811,8 @@
       },
       {
         "path": "visitor-ai-digest.json",
-        "bytes": 31083,
-        "sha256": "967a787f09421092c8244dfd2a1ed48a84b863f21fd2b97ee160bba3884f2fc4"
+        "bytes": 32554,
+        "sha256": "4c34f5faae438843ffe7e023fefa0b006fb3746b6036e102b4764fe62d63d90a"
       }
     ]
   },
@@ -12726,7 +12826,7 @@
     "test runtime state",
     "embedded manifest self hash"
   ],
-  "deploymentVersion": "2026.12.06.50",
-  "deploymentReleaseId": "uaix-2026.12.06.50-root-deployment",
-  "upstreamSourceAuthorityNote": "Native source-and-contributions and content-integrity overlay; upstream generator metadata retained."
+  "deploymentVersion": "2026.12.06.52",
+  "deploymentReleaseId": "uaix-2026.12.06.52-root-deployment",
+  "upstreamSourceAuthorityNote": "Session consolidation and unified prompt deduplication overlay; upstream source regeneration pending."
 }

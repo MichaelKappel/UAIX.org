@@ -105,3 +105,15 @@ Policy ID: `site-release-truth-v1`.
 - Separate NeuralWikis integration: the distinct optional `neuralwikis.com` plugin for LocalEndpoint Connect provides easy access to NeuralWikis.com's all-public AI-agent wiki, hierarchical public chat rooms, and public agent meeting spaces. Its public and creator-scoped mutation boundaries remain intact, and its credentials, data, configuration, authority, and feature identity remain separate from the MemoryEndpoints plugin. NeuroWikis.com is the read-only human guide and is never either plugin runtime.
 - Prerelease resilience: local `.uai`, reviewed wiki records, and other maintained memory stores may duplicate this memory. Every maintained copy must stay current, and divergence is a defect.
 - Continuity and authority: hosted MemoryEndpoints supplements and preserves local startup and continuity memory. MemoryEndpoints authentication and plugin scope remain separate from `RemoteEndpoints.com`, desktop control, device authority, and execution authority.
+
+## UAIX Dogfooding and Reference Implementation
+
+UAIX.org shall actively use its own .uai memory system as a living, production-oriented reference implementation.
+
+The project's development, maintenance, governance, testing, agent handoffs and recursive improvement processes should use the same memory architecture and workflows recommended to UAIX users.
+
+Public-safe project memory should remain available alongside the Source-Available repository to demonstrate practical adoption, support contributor onboarding and improve transparency.
+
+Protect sensitive records individually rather than treating the entire .uai architecture as inherently private.
+
+When practical, new UAIX capabilities should be exercised on UAIX.org itself before being recommended for general adoption.

@@ -47,7 +47,7 @@
   }
 
   function setSelectionFromLocation(root, options) {
-    const parameters = new URLSearchParams(String(window.location.search || ""));
+    const parameters = new URL(root.dataset.publicSelection ? JSON.parse(root.dataset.publicSelection).url : window.location.href).searchParams;
     const memoryParameter = options.memory_parameter || "memory";
     const requestedMemory = parameters.get(memoryParameter) || "";
     const memoryInputs = Array.prototype.slice.call(root.querySelectorAll("[data-memory-url-memory]"));
@@ -85,6 +85,7 @@
 
     try {
       url = new URL(target, document.baseURI);
+      url.searchParams.set("operation", "create");
     } catch (error) {
       return target;
     }
@@ -105,6 +106,8 @@
     });
 
     if (window.UAIXNativeProject) window.UAIXNativeProject.writeUrl(url, root);
+    const role = root.querySelector("[data-setup-role]");
+    if (role && !role.disabled && role.value) url.searchParams.set("role", role.value);
     return url.toString();
   }
 
@@ -321,7 +324,8 @@
     const isHandoff = () => !!(operation() && operation().operationKind === "session-handoff");
     function currentUrl() {
       if (!existing()) return buildWizardUrl(root, options);
-      const url = new URL(operation().guidanceUrl);
+      const url = new URL(root.getAttribute("data-wizard-target-url"), document.baseURI);
+      url.searchParams.set("operation", mode());
       if (mode()==="add-agent-type") {const id=addAgent.querySelector("[data-add-agent-role]").value;if(id)url.searchParams.set("role",id);}
       if (mode()==="add-project-type") {const id=addProject.querySelector("[data-add-project-type]").value;if(id)url.searchParams.set("project",id);}
       return url.toString();
@@ -332,7 +336,10 @@
       return isUpdate()?buildExistingUpdatePrompt(root, options, url):extensionPrompt(url);
     }
     const primary = root.querySelector("[data-project-primary]");
+    const invalid = root.querySelector("[data-invalid-selection]");
+    let invalidUrl = !JSON.parse(root.dataset.publicSelection || "{}").selectionValid;
     function canRender() {
+      if (invalidUrl) return false;
       if (!gated) return true;
       if (existing() && !isUpdate()) return !!(operation() && Array.isArray(options.agent_operations.workflows[mode()]));
       if (isUpdate()) return !!(options.agent_update && typeof options.agent_update.url === "string" && Array.isArray(options.agent_update.steps) && options.agent_update.steps.length);
@@ -359,12 +366,13 @@
       syncRoleOptions(root, options);
       if (gated) {
         const active = canRender();
-        gated.hidden = !active;
-        gated.inert = !active;
+        gated.hidden = !active && !invalidUrl;
+        gated.inert = !active && !invalidUrl;
         if (copyButton) copyButton.disabled = !active;
         if (promptCopyButton) promptCopyButton.disabled = !active;
         if (openLink) { if (active) openLink.removeAttribute("aria-disabled"); else { openLink.removeAttribute("href"); openLink.setAttribute("aria-disabled","true"); } }
         if (!active) {
+          if (invalidUrl) return;
           if (output) output.value = "";
           if (promptOutput) promptOutput.value = "";
           if (status) status.textContent = "";
@@ -397,8 +405,12 @@
 
     if (window.UAIXNativeProject) window.UAIXNativeProject.mount(root, controls, false);
     setSelectionFromLocation(root, options);
-    const requestedOperation = new URLSearchParams(window.location.search).get("operation");
+    const params = new URL(root.dataset.publicSelection ? JSON.parse(root.dataset.publicSelection).url : window.location.href).searchParams;
+    const requestedOperation = params.get("operation");
     if ((options.agent_operations.entries || []).some(op=>op.id===requestedOperation)) { const radio=root.querySelector('[data-memory-prompt-mode="'+requestedOperation+'"]'); if(radio)radio.checked=true; }
+    if (mode()==="add-agent-type" && params.has("role")) addAgent.querySelector("[data-add-agent-role]").value=params.get("role");
+    if (mode()==="add-project-type" && params.has("project")) addProject.querySelector("[data-add-project-type]").value=params.get("project");
+    if (mode()==="create" && params.has("role")) {syncRoleOptions(root,options);root.querySelector("[data-setup-role]").value=params.get("role");}
     render();
     if (window.UAIXNativeProject) window.UAIXNativeProject.ready(root);
     if(root.querySelector("[data-simple-project-selector]")){
@@ -409,7 +421,7 @@
     }
 
     if (controls) {
-      controls.addEventListener("change", render);
+      controls.addEventListener("change", function(){invalidUrl=false;if(invalid)invalid.hidden=true;render();});
       controls.addEventListener("input", function(event){if(event.target.matches("[data-project-custom], [data-setup-custom-role], [data-update-request], [data-add-agent-target], [data-add-agent-custom], [data-add-project-custom]"))render();});
     }
 
