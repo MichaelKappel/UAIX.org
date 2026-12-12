@@ -1,0 +1,148 @@
+{
+  "changed_memory_files": [
+    {
+      "path": ".uai/handoff-pattern.uai",
+      "before_bytes": 15649,
+      "after_bytes": 15295
+    },
+    {
+      "path": ".uai/startup-packet.uai",
+      "before_bytes": 2491,
+      "after_bytes": 2639
+    },
+    {
+      "path": ".uai/report-synthesis.uai",
+      "before_bytes": 20187,
+      "after_bytes": 17786
+    },
+    {
+      "path": ".uai/intake-outcome-ledger.uai",
+      "before_bytes": 6572,
+      "after_bytes": 5025
+    },
+    {
+      "path": ".uai/architecture.uai",
+      "before_bytes": 25463,
+      "after_bytes": 25619
+    },
+    {
+      "path": ".uai/memory.uai",
+      "before_bytes": 1271,
+      "after_bytes": 1281
+    },
+    {
+      "path": ".uai/deployment-memory-and-test-report.uai",
+      "before_bytes": 1716,
+      "after_bytes": 1630
+    },
+    {
+      "path": ".uai/matm-memory.uai",
+      "before_bytes": 3280,
+      "after_bytes": 3563
+    },
+    {
+      "path": ".uai/index.uai",
+      "before_bytes": 17552,
+      "after_bytes": 16841
+    },
+    {
+      "path": ".uai/system-profile.uai",
+      "before_bytes": 5842,
+      "after_bytes": 6046
+    },
+    {
+      "path": ".uai/next-recursive-prompt.uai",
+      "before_bytes": 6730,
+      "after_bytes": 4494
+    },
+    {
+      "path": ".uai/public-surface.uai",
+      "before_bytes": 29176,
+      "after_bytes": 21872
+    },
+    {
+      "path": ".uai/readme.human",
+      "before_bytes": 3034,
+      "after_bytes": 3182
+    },
+    {
+      "path": ".uai/long-term-memory.uai",
+      "before_bytes": 12942,
+      "after_bytes": 13348
+    },
+    {
+      "path": ".uai/test-plan.uai",
+      "before_bytes": 52045,
+      "after_bytes": 47391
+    },
+    {
+      "path": ".uai/receiver-brief.uai",
+      "before_bytes": 1764,
+      "after_bytes": 1944
+    },
+    {
+      "path": ".uai/decisions.uai",
+      "before_bytes": 14809,
+      "after_bytes": 14922
+    },
+    {
+      "path": ".uai/memory-maintenance.uai",
+      "before_bytes": 15544,
+      "after_bytes": 18190
+    },
+    {
+      "path": ".uai/constraints.uai",
+      "before_bytes": 24184,
+      "after_bytes": 24153
+    },
+    {
+      "path": ".uai/progress.uai",
+      "before_bytes": 41679,
+      "after_bytes": 2498
+    },
+    {
+      "path": ".uai/short-term-memory.uai",
+      "before_bytes": 17094,
+      "after_bytes": 447
+    },
+    {
+      "path": ".uai/exports/manifest.json",
+      "before_bytes": 9830,
+      "after_bytes": 9827
+    },
+    {
+      "path": ".uai/exports/llms-full.uai",
+      "before_bytes": 2438,
+      "after_bytes": 2639
+    },
+    {
+      "path": ".uai/exports/llms.uai",
+      "before_bytes": 2438,
+      "after_bytes": 2639
+    },
+    {
+      "path": ".uai/exports/knowledge-graph.json",
+      "before_bytes": 14011,
+      "after_bytes": 14011
+    }
+  ],
+  "feedback_source_sha256": "7726c5fc5f3c6b18ffe6c1a971724862757f150b544ffbb56cdbad4c168249fd",
+  "fingerprints": 27,
+  "owner_proof_rebindings": [
+    {
+      "finding_id": "R02-08",
+      "owner": ".uai/long-term-memory.uai#retrieval-contract",
+      "previous_section_sha256": "fbb0750aad92393b6ada3c8d3f2d9fe512eb8b07d74aac0e13fc8cbe0c8655ca",
+      "current_section_sha256": "0e59266dbe4d1cf0711b5751c155ab7c479474fc13e26dc7639b59b61db3ea4d",
+      "exact_text_unchanged": true
+    },
+    {
+      "finding_id": "R06-18",
+      "owner": ".uai/long-term-memory.uai#retrieval-contract",
+      "previous_section_sha256": "fbb0750aad92393b6ada3c8d3f2d9fe512eb8b07d74aac0e13fc8cbe0c8655ca",
+      "current_section_sha256": "0e59266dbe4d1cf0711b5751c155ab7c479474fc13e26dc7639b59b61db3ea4d",
+      "exact_text_unchanged": true
+    }
+  ],
+  "scope": "Local typed current memory, projections and pickup gate; public guidance proposal is not accepted or published. Other historical records not globally audited."
+}

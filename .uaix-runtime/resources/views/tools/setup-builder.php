@@ -183,7 +183,10 @@ $guidancePath=parse_url($operation['guidanceUrl'],PHP_URL_PATH);
 $guidance=file_get_contents(dirname(__DIR__,4).$guidancePath);
 $workflow = $agentContract['workflows'][$defaultPromptMode];
 $guidanceParts = array_map('trim', $workflow);
-if (!in_array(trim($guidance), $guidanceParts, true)) array_unshift($guidanceParts, trim($guidance));
+if (!in_array(trim($guidance), $guidanceParts, true)) {
+    $guidanceParts = array_values(array_filter($guidanceParts, static fn(string $step): bool => !str_contains($guidance, $step)));
+    array_unshift($guidanceParts, trim($guidance));
+}
 $serverPrompt=$public['selectionValid']?$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve unspecified settings; apply explicitly requested Update targets only after evidence and migration checks.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".implode("\n\n",$guidanceParts):"STOP: invalid or conflicting public selections. No authorized executable URL or prompt. Review the requested changes and submit a corrected URL.";
 ?>
 <section

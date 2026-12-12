@@ -118,9 +118,9 @@ During Update recover existing Loops selection; repair missing/stale continuatio
 
 Verify the actual Loops boundary and cold read from the root; compare persisted and returned next prompt; stop honestly when no work remains. Same-agent cold read is not independent-agent proof. [Completion checks](../assets/agent-setup-guidance/repair-verification.txt).
 
-## Four memory operations (2026.12.06.38)
+## Current memory operations
 
-Owner direction: Create, add agent type to agent, add project type to project, Update / Maintenance. One primary on Create; additive domain change is a separate existing-project operation. Roles require actual existing enabled Multi-Agent and authorized association to an existing identified agent; no auto-enrollment or grants. All operations agent-authored, single root, private input local. [Implementation and evidence](../docs/project-types/reports/four-memory-operations.html#implementation).
+Use [current six-operation scope](architecture.uai#current-memory-operations) and the canonical registry. Do not infer a current operation from a prior plan.
 
 ## Additive agent-type lifecycle (2026.12.06.39)
 

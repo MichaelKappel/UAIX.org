@@ -1,0 +1,622 @@
+{
+  "bundles": [
+    {
+      "id": "project-ai-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/startup-packet.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "project-handoff",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/startup-packet.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "agent-session-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/startup-packet.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "onboarding-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/startup-packet.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "decision-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/startup-packet.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "external-handoff-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/startup-packet.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "incident-audit-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/startup-packet.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "llm-wiki-export-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/startup-packet.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "office-assistant-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "executive-assistant-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "personal-assistant-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "chatbot-friend-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "companion-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "tutor-coach-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "creative-partner-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "household-assistant-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "customer-front-desk-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    },
+    {
+      "id": "general-non-project-ai-memory",
+      "reference_only": true,
+      "activation_ready": false,
+      "missing_required_paths": [
+        ".uai/archives/session-log.uai",
+        ".uai/exports/knowledge-graph.json",
+        ".uai/exports/llms-full.uai",
+        ".uai/exports/llms.uai",
+        ".uai/exports/manifest-overlay.json",
+        ".uai/exports/package-model.json",
+        ".uai/receiver-brief.uai",
+        ".uai/startup-packet.uai",
+        ".uai/system-profile.uai"
+      ],
+      "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+    }
+  ],
+  "template_changes": [
+    {
+      "bundle": "project-ai-memory",
+      "path": "README.md",
+      "before_bytes": 2045,
+      "after_bytes": 2724,
+      "before_sha256": "fde0d8e55f309e84090fc3ab48d720029b989b545ff12b1e5959dea860b61bbd",
+      "after_sha256": "c6c312e92815b349e45988ddec2946796cb6f55d97b0812969090b68f4971e27"
+    },
+    {
+      "bundle": "project-ai-memory",
+      "path": "AGENTS.md",
+      "before_bytes": 2236,
+      "after_bytes": 2659,
+      "before_sha256": "a2bd2ecfcb1bed3f74af430e8510bdb7f1e9aac5e4c12edb070dedfa320e1d1c",
+      "after_sha256": "651d33cf86d02873816e516be510d8495b758c0b6253deb9d0e1ad965f8b3482"
+    },
+    {
+      "bundle": "project-ai-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1674,
+      "after_bytes": 2060,
+      "before_sha256": "6faa08173a796042a218b180834a2a9c067581ff32aa758229de68317ece288e",
+      "after_sha256": "2296015b686df289ad57613b40666cb67173695043e9a6f5fe27fec189376ac4"
+    },
+    {
+      "bundle": "project-ai-memory",
+      "path": ".uai/archives/changelog.uai",
+      "before_bytes": 175,
+      "after_bytes": 422,
+      "before_sha256": "8a1d064f7d02294329200521e29d6d5dc0961a9ba5fd44fa21e75b2af5dd2016",
+      "after_sha256": "2c064236e777b8b556c46fd7f31acbfdf634461b249184ce4d15fc72338608d6"
+    },
+    {
+      "bundle": "project-ai-memory",
+      "path": ".uai/next-recursive-prompt.uai",
+      "before_bytes": 34546,
+      "after_bytes": 8026,
+      "before_sha256": "430e3bd879399bf1d63d8a2b47ab6f3437cf3b2da6719315ba2191251c5895de",
+      "after_sha256": "9acc45efb96f20fdcdac75a68275689f743218024801b5996db677947fc2ebb5"
+    },
+    {
+      "bundle": "project-handoff",
+      "path": "README.md",
+      "before_bytes": 2042,
+      "after_bytes": 2721,
+      "before_sha256": "1b3e737001417fff26d4627cc4403020e243b9101d46acae567b12dba71d51c4",
+      "after_sha256": "2f0e34a07d6d6546ce7544fac130fa96917c01fce4947289d151073198c83a1c"
+    },
+    {
+      "bundle": "project-handoff",
+      "path": "AGENTS.md",
+      "before_bytes": 2228,
+      "after_bytes": 2651,
+      "before_sha256": "3062f5f5f9ed186bdcb9ff2797e0944a3717bc83751da7399bc084d2c87d0af6",
+      "after_sha256": "5bffdc9cea465f17cb283bfc6363d3d5ee156c8be6e44e32dd2f3cacb67ccbc3"
+    },
+    {
+      "bundle": "project-handoff",
+      "path": ".uai/readme.human",
+      "before_bytes": 1654,
+      "after_bytes": 2040,
+      "before_sha256": "3f5874c3c17a21625e72eba86ccfebfbb73efcc503899eced7624fab6cfd51b1",
+      "after_sha256": "6cecb6e922f04ec0935ead2db97b9b7f2821c2dd17c65b4245bea7683b927918"
+    },
+    {
+      "bundle": "project-handoff",
+      "path": ".uai/archives/changelog.uai",
+      "before_bytes": 175,
+      "after_bytes": 422,
+      "before_sha256": "8a1d064f7d02294329200521e29d6d5dc0961a9ba5fd44fa21e75b2af5dd2016",
+      "after_sha256": "2c064236e777b8b556c46fd7f31acbfdf634461b249184ce4d15fc72338608d6"
+    },
+    {
+      "bundle": "project-handoff",
+      "path": ".uai/next-recursive-prompt.uai",
+      "before_bytes": 34546,
+      "after_bytes": 8026,
+      "before_sha256": "430e3bd879399bf1d63d8a2b47ab6f3437cf3b2da6719315ba2191251c5895de",
+      "after_sha256": "9acc45efb96f20fdcdac75a68275689f743218024801b5996db677947fc2ebb5"
+    },
+    {
+      "bundle": "agent-session-memory",
+      "path": "README.md",
+      "before_bytes": 1758,
+      "after_bytes": 2501,
+      "before_sha256": "7525b48d692752310e63bb22c64a4895e946368c1d0b44b5a857f5e376119891",
+      "after_sha256": "eb58018046bdb777d06f53e8e923883f8c823dd723214b5999d6668d1d366c76"
+    },
+    {
+      "bundle": "agent-session-memory",
+      "path": ".uai/archives/changelog.uai",
+      "before_bytes": 175,
+      "after_bytes": 422,
+      "before_sha256": "8a1d064f7d02294329200521e29d6d5dc0961a9ba5fd44fa21e75b2af5dd2016",
+      "after_sha256": "2c064236e777b8b556c46fd7f31acbfdf634461b249184ce4d15fc72338608d6"
+    },
+    {
+      "bundle": "agent-session-memory",
+      "path": ".uai/next-recursive-prompt.uai",
+      "before_bytes": 34546,
+      "after_bytes": 8026,
+      "before_sha256": "430e3bd879399bf1d63d8a2b47ab6f3437cf3b2da6719315ba2191251c5895de",
+      "after_sha256": "9acc45efb96f20fdcdac75a68275689f743218024801b5996db677947fc2ebb5"
+    },
+    {
+      "bundle": "onboarding-memory",
+      "path": "README.md",
+      "before_bytes": 1728,
+      "after_bytes": 2407,
+      "before_sha256": "2b49741ae57dbf37650bc167a98a209aa615e545ba9bba796feebe200a304f4e",
+      "after_sha256": "73ac012027a472bc55286022ddd9e5b6c2777482199377b099f0af27b45e7091"
+    },
+    {
+      "bundle": "onboarding-memory",
+      "path": ".uai/next-recursive-prompt.uai",
+      "before_bytes": 34546,
+      "after_bytes": 8026,
+      "before_sha256": "430e3bd879399bf1d63d8a2b47ab6f3437cf3b2da6719315ba2191251c5895de",
+      "after_sha256": "9acc45efb96f20fdcdac75a68275689f743218024801b5996db677947fc2ebb5"
+    },
+    {
+      "bundle": "decision-memory",
+      "path": "README.md",
+      "before_bytes": 1685,
+      "after_bytes": 2364,
+      "before_sha256": "0f351a6b7dc9180eab5a338a25e27c2a66e9cf94bad22b50fe4f08fc8b566b8c",
+      "after_sha256": "cc7394b7bc35e0cadf432d47693188114722b54fdc59245b64a69028dc518a85"
+    },
+    {
+      "bundle": "decision-memory",
+      "path": ".uai/archives/changelog.uai",
+      "before_bytes": 175,
+      "after_bytes": 422,
+      "before_sha256": "8a1d064f7d02294329200521e29d6d5dc0961a9ba5fd44fa21e75b2af5dd2016",
+      "after_sha256": "2c064236e777b8b556c46fd7f31acbfdf634461b249184ce4d15fc72338608d6"
+    },
+    {
+      "bundle": "decision-memory",
+      "path": ".uai/next-recursive-prompt.uai",
+      "before_bytes": 34546,
+      "after_bytes": 8026,
+      "before_sha256": "430e3bd879399bf1d63d8a2b47ab6f3437cf3b2da6719315ba2191251c5895de",
+      "after_sha256": "9acc45efb96f20fdcdac75a68275689f743218024801b5996db677947fc2ebb5"
+    },
+    {
+      "bundle": "external-handoff-memory",
+      "path": "README.md",
+      "before_bytes": 1797,
+      "after_bytes": 2520,
+      "before_sha256": "731710eefde2c4187d40131185cd985e93fd5776508f9be712fb182276d23ae1",
+      "after_sha256": "4ccd88a7526bc3f94d14de8ae573de501007f900c74bbea026206e2306f5ca5f"
+    },
+    {
+      "bundle": "external-handoff-memory",
+      "path": ".uai/archives/changelog.uai",
+      "before_bytes": 175,
+      "after_bytes": 422,
+      "before_sha256": "8a1d064f7d02294329200521e29d6d5dc0961a9ba5fd44fa21e75b2af5dd2016",
+      "after_sha256": "2c064236e777b8b556c46fd7f31acbfdf634461b249184ce4d15fc72338608d6"
+    },
+    {
+      "bundle": "external-handoff-memory",
+      "path": ".uai/next-recursive-prompt.uai",
+      "before_bytes": 34546,
+      "after_bytes": 8026,
+      "before_sha256": "430e3bd879399bf1d63d8a2b47ab6f3437cf3b2da6719315ba2191251c5895de",
+      "after_sha256": "9acc45efb96f20fdcdac75a68275689f743218024801b5996db677947fc2ebb5"
+    },
+    {
+      "bundle": "incident-audit-memory",
+      "path": "README.md",
+      "before_bytes": 1779,
+      "after_bytes": 2458,
+      "before_sha256": "293e58622fa283a721d722570bae5a24b8be350a061fa07d32ec4d73c5013bd5",
+      "after_sha256": "7ff700e4669280458c15199759039c803893286fd8500d7982be9e6037e3c17c"
+    },
+    {
+      "bundle": "incident-audit-memory",
+      "path": ".uai/archives/changelog.uai",
+      "before_bytes": 175,
+      "after_bytes": 422,
+      "before_sha256": "8a1d064f7d02294329200521e29d6d5dc0961a9ba5fd44fa21e75b2af5dd2016",
+      "after_sha256": "2c064236e777b8b556c46fd7f31acbfdf634461b249184ce4d15fc72338608d6"
+    },
+    {
+      "bundle": "incident-audit-memory",
+      "path": ".uai/next-recursive-prompt.uai",
+      "before_bytes": 34546,
+      "after_bytes": 8026,
+      "before_sha256": "430e3bd879399bf1d63d8a2b47ab6f3437cf3b2da6719315ba2191251c5895de",
+      "after_sha256": "9acc45efb96f20fdcdac75a68275689f743218024801b5996db677947fc2ebb5"
+    },
+    {
+      "bundle": "llm-wiki-export-memory",
+      "path": "README.md",
+      "before_bytes": 1778,
+      "after_bytes": 2457,
+      "before_sha256": "41640528e66a1ee69050ccbb970ee292d9d8ede6fe75e4dd6b1639e5214e189f",
+      "after_sha256": "07fad6d2f4f94205c36a2eed4c77fd88d02c9a31e64bd704ec873c757eb94976"
+    },
+    {
+      "bundle": "llm-wiki-export-memory",
+      "path": ".uai/next-recursive-prompt.uai",
+      "before_bytes": 34546,
+      "after_bytes": 8026,
+      "before_sha256": "430e3bd879399bf1d63d8a2b47ab6f3437cf3b2da6719315ba2191251c5895de",
+      "after_sha256": "9acc45efb96f20fdcdac75a68275689f743218024801b5996db677947fc2ebb5"
+    },
+    {
+      "bundle": "office-assistant-memory",
+      "path": "README.md",
+      "before_bytes": 2011,
+      "after_bytes": 2942,
+      "before_sha256": "3c63d45a00e072ae0fed55873cf7b37f9faefb1d52a919d9362a2effca6f8693",
+      "after_sha256": "f71625295098a2ae14ccdc28a1899d893a488d915aeb20a8811cd354be07b08a"
+    },
+    {
+      "bundle": "office-assistant-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1706,
+      "after_bytes": 2092,
+      "before_sha256": "4caa925a3eb8db7b7706388df0d5f2c0a8ce44c2c199c76aceed107c4bba745a",
+      "after_sha256": "a4e4d2b52288b39c5272529ba46d2affdc47ae4e2b5f3cf6b996d4728652346e"
+    },
+    {
+      "bundle": "executive-assistant-memory",
+      "path": "README.md",
+      "before_bytes": 1982,
+      "after_bytes": 2913,
+      "before_sha256": "827b3719af49a41ac69697591c1b7f55228a1569f00bef987fb18a1e3020a78c",
+      "after_sha256": "c84330e29a386624e7bd099ae15410096b52fd1a5f5f4c41d98863e7fd3eb47d"
+    },
+    {
+      "bundle": "executive-assistant-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1652,
+      "after_bytes": 2038,
+      "before_sha256": "af71bfd228c7918951ce79b5e50120a5808139b98d04c796f7b4491822c7db11",
+      "after_sha256": "49a4ba6699ccee5adf6b5fceb226dab606ee12a0d43e20ae0f553d38524ff7c8"
+    },
+    {
+      "bundle": "personal-assistant-memory",
+      "path": "README.md",
+      "before_bytes": 1882,
+      "after_bytes": 2813,
+      "before_sha256": "a6cde33bb14008c60efe0be0b2b5fbf28a79ccdaf2b31c73a9db943f71a20b90",
+      "after_sha256": "207964d2cde8e7d64a9ee26cb1b97553bed97ce129d77883afda55f67777b87c"
+    },
+    {
+      "bundle": "personal-assistant-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1629,
+      "after_bytes": 2015,
+      "before_sha256": "9cd4a58ecddc7a4dddfeb6d1b51412ce84ae57ddf79c825e86da3e582964024b",
+      "after_sha256": "90b6607da40fae2e78a42048c2c20394cd6e94dba14b7da5304651d0ffef4096"
+    },
+    {
+      "bundle": "chatbot-friend-memory",
+      "path": "README.md",
+      "before_bytes": 2065,
+      "after_bytes": 2996,
+      "before_sha256": "7ae4d243b8b80b85017e1bb7ade0c315be684ac3ec12ad55d43a7bb06374b51b",
+      "after_sha256": "f02a7b166e02fb7fc1c428e90e014f54a300671fe32f1e7d06a98ea1f5f11958"
+    },
+    {
+      "bundle": "chatbot-friend-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1763,
+      "after_bytes": 2149,
+      "before_sha256": "7c3103b4e5a13613e10b7235eb88fc4a245e1aba826a9d1c332c290ebe643d20",
+      "after_sha256": "d1fe3c41331d74537b5ab192d92f48ea908f6d5e04f935e0c005721f91ed201b"
+    },
+    {
+      "bundle": "companion-memory",
+      "path": "README.md",
+      "before_bytes": 1935,
+      "after_bytes": 2866,
+      "before_sha256": "b0aba52a811529b07b137de9f00a785d68df3882b7300decd9480090518d8fad",
+      "after_sha256": "84d460c7b577d4dd01fc3471eb91cff84cae4092a1a8d5132d214083693cb45a"
+    },
+    {
+      "bundle": "companion-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1632,
+      "after_bytes": 2018,
+      "before_sha256": "7ce71d49569d1bb85a0c5b8fd114cbcc6386da6ebd18dbc06f3ccbd341f58d51",
+      "after_sha256": "ecaf37f5e4bf2d2c35d2fa42e7735f3380b0f057e427226146ce35f0920dbe4d"
+    },
+    {
+      "bundle": "tutor-coach-memory",
+      "path": "README.md",
+      "before_bytes": 1913,
+      "after_bytes": 2844,
+      "before_sha256": "ebf626c90670aada216715ef732ca36afe2650ad61a1caf7f2627bab0dfb123e",
+      "after_sha256": "b832757dbaedcf39b26b53fbf4c076d8b04660f859ea5a50c1b74a9c39427f45"
+    },
+    {
+      "bundle": "tutor-coach-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1661,
+      "after_bytes": 2047,
+      "before_sha256": "99f5bf106724d385707e4e8ba8e123e7afdf26802e628d385a6469f8c84d043b",
+      "after_sha256": "234d6749d176d70e2e2294f9417307dc8f577eff62ecc958d702e6ceb494ebdd"
+    },
+    {
+      "bundle": "creative-partner-memory",
+      "path": "README.md",
+      "before_bytes": 1877,
+      "after_bytes": 2808,
+      "before_sha256": "22ff6cfa43e6120eaa94af104f07d5e088e900ecb3e4512f39e12e2417405020",
+      "after_sha256": "23c72e9fb7ba9904a38dba461b3481d144492401f90fe3a027b9ab4fbb0fd863"
+    },
+    {
+      "bundle": "creative-partner-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1665,
+      "after_bytes": 2051,
+      "before_sha256": "a88aa221797b20c897c11b9f1419690a84b8e4805e309a910f88f0bc8e13dd20",
+      "after_sha256": "7172795951cc52dd3096132f36431099972d24de1553776c1d1903257765027d"
+    },
+    {
+      "bundle": "household-assistant-memory",
+      "path": "README.md",
+      "before_bytes": 2006,
+      "after_bytes": 2937,
+      "before_sha256": "895ec57d141ec2b03dc6be7d1200a10d01c99bd49f9f31a922a6f0052883f3e6",
+      "after_sha256": "4cbb1997dbb69978e8436989b4505bc6279a8b311556e488c83ec3bfb47e74c6"
+    },
+    {
+      "bundle": "household-assistant-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1678,
+      "after_bytes": 2064,
+      "before_sha256": "bb83da8170bd544d92b7d7e0dc6bdfa0969199374157af9ea6a17587a1d73bfd",
+      "after_sha256": "178d2947bd394b5e5f2098e9c039a5cc92480281a59c70cf20549ac7ae1fafb8"
+    },
+    {
+      "bundle": "customer-front-desk-memory",
+      "path": "README.md",
+      "before_bytes": 2092,
+      "after_bytes": 3023,
+      "before_sha256": "bbf388bc225764d483b59b65935f0b30b37420e3730bc34cea257bf0c7959fb3",
+      "after_sha256": "23946a21187b2517645fb8aa88cf221bb27eb769a75f4d57a635b1e4e62a097f"
+    },
+    {
+      "bundle": "customer-front-desk-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1730,
+      "after_bytes": 2116,
+      "before_sha256": "7df1fdc57c807b3861813d96bf59d729ab73bde3528ccfe087d77cc41dbcaf33",
+      "after_sha256": "28463fea9b30025c0eb4e20d2a8874514c4bf24ba97ac26823b431882bef1c4b"
+    },
+    {
+      "bundle": "general-non-project-ai-memory",
+      "path": "README.md",
+      "before_bytes": 1920,
+      "after_bytes": 2851,
+      "before_sha256": "5e618574d18d3673778e13742008b46f8567fec9687746271ec0b9ba7b923abe",
+      "after_sha256": "e6b69b34d01b18a10766e7fbef4a6e3ebc6a6cb2ee2f481a721d07dbaf547d2d"
+    },
+    {
+      "bundle": "general-non-project-ai-memory",
+      "path": ".uai/readme.human",
+      "before_bytes": 1660,
+      "after_bytes": 2046,
+      "before_sha256": "72ea63d3dc6fc5778a063bca53226a6ed4ddc40163d56ca8577bbf88d90b9716",
+      "after_sha256": "e2d89ddc4769a5c539da8457d0760a3f2b61d1ea95041f1b8bd597d737f05592"
+    }
+  ],
+  "skill_version": "0.1.14",
+  "skill_documents_updated": 3,
+  "snapshot_files": 25,
+  "normative_required_sets_preserved": true,
+  "scope": "Local reference draft overlay; no installation, no new upstream build, no public deployment.",
+  "file_guidance_corrected": true
+}

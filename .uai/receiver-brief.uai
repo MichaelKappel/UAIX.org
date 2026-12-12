@@ -14,7 +14,7 @@ Use this package for E:/Source/WP/UAIX-NoWordPress after resolving [workspace.ua
 
 For runtime verification, follow [Advanced Persona](architecture.uai#advanced-persona) and require the UAIX baseline T01–T22 plus every package-added case declared by the package.
 
-.uai is hot memory only. [Index](index.uai) routes current topics; [long-term memory](long-term-memory.uai) routes AIWikis originals, reviews and history. Do not replay old work logs into current truth. Research-derived requirements are accepted design unless actual current source/check evidence establishes implementation.
+.uai is hot memory only. [Index](index.uai) routes current topics; [long-term memory](long-term-memory.uai) routes AIWikis originals, reviews and history. Do not replay old logs, rejected or superseded instructions into current truth. Retrieve historical material only for its declared evidence purpose; see [retention](memory-maintenance.uai#purpose-bound-retention-and-retrieval). Research-derived requirements are accepted design unless actual current source/check evidence establishes implementation.
 
 Read [effective configuration](system-profile.uai#effective-setup-configuration) before using [next-recursive prompt](next-recursive-prompt.uai) for continuation or directly related work. A specific current user request steers the task; review useful related plan content and live intake before choosing the next action. Do not treat a stored plan as authority to deploy or change protected sources.
 

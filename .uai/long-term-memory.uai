@@ -13,7 +13,7 @@ status: active
 
 .uai is hot memory. AIWikis is this project’s configured long-term source memory; begin at the [native corpus](../docs/architecture-update/reports/index.json) and [native owner map](../docs/architecture-update/source-to-change-register.json). Use the historical [architecture dossier](../../AIWikis/wiki/sources/uaix-architecture-update-2026-09-08.md) for prototype decisions and observations, or the [UAIX MATM index](../../AIWikis/wiki/uaix/matm-memory-index.md) for the earlier accepted design. These contextual pointers identify reviewed retrieval targets, not current runtime or release proof. Resolve package identity through [workspace.uai](../../workspace.uai) and inspect current publish manifests before relying on old deployment reports.
 
-Hash mismatch or missing destination means re-review before use. Keep every former pointer and its verification in the linked cold audit; do not copy historical pointer tables or report bodies back into hot memory.
+Hash mismatch or missing destination means re-review before use. Keep a former pointer or its verification only if a defined continuing evidence purpose requires it; do not copy historical pointer tables or report bodies back into hot memory. Apply [purpose-bound retention](memory-maintenance.uai#purpose-bound-retention-and-retrieval). All entries below are purpose-scoped evidence references, not startup loads, current operating instructions or execution authority. An external pointer cannot establish access, deletion or freshness.
 
 ## Repository-local history migration
 
@@ -106,14 +106,14 @@ The owner explicitly directs pulling historical wiki evidence into repository-lo
       "pointer_type": "local_file",
       "path": "../../AIWikis/raw/uaix/reports/2026-09-08-matm-intake/preservation.json",
       "target_location": "E:/Source/WP/AIWikis/raw/uaix/reports/2026-09-08-matm-intake/preservation.json",
-      "label": "Original and historical memory inventory",
-      "summary": "Retrieve checksum-verified original reports and the complete pre-compaction memory and export deck.",
+      "label": "Original-source custody and recovery proof",
+      "summary": "Verify original report custody or recover necessary source evidence using exact inventory hashes; do not load the old memory deck as operating context.",
       "pointer_status": "current",
       "authority": "UAIX source; AIWikis reviewed evidence storage",
       "source_authority": "Current human instruction and UAIX local source govern; preserved reports are inputs",
       "review_status": "reviewed-local",
       "quarantine_status": "clear-for-retrieval",
-      "contextual_trigger": "When exact original bytes, past decisions, release proof or rollback context are needed.",
+      "contextual_trigger": "Only for exact original-source custody verification, release evidence or an explicitly authorized recovery operation.",
       "checksum_hash": "sha256:05876b2006c1b4f4845531b7dc9d48979b980f379a5110b084203fe501996081",
       "review_evidence": "Verified local destination bytes and reviewed source map; lifecycle/verification records linked there",
       "owner_or_reviewer": "Codex / UAIX maintainers",

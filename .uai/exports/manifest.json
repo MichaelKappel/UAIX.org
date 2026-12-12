@@ -52,261 +52,415 @@
   "files": [
     {
       "path": ".uai/architecture.uai",
-      "bytes": 25463,
-      "sha256": "a1e6108d9cca6c4e051e29468ba7277af0db55e45cbee0b3877680e7b2df88ab",
-      "role": "current-memory"
+      "bytes": 25619,
+      "sha256": "d0fc2bbf28b49c445e02214454df1869abc0b243f817930076463218edef771b",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/coding-standards.uai",
       "bytes": 4743,
       "sha256": "002f8e958dd44863bccaf7bb2f1ba87e87f88d26310c908922aa7b2b560036b1",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/constraints.uai",
-      "bytes": 24184,
-      "sha256": "82b9c37c25ec548e985dd88b30c2bd18ec32ed63aa9146522aeb39454f4672d8",
-      "role": "current-memory"
+      "bytes": 24153,
+      "sha256": "3a6e351cde03da4e1b2669a07e41a19e51daf842587ff202bac5298af86ea5d3",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/context.uai",
       "bytes": 7152,
       "sha256": "d661398b72784c8fd53a98f80d50417c8f1581fb62072bc719e4f8ab12a490f0",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/decisions.uai",
-      "bytes": 14809,
-      "sha256": "38ed163e8eceb9ba6b97a688f06136b21a717dc40807e2166fdc2f682c6ec40b",
-      "role": "current-memory"
+      "bytes": 14922,
+      "sha256": "dbf14d2faed96d9cf97e54e51facb195976e49c02e2ba53d1644f804597214e3",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/deployment-memory-and-test-report.uai",
-      "bytes": 1716,
-      "sha256": "d978dfedc18ea107afcbcde19f69e4462fcc9ebf0e261d57447030ac9a29cc56",
-      "role": "current-memory"
+      "bytes": 1630,
+      "sha256": "4b862ead48c77de25940399d796bf54f0b77bfd885f3b73bfa82ef7a26fb609d",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/dotnet-nuget.uai",
       "bytes": 1319,
       "sha256": "8ffbc3832a0aa5cc13a9a09a409771b2790ab972967dc09263819bd19005055a",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/file-handoff.uai",
       "bytes": 10267,
       "sha256": "981781670ec4705aec7b72cda2c579ac5eef1cf9fd652bc5b741c73d4fb3fed1",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/handoff-pattern.uai",
-      "bytes": 15649,
-      "sha256": "e2d6f6890d5ec375371cf764349c241af2ced022631cb368cae769f3d239adc5",
-      "role": "current-memory"
+      "bytes": 15295,
+      "sha256": "399f9efabd5775cc0c7145b6a3bb1fe02d712981f150b92c90e728fe7f65eef5",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/identity.uai",
-      "bytes": 4623,
-      "sha256": "5c70bb3be6f883383b4c31c4a002d9cf8ce5d7092612fac1c1196208aad16302",
-      "role": "current-memory"
+      "bytes": 4440,
+      "sha256": "4ca5edabd4fdab93de503533088cd322794dd87eba9cd28585b249542bb9c1b4",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/index.uai",
-      "bytes": 17552,
-      "sha256": "f8cefd02333a00eff4fffc0d559cae569964b0f6bfcf0ec81b565119beaa195b",
-      "role": "current-memory"
+      "bytes": 6215,
+      "sha256": "f8358f2cb84d972231f1461dc0f5ff468de06edaf6b04f1acf307a49a892f45f",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/intake-outcome-ledger.uai",
-      "bytes": 6572,
-      "sha256": "d4998a12ad7d47e855e33770a74e11c7a4545326113877c02bf0b9125d4b6952",
-      "role": "current-memory"
+      "bytes": 4545,
+      "sha256": "9c000c9e831a8b2c6ced4543f248cec0ebdc5e7926305a184b8d0a65ffc09d69",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/long-term-memory.uai",
-      "bytes": 12942,
-      "sha256": "25fb27350300fca8648e3cef6869c89c96cfe3c380c9be84a5a922177118e9fc",
-      "role": "current-memory"
+      "bytes": 13348,
+      "sha256": "e9ffa8a04c575cd6113cb556db0091101852c095150ec265b2c1de2856dce482",
+      "role": "evidence-pointer-ledger",
+      "retrieval_role": "evidence-pointer-ledger"
     },
     {
       "path": ".uai/matm-artifacts.uai",
       "bytes": 6343,
       "sha256": "db4db5a25ddae6d009650f2d881b6003c146a67caaa84b8070258e42f3ceaca6",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/matm-capabilities.uai",
       "bytes": 7653,
       "sha256": "a43efd4b9ed774518ee19f713ed6a54490ac8747e55c989320453423fd9ae1cd",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/matm-coordination.uai",
       "bytes": 6489,
       "sha256": "80ef4bcb40e5d130acb50f6e7bff3dfc71e26b5056d4c3c6c5ed8fca242ec2df",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/matm-execution.uai",
       "bytes": 4741,
       "sha256": "a9ad2ed851b66146f5c1cd605f3fadbf67510b1f2f180d4c99152331442cf564",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/matm-learning-verification.uai",
       "bytes": 4783,
       "sha256": "0fb9b56af6dbe451120a67fa3879b2923a1aa5c845aed6079a9906f59be10aff",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/matm-memory.uai",
-      "bytes": 3280,
-      "sha256": "14343fb81fc8d932893d9cf9162da3f59b61d453125a4f810dd300c582a72eba",
-      "role": "current-memory"
+      "bytes": 3563,
+      "sha256": "2c7deab340ff65dcafcfb97f85a39a1ca33a76b71ab10337ce3e21c365adbe9d",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/matm-resources-observability.uai",
       "bytes": 6497,
       "sha256": "cdc24b7d9c36198d08f9f8a191d6ff4db1b2d4a2d3a90a291f8be97d1d445d67",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/matm-security-privacy.uai",
       "bytes": 12817,
       "sha256": "3b0e3f6e76f17e27e9199d2cc2d4ac673be01a4ac4fcb154b46b7707dab1c5ad",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/memory-maintenance.uai",
-      "bytes": 15544,
-      "sha256": "8892893f80652e8a3763ebbf089074b784de245b7017e67ff9a5e938d66634b7",
-      "role": "current-memory"
+      "bytes": 18190,
+      "sha256": "f2cc62ff1c170a84b2d44b80266734ad735afa816b08b6f156e81009769c608a",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/memory.uai",
-      "bytes": 1271,
-      "sha256": "8158807e7b3064eff18d7820d8800303271626f48246c01d60b966a7d28f52a3",
-      "role": "current-memory"
+      "bytes": 1281,
+      "sha256": "774f9a5099ab5611534169367a1a500ccde0e854e8d36710feccbebc3a186f91",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/next-recursive-prompt.uai",
-      "bytes": 6730,
-      "sha256": "4e8e033496e053386acd825d795605d951796ebcf02a4e4e4b1d2ab33acd43ec",
-      "role": "current-memory"
+      "bytes": 6407,
+      "sha256": "daf0cb640ed3c462f76383a6874b4237e28000af85274182f180f59df8de9414",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/operations.uai",
       "bytes": 1871,
       "sha256": "10b3d895628f19d9f8fd51fa3f8e99075e6e2631e2a767949b1bb2b579c660c0",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/progress.uai",
-      "bytes": 41679,
-      "sha256": "19dbbb776935af8c8445d047b48fe668ec3d8a5014eb44f09be6471e3e9e6222",
-      "role": "current-memory"
+      "bytes": 2498,
+      "sha256": "9a261dcb1a6b79edca5433b428dd1e1f5d0bcafe3f1f4723874d1d07615e4efa",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/public-surface.uai",
-      "bytes": 29176,
-      "sha256": "ea8040bf827f0c95b540b3ebd9a9caf6a738f8d7bcdb0cd2c0a05623dde430ba",
-      "role": "current-memory"
+      "bytes": 21872,
+      "sha256": "37fd86ba0c0f65ce8c5f28b710cdaa1a82f871149979c10de877a36e56c68a97",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/readme.human",
-      "bytes": 3034,
-      "sha256": "5bdda9d0ebfeddadbc9826790d7724af4259dd64da601b7ebe740c04b9bd748b",
-      "role": "current-memory"
+      "bytes": 3182,
+      "sha256": "41b1356ebb57c2cca1a72b9ca4a71eca7446cb5909a93dc413b435b57009d4a3",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/receiver-brief.uai",
-      "bytes": 1764,
-      "sha256": "d3423c6ff1c8ccf23a801dcd6a4a4e1ce7c4126b233f5afca7a449f8d8de2738",
-      "role": "current-memory"
+      "bytes": 1944,
+      "sha256": "c0431a021bb82cb04929d315b5709d5928709d273920f074e0cbb81258e42029",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/report-synthesis.uai",
-      "bytes": 20187,
-      "sha256": "69fe75835bf6175a0e312c07c7bc7d943c09a6ab9876ac6fcb8981a6ff013501",
-      "role": "current-memory"
+      "bytes": 17786,
+      "sha256": "c5511636a0fa81f76bc1d9e027532f8d089cd467d2383db8b7da4fd807ae38a0",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/short-term-memory.uai",
-      "bytes": 17094,
-      "sha256": "524cce0a66cba8ed38d0bf0cdd6b3d341b3432f4a1d9ef9df6ed57d7302a466c",
-      "role": "current-memory"
+      "bytes": 447,
+      "sha256": "13f9e4cb8d03f885cd6629e1d4767d563c09def93ec571ea1e12355f7b8e5b05",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/stack.uai",
       "bytes": 1664,
       "sha256": "16b5036e93c86a0d65a57b960037a2eed943744c98531e477ff23409f594fd07",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/startup-packet.uai",
-      "bytes": 2491,
-      "sha256": "f94471a15bbabd079310718b135624fe872d147894cfaae45f919db38769f31f",
-      "role": "current-memory"
+      "bytes": 3060,
+      "sha256": "197623d6222cf6b64f7fa64a9e94b4ce9f27706b33f1f92183bd9d16b8c5f10f",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/style.uai",
       "bytes": 3529,
       "sha256": "dd5496e2f4e89e5693a2d1835ef77a0e6315f2c767ee7cc8eea7c0266bac3c16",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/system-profile.uai",
-      "bytes": 5842,
-      "sha256": "6260a72373cacd99e17af271e4dcaa424ea182f1c661324ad5388661dd82301b",
-      "role": "current-memory"
+      "bytes": 6046,
+      "sha256": "b182243eb91a57454ee549f0aaa955c36f49b68336c50d8bad24233cc6f5d9ce",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/taboo.uai",
       "bytes": 18789,
       "sha256": "68013a04d92c8e081e9f178bc6fe518aad2c05d17956cfd85bc4a673f8959a5e",
-      "role": "protected-source-evidence"
+      "role": "protected-source-evidence",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/talisman-ecosystem-routing.uai",
       "bytes": 3754,
       "sha256": "03f9b3343001ded0d9699a4b28dc496f52052029ae83fe67263d88e187cd8980",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/talisman.uai",
       "bytes": 2277,
       "sha256": "0359b223c40a5a486dd685c0f680c5163bf5ae3a2d371de70f31374e76a89879",
-      "role": "protected-source-evidence"
+      "role": "protected-source-evidence",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/test-plan.uai",
-      "bytes": 52045,
-      "sha256": "c42e73595a5bdc9a2cf22707f6a7063d2a4d4b4763f84731aa011e7ffc4664ec",
-      "role": "current-memory"
+      "bytes": 48899,
+      "sha256": "9f8158bfebfbc069820f46f367f7823242b9d0bc98df47f0de7068ffb1b71162",
+      "role": "current-memory",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/totem.uai",
       "bytes": 17014,
       "sha256": "ac1b5ec49d983739021fdd7457cce8ccc0c07ebe0bbe1a3991718a2823badd7d",
-      "role": "protected-source-evidence"
+      "role": "protected-source-evidence",
+      "retrieval_role": "startup"
     },
     {
       "path": ".uai/wiki-wizard-alignment.uai",
       "bytes": 2242,
       "sha256": "0a5448e0edfac2765169d834eef80759c11db6531b859068375dd7d703ab5a7a",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/workspace-guidance.uai",
       "bytes": 2454,
       "sha256": "59fd9bcf49327f53a5b823211c516d4b127debbc049a53c0ec52618bbea8811c",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/world-context.uai",
       "bytes": 2004,
       "sha256": "b6b82e978e5134ae0fda4ef35972ca3bf49a1150f9db2628f519c93c3e3a7923",
-      "role": "current-memory"
+      "role": "current-memory",
+      "retrieval_role": "startup"
+    }
+  ],
+  "pickup_routing": {
+    "version": 1,
+    "startup": [
+      "AGENTS.md",
+      ".uai/readme.human",
+      ".uai/startup-packet.uai",
+      ".uai/memory-maintenance.uai",
+      ".uai/identity.uai",
+      ".uai/world-context.uai",
+      ".uai/totem.uai",
+      ".uai/taboo.uai",
+      ".uai/talisman.uai",
+      ".uai/progress.uai",
+      ".uai/constraints.uai",
+      ".uai/coding-standards.uai",
+      ".uai/file-handoff.uai",
+      ".uai/intake-outcome-ledger.uai",
+      ".uai/test-plan.uai",
+      ".uai/next-recursive-prompt.uai",
+      ".uai/index.uai",
+      ".uai/system-profile.uai"
+    ],
+    "focus": [
+      ".uai/architecture.uai",
+      ".uai/context.uai",
+      ".uai/decisions.uai",
+      ".uai/deployment-memory-and-test-report.uai",
+      ".uai/dotnet-nuget.uai",
+      ".uai/handoff-pattern.uai",
+      ".uai/matm-artifacts.uai",
+      ".uai/matm-capabilities.uai",
+      ".uai/matm-coordination.uai",
+      ".uai/matm-execution.uai",
+      ".uai/matm-learning-verification.uai",
+      ".uai/matm-memory.uai",
+      ".uai/matm-resources-observability.uai",
+      ".uai/matm-security-privacy.uai",
+      ".uai/memory.uai",
+      ".uai/operations.uai",
+      ".uai/public-surface.uai",
+      ".uai/receiver-brief.uai",
+      ".uai/report-synthesis.uai",
+      ".uai/short-term-memory.uai",
+      ".uai/stack.uai",
+      ".uai/style.uai",
+      ".uai/talisman-ecosystem-routing.uai",
+      ".uai/wiki-wizard-alignment.uai",
+      ".uai/workspace-guidance.uai"
+    ],
+    "evidence_pointer_ledgers": [
+      ".uai/long-term-memory.uai"
+    ],
+    "evidence_policy": "Separate exact authorized evidence read; never add to instruction context. No recursive expansion. Inventory is not a load request."
+  },
+  "onboarding_identity": {
+    "path": "AGENTS.md",
+    "bytes": 1247,
+    "sha256": "c3f7dcf95bbfe05cad6fa829715df32c854c027cca188cedf4469ae75385a577"
+  },
+  "pickup_dependencies": [
+    {
+      "path": ".uai/exports/aiwikis/manifest.json",
+      "bytes": 386,
+      "sha256": "5097515c38a054703d8651f6b816f9c50bf8e0590ab8c6ac33a9c55dd08341de"
+    },
+    {
+      "path": ".uai/exports/aiwikis/uaix-launch-baseline-required-files-export.uai",
+      "bytes": 438,
+      "sha256": "8198e7cb80b3f167b6f4cd2ed188c1bee44e8d9a0168d01a704a3dfb62905ee4"
+    },
+    {
+      "path": ".uai/exports/knowledge-graph.json",
+      "bytes": 17631,
+      "sha256": "7f5b30154ceed8692556268614fafdb3507e2282dd057436ad30416e500a9f3d"
+    },
+    {
+      "path": ".uai/exports/llms-full.uai",
+      "bytes": 2745,
+      "sha256": "ccf7984e774417d304f4d5b389cb8e24523eb19146ccaf96ff147e23afff6fdf"
+    },
+    {
+      "path": ".uai/exports/llms.uai",
+      "bytes": 2745,
+      "sha256": "ccf7984e774417d304f4d5b389cb8e24523eb19146ccaf96ff147e23afff6fdf"
+    },
+    {
+      "path": ".uai/exports/manifest-overlay.json",
+      "bytes": 3493,
+      "sha256": "ba84b316a85dcc94116fbc81883ad420fc040a8f8cf1018605a2c205b206ed05"
+    },
+    {
+      "path": ".uai/exports/package-model.json",
+      "bytes": 5411,
+      "sha256": "3972fa32cdaf81cf53899b8129b3cf678776a46b390b20a9f060fc15b4d55f5c"
+    },
+    {
+      "path": "docs/project-history/research-2026-12-09/Suggested-Next-Prompt.md",
+      "bytes": 1744,
+      "sha256": "25ceb0441c365205caab7bcb6647a7465eb5150d9d355f3b2747f47142f4b5b0"
+    },
+    {
+      "path": "docs/project-history/research-2026-12-09/checks/purpose-bound-memory-4.52.40/retired-fingerprints.json",
+      "bytes": 7589,
+      "sha256": "07e9c8b5b3e837fbdba56ab2b006ea99981b89e5640ebdf1dd53fff43ec30609"
+    },
+    {
+      "path": "docs/project-history/research-2026-12-09/report-index.json",
+      "bytes": 2506608,
+      "sha256": "517076cce9b6afb5cd7358668f0d3ec818eb2db8d310e0605ff4b89e6390ccdc"
     }
   ]
 }

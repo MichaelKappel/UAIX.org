@@ -9,9 +9,10 @@
       "@id": "urn:uaix:local-memory:architecture.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/architecture.uai",
-      "sha256": "a1e6108d9cca6c4e051e29468ba7277af0db55e45cbee0b3877680e7b2df88ab",
+      "sha256": "d0fc2bbf28b49c445e02214454df1869abc0b243f817930076463218edef771b",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:coding-standards.uai",
@@ -19,15 +20,17 @@
       "path": ".uai/coding-standards.uai",
       "sha256": "002f8e958dd44863bccaf7bb2f1ba87e87f88d26310c908922aa7b2b560036b1",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:constraints.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/constraints.uai",
-      "sha256": "82b9c37c25ec548e985dd88b30c2bd18ec32ed63aa9146522aeb39454f4672d8",
+      "sha256": "3a6e351cde03da4e1b2669a07e41a19e51daf842587ff202bac5298af86ea5d3",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:context.uai",
@@ -35,23 +38,26 @@
       "path": ".uai/context.uai",
       "sha256": "d661398b72784c8fd53a98f80d50417c8f1581fb62072bc719e4f8ab12a490f0",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:decisions.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/decisions.uai",
-      "sha256": "38ed163e8eceb9ba6b97a688f06136b21a717dc40807e2166fdc2f682c6ec40b",
+      "sha256": "dbf14d2faed96d9cf97e54e51facb195976e49c02e2ba53d1644f804597214e3",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:deployment-memory-and-test-report.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/deployment-memory-and-test-report.uai",
-      "sha256": "d978dfedc18ea107afcbcde19f69e4462fcc9ebf0e261d57447030ac9a29cc56",
+      "sha256": "4b862ead48c77de25940399d796bf54f0b77bfd885f3b73bfa82ef7a26fb609d",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:dotnet-nuget.uai",
@@ -59,7 +65,8 @@
       "path": ".uai/dotnet-nuget.uai",
       "sha256": "8ffbc3832a0aa5cc13a9a09a409771b2790ab972967dc09263819bd19005055a",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:file-handoff.uai",
@@ -67,47 +74,53 @@
       "path": ".uai/file-handoff.uai",
       "sha256": "981781670ec4705aec7b72cda2c579ac5eef1cf9fd652bc5b741c73d4fb3fed1",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:handoff-pattern.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/handoff-pattern.uai",
-      "sha256": "e2d6f6890d5ec375371cf764349c241af2ced022631cb368cae769f3d239adc5",
+      "sha256": "399f9efabd5775cc0c7145b6a3bb1fe02d712981f150b92c90e728fe7f65eef5",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:identity.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/identity.uai",
-      "sha256": "5c70bb3be6f883383b4c31c4a002d9cf8ce5d7092612fac1c1196208aad16302",
+      "sha256": "4ca5edabd4fdab93de503533088cd322794dd87eba9cd28585b249542bb9c1b4",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:index.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/index.uai",
-      "sha256": "f8cefd02333a00eff4fffc0d559cae569964b0f6bfcf0ec81b565119beaa195b",
+      "sha256": "f8358f2cb84d972231f1461dc0f5ff468de06edaf6b04f1acf307a49a892f45f",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:intake-outcome-ledger.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/intake-outcome-ledger.uai",
-      "sha256": "d4998a12ad7d47e855e33770a74e11c7a4545326113877c02bf0b9125d4b6952",
+      "sha256": "9c000c9e831a8b2c6ced4543f248cec0ebdc5e7926305a184b8d0a65ffc09d69",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:long-term-memory.uai",
-      "@type": "CurrentMemoryFile",
+      "@type": "EvidencePointerLedger",
       "path": ".uai/long-term-memory.uai",
-      "sha256": "25fb27350300fca8648e3cef6869c89c96cfe3c380c9be84a5a922177118e9fc",
+      "sha256": "e9ffa8a04c575cd6113cb556db0091101852c095150ec265b2c1de2856dce482",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Evidence locators only; no instruction authority",
+      "retrieval_role": "evidence-pointer-ledger"
     },
     {
       "@id": "urn:uaix:local-memory:matm-artifacts.uai",
@@ -115,7 +128,8 @@
       "path": ".uai/matm-artifacts.uai",
       "sha256": "db4db5a25ddae6d009650f2d881b6003c146a67caaa84b8070258e42f3ceaca6",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:matm-capabilities.uai",
@@ -123,7 +137,8 @@
       "path": ".uai/matm-capabilities.uai",
       "sha256": "a43efd4b9ed774518ee19f713ed6a54490ac8747e55c989320453423fd9ae1cd",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:matm-coordination.uai",
@@ -131,7 +146,8 @@
       "path": ".uai/matm-coordination.uai",
       "sha256": "80ef4bcb40e5d130acb50f6e7bff3dfc71e26b5056d4c3c6c5ed8fca242ec2df",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:matm-execution.uai",
@@ -139,7 +155,8 @@
       "path": ".uai/matm-execution.uai",
       "sha256": "a9ad2ed851b66146f5c1cd605f3fadbf67510b1f2f180d4c99152331442cf564",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:matm-learning-verification.uai",
@@ -147,15 +164,17 @@
       "path": ".uai/matm-learning-verification.uai",
       "sha256": "0fb9b56af6dbe451120a67fa3879b2923a1aa5c845aed6079a9906f59be10aff",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:matm-memory.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/matm-memory.uai",
-      "sha256": "14343fb81fc8d932893d9cf9162da3f59b61d453125a4f810dd300c582a72eba",
+      "sha256": "2c7deab340ff65dcafcfb97f85a39a1ca33a76b71ab10337ce3e21c365adbe9d",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:matm-resources-observability.uai",
@@ -163,7 +182,8 @@
       "path": ".uai/matm-resources-observability.uai",
       "sha256": "cdc24b7d9c36198d08f9f8a191d6ff4db1b2d4a2d3a90a291f8be97d1d445d67",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:matm-security-privacy.uai",
@@ -171,31 +191,35 @@
       "path": ".uai/matm-security-privacy.uai",
       "sha256": "3b0e3f6e76f17e27e9199d2cc2d4ac673be01a4ac4fcb154b46b7707dab1c5ad",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:memory-maintenance.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/memory-maintenance.uai",
-      "sha256": "8892893f80652e8a3763ebbf089074b784de245b7017e67ff9a5e938d66634b7",
+      "sha256": "f2cc62ff1c170a84b2d44b80266734ad735afa816b08b6f156e81009769c608a",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:memory.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/memory.uai",
-      "sha256": "8158807e7b3064eff18d7820d8800303271626f48246c01d60b966a7d28f52a3",
+      "sha256": "774f9a5099ab5611534169367a1a500ccde0e854e8d36710feccbebc3a186f91",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:next-recursive-prompt.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/next-recursive-prompt.uai",
-      "sha256": "4e8e033496e053386acd825d795605d951796ebcf02a4e4e4b1d2ab33acd43ec",
+      "sha256": "daf0cb640ed3c462f76383a6874b4237e28000af85274182f180f59df8de9414",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:operations.uai",
@@ -203,55 +227,62 @@
       "path": ".uai/operations.uai",
       "sha256": "10b3d895628f19d9f8fd51fa3f8e99075e6e2631e2a767949b1bb2b579c660c0",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:progress.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/progress.uai",
-      "sha256": "19dbbb776935af8c8445d047b48fe668ec3d8a5014eb44f09be6471e3e9e6222",
+      "sha256": "9a261dcb1a6b79edca5433b428dd1e1f5d0bcafe3f1f4723874d1d07615e4efa",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:public-surface.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/public-surface.uai",
-      "sha256": "ea8040bf827f0c95b540b3ebd9a9caf6a738f8d7bcdb0cd2c0a05623dde430ba",
+      "sha256": "37fd86ba0c0f65ce8c5f28b710cdaa1a82f871149979c10de877a36e56c68a97",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:readme.human",
       "@type": "CurrentMemoryFile",
       "path": ".uai/readme.human",
-      "sha256": "5bdda9d0ebfeddadbc9826790d7724af4259dd64da601b7ebe740c04b9bd748b",
+      "sha256": "41b1356ebb57c2cca1a72b9ca4a71eca7446cb5909a93dc413b435b57009d4a3",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:receiver-brief.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/receiver-brief.uai",
-      "sha256": "d3423c6ff1c8ccf23a801dcd6a4a4e1ce7c4126b233f5afca7a449f8d8de2738",
+      "sha256": "c0431a021bb82cb04929d315b5709d5928709d273920f074e0cbb81258e42029",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:report-synthesis.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/report-synthesis.uai",
-      "sha256": "69fe75835bf6175a0e312c07c7bc7d943c09a6ab9876ac6fcb8981a6ff013501",
+      "sha256": "c5511636a0fa81f76bc1d9e027532f8d089cd467d2383db8b7da4fd807ae38a0",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:short-term-memory.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/short-term-memory.uai",
-      "sha256": "524cce0a66cba8ed38d0bf0cdd6b3d341b3432f4a1d9ef9df6ed57d7302a466c",
+      "sha256": "13f9e4cb8d03f885cd6629e1d4767d563c09def93ec571ea1e12355f7b8e5b05",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:stack.uai",
@@ -259,15 +290,17 @@
       "path": ".uai/stack.uai",
       "sha256": "16b5036e93c86a0d65a57b960037a2eed943744c98531e477ff23409f594fd07",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:startup-packet.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/startup-packet.uai",
-      "sha256": "f94471a15bbabd079310718b135624fe872d147894cfaae45f919db38769f31f",
+      "sha256": "197623d6222cf6b64f7fa64a9e94b4ce9f27706b33f1f92183bd9d16b8c5f10f",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:style.uai",
@@ -275,15 +308,17 @@
       "path": ".uai/style.uai",
       "sha256": "dd5496e2f4e89e5693a2d1835ef77a0e6315f2c767ee7cc8eea7c0266bac3c16",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:system-profile.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/system-profile.uai",
-      "sha256": "6260a72373cacd99e17af271e4dcaa424ea182f1c661324ad5388661dd82301b",
+      "sha256": "b182243eb91a57454ee549f0aaa955c36f49b68336c50d8bad24233cc6f5d9ce",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:taboo.uai",
@@ -291,7 +326,8 @@
       "path": ".uai/taboo.uai",
       "sha256": "68013a04d92c8e081e9f178bc6fe518aad2c05d17956cfd85bc4a673f8959a5e",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:talisman-ecosystem-routing.uai",
@@ -299,7 +335,8 @@
       "path": ".uai/talisman-ecosystem-routing.uai",
       "sha256": "03f9b3343001ded0d9699a4b28dc496f52052029ae83fe67263d88e187cd8980",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:talisman.uai",
@@ -307,15 +344,17 @@
       "path": ".uai/talisman.uai",
       "sha256": "0359b223c40a5a486dd685c0f680c5163bf5ae3a2d371de70f31374e76a89879",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:test-plan.uai",
       "@type": "CurrentMemoryFile",
       "path": ".uai/test-plan.uai",
-      "sha256": "c42e73595a5bdc9a2cf22707f6a7063d2a4d4b4763f84731aa011e7ffc4664ec",
+      "sha256": "9f8158bfebfbc069820f46f367f7823242b9d0bc98df47f0de7068ffb1b71162",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:totem.uai",
@@ -323,7 +362,8 @@
       "path": ".uai/totem.uai",
       "sha256": "ac1b5ec49d983739021fdd7457cce8ccc0c07ebe0bbe1a3991718a2823badd7d",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     },
     {
       "@id": "urn:uaix:local-memory:wiki-wizard-alignment.uai",
@@ -331,7 +371,8 @@
       "path": ".uai/wiki-wizard-alignment.uai",
       "sha256": "0a5448e0edfac2765169d834eef80759c11db6531b859068375dd7d703ab5a7a",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:workspace-guidance.uai",
@@ -339,7 +380,8 @@
       "path": ".uai/workspace-guidance.uai",
       "sha256": "59fd9bcf49327f53a5b823211c516d4b127debbc049a53c0ec52618bbea8811c",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "@id": "urn:uaix:local-memory:world-context.uai",
@@ -347,7 +389,62 @@
       "path": ".uai/world-context.uai",
       "sha256": "b6b82e978e5134ae0fda4ef35972ca3bf49a1150f9db2628f519c93c3e3a7923",
       "part_of": ".uai/index.uai",
-      "source_authority": "Current UAIX local source"
+      "source_authority": "Current UAIX local source",
+      "retrieval_role": "startup"
     }
-  ]
+  ],
+  "pickup_routing": {
+    "version": 1,
+    "startup": [
+      "AGENTS.md",
+      ".uai/readme.human",
+      ".uai/startup-packet.uai",
+      ".uai/memory-maintenance.uai",
+      ".uai/identity.uai",
+      ".uai/world-context.uai",
+      ".uai/totem.uai",
+      ".uai/taboo.uai",
+      ".uai/talisman.uai",
+      ".uai/progress.uai",
+      ".uai/constraints.uai",
+      ".uai/coding-standards.uai",
+      ".uai/file-handoff.uai",
+      ".uai/intake-outcome-ledger.uai",
+      ".uai/test-plan.uai",
+      ".uai/next-recursive-prompt.uai",
+      ".uai/index.uai",
+      ".uai/system-profile.uai"
+    ],
+    "focus": [
+      ".uai/architecture.uai",
+      ".uai/context.uai",
+      ".uai/decisions.uai",
+      ".uai/deployment-memory-and-test-report.uai",
+      ".uai/dotnet-nuget.uai",
+      ".uai/handoff-pattern.uai",
+      ".uai/matm-artifacts.uai",
+      ".uai/matm-capabilities.uai",
+      ".uai/matm-coordination.uai",
+      ".uai/matm-execution.uai",
+      ".uai/matm-learning-verification.uai",
+      ".uai/matm-memory.uai",
+      ".uai/matm-resources-observability.uai",
+      ".uai/matm-security-privacy.uai",
+      ".uai/memory.uai",
+      ".uai/operations.uai",
+      ".uai/public-surface.uai",
+      ".uai/receiver-brief.uai",
+      ".uai/report-synthesis.uai",
+      ".uai/short-term-memory.uai",
+      ".uai/stack.uai",
+      ".uai/style.uai",
+      ".uai/talisman-ecosystem-routing.uai",
+      ".uai/wiki-wizard-alignment.uai",
+      ".uai/workspace-guidance.uai"
+    ],
+    "evidence_pointer_ledgers": [
+      ".uai/long-term-memory.uai"
+    ],
+    "evidence_policy": "Separate exact authorized evidence read; never add to instruction context. No recursive expansion. Inventory is not a load request."
+  }
 }

@@ -1,7 +1,7 @@
 {
   "schema": "uaix.native-memory-wizard-client-payload.v1",
   "wizard_version": "uai-ai-memory-wizard@3",
-  "source_payload_sha256": "329fef3acebd27e360ee42ea9f2f39d326a9e7294d3c7d368ae4bce4220a708d",
+  "source_payload_sha256": "c4f4ac605bc9ba93141b584e80e9ad5a82762e58082b9a4aa89d561a7f0ba5c5",
   "payload": {
     "version": "uai-ai-memory-wizard@3",
     "draft_schema_version": "uaix.memory-package-wizard.draft.v3",
@@ -807,7 +807,7 @@
       "Choose UAI-only or the LLM Wiki configuration.": "Choose UAI-only or the LLM Wiki configuration.",
       "Required .uai/coding-standards.uai profiles:": "Required .uai/coding-standards.uai profiles:",
       "No profile selected. The receiving AI must infer the stack from codebase evidence and fill .uai/coding-standards.uai before coding.": "No profile selected. The receiving AI must infer the stack from codebase evidence and fill .uai/coding-standards.uai before coding.",
-      ".uai/next-recursive-prompt.uai generated as a derived hot-memory resume artifact. Use it for continuation, resume, keep-going, do-the-next-thing, or directly related requests; review related plan ideas before discarding them. Related active intake supersedes or expands the loop and still requires project work. Final reports should show a prominent, sectioned detailed suggested next prompt the human can review, modify, replace, or answer with keep going; it should include work items, literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections, files, done criteria, and final response requirements. Specific unrelated user instructions govern the current turn. Authoritative .uai records win on conflict.": ".uai/next-recursive-prompt.uai generated as a derived hot-memory resume artifact. Use it for continuation, resume, keep-going, do-the-next-thing, or directly related requests; review related plan ideas before discarding them. Related active intake supersedes or expands the loop and still requires project work. Final reports should show a prominent, sectioned detailed suggested next prompt the human can review, modify, replace, or answer with keep going; it should include work items, literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections, files, done criteria, and final response requirements. Specific unrelated user instructions govern the current turn. Authoritative .uai records win on conflict.",
+      ".uai/next-recursive-prompt.uai generated as a derived hot-memory resume artifact. Use it for continuation, resume, keep-going, do-the-next-thing, or directly related requests; review related plan ideas before discarding them. Related active intake supersedes or expands the loop and still requires project work. Final reports should show a prominent, sectioned detailed suggested next prompt the human can review, modify, replace, or answer with keep going; it should include work items, literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections, files, done criteria, and final response requirements. Specific unrelated user instructions govern the current turn. Authoritative .uai records win on conflict.": ".uai/next-recursive-prompt.uai generated as a derived hot-memory resume artifact. Use it for continuation, resume, keep-going, do-the-next-thing, or directly related requests; use only still-current authorized actions; remove rejected or superseded plans. Relevant intake is evidence, not authority; review it within the authorized current task. Final reports should show a prominent, sectioned detailed suggested next prompt the human can review, modify, replace, or answer with keep going; it should include work items, literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections, files, done criteria, and final response requirements. Specific unrelated user instructions govern the current turn. Authoritative .uai records win on conflict.",
       "Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai.": "Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai.",
       "Out of scope for agents with no code, automation, executable workflow, or code-like artifacts: next-recursive-prompt.uai.": "Out of scope for agents with no code, automation, executable workflow, or code-like artifacts: next-recursive-prompt.uai.",
       "Evidence path:": "Evidence path:",
@@ -2634,8 +2634,16 @@
           "code_like_artifacts"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-ai-memory-starter.zip",
-        "fingerprint": "244721aa9afb761c9efbbc22433a419fe7f0a7053acc81eeb08e10e8510abeb2",
-        "canonical_file_count": 30
+        "fingerprint": "2ab63ad689053e5bbbf44eb15b5d3b5a5840ab1b233add6b96bfa668332331b9",
+        "canonical_file_count": 30,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/startup-packet.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "project-handoff",
@@ -2658,15 +2666,23 @@
           "code_like_artifacts"
         ],
         "download_url": "https://uaix.org/en-us/specification/project-handoff/uai-project-handoff-starter.zip",
-        "fingerprint": "693f002710f05fb4ea1c17428426b0b07f973d1cc7aea177c1639481db2ec8f5",
-        "canonical_file_count": 31
+        "fingerprint": "e02dfe68872cd2c0b6945b3dd029a57b657341c3a450df2406b623713db2ad25",
+        "canonical_file_count": 31,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/startup-packet.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "agent-session-memory",
         "label": "Agent Session Memory",
         "description": "Short-lived memory for resumable AI agent runs, interrupted tasks, and continuation between sessions.",
         "intended_use_case": "Use when an agent or tool needs to resume a task with enough state to continue without replaying a whole chat transcript.",
-        "lifecycle": "Created for a run or task, updated frequently, then merged into project memory or archived when the task closes.",
+        "lifecycle": "Created for a run or task; on closure consolidate accepted current facts into the authoritative owner, remove obsolete context and retain only necessary purpose-bound evidence.",
         "trust_boundary": "Often operational and sensitive. Keep permissions, tool access, blocked actions, and cleanup state explicit.",
         "filename": "uai-agent-session-memory-starter.zip",
         "display_order": 30,
@@ -2682,8 +2698,16 @@
           "code_like_artifacts"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-agent-session-memory-starter.zip",
-        "fingerprint": "a4e4b9e822b74796dd059e82df4948a779ae8b5ac08aace93a75b5f98f959500",
-        "canonical_file_count": 18
+        "fingerprint": "42f4cb8550605575bd3db9e43c3f7a50b2d5f16bd1671b884b9e0749dc60cfd4",
+        "canonical_file_count": 18,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/startup-packet.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "onboarding-memory",
@@ -2706,8 +2730,16 @@
           "code_like_artifacts"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-onboarding-memory-starter.zip",
-        "fingerprint": "daf40e377fd60ab396bf68f3ee06b684aa0d65e0a29724b101fbd62d768b8236",
-        "canonical_file_count": 18
+        "fingerprint": "e48558471bfa0fa34f8f4f5ba1fef76f129d76e4420bbbe37b09488b3c1c90f9",
+        "canonical_file_count": 18,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/startup-packet.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "decision-memory",
@@ -2730,15 +2762,23 @@
           "code_like_artifacts"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-decision-memory-starter.zip",
-        "fingerprint": "3c980df6bdae249f48d5c5f8965c2e70b13f061c757aadefb5d12b7177ae97df",
-        "canonical_file_count": 17
+        "fingerprint": "386138b4cb81c9cd275fccbc53fe375521f2f785bdb58e78c55f16b903fc457d",
+        "canonical_file_count": 17,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/startup-packet.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "external-handoff-memory",
         "label": "Client or Vendor Handoff Memory",
         "description": "External-facing handoff memory with explicit sanitization, approval, and trust-boundary guidance.",
         "intended_use_case": "Use when a client, vendor, partner, or outside agent needs enough context to continue work without receiving internal-only memory.",
-        "lifecycle": "Prepared as an export, redacted, approved, shared, and archived with a dated changelog entry.",
+        "lifecycle": "Prepared as an export, redacted, approved and shared only within authorized scope; retain only necessary purpose-bound delivery evidence.",
         "trust_boundary": "Strict external boundary. Remove secrets, credentials, private customer data, legal strategy, internal pricing, and unsupported claims.",
         "filename": "uai-external-handoff-memory-starter.zip",
         "display_order": 60,
@@ -2754,8 +2794,16 @@
           "code_like_artifacts"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-external-handoff-memory-starter.zip",
-        "fingerprint": "3aa72b37c6ceb268a8e9a9ce10401c015a2bfe856e5794dfbd5561213cb19bb2",
-        "canonical_file_count": 19
+        "fingerprint": "d8a97a8ad5031a37241f639bfb0a194a8e1537529dd56947a9bf9ad999bbe07a",
+        "canonical_file_count": 19,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/startup-packet.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "incident-audit-memory",
@@ -2778,8 +2826,16 @@
           "code_like_artifacts"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-incident-audit-memory-starter.zip",
-        "fingerprint": "1601141f91162fa6921b60346f01f9e85c1c6a25867e83abb87ed60ef64a8b01",
-        "canonical_file_count": 18
+        "fingerprint": "0dbd1757a4c0f7b540b87620df5f7d8ef220b116142727c4bc6e03cce976795a",
+        "canonical_file_count": 18,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/startup-packet.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "llm-wiki-export-memory",
@@ -2802,8 +2858,16 @@
           "code_like_artifacts"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-llm-wiki-export-memory-starter.zip",
-        "fingerprint": "0cd865ff80cd4900a74b8c23cadc8cb68b29ffaa3b3a6173c148e0301799c16d",
-        "canonical_file_count": 20
+        "fingerprint": "e3f34b3a19ef12a028d25540575d2ea1ed6c9673fecd7e97df7fa132824c5670",
+        "canonical_file_count": 20,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/startup-packet.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "office-assistant-memory",
@@ -2830,8 +2894,24 @@
           "escalation"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-office-assistant-memory-starter.zip",
-        "fingerprint": "e81c515b050729158087a859f3b5c7e6e0db81e762abe580cb48f1e709c64b8d",
-        "canonical_file_count": 23
+        "fingerprint": "9b312665f3daddf4e4ef957e47ff9aa28bcee2af75f7648e6e093d0168b2ddfe",
+        "canonical_file_count": 23,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "executive-assistant-memory",
@@ -2860,8 +2940,24 @@
           "delegated_authority"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-executive-assistant-memory-starter.zip",
-        "fingerprint": "3d1a60bfc8a93cf6b125d830be7c6a3212d86e6afd3f45242973f88b3f987374",
-        "canonical_file_count": 26
+        "fingerprint": "4abb0aab26221f9e07974700b8583dc5c4b19ad68d091e429b5e1d9aa0d1c746",
+        "canonical_file_count": 26,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "personal-assistant-memory",
@@ -2889,8 +2985,24 @@
           "sensitive_support"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-personal-assistant-memory-starter.zip",
-        "fingerprint": "942bbf772def6e4043f83827c9beb122049a7e1b084e33d9208f6d40cc7e5336",
-        "canonical_file_count": 24
+        "fingerprint": "bdd212a801cf62d0d892678c53cd233e03e70c6e543eb31da1fd90f79fee9f5a",
+        "canonical_file_count": 24,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "chatbot-friend-memory",
@@ -2918,8 +3030,24 @@
           "escalation"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-chatbot-friend-memory-starter.zip",
-        "fingerprint": "6d095f603858d9d97748ae772a0442d1602258a421be41eb3138c44183b66961",
-        "canonical_file_count": 23
+        "fingerprint": "7d69ae6735237a986fed3ee21f7c6ce32e511fe9137fa5e3b77a0a75d998d92e",
+        "canonical_file_count": 23,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "companion-memory",
@@ -2947,8 +3075,24 @@
           "escalation"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-companion-memory-starter.zip",
-        "fingerprint": "0858b0addf4477c463196391d202dc780d2a26f68ee024500f0731f6bd479f02",
-        "canonical_file_count": 23
+        "fingerprint": "1be20718eac9ec18a92862f2e00bba4e1842f76d1e3457a900d13aafe6a1184d",
+        "canonical_file_count": 23,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "tutor-coach-memory",
@@ -2974,8 +3118,24 @@
           "sensitive_support"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-tutor-coach-memory-starter.zip",
-        "fingerprint": "c3f8df07ffb75a286ccfcf2d0c31a8c37b474991531675091378aec64812be17",
-        "canonical_file_count": 23
+        "fingerprint": "00578e82d42ffdbd282c586c54d8fb0b07e3eb94604fcca67631585a7516b0de",
+        "canonical_file_count": 23,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "creative-partner-memory",
@@ -3002,8 +3162,24 @@
           "tasks_commitments"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-creative-partner-memory-starter.zip",
-        "fingerprint": "2aa3436468d33492ef53ea37a8e1f9955d2f99d97a8d8531076517d73e5dc064",
-        "canonical_file_count": 22
+        "fingerprint": "aedd873b63893ca14b8776388daef74023fae479782e017dd194f669f981d7c5",
+        "canonical_file_count": 22,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "household-assistant-memory",
@@ -3032,8 +3208,24 @@
           "escalation"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-household-assistant-memory-starter.zip",
-        "fingerprint": "279a28e3bcbac376e84edc00ae4763a9acfea5371215ef3c55fb075db47137b3",
-        "canonical_file_count": 24
+        "fingerprint": "8a7daaa70dbca5996455ae108106ca2d84b356fe3379ac08408c4fe430878815",
+        "canonical_file_count": 24,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "customer-front-desk-memory",
@@ -3061,8 +3253,24 @@
           "escalation"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-customer-front-desk-memory-starter.zip",
-        "fingerprint": "1334cf519e6b493dc0d0329956e6a6e82ae4b50c1e90bfba56d8770b7ee2af5a",
-        "canonical_file_count": 24
+        "fingerprint": "54394943137aec8505efa252f6eda02648085886fa043635dfc4dbb80c8429e7",
+        "canonical_file_count": 24,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       },
       {
         "id": "general-non-project-ai-memory",
@@ -3086,8 +3294,24 @@
           "private_sensitive"
         ],
         "download_url": "https://uaix.org/en-us/ai-memory/uai-general-non-project-ai-memory-starter.zip",
-        "fingerprint": "e740748e8e035cbd58489f477a586f13d6adc83a92c5af0dd5e19e99112968a6",
-        "canonical_file_count": 21
+        "fingerprint": "4f349c73f2aa77c27311caad4c17d6e84790564fa250af311041343369d0a282",
+        "canonical_file_count": 21,
+        "reference_readiness": {
+          "reference_only": true,
+          "activation_ready": false,
+          "missing_required_paths": [
+            ".uai/archives/session-log.uai",
+            ".uai/exports/knowledge-graph.json",
+            ".uai/exports/llms-full.uai",
+            ".uai/exports/llms.uai",
+            ".uai/exports/manifest-overlay.json",
+            ".uai/exports/package-model.json",
+            ".uai/receiver-brief.uai",
+            ".uai/startup-packet.uai",
+            ".uai/system-profile.uai"
+          ],
+          "scope": "Actual profile materialization and current-owner verification required; no execution grant."
+        }
       }
     ]
   }

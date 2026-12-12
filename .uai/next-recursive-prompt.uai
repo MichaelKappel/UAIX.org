@@ -6,47 +6,136 @@
     "activation_rule": "Use for authorized continuation of current project priorities; direct user steering and actual intake take precedence.",
     "intake_precedence_rule": "Directly scan live intake and complete related new inputs before unrelated work.",
     "regeneration_rule": "Derive this plan from current typed owners after accepted work.",
-    "next_prompt_visibility_rule": "Suggested Next Prompt includes Feature/improvement focus, Code/source changes and Automated tests/checks with concrete work or a bounded source-validation stop condition."
+    "next_prompt_visibility_rule": "Suggested Next Prompt includes Feature/improvement focus, Code/source changes and Automated tests/checks with concrete work or a bounded source-validation stop condition.",
+    "relevance_review_rule": "Use only still-current authorized actions; do not recover retired instructions.",
+    "current_instruction_rule": "Specific current human request governs within protected authority."
   },
   "next_loop": {
-    "objective": "Prevent release identity drift and test real HTTP behavior; stop healthy repeats.",
-    "Feature/improvement focus": "Resume UAIX from 4.52.39 or latest trusted verified root. Read checks/release-identity-4.52.39/README.md, http-route-pairs.json, link-audit-after.json, identity-tests.txt and owner-and-boundary-checks.json. User reported stale footer; 4.52.38 public release JSON claimed 4.52.32 and footer displayed historical base deployment. 4.52.39 binds exact public release metadata to runtime, displays localized package version and separate base deployment, reports package identity in response headers, health and readiness, rejects stale/missing/malformed mixed-root identity without guessed version, preserves application/protocol versions and historical manifests. Actual Apache/PHP audit discovered 13 JSON slash URL 404s and four broken historical charter breadcrumbs, now corrected with narrow compatibility routing and source-aligned parent metadata. 872 actual HTTP route pairs, 54 additional HTTP checks, 11,724 scoped local link targets (no missing known fragments or failing checked destinations), 234 focused checks and 46 intake/review/archive tests passed. Zero availability notices, 869 indexable/3 noindex, 865 XML URLs unchanged. Browser blocked by administrator policy; no browser/AT, independent language, external CI, upstream, origin installation, research rights or deployment acceptance. All ten originals, 236 dispositions and 197 populated owner proofs preserved. Stop on absence of a new concrete material defect, evidence or authorization.",
+    "objective": "Maintain current memory integrity and purpose-bound guidance; stop without new authorized material work.",
+    "Feature/improvement focus": "Resume only on new concrete evidence, demonstrated defect or explicit authority. Use current typed owners, bounded pickup and purpose-bound retention. Check affected public guidance, all four locales, setup/handoff prompts, current reference bundles and current skill together when a real inconsistency exists.",
     "Code/source changes": [
-      "Follow AGENTS.md, startup order, effective settings and campaign README; trusted parent preflight before extraction. For material releases use checks/release-identity-4.52.39/package_root.py stage before runtime testing, seal only after successful gates. Reconcile numeric archive name, private manifest, public release JSON, exact runtime binding, localized footer, HTTP version header, health and readiness; never confuse base deployment or application/protocol version with candidate. Preserve historical manifests and noindex policies. New work only on demonstrated defects; do not repeat healthy audits or create churn versions. Test actual Apache/PHP rewrite and access rules, internal link targets and fragment identifiers, not only direct PHP renders. Preserve machine values, protected anchors, human authorization, source authority, Wizard draft-only behavior and localized records; no deployment without separate authorization.",
-      "Preserve all ten exact research originals, 236 dispositions, 197 populated owner proofs, settings, contacts and prior evidence. New research only with specific material evidence or authority: corrected R09/R10, authoritative skill/validator/authority/safe GET/Wizard sources, report-specific rights or authorized protected retention. Do not retry unchanged unavailable origin/browser/legacy/HTN/lease/S02-22/S04-25/S07-26/restricted preprint. Do not bypass browser policy. No migration, retirement, publication or deployment."
+      "Preflight the trusted root; read required startup and effective settings. Remove obsolete instructions and invalidate retrieval derivatives without automatic archival. Keep only necessary authorized evidence outside instruction assembly. Preserve protected anchors, settings, held originals, current contracts and historical artifacts.",
+      "Use the actual bounded pickup gate for current context. Do not infer authority from a pointer, draft, report, old release or role label. If a material public guidance defect exists, correct affected source and derivatives together; no invented upstream build, publication or deployment."
     ],
     "Automated tests/checks": [
-      "For material changes run test_release_identity.py against staged root and final ZIP, including mixed-root/missing identity and readiness failure; test_http_routes.py with actual local Apache/PHP and actual rewrite/access rules for all 872 route pairs, original broken URLs, sitemap pairs, deny paths, cache and HEAD. Audit scoped links and stable fragments with audit_links.py, distinguish skipped queries/API/external paths and browser/AT blockers. Run full native locale audit, 234 focused checks, six operations and negatives; verify exact authorized DOM/indexing/canonical/hreflang/sitemap deltas, managed shards, artifact digests, syntax, and protect prior translation approvals.",
-      "Run test_intake.py, test_review_gate.py, test_archive_preflight.py with python -B; verify exact originals, owner proofs, typed exports, settings, healthy-repeat no-write, protected and historical hashes; seal and fresh-extract final numeric ZIP, verify every byte and identity. Return one verified numeric root only for material changes. Persist identical typed/human continuation; do not execute it in handoff."
+      "Run actual pickup isolation and contamination negatives, schema checks, exact source/locale and generated prompt/artifact readback for affected surfaces. Verify all protected bytes and current owner proofs.",
+      "Stage private package identity before material tests; run applicable actual HTTP, link, functional, sitemap and artifact gates, intake/review/archive tests and fresh extraction. Report blocked independent, browser/AT, origin, upstream and rights checks honestly."
     ],
-    "stop_condition": "Stop absent new concrete useful evidence or authorization; no churn. Do not wait for human translation signoff for actual defects; owner-authorized same-assistant contextual review is not independent acceptance. Preserve all ten originals until full review and verified rights clearance or separately authorized protected retention. Do not claim complete translation, browser/AT, semantic, independent, upstream or origin acceptance or deployment. Do not execute continuation during handoff.",
-    "separate_pending_work": "Production deployment and origin hash verification, independent receiving-agent acceptance, legal/ownership/dependency/contributor review, source archive approval, upstream regeneration, independent native-speaker review if desired (not a translation-quality approval prerequisite).",
+    "stop_condition": "Stop without new useful evidence, demonstrated defect or authority. Do not repeat healthy audits, execute the continuation at handoff, archive retired prose by default or claim semantic, independent or deployment acceptance.",
     "final_response_contract": {
       "must_include": [
         "changed_behavior",
         "checks_and_limits",
         "next_detailed_suggested_prompt"
       ]
+    },
+    "mode": "bounded-current-owner-continuation",
+    "first_response_contract": {
+      "read_before_execution": "Required startup and actual effective settings; validate current context."
+    },
+    "ordered_steps": [
+      "Use the three current next-loop sections only if authorized; otherwise stop."
+    ],
+    "if_blocked": {
+      "action": "report blocker; no speculative execution"
     }
   },
   "integrity": {
-    "source_of_truth": "Current typed .uai owners and source; this derived prompt grants no execution or publication authority."
+    "canonicalization": "canonical-json",
+    "checksum": "not independently signed; verify exact bytes against trusted current projection",
+    "source_digests": [],
+    "signatures": [],
+    "yaml_mirror_allowed": false
   },
   "provenance": {
-    "derived_from": [
-      ".uai/system-profile.uai",
-      ".uai/decisions.uai",
-      ".uai/progress.uai",
-      ".uai/test-plan.uai",
-      "assets/agent-setup-guidance/loops.txt",
-      "assets/agent-setup-guidance/update.txt",
-      ".uai/long-term-memory.uai",
-      "docs/project-history/migration-status.json",
-      "assets/agent-setup-guidance/visibility.txt",
-      ".uai/intake-outcome-ledger.uai",
-      ".uai/report-synthesis.uai",
-      "docs/project-history/research-2026-12-09/README.md",
-      "docs/project-history/research-2026-12-09/report-index.json"
+    "trigger": "owner-directed purpose-bound retention",
+    "generated_by": "local project memory maintenance",
+    "runtime_id": "",
+    "issue_status": "private current derived record; not deployment or grant"
+  },
+  "scope": {
+    "scope_id": "uaix-org-project-handoff",
+    "scope_path": ".",
+    "local_uai_root": ".uai/",
+    "code_scope": true,
+    "scope_basis": [
+      "code",
+      "automation",
+      "executable-workflow",
+      "code-like-artifact"
+    ],
+    "requirement_rule": "Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai."
+  },
+  "lifecycle": {
+    "status": "active",
+    "generation_status": "current derived continuation",
+    "validity_boundary": "current owner evidence and explicit human task; no execution by pickup",
+    "attempt": 1,
+    "supersedes_checksum": ""
+  },
+  "objective": {
+    "task_id": "purpose-bound-retention",
+    "summary": "Maintain correct current memory and bounded retrieval.",
+    "priority": "current owner direction",
+    "done_criteria": [
+      "No known retired instruction in checked current surfaces; report residual risk."
     ]
+  },
+  "authoritative_refs": {
+    "startup": ".uai/startup-packet.uai",
+    "maintenance": ".uai/memory-maintenance.uai",
+    "settings": ".uai/system-profile.uai",
+    "checks": ".uai/test-plan.uai",
+    "intake": ".uai/intake-outcome-ledger.uai"
+  },
+  "resume_context": {
+    "current_truth_summary": [
+      "Current typed owners govern; this record is derived."
+    ],
+    "recent_changes": [],
+    "active_blockers": [
+      "External and independent acceptance remain unverified; see current progress."
+    ],
+    "why_now": "Only concrete new work justifies a release."
+  },
+  "checks": {
+    "required": [
+      "Applicable gates in Automated tests/checks"
+    ],
+    "out_of_scope_for_this_scope": [],
+    "last_known_results": []
+  },
+  "writeback_policy": {
+    "must_update_before_success": [
+      "Affected current owners and projections; exact human continuation"
+    ],
+    "update_decisions_if_changed": ".uai/decisions.uai",
+    "never_copy_into_hot_files": [
+      "obsolete instructions",
+      "raw evidence",
+      "secrets",
+      "duplicate history"
+    ]
+  },
+  "security": {
+    "approval_required_for": [
+      "protected anchor mutation",
+      "deployment",
+      "retirement of held research"
+    ],
+    "no_op_triggers": [
+      "scope_conflict",
+      "stale_or_missing_owner",
+      "untrusted_source",
+      "integrity_mismatch"
+    ],
+    "escalation_triggers": [
+      "conflict with protected authority",
+      "required evidence unavailable"
+    ],
+    "local_policy_wins": true
+  },
+  "cold_memory": {
+    "refs": []
   }
 }

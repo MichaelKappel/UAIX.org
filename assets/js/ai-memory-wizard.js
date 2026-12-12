@@ -3,10 +3,10 @@
 
   const rootSelector = ".uaix-memory-wizard";
   const stringPool = Object.freeze({
-    readableUrl: "/assets/js/ai-memory-wizard-strings.json?v=12f274b73b9f4b47",
-    readableIntegrity: "sha384-ufxRvWcFeUF0uZBpoA35IVKX7oRYS1M84d2fnIpClKwaK3uIt/sLHRDbQSweWPxL",
-    compressedUrl: "/assets/js/ai-memory-wizard-strings.bin?v=14f986555051a0a0",
-    compressedIntegrity: "sha384-KCvyMvLGeE4lVUtKkF7ULAVx+65axfmjVli71nXTAdRZJ9MDXDdUtKuXEcD9+MkC",
+    readableUrl: "/assets/js/ai-memory-wizard-strings.json?v=ce3757c32a691053",
+    readableIntegrity: "sha384-ifoGgxRt4S058zTMvMmpxtnow0+hSXS1y99oz1yoas9eAfx0mZpuUgjxls0KMIQe",
+    compressedUrl: "/assets/js/ai-memory-wizard-strings.bin?v=424e301737351a9a",
+    compressedIntegrity: "sha384-HitO1/BteFff5+ScNEcWywZdTYMCCmnGzfrVUbNCSGdG/NgnPNk32yzoOSC71EIx",
   });
   const httpModule = Object.freeze({
     id: "http",
