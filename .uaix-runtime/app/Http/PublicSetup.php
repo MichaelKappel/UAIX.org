@@ -16,6 +16,13 @@ final class PublicSetup {
         $this->config=json_decode(file_get_contents($root.'/memory-setup-contract.json'),true,64,JSON_THROW_ON_ERROR);
         if($this->config['source']['optionsSha256']!==hash('sha256',$o)||$this->config['source']['clientSha256']!==hash('sha256',$c)||$this->config['source']['projectCatalogSha256']!==hash_file('sha256',$root.'/assets/project-types/project-types.json')||$this->config['source']['localeCatalogSha256']!==hash_file('sha256',$root.'/.uaix-runtime/config/locales.json'))throw new \RuntimeException('Projection stale');
     }
+    /** Fixed public resource: verify bytes and executable workflow against the same contract. */
+    public static function verifiedUpdateGuidance(string $root,array $config): ?string {
+        $raw=@file_get_contents($root.'/assets/agent-setup-guidance/update.txt');
+        $entry=$config['agentEntry']??[];$sha=$entry['updateGuidanceSha256']??null;
+        if(!is_string($raw)||!is_string($sha)||!preg_match('/^[a-f0-9]{64}$/D',$sha)||!hash_equals($sha,hash('sha256',$raw))||($entry['operationGuidanceSha256']['update']??null)!==$sha||($config['workflows']['update']??null)!==[trim($raw)]||!str_contains($raw,"Contract: uaix.agent-setup-entry.v1 / ".($entry['version']??'')))return null;
+        return trim($raw);
+    }
     private function check(array $fields,array $allowed,array $required=[]):void{if(array_diff(array_keys($fields),$allowed)||array_diff($required,array_keys($fields)))throw new \InvalidArgumentException('Only declared public configuration fields are accepted.');}
     private function enum(mixed $value,array $values): string {if(!is_string($value)||!in_array($value,$values,true))throw new \InvalidArgumentException('Invalid public selection.');return $value;}
     public function call(string $name,\stdClass $args):array {
@@ -29,7 +36,7 @@ final class PublicSetup {
             $manifest=[];foreach($s['files'] as $f){if(strlen($f['content'])!==$f['bytes']||hash('sha256',$f['content'])!==$f['sha256'])throw new \RuntimeException('Bundle file mismatch');$manifest[]=['path'=>$f['path'],'bytes'=>$f['bytes'],'sha256'=>$f['sha256']];}
             return $base+['bundle'=>$b,'shardUrl'=>self::API.'/bundles/'.$id,'shardSha256'=>hash('sha256',$raw),'httpResponseSha256'=>$source['response_sha256'],'files'=>$manifest,'boundary'=>'Optional public reference only; the receiving agent authors project-specific files from selected rules and inspected local evidence. No UAIX-generated project ZIP required. Validate actual local files.'];
         }
-        if($name===self::NAMES[3]){$this->check($a,['mode'],['mode']);$mode=$this->enum($a['mode'],array_keys($this->config['workflows']));return $base+['mode'=>$mode,'guidanceUrl'=>$this->config['agentEntry']['operationGuidanceUrls'][$mode],'steps'=>$this->config['workflows'][$mode],'validation'=>$this->config['validation'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities']];}
+        if($name===self::NAMES[3]){$this->check($a,['mode'],['mode']);$mode=$this->enum($a['mode'],array_keys($this->config['workflows']));if($mode==='update'&&self::verifiedUpdateGuidance($this->root,$this->config)===null)throw new \RuntimeException('Update guidance integrity unavailable');return $base+['mode'=>$mode,'guidanceUrl'=>$this->config['agentEntry']['operationGuidanceUrls'][$mode],'steps'=>$this->config['workflows'][$mode],'validation'=>$this->config['validation'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities']];}
         if($name!==self::NAMES[1])throw new \OutOfBoundsException('Unknown setup tool');
         $mode=$this->enum($a['mode']??null,['create','update']);$this->check($a,array_merge(['mode','memory','visibility','features','projectTypes','codeScope','locale'],$mode==='update'?['projectTypesAdd','projectTypesRemove','primaryProjectType']:[]),['mode']);
         if($mode==='update') return $base+$this->resolveUpdate($a);
@@ -52,6 +59,7 @@ final class PublicSetup {
     }
     /** Update is a requested delta, not recovered project state. */
     private function resolveUpdate(array $a):array {
+        if(self::verifiedUpdateGuidance($this->root,$this->config)===null)throw new \RuntimeException('Update guidance integrity unavailable');
         $locale=$this->enum(array_key_exists('locale',$a)?$a['locale']:'en-us',$this->config['locales']);
         $query=['operation'=>'update'];$changes=[];
         if(array_key_exists('visibility',$a))$changes['visibility']=$query['visibility']=$this->enum($a['visibility'],['private','public','mixed']);

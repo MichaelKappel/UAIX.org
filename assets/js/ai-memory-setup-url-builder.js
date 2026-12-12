@@ -179,6 +179,7 @@
   function buildExistingUpdatePrompt(root, options, entryUrl) {
     const request = root.querySelector("[data-update-request]").value.trim();
     return ["Update / Maintenance. Read " + entryUrl + ". The URL carries explicit target changes only; recover and preserve omitted options, including unknown original values. Review current public guidance. Use authorized local tools.",
+      "Verified English execution guidance: contract " + options.agent_update.contractVersion + "; SHA-256 " + options.agent_update.sha256 + ".",
       request ? "Specific user request (local task scope, not automatic permission): " + request : "Perform a full health check and apply only explicit targets in the URL.",
       ...options.agent_update.steps].join("\n\n");
   }
@@ -357,7 +358,7 @@
       if (invalidUrl) return false;
       if (!gated) return true;
       if (existing() && !isUpdate()) return !!(operation() && Array.isArray(options.agent_operations.workflows[mode()]));
-      if (isUpdate()) return updateValid() && !!(options.agent_update && typeof options.agent_update.url === "string" && Array.isArray(options.agent_update.steps) && options.agent_update.steps.length);
+      if (isUpdate()) return updateValid() && !!(options.agent_update && options.agent_update.available === true && typeof options.agent_update.url === "string" && Array.isArray(options.agent_update.steps) && options.agent_update.steps.length);
       const selector = root.querySelector("[data-simple-project-selector]");
       return !!(primary && primary.value && selector && ["bound","ready"].includes(selector.dataset.projectControlsState) && options.prompt_builder && options.prompt_builder.schema && window.UAIXNativeProject && (primary.value === "__discover__" || window.UAIXNativeProject.selection(root)));
     }

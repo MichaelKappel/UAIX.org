@@ -88,7 +88,9 @@ foreach ($setupOptions['prompt_builder']['modes'] ?? [] as $i => $mode) {
 }
 $agentContract = json_decode(file_get_contents(dirname(__DIR__,4).'/memory-setup-contract.json'), true, 64, JSON_THROW_ON_ERROR);
 $setupOptions['agent_operations'] = ['entries'=>$agentContract['operations'], 'workflows'=>$agentContract['workflows']];
-$setupOptions['agent_update'] = ['url'=>$agentContract['agentEntry']['updateGuidanceUrl'], 'steps'=>$agentContract['workflows']['update']];
+$verifiedUpdate=\Uaix\Http\PublicSetup::verifiedUpdateGuidance(dirname(__DIR__,4),$agentContract);
+$setupOptions['agent_update'] = ['url'=>$agentContract['agentEntry']['updateGuidanceUrl'], 'steps'=>$verifiedUpdate===null?[]:[$verifiedUpdate], 'available'=>$verifiedUpdate!==null, 'sha256'=>$agentContract['agentEntry']['updateGuidanceSha256'], 'contractVersion'=>$agentContract['agentEntry']['version'], 'language'=>'en'];
+if($verifiedUpdate===null)$setupOptions['agent_operations']['workflows']['update']=[];
 // Add current execution guidance to the Create prompt, not to the visible form.
 foreach ($agentContract['workflows']['create'] as $step) { if (str_starts_with($step, 'Visibility is independent of memory architecture.') || str_starts_with($step, 'Optional public configuration: visibility=')) $setupOptions['prompt_builder']['completion'][] = $step; }
 $promptContract = is_array($setupOptions['prompt_builder'] ?? null)
@@ -179,15 +181,23 @@ $candidateUrl=$builderUrl.'?'.http_build_query($query,'','&',PHP_QUERY_RFC3986);
 $public['url']=$public['selectionValid']?$candidateUrl:null;
 if(!$public['selectionValid'])$public['candidateUrl']=$candidateUrl; // review only, never an executable entry
 $public['privateInputs']='Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed.';
+$guidanceBlocked=$defaultPromptMode==='update'&&$verifiedUpdate===null;
+if($defaultPromptMode==='update'){
+    $public['guidanceStatus']=$guidanceBlocked?'blocked':'verified';
+    $public['guidanceSha256']=$agentContract['agentEntry']['updateGuidanceSha256'];
+    $public['contractVersion']=$agentContract['agentEntry']['version'];
+    $public['guidanceLanguage']='en';
+    if($guidanceBlocked){$public['urlOnlySupported']=false;$public['url']=null;$public['candidateUrl']=$candidateUrl;}
+}
 $guidancePath=parse_url($operation['guidanceUrl'],PHP_URL_PATH);
-$guidance=file_get_contents(dirname(__DIR__,4).$guidancePath);
-$workflow = $agentContract['workflows'][$defaultPromptMode];
+$guidance=$defaultPromptMode==='update'?($verifiedUpdate??''):file_get_contents(dirname(__DIR__,4).$guidancePath);
+$workflow = $setupOptions['agent_operations']['workflows'][$defaultPromptMode];
 $guidanceParts = array_map('trim', $workflow);
 if (!in_array(trim($guidance), $guidanceParts, true)) {
     $guidanceParts = array_values(array_filter($guidanceParts, static fn(string $step): bool => !str_contains($guidance, $step)));
     array_unshift($guidanceParts, trim($guidance));
 }
-$serverPrompt=$public['selectionValid']?$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve unspecified settings; apply explicitly requested Update targets only after evidence and migration checks.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".implode("\n\n",$guidanceParts):"STOP: invalid or conflicting public selections. No authorized executable URL or prompt. Review the requested changes and submit a corrected URL.";
+$serverPrompt=$guidanceBlocked?'STOP: Update guidance integrity or availability blocked. No executable URL or prompt; verify the current revision or use a verified local snapshot for explicitly bounded work. Never substitute Create defaults.':($public['selectionValid']?$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve unspecified settings; apply explicitly requested Update targets only after evidence and migration checks.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".implode("\n\n",$guidanceParts):"STOP: invalid or conflicting public selections. No authorized executable URL or prompt. Review the requested changes and submit a corrected URL.");
 ?>
 <section
     class="uaix-memory-setup-url-builder"
@@ -211,6 +221,8 @@ $serverPrompt=$public['selectionValid']?$operation['label']."\n\nRead this exact
     $flow = $flowLabels[strtolower((string) ($locale->tag ?? 'en-us'))] ?? $flowLabels['en-us'];
     ?>
     <p class="uaix-memory-wizard__hint" data-setup-form-flow><?= Escaper::html($flow[0]) ?></p>
+    <p class="uaix-memory-wizard__hint" data-execution-language><?= Escaper::html(['en-us'=>'Execution prompts use the shared English technical guidance in every locale.','fr-fr'=>'Les prompts d’exécution utilisent les mêmes directives techniques en anglais dans toutes les langues.','es-es'=>'Los prompts de ejecución utilizan las mismas directrices técnicas en inglés en todos los idiomas.','zh-cn'=>'所有语言版本的执行提示词均使用统一的英文技术指南。'][$updateUiLocale]??'Execution prompts use the shared English technical guidance in every locale.') ?></p>
+    <?php if($verifiedUpdate===null): ?><p role="alert"><?= Escaper::html(['en-us'=>'Update guidance unavailable or inconsistent; Update execution is blocked.','fr-fr'=>'Directives de mise à jour indisponibles ou incohérentes ; exécution bloquée.','es-es'=>'Directrices de actualización no disponibles o incoherentes; ejecución bloqueada.','zh-cn'=>'更新指南不可用或不一致；更新执行已阻止。'][$updateUiLocale]??'Update guidance unavailable or inconsistent; Update execution is blocked.') ?></p><?php endif; ?>
     <div class="uaix-memory-wizard__setup-url-composer" data-memory-setup-url-controls>
         <?php
         $simpleLabels = [
@@ -426,7 +438,7 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
         </div>
         <label class="uaix-memory-setup-url-builder__prompt-output">
             <span><?= $text('Tailored agent prompt') ?> (<?= $text('optional') ?>)</span>
-            <textarea readonly rows="24" wrap="soft" spellcheck="false" data-memory-setup-prompt><?= Escaper::html($serverPrompt) ?></textarea>
+            <textarea readonly rows="24" wrap="soft" spellcheck="false" lang="en" data-memory-setup-prompt><?= Escaper::html($serverPrompt) ?></textarea>
         </label>
         <div class="uaix-memory-setup-url-builder__actions">
             <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-prompt disabled><?= $text('Copy prompt') ?></button>
@@ -438,9 +450,9 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
 </section>
 <p class="uaix-project-type-documentation">deployment 2026.12.06.52</p>
 <script type="application/json" data-agent-url-only-entry><?= json_encode($public,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR) ?></script>
-<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.52-picker-03">
+<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.12.47-update-01">
 <script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/catalog-picker.js?v=2026.12.06.52-picker-03" defer></script>
-<script src="/assets/project-types/native-interface.js?v=2026.12.06.52-picker-03" defer></script>
-<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.52-picker-03" defer></script>
+<script src="/assets/project-types/catalog-picker.js?v=2026.12.12.47-update-01" defer></script>
+<script src="/assets/project-types/native-interface.js?v=2026.12.12.47-update-01" defer></script>
+<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.12.47-update-01" defer></script>

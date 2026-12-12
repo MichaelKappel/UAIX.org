@@ -10,7 +10,7 @@ status: active
 
 ## Memory Integrity
 
-Run node scripts/refresh-native-memory-exports.cjs and node scripts/test-native-memory-integrity.cjs. They verify the complete typed suite, read order, local links, protected hashes, all fifteen exact reports and all 260 unique owner rows. Do not treat old WordPress memory/integration receipts as native checks.
+For this isolated root use the current bounded pickup, owner-proof, retention and release identity gates below. Upstream refresh-native-memory-exports.cjs and test-native-memory-integrity.cjs require the actual source workspace; fifteen upstream reports and 260 upstream rows are not bundled. Do not substitute historical WordPress receipts.
 
 ## Product Checks By Scope
 
@@ -93,39 +93,27 @@ Validate public registry schema, section anchors and source HTTP links; confirm 
 
 ## Bounded AG-UI public answer pilot
 
-Local profile 101 HTTP checks; 85 discovery, 51 answer/evaluation, 44 book/role regression checks passed. Official schema suite, external SDK, production proxy timing, browser and generalized state/interrupt/authorization not run.
-
-[Focused implementation strategy](../docs/project-types/reports/ag-ui-reference-pilot.html#validation).
+Verify scoped event, discovery, answer/evaluation and book/role regressions against the actual native profile. Official schema, external SDK, production proxy timing, browser and generalized state/interrupt/authorization require separate evidence. [Focused implementation strategy](../docs/project-types/reports/ag-ui-reference-pilot.html#validation).
 
 ## Shared public knowledge and modern MCP reference
 
-Local .18: 111 MCP, 101 AG-UI, 86 discovery, 51 answer, 26 book and 18 role checks passed; no official schemas/SDKs, production, full browser or external ranking tests. Add strict parsing, legacy negotiation, proxy streaming and authenticated boundaries before expansion.
-
-[Focused implementation strategy](../docs/project-types/reports/mcp-public-knowledge-pilot.html#validation).
+Verify strict parsing, MCP/AG-UI, discovery, answer/evaluation, book/role scope, negotiation, proxy streaming and authenticated boundaries before expansion. Official SDK/schema, production and external ranking need separate evidence. [Focused implementation strategy](../docs/project-types/reports/mcp-public-knowledge-pilot.html#validation).
 
 ## Public operation contracts — current implementation
 
-Local .19: 139 new operation checks plus 111 MCP, 101 AG-UI, 87 discovery, 51 answer, 26 book and 18 role checks. No official SDK, browser/proxy or production validation.
-
-[Focused implementation report](../docs/project-types/reports/public-operation-contracts.html#verification).
+Verify actual public operation contracts and affected MCP, AG-UI, discovery, answer, book and role regressions. Official SDK, browser/proxy and production checks require separate evidence. [Focused implementation report](../docs/project-types/reports/public-operation-contracts.html#verification).
 
 ## Portable AI Memory Setup — current integration
 
-Setup verification covers 144 ordinary URL/mode combinations and 88 HTTP setup checks plus local file, privacy, existing protocol and catalog regressions. Require real ChatGPT/Codex and independent SDK, full semantic package validation, upstream generator and production review before public distribution.
-
-[Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#verification).
+Verify actual current six-operation URL, native resolver and guidance parity, local persistence, privacy, protocol and catalog behavior. Real ChatGPT/Codex/independent SDK, semantic package and upstream/production checks are separate. [Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#verification).
 
 ## Setup integration follow-up — 2026.12.06.21
 
-v0.1.1 adds validate_local.py and persona_check.cjs. Ordinary project validation checks the locally reviewed inventory, exact URL tokens at three anchors, protected baseline hashes, explicit file reference targets and limited secret patterns. It does not infer full selected-profile requirements, scan entire repository, verify heading anchors or establish semantic readiness, access control or actual persistence. Persona ZIP checking uses the exact existing native JS validator and canonical contract, with no extraction or uploads. The existing distributed persona starter has all 36 canonical paths but the same validator reports activation_blocked. This is a pre-existing defect/unfinished starter, not an activation-ready package; preserve source bytes and repair only with reviewed canonical evidence. No automatic migration or canonical starter changes. Current v0.1.12 Python entry fails on missing local_review import; treat previous CLI tests as historical. Require fresh clean-distribution --help, project and persona-zip positive/negative checks, no uploads and exact vendor parity before marking repaired. Direct Node bridge is not Python CLI success. [Local evidence](../docs/project-history/research-2026-12-09/checks/persona-probes-4.52.12.json).
-
-[Focused follow-up](../docs/project-types/reports/agent-memory-setup-followup.html#validation).
+Test the current version selected by [distribution](../memory-setup-distribution.json) in a clean temporary extraction: CLI --help, ordinary project inventory, exact URL anchors, protected baseline, references, limited secret scan, and native persona ZIP structural/readiness positives and negatives. No extraction of persona ZIP or uploads by the validator; exact vendor parity. Structural checks cannot establish full profile scope, semantic readiness, access control, heading validity or persistence. Historical failures are not current proof; see [prior evidence](../docs/project-history/research-2026-12-09/checks/persona-probes-4.52.12.json) and [follow-up](../docs/project-types/reports/agent-memory-setup-followup.html#validation). No automatic migration or canonical starter mutation.
 
 ## Advanced Persona structural readiness — 2026.12.06.22
 
-Native validator unchanged: legacy fails 73, corrected fragment passes structure with 31 pending source records, 158 template markers and five incomplete provenance fields. ActivationReady remains false. Local skill v0.1.2 exposes canonical path/ID/count diagnostics without source excerpts. Source authority, consent, real exact source hash, full package manifests, local/receiver fidelity and external platform testing remain outstanding.
-
-[Focused implementation](../docs/project-types/reports/advanced-persona-readiness.html#verification).
+Verify 31 canonical source records plus five evidence records, exact native path/ID and readiness diagnostics, no source excerpts, pending templates and provenance blocked from activation. Source authority, consent, exact sources, manifests, local/receiver fidelity and external platform checks remain separate. [Focused implementation](../docs/project-types/reports/advanced-persona-readiness.html#verification).
 
 ## Agent-owned project setup
 
@@ -145,7 +133,7 @@ Exercise actual DOM/CSS/JS interactions at desktop and mobile widths, all nine s
 
 ## Agent-first setup entry (2026.12.06.30)
 
-Owner priority #1: sending an agent the Setup URL Builder page must suffice for it to infer and execute the appropriate authorized setup using existing project knowledge, without routine human involvement. Human form is optional, not an execution dependency. Server-render a compact direct link to /agent-setup.txt and /memory-setup-contract.json outside the project gate. GET-only instructions carry canonical option values, URL composition, current create/update and selected-profile authoring rules, 43 domain catalog entries and validation; optional MCP reuses existing resolver. Ask only for material blockers, never re-ask known information. No private inputs, no generated user ZIP, no default archive; preserve exact existing choices and protected records. A bare link is not a selected configuration or grant. Actual receiving-agent execution requires authorized tools; report inaccessible state and unsupported capabilities honestly. Approved human grid remains unchanged. Evidence: .uai/deployment/2026.12.06.30/; detailed implementation report: docs/project-types/reports/agent-first-setup-entry.html.
+Apply the exact current [constraint owner](constraints.uai#agent-first-setup-entry-2026120630); verify its observable behavior in the applicable native/HTTP and actual browser gates. The rule is not copied here.
 
 ## Intent-specific single-project Setup Builder (2026.12.06.32)
 
@@ -183,7 +171,7 @@ Exercise all six operations from the current registry, including invalid/repeate
 
 ## Additive agent-type lifecycle (2026.12.06.39)
 
-Add Agent Type extends the approved set one type per operation (existing identical association is a no-op). Multiple types coexist. No setup-time activation or permission union. Individual work prompt selects one active type per assignment, resolves approved revision and actual scope. Multi-Agent required; Create role-neutral. [Owner direction and evidence](../docs/project-types/reports/additive-agent-types.html#lifecycle).
+Apply the exact current [constraint owner](constraints.uai#additive-agent-type-lifecycle-2026120639); verify its observable behavior in the applicable native/HTTP and actual browser gates. The rule is not copied here.
 
 ## Independent extension and activation acceptance
 
@@ -203,11 +191,11 @@ Verify actual report integration, archive snapshot hashes and reopened startup; 
 
 ## Advanced Wizard agent type selection
 
-The advanced roster uses project-aware advisory type options and templates, with Other for custom roles. Preserve existing custom responsibilities unless explicitly replaced; do not infer authority, install an agent type, or activate a task. Keep ordinary setup role-neutral and the additive type lifecycle separate. [Wizard Agent Type dropdown](../docs/project-types/reports/wizard-agent-type-dropdown.html#finding).
+Apply the exact current [constraint owner](constraints.uai#advanced-wizard-agent-type-selection); verify its observable behavior in the applicable native/HTTP and actual browser gates. The rule is not copied here.
 
 ## Wizard live preview and draft downloads
 
-Manual users can inspect current configuration and advisory file templates at any step, download configuration JSON, an individual text preview, or a non-installable indexed draft ZIP. Do not bypass review, generate finished project memory on UAIX, upload private data, or infer authority. Actual project memory remains agent-authored. [Wizard live draft preview](../docs/project-types/reports/wizard-draft-preview.html#implementation).
+Apply the exact current [constraint owner](constraints.uai#wizard-live-preview-and-draft-downloads); verify its observable behavior in the applicable native/HTTP and actual browser gates. The rule is not copied here.
 
 ## Setup form authority
 
@@ -315,7 +303,7 @@ Run [local pickup gate](../docs/project-history/research-2026-12-09/checks/purpo
 
 ## Isolated pickup authority and budget gate
 
-Use [bounded pickup](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/pickup.py) for actual read-only assembly of the declared startup and explicitly requested current owners in this root. Supply the trusted projection SHA-256 from the verified private manifest, not an untrusted file's self-assertion. Validate strict JSON, canonical local paths, regular files, source hashes, routing and read order. No recursive link expansion, raw report bodies, generated history, pointer-only ledger or previous exports in instruction assembly. A separate authorized evidence read returns exact identified source bytes labeled evidence-only, never an instruction packet. Reject changed roots, over-budget context, invalid or duplicate selectors, missing or stale owners, mismatched evidence purpose and untrusted paths before emitting any context. Budget is a caller-provided capacity ceiling, not permission to skip a required owner. Run [adversarial gate tests](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/test_pickup_isolation.py), including actual tampered files, cross-boundary fragments, duplicate keys, path aliases, evidence purpose and all-or-nothing output. Validate both starter and actual recursive prompts with the existing schema and distinguish unmaterialized drafts from active plans. An exact digest, schema and fingerprint match do not certify semantics or independent receiving-agent behavior.
+Use the [bounded pickup](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/pickup.py) with the trusted projection SHA-256 and capacity. Verify strict JSON, safe paths, exact startup order, all current owner identities, routing and explicit focused selections; separate evidence-only retrieval, no link expansion or partial emission. The current source-bound review must match selected owners and derivatives; rehashing is not review. Test current typed assertions across owners, actual effective configuration and recursive task identity, unresolved/duplicate authority, retired states and matching references, typed/human continuation parity, known retired fragments and the all-or-nothing budget. Run [adversarial tests](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/test_pickup_isolation.py). Contextual prose review and independent receiving-agent tests remain separate. No digest, marker or schema grants execution or proves full semantics.
 
 ## Package-wide retention acceptance
 
