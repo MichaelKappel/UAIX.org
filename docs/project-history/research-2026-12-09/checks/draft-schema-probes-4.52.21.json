@@ -1,0 +1,1097 @@
+{
+  "source": "agent-file-handoff/Improvement/UAIX Memory Lifecycle Architecture Research(1).md",
+  "source_sha256": "319e60045f4e2fdd6b2e174fde3dfc73092cecd0744f5ded572504a22530489a",
+  "schema_span": [
+    523,
+    654
+  ],
+  "schema_span_sha256": "b403b16c620a2136ad803e9fe304f4d812d8cc3d660ac35e3616f42dda3bbeae",
+  "engine": "4.26.0",
+  "scope": "Draft202012Validator with format checker; original explicitly non-normative draft, excerpts intentionally incomplete; synthetic completed counterexamples, not actual UAIX schema or runtime All digests in synthetic controls are placeholders; not actual anchor evidence. Mutations isolated against a structurally valid synthetic baseline.",
+  "cases": {
+    "before_abbreviated_excerpt": {
+      "input": {
+        "schema_version": "uaix.memory-config-evidence.v1-draft",
+        "contract_version_applied": "1.2.0",
+        "revision_guard": {
+          "revision_token": "rev-0041-a8f3",
+          "computed_at_utc": "2026-12-08T14:20:00Z",
+          "last_operation": "update",
+          "transaction_status": "committed"
+        },
+        "effective_options": {
+          "memory": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "project-wiki",
+            "evidence_source": "typed_owner",
+            "evidence_locator": ".uai/long-term-memory.uai#active-backend"
+          },
+          "loops": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "project_types": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "completeness": "complete_known_set",
+            "primary": "software",
+            "ordered_types": [
+              "software",
+              "documentation"
+            ],
+            "evidence_locator": "AGENTS.md#project-profile"
+          }
+        },
+        "blocked_targets": [],
+        "canonical_url_state": {
+          "sync_status": "held_incomplete_or_blocked",
+          "active_canonical_url": null,
+          "historical_anchors": [
+            {
+              "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?memory=project-wiki&project=software,documentation&code=yes",
+              "found_in": [
+                "AGENTS.md",
+                ".uai/readme.human",
+                ".uai/agent-pickup.uai"
+              ],
+              "authority_status": "active_exact",
+              "superseded_keys": []
+            }
+          ]
+        }
+      },
+      "schema_valid": false,
+      "errors": [
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'advanced-persona' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'code' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'file-handoff' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'locale' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'multi-agent' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'persona-safety-overlay' is a required property"
+        },
+        {
+          "path": [],
+          "message": "'protected_anchors' is a required property"
+        },
+        {
+          "path": [],
+          "message": "'root_identity' is a required property"
+        }
+      ]
+    },
+    "after_abbreviated_excerpt": {
+      "input": {
+        "schema_version": "uaix.memory-config-evidence.v1-draft",
+        "contract_version_applied": "1.2.0",
+        "revision_guard": {
+          "revision_token": "rev-0042-c91e",
+          "computed_at_utc": "2026-12-09T18:00:00Z",
+          "last_operation": "update",
+          "transaction_status": "partial_blocked"
+        },
+        "effective_options": {
+          "memory": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "project-wiki",
+            "evidence_source": "typed_owner",
+            "evidence_locator": ".uai/long-term-memory.uai#active-backend"
+          },
+          "loops": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "1",
+            "evidence_source": "explicit_update_url",
+            "evidence_locator": "update-session-2026-12-09#target-loops=1"
+          },
+          "project_types": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "completeness": "complete_known_set",
+            "primary": "software",
+            "ordered_types": [
+              "software",
+              "documentation"
+            ],
+            "evidence_locator": "AGENTS.md#project-profile"
+          }
+        },
+        "blocked_targets": [
+          {
+            "group_id": "C",
+            "option_key": "memory",
+            "requested_value": "docs-folder",
+            "preserved_active_value": "project-wiki",
+            "blocker_code": "SOURCE_UNAVAILABLE",
+            "reason": "Existing project-wiki store unreachable; cannot verify durable evidence inventory before switching pointers.",
+            "unblock_requirement": "Restore read access to project-wiki or obtain explicit human authorization to declare prior wiki content abandoned."
+          }
+        ],
+        "canonical_url_state": {
+          "sync_status": "held_incomplete_or_blocked",
+          "active_canonical_url": null,
+          "historical_anchors": [
+            {
+              "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?memory=project-wiki&project=software,documentation&code=yes",
+              "found_in": [
+                "AGENTS.md",
+                ".uai/readme.human",
+                ".uai/agent-pickup.uai"
+              ],
+              "authority_status": "historical_superseded",
+              "superseded_keys": [
+                "loops"
+              ]
+            }
+          ]
+        }
+      },
+      "schema_valid": false,
+      "errors": [
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'advanced-persona' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'code' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'file-handoff' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'locale' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'multi-agent' is a required property"
+        },
+        {
+          "path": [
+            "effective_options"
+          ],
+          "message": "'persona-safety-overlay' is a required property"
+        },
+        {
+          "path": [],
+          "message": "'protected_anchors' is a required property"
+        },
+        {
+          "path": [],
+          "message": "'root_identity' is a required property"
+        }
+      ]
+    },
+    "empty_protected_inventory": {
+      "input": {
+        "schema_version": "uaix.memory-config-evidence.v1-draft",
+        "contract_version_applied": "1.2.0",
+        "revision_guard": {
+          "revision_token": "rev-0042-c91e",
+          "computed_at_utc": "2026-12-09T18:00:00Z",
+          "last_operation": "update",
+          "transaction_status": "partial_blocked"
+        },
+        "effective_options": {
+          "memory": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "project-wiki",
+            "evidence_source": "typed_owner",
+            "evidence_locator": ".uai/long-term-memory.uai#active-backend"
+          },
+          "loops": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "1",
+            "evidence_source": "explicit_update_url",
+            "evidence_locator": "update-session-2026-12-09#target-loops=1"
+          },
+          "project_types": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "completeness": "complete_known_set",
+            "primary": "software",
+            "ordered_types": [
+              "software",
+              "documentation"
+            ],
+            "evidence_locator": "AGENTS.md#project-profile"
+          },
+          "file-handoff": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "multi-agent": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "advanced-persona": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "persona-safety-overlay": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "code": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "locale": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          }
+        },
+        "blocked_targets": [
+          {
+            "group_id": "C",
+            "option_key": "memory",
+            "requested_value": "docs-folder",
+            "preserved_active_value": "project-wiki",
+            "blocker_code": "SOURCE_UNAVAILABLE",
+            "reason": "Existing project-wiki store unreachable; cannot verify durable evidence inventory before switching pointers.",
+            "unblock_requirement": "Restore read access to project-wiki or obtain explicit human authorization to declare prior wiki content abandoned."
+          }
+        ],
+        "canonical_url_state": {
+          "sync_status": "held_incomplete_or_blocked",
+          "active_canonical_url": null,
+          "historical_anchors": [
+            {
+              "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?memory=project-wiki&project=software,documentation&code=yes",
+              "found_in": [
+                "AGENTS.md",
+                ".uai/readme.human",
+                ".uai/agent-pickup.uai"
+              ],
+              "authority_status": "historical_superseded",
+              "superseded_keys": [
+                "loops"
+              ]
+            }
+          ]
+        },
+        "root_identity": {
+          "active_root_relpath": ".uai/",
+          "readme_human_relpath": ".uai/readme.human"
+        },
+        "protected_anchors": []
+      },
+      "schema_valid": true,
+      "errors": []
+    },
+    "contradictory_false_status": {
+      "input": {
+        "schema_version": "uaix.memory-config-evidence.v1-draft",
+        "contract_version_applied": "1.2.0",
+        "revision_guard": {
+          "revision_token": "rev-0042-c91e",
+          "computed_at_utc": "2026-12-09T18:00:00Z",
+          "last_operation": "update",
+          "transaction_status": "partial_blocked"
+        },
+        "effective_options": {
+          "memory": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "project-wiki",
+            "evidence_source": "typed_owner",
+            "evidence_locator": ".uai/long-term-memory.uai#active-backend"
+          },
+          "loops": {
+            "epistemic_status": "EXPLICIT_FALSE",
+            "value": true,
+            "evidence_source": "explicit_update_url",
+            "evidence_locator": "synthetic"
+          },
+          "project_types": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "completeness": "complete_known_set",
+            "primary": "software",
+            "ordered_types": [
+              "software",
+              "documentation"
+            ],
+            "evidence_locator": "AGENTS.md#project-profile"
+          },
+          "file-handoff": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "multi-agent": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "advanced-persona": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "persona-safety-overlay": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "code": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "locale": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          }
+        },
+        "blocked_targets": [
+          {
+            "group_id": "C",
+            "option_key": "memory",
+            "requested_value": "docs-folder",
+            "preserved_active_value": "project-wiki",
+            "blocker_code": "SOURCE_UNAVAILABLE",
+            "reason": "Existing project-wiki store unreachable; cannot verify durable evidence inventory before switching pointers.",
+            "unblock_requirement": "Restore read access to project-wiki or obtain explicit human authorization to declare prior wiki content abandoned."
+          }
+        ],
+        "canonical_url_state": {
+          "sync_status": "held_incomplete_or_blocked",
+          "active_canonical_url": null,
+          "historical_anchors": [
+            {
+              "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?memory=project-wiki&project=software,documentation&code=yes",
+              "found_in": [
+                "AGENTS.md",
+                ".uai/readme.human",
+                ".uai/agent-pickup.uai"
+              ],
+              "authority_status": "historical_superseded",
+              "superseded_keys": [
+                "loops"
+              ]
+            }
+          ]
+        },
+        "root_identity": {
+          "active_root_relpath": ".uai/",
+          "readme_human_relpath": ".uai/readme.human"
+        },
+        "protected_anchors": [
+          {
+            "artifact_role": "totem",
+            "relpath": ".uai/totem.uai",
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "taboo",
+            "relpath": ".uai/taboo.uai",
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "talisman",
+            "relpath": ".uai/talisman.uai",
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+            "baseline_status": "verified"
+          }
+        ]
+      },
+      "schema_valid": true,
+      "errors": []
+    },
+    "primary_outside_ordered_list": {
+      "input": {
+        "schema_version": "uaix.memory-config-evidence.v1-draft",
+        "contract_version_applied": "1.2.0",
+        "revision_guard": {
+          "revision_token": "rev-0042-c91e",
+          "computed_at_utc": "2026-12-09T18:00:00Z",
+          "last_operation": "update",
+          "transaction_status": "partial_blocked"
+        },
+        "effective_options": {
+          "memory": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "project-wiki",
+            "evidence_source": "typed_owner",
+            "evidence_locator": ".uai/long-term-memory.uai#active-backend"
+          },
+          "loops": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "1",
+            "evidence_source": "explicit_update_url",
+            "evidence_locator": "update-session-2026-12-09#target-loops=1"
+          },
+          "project_types": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "completeness": "complete_known_set",
+            "primary": "unlisted",
+            "ordered_types": [
+              "software",
+              "documentation"
+            ],
+            "evidence_locator": "AGENTS.md#project-profile"
+          },
+          "file-handoff": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "multi-agent": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "advanced-persona": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "persona-safety-overlay": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "code": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "locale": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          }
+        },
+        "blocked_targets": [
+          {
+            "group_id": "C",
+            "option_key": "memory",
+            "requested_value": "docs-folder",
+            "preserved_active_value": "project-wiki",
+            "blocker_code": "SOURCE_UNAVAILABLE",
+            "reason": "Existing project-wiki store unreachable; cannot verify durable evidence inventory before switching pointers.",
+            "unblock_requirement": "Restore read access to project-wiki or obtain explicit human authorization to declare prior wiki content abandoned."
+          }
+        ],
+        "canonical_url_state": {
+          "sync_status": "held_incomplete_or_blocked",
+          "active_canonical_url": null,
+          "historical_anchors": [
+            {
+              "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?memory=project-wiki&project=software,documentation&code=yes",
+              "found_in": [
+                "AGENTS.md",
+                ".uai/readme.human",
+                ".uai/agent-pickup.uai"
+              ],
+              "authority_status": "historical_superseded",
+              "superseded_keys": [
+                "loops"
+              ]
+            }
+          ]
+        },
+        "root_identity": {
+          "active_root_relpath": ".uai/",
+          "readme_human_relpath": ".uai/readme.human"
+        },
+        "protected_anchors": [
+          {
+            "artifact_role": "totem",
+            "relpath": ".uai/totem.uai",
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "taboo",
+            "relpath": ".uai/taboo.uai",
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "talisman",
+            "relpath": ".uai/talisman.uai",
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+            "baseline_status": "verified"
+          }
+        ]
+      },
+      "schema_valid": true,
+      "errors": []
+    },
+    "operation_in_canonical_url": {
+      "input": {
+        "schema_version": "uaix.memory-config-evidence.v1-draft",
+        "contract_version_applied": "1.2.0",
+        "revision_guard": {
+          "revision_token": "rev-0042-c91e",
+          "computed_at_utc": "2026-12-09T18:00:00Z",
+          "last_operation": "update",
+          "transaction_status": "partial_blocked"
+        },
+        "effective_options": {
+          "memory": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "project-wiki",
+            "evidence_source": "typed_owner",
+            "evidence_locator": ".uai/long-term-memory.uai#active-backend"
+          },
+          "loops": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "1",
+            "evidence_source": "explicit_update_url",
+            "evidence_locator": "update-session-2026-12-09#target-loops=1"
+          },
+          "project_types": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "completeness": "complete_known_set",
+            "primary": "software",
+            "ordered_types": [
+              "software",
+              "documentation"
+            ],
+            "evidence_locator": "AGENTS.md#project-profile"
+          },
+          "file-handoff": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "multi-agent": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "advanced-persona": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "persona-safety-overlay": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "code": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "locale": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          }
+        },
+        "blocked_targets": [
+          {
+            "group_id": "C",
+            "option_key": "memory",
+            "requested_value": "docs-folder",
+            "preserved_active_value": "project-wiki",
+            "blocker_code": "SOURCE_UNAVAILABLE",
+            "reason": "Existing project-wiki store unreachable; cannot verify durable evidence inventory before switching pointers.",
+            "unblock_requirement": "Restore read access to project-wiki or obtain explicit human authorization to declare prior wiki content abandoned."
+          }
+        ],
+        "canonical_url_state": {
+          "sync_status": "held_incomplete_or_blocked",
+          "active_canonical_url": "https://example.invalid/?operation=update",
+          "historical_anchors": [
+            {
+              "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?memory=project-wiki&project=software,documentation&code=yes",
+              "found_in": [
+                "AGENTS.md",
+                ".uai/readme.human",
+                ".uai/agent-pickup.uai"
+              ],
+              "authority_status": "historical_superseded",
+              "superseded_keys": [
+                "loops"
+              ]
+            }
+          ]
+        },
+        "root_identity": {
+          "active_root_relpath": ".uai/",
+          "readme_human_relpath": ".uai/readme.human"
+        },
+        "protected_anchors": [
+          {
+            "artifact_role": "totem",
+            "relpath": ".uai/totem.uai",
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "taboo",
+            "relpath": ".uai/taboo.uai",
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "talisman",
+            "relpath": ".uai/talisman.uai",
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+            "baseline_status": "verified"
+          }
+        ]
+      },
+      "schema_valid": true,
+      "errors": []
+    },
+    "untyped_loop_value": {
+      "input": {
+        "schema_version": "uaix.memory-config-evidence.v1-draft",
+        "contract_version_applied": "1.2.0",
+        "revision_guard": {
+          "revision_token": "rev-0042-c91e",
+          "computed_at_utc": "2026-12-09T18:00:00Z",
+          "last_operation": "update",
+          "transaction_status": "partial_blocked"
+        },
+        "effective_options": {
+          "memory": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "project-wiki",
+            "evidence_source": "typed_owner",
+            "evidence_locator": ".uai/long-term-memory.uai#active-backend"
+          },
+          "loops": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": {
+              "unexpected": true
+            },
+            "evidence_source": "explicit_update_url",
+            "evidence_locator": "update-session-2026-12-09#target-loops=1"
+          },
+          "project_types": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "completeness": "complete_known_set",
+            "primary": "software",
+            "ordered_types": [
+              "software",
+              "documentation"
+            ],
+            "evidence_locator": "AGENTS.md#project-profile"
+          },
+          "file-handoff": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "multi-agent": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "advanced-persona": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "persona-safety-overlay": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "code": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "locale": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          }
+        },
+        "blocked_targets": [
+          {
+            "group_id": "C",
+            "option_key": "memory",
+            "requested_value": "docs-folder",
+            "preserved_active_value": "project-wiki",
+            "blocker_code": "SOURCE_UNAVAILABLE",
+            "reason": "Existing project-wiki store unreachable; cannot verify durable evidence inventory before switching pointers.",
+            "unblock_requirement": "Restore read access to project-wiki or obtain explicit human authorization to declare prior wiki content abandoned."
+          }
+        ],
+        "canonical_url_state": {
+          "sync_status": "held_incomplete_or_blocked",
+          "active_canonical_url": null,
+          "historical_anchors": [
+            {
+              "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?memory=project-wiki&project=software,documentation&code=yes",
+              "found_in": [
+                "AGENTS.md",
+                ".uai/readme.human",
+                ".uai/agent-pickup.uai"
+              ],
+              "authority_status": "historical_superseded",
+              "superseded_keys": [
+                "loops"
+              ]
+            }
+          ]
+        },
+        "root_identity": {
+          "active_root_relpath": ".uai/",
+          "readme_human_relpath": ".uai/readme.human"
+        },
+        "protected_anchors": [
+          {
+            "artifact_role": "totem",
+            "relpath": ".uai/totem.uai",
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "taboo",
+            "relpath": ".uai/taboo.uai",
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "talisman",
+            "relpath": ".uai/talisman.uai",
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+            "baseline_status": "verified"
+          }
+        ]
+      },
+      "schema_valid": true,
+      "errors": []
+    },
+    "duplicate_totem_missing_other_anchors": {
+      "input": {
+        "schema_version": "uaix.memory-config-evidence.v1-draft",
+        "contract_version_applied": "1.2.0",
+        "revision_guard": {
+          "revision_token": "rev-0042-c91e",
+          "computed_at_utc": "2026-12-09T18:00:00Z",
+          "last_operation": "update",
+          "transaction_status": "partial_blocked"
+        },
+        "effective_options": {
+          "memory": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "project-wiki",
+            "evidence_source": "typed_owner",
+            "evidence_locator": ".uai/long-term-memory.uai#active-backend"
+          },
+          "loops": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "1",
+            "evidence_source": "explicit_update_url",
+            "evidence_locator": "update-session-2026-12-09#target-loops=1"
+          },
+          "project_types": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "completeness": "complete_known_set",
+            "primary": "software",
+            "ordered_types": [
+              "software",
+              "documentation"
+            ],
+            "evidence_locator": "AGENTS.md#project-profile"
+          },
+          "file-handoff": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "multi-agent": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "advanced-persona": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "persona-safety-overlay": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "code": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "locale": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          }
+        },
+        "blocked_targets": [
+          {
+            "group_id": "C",
+            "option_key": "memory",
+            "requested_value": "docs-folder",
+            "preserved_active_value": "project-wiki",
+            "blocker_code": "SOURCE_UNAVAILABLE",
+            "reason": "Existing project-wiki store unreachable; cannot verify durable evidence inventory before switching pointers.",
+            "unblock_requirement": "Restore read access to project-wiki or obtain explicit human authorization to declare prior wiki content abandoned."
+          }
+        ],
+        "canonical_url_state": {
+          "sync_status": "held_incomplete_or_blocked",
+          "active_canonical_url": null,
+          "historical_anchors": [
+            {
+              "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?memory=project-wiki&project=software,documentation&code=yes",
+              "found_in": [
+                "AGENTS.md",
+                ".uai/readme.human",
+                ".uai/agent-pickup.uai"
+              ],
+              "authority_status": "historical_superseded",
+              "superseded_keys": [
+                "loops"
+              ]
+            }
+          ]
+        },
+        "root_identity": {
+          "active_root_relpath": ".uai/",
+          "readme_human_relpath": ".uai/readme.human"
+        },
+        "protected_anchors": [
+          {
+            "artifact_role": "totem",
+            "relpath": ".uai/totem.uai",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "totem",
+            "relpath": ".uai/totem.uai",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "totem",
+            "relpath": ".uai/totem.uai",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "baseline_status": "verified"
+          }
+        ]
+      },
+      "schema_valid": true,
+      "errors": []
+    },
+    "completed_synthetic_baseline": {
+      "input": {
+        "schema_version": "uaix.memory-config-evidence.v1-draft",
+        "contract_version_applied": "1.2.0",
+        "revision_guard": {
+          "revision_token": "rev-0042-c91e",
+          "computed_at_utc": "2026-12-09T18:00:00Z",
+          "last_operation": "update",
+          "transaction_status": "partial_blocked"
+        },
+        "effective_options": {
+          "memory": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "project-wiki",
+            "evidence_source": "typed_owner",
+            "evidence_locator": ".uai/long-term-memory.uai#active-backend"
+          },
+          "loops": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "value": "1",
+            "evidence_source": "explicit_update_url",
+            "evidence_locator": "update-session-2026-12-09#target-loops=1"
+          },
+          "project_types": {
+            "epistemic_status": "KNOWN_VERIFIED",
+            "completeness": "complete_known_set",
+            "primary": "software",
+            "ordered_types": [
+              "software",
+              "documentation"
+            ],
+            "evidence_locator": "AGENTS.md#project-profile"
+          },
+          "file-handoff": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "multi-agent": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "advanced-persona": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "persona-safety-overlay": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "code": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          },
+          "locale": {
+            "epistemic_status": "UNKNOWN",
+            "value": null,
+            "evidence_source": "none",
+            "evidence_locator": "none"
+          }
+        },
+        "blocked_targets": [
+          {
+            "group_id": "C",
+            "option_key": "memory",
+            "requested_value": "docs-folder",
+            "preserved_active_value": "project-wiki",
+            "blocker_code": "SOURCE_UNAVAILABLE",
+            "reason": "Existing project-wiki store unreachable; cannot verify durable evidence inventory before switching pointers.",
+            "unblock_requirement": "Restore read access to project-wiki or obtain explicit human authorization to declare prior wiki content abandoned."
+          }
+        ],
+        "canonical_url_state": {
+          "sync_status": "held_incomplete_or_blocked",
+          "active_canonical_url": null,
+          "historical_anchors": [
+            {
+              "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?memory=project-wiki&project=software,documentation&code=yes",
+              "found_in": [
+                "AGENTS.md",
+                ".uai/readme.human",
+                ".uai/agent-pickup.uai"
+              ],
+              "authority_status": "historical_superseded",
+              "superseded_keys": [
+                "loops"
+              ]
+            }
+          ]
+        },
+        "root_identity": {
+          "active_root_relpath": ".uai/",
+          "readme_human_relpath": ".uai/readme.human"
+        },
+        "protected_anchors": [
+          {
+            "artifact_role": "totem",
+            "relpath": ".uai/totem.uai",
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "taboo",
+            "relpath": ".uai/taboo.uai",
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+            "baseline_status": "verified"
+          },
+          {
+            "artifact_role": "talisman",
+            "relpath": ".uai/talisman.uai",
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+            "baseline_status": "verified"
+          }
+        ]
+      },
+      "schema_valid": true,
+      "errors": []
+    }
+  }
+}

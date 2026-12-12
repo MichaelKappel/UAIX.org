@@ -1,0 +1,410 @@
+{
+  "scope": "Read-only native validator, proposed report examples exactly parsed from cited source lines; no adapter, remote transport, or execution",
+  "clock": "2026-12-09T22:38:00Z",
+  "cases": {
+    "MCP": {
+      "source": {
+        "path": "agent-file-handoff/Improvement/UAIX Multi-Agent Interoperability Analysis(1).md",
+        "lines": [
+          515,
+          618
+        ],
+        "sha256": "8a5a3e85460457d032d1388a533ccaf06692cb97cd9dac857f74a42ad11ecee4",
+        "normalization": "line endings joined LF, no final LF; derivative only"
+      },
+      "profile": "uai.intent.response.v1",
+      "verdicts": {
+        "syntax-schema": {
+          "valid": false,
+          "status": "fail",
+          "errors": [
+            {
+              "path": "$.source.project",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.source.project is not declared by the published profile schema."
+            },
+            {
+              "path": "$.target.project",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.target.project is not declared by the published profile schema."
+            },
+            {
+              "path": "$.conversation.correlation_id",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.conversation.correlation_id is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.idempotency_key",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.idempotency_key is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.retry_count",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.retry_count is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.sequence",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.sequence is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.lifecycle",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.lifecycle is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.timeout_ms",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.timeout_ms is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.fallback_directive",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.fallback_directive is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.expected_output_schema",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.expected_output_schema is not declared by the published profile schema."
+            },
+            {
+              "path": "$.body.subject",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.subject."
+            },
+            {
+              "path": "$.body.status",
+              "code": "enum",
+              "severity": "error",
+              "message": "Expected $.body.status to use a published value."
+            },
+            {
+              "path": "$.extensions[0].data",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.extensions[0].data is not declared by the published profile schema."
+            }
+          ],
+          "warnings": [],
+          "layers": {
+            "syntax_schema": "FAIL",
+            "current_contract_policy": "PASS",
+            "transport_binding": "NOT TESTED",
+            "cryptographic_verification": "NOT TESTED",
+            "runtime_authorization": "NOT TESTED",
+            "reference_profiles": "NOT TESTED"
+          }
+        },
+        "current-contract": {
+          "valid": false,
+          "status": "fail",
+          "errors": [
+            {
+              "path": "$.source.project",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.source.project is not declared by the published profile schema."
+            },
+            {
+              "path": "$.target.project",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.target.project is not declared by the published profile schema."
+            },
+            {
+              "path": "$.conversation.correlation_id",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.conversation.correlation_id is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.idempotency_key",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.idempotency_key is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.retry_count",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.retry_count is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.sequence",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.sequence is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.lifecycle",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.lifecycle is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.timeout_ms",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.timeout_ms is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.fallback_directive",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.fallback_directive is not declared by the published profile schema."
+            },
+            {
+              "path": "$.delivery.expected_output_schema",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.delivery.expected_output_schema is not declared by the published profile schema."
+            },
+            {
+              "path": "$.body.subject",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.subject."
+            },
+            {
+              "path": "$.body.status",
+              "code": "enum",
+              "severity": "error",
+              "message": "Expected $.body.status to use a published value."
+            },
+            {
+              "path": "$.extensions[0].data",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.extensions[0].data is not declared by the published profile schema."
+            }
+          ],
+          "warnings": [],
+          "layers": {
+            "syntax_schema": "FAIL",
+            "current_contract_policy": "PASS",
+            "transport_binding": "NOT TESTED",
+            "cryptographic_verification": "NOT TESTED",
+            "runtime_authorization": "NOT TESTED",
+            "reference_profiles": "NOT TESTED"
+          }
+        }
+      }
+    },
+    "A2A": {
+      "source": {
+        "path": "agent-file-handoff/Improvement/UAIX Multi-Agent Interoperability Analysis(1).md",
+        "lines": [
+          626,
+          733
+        ],
+        "sha256": "b81ff6b5c32e9841fc81ebb89f2b78bebe3f7b0cff3738b8a110bc54ba192d07",
+        "normalization": "line endings joined LF, no final LF; derivative only"
+      },
+      "profile": "uai.agent.final-report.v1",
+      "verdicts": {
+        "syntax-schema": {
+          "valid": false,
+          "status": "fail",
+          "errors": [
+            {
+              "path": "$.delivery.priority",
+              "code": "enum",
+              "severity": "error",
+              "message": "Expected $.delivery.priority to use a published value."
+            },
+            {
+              "path": "$.body.task_id",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.task_id."
+            },
+            {
+              "path": "$.body.memory_updates_proposed",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.memory_updates_proposed."
+            },
+            {
+              "path": "$.body.memory_updates_skipped",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.memory_updates_skipped."
+            },
+            {
+              "path": "$.body.support_boundary",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.support_boundary."
+            },
+            {
+              "path": "$.body.validation_evidence",
+              "code": "type",
+              "severity": "error",
+              "message": "Expected $.body.validation_evidence to be an array."
+            },
+            {
+              "path": "$.body.proposed_memory_updates",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.body.proposed_memory_updates is not declared by the published profile schema."
+            },
+            {
+              "path": "$.body.skipped_memory_updates",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.body.skipped_memory_updates is not declared by the published profile schema."
+            },
+            {
+              "path": "$.provenance.trace_id",
+              "code": "pattern",
+              "severity": "error",
+              "message": "Expected $.provenance.trace_id to match the required pattern."
+            },
+            {
+              "path": "$.provenance.issued_at",
+              "code": "pattern",
+              "severity": "error",
+              "message": "Expected $.provenance.issued_at to match the required pattern."
+            },
+            {
+              "path": "$.extensions[0].data",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.extensions[0].data is not declared by the published profile schema."
+            }
+          ],
+          "warnings": [],
+          "layers": {
+            "syntax_schema": "FAIL",
+            "current_contract_policy": "FAIL",
+            "transport_binding": "NOT TESTED",
+            "cryptographic_verification": "NOT TESTED",
+            "runtime_authorization": "NOT TESTED",
+            "reference_profiles": "NOT TESTED"
+          }
+        },
+        "current-contract": {
+          "valid": false,
+          "status": "fail",
+          "errors": [
+            {
+              "path": "$.delivery.priority",
+              "code": "enum",
+              "severity": "error",
+              "message": "Expected $.delivery.priority to use a published value."
+            },
+            {
+              "path": "$.body.task_id",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.task_id."
+            },
+            {
+              "path": "$.body.memory_updates_proposed",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.memory_updates_proposed."
+            },
+            {
+              "path": "$.body.memory_updates_skipped",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.memory_updates_skipped."
+            },
+            {
+              "path": "$.body.support_boundary",
+              "code": "required",
+              "severity": "error",
+              "message": "Missing required field $.body.support_boundary."
+            },
+            {
+              "path": "$.body.validation_evidence",
+              "code": "type",
+              "severity": "error",
+              "message": "Expected $.body.validation_evidence to be an array."
+            },
+            {
+              "path": "$.body.proposed_memory_updates",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.body.proposed_memory_updates is not declared by the published profile schema."
+            },
+            {
+              "path": "$.body.skipped_memory_updates",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.body.skipped_memory_updates is not declared by the published profile schema."
+            },
+            {
+              "path": "$.provenance.trace_id",
+              "code": "pattern",
+              "severity": "error",
+              "message": "Expected $.provenance.trace_id to match the required pattern."
+            },
+            {
+              "path": "$.provenance.issued_at",
+              "code": "pattern",
+              "severity": "error",
+              "message": "Expected $.provenance.issued_at to match the required pattern."
+            },
+            {
+              "path": "$.extensions[0].data",
+              "code": "undeclared_field",
+              "severity": "error",
+              "message": "Field $.extensions[0].data is not declared by the published profile schema."
+            },
+            {
+              "path": "$.provenance.issued_at",
+              "code": "utc_timestamp_required",
+              "severity": "error",
+              "message": "Agent communication date/time fields must use UTC with a trailing Z.",
+              "help_url": "https://uaix.org/en-us/guides/agent-communication-operating-model/"
+            },
+            {
+              "path": "$.body.support_boundary",
+              "code": "missing_uaix_support_boundary",
+              "severity": "error",
+              "message": "Agent communication packets must carry the explicit UAIX runtime boundary.",
+              "help_url": "https://uaix.org/en-us/guides/agent-communication-operating-model/"
+            },
+            {
+              "path": "$.body.memory_updates_proposed",
+              "code": "final_report_incomplete",
+              "severity": "error",
+              "message": "Final reports must include every required evidence array, even when the array is empty.",
+              "help_url": "https://uaix.org/en-us/guides/agent-communication-operating-model/"
+            },
+            {
+              "path": "$.body.memory_updates_skipped",
+              "code": "final_report_incomplete",
+              "severity": "error",
+              "message": "Final reports must include every required evidence array, even when the array is empty.",
+              "help_url": "https://uaix.org/en-us/guides/agent-communication-operating-model/"
+            }
+          ],
+          "warnings": [],
+          "layers": {
+            "syntax_schema": "FAIL",
+            "current_contract_policy": "FAIL",
+            "transport_binding": "NOT TESTED",
+            "cryptographic_verification": "NOT TESTED",
+            "runtime_authorization": "NOT TESTED",
+            "reference_profiles": "NOT TESTED"
+          }
+        }
+      }
+    }
+  }
+}

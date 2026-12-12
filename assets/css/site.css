@@ -10944,3 +10944,9 @@ html[lang="zh-CN"] .utility-nav__list a {
   .uaix-memory-wizard .uaix-memory-wizard__progress ol { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .uaix-memory-wizard .uaix-memory-wizard__panel { padding: .7rem; min-width: 0; }
 }
+
+/* Public support contact, shared across localized pages. */
+.site-footer__support { margin-top: 1rem; }
+.site-footer__support h2 { font-size: 1rem; margin: 0 0 .35rem; }
+.site-footer__support p { margin: .25rem 0; }
+.site-footer__support a { color: inherit; text-decoration: underline; overflow-wrap: anywhere; }

@@ -16,6 +16,87 @@ status: active
 - Capability-Adaptive interaction is scope-triggered; preserve the simple file-first single-agent path.
 - Source authority: UAIX.org. Wizard: https://uaix.org/en-us/tools/ai-memory-package-wizard/. Workspace/release coordinator: [workspace.uai](../../workspace.uai).
 
+## Effective setup configuration
+
+This section is the authoritative current local configuration owner; historical setup URLs are evidence, not a complete effective configuration. Scope: isolated authorized UAIX project handoff; upstream workspace is not modified. Human authorization: current Update request `operation=update&memory=docs-folder&file-handoff=1&loops=1` and correction that Loops stopped. The current setup URL is a sparse request, not a reconstructed Create URL.
+
+```json
+{
+  "scope": "isolated project handoff",
+  "settings": {
+    "memory": {
+      "observed": "AIWikis (configured; inaccessible)",
+      "requested": "docs-folder",
+      "effective": "AIWikis (prior routing preserved)",
+      "status": "blocked cutover; partial history staged in docs",
+      "evidence": "long-term-memory.uai#repository-local-history-migration; ../docs/project-history/migration-status.json; GitHub chronology captured but wiki source inventory/copy remains blocked"
+    },
+    "file-handoff": {
+      "observed": "enabled profile; active folders missing locally",
+      "requested": true,
+      "effective": true,
+      "status": "applied locally",
+      "evidence": "file-handoff.uai; agent-file-handoff/Content/.gitkeep; agent-file-handoff/Improvement/.gitkeep; .htaccess"
+    },
+    "loops": {
+      "observed": null,
+      "requested": true,
+      "effective": true,
+      "status": "applied",
+      "evidence": "explicit current human request; next-recursive-prompt.uai and protected Totem visible continuation rule"
+    },
+    "multi-agent": {
+      "observed": null,
+      "requested": null,
+      "effective": null,
+      "status": "unknown; preserved"
+    },
+    "advanced-persona": {
+      "observed": null,
+      "requested": null,
+      "effective": null,
+      "status": "unknown; preserved; not activated"
+    },
+    "persona-safety-overlay": {
+      "observed": null,
+      "requested": null,
+      "effective": null,
+      "status": "unknown; preserved; not activated"
+    },
+    "project": {
+      "observed": "existing profile and native PHP scope; complete public type IDs not established",
+      "requested": null,
+      "effective": null,
+      "status": "preserved; complete set unknown"
+    },
+    "code": {
+      "observed": "native PHP/JS code artifacts present; original public selector unknown",
+      "requested": null,
+      "effective": null,
+      "status": "preserved; original selector unknown"
+    }
+  },
+  "canonicalCreateUrl": null,
+  "visibility": {
+    "project": "public",
+    "memory": "mixed",
+    "authority": "current owner direction; protected Totem public-safe project memory; existing public GitHub repository evidence in docs/project-history",
+    "publicScope": "reviewed project .uai including anchors, startup, reports, decisions, progress and handoff instructions within approved repository scope",
+    "restrictedScope": "credentials, sensitive personal/hosting data, third-party restricted material, unreviewed sensitive evidence, private intake and operator evidence",
+    "surfaces": {
+      "github": "existing reviewed public repository scope; review new or changed content before publication",
+      "uaix.org": "existing native website restrictions preserved; no new exposure authorized",
+      "local-handoff": "authorized recipient; transfer scope does not reclassify public files"
+    },
+    "externalPublicationAuthority": false,
+    "status": "owner policy recovered; full per-file review and remote visibility checks outstanding",
+    "guidance": "https://uaix.org/assets/agent-setup-guidance/visibility.txt"
+  }
+}
+```
+
+Do not infer the old Loops choice from the existence of a continuation. Resolve the effective choice here before every work boundary; when enabled, persist and return the same actionable three-section prompt, or truthful stop. No background work. File Handoff scans the actual local buckets; an empty local scan says nothing about inaccessible upstream intake. The owner directs historic wiki migration into repository-local docs; use the staged history index and complete verified copy before switching. Do not mark docs-folder active until source inventory, privacy, verified copy and pointer cutover pass. Do not use an older setup URL to revert these verified settings.
+
 ## Read And Write Policy
 
 [Startup packet](startup-packet.uai) owns the read order: maintenance, identity, world-context, Totem, Taboo, Talisman, progress, then Required-for focused files. Preserve all three protected anchors and source persona exactly.

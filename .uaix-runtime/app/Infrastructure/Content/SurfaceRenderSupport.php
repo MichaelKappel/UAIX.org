@@ -21,10 +21,12 @@ final class SurfaceRenderSupport
         string $eyebrow,
         string $title,
         string $description,
-        callable $translate
+        callable $translate,
+        ?string $headingId = null
     ): string {
         return '<section class="institutional-section uai-protocol-surface"><div class="institutional-section__header">'
-            . '<p class="section__eyebrow">' . $this->translated($translate, $eyebrow) . '</p><h2>'
+            . '<p class="section__eyebrow">' . $this->translated($translate, $eyebrow) . '</p><h2'
+            . ($headingId === null ? '' : ' id="' . Escaper::attribute($headingId) . '"') . '>'
             . $this->translated($translate, $title) . '</h2><p>'
             . $this->translated($translate, $description) . '</p></div>';
     }

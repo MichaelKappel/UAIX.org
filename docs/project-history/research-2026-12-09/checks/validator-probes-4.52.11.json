@@ -1,0 +1,400 @@
+{
+    "clock": "2026-12-09T22:38:00Z",
+    "scope": "actual local PHP ValidationService with frozen clock, in-memory synthetic modifications, no execution or publication",
+    "cases": {
+        "baseline": {
+            "current-contract": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": {
+                    "version": 2,
+                    "algorithm": "sha256",
+                    "canonicalization": "jcs",
+                    "checksum": "sha256:3ddd5ca0c97438b68bc279d43af3b180e4e1899e1ebceb7263695a929caaf6b4"
+                }
+            },
+            "syntax-schema": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": null
+            }
+        },
+        "reordered_root_keys": {
+            "current-contract": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": {
+                    "version": 2,
+                    "algorithm": "sha256",
+                    "canonicalization": "jcs",
+                    "checksum": "sha256:f80c76382ea3c024f2c3ce8089f3d17ad37be3e1f7711b3f3801f109a8e38cd7"
+                }
+            },
+            "syntax-schema": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": null
+            }
+        },
+        "sequence_mismatch": {
+            "current-contract": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": {
+                    "version": 2,
+                    "algorithm": "sha256",
+                    "canonicalization": "jcs",
+                    "checksum": "sha256:3d1d7e120b538a053129ac6fcc5b8082aaaf5c36b2558010ae273de44e891d20"
+                }
+            },
+            "syntax-schema": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": null
+            }
+        },
+        "duplicate_namespace": {
+            "current-contract": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": {
+                    "version": 2,
+                    "algorithm": "sha256",
+                    "canonicalization": "jcs",
+                    "checksum": "sha256:f1245371c93d4bfa64ff3dd162358274e48f67b6d370edaf915e6c2b0742a481"
+                }
+            },
+            "syntax-schema": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": null
+            }
+        },
+        "unknown_critical": {
+            "current-contract": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": {
+                    "version": 2,
+                    "algorithm": "sha256",
+                    "canonicalization": "jcs",
+                    "checksum": "sha256:6e737f3ae8622fc6d8969519b902b9712c27d1a398c5a57923c450d6c37da2ff"
+                }
+            },
+            "syntax-schema": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": null
+            }
+        },
+        "optional_data": {
+            "current-contract": {
+                "valid": false,
+                "status": "fail",
+                "errors": [
+                    {
+                        "path": "$.extensions[1].data",
+                        "code": "undeclared_field",
+                        "severity": "error",
+                        "message": "Field $.extensions[1].data is not declared by the published profile schema."
+                    }
+                ],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "FAIL",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": {
+                    "version": 2,
+                    "algorithm": "sha256",
+                    "canonicalization": "jcs",
+                    "checksum": "sha256:f27b4779cc8ee9297d350a67e3e6200ba53abfd69146cf691e8324d0b7e07ee8"
+                }
+            },
+            "syntax-schema": {
+                "valid": false,
+                "status": "fail",
+                "errors": [
+                    {
+                        "path": "$.extensions[1].data",
+                        "code": "undeclared_field",
+                        "severity": "error",
+                        "message": "Field $.extensions[1].data is not declared by the published profile schema."
+                    }
+                ],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "FAIL",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": null
+            }
+        },
+        "expired": {
+            "current-contract": {
+                "valid": false,
+                "status": "fail",
+                "errors": [
+                    {
+                        "path": "$.delivery.expires_at",
+                        "code": "expired_message",
+                        "severity": "error",
+                        "message": "Expired agent communication packets are rejected.",
+                        "help_url": "https://uaix.org/en-us/guides/agent-communication-operating-model/"
+                    }
+                ],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "FAIL",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": {
+                    "version": 2,
+                    "algorithm": "sha256",
+                    "canonicalization": "jcs",
+                    "checksum": "sha256:66c4c558ca23bd50d7489bc7af7d63ea581c681b10c5de5e6348b4174b845e49"
+                }
+            },
+            "syntax-schema": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "FAIL",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": null
+            }
+        },
+        "changed_same_checksum_and_idempotency": {
+            "current-contract": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": {
+                    "version": 2,
+                    "algorithm": "sha256",
+                    "canonicalization": "jcs",
+                    "checksum": "sha256:0104e6760f96cbbf17c0f98add72f5035da139d2b4177e24cda29b872e0db64f"
+                }
+            },
+            "syntax-schema": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "PASS",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": null
+            }
+        },
+        "cold_approved": {
+            "current-contract": {
+                "valid": false,
+                "status": "fail",
+                "errors": [
+                    {
+                        "path": "$.body.proposed_status",
+                        "code": "cold_memory_promotion_blocked",
+                        "severity": "error",
+                        "message": "Cold-memory proposals must pass through pending_review before approval or current_truth.",
+                        "help_url": "https://uaix.org/en-us/guides/agent-communication-operating-model/"
+                    }
+                ],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "FAIL",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": {
+                    "version": 2,
+                    "algorithm": "sha256",
+                    "canonicalization": "jcs",
+                    "checksum": "sha256:4a4ac9f4e335420a281f33b5aff17667ca7cc0cab59cf284b116575749bd3ace"
+                }
+            },
+            "syntax-schema": {
+                "valid": true,
+                "status": "pass",
+                "errors": [],
+                "warnings": [],
+                "layers": {
+                    "syntax_schema": "PASS",
+                    "current_contract_policy": "FAIL",
+                    "transport_binding": "NOT TESTED",
+                    "cryptographic_verification": "NOT TESTED",
+                    "runtime_authorization": "NOT TESTED",
+                    "reference_profiles": "NOT TESTED"
+                },
+                "output_integrity": null
+            }
+        }
+    },
+    "profile_lookup": {
+        "uai.task.status.v1": {
+            "schema_found": true,
+            "registry_found": true,
+            "route": "https://uaix.org/wp-json/uaix/v1/schemas/uai.task.status.v1"
+        },
+        "uai.agent.task-status.v1": {
+            "schema_found": true,
+            "registry_found": true,
+            "route": "https://uaix.org/wp-json/uaix/v1/schemas/uai.agent.task-status.v1"
+        },
+        "uai.capability.profile.v1": {
+            "schema_found": true,
+            "registry_found": true,
+            "route": "https://uaix.org/wp-json/uaix/v1/schemas/uai.capability.profile.v1"
+        },
+        "uaix.capability-profile.v1": {
+            "schema_found": true,
+            "registry_found": true,
+            "route": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.capability-profile.v1"
+        },
+        "uaix.spec-01.envelope.v1": {
+            "schema_found": true,
+            "registry_found": true,
+            "route": "https://uaix.org/wp-json/uaix/v1/schemas/uaix.spec-01.envelope.v1"
+        }
+    },
+    "audit_replay": {
+        "exception": "Uaix\\Domain\\Api\\ApiProblemException",
+        "message": "Use current-contract or syntax-schema."
+    }
+}

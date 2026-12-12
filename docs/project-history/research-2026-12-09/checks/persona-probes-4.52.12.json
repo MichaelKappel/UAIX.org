@@ -1,0 +1,689 @@
+{
+  "downloads/uaix-advanced-persona-review-scaffold-v1.zip": {
+    "sha256": "bf23a03ddfa7255ce8d2297750cf2b70cc36468b0307e9b984eb00e756a9b5af",
+    "entry_count": 38,
+    "result": {
+      "contractId": "uaix.advanced-persona.contract.v1",
+      "status": "pass",
+      "valid": true,
+      "expectedCanonicalFileCount": 36,
+      "presentCanonicalFileCount": 36,
+      "readinessState": "structurally_valid_scaffold",
+      "diagnostics": [],
+      "activationReady": false,
+      "pendingSourceRecordCount": 31,
+      "unresolvedTemplateMarkerCount": 158,
+      "incompleteProvenanceFieldCount": 5,
+      "blockingDiagnosticCount": 0,
+      "blockers": [
+        {
+          "id": "source_review_complete",
+          "count": 31,
+          "paths": [
+            ".uai/persona.uai",
+            ".uai/personality/identity.uai",
+            ".uai/personality/religion-worldview.uai",
+            ".uai/personality/political-leaning.uai",
+            ".uai/personality/sense-of-style.uai",
+            ".uai/personality/sense-of-winter.uai",
+            ".uai/personality/sense-of-spring-fall.uai",
+            ".uai/personality/super-fashion-style.uai",
+            ".uai/personality/jewelry-choices.uai",
+            ".uai/personality/physical-appearance.uai",
+            ".uai/personality/birth-age-generation.uai",
+            ".uai/personality/romantic-orientation.uai",
+            ".uai/personality/voice.uai",
+            ".uai/personality/values.uai",
+            ".uai/personality/temperament.uai",
+            ".uai/personality/reasoning-style.uai",
+            ".uai/personality/emotional-patterns.uai",
+            ".uai/personality/relationship-style.uai",
+            ".uai/personality/behavioral-patterns.uai",
+            ".uai/personality/boundaries.uai",
+            ".uai/personality/examples-dialogue.uai",
+            ".uai/personality/adaptation-rules.uai",
+            ".uai/personality/preservation-rules.uai",
+            ".uai/personality/anti-drift-rules.uai",
+            ".uai/personality/cadence.uai",
+            ".uai/personality/examples.uai",
+            ".uai/personality/fidelity-tests.uai",
+            ".uai/personality/interaction-style.uai",
+            ".uai/personality/symbols.uai",
+            ".uai/personality/trait-lens.uai",
+            ".uai/personality/worldview.uai"
+          ]
+        },
+        {
+          "id": "operative_values_resolved",
+          "count": 158,
+          "paths": [
+            ".uai/persona.uai",
+            ".uai/personality/identity.uai",
+            ".uai/personality/religion-worldview.uai",
+            ".uai/personality/political-leaning.uai",
+            ".uai/personality/sense-of-style.uai",
+            ".uai/personality/sense-of-winter.uai",
+            ".uai/personality/sense-of-spring-fall.uai",
+            ".uai/personality/super-fashion-style.uai",
+            ".uai/personality/jewelry-choices.uai",
+            ".uai/personality/physical-appearance.uai",
+            ".uai/personality/birth-age-generation.uai",
+            ".uai/personality/romantic-orientation.uai",
+            ".uai/personality/voice.uai",
+            ".uai/personality/values.uai",
+            ".uai/personality/temperament.uai",
+            ".uai/personality/reasoning-style.uai",
+            ".uai/personality/emotional-patterns.uai",
+            ".uai/personality/relationship-style.uai",
+            ".uai/personality/behavioral-patterns.uai",
+            ".uai/personality/boundaries.uai",
+            ".uai/personality/examples-dialogue.uai",
+            ".uai/personality/adaptation-rules.uai",
+            ".uai/personality/preservation-rules.uai",
+            ".uai/personality/anti-drift-rules.uai",
+            ".uai/personality/cadence.uai",
+            ".uai/personality/examples.uai",
+            ".uai/personality/fidelity-tests.uai",
+            ".uai/personality/interaction-style.uai",
+            ".uai/personality/symbols.uai",
+            ".uai/personality/trait-lens.uai",
+            ".uai/personality/worldview.uai"
+          ]
+        },
+        {
+          "id": "source_authority_complete",
+          "count": 2,
+          "paths": [
+            ".uai/evidence/provenance.uai"
+          ]
+        },
+        {
+          "id": "source_integrity_verified",
+          "count": 3,
+          "paths": [
+            ".uai/evidence/provenance.uai"
+          ]
+        }
+      ]
+    }
+  },
+  ".uaix-runtime/data/wizard/packages/advanced-persona/uaix-advanced-persona-profile-package.zip": {
+    "sha256": "724c50f16cb6db98fd11a9901d2c76188b1d49d3561e8989828eb81c7ea819bb",
+    "entry_count": 51,
+    "result": {
+      "contractId": "uaix.advanced-persona.contract.v1",
+      "status": "fail",
+      "valid": false,
+      "expectedCanonicalFileCount": 36,
+      "presentCanonicalFileCount": 36,
+      "readinessState": "activation_blocked",
+      "diagnostics": [
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/persona.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/persona.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/identity.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/identity.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/religion-worldview.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/religion-worldview.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/political-leaning.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/political-leaning.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/sense-of-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/sense-of-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/sense-of-winter.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/sense-of-winter.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/sense-of-spring-fall.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/sense-of-spring-fall.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/super-fashion-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/super-fashion-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/jewelry-choices.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/jewelry-choices.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/physical-appearance.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/physical-appearance.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/birth-age-generation.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/birth-age-generation.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/romantic-orientation.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/romantic-orientation.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/voice.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/voice.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/values.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/values.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/temperament.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/temperament.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/reasoning-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/reasoning-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/emotional-patterns.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/emotional-patterns.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/relationship-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/relationship-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/behavioral-patterns.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/behavioral-patterns.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/boundaries.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/boundaries.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/examples-dialogue.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/examples-dialogue.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/adaptation-rules.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/adaptation-rules.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/preservation-rules.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/preservation-rules.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/anti-drift-rules.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/anti-drift-rules.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/cadence.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/cadence.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/examples.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/examples.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/fidelity-tests.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/fidelity-tests.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/interaction-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/interaction-style.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/symbols.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/symbols.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/trait-lens.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/trait-lens.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/worldview.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/personality/worldview.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/source-excerpts.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/source-excerpts.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/source-platform-profile.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/source-platform-profile.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/persona-fidelity-test-deck.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/persona-fidelity-test-deck.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/variance-report-template.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/variance-report-template.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/provenance.uai"
+        },
+        {
+          "code": "UAI-AP-FILESET-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/provenance.uai"
+        },
+        {
+          "code": "UAI-AP-PROVENANCE-MISSING",
+          "severity": "error",
+          "path": ".uai/evidence/provenance.uai"
+        }
+      ],
+      "activationReady": false,
+      "pendingSourceRecordCount": 31,
+      "unresolvedTemplateMarkerCount": 158,
+      "incompleteProvenanceFieldCount": 6,
+      "blockingDiagnosticCount": 73,
+      "blockers": [
+        {
+          "id": "canonical_structure_conforms",
+          "count": 73,
+          "paths": [
+            ".uai/persona.uai",
+            ".uai/personality/identity.uai",
+            ".uai/personality/religion-worldview.uai",
+            ".uai/personality/political-leaning.uai",
+            ".uai/personality/sense-of-style.uai",
+            ".uai/personality/sense-of-winter.uai",
+            ".uai/personality/sense-of-spring-fall.uai",
+            ".uai/personality/super-fashion-style.uai",
+            ".uai/personality/jewelry-choices.uai",
+            ".uai/personality/physical-appearance.uai",
+            ".uai/personality/birth-age-generation.uai",
+            ".uai/personality/romantic-orientation.uai",
+            ".uai/personality/voice.uai",
+            ".uai/personality/values.uai",
+            ".uai/personality/temperament.uai",
+            ".uai/personality/reasoning-style.uai",
+            ".uai/personality/emotional-patterns.uai",
+            ".uai/personality/relationship-style.uai",
+            ".uai/personality/behavioral-patterns.uai",
+            ".uai/personality/boundaries.uai",
+            ".uai/personality/examples-dialogue.uai",
+            ".uai/personality/adaptation-rules.uai",
+            ".uai/personality/preservation-rules.uai",
+            ".uai/personality/anti-drift-rules.uai",
+            ".uai/personality/cadence.uai",
+            ".uai/personality/examples.uai",
+            ".uai/personality/fidelity-tests.uai",
+            ".uai/personality/interaction-style.uai",
+            ".uai/personality/symbols.uai",
+            ".uai/personality/trait-lens.uai",
+            ".uai/personality/worldview.uai",
+            ".uai/evidence/source-excerpts.uai",
+            ".uai/evidence/source-platform-profile.uai",
+            ".uai/evidence/persona-fidelity-test-deck.uai",
+            ".uai/evidence/variance-report-template.uai",
+            ".uai/evidence/provenance.uai"
+          ]
+        },
+        {
+          "id": "source_review_complete",
+          "count": 31,
+          "paths": [
+            ".uai/persona.uai",
+            ".uai/personality/identity.uai",
+            ".uai/personality/religion-worldview.uai",
+            ".uai/personality/political-leaning.uai",
+            ".uai/personality/sense-of-style.uai",
+            ".uai/personality/sense-of-winter.uai",
+            ".uai/personality/sense-of-spring-fall.uai",
+            ".uai/personality/super-fashion-style.uai",
+            ".uai/personality/jewelry-choices.uai",
+            ".uai/personality/physical-appearance.uai",
+            ".uai/personality/birth-age-generation.uai",
+            ".uai/personality/romantic-orientation.uai",
+            ".uai/personality/voice.uai",
+            ".uai/personality/values.uai",
+            ".uai/personality/temperament.uai",
+            ".uai/personality/reasoning-style.uai",
+            ".uai/personality/emotional-patterns.uai",
+            ".uai/personality/relationship-style.uai",
+            ".uai/personality/behavioral-patterns.uai",
+            ".uai/personality/boundaries.uai",
+            ".uai/personality/examples-dialogue.uai",
+            ".uai/personality/adaptation-rules.uai",
+            ".uai/personality/preservation-rules.uai",
+            ".uai/personality/anti-drift-rules.uai",
+            ".uai/personality/cadence.uai",
+            ".uai/personality/examples.uai",
+            ".uai/personality/fidelity-tests.uai",
+            ".uai/personality/interaction-style.uai",
+            ".uai/personality/symbols.uai",
+            ".uai/personality/trait-lens.uai",
+            ".uai/personality/worldview.uai"
+          ]
+        },
+        {
+          "id": "operative_values_resolved",
+          "count": 158,
+          "paths": [
+            ".uai/persona.uai",
+            ".uai/personality/identity.uai",
+            ".uai/personality/religion-worldview.uai",
+            ".uai/personality/political-leaning.uai",
+            ".uai/personality/sense-of-style.uai",
+            ".uai/personality/sense-of-winter.uai",
+            ".uai/personality/sense-of-spring-fall.uai",
+            ".uai/personality/super-fashion-style.uai",
+            ".uai/personality/jewelry-choices.uai",
+            ".uai/personality/physical-appearance.uai",
+            ".uai/personality/birth-age-generation.uai",
+            ".uai/personality/romantic-orientation.uai",
+            ".uai/personality/voice.uai",
+            ".uai/personality/values.uai",
+            ".uai/personality/temperament.uai",
+            ".uai/personality/reasoning-style.uai",
+            ".uai/personality/emotional-patterns.uai",
+            ".uai/personality/relationship-style.uai",
+            ".uai/personality/behavioral-patterns.uai",
+            ".uai/personality/boundaries.uai",
+            ".uai/personality/examples-dialogue.uai",
+            ".uai/personality/adaptation-rules.uai",
+            ".uai/personality/preservation-rules.uai",
+            ".uai/personality/anti-drift-rules.uai",
+            ".uai/personality/cadence.uai",
+            ".uai/personality/examples.uai",
+            ".uai/personality/fidelity-tests.uai",
+            ".uai/personality/interaction-style.uai",
+            ".uai/personality/symbols.uai",
+            ".uai/personality/trait-lens.uai",
+            ".uai/personality/worldview.uai"
+          ]
+        },
+        {
+          "id": "source_authority_complete",
+          "count": 2,
+          "paths": [
+            ".uai/evidence/provenance.uai"
+          ]
+        },
+        {
+          "id": "source_integrity_verified",
+          "count": 4,
+          "paths": [
+            ".uai/evidence/provenance.uai"
+          ]
+        },
+        {
+          "id": "no_blocking_diagnostics",
+          "count": 73,
+          "paths": [
+            ".uai/persona.uai",
+            ".uai/personality/identity.uai",
+            ".uai/personality/religion-worldview.uai",
+            ".uai/personality/political-leaning.uai",
+            ".uai/personality/sense-of-style.uai",
+            ".uai/personality/sense-of-winter.uai",
+            ".uai/personality/sense-of-spring-fall.uai",
+            ".uai/personality/super-fashion-style.uai",
+            ".uai/personality/jewelry-choices.uai",
+            ".uai/personality/physical-appearance.uai",
+            ".uai/personality/birth-age-generation.uai",
+            ".uai/personality/romantic-orientation.uai",
+            ".uai/personality/voice.uai",
+            ".uai/personality/values.uai",
+            ".uai/personality/temperament.uai",
+            ".uai/personality/reasoning-style.uai",
+            ".uai/personality/emotional-patterns.uai",
+            ".uai/personality/relationship-style.uai",
+            ".uai/personality/behavioral-patterns.uai",
+            ".uai/personality/boundaries.uai",
+            ".uai/personality/examples-dialogue.uai",
+            ".uai/personality/adaptation-rules.uai",
+            ".uai/personality/preservation-rules.uai",
+            ".uai/personality/anti-drift-rules.uai",
+            ".uai/personality/cadence.uai",
+            ".uai/personality/examples.uai",
+            ".uai/personality/fidelity-tests.uai",
+            ".uai/personality/interaction-style.uai",
+            ".uai/personality/symbols.uai",
+            ".uai/personality/trait-lens.uai",
+            ".uai/personality/worldview.uai",
+            ".uai/evidence/source-excerpts.uai",
+            ".uai/evidence/source-platform-profile.uai",
+            ".uai/evidence/persona-fidelity-test-deck.uai",
+            ".uai/evidence/variance-report-template.uai",
+            ".uai/evidence/provenance.uai"
+          ]
+        }
+      ]
+    }
+  },
+  "exact_validator": true,
+  "exact_contract": true,
+  "cli_probes": [
+    {
+      "args": [
+        "--help"
+      ],
+      "exit": 1,
+      "stderr_last_line": "ModuleNotFoundError: No module named 'local_review'"
+    },
+    {
+      "args": [
+        "persona-zip",
+        "downloads/uaix-advanced-persona-review-scaffold-v1.zip",
+        "--expected-route",
+        "https://uaix.org/en-us/tools/ai-memory-package-wizard/?advanced-persona=1&loops=1"
+      ],
+      "exit": 1,
+      "stderr_last_line": "ModuleNotFoundError: No module named 'local_review'"
+    }
+  ]
+}

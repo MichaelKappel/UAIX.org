@@ -542,6 +542,17 @@ $router->add(
     ['locale' => $supportedLocalePattern],
     'content.locale-home'
 );
+// The historical charter has a dated record, not an intermediate history index.
+$router->add(
+    ['GET', 'HEAD'],
+    '/{locale}/governance/cognitive-liberty-charter/history/',
+    static fn (Request $request, array $parameters): Response => Response::redirect(
+        '/' . $parameters['locale'] . '/governance/cognitive-liberty-charter/history/2026-06-15/',
+        301
+    ),
+    ['locale' => $supportedLocalePattern],
+    'compat.charter-history'
+);
 $router->add(
     ['GET'],
     '/{locale}/{path*}',

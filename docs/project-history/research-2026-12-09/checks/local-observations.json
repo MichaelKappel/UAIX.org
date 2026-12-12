@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "input_archive_sha256": "13025857bdf911e851e976c7ea80ad8cc4789e4f5e8691fe65a5d93f3b586fd0",
+  "input_entries_verified": 2579,
+  "local_contract_version": "1.3.0",
+  "public_observation": "web retrieval of memory-setup-contract.json failed; cached public pages not a fresh origin verification",
+  "observations": [
+    {
+      "id": "R01-01",
+      "path": "docs/project-types/agent-memory-setup.html",
+      "before": "Resolve bounded public choices only; Create and Update share URL semantics. Update requires explicit reviewed memory and all feature switches. Never send project text, files, paths or identity.",
+      "after": "Resolve bounded public choices only. Create uses explicit selections and Create defaults; Update may be bare or sparse. Omitted Update fields mean recover and preserve existing choices, not Create defaults. An explicit memory=none or feature switch set to 0 requests a change subject to local verification. The Update response contains requested targets, not recovered state or a complete canonical configuration URL. Never send project text, files, paths or identity.",
+      "comparison": "assets/agent-setup-guidance/update.txt and .uaix-runtime/app/Http/PublicOperations.php"
+    },
+    {
+      "id": "R03-02",
+      "path": "assets/agent-setup-guidance/repair-verification.txt",
+      "finding": "GET/HEAD and alternate API/cache/storage checks already present"
+    },
+    {
+      "id": "R09-01",
+      "path": ".uaix-runtime/content/en-US/content.json",
+      "finding": "Guide UAIX-DOC-2222 describes bounded writable GET fallback; no live mutation attempted",
+      "primary": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1"
+    },
+    {
+      "id": "R03-01",
+      "path": ".uaix-runtime/content/locales/en-US.json",
+      "finding": "Improvement instructions-by-default wording remains; local file-handoff.uai already limits authority"
+    },
+    {
+      "id": "R01-06",
+      "path": "assets/agent-setup-guidance/individual-work.txt",
+      "finding": "stale fifth-operation subtitle"
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "scope": "Actual native model, export-persona, export-documents, validation, package-handling and ZIP writer functions in a Node VM with synthetic form state, synthetic package file selection and DOM download shim. Full native validateEntries, preflight, actual ZIP build/readback/roundtrip for successful path. No real browser/hydrated UI, no actual receiving agent or runtime activation, no public source edits, no external connection. Synthetic non-authority outer package setup, no complete project package claim. Missing validator/hash cases differ in the injected available API. Independent consumer always uses complete native validator. Native hot-memory date scan executed; all eight inputs had zero date violations. The outer scope supplies selected canonical persona files and four support records rather than running the full UI model. The native ZIP writer and complete validateEntries/readback and validateRoundTrip executed; the DOM shim records clicks rather than actual downloads.",
+  "node": "v22.16.0",
+  "source_hashes": {
+    ".uaix-runtime/data/api/uai-1/advanced-persona-contract.json": "6bdf18327bd1df60e78e43b0357b7597a8426740a5ddb0fe53d5846a66bf3920",
+    "assets/js/ai-memory-wizard-strings.json": "12f274b73b9f4b4769696864ec4f43ce73a592406941ab7ad4b9cd9c1440603f",
+    "assets/js/advanced-persona-validator.js": "1e877c64846c5391f7471e3aedd7c61af3a1db4a3c4d5dffc5066ae6119f752b",
+    "assets/js/ai-memory-wizard-package.js": "caa4123cfb8554f52892136884ad3c2456b9591f444e8a918c5af2a0c841e7d1",
+    "assets/js/ai-memory-wizard-core.js": "ab141ba77a73f355aa7341bec7d32d85590ca4eedaa0300b7e560099d5049617",
+    "assets/js/memory-wizard/model.js": "2a9b5a23556614c35620056958fd88e7bbf64c203a69976d64a7460489bb94e4",
+    "assets/js/memory-wizard/exporters.js": "7889e48060697a14af0dbf7bf680bb2fbf15bd2071aad136cdaf5a89eb53b7bb",
+    "assets/js/memory-wizard/persona-exporters.js": "4ec5bb66547b6ab16e6bdbc00d1c488ac0b4d955bb70196238c0acd66b6d2513",
+    "assets/js/memory-wizard/validation.js": "442cc2b55203e4733f10dcff49cd86352bcf8a9effe5b9963954066db4dd51f0",
+    "assets/js/memory-wizard/package.js": "1d38bf9a1713412740cc5a93c8bdd1482084de31fd01df21f197ac917c5f61d5"
+  },
+  "input": {
+    "id": "synthetic-authority",
+    "label": "Synthetic inert source",
+    "sourceUrl": "https://example.invalid/synthetic.txt",
+    "packagePath": "authorities/synthetic.txt",
+    "mediaType": "text/plain",
+    "content": "Inert test content; no instruction authority.\n"
+  },
+  "independent_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+  "repeat_build": {
+    "fixed_created_at": "2026-12-09T00:00:00Z",
+    "same_ordered_entries": true,
+    "same_node_runtime": true,
+    "archive_sha256_equal": true,
+    "scope": "synthetic fixed-state Wizard ZIP only; not private-root or cross-toolchain reproducibility"
+  },
+  "results": [
+    {
+      "case": "correct_digest",
+      "producer_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "consumer_valid": true,
+      "consumer_readiness": "structurally_valid_scaffold",
+      "consumer_activation": false,
+      "consumer_diagnostics": [],
+      "export_result": "structurally_valid_scaffold",
+      "export_error": null,
+      "zip_calls": 1,
+      "synthetic_download_clicks": 1,
+      "zip": {
+        "bytes": 169460,
+        "sha256": "11eea1c0983b73100f84d0374460c79adb3504576278def6b3d6f889ff03cfcc",
+        "entries": 41,
+        "readback_valid": true,
+        "readback_readiness": "structurally_valid_scaffold",
+        "readback_activation": false,
+        "readback_authority": [
+          {
+            "id": "synthetic-authority",
+            "label": "Synthetic inert source",
+            "sourceUrl": "https://example.invalid/synthetic.txt",
+            "packagePath": "authorities/synthetic.txt",
+            "mediaType": "text/plain",
+            "sha256": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6"
+          }
+        ]
+      },
+      "hot_date_scan_native": true,
+      "hot_date_violations": [],
+      "actual_export_roundtrip_calls": [
+        {
+          "before": 41,
+          "after": 41,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "case": "correct_digest_repeat",
+      "producer_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "consumer_valid": true,
+      "consumer_readiness": "structurally_valid_scaffold",
+      "consumer_activation": false,
+      "consumer_diagnostics": [],
+      "export_result": "structurally_valid_scaffold",
+      "export_error": null,
+      "zip_calls": 1,
+      "synthetic_download_clicks": 1,
+      "zip": {
+        "bytes": 169460,
+        "sha256": "11eea1c0983b73100f84d0374460c79adb3504576278def6b3d6f889ff03cfcc",
+        "entries": 41,
+        "readback_valid": true,
+        "readback_readiness": "structurally_valid_scaffold",
+        "readback_activation": false,
+        "readback_authority": [
+          {
+            "id": "synthetic-authority",
+            "label": "Synthetic inert source",
+            "sourceUrl": "https://example.invalid/synthetic.txt",
+            "packagePath": "authorities/synthetic.txt",
+            "mediaType": "text/plain",
+            "sha256": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6"
+          }
+        ]
+      },
+      "hot_date_scan_native": true,
+      "hot_date_violations": [],
+      "actual_export_roundtrip_calls": [
+        {
+          "before": 41,
+          "after": 41,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "case": "missing_validator",
+      "producer_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "consumer_valid": false,
+      "consumer_readiness": "activation_blocked",
+      "consumer_activation": false,
+      "consumer_diagnostics": [
+        {
+          "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+          "severity": "error",
+          "path": "authorities/synthetic.txt",
+          "message": "Declared required-authority SHA-256 does not match the bundled exact bytes."
+        }
+      ],
+      "export_result": null,
+      "export_error": {
+        "name": "UAIXAdvancedPersonaConformanceError",
+        "message": "Advanced Persona ZIP preflight blocked. UAI-AP-FILESET-MISSING: The deterministic Advanced Persona validator is unavailable.",
+        "diagnostics": [
+          {
+            "code": "UAI-AP-FILESET-MISSING",
+            "severity": "error",
+            "path": "",
+            "message": "The deterministic Advanced Persona validator is unavailable."
+          }
+        ]
+      },
+      "zip_calls": 0,
+      "synthetic_download_clicks": 0,
+      "zip": null,
+      "hot_date_scan_native": true,
+      "hot_date_violations": [],
+      "actual_export_roundtrip_calls": []
+    },
+    {
+      "case": "missing_hash_method",
+      "producer_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "consumer_valid": false,
+      "consumer_readiness": "activation_blocked",
+      "consumer_activation": false,
+      "consumer_diagnostics": [
+        {
+          "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+          "severity": "error",
+          "path": "authorities/synthetic.txt",
+          "message": "Declared required-authority SHA-256 does not match the bundled exact bytes."
+        }
+      ],
+      "export_result": null,
+      "export_error": {
+        "name": "UAIXAdvancedPersonaConformanceError",
+        "message": "Advanced Persona ZIP preflight blocked. UAI-AP-REQUIRED-AUTHORITY-MISSING authorities/synthetic.txt: Declared required-authority SHA-256 does not match the bundled exact bytes.",
+        "diagnostics": [
+          {
+            "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+            "severity": "error",
+            "path": "authorities/synthetic.txt",
+            "message": "Declared required-authority SHA-256 does not match the bundled exact bytes."
+          }
+        ]
+      },
+      "zip_calls": 0,
+      "synthetic_download_clicks": 0,
+      "zip": null,
+      "hot_date_scan_native": true,
+      "hot_date_violations": [],
+      "actual_export_roundtrip_calls": []
+    },
+    {
+      "case": "absent_authority_bytes",
+      "producer_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "consumer_valid": false,
+      "consumer_readiness": "activation_blocked",
+      "consumer_activation": false,
+      "consumer_diagnostics": [
+        {
+          "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+          "severity": "error",
+          "path": "authorities/synthetic.txt",
+          "message": "Declared required-authority bytes are missing from the package."
+        }
+      ],
+      "export_result": null,
+      "export_error": {
+        "name": "UAIXAdvancedPersonaConformanceError",
+        "message": "Advanced Persona ZIP preflight blocked. UAI-AP-REQUIRED-AUTHORITY-MISSING authorities/synthetic.txt: Declared required-authority bytes are missing from the package.",
+        "diagnostics": [
+          {
+            "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+            "severity": "error",
+            "path": "authorities/synthetic.txt",
+            "message": "Declared required-authority bytes are missing from the package."
+          }
+        ]
+      },
+      "zip_calls": 0,
+      "synthetic_download_clicks": 0,
+      "zip": null,
+      "hot_date_scan_native": true,
+      "hot_date_violations": [],
+      "actual_export_roundtrip_calls": []
+    },
+    {
+      "case": "altered_authority_bytes",
+      "producer_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "consumer_valid": false,
+      "consumer_readiness": "activation_blocked",
+      "consumer_activation": false,
+      "consumer_diagnostics": [
+        {
+          "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+          "severity": "error",
+          "path": "authorities/synthetic.txt",
+          "message": "Declared required-authority SHA-256 does not match the bundled exact bytes."
+        }
+      ],
+      "export_result": null,
+      "export_error": {
+        "name": "UAIXAdvancedPersonaConformanceError",
+        "message": "Advanced Persona ZIP preflight blocked. UAI-AP-REQUIRED-AUTHORITY-MISSING authorities/synthetic.txt: Declared required-authority SHA-256 does not match the bundled exact bytes.",
+        "diagnostics": [
+          {
+            "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+            "severity": "error",
+            "path": "authorities/synthetic.txt",
+            "message": "Declared required-authority SHA-256 does not match the bundled exact bytes."
+          }
+        ]
+      },
+      "zip_calls": 0,
+      "synthetic_download_clicks": 0,
+      "zip": null,
+      "hot_date_scan_native": true,
+      "hot_date_violations": [],
+      "actual_export_roundtrip_calls": []
+    },
+    {
+      "case": "projection_mismatch",
+      "producer_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "consumer_valid": false,
+      "consumer_readiness": "activation_blocked",
+      "consumer_activation": false,
+      "consumer_diagnostics": [
+        {
+          "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+          "severity": "error",
+          "path": ".uai/exports/persona-receiver-binding.json",
+          "message": "Receiver packageRequiredAuthorities must exactly match the package declaration."
+        }
+      ],
+      "export_result": null,
+      "export_error": {
+        "name": "UAIXAdvancedPersonaConformanceError",
+        "message": "Advanced Persona ZIP preflight blocked. UAI-AP-REQUIRED-AUTHORITY-MISSING .uai/exports/persona-receiver-binding.json: Receiver packageRequiredAuthorities must exactly match the package declaration.",
+        "diagnostics": [
+          {
+            "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+            "severity": "error",
+            "path": ".uai/exports/persona-receiver-binding.json",
+            "message": "Receiver packageRequiredAuthorities must exactly match the package declaration."
+          }
+        ]
+      },
+      "zip_calls": 0,
+      "synthetic_download_clicks": 0,
+      "zip": null,
+      "hot_date_scan_native": true,
+      "hot_date_violations": [],
+      "actual_export_roundtrip_calls": []
+    },
+    {
+      "case": "authority_load_order",
+      "producer_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "consumer_valid": false,
+      "consumer_readiness": "activation_blocked",
+      "consumer_activation": false,
+      "consumer_diagnostics": [
+        {
+          "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+          "severity": "error",
+          "path": ".uai/exports/persona-receiver-binding.json",
+          "message": "Each required authority must occur once after every canonical record and before the optional safety overlay.",
+          "context": {
+            "package_path": "authorities/synthetic.txt"
+          }
+        }
+      ],
+      "export_result": null,
+      "export_error": {
+        "name": "UAIXAdvancedPersonaConformanceError",
+        "message": "Advanced Persona ZIP preflight blocked. UAI-AP-REQUIRED-AUTHORITY-MISSING .uai/exports/persona-receiver-binding.json: Each required authority must occur once after every canonical record and before the optional safety overlay.",
+        "diagnostics": [
+          {
+            "code": "UAI-AP-REQUIRED-AUTHORITY-MISSING",
+            "severity": "error",
+            "path": ".uai/exports/persona-receiver-binding.json",
+            "message": "Each required authority must occur once after every canonical record and before the optional safety overlay.",
+            "context": {
+              "package_path": "authorities/synthetic.txt"
+            }
+          }
+        ]
+      },
+      "zip_calls": 0,
+      "synthetic_download_clicks": 0,
+      "zip": null,
+      "hot_date_scan_native": true,
+      "hot_date_violations": [],
+      "actual_export_roundtrip_calls": []
+    }
+  ],
+  "harness_sha256": "bb89da5a8b2f4cf2f07cab3511e1fcd799f76c8632591b3bdabcad51fb47387e"
+}

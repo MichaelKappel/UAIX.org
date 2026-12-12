@@ -381,7 +381,8 @@ final class ProtocolSurfaceRenderer
             'Release readiness',
             'From first packet to bounded support claim',
             $descriptions[$context],
-            $translate
+            $translate,
+            'from-first-packet-to-bounded-support-claim'
         );
         $html .= '<div class="uai-readiness-grid">';
         foreach ($levels as $level) {

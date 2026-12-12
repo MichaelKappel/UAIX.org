@@ -37,3 +37,7 @@ Classify malformed request, unsupported representation, unavailable tool, missin
 ## Retry And Revision Boundaries
 
 Credential renewal does not create a new logical operation: preserve the key and exact arguments for valid replay. Reauthorize historical receipts without cross-tenant disclosure. One local transaction can bind local effect, receipt and outbox insertion; relay and external effects still need deduplication/reconciliation. A missing readback may race an in-flight effect. Expired deduplication records require the declared replay horizon or durable business identity; no universal TTL makes late replay safe. A historical creation receipt must never resurrect subsequently withdrawn content. Reconcile current state separately under atomic revision preconditions.
+
+## Research safe GET follow-up — proposed
+
+R09-01 and R03-15 warrant review of actual routes, public Guide and Specification, machine contracts and locales. RFC 9110 §9.2.1 requires safe GET semantics; local English Guide currently describes writable fallback. Native `index.php` dispatches to `PublicMcp` and `PublicAnswerAgent`; MCP rejects non-POST and public operation catalog is advisory. The conflicting GET-Action documentation and machine record are not evidence of a registered writable handler. No runtime GET project mutation has been verified. Keep the existing authority/safe-method boundary; do not change wire schema or publish before compatibility and read-only checks. [Campaign roadmap](../docs/project-history/research-2026-12-09/roadmap.md).

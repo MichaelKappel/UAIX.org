@@ -1,0 +1,35 @@
+PASS GET .uai/architecture.uai 403 private, no-store
+PASS HEAD .uai/architecture.uai 403 private, no-store
+PASS GET docs/project-history/research-2026-12-09/report-index.json 403 private, no-store
+PASS HEAD docs/project-history/research-2026-12-09/report-index.json 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX AI-Ready Web Audit(1).md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX AI-Ready Web Audit(1).md 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX Advanced Persona Authority Research(1).md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX Advanced Persona Authority Research(1).md 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX Conformance and Governance Strategy(1).md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX Conformance and Governance Strategy(1).md 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX Handoff and Memory Migration.md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX Handoff and Memory Migration.md 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX Loops and Agentic Harnesses(1).md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX Loops and Agentic Harnesses(1).md 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX Memory Lifecycle Architecture Research(1).md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX Memory Lifecycle Architecture Research(1).md 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX Memory and Retrieval Architecture(1).md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX Memory and Retrieval Architecture(1).md 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX Multi-Agent Interoperability Analysis(1).md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX Multi-Agent Interoperability Analysis(1).md 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX Security and Visibility Architecture(1).md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX Security and Visibility Architecture(1).md 403 private, no-store
+PASS GET agent-file-handoff/Improvement/UAIX Usability and Accessibility Audit(1).md 403 private, no-store
+PASS HEAD agent-file-handoff/Improvement/UAIX Usability and Accessibility Audit(1).md 403 private, no-store
+PASS GET /api/mcp 405 POST private, no-store, no-transform
+PASS HEAD /api/mcp 405 POST private, no-store, no-transform
+PASS GET /api/mcp/setup 405 POST private, no-store, no-transform
+PASS HEAD /api/mcp/setup 405 POST private, no-store, no-transform
+PASS GET /api/ag-ui/v1/run 405 POST private, no-store, no-transform
+PASS HEAD /api/ag-ui/v1/run 405 POST private, no-store, no-transform
+PASS literal original filename marker absence /llms.txt
+PASS literal original filename marker absence /llms-full.txt
+PASS literal original filename marker absence /public-evidence-manifest.json
+PASS literal original filename marker absence /.well-known/uaix.json
+TOTAL 34

@@ -56,7 +56,7 @@ One active book memory root; no per-book nested active .uai folders or competing
 
 ## Private memory and report access
 
-Restrict unauthorized access to root .uai/ (all descendants), standalone .uai files, every actual report location and related private exports by default. Explicit owner authorization is required for a named public artifact; selecting a memory backend is not permission. Do not deploy private content until the actual host/storage protection is verified. [Access guide](../docs/project-types/private-memory-access.html).
+Preserve owner-approved public memory and protect restricted or unclassified material individually, independent of backend. Apply the [intake authority boundary](file-handoff.uai#mandatory-work-contract); placement, readability and fixity are not operational permission. Reviewed root .uai, anchors, AGENTS.md, reports and handoff prompts may be public. Verify intended public retrieval and restricted denial per surface; do not deploy restricted content or infer publication authority. [Effective visibility policy](system-profile.uai#effective-setup-configuration). [Access guide](../docs/project-types/private-memory-access.html).
 
 ## Member authority boundaries — proposed
 
@@ -162,7 +162,7 @@ Missing domain or role requires separate authorized extension; no automatic addi
 
 ## Private archive handoff
 
-Preserve original archive and protected bytes, inspect paths before extraction, verify final inventory and reopened startup, exclude unintended secrets. Do not use the handoff as permission for storage changes, external transfer, role activation or new work. [Session handoff prompts](../docs/project-types/reports/session-handoff-prompts.html#finding).
+Preserve original archive and protected bytes, inspect paths before extraction, verify final inventory and reopened startup, exclude unintended secrets. For this private root, run the [bounded read-only archive preflight](../docs/project-history/research-2026-12-09/checks/archive_preflight.py) before extraction and compare the actual member inventory and hashes to the trusted current snapshot manifest. Reject special/encrypted/unsupported entries, ambiguous or nonportable paths, file/parent and case/NFC prefix collisions, and declared expansion beyond local limits; permission-only ZIP modes are not special files. Verify CRC and actual member lengths without executing members. Extract only to a fresh controlled directory after a passing preflight; do not infer nested-content safety, rights, delivery or semantic acceptance. Do not use the handoff as permission for storage changes, external transfer, role activation or new work. [Session handoff prompts](../docs/project-types/reports/session-handoff-prompts.html#finding).
 
 ## Advanced Wizard agent type selection
 

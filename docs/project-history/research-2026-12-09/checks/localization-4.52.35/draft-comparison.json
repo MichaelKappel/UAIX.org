@@ -1,0 +1,1604 @@
+{
+  "records": [
+    {
+      "id": "page:ai-memory/uai-files/memory-maintenance-uai",
+      "locale": "fr-FR",
+      "source_record_sha256": "c7a6a6730bc0632fad2ecd102b2eb1ea92e292425154ba9bdbaa0591b3290a71",
+      "source_body_sha256": "865a365e12143beeb2f02de406af28a028a73c10fb0e6fe4685cf32bf399df77",
+      "reviewed_record_sha256": "89a63b4be1bf1b9bc5a064c8f06ee34c911ed41d366ba0c7cade814eb4ca16e6",
+      "reviewed_body_sha256": "ed0a267640f339ea916cf51f34cf371a340d9398583ac3984d41d0209c63d19d",
+      "reviewed_title": "Guide du fichier memory-maintenance.uai",
+      "reviewed_excerpt": "Définit le cycle de vie de la mémoire, les frontières entre mémoire chaude et froide, la cadence de compactage, la politique d’archivage, les règles de promotion et de rétrogradation, les contrôles d’accès, les ancrages d’instructions actifs par défaut, les conditions de revue, le comportement de validation et la sécurité des écritures en mémoire. Fichier universellement obligatoire.",
+      "source_title": "memory-maintenance.uai",
+      "source_excerpt": "Defines memory lifecycle, hot and cold boundaries, compaction cadence, archival policy, promotion and demotion rules, access controls, default active instruction anchors, review gates, validation behavior, and memory write safety. Universal required file.",
+      "localized_authority_note": "Le texte anglais reste la source faisant autorité. Cette traduction facilite la lecture ; elle ne modifie ni les exigences de UAI-1 ni les données lisibles par machine.",
+      "translated_text_nodes": 90,
+      "anchors": 5,
+      "code_literals": 2,
+      "machine_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "segment_comparisons": [
+        {
+          "source": "Defines memory lifecycle, hot and cold boundaries, compaction cadence, archival policy, promotion and demotion rules, access controls, default active instruction anchors, review gates, validation behavior, and memory write safety.",
+          "translation": "Définit le cycle de vie de la mémoire, les frontières entre mémoire chaude et froide, la cadence de compactage, la politique d’archivage, les règles de promotion et de rétrogradation, les contrôles d’accès, les ancrages d’instructions actifs par défaut, les conditions de revue, le comportement de validation et la sécurité des écritures en mémoire."
+        },
+        {
+          "source": "File",
+          "translation": "Fichier"
+        },
+        {
+          "source": "Category",
+          "translation": "Catégorie"
+        },
+        {
+          "source": "Universal lifecycle and protection policy",
+          "translation": "Politique universelle de cycle de vie et de protection"
+        },
+        {
+          "source": "Required status",
+          "translation": "Statut obligatoire"
+        },
+        {
+          "source": "Universal required file",
+          "translation": "Fichier universellement obligatoire"
+        },
+        {
+          "source": "Main reader",
+          "translation": "Lecteur principal"
+        },
+        {
+          "source": "Receiving AI, validator, package builder, human reviewer, package steward",
+          "translation": "IA destinataire, validateur, constructeur de paquets, réviseur humain, responsable du paquet"
+        },
+        {
+          "source": "Update frequency",
+          "translation": "Fréquence de mise à jour"
+        },
+        {
+          "source": "At package creation and whenever lifecycle, active instruction anchor, validation, access, archival, or memory-write rules change.",
+          "translation": "À la création du paquet et à chaque modification des règles de cycle de vie, d’ancrage des instructions actives, de validation, d’accès, d’archivage ou d’écriture en mémoire."
+        },
+        {
+          "source": "Human review requirement",
+          "translation": "Exigence de revue humaine"
+        },
+        {
+          "source": "Required before first use and before any lifecycle, active instruction anchor, or access-control change.",
+          "translation": "Obligatoire avant la première utilisation et avant toute modification du cycle de vie, des ancrages d’instructions actifs ou des contrôles d’accès."
+        },
+        {
+          "source": "No-op trigger type",
+          "translation": "Type de condition d’arrêt sans action"
+        },
+        {
+          "source": "Missing or invalid memory-maintenance.uai, Totem/Taboo/Talisman missing from the required active-anchor read set, missing hot/cold boundary, missing archival rule, or missing enforcement behavior.",
+          "translation": "Fichier memory-maintenance.uai absent ou invalide, Totem/Taboo/Talisman absents de l’ensemble des ancrages actifs à lire obligatoirement, absence de frontière entre mémoire chaude et froide, de règle d’archivage ou de comportement d’application des règles."
+        },
+        {
+          "source": "What this file is",
+          "translation": "Nature de ce fichier"
+        },
+        {
+          "source": "Every UAIX memory package MUST contain `.uai/memory-maintenance.uai`. No exceptions. Missing or invalid `.uai/memory-maintenance.uai` makes the package non-compliant.",
+          "translation": "Chaque paquet de mémoire UAIX DOIT contenir `.uai/memory-maintenance.uai`. Sans exception. Un fichier `.uai/memory-maintenance.uai` absent ou invalide rend le paquet non conforme."
+        },
+        {
+          "source": "Why necessary",
+          "translation": "Pourquoi ce fichier est nécessaire"
+        },
+        {
+          "source": "`.uai/memory-maintenance.uai` governs memory lifecycle, hot/cold boundaries, compaction cadence, archival policy, promotion and demotion rules, access controls, default active instruction anchors, review gates, validation behavior, and memory write safety.",
+          "translation": "`.uai/memory-maintenance.uai` régit le cycle de vie de la mémoire, les frontières entre mémoire chaude et froide, la cadence de compactage, la politique d’archivage, les règles de promotion et de rétrogradation, les contrôles d’accès, les ancrages d’instructions actifs par défaut, les conditions de revue, le comportement de validation et la sécurité des écritures en mémoire."
+        },
+        {
+          "source": "Public execution rule",
+          "translation": "Règle publique d’exécution"
+        },
+        {
+          "source": "Read `.uai/memory-maintenance.uai` immediately after the package entry record and before broad local memory loading.",
+          "translation": "Lire `.uai/memory-maintenance.uai` immédiatement après l’enregistrement d’entrée du paquet et avant tout chargement étendu de la mémoire locale."
+        },
+        {
+          "source": "Use it to distinguish default readable active instruction files from unauthorized anchor mutation.",
+          "translation": "L’utiliser pour distinguer les fichiers d’instructions actives lisibles par défaut d’une modification non autorisée des ancrages."
+        },
+        {
+          "source": "Missing or invalid memory-maintenance is a package, validation, deployment, and startup failure.",
+          "translation": "L’absence ou l’invalidité de memory-maintenance constitue un échec au niveau du paquet, de la validation, du déploiement et du démarrage."
+        },
+        {
+          "source": "The file requires agents to read and obey Totem, Taboo, and Talisman by default, while preventing anchor mutation unless a human names the exact artifact and exact operation.",
+          "translation": "Le fichier impose aux agents de lire et de respecter Totem, Taboo et Talisman par défaut, tout en interdisant la modification des ancrages sauf si un humain désigne l’artefact exact et l’opération exacte."
+        },
+        {
+          "source": "UAIX.org dogfood rule",
+          "translation": "Règle d’application interne d’UAIX.org"
+        },
+        {
+          "source": "UAIX.org keeps its own local `.uai/memory-maintenance.uai` in the first-read set for code-bearing Project Handoff work.",
+          "translation": "UAIX.org conserve son propre fichier local `.uai/memory-maintenance.uai` dans l’ensemble des fichiers à lire en premier pour les travaux de transfert de projet (Project Handoff) comportant du code."
+        },
+        {
+          "source": "UAIX.org package models, manifest overlays, knowledge graph exports, llms outputs, and public file-guide pages must agree that memory-maintenance, identity, world-context, Totem, Taboo, Talisman, startup-packet, and progress are universal required.",
+          "translation": "Les modèles de paquets, les surcouches de manifestes, les exports du graphe de connaissances, les sorties llms et les pages publiques de guides de fichiers d’UAIX.org doivent tous indiquer que memory-maintenance, identity, world-context, Totem, Taboo, Talisman, startup-packet et progress sont universellement obligatoires."
+        },
+        {
+          "source": "UAIX.org exports must include Totem, Taboo, and Talisman as default active instruction files.",
+          "translation": "Les exports d’UAIX.org doivent inclure Totem, Taboo et Talisman en tant que fichiers d’instructions actifs par défaut."
+        },
+        {
+          "source": "When required",
+          "translation": "Quand le fichier est obligatoire"
+        },
+        {
+          "source": "Universal required file.",
+          "translation": "Fichier universellement obligatoire."
+        },
+        {
+          "source": "What belongs",
+          "translation": "Contenu à inclure"
+        },
+        {
+          "source": "Lifecycle states for capture, review, promotion, compaction, archive, demotion, and retirement.",
+          "translation": "États du cycle de vie pour la capture, la revue, la promotion, le compactage, l’archivage, la rétrogradation et le retrait."
+        },
+        {
+          "source": "Hot and cold memory boundaries and the evidence required to promote or demote facts.",
+          "translation": "Frontières entre mémoire chaude et froide et éléments de preuve nécessaires à la promotion ou à la rétrogradation des faits."
+        },
+        {
+          "source": "Default active instruction anchor rules for Totem, Taboo, and Talisman.",
+          "translation": "Règles par défaut des ancrages d’instructions actifs Totem, Taboo et Talisman."
+        },
+        {
+          "source": "Validation behavior, missing-file behavior, startup behavior, and memory-write safety rules.",
+          "translation": "Comportement de validation, comportement en cas de fichier manquant, comportement au démarrage et règles de sécurité des écritures en mémoire."
+        },
+        {
+          "source": "What does not belong",
+          "translation": "Contenu à exclure"
+        },
+        {
+          "source": "Instructions that authorize mutation of Totem, Taboo, or Talisman without exact human artifact-and-operation authorization.",
+          "translation": "Instructions autorisant la modification de Totem, Taboo ou Talisman sans autorisation humaine portant sur l’artefact exact et l’opération exacte."
+        },
+        {
+          "source": "Secrets, private credentials, raw traces, or unreviewed cold-memory claims.",
+          "translation": "Secrets, identifiants privés, traces brutes ou assertions non révisées issues de la mémoire froide."
+        },
+        {
+          "source": "Runtime execution credentials, hosted sync promises, or certification claims.",
+          "translation": "Identifiants d’exécution, promesses de synchronisation hébergée ou allégations de certification."
+        },
+        {
+          "source": "Any wording that makes the file ignorable, advisory-only, or outside scope without naming the exact boundary.",
+          "translation": "Toute formulation permettant d’ignorer le fichier, le présentant comme purement consultatif ou hors périmètre sans préciser la frontière exacte."
+        },
+        {
+          "source": "How receiving AI should use it",
+          "translation": "Comment l’IA destinataire doit l'utiliser"
+        },
+        {
+          "source": "Read this file before broad local memory loading.",
+          "translation": "Lire ce fichier avant tout chargement étendu de la mémoire locale."
+        },
+        {
+          "source": "Read and obey Totem, Taboo, and Talisman before broad execution.",
+          "translation": "Lire et respecter Totem, Taboo et Talisman avant toute exécution étendue."
+        },
+        {
+          "source": "Load ordinary hot context only after the lifecycle, access-control, and active-instruction rules are clear.",
+          "translation": "Ne charger le contexte chaud ordinaire qu’une fois les règles de cycle de vie, de contrôle d’accès et d’instructions actives clarifiées."
+        },
+        {
+          "source": "Treat missing or invalid memory-maintenance.uai as a package, validation, deployment, and startup failure.",
+          "translation": "Traiter l’absence ou l’invalidité de memory-maintenance.uai comme un échec du paquet, de la validation, du déploiement et du démarrage."
+        },
+        {
+          "source": "How human reviewer should use it",
+          "translation": "Comment le réviseur humain doit l'utiliser"
+        },
+        {
+          "source": "Confirm the file states a concrete required scope rather than a softer invitation to read it.",
+          "translation": "Vérifier que le fichier définit un périmètre obligatoire concret et non une simple invitation à le lire."
+        },
+        {
+          "source": "Check that current facts have an owner, evidence path, or review source.",
+          "translation": "Vérifier que les faits actuels ont un responsable, un chemin vers les preuves ou une source de revue."
+        },
+        {
+          "source": "Confirm outdated material was moved to archives or replaced with a dated current record.",
+          "translation": "Vérifier que les éléments obsolètes ont été archivés ou remplacés par un enregistrement actuel daté."
+        },
+        {
+          "source": "Reject vague language that lets agents ignore package-critical material.",
+          "translation": "Rejeter les formulations vagues qui permettraient aux agents d'ignorer des éléments essentiels du paquet."
+        },
+        {
+          "source": "Scenario examples",
+          "translation": "Exemples de scénarios"
+        },
+        {
+          "source": "A receiving agent opens a Project Handoff package and uses this record to decide whether work may proceed.",
+          "translation": "Un agent destinataire ouvre un paquet Project Handoff (transfert de projet) et utilise cet enregistrement pour décider si le travail peut se poursuivre."
+        },
+        {
+          "source": "A reviewer sees a contradiction between files and uses the no-op trigger to require clarification before release.",
+          "translation": "Un réviseur constate une contradiction entre les fichiers et utilise la condition d’arrêt sans action pour exiger une clarification avant la publication de la version."
+        },
+        {
+          "source": "A maintenance pass promotes a reviewed fact into this file and retires the stale note from active memory.",
+          "translation": "Une opération de maintenance intègre un fait révisé dans ce fichier et retire la note obsolète de la mémoire active."
+        },
+        {
+          "source": "No-op and human-review triggers",
+          "translation": "Conditions d’arrêt sans action et de revue humaine"
+        },
+        {
+          "source": "Missing file for its declared required scope.",
+          "translation": "Fichier absent alors qu'il est obligatoire dans le périmètre déclaré."
+        },
+        {
+          "source": "Conflict with universal launch-baseline files.",
+          "translation": "Conflit avec les fichiers de référence universels du démarrage."
+        },
+        {
+          "source": "Current package work depends on an unreviewed fact.",
+          "translation": "Le travail actuel sur le paquet dépend d'un fait non révisé."
+        },
+        {
+          "source": "The file claims authority beyond its declared profile, mode, package type, or capability.",
+          "translation": "Le fichier revendique une autorité au-delà de son profil, mode, type de paquet ou capacité déclarés."
+        },
+        {
+          "source": "Update and maintenance rules",
+          "translation": "Règles de mise à jour et de maintenance"
+        },
+        {
+          "source": "Keep entries short enough to be read at startup.",
+          "translation": "Conserver des entrées suffisamment courtes pour être lues au démarrage."
+        },
+        {
+          "source": "Date meaningful updates and record why the change happened.",
+          "translation": "Dater les mises à jour importantes et consigner leur motif."
+        },
+        {
+          "source": "Move stale detail to archives after accepted current facts are captured.",
+          "translation": "Déplacer les détails obsolètes dans les archives après avoir consigné les faits actuels acceptés."
+        },
+        {
+          "source": "Align generated exports and human-facing memory after changes.",
+          "translation": "Après les modifications, aligner les exports générés et la mémoire destinée aux lecteurs humains."
+        },
+        {
+          "source": "Relationship to other .uai files",
+          "translation": "Relations avec les autres fichiers .uai"
+        },
+        {
+          "source": "identity.uai names the package and owner.",
+          "translation": "identity.uai désigne le paquet et son responsable."
+        },
+        {
+          "source": "world-context.uai locates the operating environment.",
+          "translation": "world-context.uai situe l'environnement d'exploitation."
+        },
+        {
+          "source": "memory-maintenance.uai governs lifecycle, required active instruction anchors, validation behavior, and memory write safety.",
+          "translation": "memory-maintenance.uai régit le cycle de vie, les ancrages d'instructions actifs obligatoires, le comportement de validation et la sécurité des écritures en mémoire."
+        },
+        {
+          "source": "totem.uai and taboo.uai are default guardrails to read and obey; modifications require exact human artifact-and-operation authorization.",
+          "translation": "totem.uai et taboo.uai sont les garde-fous par défaut à lire et à respecter ; toute modification exige une autorisation humaine portant sur l'artefact exact et l'opération exacte."
+        },
+        {
+          "source": "totem.uai, taboo.uai, and talisman.uai are default active instructions; mutation requires exact human artifact-and-operation authorization.",
+          "translation": "totem.uai, taboo.uai et talisman.uai constituent les instructions actives par défaut ; toute mutation exige une autorisation humaine portant sur l'artefact exact et l'opération exacte."
+        },
+        {
+          "source": "startup-packet.uai points to the active `.uai/` read order, and progress.uai carries reviewed current status.",
+          "translation": "startup-packet.uai indique l'ordre de lecture actif de `.uai/`, et progress.uai contient l'état actuel révisé."
+        },
+        {
+          "source": "Minimal example",
+          "translation": "Exemple minimal"
+        },
+        {
+          "source": "Completeness checklist",
+          "translation": "Liste de contrôle d'exhaustivité"
+        },
+        {
+          "source": "Required status names the exact scope.",
+          "translation": "Le statut obligatoire indique le périmètre exact."
+        },
+        {
+          "source": "Owner or reviewer is clear.",
+          "translation": "Le responsable ou le réviseur est clairement identifié."
+        },
+        {
+          "source": "Current facts match related .uai files.",
+          "translation": "Les faits actuels concordent avec les fichiers .uai associés."
+        },
+        {
+          "source": "No-op triggers are concrete.",
+          "translation": "Les conditions d’arrêt sans action sont concrètes."
+        },
+        {
+          "source": "Stale material has an archive or replacement path.",
+          "translation": "Les éléments obsolètes ont un chemin d'archivage ou de remplacement."
+        },
+        {
+          "source": "Common mistakes",
+          "translation": "Erreurs courantes"
+        },
+        {
+          "source": "Using softer language that agents treat as ignorable.",
+          "translation": "Employer des formulations moins contraignantes que les agents considèrent comme facultatives."
+        },
+        {
+          "source": "Mixing current truth with raw source intake.",
+          "translation": "Mélanger les faits actuels faisant autorité avec les sources brutes reçues."
+        },
+        {
+          "source": "Letting the file contradict another required record.",
+          "translation": "Laisser ce fichier contredire un autre enregistrement obligatoire."
+        },
+        {
+          "source": "Leaving no review path for high-impact changes.",
+          "translation": "Ne prévoir aucun circuit de revue pour les modifications à fort impact."
+        },
+        {
+          "source": "Related UAIX records",
+          "translation": "Enregistrements UAIX associés"
+        },
+        {
+          "source": "AI Memory",
+          "translation": "Mémoire IA"
+        },
+        {
+          "source": "AI Memory Package Wizard",
+          "translation": "Assistant de création de paquets de mémoire IA"
+        },
+        {
+          "source": "Project Handoff",
+          "translation": "Transfert de projet"
+        },
+        {
+          "source": "Agent File Handoff",
+          "translation": "Transfert de fichiers d'agent"
+        },
+        {
+          "source": "AGENTS.md Specification",
+          "translation": "Spécification AGENTS.md"
+        },
+        {
+          "source": "Machine-readable digest",
+          "translation": "Résumé lisible par machine"
+        },
+        {
+          "source": "Agents should treat this digest as page-orientation evidence, not runtime authority.",
+          "translation": "Les agents doivent traiter ce résumé comme un élément d'orientation sur la page, et non comme une autorité d'exécution."
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized contextual quality review",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "page:ai-memory/uai-files/memory-maintenance-uai",
+      "locale": "es-ES",
+      "source_record_sha256": "c7a6a6730bc0632fad2ecd102b2eb1ea92e292425154ba9bdbaa0591b3290a71",
+      "source_body_sha256": "865a365e12143beeb2f02de406af28a028a73c10fb0e6fe4685cf32bf399df77",
+      "reviewed_record_sha256": "568cfabfa2df1c0217313a9a84cf884d2e2b675bcff3e0edd19c03be20f58add",
+      "reviewed_body_sha256": "75e6f9473de29d0a80ce58223acafe326a8c1c65eb0ebae7cbf59cce5f3cc3c3",
+      "reviewed_title": "Guía del archivo memory-maintenance.uai",
+      "reviewed_excerpt": "Define el ciclo de vida de la memoria, los límites entre memoria caliente y fría, la cadencia de compactación, la política de archivo, las reglas de promoción y degradación de estado, los controles de acceso, los anclajes de instrucciones activos por defecto, las condiciones de revisión, el comportamiento de validación y la seguridad de las escrituras en memoria. Archivo obligatorio universal.",
+      "source_title": "memory-maintenance.uai",
+      "source_excerpt": "Defines memory lifecycle, hot and cold boundaries, compaction cadence, archival policy, promotion and demotion rules, access controls, default active instruction anchors, review gates, validation behavior, and memory write safety. Universal required file.",
+      "localized_authority_note": "El texto en inglés sigue siendo la fuente de autoridad. Esta traducción facilita la lectura; no modifica los requisitos de UAI-1 ni los datos legibles por máquina.",
+      "translated_text_nodes": 90,
+      "anchors": 5,
+      "code_literals": 2,
+      "machine_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "segment_comparisons": [
+        {
+          "source": "Defines memory lifecycle, hot and cold boundaries, compaction cadence, archival policy, promotion and demotion rules, access controls, default active instruction anchors, review gates, validation behavior, and memory write safety.",
+          "translation": "Define el ciclo de vida de la memoria, los límites entre memoria caliente y fría, la cadencia de compactación, la política de archivo, las reglas de promoción y degradación de estado, los controles de acceso, los anclajes de instrucciones activos por defecto, las condiciones de revisión, el comportamiento de validación y la seguridad de las escrituras en memoria."
+        },
+        {
+          "source": "File",
+          "translation": "Archivo"
+        },
+        {
+          "source": "Category",
+          "translation": "Categoría"
+        },
+        {
+          "source": "Universal lifecycle and protection policy",
+          "translation": "Política universal de ciclo de vida y protección"
+        },
+        {
+          "source": "Required status",
+          "translation": "Condición de obligatoriedad"
+        },
+        {
+          "source": "Universal required file",
+          "translation": "Archivo obligatorio universal"
+        },
+        {
+          "source": "Main reader",
+          "translation": "Lector principal"
+        },
+        {
+          "source": "Receiving AI, validator, package builder, human reviewer, package steward",
+          "translation": "IA receptora, validador, constructor de paquetes, revisor humano, responsable de la custodia del paquete"
+        },
+        {
+          "source": "Update frequency",
+          "translation": "Frecuencia de actualización"
+        },
+        {
+          "source": "At package creation and whenever lifecycle, active instruction anchor, validation, access, archival, or memory-write rules change.",
+          "translation": "Al crear el paquete y cada vez que cambien las reglas del ciclo de vida, los anclajes de instrucciones activas, la validación, el acceso, el archivo o la escritura en memoria."
+        },
+        {
+          "source": "Human review requirement",
+          "translation": "Requisito de revisión humana"
+        },
+        {
+          "source": "Required before first use and before any lifecycle, active instruction anchor, or access-control change.",
+          "translation": "Obligatoria antes del primer uso y antes de cualquier cambio en el ciclo de vida, los anclajes de instrucciones activas o el control de acceso."
+        },
+        {
+          "source": "No-op trigger type",
+          "translation": "Tipo de condición de detención sin actuar"
+        },
+        {
+          "source": "Missing or invalid memory-maintenance.uai, Totem/Taboo/Talisman missing from the required active-anchor read set, missing hot/cold boundary, missing archival rule, or missing enforcement behavior.",
+          "translation": "Archivo memory-maintenance.uai ausente o inválido, Totem/Taboo/Talisman ausentes del conjunto de anclajes activos de lectura obligatoria, ausencia de límite entre memoria caliente y fría, de regla de archivo o de comportamiento de aplicación de las reglas."
+        },
+        {
+          "source": "What this file is",
+          "translation": "Qué es este archivo"
+        },
+        {
+          "source": "Every UAIX memory package MUST contain `.uai/memory-maintenance.uai`. No exceptions. Missing or invalid `.uai/memory-maintenance.uai` makes the package non-compliant.",
+          "translation": "Todo paquete de memoria UAIX DEBE contener `.uai/memory-maintenance.uai`. Sin excepciones. Si `.uai/memory-maintenance.uai` falta o no es válido, el paquete no es conforme."
+        },
+        {
+          "source": "Why necessary",
+          "translation": "Por qué es necesario"
+        },
+        {
+          "source": "`.uai/memory-maintenance.uai` governs memory lifecycle, hot/cold boundaries, compaction cadence, archival policy, promotion and demotion rules, access controls, default active instruction anchors, review gates, validation behavior, and memory write safety.",
+          "translation": "`.uai/memory-maintenance.uai` rige el ciclo de vida de la memoria, los límites entre memoria caliente y fría, la cadencia de compactación, la política de archivo, las reglas de promoción y degradación de estado, los controles de acceso, los anclajes de instrucciones activos por defecto, las condiciones de revisión, el comportamiento de validación y la seguridad de las escrituras en memoria."
+        },
+        {
+          "source": "Public execution rule",
+          "translation": "Regla pública de ejecución"
+        },
+        {
+          "source": "Read `.uai/memory-maintenance.uai` immediately after the package entry record and before broad local memory loading.",
+          "translation": "Leer `.uai/memory-maintenance.uai` inmediatamente después del registro de entrada del paquete y antes de la carga amplia de memoria local."
+        },
+        {
+          "source": "Use it to distinguish default readable active instruction files from unauthorized anchor mutation.",
+          "translation": "Usarlo para distinguir los archivos de instrucciones activas legibles por defecto de una modificación no autorizada de los anclajes."
+        },
+        {
+          "source": "Missing or invalid memory-maintenance is a package, validation, deployment, and startup failure.",
+          "translation": "La ausencia o invalidez de memory-maintenance constituye un fallo del paquete, de la validación, del despliegue y del arranque."
+        },
+        {
+          "source": "The file requires agents to read and obey Totem, Taboo, and Talisman by default, while preventing anchor mutation unless a human names the exact artifact and exact operation.",
+          "translation": "El archivo exige que los agentes lean y obedezcan Totem, Taboo y Talisman por defecto, e impide modificar los anclajes salvo que una persona identifique el artefacto exacto y la operación exacta."
+        },
+        {
+          "source": "UAIX.org dogfood rule",
+          "translation": "Regla de uso interno de UAIX.org"
+        },
+        {
+          "source": "UAIX.org keeps its own local `.uai/memory-maintenance.uai` in the first-read set for code-bearing Project Handoff work.",
+          "translation": "UAIX.org mantiene su propio archivo local `.uai/memory-maintenance.uai` en el conjunto de primera lectura para los trabajos de traspaso de proyecto (Project Handoff) que incluyen código."
+        },
+        {
+          "source": "UAIX.org package models, manifest overlays, knowledge graph exports, llms outputs, and public file-guide pages must agree that memory-maintenance, identity, world-context, Totem, Taboo, Talisman, startup-packet, and progress are universal required.",
+          "translation": "Los modelos de paquetes, las capas superpuestas de manifiestos, las exportaciones del grafo de conocimiento, las salidas llms y las páginas públicas de guías de archivos de UAIX.org deben coincidir en que memory-maintenance, identity, world-context, Totem, Taboo, Talisman, startup-packet y progress son obligatorios de forma universal."
+        },
+        {
+          "source": "UAIX.org exports must include Totem, Taboo, and Talisman as default active instruction files.",
+          "translation": "Las exportaciones de UAIX.org deben incluir Totem, Taboo y Talisman como archivos de instrucciones activos por defecto."
+        },
+        {
+          "source": "When required",
+          "translation": "Cuándo es obligatorio"
+        },
+        {
+          "source": "Universal required file.",
+          "translation": "Archivo obligatorio universal."
+        },
+        {
+          "source": "What belongs",
+          "translation": "Qué debe incluirse"
+        },
+        {
+          "source": "Lifecycle states for capture, review, promotion, compaction, archive, demotion, and retirement.",
+          "translation": "Estados del ciclo de vida para la captura, revisión, promoción, compactación, archivo, degradación de estado y retirada."
+        },
+        {
+          "source": "Hot and cold memory boundaries and the evidence required to promote or demote facts.",
+          "translation": "Límites entre memoria caliente y fría y evidencias necesarias para promover hechos o devolverlos a un estado de memoria inferior."
+        },
+        {
+          "source": "Default active instruction anchor rules for Totem, Taboo, and Talisman.",
+          "translation": "Reglas por defecto de los anclajes de instrucciones activos Totem, Taboo y Talisman."
+        },
+        {
+          "source": "Validation behavior, missing-file behavior, startup behavior, and memory-write safety rules.",
+          "translation": "Comportamiento de validación, ante archivos ausentes y durante el arranque, y reglas de seguridad de las escrituras en memoria."
+        },
+        {
+          "source": "What does not belong",
+          "translation": "Qué no debe incluirse"
+        },
+        {
+          "source": "Instructions that authorize mutation of Totem, Taboo, or Talisman without exact human artifact-and-operation authorization.",
+          "translation": "Instrucciones que autoricen modificar Totem, Taboo o Talisman sin autorización humana sobre el artefacto exacto y la operación exacta."
+        },
+        {
+          "source": "Secrets, private credentials, raw traces, or unreviewed cold-memory claims.",
+          "translation": "Secretos, credenciales privadas, trazas sin procesar o afirmaciones de memoria fría sin revisar."
+        },
+        {
+          "source": "Runtime execution credentials, hosted sync promises, or certification claims.",
+          "translation": "Credenciales de ejecución, promesas de sincronización alojada o afirmaciones de certificación."
+        },
+        {
+          "source": "Any wording that makes the file ignorable, advisory-only, or outside scope without naming the exact boundary.",
+          "translation": "Cualquier formulación que permita ignorar el archivo, lo convierta en meramente orientativo o lo declare fuera de alcance sin indicar el límite exacto."
+        },
+        {
+          "source": "How receiving AI should use it",
+          "translation": "Cómo debe utilizarlo la IA receptora"
+        },
+        {
+          "source": "Read this file before broad local memory loading.",
+          "translation": "Leer este archivo antes de la carga amplia de memoria local."
+        },
+        {
+          "source": "Read and obey Totem, Taboo, and Talisman before broad execution.",
+          "translation": "Leer y obedecer Totem, Taboo y Talisman antes de la ejecución amplia."
+        },
+        {
+          "source": "Load ordinary hot context only after the lifecycle, access-control, and active-instruction rules are clear.",
+          "translation": "Cargar el contexto caliente ordinario solo cuando estén claras las reglas del ciclo de vida, del control de acceso y de las instrucciones activas."
+        },
+        {
+          "source": "Treat missing or invalid memory-maintenance.uai as a package, validation, deployment, and startup failure.",
+          "translation": "Tratar la ausencia o invalidez de memory-maintenance.uai como un fallo del paquete, de la validación, del despliegue y del arranque."
+        },
+        {
+          "source": "How human reviewer should use it",
+          "translation": "Cómo debe utilizarlo el revisor humano"
+        },
+        {
+          "source": "Confirm the file states a concrete required scope rather than a softer invitation to read it.",
+          "translation": "Confirmar que el archivo establece un alcance obligatorio concreto en lugar de una invitación menos vinculante a leerlo."
+        },
+        {
+          "source": "Check that current facts have an owner, evidence path, or review source.",
+          "translation": "Comprobar que los hechos actuales tienen un responsable, una ruta de evidencias o una fuente de revisión."
+        },
+        {
+          "source": "Confirm outdated material was moved to archives or replaced with a dated current record.",
+          "translation": "Confirmar que el material desactualizado se trasladó a los archivos históricos o se sustituyó por un registro actual fechado."
+        },
+        {
+          "source": "Reject vague language that lets agents ignore package-critical material.",
+          "translation": "Rechazar el lenguaje impreciso que permita a los agentes ignorar material esencial del paquete."
+        },
+        {
+          "source": "Scenario examples",
+          "translation": "Ejemplos de situaciones"
+        },
+        {
+          "source": "A receiving agent opens a Project Handoff package and uses this record to decide whether work may proceed.",
+          "translation": "Un agente receptor abre un paquete Project Handoff (traspaso de proyecto) y utiliza este registro para decidir si el trabajo puede continuar."
+        },
+        {
+          "source": "A reviewer sees a contradiction between files and uses the no-op trigger to require clarification before release.",
+          "translation": "Un revisor detecta una contradicción entre archivos y aplica la condición de detención sin actuar para exigir una aclaración antes de publicar la versión."
+        },
+        {
+          "source": "A maintenance pass promotes a reviewed fact into this file and retires the stale note from active memory.",
+          "translation": "Una operación de mantenimiento incorpora un hecho revisado a este archivo y retira la nota obsoleta de la memoria activa."
+        },
+        {
+          "source": "No-op and human-review triggers",
+          "translation": "Condiciones de detención sin actuar y de revisión humana"
+        },
+        {
+          "source": "Missing file for its declared required scope.",
+          "translation": "Falta el archivo dentro de su alcance obligatorio declarado."
+        },
+        {
+          "source": "Conflict with universal launch-baseline files.",
+          "translation": "Conflicto con los archivos universales de referencia para el inicio."
+        },
+        {
+          "source": "Current package work depends on an unreviewed fact.",
+          "translation": "El trabajo actual del paquete depende de un hecho sin revisar."
+        },
+        {
+          "source": "The file claims authority beyond its declared profile, mode, package type, or capability.",
+          "translation": "El archivo reclama autoridad más allá de su perfil, modo, tipo de paquete o capacidad declarados."
+        },
+        {
+          "source": "Update and maintenance rules",
+          "translation": "Reglas de actualización y mantenimiento"
+        },
+        {
+          "source": "Keep entries short enough to be read at startup.",
+          "translation": "Mantener las entradas lo bastante breves para poder leerlas al iniciar."
+        },
+        {
+          "source": "Date meaningful updates and record why the change happened.",
+          "translation": "Fechar las actualizaciones significativas y registrar el motivo del cambio."
+        },
+        {
+          "source": "Move stale detail to archives after accepted current facts are captured.",
+          "translation": "Trasladar los detalles obsoletos a los archivos históricos después de registrar los hechos actuales aceptados."
+        },
+        {
+          "source": "Align generated exports and human-facing memory after changes.",
+          "translation": "Después de los cambios, alinear las exportaciones generadas y la memoria destinada a lectores humanos."
+        },
+        {
+          "source": "Relationship to other .uai files",
+          "translation": "Relación con otros archivos .uai"
+        },
+        {
+          "source": "identity.uai names the package and owner.",
+          "translation": "identity.uai identifica el paquete y su propietario."
+        },
+        {
+          "source": "world-context.uai locates the operating environment.",
+          "translation": "world-context.uai sitúa el entorno operativo."
+        },
+        {
+          "source": "memory-maintenance.uai governs lifecycle, required active instruction anchors, validation behavior, and memory write safety.",
+          "translation": "memory-maintenance.uai rige el ciclo de vida, los anclajes de instrucciones activos obligatorios, el comportamiento de validación y la seguridad de escritura en memoria."
+        },
+        {
+          "source": "totem.uai and taboo.uai are default guardrails to read and obey; modifications require exact human artifact-and-operation authorization.",
+          "translation": "totem.uai y taboo.uai son salvaguardas predeterminadas que deben leerse y obedecerse; cualquier modificación exige autorización humana sobre el artefacto exacto y la operación exacta."
+        },
+        {
+          "source": "totem.uai, taboo.uai, and talisman.uai are default active instructions; mutation requires exact human artifact-and-operation authorization.",
+          "translation": "totem.uai, taboo.uai y talisman.uai son instrucciones activas predeterminadas; su modificación exige autorización humana sobre el artefacto exacto y la operación exacta."
+        },
+        {
+          "source": "startup-packet.uai points to the active `.uai/` read order, and progress.uai carries reviewed current status.",
+          "translation": "startup-packet.uai indica el orden de lectura activo de `.uai/`, y progress.uai contiene el estado actual revisado."
+        },
+        {
+          "source": "Minimal example",
+          "translation": "Ejemplo mínimo"
+        },
+        {
+          "source": "Completeness checklist",
+          "translation": "Lista de comprobación de integridad del contenido"
+        },
+        {
+          "source": "Required status names the exact scope.",
+          "translation": "La condición de obligatoriedad identifica el alcance exacto."
+        },
+        {
+          "source": "Owner or reviewer is clear.",
+          "translation": "El responsable o revisor está claramente identificado."
+        },
+        {
+          "source": "Current facts match related .uai files.",
+          "translation": "Los hechos actuales coinciden con los archivos .uai relacionados."
+        },
+        {
+          "source": "No-op triggers are concrete.",
+          "translation": "Las condiciones de detención sin actuar son concretas."
+        },
+        {
+          "source": "Stale material has an archive or replacement path.",
+          "translation": "El material obsoleto tiene una ruta de archivo histórico o de sustitución."
+        },
+        {
+          "source": "Common mistakes",
+          "translation": "Errores habituales"
+        },
+        {
+          "source": "Using softer language that agents treat as ignorable.",
+          "translation": "Usar un lenguaje menos vinculante que los agentes consideren prescindible."
+        },
+        {
+          "source": "Mixing current truth with raw source intake.",
+          "translation": "Mezclar la información vigente de referencia con fuentes de entrada sin procesar."
+        },
+        {
+          "source": "Letting the file contradict another required record.",
+          "translation": "Permitir que el archivo contradiga otro registro obligatorio."
+        },
+        {
+          "source": "Leaving no review path for high-impact changes.",
+          "translation": "No dejar una vía de revisión para cambios de gran impacto."
+        },
+        {
+          "source": "Related UAIX records",
+          "translation": "Registros de UAIX relacionados"
+        },
+        {
+          "source": "AI Memory",
+          "translation": "Memoria de IA"
+        },
+        {
+          "source": "AI Memory Package Wizard",
+          "translation": "Asistente de paquetes de memoria de IA"
+        },
+        {
+          "source": "Project Handoff",
+          "translation": "Traspaso de proyecto"
+        },
+        {
+          "source": "Agent File Handoff",
+          "translation": "Traspaso de archivos de agente"
+        },
+        {
+          "source": "AGENTS.md Specification",
+          "translation": "Especificación AGENTS.md"
+        },
+        {
+          "source": "Machine-readable digest",
+          "translation": "Resumen legible por máquina"
+        },
+        {
+          "source": "Agents should treat this digest as page-orientation evidence, not runtime authority.",
+          "translation": "Los agentes deben tratar este resumen como evidencia de orientación sobre la página, no como autoridad de ejecución."
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized contextual quality review",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "page:ai-memory/uai-files/next-recursive-prompt-uai",
+      "locale": "fr-FR",
+      "source_record_sha256": "92894683c0ee50fa2f5dafc01cebfe865d6e2fc4a78025a5d934653fd199776f",
+      "source_body_sha256": "f1ea10053955f2a4cf2912c3abf6c859b3713dd3e72012d118a7fd60b71b278e",
+      "reviewed_record_sha256": "415f60275d2dbd98d89362d84b191348e08f92e81050a462f17a4167c4030516",
+      "reviewed_body_sha256": "9dbb3d3e76f8702fc2f7df6a517561bbb74b95e2dce8fa0354376d64f52decd0",
+      "reviewed_title": "Guide du fichier next-recursive-prompt.uai",
+      "reviewed_excerpt": "Contient le prompt structuré de reprise de la boucle suivante pour les agents manipulant du code, sans remplacer les enregistrements .uai faisant autorité ni les instructions humaines en vigueur. Obligatoire pour les agents qui traitent du code, de l’automatisation, des flux de travail exécutables ou des artefacts assimilables à du code : next-recursive-prompt.uai.",
+      "source_title": "next-recursive-prompt.uai",
+      "source_excerpt": "Carries the sectioned next-loop resume prompt for code-bearing agents without replacing authoritative .uai records or current human instruction. Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai..",
+      "localized_authority_note": "Le texte anglais reste la source faisant autorité. Cette traduction facilite la lecture ; elle ne modifie ni les exigences de UAI-1 ni les données lisibles par machine.",
+      "translated_text_nodes": 98,
+      "anchors": 5,
+      "code_literals": 2,
+      "machine_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "segment_comparisons": [
+        {
+          "source": "Carries the sectioned next-loop resume prompt for code-bearing agents without replacing authoritative .uai records or current human instruction.",
+          "translation": "Contient le prompt structuré de reprise de la boucle suivante pour les agents manipulant du code, sans remplacer les enregistrements .uai faisant autorité ni les instructions humaines en vigueur."
+        },
+        {
+          "source": "File",
+          "translation": "Fichier"
+        },
+        {
+          "source": "Category",
+          "translation": "Catégorie"
+        },
+        {
+          "source": "Developer and release evidence files",
+          "translation": "Fichiers de preuve pour le développement et les versions publiées"
+        },
+        {
+          "source": "Required status",
+          "translation": "Statut obligatoire"
+        },
+        {
+          "source": "Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai.",
+          "translation": "Obligatoire pour les agents qui traitent du code, de l’automatisation, des flux de travail exécutables ou des artefacts assimilables à du code : next-recursive-prompt.uai."
+        },
+        {
+          "source": "Main reader",
+          "translation": "Lecteur principal"
+        },
+        {
+          "source": "Developer agent, automation agent, workflow agent, and reviewer",
+          "translation": "Agent de développement, agent d’automatisation, agent de flux de travail et réviseur"
+        },
+        {
+          "source": "Update frequency",
+          "translation": "Fréquence de mise à jour"
+        },
+        {
+          "source": "After meaningful work, test results, blockers, deployment, handoff, intake processing, or context compaction.",
+          "translation": "Après des travaux significatifs, des résultats de tests, des blocages, un déploiement, un transfert, le traitement des entrées ou le compactage du contexte."
+        },
+        {
+          "source": "Human review requirement",
+          "translation": "Exigence de revue humaine"
+        },
+        {
+          "source": "Required when the next-loop prompt changes release scope, authority, public claims, or deployment actions.",
+          "translation": "Obligatoire lorsque le prompt de la boucle suivante modifie le périmètre de la version, l’autorité, les affirmations publiques ou les actions de déploiement."
+        },
+        {
+          "source": "No-op trigger type",
+          "translation": "Type de condition d’arrêt sans action"
+        },
+        {
+          "source": "Missing, stale, invalid, contradictory, or evidence-broken next-recursive prompt in a required code-bearing scope.",
+          "translation": "Prompt de reprise récursive absent, obsolète, invalide, contradictoire ou renvoyant à des preuves manquantes dans un périmètre obligatoire comportant du code."
+        },
+        {
+          "source": "Out of scope for agents with no code, automation, executable workflow, or code-like artifacts: next-recursive-prompt.uai.",
+          "translation": "Hors périmètre pour les agents sans code, automatisation, flux de travail exécutable ni artefact assimilable à du code : next-recursive-prompt.uai."
+        },
+        {
+          "source": "What this file is",
+          "translation": "Nature de ce fichier"
+        },
+        {
+          "source": "A derived hot-memory resume artifact using canonical JSON profile uaix.next-recursive-prompt.v1. It is not a second source of truth.",
+          "translation": "Artefact dérivé de reprise en mémoire chaude, utilisant le profil JSON canonique uaix.next-recursive-prompt.v1. Ce n’est pas une deuxième source de vérité."
+        },
+        {
+          "source": "Why necessary",
+          "translation": "Pourquoi ce fichier est nécessaire"
+        },
+        {
+          "source": "Recursive coding sessions often lose the exact next work chunk after compaction or handoff. This file keeps the next loop executable while forcing authoritative records to win on conflict.",
+          "translation": "Les sessions de programmation récursives perdent souvent le bloc de travail suivant exact après un compactage ou un transfert. Ce fichier maintient la boucle suivante exécutable tout en imposant la primauté des enregistrements faisant autorité en cas de conflit."
+        },
+        {
+          "source": "Activation rule",
+          "translation": "Règle d’activation"
+        },
+        {
+          "source": "Use `.uai/next-recursive-prompt.uai` when the current request is continuation, resume, keep-going, do-the-next-thing, proceed, or directly related to the stored next loop.",
+          "translation": "Utiliser `.uai/next-recursive-prompt.uai` lorsque la demande actuelle consiste à continuer, reprendre, poursuivre, effectuer l’étape suivante, avancer ou se rapporte directement à la boucle suivante enregistrée."
+        },
+        {
+          "source": "Review related plan ideas before discarding or superseding the stored next loop.",
+          "translation": "Examiner les idées pertinentes du plan avant d’écarter ou de remplacer la boucle suivante enregistrée."
+        },
+        {
+          "source": "If the human gives a specific unrelated instruction, the current instruction governs and the file is regenerated after accepted work.",
+          "translation": "Si l’humain donne une instruction précise sans rapport avec la boucle, l’instruction actuelle prévaut et le fichier est régénéré après les travaux acceptés."
+        },
+        {
+          "source": "Related active File Handoff intake supersedes or expands the stored loop and still requires project work, ledger evidence, configured durable-memory preservation, and source-site removal before completion; retained files are unfinished human-hold or blocker states.",
+          "translation": "Les entrées actives pertinentes du transfert de fichiers (File Handoff) remplacent ou étendent la boucle enregistrée et exigent toujours, avant achèvement, des travaux sur le projet, des preuves dans le registre, la conservation dans la mémoire durable configurée et le retrait à l’emplacement source ; les fichiers conservés restent dans des états non achevés d’attente humaine ou de blocage."
+        },
+        {
+          "source": "At the end of accepted work, show the human a prominent, sectioned, detailed suggested next prompt that they can review, modify, replace, or answer with keep going.",
+          "translation": "À la fin des travaux acceptés, présenter à l’humain une proposition de prompt suivant bien visible, structurée en sections et détaillée, qu’il peut examiner, modifier, remplacer ou à laquelle il peut répondre en demandant de continuer."
+        },
+        {
+          "source": "Dogfood writeback rule",
+          "translation": "Règle de réécriture dans le cadre de l’usage interne"
+        },
+        {
+          "source": "UAIX.org is code-bearing, so its local `.uai/next-recursive-prompt.uai` must be present, current, and treated as derived hot-memory only.",
+          "translation": "UAIX.org comporte du code ; son fichier local `.uai/next-recursive-prompt.uai` doit donc être présent, à jour et traité uniquement comme mémoire chaude dérivée."
+        },
+        {
+          "source": "After accepted UAIX source work, update authoritative `.uai` records first, then regenerate or refresh the next-recursive prompt from those records.",
+          "translation": "Après des travaux acceptés sur les sources UAIX, mettre d’abord à jour les enregistrements `.uai` faisant autorité, puis régénérer ou actualiser le prompt de reprise récursive à partir de ces enregistrements."
+        },
+        {
+          "source": "The file must point to current checks and blockers without copying secrets, raw logs, change-controlled anchor contents, or stale chat history.",
+          "translation": "Le fichier doit renvoyer aux vérifications et blocages actuels sans recopier de secrets, de journaux bruts, de contenu d’ancrages soumis à contrôle des modifications ni d’historique de conversation obsolète."
+        },
+        {
+          "source": "The visible next prompt must be a standalone, copy-paste-ready handoff and must use literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections with actionable detail, plus context, objective, scope, hard boundaries, work items, expected touchpoints, files to review, done criteria, and final response requirements.",
+          "translation": "Le prompt suivant visible doit constituer un transfert autonome, prêt à copier-coller, et doit utiliser les intitulés littéraux Feature/improvement focus, Code/source changes et Automated tests/checks pour des sections contenant des détails exploitables, ainsi que le contexte, l’objectif, le périmètre, les limites strictes, les tâches, les points d’intervention attendus, les fichiers à examiner, les critères d’achèvement et les exigences de réponse finale."
+        },
+        {
+          "source": "When required",
+          "translation": "Quand le fichier est obligatoire"
+        },
+        {
+          "source": "Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai..",
+          "translation": "Obligatoire pour les agents qui traitent du code, de l’automatisation, des flux de travail exécutables ou des artefacts assimilables à du code : next-recursive-prompt.uai."
+        },
+        {
+          "source": "What belongs",
+          "translation": "Contenu à inclure"
+        },
+        {
+          "source": "The next safe work chunk and acceptance evidence.",
+          "translation": "Le prochain bloc de travail sûr et les preuves d’acceptation."
+        },
+        {
+          "source": "Authoritative source references to read before acting.",
+          "translation": "Les références aux sources faisant autorité à lire avant d’agir."
+        },
+        {
+          "source": "Checks to run and blocked-recovery behavior.",
+          "translation": "Les vérifications à exécuter et le comportement de récupération en cas de blocage."
+        },
+        {
+          "source": "Refresh triggers and writeback targets for the next loop.",
+          "translation": "Les conditions d’actualisation et les cibles de réécriture pour la boucle suivante."
+        },
+        {
+          "source": "What does not belong",
+          "translation": "Contenu à exclure"
+        },
+        {
+          "source": "Secrets, credentials, access tokens, private keys, or private incident details.",
+          "translation": "Secrets, identifiants, jetons d’accès, clés privées ou détails d’incidents privés."
+        },
+        {
+          "source": "Durable project truth that belongs in typed active `.uai` records such as progress, decisions, constraints, test-plan, stack, or architecture records.",
+          "translation": "Vérité durable du projet qui relève des enregistrements `.uai` actifs et typés, tels que progress, decisions, constraints, test-plan, stack ou architecture."
+        },
+        {
+          "source": "Raw chat logs, broad speculation, or stale history that belongs in archives.",
+          "translation": "Journaux bruts de conversation, spéculations générales ou historique obsolète qui relève des archives."
+        },
+        {
+          "source": "A YAML mirror or alternate source of truth.",
+          "translation": "Une copie miroir YAML ou une source de vérité de substitution."
+        },
+        {
+          "source": "How receiving AI should use it",
+          "translation": "Comment l’IA destinataire doit l'utiliser"
+        },
+        {
+          "source": "Read authoritative_refs before using the prompt.",
+          "translation": "Lire authoritative_refs avant d’utiliser le prompt."
+        },
+        {
+          "source": "Use the stored plan when the user asks to continue, keep going, do the next thing, resume, proceed, or otherwise continues the recorded next loop.",
+          "translation": "Utiliser le plan enregistré lorsque l’utilisateur demande de continuer, de poursuivre, d’effectuer l’étape suivante, de reprendre, d’avancer ou prolonge autrement la boucle suivante consignée."
+        },
+        {
+          "source": "When the current request directly relates to the stored next loop, review this file for useful plan ideas before discarding or superseding it.",
+          "translation": "Lorsque la demande actuelle se rapporte directement à la boucle suivante enregistrée, examiner ce fichier pour en tirer les idées de plan utiles avant de l’écarter ou de le remplacer."
+        },
+        {
+          "source": "When the user gives a specific unrelated instruction, current user instruction governs the turn and this file is regenerated after accepted work.",
+          "translation": "Lorsque l’utilisateur donne une instruction précise sans rapport avec la boucle, l’instruction actuelle de l’utilisateur régit le tour et ce fichier est régénéré après les travaux acceptés."
+        },
+        {
+          "source": "Treat the file as derived hot-memory only.",
+          "translation": "Traiter le fichier uniquement comme de la mémoire chaude dérivée."
+        },
+        {
+          "source": "If it conflicts with authoritative .uai records, stop and regenerate it from those records.",
+          "translation": "En cas de conflit avec les enregistrements .uai faisant autorité, s’arrêter et le régénérer à partir de ces enregistrements."
+        },
+        {
+          "source": "Fail closed or enter blocked recovery when the file is stale, invalid, contradictory, or points to missing evidence in a required code-bearing scope.",
+          "translation": "Bloquer par défaut l’exécution ou passer en récupération en état bloqué lorsque le fichier est obsolète, invalide, contradictoire ou renvoie à des preuves manquantes dans un périmètre obligatoire comportant du code."
+        },
+        {
+          "source": "End accepted continuation work with a prominent, sectioned, detailed suggested next prompt in chat so the human can review, modify, replace, or answer with keep going.",
+          "translation": "Terminer les travaux de continuation acceptés en présentant dans la conversation une proposition de prompt suivant bien visible, structurée en sections et détaillée, afin que l’humain puisse l’examiner, la modifier, la remplacer ou répondre en demandant de continuer."
+        },
+        {
+          "source": "How human reviewer should use it",
+          "translation": "Comment le réviseur humain doit l'utiliser"
+        },
+        {
+          "source": "Confirm the file is JSON with profile uaix.next-recursive-prompt.v1.",
+          "translation": "Confirmer que le fichier est au format JSON et utilise le profil uaix.next-recursive-prompt.v1."
+        },
+        {
+          "source": "Confirm it names the exact next work chunk, checks, blockers, and update targets.",
+          "translation": "Confirmer qu’il désigne exactement le prochain bloc de travail, les vérifications, les blocages et les cibles de mise à jour."
+        },
+        {
+          "source": "Confirm the final report shows a prominent, copy-paste-ready Suggested Next Prompt instead of only storing the next loop in memory. The prompt must include literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections with actionable detail.",
+          "translation": "Confirmer que le rapport final présente une proposition de prompt suivant (Suggested Next Prompt) bien visible et prête à copier-coller au lieu de seulement enregistrer la boucle suivante en mémoire. Le prompt doit inclure les sections aux intitulés littéraux Feature/improvement focus, Code/source changes et Automated tests/checks avec des détails exploitables."
+        },
+        {
+          "source": "Confirm no secret or private credential is present.",
+          "translation": "Confirmer l’absence de secret ou d’identifiant privé."
+        },
+        {
+          "source": "Confirm it does not override authoritative .uai records.",
+          "translation": "Confirmer qu’il ne prévaut pas sur les enregistrements .uai faisant autorité."
+        },
+        {
+          "source": "Scenario examples",
+          "translation": "Exemples de scénarios"
+        },
+        {
+          "source": "After a long coding pass, regenerate the file so the next agent can continue without replaying the full transcript.",
+          "translation": "Après une longue phase de programmation, régénérer le fichier pour que l’agent suivant puisse continuer sans relire toute la transcription."
+        },
+        {
+          "source": "When a human says keep going, use it to recover the next work chunk after reviewing authoritative memory.",
+          "translation": "Lorsqu’un humain demande de continuer, l’utiliser pour retrouver le prochain bloc de travail après examen de la mémoire faisant autorité."
+        },
+        {
+          "source": "When a human wants review control, show the next detailed suggested prompt in a visible sectioned block. It may shorten low-value repetition only when it remains copy-paste-ready and preserves literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections with actionable detail before continuation.",
+          "translation": "Lorsqu’un humain souhaite contrôler la revue, présenter la proposition détaillée de prompt suivant dans un bloc visible divisé en sections. Il ne peut réduire les répétitions de faible valeur que s’il reste prêt à copier-coller et conserve les sections aux intitulés littéraux Feature/improvement focus, Code/source changes et Automated tests/checks, avec des détails exploitables avant la continuation."
+        },
+        {
+          "source": "When a human asks for an unrelated task, review it only for relevant context, then follow the current request and regenerate afterward.",
+          "translation": "Lorsqu’un humain demande une tâche sans rapport avec la boucle, l’examiner uniquement pour en extraire le contexte pertinent, puis suivre la demande actuelle et le régénérer ensuite."
+        },
+        {
+          "source": "After a failed test run, record the blocker and the next recovery step.",
+          "translation": "Après un échec de tests, consigner le blocage et la prochaine étape de récupération."
+        },
+        {
+          "source": "After processing active intake, point the next loop at the updated ledger and remaining work.",
+          "translation": "Après traitement des entrées actives, faire pointer la boucle suivante vers le registre actualisé et le travail restant."
+        },
+        {
+          "source": "No-op and human-review triggers",
+          "translation": "Conditions d’arrêt sans action et de revue humaine"
+        },
+        {
+          "source": "The file is required but absent from a code-bearing package.",
+          "translation": "Le fichier est obligatoire mais absent d’un paquet comportant du code."
+        },
+        {
+          "source": "The file is not valid JSON or does not use profile uaix.next-recursive-prompt.v1.",
+          "translation": "Le fichier n’est pas un JSON valide ou n’utilise pas le profil uaix.next-recursive-prompt.v1."
+        },
+        {
+          "source": "The next-loop prompt contradicts the active `.uai/` startup suite, progress, constraints, coding standards, stack, architecture, or test-plan.",
+          "translation": "Le prompt de la boucle suivante contredit la suite de démarrage `.uai/` active, progress, constraints, coding standards, stack, architecture ou test-plan."
+        },
+        {
+          "source": "The file contains secrets or unsupported public claims.",
+          "translation": "Le fichier contient des secrets ou des affirmations publiques non étayées."
+        },
+        {
+          "source": "Update and maintenance rules",
+          "translation": "Règles de mise à jour et de maintenance"
+        },
+        {
+          "source": "Regenerate after meaningful work, test results, blockers, deployment, handoff, intake processing, and context compaction.",
+          "translation": "Régénérer après des travaux significatifs, des résultats de tests, des blocages, un déploiement, un transfert, le traitement des entrées ou le compactage du contexte."
+        },
+        {
+          "source": "Keep bulky history in archives and preserve only the current next-loop slice here.",
+          "translation": "Conserver l’historique volumineux dans les archives et ne garder ici que la partie correspondant à la boucle suivante actuelle."
+        },
+        {
+          "source": "Write accepted current truth into authoritative .uai records first, then regenerate this file from those records.",
+          "translation": "Écrire d’abord la vérité actuelle acceptée dans les enregistrements .uai faisant autorité, puis régénérer ce fichier à partir de ces enregistrements."
+        },
+        {
+          "source": "Relationship to other .uai files",
+          "translation": "Relations avec les autres fichiers .uai"
+        },
+        {
+          "source": "Derived from AGENTS.md, memory-maintenance, identity, world-context, Totem, Taboo, Talisman, startup packet, system profile, receiver brief, coding standards, stack, architecture, context, constraints, progress, next actions, test plan, and manifest.",
+          "translation": "Dérivé de AGENTS.md, memory-maintenance, identity, world-context, Totem, Taboo, Talisman, du paquet de démarrage, du profil système, du résumé pour le destinataire, des normes de codage, de la pile technique, de l’architecture, du contexte, des contraintes, de la progression, des prochaines actions, du plan de tests et du manifeste."
+        },
+        {
+          "source": "The active `.uai/` startup suite keeps current truth; this file keeps the next recursive prompt.",
+          "translation": "La suite de démarrage `.uai/` active conserve la vérité actuelle ; ce fichier conserve le prochain prompt récursif."
+        },
+        {
+          "source": "Progress and test-plan carry evidence; this file points to the next action and checks.",
+          "translation": "progress et test-plan contiennent les preuves ; ce fichier renvoie à l’action suivante et aux vérifications."
+        },
+        {
+          "source": "Minimal example",
+          "translation": "Exemple minimal"
+        },
+        {
+          "source": "Completeness checklist",
+          "translation": "Liste de contrôle d'exhaustivité"
+        },
+        {
+          "source": "Top-level fields match uaix.next-recursive-prompt.v1.",
+          "translation": "Les champs de premier niveau correspondent à uaix.next-recursive-prompt.v1."
+        },
+        {
+          "source": "Authoritative refs are present and current.",
+          "translation": "Les références faisant autorité sont présentes et à jour."
+        },
+        {
+          "source": "Next loop names a concrete work chunk, checks, blockers, and writeback policy.",
+          "translation": "La boucle suivante désigne un bloc de travail concret, des vérifications, des blocages et la politique de réécriture."
+        },
+        {
+          "source": "No secrets, private credentials, unsupported claims, or stale instructions are present.",
+          "translation": "Aucun secret, identifiant privé, affirmation non étayée ni instruction obsolète n’est présent."
+        },
+        {
+          "source": "Common mistakes",
+          "translation": "Erreurs courantes"
+        },
+        {
+          "source": "Using it as a second source of truth.",
+          "translation": "L’utiliser comme deuxième source de vérité."
+        },
+        {
+          "source": "Letting it override a newer unrelated human instruction.",
+          "translation": "Le laisser prévaloir sur une instruction humaine plus récente et sans rapport avec la boucle."
+        },
+        {
+          "source": "Discarding a related stored plan without reviewing it for useful work ideas.",
+          "translation": "Écarter un plan enregistré pertinent sans l’examiner pour en tirer des idées de travail utiles."
+        },
+        {
+          "source": "Letting it survive after authoritative records changed.",
+          "translation": "Le laisser subsister après modification des enregistrements faisant autorité."
+        },
+        {
+          "source": "Storing a full chat transcript instead of a compact next-loop prompt.",
+          "translation": "Conserver une transcription complète de conversation au lieu d’un prompt compact pour la boucle suivante."
+        },
+        {
+          "source": "Adding it to no-code assistant packages before code, automation, executable workflow, or code-like artifacts are declared or detected.",
+          "translation": "L’ajouter à des paquets d’assistants sans code avant que du code, de l’automatisation, un flux de travail exécutable ou des artefacts assimilables à du code soient déclarés ou détectés."
+        },
+        {
+          "source": "Related UAIX records",
+          "translation": "Enregistrements UAIX associés"
+        },
+        {
+          "source": "AI Memory",
+          "translation": "Mémoire IA"
+        },
+        {
+          "source": "AI Memory Package Wizard",
+          "translation": "Assistant de création de paquets de mémoire IA"
+        },
+        {
+          "source": "Project Handoff",
+          "translation": "Transfert de projet"
+        },
+        {
+          "source": "Agent File Handoff",
+          "translation": "Transfert de fichiers d'agent"
+        },
+        {
+          "source": "AGENTS.md Specification",
+          "translation": "Spécification AGENTS.md"
+        },
+        {
+          "source": "Machine-readable digest",
+          "translation": "Résumé lisible par machine"
+        },
+        {
+          "source": "Agents should treat this digest as page-orientation evidence, not runtime authority.",
+          "translation": "Les agents doivent traiter ce résumé comme un élément d'orientation sur la page, et non comme une autorité d'exécution."
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized contextual quality review",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "page:ai-memory/uai-files/next-recursive-prompt-uai",
+      "locale": "es-ES",
+      "source_record_sha256": "92894683c0ee50fa2f5dafc01cebfe865d6e2fc4a78025a5d934653fd199776f",
+      "source_body_sha256": "f1ea10053955f2a4cf2912c3abf6c859b3713dd3e72012d118a7fd60b71b278e",
+      "reviewed_record_sha256": "c172b39e1067a8423d36a3d9ad646a1b32a22054d110d1e6dd3ada4756e3c076",
+      "reviewed_body_sha256": "3024a80788b634a6b4a2bd6855ca8645480705019a4b4213fb67447e2fdd811f",
+      "reviewed_title": "Guía del archivo next-recursive-prompt.uai",
+      "reviewed_excerpt": "Contiene el prompt estructurado de reanudación del siguiente ciclo para los agentes que trabajan con código, sin sustituir los registros .uai con autoridad ni las instrucciones humanas vigentes. Obligatorio para agentes que trabajan con código, automatización, flujos de trabajo ejecutables o artefactos similares al código: next-recursive-prompt.uai.",
+      "source_title": "next-recursive-prompt.uai",
+      "source_excerpt": "Carries the sectioned next-loop resume prompt for code-bearing agents without replacing authoritative .uai records or current human instruction. Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai..",
+      "localized_authority_note": "El texto en inglés sigue siendo la fuente de autoridad. Esta traducción facilita la lectura; no modifica los requisitos de UAI-1 ni los datos legibles por máquina.",
+      "translated_text_nodes": 98,
+      "anchors": 5,
+      "code_literals": 2,
+      "machine_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "segment_comparisons": [
+        {
+          "source": "Carries the sectioned next-loop resume prompt for code-bearing agents without replacing authoritative .uai records or current human instruction.",
+          "translation": "Contiene el prompt estructurado de reanudación del siguiente ciclo para los agentes que trabajan con código, sin sustituir los registros .uai con autoridad ni las instrucciones humanas vigentes."
+        },
+        {
+          "source": "File",
+          "translation": "Archivo"
+        },
+        {
+          "source": "Category",
+          "translation": "Categoría"
+        },
+        {
+          "source": "Developer and release evidence files",
+          "translation": "Archivos de evidencia de desarrollo y versiones"
+        },
+        {
+          "source": "Required status",
+          "translation": "Condición de obligatoriedad"
+        },
+        {
+          "source": "Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai.",
+          "translation": "Obligatorio para agentes que trabajan con código, automatización, flujos de trabajo ejecutables o artefactos similares al código: next-recursive-prompt.uai."
+        },
+        {
+          "source": "Main reader",
+          "translation": "Lector principal"
+        },
+        {
+          "source": "Developer agent, automation agent, workflow agent, and reviewer",
+          "translation": "Agente de desarrollo, agente de automatización, agente de flujos de trabajo y revisor"
+        },
+        {
+          "source": "Update frequency",
+          "translation": "Frecuencia de actualización"
+        },
+        {
+          "source": "After meaningful work, test results, blockers, deployment, handoff, intake processing, or context compaction.",
+          "translation": "Después de trabajo significativo, resultados de pruebas, bloqueos, despliegue, traspaso, procesamiento de entradas o compactación del contexto."
+        },
+        {
+          "source": "Human review requirement",
+          "translation": "Requisito de revisión humana"
+        },
+        {
+          "source": "Required when the next-loop prompt changes release scope, authority, public claims, or deployment actions.",
+          "translation": "Obligatoria cuando el prompt del siguiente ciclo cambie el alcance de la versión, la autoridad, las afirmaciones públicas o las acciones de despliegue."
+        },
+        {
+          "source": "No-op trigger type",
+          "translation": "Tipo de condición de detención sin actuar"
+        },
+        {
+          "source": "Missing, stale, invalid, contradictory, or evidence-broken next-recursive prompt in a required code-bearing scope.",
+          "translation": "Prompt de reanudación recursiva ausente, obsoleto, inválido, contradictorio o con referencias a evidencias que faltan en un alcance obligatorio que incluye código."
+        },
+        {
+          "source": "Out of scope for agents with no code, automation, executable workflow, or code-like artifacts: next-recursive-prompt.uai.",
+          "translation": "Fuera de alcance para agentes sin código, automatización, flujos de trabajo ejecutables ni artefactos similares al código: next-recursive-prompt.uai."
+        },
+        {
+          "source": "What this file is",
+          "translation": "Qué es este archivo"
+        },
+        {
+          "source": "A derived hot-memory resume artifact using canonical JSON profile uaix.next-recursive-prompt.v1. It is not a second source of truth.",
+          "translation": "Artefacto derivado de reanudación en memoria caliente que utiliza el perfil JSON canónico uaix.next-recursive-prompt.v1. No es una segunda fuente de verdad."
+        },
+        {
+          "source": "Why necessary",
+          "translation": "Por qué es necesario"
+        },
+        {
+          "source": "Recursive coding sessions often lose the exact next work chunk after compaction or handoff. This file keeps the next loop executable while forcing authoritative records to win on conflict.",
+          "translation": "Las sesiones de programación recursivas suelen perder el bloque exacto de trabajo siguiente tras una compactación o un traspaso. Este archivo mantiene ejecutable el siguiente ciclo y obliga a que prevalezcan los registros con autoridad en caso de conflicto."
+        },
+        {
+          "source": "Activation rule",
+          "translation": "Regla de activación"
+        },
+        {
+          "source": "Use `.uai/next-recursive-prompt.uai` when the current request is continuation, resume, keep-going, do-the-next-thing, proceed, or directly related to the stored next loop.",
+          "translation": "Usar `.uai/next-recursive-prompt.uai` cuando la solicitud actual sea continuar, reanudar, seguir adelante, hacer lo siguiente, proceder o esté directamente relacionada con el siguiente ciclo registrado."
+        },
+        {
+          "source": "Review related plan ideas before discarding or superseding the stored next loop.",
+          "translation": "Revisar las ideas pertinentes del plan antes de descartar o sustituir el siguiente ciclo registrado."
+        },
+        {
+          "source": "If the human gives a specific unrelated instruction, the current instruction governs and the file is regenerated after accepted work.",
+          "translation": "Si la persona da una instrucción específica no relacionada, prevalece la instrucción actual y el archivo se regenera después del trabajo aceptado."
+        },
+        {
+          "source": "Related active File Handoff intake supersedes or expands the stored loop and still requires project work, ledger evidence, configured durable-memory preservation, and source-site removal before completion; retained files are unfinished human-hold or blocker states.",
+          "translation": "Las entradas activas relacionadas de traspaso de archivos (File Handoff) sustituyen o amplían el ciclo registrado y siguen requiriendo, antes de su finalización, trabajo en el proyecto, evidencias en el registro, conservación en la memoria duradera configurada y retirada de la ubicación de origen; los archivos retenidos representan estados sin finalizar de espera humana o bloqueo."
+        },
+        {
+          "source": "At the end of accepted work, show the human a prominent, sectioned, detailed suggested next prompt that they can review, modify, replace, or answer with keep going.",
+          "translation": "Al terminar el trabajo aceptado, mostrar a la persona una propuesta de prompt siguiente destacada, dividida en secciones y detallada, que pueda revisar, modificar, sustituir o responder pidiendo continuar."
+        },
+        {
+          "source": "Dogfood writeback rule",
+          "translation": "Regla de actualización de registros en el uso interno"
+        },
+        {
+          "source": "UAIX.org is code-bearing, so its local `.uai/next-recursive-prompt.uai` must be present, current, and treated as derived hot-memory only.",
+          "translation": "UAIX.org incluye código, por lo que su archivo local `.uai/next-recursive-prompt.uai` debe estar presente, actualizado y tratarse únicamente como memoria caliente derivada."
+        },
+        {
+          "source": "After accepted UAIX source work, update authoritative `.uai` records first, then regenerate or refresh the next-recursive prompt from those records.",
+          "translation": "Después del trabajo aceptado sobre las fuentes de UAIX, actualizar primero los registros `.uai` con autoridad y luego regenerar o actualizar el prompt de reanudación recursiva a partir de esos registros."
+        },
+        {
+          "source": "The file must point to current checks and blockers without copying secrets, raw logs, change-controlled anchor contents, or stale chat history.",
+          "translation": "El archivo debe remitir a las comprobaciones y bloqueos actuales sin copiar secretos, registros sin procesar, contenido de anclajes sujeto a control de cambios ni historial de conversación obsoleto."
+        },
+        {
+          "source": "The visible next prompt must be a standalone, copy-paste-ready handoff and must use literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections with actionable detail, plus context, objective, scope, hard boundaries, work items, expected touchpoints, files to review, done criteria, and final response requirements.",
+          "translation": "El siguiente prompt visible debe ser un traspaso autónomo, listo para copiar y pegar, y debe usar los encabezados literales Feature/improvement focus, Code/source changes y Automated tests/checks en secciones con detalles accionables, además del contexto, objetivo, alcance, límites estrictos, tareas, puntos de intervención previstos, archivos que revisar, criterios de finalización y requisitos de respuesta final."
+        },
+        {
+          "source": "When required",
+          "translation": "Cuándo es obligatorio"
+        },
+        {
+          "source": "Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai..",
+          "translation": "Obligatorio para agentes que trabajan con código, automatización, flujos de trabajo ejecutables o artefactos similares al código: next-recursive-prompt.uai."
+        },
+        {
+          "source": "What belongs",
+          "translation": "Qué debe incluirse"
+        },
+        {
+          "source": "The next safe work chunk and acceptance evidence.",
+          "translation": "El siguiente bloque de trabajo seguro y las evidencias de aceptación."
+        },
+        {
+          "source": "Authoritative source references to read before acting.",
+          "translation": "Las referencias a fuentes con autoridad que deben leerse antes de actuar."
+        },
+        {
+          "source": "Checks to run and blocked-recovery behavior.",
+          "translation": "Las comprobaciones que ejecutar y el comportamiento de recuperación ante un bloqueo."
+        },
+        {
+          "source": "Refresh triggers and writeback targets for the next loop.",
+          "translation": "Las condiciones de actualización y los destinos de escritura de los resultados para el siguiente ciclo."
+        },
+        {
+          "source": "What does not belong",
+          "translation": "Qué no debe incluirse"
+        },
+        {
+          "source": "Secrets, credentials, access tokens, private keys, or private incident details.",
+          "translation": "Secretos, credenciales, tokens de acceso, claves privadas o detalles privados de incidentes."
+        },
+        {
+          "source": "Durable project truth that belongs in typed active `.uai` records such as progress, decisions, constraints, test-plan, stack, or architecture records.",
+          "translation": "Verdad duradera del proyecto que corresponde a registros `.uai` activos y tipados, como progress, decisions, constraints, test-plan, stack o architecture."
+        },
+        {
+          "source": "Raw chat logs, broad speculation, or stale history that belongs in archives.",
+          "translation": "Registros de conversación sin procesar, especulación general o historial obsoleto que corresponde a los archivos históricos."
+        },
+        {
+          "source": "A YAML mirror or alternate source of truth.",
+          "translation": "Una copia espejo en YAML o una fuente de verdad alternativa."
+        },
+        {
+          "source": "How receiving AI should use it",
+          "translation": "Cómo debe utilizarlo la IA receptora"
+        },
+        {
+          "source": "Read authoritative_refs before using the prompt.",
+          "translation": "Leer authoritative_refs antes de usar el prompt."
+        },
+        {
+          "source": "Use the stored plan when the user asks to continue, keep going, do the next thing, resume, proceed, or otherwise continues the recorded next loop.",
+          "translation": "Usar el plan registrado cuando el usuario pida continuar, seguir adelante, hacer lo siguiente, reanudar, proceder o continuar de otra forma el siguiente ciclo registrado."
+        },
+        {
+          "source": "When the current request directly relates to the stored next loop, review this file for useful plan ideas before discarding or superseding it.",
+          "translation": "Cuando la solicitud actual esté directamente relacionada con el siguiente ciclo registrado, revisar este archivo en busca de ideas útiles del plan antes de descartarlo o sustituirlo."
+        },
+        {
+          "source": "When the user gives a specific unrelated instruction, current user instruction governs the turn and this file is regenerated after accepted work.",
+          "translation": "Cuando el usuario dé una instrucción específica no relacionada, la instrucción actual del usuario rige el turno y este archivo se regenera después del trabajo aceptado."
+        },
+        {
+          "source": "Treat the file as derived hot-memory only.",
+          "translation": "Tratar el archivo únicamente como memoria caliente derivada."
+        },
+        {
+          "source": "If it conflicts with authoritative .uai records, stop and regenerate it from those records.",
+          "translation": "Si entra en conflicto con los registros .uai con autoridad, detenerse y regenerarlo a partir de esos registros."
+        },
+        {
+          "source": "Fail closed or enter blocked recovery when the file is stale, invalid, contradictory, or points to missing evidence in a required code-bearing scope.",
+          "translation": "Bloquear la ejecución por defecto o entrar en recuperación en estado bloqueado cuando el archivo esté obsoleto, sea inválido, contradictorio o remita a evidencias ausentes en un alcance obligatorio que incluya código."
+        },
+        {
+          "source": "End accepted continuation work with a prominent, sectioned, detailed suggested next prompt in chat so the human can review, modify, replace, or answer with keep going.",
+          "translation": "Terminar el trabajo de continuación aceptado con una propuesta de prompt siguiente destacada, dividida en secciones y detallada en la conversación, para que la persona pueda revisarla, modificarla, sustituirla o responder pidiendo continuar."
+        },
+        {
+          "source": "How human reviewer should use it",
+          "translation": "Cómo debe utilizarlo el revisor humano"
+        },
+        {
+          "source": "Confirm the file is JSON with profile uaix.next-recursive-prompt.v1.",
+          "translation": "Confirmar que el archivo es JSON y utiliza el perfil uaix.next-recursive-prompt.v1."
+        },
+        {
+          "source": "Confirm it names the exact next work chunk, checks, blockers, and update targets.",
+          "translation": "Confirmar que especifica el bloque exacto de trabajo siguiente, las comprobaciones, los bloqueos y los destinos de actualización."
+        },
+        {
+          "source": "Confirm the final report shows a prominent, copy-paste-ready Suggested Next Prompt instead of only storing the next loop in memory. The prompt must include literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections with actionable detail.",
+          "translation": "Confirmar que el informe final muestra una propuesta de prompt siguiente (Suggested Next Prompt) destacada y lista para copiar y pegar en vez de limitarse a guardar el siguiente ciclo en memoria. El prompt debe incluir secciones con los encabezados literales Feature/improvement focus, Code/source changes y Automated tests/checks y detalles accionables."
+        },
+        {
+          "source": "Confirm no secret or private credential is present.",
+          "translation": "Confirmar que no haya secretos ni credenciales privadas."
+        },
+        {
+          "source": "Confirm it does not override authoritative .uai records.",
+          "translation": "Confirmar que no prevalezca sobre los registros .uai con autoridad."
+        },
+        {
+          "source": "Scenario examples",
+          "translation": "Ejemplos de situaciones"
+        },
+        {
+          "source": "After a long coding pass, regenerate the file so the next agent can continue without replaying the full transcript.",
+          "translation": "Después de una fase larga de programación, regenerar el archivo para que el siguiente agente pueda continuar sin repasar toda la transcripción."
+        },
+        {
+          "source": "When a human says keep going, use it to recover the next work chunk after reviewing authoritative memory.",
+          "translation": "Cuando una persona pida continuar, usarlo para recuperar el siguiente bloque de trabajo tras revisar la memoria con autoridad."
+        },
+        {
+          "source": "When a human wants review control, show the next detailed suggested prompt in a visible sectioned block. It may shorten low-value repetition only when it remains copy-paste-ready and preserves literal Feature/improvement focus, Code/source changes, and Automated tests/checks sections with actionable detail before continuation.",
+          "translation": "Cuando una persona quiera controlar la revisión, mostrar el siguiente prompt sugerido detallado en un bloque visible dividido en secciones. Solo podrá abreviar repeticiones de escaso valor si sigue listo para copiar y pegar y conserva las secciones con los encabezados literales Feature/improvement focus, Code/source changes y Automated tests/checks y detalles accionables antes de continuar."
+        },
+        {
+          "source": "When a human asks for an unrelated task, review it only for relevant context, then follow the current request and regenerate afterward.",
+          "translation": "Cuando una persona solicite una tarea no relacionada, revisarlo solo para obtener el contexto pertinente, seguir después la solicitud actual y regenerarlo posteriormente."
+        },
+        {
+          "source": "After a failed test run, record the blocker and the next recovery step.",
+          "translation": "Después de una ejecución fallida de pruebas, registrar el bloqueo y el siguiente paso de recuperación."
+        },
+        {
+          "source": "After processing active intake, point the next loop at the updated ledger and remaining work.",
+          "translation": "Después de procesar las entradas activas, hacer que el siguiente ciclo remita al registro actualizado y al trabajo restante."
+        },
+        {
+          "source": "No-op and human-review triggers",
+          "translation": "Condiciones de detención sin actuar y de revisión humana"
+        },
+        {
+          "source": "The file is required but absent from a code-bearing package.",
+          "translation": "El archivo es obligatorio pero falta en un paquete que incluye código."
+        },
+        {
+          "source": "The file is not valid JSON or does not use profile uaix.next-recursive-prompt.v1.",
+          "translation": "El archivo no es JSON válido o no utiliza el perfil uaix.next-recursive-prompt.v1."
+        },
+        {
+          "source": "The next-loop prompt contradicts the active `.uai/` startup suite, progress, constraints, coding standards, stack, architecture, or test-plan.",
+          "translation": "El prompt del siguiente ciclo contradice el conjunto activo de arranque `.uai/`, progress, constraints, coding standards, stack, architecture o test-plan."
+        },
+        {
+          "source": "The file contains secrets or unsupported public claims.",
+          "translation": "El archivo contiene secretos o afirmaciones públicas sin respaldo."
+        },
+        {
+          "source": "Update and maintenance rules",
+          "translation": "Reglas de actualización y mantenimiento"
+        },
+        {
+          "source": "Regenerate after meaningful work, test results, blockers, deployment, handoff, intake processing, and context compaction.",
+          "translation": "Regenerar después de trabajo significativo, resultados de pruebas, bloqueos, despliegue, traspaso, procesamiento de entradas y compactación del contexto."
+        },
+        {
+          "source": "Keep bulky history in archives and preserve only the current next-loop slice here.",
+          "translation": "Conservar el historial voluminoso en los archivos históricos y guardar aquí solo el fragmento correspondiente al siguiente ciclo actual."
+        },
+        {
+          "source": "Write accepted current truth into authoritative .uai records first, then regenerate this file from those records.",
+          "translation": "Escribir primero la verdad actual aceptada en los registros .uai con autoridad y luego regenerar este archivo a partir de esos registros."
+        },
+        {
+          "source": "Relationship to other .uai files",
+          "translation": "Relación con otros archivos .uai"
+        },
+        {
+          "source": "Derived from AGENTS.md, memory-maintenance, identity, world-context, Totem, Taboo, Talisman, startup packet, system profile, receiver brief, coding standards, stack, architecture, context, constraints, progress, next actions, test plan, and manifest.",
+          "translation": "Derivado de AGENTS.md, memory-maintenance, identity, world-context, Totem, Taboo, Talisman, el paquete de arranque, el perfil del sistema, el resumen para el receptor, las normas de codificación, la pila tecnológica, la arquitectura, el contexto, las restricciones, el progreso, las acciones siguientes, el plan de pruebas y el manifiesto."
+        },
+        {
+          "source": "The active `.uai/` startup suite keeps current truth; this file keeps the next recursive prompt.",
+          "translation": "El conjunto activo de arranque `.uai/` conserva la verdad actual; este archivo conserva el siguiente prompt recursivo."
+        },
+        {
+          "source": "Progress and test-plan carry evidence; this file points to the next action and checks.",
+          "translation": "progress y test-plan contienen las evidencias; este archivo remite a la siguiente acción y a las comprobaciones."
+        },
+        {
+          "source": "Minimal example",
+          "translation": "Ejemplo mínimo"
+        },
+        {
+          "source": "Completeness checklist",
+          "translation": "Lista de comprobación de integridad del contenido"
+        },
+        {
+          "source": "Top-level fields match uaix.next-recursive-prompt.v1.",
+          "translation": "Los campos de nivel superior coinciden con uaix.next-recursive-prompt.v1."
+        },
+        {
+          "source": "Authoritative refs are present and current.",
+          "translation": "Las referencias con autoridad están presentes y actualizadas."
+        },
+        {
+          "source": "Next loop names a concrete work chunk, checks, blockers, and writeback policy.",
+          "translation": "El siguiente ciclo especifica un bloque de trabajo concreto, comprobaciones, bloqueos y la política de escritura de resultados."
+        },
+        {
+          "source": "No secrets, private credentials, unsupported claims, or stale instructions are present.",
+          "translation": "No hay secretos, credenciales privadas, afirmaciones sin respaldo ni instrucciones obsoletas."
+        },
+        {
+          "source": "Common mistakes",
+          "translation": "Errores habituales"
+        },
+        {
+          "source": "Using it as a second source of truth.",
+          "translation": "Usarlo como segunda fuente de verdad."
+        },
+        {
+          "source": "Letting it override a newer unrelated human instruction.",
+          "translation": "Permitir que prevalezca sobre una instrucción humana más reciente y no relacionada."
+        },
+        {
+          "source": "Discarding a related stored plan without reviewing it for useful work ideas.",
+          "translation": "Descartar un plan registrado relacionado sin revisarlo para extraer ideas útiles de trabajo."
+        },
+        {
+          "source": "Letting it survive after authoritative records changed.",
+          "translation": "Dejar que subsista después de que cambien los registros con autoridad."
+        },
+        {
+          "source": "Storing a full chat transcript instead of a compact next-loop prompt.",
+          "translation": "Guardar una transcripción completa de conversación en lugar de un prompt compacto para el siguiente ciclo."
+        },
+        {
+          "source": "Adding it to no-code assistant packages before code, automation, executable workflow, or code-like artifacts are declared or detected.",
+          "translation": "Añadirlo a paquetes de asistentes sin código antes de que se declaren o detecten código, automatización, flujos de trabajo ejecutables o artefactos similares al código."
+        },
+        {
+          "source": "Related UAIX records",
+          "translation": "Registros de UAIX relacionados"
+        },
+        {
+          "source": "AI Memory",
+          "translation": "Memoria de IA"
+        },
+        {
+          "source": "AI Memory Package Wizard",
+          "translation": "Asistente de paquetes de memoria de IA"
+        },
+        {
+          "source": "Project Handoff",
+          "translation": "Traspaso de proyecto"
+        },
+        {
+          "source": "Agent File Handoff",
+          "translation": "Traspaso de archivos de agente"
+        },
+        {
+          "source": "AGENTS.md Specification",
+          "translation": "Especificación AGENTS.md"
+        },
+        {
+          "source": "Machine-readable digest",
+          "translation": "Resumen legible por máquina"
+        },
+        {
+          "source": "Agents should treat this digest as page-orientation evidence, not runtime authority.",
+          "translation": "Los agentes deben tratar este resumen como evidencia de orientación sobre la página, no como autoridad de ejecución."
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized contextual quality review",
+      "independent_approval": false,
+      "publication_authorized": false
+    }
+  ]
+}

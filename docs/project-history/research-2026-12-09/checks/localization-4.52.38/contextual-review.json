@@ -1,0 +1,18 @@
+{
+  "reviewer": "owner-authorized same assistant, separate contextual pass; not independent linguistic approval",
+  "draft_sha256": "7ccdfdfbfb17bcfd5c6a685daa38350e97cf18b91668f1fae78174820627cd27",
+  "draft_scope": "Initial 161 keys; home and three Wizard strings added before materialization",
+  "final_segments_sha256": "f5eea6e36566b00f37345679f050706f081c870205b36c4ca2204822377070e6",
+  "reviewed_keys": 295,
+  "checks": [
+    "Architecture: separate schema syntax/authorization/execution, scope/expiry/revocation, safe GET, mutation semantics, recovery and source retention; no hosted service, independent conformance or normative translation claim.",
+    "Standing grants are pre-established scoped authorization, not perpetual rights; corrected phrasing.",
+    "Draft persistence only after storage; corrected French restriction and Chinese separation of rendering direction/translation/storage.",
+    "Home: minified keyed records are not compressed payloads; corrected terminology; protocol choices remain complementary.",
+    "Generated release and security proof language: evidence of one packet versus certification, named checks and rollback, response nonce and same-origin policies retained.",
+    "Wizard: translate current display copy and keep draft-only export behavior, exact profile IDs, machine contract and links; no proof of final reviewed package.",
+    "HMC and charter: preserve PROPOSED, historical scope and English source.",
+    "Authored residuals: closed mandatory status prose, MCP/A2A authority, exact next-recursive-prompt.uai spelling, Talisman redaction and UAIX normative authority. Preserve machine digest copies."
+  ],
+  "approval_scope": "Exact human-facing display rows and 11 demonstrated authored corrections; not full-site or independent approval."
+}

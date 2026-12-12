@@ -1,0 +1,80 @@
+0	Compatibilité des normes	Encaje entre estándares	标准适配
+1	Choisir la couche appropriée	Elegir la capa adecuada	选择合适的层
+2	UAI-1 définit la couche des enregistrements portables et coexiste avec les normes d’exécution, de transport, de traçage et d’erreur.	UAI-1 define la capa de registros portátiles y coexiste con los estándares de ejecución, transporte, trazado y errores.	UAI-1 定义可移植记录层，与运行时、传输、追踪及错误标准并行使用。
+4	Surface	Superficie	接口层
+5	Fonction principale	Función principal	主要职责
+6	Données transportées	Datos que transporta	承载内容
+7	Recommandations UAIX	Orientación de UAIX	UAIX 指引
+9	Échange public portable et enregistrement de preuves	Intercambio público portátil y registro de evidencia	可移植的公开交换与证据记录
+10	Identité, flux de travail, confiance, provenance, intégrité	Identidad, flujo de trabajo, confianza, procedencia, integridad	身份、工作流、信任、来源、完整性
+11	Utiliser pour les messages citables entre systèmes	Usar para mensajes citables entre sistemas	用于可引用的跨系统消息
+13	Sessions d’outils et de ressources applicatives	Sesiones de herramientas y recursos de aplicación	应用工具与资源会话
+14	Utilisation des capacités entre hôte, client et serveur	Uso de capacidades entre anfitrión, cliente y servidor	主机、客户端与服务器之间的能力使用
+15	Utiliser avec UAI-1 pour l’exécution locale des outils	Usar junto con UAI-1 para la ejecución local de herramientas	与 UAI-1 并用以执行本地工具
+17	Découverte d’agents, délégation et flux de tâches	Descubrimiento de agentes, delegación y flujo de tareas	代理发现、委派及任务流程
+18	Coordination d’exécution entre agents	Coordinación de ejecución entre agentes	代理间运行时协调
+19	Utiliser avec UAI-1 pour les mécanismes de tâches	Usar junto con UAI-1 para la mecánica de tareas	与 UAI-1 并用以处理任务机制
+21	Propagation de traces distribuées	Propagación de trazas distribuidas	分布式追踪传播
+22	Identifiants de trace et de parent	Identificadores de traza y de elemento padre	追踪与父级标识符
+23	Transmettre via conversation.traceparent	Transmitir mediante conversation.traceparent	通过 conversation.traceparent 传递
+25	Détails de problèmes HTTP	Detalles de problemas HTTP	HTTP 问题详情
+26	Réponses d’échec d’API typées	Respuestas tipadas de fallo de API	带类型的 API 失败响应
+27	Utiliser avec le registre des erreurs UAIX	Usar con el registro de errores de UAIX	与 UAIX 错误注册表并用
+28	Carte des couches	Mapa de capas	层次图
+29	Articulation des couches publiques UAI-1	Cómo encajan las capas públicas de UAI-1	UAI-1 公开层次的关系
+30	L’enregistrement normatif se situe au-dessus de l’exécution propre à chaque environnement et au-dessous des preuves de version publiées.	El registro normativo se sitúa por encima de la ejecución específica de cada entorno y por debajo de la evidencia de versión publicada.	规范性记录位于特定运行时执行之上、已发布版本证据之下。
+31	Enregistrement public	Registro público	公开记录
+32	Enveloppe et profils UAI-1	Sobre y perfiles de UAI-1	UAI-1 消息信封与配置文件
+33	Champs portables d’identité, de livraison, de confiance, de corps, de provenance, d’intégrité et d’extension.	Campos portátiles de identidad, entrega, confianza, cuerpo, procedencia, integridad y extensión.	可移植的身份、交付、信任、正文、来源、完整性和扩展字段。
+34	Lire la spécification	Leer la especificación	阅读规范
+35	Catalogue lisible par machine	Catálogo legible por máquina	机器可读目录
+36	Découverte, schémas et registre	Descubrimiento, esquemas y registro	发现、模式与注册表
+37	Des enregistrements stables permettent aux clients de résoudre les profils exacts et l’ordre des champs avant l’échange.	Los registros estables permiten a los clientes resolver los perfiles exactos y el orden de campos antes del intercambio.	稳定记录让客户端在交换前解析确切的配置文件及字段顺序。
+38	Ouvrir le catalogue	Abrir el catálogo	打开目录
+39	Couches d’exécution complémentaires	Capas de ejecución complementarias	配套运行时层
+40	MCP, A2A, transport et traçage	MCP, A2A, transporte y trazado	MCP、A2A、传输与追踪
+41	Les couches d’exécution et de coordination continuent d’assurer leurs propres fonctions aux côtés de l’enregistrement portable.	Las capas de ejecución y coordinación siguen cumpliendo sus propias funciones junto al registro portátil.	执行与协调层继续在可移植记录之外各司其职。
+42	Ouvrir les liaisons de transport	Abrir las vinculaciones de transporte	打开传输绑定
+43	Preuves de version	Evidencia de versión	版本证据
+44	Validation et conformité	Validación y conformidad	验证与符合性
+45	Les résultats du validateur, les exemples, les preuves d’implémentation et l’historique des versions délimitent les affirmations de prise en charge.	Los resultados del validador, los ejemplos, la evidencia de implementación y el historial de versiones delimitan las afirmaciones de compatibilidad.	验证器结果、示例、实现证据及版本历史限定支持声明的范围。
+46	Ouvrir le paquet de conformité	Abrir el paquete de conformidad	打开符合性包
+47	Surface opérationnelle	Superficie operativa	操作接口
+48	Transport, confiance, erreurs et conformité	Transporte, confianza, errores y conformidad	传输、信任、错误与符合性
+49	Ces enregistrements explicitent la livraison, la posture de confiance, la sémantique des échecs typés et les affirmations de prise en charge.	Estos registros explicitan la entrega, la postura de confianza, la semántica de fallos tipados y las afirmaciones de compatibilidad.	这些记录明确交付、信任态势、带类型的失败语义和支持声明。
+50	Transport	Transporte	传输
+51	Liaisons publiées	Vinculaciones publicadas	已发布绑定
+54	Ouvrir le JSON de transport	Abrir el JSON de transporte	打开传输 JSON
+55	Confiance	Confianza	信任
+56	Canaux de confiance publiés	Canales de confianza publicados	已发布信任通道
+57	Enregistrements lisibles publiquement via HTTPS, sans établissement préalable d’une confiance bilatérale.	Registros de lectura pública mediante HTTPS sin establecer previamente confianza bilateral.	无需预先建立双边信任即可通过 HTTPS 公开读取的记录。
+58	Échange entre services au sein d’un périmètre de réseau ou de locataire défini.	Intercambio entre servicios dentro de un límite definido de red o de inquilino.	在限定的网络或租户边界内进行的服务间交换。
+59	Échange authentifié au niveau du transport, l’identité du pair étant ancrée à la couche de connexion.	Intercambio autenticado en el transporte, con la identidad de la contraparte anclada en la capa de conexión.	传输层认证交换，对等方身份锚定于连接层。
+60	Une signature au niveau du message ou une référence à une signature détachée accompagne l’enregistrement.	Una firma a nivel de mensaje o una referencia a una firma separada acompaña al registro.	记录附带消息级签名或分离签名引用。
+61	L’expéditeur ou le contexte d’exécution est étayé par un justificatif vérifiable par machine ou une assertion d’identité signée comparable.	El remitente o el contexto de ejecución está respaldado por una credencial verificable por máquina o una aserción de identidad firmada comparable.	发送方或执行上下文由机器可验证凭证或类似的签名身份断言提供支持。
+62	Ouvrir le JSON de confiance	Abrir el JSON de confianza	打开信任 JSON
+63	Conformité	Conformidad	符合性
+64	Échelle des niveaux publiés	Escala de niveles publicada	已发布级别阶梯
+65	L1 Enveloppe de base	L1 Sobre básico	L1 核心消息信封
+66	L2 Validation des profils	L2 Validación de perfiles	L2 配置文件验证
+67	L3 Confiance et intégrité	L3 Confianza e integridad	L3 信任与完整性
+68	L4 Éditeur d’enregistrements publics	L4 Publicador de registros públicos	L4 公开记录发布者
+69	L5 Profils de communication des agents	L5 Perfiles de comunicación de agentes	L5 代理通信配置文件
+70	L6 Délégation fiable avec idempotence et corrélation	L6 Delegación fiable con idempotencia y correlación	L6 具有幂等性与关联性的可靠委派
+71	L7 Négociation de capacités	L7 Negociación de capacidades	L7 能力协商
+72	Ouvrir le JSON de conformité	Abrir el JSON de conformidad	打开符合性 JSON
+73	Erreurs	Errores	错误
+74	Codes d’erreur de message publiés	Códigos de error de mensaje publicados	已发布消息错误代码
+75	Message non valide	Mensaje no válido	消息无效
+76	Profil inconnu	Perfil desconocido	未知配置文件
+77	Capacité non prise en charge	Capacidad no admitida	不支持该能力
+78	Authentification requise	Autenticación requerida	需要认证
+79	Confiance insuffisante	Confianza insuficiente	信任不足
+80	Tâche introuvable	Tarea no encontrada	未找到任务
+81	Tâche expirée	Tarea caducada	任务已过期
+82	Violation de la fenêtre anti-rejeu	Infracción de la ventana antirrepetición	违反防重放时间窗口
+83	Limite de débit atteinte	Límite de tasa alcanzado	达到速率限制
+84	Service amont indisponible	Servicio ascendente no disponible	上游服务不可用
+85	Échec de conformité	Fallo de conformidad	符合性检查失败
+86	Idempotence requise	Idempotencia requerida	需要幂等性
+87	Ouvrir le registre des erreurs JSON	Abrir el registro de errores JSON	打开错误注册表 JSON

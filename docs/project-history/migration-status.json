@@ -1,0 +1,72 @@
+{
+  "requested_backend": "docs-folder",
+  "effective_backend": "AIWikis (prior routing preserved)",
+  "migration_status": "partial: public GitHub chronology captured; wiki corpus not retrieved; cutover blocked",
+  "repository": "https://github.com/MichaelKappel/UAIX.org",
+  "observed_main_commit": "271ddd9a81a3c266fe6590c12032dc457578c6ce",
+  "recursive_tree_entries": 2715,
+  "recursive_tree_truncated": false,
+  "remote_release_versions": {
+    "base_package_version": "4.51.0",
+    "application_version": "3.198.0",
+    "deployment_version": "2026.12.06.52"
+  },
+  "remote_release_source": "https://github.com/MichaelKappel/UAIX.org/blob/271ddd9a81a3c266fe6590c12032dc457578c6ce/uaix-release.json",
+  "source_access": {
+    "repository": "accessible public main; eight commits retrieved",
+    "external_AIWikis": "repository lookup returned 404; installed repository search returned no match; not proof of absence",
+    "github_wiki": "connector rejects wiki URL; public web retrieval failed; local git network DNS unavailable",
+    "native_report_corpus": "not in local archive or accessible main tree"
+  },
+  "unresolved_declared_pointers": [
+    {
+      "id": "uaix-native-report-corpus",
+      "original_path": "../docs/architecture-update/reports/index.json",
+      "expected_hash": "sha256:61aaa0a6031ba7fcf0d75000ae27a70c87963accf10a76baccc391146fe97c2d",
+      "status": "blocked: source not accessible; no bytes copied"
+    },
+    {
+      "id": "uaix-architecture-preservation",
+      "original_path": "../../AIWikis/raw/uaix/reports/2026-09-08-architecture-update/preservation.json",
+      "expected_hash": "sha256:a627a5ea245cb4ad07afaeb1bb91be2337520a313b5a929b0368208d5218d6dc",
+      "status": "blocked: source not accessible; no bytes copied"
+    },
+    {
+      "id": "uaix-architecture-review",
+      "original_path": "../../AIWikis/wiki/sources/uaix-architecture-update-2026-09-08.md",
+      "expected_hash": "sha256:8ff98979a13baddd054e4d6e1628d39a9800f4136888b9f24caeeef8ea73ee3b",
+      "status": "blocked: source not accessible; no bytes copied"
+    },
+    {
+      "id": "uaix-matm-review",
+      "original_path": "../../AIWikis/wiki/sources/uaix-matm-intake-2026-09-08.md",
+      "expected_hash": "sha256:fc286e92a9932d221b6fa29d2802d024feb826a459d0e12a64fb2e2784096813",
+      "status": "blocked: source not accessible; no bytes copied"
+    },
+    {
+      "id": "uaix-preserved-memory",
+      "original_path": "../../AIWikis/raw/uaix/reports/2026-09-08-matm-intake/preservation.json",
+      "expected_hash": "sha256:05876b2006c1b4f4845531b7dc9d48979b980f379a5110b084203fe501996081",
+      "status": "blocked: source not accessible; no bytes copied"
+    },
+    {
+      "id": "uaix-prior-pointer-audit",
+      "original_path": "../../AIWikis/raw/uaix/reports/2026-09-08-matm-intake/pointer-audit.json",
+      "expected_hash": "sha256:d34a478f00b7d4bd72f7dc8ae631b44ec7220cf61bfd250883208ff374ca42f7",
+      "status": "blocked: source not accessible; no bytes copied"
+    },
+    {
+      "id": "uaix-hmc-1-implementation",
+      "original_path": "../../AIWikis/raw/uaix/reports/2026-11-05-hmc-1/report.md",
+      "expected_hash": "sha256:01c361d60138434eee79c39f9993bf5d8d2c6582aaab0522e4a2616c1cbac39c",
+      "status": "blocked: source not accessible; no bytes copied"
+    }
+  ],
+  "local_imports": [
+    {
+      "path": "github-commits.json",
+      "sha256": "0b340de98a80f5bdf72e1639ac897cf6f6d0e87ef4e043d25b7a2049c97e26c0"
+    }
+  ],
+  "publication_policy": "Private working snapshot; public repository access does not authorize publishing private historical memory. Review confidentiality, credentials, licensing and destination visibility before any GitHub write."
+}

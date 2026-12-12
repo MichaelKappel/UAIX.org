@@ -12,6 +12,7 @@ use Uaix\Infrastructure\View\PageRenderer;
 /** @var Locale $locale */
 /** @var callable(string): string $url */
 /** @var callable(mixed): string $escape */
+/** @var callable(string): string $t */
 
 $labels = PageRenderer::documentLabels($locale->tag);
 $documentPath = $url($record->path);
@@ -23,7 +24,7 @@ $prepared = PageRenderer::prepareDocumentContent(
     $labels
 );
 $headings = $prepared['headings'];
-$breadcrumbs = PageRenderer::documentBreadcrumbs($record->path, $content->title, $labels);
+$breadcrumbs = PageRenderer::documentBreadcrumbs($record->path, $content->title, $labels, $record->parentPath);
 $sectionLabel = isset($breadcrumbs[1]) ? $breadcrumbs[1]['label'] : $content->title;
 $sectionHeadings = array_values(
     array_filter(
@@ -46,17 +47,24 @@ if ($isProposal) {
     $labels['public_standards_page'] = 'PROPOSED';
     $labels['status_detail'] = $content->excerpt;
     if ($isHmcDraft) {
-        $labels['public_standards_page'] = 'Proposed Draft — Public Review';
-        $labels['canonical_record'] = 'HMC-1 Draft ' . (string) ($record->metadata['draft_version'] ?? '');
+        // Localize display labels only; the metadata's proposal state and version remain exact.
+        [$proposalLabel, $draftLabel] = match ($locale->tag) {
+            'fr-FR' => ['Projet proposé — examen public', 'HMC-1, projet '],
+            'es-ES' => ['Borrador propuesto — revisión pública', 'HMC-1, borrador '],
+            'zh-CN' => ['提议草案 — 公众审查', 'HMC-1 草案 '],
+            default => ['Proposed Draft — Public Review', 'HMC-1 Draft '],
+        };
+        $labels['public_standards_page'] = $proposalLabel;
+        $labels['canonical_record'] = $draftLabel . (string) ($record->metadata['draft_version'] ?? '');
     }
     if ($isCharterDraft) {
-        $labels['public_standards_page'] = 'Proposed Draft — Public Review';
-        $labels['canonical_record'] = 'Charter Draft v0.2';
+        $labels['public_standards_page'] = $t('Proposed Draft — Public Review');
+        $labels['canonical_record'] = $t('Charter Draft v0.2');
     }
 }
 if (($record->metadata['historical'] ?? false) === true) {
-    $labels['public_standards_page'] = 'Historical draft';
-    $labels['canonical_record'] = 'Historical record — superseded';
+    $labels['public_standards_page'] = $t('Historical draft');
+    $labels['canonical_record'] = $t('Historical record — superseded');
     $labels['status_detail'] = $content->excerpt;
 }
 ?>

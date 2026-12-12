@@ -1,0 +1,235 @@
+PASS equal locale dictionary key sets
+PASS memory-setup-contract.json canonical bytes unchanged
+PASS assets/project-types/project-types.json canonical bytes unchanged
+PASS assets/project-types/role-options.json canonical bytes unchanged
+PASS assets/project-types/role-guidance-seeds.json canonical bytes unchanged
+PASS .uaix-runtime/data/api/prebuilt/ai-memory-package-wizard.setup-options.json canonical bytes unchanged
+PASS en-US Builder 42 type labels and IDs
+PASS en-US Builder eight group labels
+PASS en-US Wizard 42 type labels and IDs
+PASS en-US Wizard eight group labels
+PASS en-US 36 role labels and IDs
+PASS en-US Builder role projection only changes label, all authority fields unchanged
+PASS en-US Wizard role projection only changes label, all authority fields unchanged
+PASS en-US operation create localized label and description
+PASS en-US operation add-agent-type localized label and description
+PASS en-US operation add-project-type localized label and description
+PASS en-US operation update localized label and description
+PASS en-US operation restore-from-handoff localized label and description
+PASS en-US operation reinforce-and-clean-for-pre-handoff localized label and description
+PASS en-US memory none localized label and description
+PASS en-US memory docs-folder localized label and description
+PASS en-US memory project-wiki localized label and description
+PASS en-US memory llmwiki-llmwikis localized label and description
+PASS en-US memory matm-memoryendpoints localized label and description
+PASS en-US memory matm localized label and description
+PASS en-US feature file-handoff localized description
+PASS en-US feature multi-agent localized description
+PASS en-US feature advanced-persona localized description
+PASS en-US feature persona-safety-overlay localized description
+PASS en-US feature loops localized description
+PASS en-US draft-only UI preserved
+PASS en-US validator submit translation
+PASS en-US localized search placeholder
+PASS en-US localized language switch label
+PASS zh-CN Builder 42 type labels and IDs
+PASS zh-CN Builder eight group labels
+PASS zh-CN Wizard 42 type labels and IDs
+PASS zh-CN Wizard eight group labels
+PASS zh-CN 36 role labels and IDs
+PASS zh-CN Builder role projection only changes label, all authority fields unchanged
+PASS zh-CN Wizard role projection only changes label, all authority fields unchanged
+PASS zh-CN operation create localized label and description
+PASS zh-CN operation add-agent-type localized label and description
+PASS zh-CN operation add-project-type localized label and description
+PASS zh-CN operation update localized label and description
+PASS zh-CN operation restore-from-handoff localized label and description
+PASS zh-CN operation reinforce-and-clean-for-pre-handoff localized label and description
+PASS zh-CN memory none localized label and description
+PASS zh-CN memory docs-folder localized label and description
+PASS zh-CN memory project-wiki localized label and description
+PASS zh-CN memory llmwiki-llmwikis localized label and description
+PASS zh-CN memory matm-memoryendpoints localized label and description
+PASS zh-CN memory matm localized label and description
+PASS zh-CN feature file-handoff localized description
+PASS zh-CN feature multi-agent localized description
+PASS zh-CN feature advanced-persona localized description
+PASS zh-CN feature persona-safety-overlay localized description
+PASS zh-CN feature loops localized description
+PASS zh-CN draft-only UI preserved
+PASS zh-CN validator submit translation
+PASS zh-CN localized search placeholder
+PASS zh-CN localized language switch label
+PASS fr-FR Builder 42 type labels and IDs
+PASS fr-FR Builder eight group labels
+PASS fr-FR Wizard 42 type labels and IDs
+PASS fr-FR Wizard eight group labels
+PASS fr-FR 36 role labels and IDs
+PASS fr-FR Builder role projection only changes label, all authority fields unchanged
+PASS fr-FR Wizard role projection only changes label, all authority fields unchanged
+PASS fr-FR operation create localized label and description
+PASS fr-FR operation add-agent-type localized label and description
+PASS fr-FR operation add-project-type localized label and description
+PASS fr-FR operation update localized label and description
+PASS fr-FR operation restore-from-handoff localized label and description
+PASS fr-FR operation reinforce-and-clean-for-pre-handoff localized label and description
+PASS fr-FR memory none localized label and description
+PASS fr-FR memory docs-folder localized label and description
+PASS fr-FR memory project-wiki localized label and description
+PASS fr-FR memory llmwiki-llmwikis localized label and description
+PASS fr-FR memory matm-memoryendpoints localized label and description
+PASS fr-FR memory matm localized label and description
+PASS fr-FR feature file-handoff localized description
+PASS fr-FR feature multi-agent localized description
+PASS fr-FR feature advanced-persona localized description
+PASS fr-FR feature persona-safety-overlay localized description
+PASS fr-FR feature loops localized description
+PASS fr-FR draft-only UI preserved
+PASS fr-FR validator submit translation
+PASS fr-FR localized search placeholder
+PASS fr-FR localized language switch label
+PASS es-ES Builder 42 type labels and IDs
+PASS es-ES Builder eight group labels
+PASS es-ES Wizard 42 type labels and IDs
+PASS es-ES Wizard eight group labels
+PASS es-ES 36 role labels and IDs
+PASS es-ES Builder role projection only changes label, all authority fields unchanged
+PASS es-ES Wizard role projection only changes label, all authority fields unchanged
+PASS es-ES operation create localized label and description
+PASS es-ES operation add-agent-type localized label and description
+PASS es-ES operation add-project-type localized label and description
+PASS es-ES operation update localized label and description
+PASS es-ES operation restore-from-handoff localized label and description
+PASS es-ES operation reinforce-and-clean-for-pre-handoff localized label and description
+PASS es-ES memory none localized label and description
+PASS es-ES memory docs-folder localized label and description
+PASS es-ES memory project-wiki localized label and description
+PASS es-ES memory llmwiki-llmwikis localized label and description
+PASS es-ES memory matm-memoryendpoints localized label and description
+PASS es-ES memory matm localized label and description
+PASS es-ES feature file-handoff localized description
+PASS es-ES feature multi-agent localized description
+PASS es-ES feature advanced-persona localized description
+PASS es-ES feature persona-safety-overlay localized description
+PASS es-ES feature loops localized description
+PASS es-ES draft-only UI preserved
+PASS es-ES validator submit translation
+PASS es-ES localized search placeholder
+PASS es-ES localized language switch label
+PASS 872 local routes UTF8 language canonical switcher notice noindex and known corruption
+PASS ('reviewed/indexable hreflang reciprocity', [])
+PASS en-US operation=create unchanged machine selection and expected validity
+PASS en-US operation=create exact public query preserved in no-JS links
+PASS en-US operation=create&project=software,documentation&code=yes&multi-agent=1&role=software.developer&loops=0&visibility=private unchanged machine selection and expected validity
+PASS en-US operation=create&project=software,documentation&code=yes&multi-agent=1&role=software.developer&loops=0&visibility=private exact public query preserved in no-JS links
+PASS en-US operation=add-agent-type&role=software.qa unchanged machine selection and expected validity
+PASS en-US operation=add-agent-type&role=software.qa exact public query preserved in no-JS links
+PASS en-US operation=add-project-type&project=documentation unchanged machine selection and expected validity
+PASS en-US operation=add-project-type&project=documentation exact public query preserved in no-JS links
+PASS en-US operation=update unchanged machine selection and expected validity
+PASS en-US operation=update exact public query preserved in no-JS links
+PASS en-US operation=update&memory=none&loops=0&visibility=mixed unchanged machine selection and expected validity
+PASS en-US operation=update&memory=none&loops=0&visibility=mixed exact public query preserved in no-JS links
+PASS en-US operation=update&project-add=software,documentation&primary=software unchanged machine selection and expected validity
+PASS en-US operation=update&project-add=software,documentation&primary=software exact public query preserved in no-JS links
+PASS en-US operation=restore-from-handoff unchanged machine selection and expected validity
+PASS en-US operation=restore-from-handoff exact public query preserved in no-JS links
+PASS en-US operation=reinforce-and-clean-for-pre-handoff unchanged machine selection and expected validity
+PASS en-US operation=reinforce-and-clean-for-pre-handoff exact public query preserved in no-JS links
+PASS en-US operation=update&persona-safety-overlay=1&advanced-persona=0 unchanged machine selection and expected validity
+PASS en-US operation=update&persona-safety-overlay=1&advanced-persona=0 exact public query preserved in no-JS links
+PASS en-US operation=update&project=software&project-add=documentation unchanged machine selection and expected validity
+PASS en-US operation=update&project=software&project-add=documentation exact public query preserved in no-JS links
+PASS en-US operation=update&loops=1&loops=0 unchanged machine selection and expected validity
+PASS en-US operation=update&loops=1&loops=0 exact public query preserved in no-JS links
+PASS en-US operation=create&project%5B%5D=software unchanged machine selection and expected validity
+PASS en-US operation=create&project%5B%5D=software unsupported query not copied by no-JS links
+PASS en-US operation=update&private-note=local unchanged machine selection and expected validity
+PASS en-US operation=update&private-note=local unsupported query not copied by no-JS links
+PASS zh-CN operation=create unchanged machine selection and expected validity
+PASS zh-CN operation=create exact public query preserved in no-JS links
+PASS zh-CN operation=create&project=software,documentation&code=yes&multi-agent=1&role=software.developer&loops=0&visibility=private unchanged machine selection and expected validity
+PASS zh-CN operation=create&project=software,documentation&code=yes&multi-agent=1&role=software.developer&loops=0&visibility=private exact public query preserved in no-JS links
+PASS zh-CN operation=add-agent-type&role=software.qa unchanged machine selection and expected validity
+PASS zh-CN operation=add-agent-type&role=software.qa exact public query preserved in no-JS links
+PASS zh-CN operation=add-project-type&project=documentation unchanged machine selection and expected validity
+PASS zh-CN operation=add-project-type&project=documentation exact public query preserved in no-JS links
+PASS zh-CN operation=update unchanged machine selection and expected validity
+PASS zh-CN operation=update exact public query preserved in no-JS links
+PASS zh-CN operation=update&memory=none&loops=0&visibility=mixed unchanged machine selection and expected validity
+PASS zh-CN operation=update&memory=none&loops=0&visibility=mixed exact public query preserved in no-JS links
+PASS zh-CN operation=update&project-add=software,documentation&primary=software unchanged machine selection and expected validity
+PASS zh-CN operation=update&project-add=software,documentation&primary=software exact public query preserved in no-JS links
+PASS zh-CN operation=restore-from-handoff unchanged machine selection and expected validity
+PASS zh-CN operation=restore-from-handoff exact public query preserved in no-JS links
+PASS zh-CN operation=reinforce-and-clean-for-pre-handoff unchanged machine selection and expected validity
+PASS zh-CN operation=reinforce-and-clean-for-pre-handoff exact public query preserved in no-JS links
+PASS zh-CN operation=update&persona-safety-overlay=1&advanced-persona=0 unchanged machine selection and expected validity
+PASS zh-CN operation=update&persona-safety-overlay=1&advanced-persona=0 exact public query preserved in no-JS links
+PASS zh-CN operation=update&project=software&project-add=documentation unchanged machine selection and expected validity
+PASS zh-CN operation=update&project=software&project-add=documentation exact public query preserved in no-JS links
+PASS zh-CN operation=update&loops=1&loops=0 unchanged machine selection and expected validity
+PASS zh-CN operation=update&loops=1&loops=0 exact public query preserved in no-JS links
+PASS zh-CN operation=create&project%5B%5D=software unchanged machine selection and expected validity
+PASS zh-CN operation=create&project%5B%5D=software unsupported query not copied by no-JS links
+PASS zh-CN operation=update&private-note=local unchanged machine selection and expected validity
+PASS zh-CN operation=update&private-note=local unsupported query not copied by no-JS links
+PASS fr-FR operation=create unchanged machine selection and expected validity
+PASS fr-FR operation=create exact public query preserved in no-JS links
+PASS fr-FR operation=create&project=software,documentation&code=yes&multi-agent=1&role=software.developer&loops=0&visibility=private unchanged machine selection and expected validity
+PASS fr-FR operation=create&project=software,documentation&code=yes&multi-agent=1&role=software.developer&loops=0&visibility=private exact public query preserved in no-JS links
+PASS fr-FR operation=add-agent-type&role=software.qa unchanged machine selection and expected validity
+PASS fr-FR operation=add-agent-type&role=software.qa exact public query preserved in no-JS links
+PASS fr-FR operation=add-project-type&project=documentation unchanged machine selection and expected validity
+PASS fr-FR operation=add-project-type&project=documentation exact public query preserved in no-JS links
+PASS fr-FR operation=update unchanged machine selection and expected validity
+PASS fr-FR operation=update exact public query preserved in no-JS links
+PASS fr-FR operation=update&memory=none&loops=0&visibility=mixed unchanged machine selection and expected validity
+PASS fr-FR operation=update&memory=none&loops=0&visibility=mixed exact public query preserved in no-JS links
+PASS fr-FR operation=update&project-add=software,documentation&primary=software unchanged machine selection and expected validity
+PASS fr-FR operation=update&project-add=software,documentation&primary=software exact public query preserved in no-JS links
+PASS fr-FR operation=restore-from-handoff unchanged machine selection and expected validity
+PASS fr-FR operation=restore-from-handoff exact public query preserved in no-JS links
+PASS fr-FR operation=reinforce-and-clean-for-pre-handoff unchanged machine selection and expected validity
+PASS fr-FR operation=reinforce-and-clean-for-pre-handoff exact public query preserved in no-JS links
+PASS fr-FR operation=update&persona-safety-overlay=1&advanced-persona=0 unchanged machine selection and expected validity
+PASS fr-FR operation=update&persona-safety-overlay=1&advanced-persona=0 exact public query preserved in no-JS links
+PASS fr-FR operation=update&project=software&project-add=documentation unchanged machine selection and expected validity
+PASS fr-FR operation=update&project=software&project-add=documentation exact public query preserved in no-JS links
+PASS fr-FR operation=update&loops=1&loops=0 unchanged machine selection and expected validity
+PASS fr-FR operation=update&loops=1&loops=0 exact public query preserved in no-JS links
+PASS fr-FR operation=create&project%5B%5D=software unchanged machine selection and expected validity
+PASS fr-FR operation=create&project%5B%5D=software unsupported query not copied by no-JS links
+PASS fr-FR operation=update&private-note=local unchanged machine selection and expected validity
+PASS fr-FR operation=update&private-note=local unsupported query not copied by no-JS links
+PASS es-ES operation=create unchanged machine selection and expected validity
+PASS es-ES operation=create exact public query preserved in no-JS links
+PASS es-ES operation=create&project=software,documentation&code=yes&multi-agent=1&role=software.developer&loops=0&visibility=private unchanged machine selection and expected validity
+PASS es-ES operation=create&project=software,documentation&code=yes&multi-agent=1&role=software.developer&loops=0&visibility=private exact public query preserved in no-JS links
+PASS es-ES operation=add-agent-type&role=software.qa unchanged machine selection and expected validity
+PASS es-ES operation=add-agent-type&role=software.qa exact public query preserved in no-JS links
+PASS es-ES operation=add-project-type&project=documentation unchanged machine selection and expected validity
+PASS es-ES operation=add-project-type&project=documentation exact public query preserved in no-JS links
+PASS es-ES operation=update unchanged machine selection and expected validity
+PASS es-ES operation=update exact public query preserved in no-JS links
+PASS es-ES operation=update&memory=none&loops=0&visibility=mixed unchanged machine selection and expected validity
+PASS es-ES operation=update&memory=none&loops=0&visibility=mixed exact public query preserved in no-JS links
+PASS es-ES operation=update&project-add=software,documentation&primary=software unchanged machine selection and expected validity
+PASS es-ES operation=update&project-add=software,documentation&primary=software exact public query preserved in no-JS links
+PASS es-ES operation=restore-from-handoff unchanged machine selection and expected validity
+PASS es-ES operation=restore-from-handoff exact public query preserved in no-JS links
+PASS es-ES operation=reinforce-and-clean-for-pre-handoff unchanged machine selection and expected validity
+PASS es-ES operation=reinforce-and-clean-for-pre-handoff exact public query preserved in no-JS links
+PASS es-ES operation=update&persona-safety-overlay=1&advanced-persona=0 unchanged machine selection and expected validity
+PASS es-ES operation=update&persona-safety-overlay=1&advanced-persona=0 exact public query preserved in no-JS links
+PASS es-ES operation=update&project=software&project-add=documentation unchanged machine selection and expected validity
+PASS es-ES operation=update&project=software&project-add=documentation exact public query preserved in no-JS links
+PASS es-ES operation=update&loops=1&loops=0 unchanged machine selection and expected validity
+PASS es-ES operation=update&loops=1&loops=0 exact public query preserved in no-JS links
+PASS es-ES operation=create&project%5B%5D=software unchanged machine selection and expected validity
+PASS es-ES operation=create&project%5B%5D=software unsupported query not copied by no-JS links
+PASS es-ES operation=update&private-note=local unchanged machine selection and expected validity
+PASS es-ES operation=update&private-note=local unsupported query not copied by no-JS links
+PASS 12 approved routes, 3 supplemental ledger entries; all other existing ledger entries unchanged
+PASS 24 actual resolver calls match parent exactly (response equality, not universal runtime acceptance)
+TOTAL 234

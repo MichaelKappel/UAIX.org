@@ -1,0 +1,57 @@
+PASS technical reference source
+PASS served technical reference matches source
+PASS {'mode': 'update', 'locale': 'en-us'} resolver
+PASS {'mode': 'update', 'locale': 'en-us'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'en-us', 'memory': 'none'} resolver
+PASS {'mode': 'update', 'locale': 'en-us', 'memory': 'none'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'en-us', 'features': {'loops': False}} resolver
+PASS {'mode': 'update', 'locale': 'en-us', 'features': {'loops': False}} SSR URL parity
+PASS {'mode': 'update', 'locale': 'en-us', 'visibility': 'mixed'} resolver
+PASS {'mode': 'update', 'locale': 'en-us', 'visibility': 'mixed'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'en-us', 'visibility': 'private', 'memory': 'docs-folder', 'features': {'file-handoff': True}} resolver
+PASS {'mode': 'update', 'locale': 'en-us', 'visibility': 'private', 'memory': 'docs-folder', 'features': {'file-handoff': True}} SSR URL parity
+PASS {'mode': 'create', 'locale': 'en-us'} Create defaults
+PASS {'mode': 'update', 'locale': 'zh-cn'} resolver
+PASS {'mode': 'update', 'locale': 'zh-cn'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'zh-cn', 'memory': 'none'} resolver
+PASS {'mode': 'update', 'locale': 'zh-cn', 'memory': 'none'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'zh-cn', 'features': {'loops': False}} resolver
+PASS {'mode': 'update', 'locale': 'zh-cn', 'features': {'loops': False}} SSR URL parity
+PASS {'mode': 'update', 'locale': 'zh-cn', 'visibility': 'mixed'} resolver
+PASS {'mode': 'update', 'locale': 'zh-cn', 'visibility': 'mixed'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'zh-cn', 'visibility': 'private', 'memory': 'docs-folder', 'features': {'file-handoff': True}} resolver
+PASS {'mode': 'update', 'locale': 'zh-cn', 'visibility': 'private', 'memory': 'docs-folder', 'features': {'file-handoff': True}} SSR URL parity
+PASS {'mode': 'create', 'locale': 'zh-cn'} Create defaults
+PASS {'mode': 'update', 'locale': 'fr-fr'} resolver
+PASS {'mode': 'update', 'locale': 'fr-fr'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'fr-fr', 'memory': 'none'} resolver
+PASS {'mode': 'update', 'locale': 'fr-fr', 'memory': 'none'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'fr-fr', 'features': {'loops': False}} resolver
+PASS {'mode': 'update', 'locale': 'fr-fr', 'features': {'loops': False}} SSR URL parity
+PASS {'mode': 'update', 'locale': 'fr-fr', 'visibility': 'mixed'} resolver
+PASS {'mode': 'update', 'locale': 'fr-fr', 'visibility': 'mixed'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'fr-fr', 'visibility': 'private', 'memory': 'docs-folder', 'features': {'file-handoff': True}} resolver
+PASS {'mode': 'update', 'locale': 'fr-fr', 'visibility': 'private', 'memory': 'docs-folder', 'features': {'file-handoff': True}} SSR URL parity
+PASS {'mode': 'create', 'locale': 'fr-fr'} Create defaults
+PASS {'mode': 'update', 'locale': 'es-es'} resolver
+PASS {'mode': 'update', 'locale': 'es-es'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'es-es', 'memory': 'none'} resolver
+PASS {'mode': 'update', 'locale': 'es-es', 'memory': 'none'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'es-es', 'features': {'loops': False}} resolver
+PASS {'mode': 'update', 'locale': 'es-es', 'features': {'loops': False}} SSR URL parity
+PASS {'mode': 'update', 'locale': 'es-es', 'visibility': 'mixed'} resolver
+PASS {'mode': 'update', 'locale': 'es-es', 'visibility': 'mixed'} SSR URL parity
+PASS {'mode': 'update', 'locale': 'es-es', 'visibility': 'private', 'memory': 'docs-folder', 'features': {'file-handoff': True}} resolver
+PASS {'mode': 'update', 'locale': 'es-es', 'visibility': 'private', 'memory': 'docs-folder', 'features': {'file-handoff': True}} SSR URL parity
+PASS {'mode': 'create', 'locale': 'es-es'} Create defaults
+PASS GET restricted /.uai/system-profile.uai
+PASS HEAD restricted /.uai/system-profile.uai
+PASS GET restricted /agent-file-handoff/Improvement/
+PASS HEAD restricted /agent-file-handoff/Improvement/
+PASS GET restricted /docs/project-history/research-2026-12-09/report-index.json
+PASS HEAD restricted /docs/project-history/research-2026-12-09/report-index.json
+PASS en-us hydrated sparse Update no added defaults
+PASS zh-cn hydrated sparse Update no added defaults
+PASS fr-fr hydrated sparse Update no added defaults
+PASS es-es hydrated sparse Update no added defaults
+TOTAL 56

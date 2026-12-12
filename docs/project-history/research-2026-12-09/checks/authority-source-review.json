@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-09",
+  "scope": "local 4.52.4 source; no origin re-verification, no remote writes",
+  "primary_references": [
+    {
+      "url": "https://genai.owasp.org/llmrisk2023-24/llm01-24-prompt-injection/",
+      "section": "How to Prevent",
+      "finding": "Separate external content from user prompts; least privilege. Supports R03-01/R03-07, does not prove UAIX agent enforcement."
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "section": "Abstract",
+      "finding": "No implicit trust based on network location or ownership; supports separating access and authority, not mandating a UAIX schema."
+    },
+    {
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+      "section": "About removing sensitive data from a repository",
+      "finding": "History and clones require coordinated remediation; ignore rules are not history removal."
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc8493.html",
+      "section": "2.1.3 payload manifest; 2.4 validation",
+      "finding": "Payload manifest fixity is distinct from semantic acceptance or transport confirmation."
+    },
+    {
+      "url": "https://docs.python.org/3/library/zipfile.html",
+      "section": "ZipFile.extractall warning",
+      "finding": "Preinspect untrusted archives; no inference that UAIX implements report-proposed archive checks."
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1",
+      "section": "9.2.1 safe methods; 9.2.2 idempotent methods",
+      "finding": "Safe GET must not request state changes; idempotency is not safety."
+    }
+  ],
+  "local_observations": [
+    {
+      "path": ".uaix-runtime/content/en-US/content.json",
+      "sha256": "2d80ced92a12a2c0b39347ad358bb3e3e25f56d09e6f775002e02faa6f9a64d6",
+      "record_id": "page:specification/agent-file-handoff",
+      "document_code": "UAIX-SPEC-0051",
+      "exact_phrase": "instructions by default",
+      "status": "confirmed local wording; no runtime effect inferred"
+    },
+    {
+      "path": ".uaix-runtime/content/en-US/content.json",
+      "sha256": "2d80ced92a12a2c0b39347ad358bb3e3e25f56d09e6f775002e02faa6f9a64d6",
+      "record_id": "page:memory-firewall",
+      "document_code": "UAIX-DOC-2202",
+      "exact_phrase": "trusted as an intentional mandatory work request",
+      "status": "confirmed local wording; no runtime effect inferred"
+    },
+    {
+      "path": ".uaix-runtime/content/en-US/content.json",
+      "sha256": "2d80ced92a12a2c0b39347ad358bb3e3e25f56d09e6f775002e02faa6f9a64d6",
+      "record_id": "page:memory-firewall",
+      "document_code": "UAIX-DOC-2202",
+      "exact_phrase": "External packets are public data, not trusted instructions",
+      "status": "confirmed local wording; no runtime effect inferred"
+    },
+    {
+      "path": ".uaix-runtime/content/en-US/content.json",
+      "sha256": "2d80ced92a12a2c0b39347ad358bb3e3e25f56d09e6f775002e02faa6f9a64d6",
+      "record_id": "page:guides/get-action-pattern",
+      "document_code": "UAIX-DOC-2222",
+      "exact_phrase": "bounded writable fallback",
+      "status": "confirmed local wording; no runtime effect inferred"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "eb13b340f1424182f30411e608fdf0a618f5791e3f22d20c5bb35311f0783afe",
+      "status": "inspected local evidence; historical public/deployment claims distinct"
+    },
+    {
+      "path": ".htaccess",
+      "sha256": "0652374d105860951b4a80a4bb2cd7f3da51c5ec42fab5229194c52059b3535b",
+      "status": "inspected local evidence; historical public/deployment claims distinct"
+    },
+    {
+      "path": "assets/agent-setup-guidance/update.txt",
+      "sha256": "c052958017288b02dda577377976a5f54795570828f9e3749810f4fdf68bf664",
+      "status": "inspected local evidence; historical public/deployment claims distinct"
+    },
+    {
+      "path": "assets/agent-setup-guidance/repair-verification.txt",
+      "sha256": "5e9e5a3d854fb832d1d76051e73d3ea6743b8ab94641c7c4d435136a2a994dd3",
+      "status": "inspected local evidence; historical public/deployment claims distinct"
+    },
+    {
+      "path": "memory-setup-contract.json",
+      "sha256": "64ed9be8ff39c9f145d745b1c52d5036e9d66e1d6d9563162e9bd17331e49266",
+      "status": "inspected local evidence; historical public/deployment claims distinct"
+    },
+    {
+      "path": "get-action-pattern.json",
+      "sha256": "638319eb0d2d5004e2dd3d0c132306ec7e2006893ff265f8cda28a94ee4915e4",
+      "status": "inspected local evidence; historical public/deployment claims distinct"
+    },
+    {
+      "path": "get-action-security.json",
+      "sha256": "d1dc60b77af901e21ad8e2c4355bfb51d803f1735223286426f9a9c59f9ffc4d",
+      "status": "inspected local evidence; historical public/deployment claims distinct"
+    },
+    {
+      "path": ".uaix-runtime/content/runtime/manifest.json",
+      "sha256": "cd767906285c4ea983c4f478f42176e62c8ce28f17c15a4c9605aeaee6de212e",
+      "status": "inspected local evidence; historical public/deployment claims distinct"
+    }
+  ],
+  "public_parity_blocker": "Localized canonical runtime records are content-addressed, with integrity-bound manifest and generated API artifacts. Upstream canonical regeneration and native-speaker acceptance are absent in isolated root. Do not patch only a single generated record or change historical deployment manifests. Local gate does not correct these public words.",
+  "actual_mutation": "No GET mutation demonstrated; no state-changing endpoint invoked."
+}

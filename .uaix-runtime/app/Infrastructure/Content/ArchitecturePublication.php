@@ -73,7 +73,7 @@ final class ArchitecturePublication
             'type' => 'page', 'path' => self::PATH, 'canonical_path' => self::PATH,
             'parent_path' => 'specification', 'slug' => 'architecture-proposals',
             'title' => $this->text($this->data, 'title'),
-            'excerpt' => $this->text($this->data, 'summary'), 'html' => $this->englishHtml(),
+            'excerpt' => $this->text($this->data, 'summary'), 'html' => $this->publicationHtml(static fn (string $text): string => $text, 'en'),
             'metadata' => ['publication_status' => 'PROPOSED', 'native_locale_summaries' => $localized],
         ]);
     }
@@ -93,32 +93,69 @@ final class ArchitecturePublication
             . Escaper::html($this->text($copy, 'machine')) . '</a></p></section>';
     }
 
-    private function englishHtml(): string
+    /**
+     * Display-only full reading aid. Exact canonical source keys are required for the whole
+     * publication; a changed or missing source segment falls back to the existing summary.
+     * The native summary metadata still governs noindex and alternate eligibility.
+     * @param array<string, mixed> $sourceText
+     * @return array{title: string, excerpt: string, html: string, notice: string}|null
+     */
+    public function readingAid(string $locale, array $sourceText): ?array
     {
-        $html = '<div class="uaix-architecture-proposal" data-proposal-status="PROPOSED" lang="en">'
+        if (!in_array($locale, ['zh-CN', 'fr-FR', 'es-ES'], true)) {
+            return null;
+        }
+        $complete = true;
+        $translate = static function (string $source) use ($sourceText, &$complete): string {
+            $value = $sourceText[$source] ?? null;
+            if (!is_string($value) || trim($value) === '' || ($value === $source && $source !== 'Document')) {
+                $complete = false;
+                return $source;
+            }
+            return $value;
+        };
+        $title = $translate($this->text($this->data, 'title'));
+        $excerpt = $translate($this->text($this->data, 'summary'));
+        $notice = $translate('The English proposal remains the source for normative interpretation. '
+            . 'This full reading aid does not constitute an adopted standard, an independent translation approval or interoperability evidence.');
+        $body = $this->publicationHtml($translate, $locale);
+        if (!$complete) {
+            return null;
+        }
+        $source = '<p class="uaix-localized-authority-note" role="note">' . Escaper::html($notice)
+            . ' <a href="/en-us/' . self::PATH . '/" hreflang="en">'
+            . Escaper::html($this->text($this->copy($locale), 'link')) . '</a></p>';
+        return ['title' => $title, 'excerpt' => $excerpt, 'html' => $source . $body, 'notice' => $notice];
+    }
+
+    /** @param callable(string): string $translate */
+    private function publicationHtml(callable $translate, string $lang): string
+    {
+        $html = '<div class="uaix-architecture-proposal" data-proposal-status="PROPOSED" lang="'
+            . Escaper::attribute($lang) . '">'
             . '<p><strong>PROPOSED · ' . Escaper::html($this->text($this->data, 'document_id'))
-            . ' · Document ' . Escaper::html($this->text($this->data, 'document_version')) . '</strong></p>'
-            . '<p>' . Escaper::html($this->text($this->data, 'boundary')) . '</p>'
-            . '<h2 id="status-and-scope">Status and scope</h2><dl>';
+            . ' · ' . Escaper::html($translate('Document')) . ' ' . Escaper::html($this->text($this->data, 'document_version')) . '</strong></p>'
+            . '<p>' . Escaper::html($translate($this->text($this->data, 'boundary'))) . '</p>'
+            . '<h2 id="status-and-scope">' . Escaper::html($translate('Status and scope')) . '</h2><dl>';
         foreach (Json::objectOrEmpty($this->data['classifications'] ?? null) as $label => $meaning) {
             if (!is_string($meaning)) {
                 throw new ContentException('Publication classification must contain text.');
             }
             $html .= '<dt><strong>' . Escaper::html($label) . '</strong></dt><dd>'
-                . Escaper::html($meaning) . '</dd>';
+                . Escaper::html($translate($meaning)) . '</dd>';
         }
         $html .= '</dl><p><a href="' . self::API_PATH . '">'
-            . 'Proposal catalog, schemas, fixtures and reference evidence</a></p>';
+            . Escaper::html($translate('Proposal catalog, schemas, fixtures and reference evidence')) . '</a></p>';
         foreach (Json::list($this->data['sections'] ?? null) ?? [] as $value) {
             $section = Json::objectOrEmpty($value);
             $id = Escaper::attribute('proposal-' . $this->text($section, 'id'));
             $html .= '<section aria-labelledby="' . $id . '"><h2 id="' . $id . '">'
-                . Escaper::html($this->text($section, 'title')) . '</h2>';
+                . Escaper::html($translate($this->text($section, 'title'))) . '</h2>';
             foreach (Json::list($section['paragraphs'] ?? null) ?? [] as $paragraph) {
                 if (!is_string($paragraph)) {
                     throw new ContentException('Publication paragraph must contain text.');
                 }
-                $html .= '<p>' . Escaper::html($paragraph) . '</p>';
+                $html .= '<p>' . Escaper::html($translate($paragraph)) . '</p>';
             }
             $html .= '</section>';
         }

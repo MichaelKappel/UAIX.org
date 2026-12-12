@@ -1,0 +1,384 @@
+@@ adoption-kit-route-and-page-release zh-CN
+UAIX 发布采用工具包页面与路由
+UAIX 发布了专用采用工具包页面和机器可读路由，让首次验证的入门工作可以从一套可复用的公开材料开始。
+UAIX 发布了专用采用工具包，实施者可以直接使用一套可复用的首次验证材料，而无需手动组装。
+变更内容
+{采用工具包}在一个公开页面上提供入门文件、可直接交给验证器的载荷、多种语言的入门调用示例，以及模拟交换参考材料包。
+面向机器的路由 {/wp-json/uaix/v1/adoption-kit} 现提供同一套入门材料，供自动化、CI 初始化和可下载交接使用。
+{快速入门}、{API 参考}、{工具}、{实施}和{一致性材料包}现将采用工具包作为默认的首次验证材料。
+如何使用本次更新
+需要通过最短的公开路径获得一套可复用的验证器支持材料时，请从{采用工具包}开始。
+需要入门材料背后的完整路由清单和 OpenAPI 契约时，请查阅{API 参考}。
+需要将首次验证材料扩展为更广泛的发布证据时，请使用{一致性材料包}。
+工具包用于支持公开发布或支持范围声明时，请一并保留{变更日志}、{新闻}和{实施}记录。
+为何重要
+如果可以从一套公开材料中获取、复制、验证和审查首个成功的交换材料包，发布初期的采用工作就会容易得多。本次发布将这一交接方式具体化，同时没有夸大已公布实施路线以外的运行时支持范围。
+@@ adoption-kit-route-and-page-release fr-FR
+UAIX : publication de la page et de la route du kit d’adoption
+UAIX publie une page dédiée au kit d’adoption et une route lisible par machine pour commencer une première validation à partir d’un ensemble public réutilisable.
+UAIX publie un kit d’adoption dédié afin que les personnes chargées de l’implémentation puissent partir d’un dossier réutilisable de première validation au lieu de le constituer à la main.
+Ce qui a changé
+Le {Kit d’adoption} rassemble sur une page publique des fichiers de démarrage, des charges utiles prêtes pour le validateur, des exemples d’appels dans plusieurs langages et un dossier de référence d’échange simulé.
+La route destinée aux machines {/wp-json/uaix/v1/adoption-kit} fournit désormais ce même ensemble pour l’automatisation, l’initialisation de l’intégration continue et les transmissions de dossiers téléchargeables.
+Les pages {Premiers pas}, {Référence de l’API}, {Outils}, {Implémentations} et {Dossier de conformité} renvoient désormais au kit d’adoption comme ensemble de première validation par défaut.
+Comment utiliser cette mise à jour
+Commencez par le {Kit d’adoption} pour suivre le chemin public le plus court vers un dossier réutilisable étayé par le validateur.
+Consultez la {Référence de l’API} pour connaître l’inventaire complet des routes et le contrat OpenAPI qui sous-tendent le dossier de démarrage.
+Utilisez le {Dossier de conformité} lorsque cette première validation doit s’élargir à un ensemble plus complet de preuves de publication.
+Conservez les liens vers le {Journal des modifications}, les {Actualités} et les {Implémentations} lorsque le kit sert à étayer une publication publique ou une déclaration de prise en charge.
+Pourquoi c’est important
+L’adoption en phase de lancement devient bien plus simple lorsque le premier dossier abouti peut être récupéré, copié, validé et examiné à partir d’un ensemble public unique. Cette publication concrétise cette transmission sans surestimer la prise en charge des environnements d’exécution au-delà des filières déjà publiées.
+@@ adoption-kit-route-and-page-release es-ES
+UAIX: publicación de la página y la ruta del kit de adopción
+UAIX publica una página dedicada al kit de adopción y una ruta legible por máquina para iniciar una primera validación a partir de un conjunto público reutilizable.
+UAIX publica un kit de adopción específico para que quienes implementan el estándar puedan comenzar con un expediente reutilizable de primera validación en lugar de prepararlo a mano.
+Qué ha cambiado
+El {Kit de adopción} reúne en una página pública archivos de inicio, cargas útiles preparadas para el validador, ejemplos de llamadas en varios lenguajes y un expediente de referencia de intercambio simulado.
+La ruta destinada a máquinas {/wp-json/uaix/v1/adoption-kit} ofrece ahora el mismo conjunto inicial para automatización, puesta en marcha de CI y entregas descargables.
+Las páginas {Primeros pasos}, {Referencia de la API}, {Herramientas}, {Implementaciones} y {Paquete de conformidad} remiten ahora al kit de adopción como conjunto predeterminado para la primera validación.
+Cómo utilizar esta actualización
+Comience con el {Kit de adopción} cuando necesite la vía pública más corta para obtener un expediente reutilizable respaldado por el validador.
+Consulte la {Referencia de la API} cuando necesite el inventario completo de rutas y el contrato OpenAPI que sustenta el expediente inicial.
+Utilice el {Paquete de conformidad} cuando esa primera validación deba ampliarse al conjunto más extenso de evidencias de publicación.
+Conserve las referencias al {Registro de cambios}, las {Noticias} y las {Implementaciones} cuando el kit respalde una publicación pública o una declaración de compatibilidad admitida.
+Por qué es importante
+La adopción durante el lanzamiento resulta mucho más sencilla cuando el primer expediente satisfactorio se puede obtener, copiar, validar y revisar desde un único conjunto público. Esta publicación concreta esa entrega sin exagerar la compatibilidad de los entornos de ejecución más allá de las líneas ya publicadas.
+@@ conformance-fixture-pack-release zh-CN
+UAIX 发布一致性测试用例包
+UAIX 在采用工具包和一致性材料包中发布可复用的正向与负向一致性测试用例，用于发布审查中的回归检查。
+UAIX 在采用工具包和一致性材料包内发布可复用的一致性测试用例包，使发布审查人员无需手动组装用例即可检查当前验证器的正向和负向预期行为。
+变更内容
+{采用工具包}现在包含测试用例包，与入门消息、验证器请求、模拟交换请求、一致性记录及实施证据检查清单一并提供。
+{一致性材料包}现提供相同的测试用例包：正向用例包括带键、压缩带键和无键格式，附带规范化哈希等价性元数据；负向用例包括缺少消息配置规范、缺少必填字段、未声明字段、无效 traceparent、DID/VC 信任证据、无键结构、无键溢出及不受支持的别名。
+{路线图}现将可复用的测试用例证据纳入当前一致性验证路径，而别名和二进制传输格式仍属于未来工作。
+生产响应界面检查现验证一致性材料包包含检查清单、必需的测试用例 ID 和规范化哈希等价性元数据。
+如何使用本次更新
+从{采用工具包}或{一致性材料包}获取当前材料。
+针对 validate 路由运行每个测试用例，比较状态、规范化模式和预期问题代码。
+在扩大支持范围的表述之前，将测试用例结果与实施证据检查清单一并保留。
+当测试用例行为支持公开发布时，附上{变更日志}和本条新闻记录。
+为何重要
+可复用的测试用例使验证器行为更不容易被误解。它们说明哪些内容目前可以通过、哪些必须失败，以及哪些未来格式需要更多公开证据后，UAIX 才能将其描述为受支持的格式。
+@@ conformance-fixture-pack-release fr-FR
+UAIX : publication du jeu de tests de conformité
+UAIX publie des cas de test de conformité positifs et négatifs réutilisables dans le kit d’adoption et le dossier de conformité pour les vérifications de non-régression lors de la revue de lancement.
+UAIX publie un jeu de tests de conformité réutilisable dans le kit d’adoption et le dossier de conformité, afin que les personnes chargées de la revue de lancement puissent vérifier les comportements positifs et négatifs attendus du validateur actuel sans constituer les cas manuellement.
+Ce qui a changé
+Le {Kit d’adoption} contient désormais un jeu de tests en plus du message de démarrage, de la requête au validateur, de la requête d’échange simulé, de l’enregistrement de conformité et de la liste de contrôle des preuves d’implémentation.
+Le {Dossier de conformité} présente le même jeu de tests : cas positifs avec clés, avec clés et minification, et sans clés ; métadonnées d’équivalence des empreintes canoniques ; cas négatifs de profil manquant, de champ obligatoire absent, de champ non déclaré, de traceparent invalide, de preuves de confiance DID/VC, de structure sans clés, de dépassement en format sans clés et d’alias non pris en charge.
+La {Feuille de route} intègre désormais les preuves issues de cas de test réutilisables au parcours actuel de conformité, tout en réservant les alias et les formats de transport binaires à des travaux futurs.
+La vérification des réponses en production contrôle désormais que le dossier de conformité contient la liste de contrôle, les identifiants de test requis et les métadonnées d’équivalence des empreintes canoniques.
+Comment utiliser cette mise à jour
+Récupérez le dossier actuel depuis le {Kit d’adoption} ou le {Dossier de conformité}.
+Exécutez chaque cas de test sur la route validate et comparez l’état, le mode de normalisation et les codes de problème attendus.
+Conservez les résultats des tests avec la liste de contrôle des preuves d’implémentation avant d’élargir les déclarations de prise en charge.
+Joignez le {Journal des modifications} et cette actualité lorsque le comportement des tests étaye une publication publique.
+Pourquoi c’est important
+Les cas de test réutilisables réduisent le risque de mal interpréter le comportement du validateur. Ils montrent ce qui réussit actuellement, ce qui doit échouer et quels formats futurs nécessitent encore des preuves publiques avant que UAIX puisse les déclarer pris en charge.
+@@ conformance-fixture-pack-release es-ES
+UAIX: publicación del conjunto de pruebas de conformidad
+UAIX publica casos de prueba de conformidad positivos y negativos reutilizables en el kit de adopción y el paquete de conformidad para las comprobaciones de regresión de la revisión de lanzamiento.
+UAIX publica un conjunto reutilizable de pruebas de conformidad dentro del kit de adopción y del paquete de conformidad, de modo que quienes revisan el lanzamiento puedan comprobar los comportamientos positivos y negativos esperados del validador actual sin preparar los casos a mano.
+Qué ha cambiado
+El {Kit de adopción} incluye ahora un conjunto de pruebas junto al mensaje inicial, la solicitud al validador, la solicitud de intercambio simulado, el registro de conformidad y la lista de comprobación de evidencias de implementación.
+El {Paquete de conformidad} ofrece el mismo conjunto: casos positivos con claves, con claves y minificación, y sin claves; metadatos de equivalencia de hashes canónicos; y casos negativos de perfil ausente, campo obligatorio ausente, campo no declarado, traceparent inválido, evidencias de confianza DID/VC, estructura sin claves, desbordamiento del formato sin claves y alias no admitido.
+La {Hoja de ruta} incorpora ahora las evidencias de casos de prueba reutilizables al proceso actual de conformidad, mientras reserva los alias y los formatos de transporte binario para trabajos futuros.
+La comprobación de las respuestas en producción verifica ahora que el paquete de conformidad incluye la lista de comprobación, los identificadores de prueba requeridos y los metadatos de equivalencia de hashes canónicos.
+Cómo utilizar esta actualización
+Obtenga el paquete actual desde el {Kit de adopción} o el {Paquete de conformidad}.
+Ejecute cada caso de prueba en la ruta validate y compare el estado, el modo de normalización y los códigos de incidencia esperados.
+Conserve el resultado de las pruebas junto a la lista de comprobación de evidencias de implementación antes de ampliar las declaraciones de compatibilidad admitida.
+Adjunte el {Registro de cambios} y esta noticia cuando el comportamiento de las pruebas respalde una publicación pública.
+Por qué es importante
+Los casos reutilizables reducen el riesgo de interpretar mal el comportamiento del validador. Muestran qué supera actualmente las pruebas, qué debe fallar y qué formatos futuros aún necesitan evidencias públicas antes de que UAIX los describa como admitidos.
+@@ developer-onramp-and-protocol-fit-update zh-CN
+UAIX 开发者入门与协议定位更新
+UAIX 优化了 UAI-1 的入门说明，明确其与 MCP 和 A2A 的关系，并更直接地说明目前已发布和未发布的内容。
+UAIX 优化了面向公众的开发者入门和协议定位说明，让初次阅读者能够了解 UAI-1 是什么、与 MCP 和 A2A 有何关系，以及目前实际发布了哪些内容。
+变更内容
+首页现明确将 UAI-1 描述为用于可互操作 AI 交换的公开信封、信任和证据层，不再隐含这一边界。
+{快速入门}现在包含更快捷的开发者路径、更清晰的当前开发者工具包，以及明确指出哪些内容尚未作为公开支持发布的说明。
+{UAI-1}、{治理}、{参考资料与贡献者}和{新闻媒体}现更直接地解释如何将 UAIX 与 MCP、A2A 及相邻运行时系统进行定位，而不夸大当前成熟度。
+如何使用本次更新
+需要最快了解 UAIX 是什么以及首次验证如何进行时，请从首页和{快速入门}开始。
+需要明确的协议定位说明以及公开记录与运行时专用工具流程之间的边界时，请查阅{UAI-1}。
+需要了解当前所有权、审查状态以及仍属未来工作的内容时，请查阅{参考资料与贡献者}和{治理}。
+需要严格符合已公布事实的对外表述时，请使用{新闻媒体}。
+为何重要
+当新读者能够快速回答三个问题时，采用工作就会更容易：这是什么、为什么它与相邻协议并存，以及目前实际可以据此构建什么。本次更新使这些答案更容易找到，而没有虚构网站尚未发布的公开 SDK、问题跟踪系统或更广泛的治理机构。
+@@ developer-onramp-and-protocol-fit-update fr-FR
+UAIX : mise à jour du parcours développeur et du positionnement des protocoles
+UAIX a clarifié l’introduction à UAI-1, précisé sa place aux côtés de MCP et d’A2A et indiqué plus directement ce qui est publié ou non à ce jour.
+UAIX a clarifié le parcours public des développeurs et le positionnement des protocoles, afin que les nouveaux lecteurs comprennent ce qu’est UAI-1, ses liens avec MCP et A2A et ce qui est effectivement publié à ce jour.
+Ce qui a changé
+La page d’accueil présente désormais explicitement UAI-1 comme la couche publique d’enveloppe, de confiance et de preuves pour les échanges IA interopérables.
+La page {Premiers pas} propose un parcours développeur plus rapide, un kit de développement actuel plus clair et une note explicite sur ce qui n’a pas encore été publié comme pris en charge publiquement.
+Les pages {UAI-1}, {Gouvernance}, {Références et contributeurs} et {Presse} expliquent plus directement comment situer UAIX par rapport à MCP, A2A et aux systèmes d’exécution voisins sans surestimer sa maturité actuelle.
+Comment utiliser cette mise à jour
+Commencez par l’accueil et les {Premiers pas} pour comprendre rapidement ce qu’est UAIX et en quoi consiste une première exécution de validation.
+Consultez {UAI-1} pour une explication explicite du positionnement des protocoles et de la frontière entre les publications et les flux d’outils propres aux environnements d’exécution.
+Consultez les {Références et contributeurs} et la {Gouvernance} pour connaître au mieux les responsabilités actuelles, les modalités de revue et les travaux à venir.
+Consultez la page {Presse} lorsque vous avez besoin d’une formulation destinée à l’extérieur qui reste dans les limites des faits publiés.
+Pourquoi c’est important
+L’adoption devient plus facile lorsque les nouveaux lecteurs peuvent répondre rapidement à trois questions : de quoi s’agit-il, pourquoi ce projet existe-t-il aux côtés de protocoles voisins et sur quoi puis-je réellement m’appuyer pour développer aujourd’hui ? Cette mise à jour rend ces réponses plus accessibles sans inventer de SDK public, de système public de suivi des problèmes ni d’instance de gouvernance élargie que le site n’aurait pas encore publiés.
+@@ developer-onramp-and-protocol-fit-update es-ES
+UAIX: actualización de la iniciación de desarrolladores y del encaje entre protocolos
+UAIX ha aclarado la introducción a UAI-1, precisado su relación con MCP y A2A e indicado de forma más directa qué se ha publicado y qué no a día de hoy.
+UAIX ha aclarado el recorrido público de los desarrolladores y el encaje entre protocolos para que quienes llegan por primera vez comprendan qué es UAI-1, cómo se relaciona con MCP y A2A y qué se ha publicado realmente a día de hoy.
+Qué ha cambiado
+La página de inicio describe ahora explícitamente UAI-1 como la capa pública de envoltura, confianza y evidencias para el intercambio interoperable entre sistemas de IA.
+{Primeros pasos} incluye ahora un recorrido más rápido para desarrolladores, un kit de desarrollo actual más claro y una nota explícita sobre lo que aún no se ha publicado como compatible públicamente.
+Las páginas {UAI-1}, {Gobernanza}, {Referencias y colaboradores} y {Prensa} explican de forma más directa cómo situar UAIX junto a MCP, A2A y otros sistemas de ejecución relacionados sin exagerar su madurez actual.
+Cómo utilizar esta actualización
+Comience por Inicio y {Primeros pasos} cuando necesite comprender rápidamente qué es UAIX y cómo es una primera ejecución de validación.
+Consulte {UAI-1} para conocer explícitamente el encaje entre protocolos y la frontera entre los registros públicos y los flujos de herramientas propios de cada entorno de ejecución.
+Consulte {Referencias y colaboradores} y {Gobernanza} para conocer con la mayor claridad posible las responsabilidades actuales, el enfoque de revisión y el trabajo futuro.
+Utilice {Prensa} cuando necesite una redacción dirigida al exterior que se ajuste a los hechos publicados.
+Por qué es importante
+La adopción resulta más sencilla cuando los nuevos lectores pueden responder rápidamente a tres preguntas: ¿qué es esto?, ¿por qué existe junto a otros protocolos relacionados? y ¿sobre qué puedo desarrollar realmente hoy? Esta actualización facilita encontrar las respuestas sin inventar un SDK público, un sistema público de seguimiento de incidencias ni un órgano de gobernanza más amplio que el sitio todavía no haya publicado.
+@@ governance-and-validator-workflow-clarity-update zh-CN
+UAIX 治理与验证器工作流程说明更新
+UAIX 明确了公开治理交接、贡献者背景和验证器工作流程，使关乎信任的运行层更易使用。
+UAIX 明确了治理、贡献者交接与验证器使用相关的公开运行层，使读者无需猜测工作流程即可从引用和审查进入验证阶段。
+变更内容
+{治理}现更明确地说明当前公开治理方式，包括发布记录、兼容性说明的作用，以及近期信任建设的优先事项。
+{参考资料与贡献者}现更清晰地承担当前署名、发现、贡献者接收和交接界面的作用，而更广泛的公开工作流程仍在正式制定中。
+{验证器}现更直接地说明该页面是面向人的验证工作流程，而 REST validate 路由是面向机器的 JSON {POST} 端点，可通过发现元数据或 REST 目录确定。
+发布规划和部署指引现更明确地说明 UAIX 优先建设信任基础设施，再建设增长基础设施。
+如何使用明确后的路径
+评估采用方案时，请从{快速入门}和{UAI-1}开始。
+需要公开审查、署名、发现和贡献者相关背景时，请使用{治理}和{参考资料与贡献者}。
+使用{验证器}页面进行人工审查，使用机器可读发现界面进行自动化。
+将所得证据带入{实施}、{变更日志}和{新闻}，使发布保持公开可追溯。
+为何重要
+UAIX 已具备核心技术记录。本次说明更新减少了治理方式、贡献者交接和验证器预期方面的歧义，使公开网站更值得信赖、更便于引用，也更便于依据其内容开展发布工作。
+@@ governance-and-validator-workflow-clarity-update fr-FR
+UAIX : clarification de la gouvernance et du parcours de validation
+UAIX a précisé la transmission des informations de gouvernance, le contexte des contributeurs et le parcours de validation publics pour faciliter l’utilisation de la couche opérationnelle essentielle à la confiance.
+UAIX a clarifié la couche opérationnelle publique qui concerne la gouvernance, la transmission entre contributeurs et l’utilisation du validateur, afin que les lecteurs passent de la citation et de la revue à la validation sans devoir deviner le parcours.
+Ce qui a changé
+La page {Gouvernance} décrit plus explicitement les modalités publiques actuelles de gouvernance, notamment le rôle des enregistrements de publication, des notes de compatibilité et des priorités à court terme pour renforcer la confiance.
+La page {Références et contributeurs} sert plus clairement de point d’entrée actuel pour l’attribution, la découverte, l’accueil des contributions et la transmission, tandis que des processus publics plus larges sont encore en cours de formalisation.
+Le {Validateur} précise plus directement que cette page est destinée à la validation par des personnes et que la route REST validate est un point d’accès JSON {POST} destiné aux machines, identifiable grâce aux métadonnées de découverte ou au catalogue REST.
+La planification du lancement et les consignes de déploiement indiquent plus clairement que UAIX donne la priorité à l’infrastructure de confiance avant celle de croissance.
+Comment utiliser le parcours clarifié
+Commencez par les {Premiers pas} et {UAI-1} pour évaluer l’adoption.
+Consultez la {Gouvernance} et les {Références et contributeurs} pour les revues publiques, l’attribution, la découverte et le contexte des contributeurs.
+Utilisez la page du {Validateur} pour la revue humaine et les informations de découverte lisibles par machine pour l’automatisation.
+Reportez les preuves obtenues dans les {Implémentations}, le {Journal des modifications} et les {Actualités} afin que les publications restent publiquement traçables.
+Pourquoi c’est important
+UAIX dispose déjà des publications techniques essentielles. Cette clarification facilite la confiance dans le site public, sa citation et les publications qui s’appuient sur lui en réduisant les ambiguïtés liées à la gouvernance, à la transmission entre contributeurs et aux attentes du validateur.
+@@ governance-and-validator-workflow-clarity-update es-ES
+UAIX: aclaración de la gobernanza y del flujo de trabajo del validador
+UAIX ha aclarado la transmisión pública de información de gobernanza, el contexto de los colaboradores y el flujo de validación para facilitar el uso de la capa operativa esencial para la confianza.
+UAIX ha aclarado la capa operativa pública relativa a la gobernanza, la entrega entre colaboradores y el uso del validador para que los lectores puedan pasar de la citación y la revisión a la validación sin tener que adivinar el flujo de trabajo.
+Qué ha cambiado
+La página de {Gobernanza} indica ahora de forma más explícita el enfoque público de gobernanza actual, incluida la función de los registros de publicación, las notas de compatibilidad y las prioridades de confianza a corto plazo.
+{Referencias y colaboradores} funciona ahora con mayor claridad como punto de entrada para atribución, descubrimiento, recepción de contribuciones y entregas, mientras se formalizan otros flujos de trabajo públicos más amplios.
+El {Validador} indica ahora de forma más directa que la página está destinada al flujo de validación humano y que la ruta REST validate es un punto de acceso JSON {POST} para máquinas que se localiza a través de los metadatos de descubrimiento o del catálogo REST.
+La planificación del lanzamiento y las orientaciones de despliegue indican más claramente que UAIX prioriza la infraestructura de confianza antes que la de crecimiento.
+Cómo utilizar el recorrido aclarado
+Comience por {Primeros pasos} y {UAI-1} cuando evalúe la adopción.
+Consulte {Gobernanza} y {Referencias y colaboradores} cuando necesite revisión pública, atribución, descubrimiento y contexto de los colaboradores.
+Utilice la página del {Validador} para la revisión humana y los recursos de descubrimiento legibles por máquina para la automatización.
+Incorpore las evidencias resultantes a {Implementaciones}, al {Registro de cambios} y a {Noticias} para que las publicaciones sigan siendo trazables públicamente.
+Por qué es importante
+UAIX ya dispone de los registros técnicos esenciales. Esta aclaración facilita confiar en el sitio público, citarlo y publicar basándose en él, al reducir la ambigüedad sobre la gobernanza, las entregas entre colaboradores y las expectativas del validador.
+@@ implementer-workflow-update zh-CN
+UAIX 实施者工作流程更新
+UAIX 强化了从 UAI-1 入门到模式、注册表、示例、验证及实施发布说明的公开路径。
+UAIX 扩展了公开实施路径，使读者能够更顺畅地从入门进入验证。网站现在不仅解释 UAI-1 是什么，还说明采用者应如何阅读记录、验证候选交换并选择合适的实施路线。
+变更内容
+{快速入门}现说明 UAIX 的目标用户、UAI-1 解决的问题、最低首次成功的标准，以及采用者接下来应阅读哪些页面。
+{规范}、{UAI-1}、{模式}、{注册表}、{示例}和{验证器}现在构成一套连贯的验证工作流程，而非彼此孤立的页面。
+{实施}现说明哪些内容可作为可信的实施证据，以及如何使用 WordPress 发布路线和 .NET 桥接路线。
+{治理}、{变更日志}和{参考资料与贡献者}现将公开说明与权威迁移和引用记录更直接地关联起来。
+实施者应如何使用更新后的路径
+从{快速入门}开始。
+结合{UAI-1}、{模式}和{注册表}阅读。
+将候选消息与{示例}进行比较，并运行{验证器}。
+将所得验证记录带入相关{实施}路线和发布说明。
+发布时应随附哪些内容
+使用{变更日志}了解迁移状态，使用{参考资料与贡献者}获取发现和引用链接；发布还需要经批准的对外表述时，使用{新闻媒体}。需要面向公众的变更摘要时，使用{新闻}。
+发布说明的范围
+本次更新不改变路由模型或公开 API 界面。它强化了发布记录，让实施者可以将网站作为更清晰的采用、验证和发布就绪操作手册。
+@@ implementer-workflow-update fr-FR
+UAIX : mise à jour du parcours d’implémentation
+UAIX a renforcé le parcours public depuis la découverte d’UAI-1 jusqu’aux schémas, au registre, aux exemples, à la validation et aux notes de publication des implémentations.
+UAIX a développé le parcours public d’implémentation afin que les lecteurs passent plus facilement de l’orientation à la validation. Le site explique désormais non seulement ce qu’est UAI-1, mais aussi comment les personnes qui l’adoptent doivent lire les publications, valider un échange candidat et choisir la filière d’implémentation adaptée.
+Ce qui a changé
+La page {Premiers pas} définit désormais le public visé par UAIX, le problème résolu par UAI-1, les critères minimaux d’une première réussite et les pages à consulter ensuite.
+Les pages {Spécification}, {UAI-1}, {Schémas}, {Registre}, {Exemples} et {Validateur} forment désormais un parcours de validation cohérent plutôt que des pages isolées.
+La page {Implémentations} précise désormais ce qui constitue une preuve d’implémentation crédible et comment utiliser la filière de publication WordPress et la filière de passerelle .NET.
+La {Gouvernance}, le {Journal des modifications} et les {Références et contributeurs} relient désormais plus directement la présentation publique aux références faisant autorité pour la migration et la citation.
+Comment suivre le parcours mis à jour
+Commencez par les {Premiers pas}.
+Lisez {UAI-1} avec les {Schémas} et le {Registre}.
+Comparez votre message candidat aux {Exemples} et exécutez le {Validateur}.
+Intégrez l’enregistrement de validation obtenu à la filière d’{Implémentation} concernée et aux notes de publication.
+Ce qui doit accompagner une publication
+Consultez le {Journal des modifications} pour les informations de migration, les {Références et contributeurs} pour les liens de découverte et de citation, et la page {Presse} lorsque la publication nécessite également une formulation approuvée destinée à l’extérieur. Consultez les {Actualités} pour le résumé public des changements.
+Portée de la note de publication
+Cette mise à jour ne modifie ni le modèle des routes ni l’interface publique de l’API. Elle renforce les publications de référence afin que les personnes chargées de l’implémentation puissent utiliser le site comme un manuel opérationnel plus clair pour l’adoption, la validation et la préparation d’une publication.
+@@ implementer-workflow-update es-ES
+UAIX: actualización del flujo de trabajo de implementación
+UAIX ha reforzado el recorrido público desde la introducción a UAI-1 hasta los esquemas, el registro, los ejemplos, la validación y las notas de publicación de implementaciones.
+UAIX ha ampliado el recorrido público de implementación para que los lectores puedan pasar de la orientación a la validación con menos obstáculos. El sitio explica ahora no solo qué es UAI-1, sino también cómo debe leer los registros quien lo adopta, validar un intercambio candidato y elegir la línea de implementación adecuada.
+Qué ha cambiado
+{Primeros pasos} define ahora a quién se dirige UAIX, qué problema resuelve UAI-1, en qué consiste un primer éxito mínimo y qué páginas se deben leer después.
+{Especificación}, {UAI-1}, {Esquemas}, {Registro}, {Ejemplos} y el {Validador} forman ahora un flujo de validación conectado en lugar de páginas aisladas.
+{Implementaciones} indica ahora qué constituye una evidencia de implementación creíble y cómo deben utilizarse la línea de publicación de WordPress y la línea de puente .NET.
+{Gobernanza}, el {Registro de cambios} y {Referencias y colaboradores} vinculan ahora más directamente la presentación pública con los registros de referencia para migración y citación.
+Cómo deben utilizar el recorrido actualizado quienes implementan el estándar
+Comience por {Primeros pasos}.
+Lea {UAI-1} junto con los {Esquemas} y el {Registro}.
+Compare el mensaje candidato con los {Ejemplos} y ejecute el {Validador}.
+Incorpore el registro de validación resultante a la línea de {Implementación} correspondiente y a las notas de publicación.
+Qué debe acompañar una publicación
+Utilice el {Registro de cambios} para conocer el enfoque de migración, {Referencias y colaboradores} para los enlaces de descubrimiento y citación, y {Prensa} cuando la publicación también necesite una redacción aprobada dirigida al exterior. Utilice {Noticias} para el resumen público de los cambios.
+Alcance de la nota de publicación
+Esta actualización no cambia el modelo de rutas ni la interfaz pública de la API. Refuerza el registro de publicaciones para que quienes implementan el estándar puedan utilizar el propio sitio como un manual operativo más claro de adopción, validación y preparación de publicaciones.
+@@ protocol-contract-and-field-registry-release zh-CN
+UAIX 发布协议契约和字段注册表
+UAIX 扩展了 UAI-1，使其成为更丰富的公开交换契约，包含字段注册表、异步任务状态支持及更充分的验证器支持协议指引。
+UAIX 已将 UAI-1 从较简单的消息格式发展为更具操作性的公开交换契约，包含更丰富的共享信封、已公布的字段注册表、更完善的异步工作流程覆盖以及更充分的验证器支持证据。
+变更内容
+{UAI-1}现更直接地说明当前通用信封，包括会话状态、交付语义、信任元数据、来源、完整性和扩展。
+{模式}、{注册表}和{示例}现发布六种当前消息配置规范，包括用于异步工作的 {uai.task.status.v1} 和更完善的类型化错误处理。
+公开{字段注册表}现使当前版本中的带键 JSON、无键传输顺序以及嵌套消息体顺序保持一致。
+{工具}和{验证器}现更清晰地说明路由系列和策略检查，使公开记录更便于自动化使用。
+如何使用本次更新
+从{UAI-1}开始了解新的信封和边界说明。
+评估兼容性时，请结合{模式}、{注册表}、{示例}和{字段注册表}使用。
+使用{验证器}将更新后的契约转化为可审查的一致性证据。
+通过{实施}和{变更日志}记录面向发布的支持范围声明，使更广泛的公开记录保持一致。
+为何重要
+如果标准在公开记录中说明真实工作流程状态、信任提示、字段顺序和一致性证据，而非将这些细节留给未来工作或本地约定，UAIX 就更具可信度。本次更新是让 UAI-1 成为面向 AI 间系统的实用公开协调层的重要一步。
+@@ protocol-contract-and-field-registry-release fr-FR
+UAIX : publication du contrat de protocole et du registre des champs
+UAIX a enrichi UAI-1 pour en faire un contrat d’échange public plus complet, avec un registre des champs, la prise en compte des états de tâches asynchrones et des indications de protocole mieux étayées par le validateur.
+UAIX a fait évoluer UAI-1 d’un format de message plus simple vers un contrat d’échange public plus opérationnel, avec une enveloppe commune enrichie, un registre des champs publié, une meilleure couverture des processus asynchrones et des preuves mieux étayées par le validateur.
+Ce qui a changé
+{UAI-1} explique plus directement l’enveloppe commune actuelle, notamment l’état de la conversation, la sémantique de livraison, les métadonnées de confiance, la provenance, l’intégrité et les extensions.
+Les {Schémas}, le {Registre} et les {Exemples} publient désormais six profils actuels, dont {uai.task.status.v1} pour les tâches asynchrones, ainsi qu’une gestion renforcée des erreurs typées.
+Le {registre des champs} public assure désormais la cohérence entre le JSON avec clés, l’ordre de transport sans clés et l’ordre du corps imbriqué dans la version actuelle.
+Les {Outils} et le {Validateur} décrivent plus clairement la famille de routes et les contrôles de politique afin de faciliter l’automatisation fondée sur les publications.
+Comment utiliser cette mise à jour
+Commencez par {UAI-1} pour la nouvelle enveloppe et la description des limites.
+Utilisez conjointement les {Schémas}, le {Registre}, les {Exemples} et le {registre des champs} pour évaluer la compatibilité.
+Utilisez le {Validateur} pour transformer ce contrat mis à jour en preuves de conformité vérifiables.
+Consignez toute déclaration de prise en charge liée à une publication dans les {Implémentations} et le {Journal des modifications} pour maintenir la cohérence des publications de référence.
+Pourquoi c’est important
+UAIX gagne en crédibilité lorsque le standard explique les états réels des processus, les indications de confiance, l’ordre des champs et les preuves de conformité dans les publications, au lieu de laisser ces détails à des travaux futurs ou à des conventions locales. Cette mise à jour constitue une étape importante vers une couche publique de coordination pratique entre systèmes d’IA avec UAI-1.
+@@ protocol-contract-and-field-registry-release es-ES
+UAIX: publicación del contrato de protocolo y del registro de campos
+UAIX amplió UAI-1 hasta convertirlo en un contrato público de intercambio más completo, con un registro de campos, cobertura de estados de tareas asíncronas y orientaciones de protocolo mejor respaldadas por el validador.
+UAIX ha hecho evolucionar UAI-1 desde un formato de mensaje más sencillo hasta un contrato público de intercambio más operativo, con una envoltura común más completa, un registro de campos publicado, una mejor cobertura de los flujos asíncronos y evidencias mejor respaldadas por el validador.
+Qué ha cambiado
+{UAI-1} explica ahora de forma más directa la envoltura común actual, incluidos el estado de la conversación, la semántica de entrega, los metadatos de confianza, la procedencia, la integridad y las extensiones.
+Los {Esquemas}, el {Registro} y los {Ejemplos} publican ahora seis perfiles actuales, incluido {uai.task.status.v1} para el trabajo asíncrono, y una gestión reforzada de errores tipados.
+El {registro de campos} público mantiene ahora alineados el JSON con claves, el orden del transporte sin claves y el orden de los cuerpos anidados en la versión actual.
+Las {Herramientas} y el {Validador} describen ahora más claramente la familia de rutas y las comprobaciones de políticas para facilitar la automatización basada en los registros públicos.
+Cómo utilizar esta actualización
+Comience por {UAI-1} para conocer la nueva envoltura y la descripción de sus límites.
+Utilice conjuntamente los {Esquemas}, el {Registro}, los {Ejemplos} y el {registro de campos} al evaluar la compatibilidad.
+Utilice el {Validador} para convertir ese contrato actualizado en evidencias de conformidad revisables.
+Consigne cualquier declaración de compatibilidad admitida vinculada a una publicación en {Implementaciones} y el {Registro de cambios} para mantener alineados los registros públicos.
+Por qué es importante
+UAIX gana credibilidad cuando el estándar explica en los registros públicos los estados reales de los flujos de trabajo, las indicaciones de confianza, el orden de los campos y las evidencias de conformidad, en lugar de dejar esos detalles para trabajos futuros o convenciones locales. Esta actualización es un paso importante para convertir UAI-1 en una capa pública de coordinación práctica entre sistemas de IA.
+@@ technical-record-map-update zh-CN
+UAIX 技术记录导航更新
+UAIX 明确了当前已发布消息配置规范系列如何贯穿 UAI-1、模式、注册表条目、示例、验证器输出和实施证据。
+UAIX 优化了核心记录页面的技术阅读路径，使实施者能够了解当前已发布的消息配置规范系列如何从规范性文本延伸到模式、注册表条目、示例、验证器输出和发布证据。
+变更内容
+{规范}和{UAI-1}现更具体地列出当前已发布的消息配置规范系列，使读者能够了解版本实际覆盖的范围。
+{模式}、{注册表}和{示例}现更直接地解释当前请求、响应、能力、错误和一致性结果记录的作用及兼容性关系。
+更新后的技术文本使读者更容易根据公开记录还原从选择消息配置规范到获得验证器支持证据的最短路径。
+如何使用本次更新
+需要规范性信封和已发布的消息配置规范系列时，请从{UAI-1}开始。
+决定实施哪种消息配置规范以及相应的兼容性假设时，请结合{模式}和{注册表}使用。
+使用{示例}和{验证器}将消息配置规范的选择转化为可重复的公开证据，然后将结果带入{实施}。
+当变更成为公开发布或审查材料时，请一并保留{变更日志}、{新闻}和{参考资料与贡献者}。
+为何重要
+当技术体系像一份连贯的记录而不是一组互不关联的目录时，UAIX 更容易被采用。本次更新提升了技术内容的可读性，并未虚构网站尚未公布的新消息配置规范、SDK 或运行时路线。
+@@ technical-record-map-update fr-FR
+UAIX : mise à jour du parcours des références techniques
+UAIX a précisé comment la famille de profils actuellement publiée se retrouve dans UAI-1, les schémas, les entrées du registre, les exemples, les résultats du validateur et les preuves d’implémentation.
+UAIX a clarifié le parcours de lecture technique des pages de référence essentielles, afin que les personnes chargées de l’implémentation voient comment la famille de profils actuellement publiée passe du texte normatif aux schémas, aux entrées du registre, aux exemples, aux résultats du validateur et aux preuves de publication.
+Ce qui a changé
+La {Spécification} et {UAI-1} nomment désormais plus concrètement la famille de profils actuellement publiée pour que les lecteurs sachent ce que couvre réellement la version.
+Les {Schémas}, le {Registre} et les {Exemples} expliquent plus directement les rôles et les relations de compatibilité des enregistrements actuels de requête, de réponse, de capacité, d’erreur et de résultat de conformité.
+Les textes techniques actualisés permettent de reconstituer plus facilement, à partir des publications, le chemin le plus court entre le choix d’un profil et les preuves étayées par le validateur.
+Comment utiliser cette mise à jour
+Commencez par {UAI-1} pour l’enveloppe normative et la famille de profils publiée.
+Utilisez ensemble les {Schémas} et le {Registre} pour choisir le profil à implémenter et déterminer les hypothèses de compatibilité qui l’accompagnent.
+Utilisez les {Exemples} et le {Validateur} pour transformer ce choix de profil en preuves publiques reproductibles, puis reportez le résultat dans les {Implémentations}.
+Conservez les liens vers le {Journal des modifications}, les {Actualités} et les {Références et contributeurs} lorsque la modification devient une publication publique ou un dossier de revue.
+Pourquoi c’est important
+UAIX est plus facile à adopter lorsque les références techniques constituent un ensemble cohérent plutôt qu’une série de catalogues séparés. Cette mise à jour améliore leur lisibilité sans inventer de nouveaux profils, SDK ou filières d’exécution que le site n’aurait pas encore publiés.
+@@ technical-record-map-update es-ES
+UAIX: actualización del mapa de registros técnicos
+UAIX ha aclarado cómo se refleja la familia de perfiles publicada actualmente en UAI-1, los esquemas, las entradas del registro, los ejemplos, los resultados del validador y las evidencias de implementación.
+UAIX ha aclarado el recorrido de lectura técnica de las páginas de referencia principales para que quienes implementan el estándar puedan ver cómo la familia de perfiles publicada actualmente pasa del texto normativo a los esquemas, las entradas del registro, los ejemplos, los resultados del validador y las evidencias de publicación.
+Qué ha cambiado
+La {Especificación} y {UAI-1} nombran ahora de forma más concreta la familia de perfiles publicada actualmente para que los lectores puedan conocer qué cubre realmente la versión.
+Los {Esquemas}, el {Registro} y los {Ejemplos} explican ahora de forma más directa las funciones y las relaciones de compatibilidad de los registros actuales de solicitud, respuesta, capacidad, error y resultado de conformidad.
+El texto técnico actualizado permite reconstruir más fácilmente, a partir de los registros públicos, el camino más corto desde la selección de un perfil hasta las evidencias respaldadas por el validador.
+Cómo utilizar esta actualización
+Comience por {UAI-1} cuando necesite la envoltura normativa y la familia de perfiles publicada.
+Utilice conjuntamente los {Esquemas} y el {Registro} al decidir qué perfil implementar y qué supuestos de compatibilidad lo acompañan.
+Utilice los {Ejemplos} y el {Validador} para convertir la elección de perfil en evidencias públicas repetibles y, después, incorpore el resultado a {Implementaciones}.
+Conserve las referencias al {Registro de cambios}, las {Noticias} y {Referencias y colaboradores} cuando el cambio se convierta en una publicación pública o un expediente de revisión.
+Por qué es importante
+UAIX resulta más fácil de adoptar cuando los registros técnicos forman un conjunto coherente en lugar de catálogos desconectados. Esta actualización mejora su legibilidad sin inventar nuevos perfiles, SDK ni líneas de ejecución que el sitio todavía no haya publicado.
+@@ terminology-and-track-alignment-update zh-CN
+UAIX 术语与实施路线统一更新
+UAIX 围绕当前 UAI、UAI-1 和实施路线命名模型统一了公开网站，使页面更清晰地呈现为标准记录。
+UAIX 更紧密地围绕当前命名模型统一了公开网站：UAIX 是标准与发布平台，UAI 是标准系列，UAI-1 是当前规范性版本。
+变更内容
+{关于}、{快速入门}和{参考资料与贡献者}现更直接地说明命名区别，使读者能够分别引用网站和标准而不混淆两者。
+{实施}现使用{WordPress 发布路线}和{.NET 桥接路线}作为公开路线名称，使实施工作保持可见，同时避免将某个运行时等同于标准本身。
+{新闻媒体}及其他公开文本现优先使用机器可读记录、实施路线和发布说明等清晰的标准记录术语，替代此前较宽泛或不够一致的措辞。
+本次统一后如何引用相关工作
+提及网站、发布平台、媒体材料或公开记录时，使用 {UAIX}。
+提及更广泛的标准系列时，使用 {UAI}。
+提及当前规范性标准时，使用 {UAI-1}。
+描述与 UAI-1 相关的公开部署路线时，使用{实施路线}。
+发布说明的范围
+本次更新旨在纠正公开表述，不改变路由模型、验证器行为或模式预期。它使网站更易阅读、引用和解释，而不偏离权威术语。
+接下来查看哪里
+使用{变更日志}查看公开兼容性记录，使用{新闻}查看面向公众的发布历程，需要命名模型相关的稳定发现和引用链接时，使用{参考资料与贡献者}。
+@@ terminology-and-track-alignment-update fr-FR
+UAIX : harmonisation de la terminologie et des filières d’implémentation
+UAIX a harmonisé le site public autour du modèle de dénomination actuel d’UAI, d’UAI-1 et des filières d’implémentation afin que les pages se lisent plus clairement comme des publications de référence du standard.
+UAIX a mieux harmonisé le site public autour du modèle de dénomination actuel : UAIX est le lieu de normalisation et de publication, UAI est la famille de standards et UAI-1 est la version normative actuelle.
+Ce qui a changé
+Les pages {À propos}, {Premiers pas} et {Références et contributeurs} précisent plus directement ces distinctions de dénomination pour que les lecteurs puissent citer le site et le standard sans les confondre.
+La page {Implémentations} utilise désormais {Filière de publication WordPress} et {Filière de passerelle .NET} comme noms publics de filières. Le travail d’implémentation reste ainsi visible sans confondre l’identité du standard avec un environnement d’exécution particulier.
+La page {Presse} et les autres textes publics privilégient désormais un vocabulaire clair de publications de référence, notamment les enregistrements lisibles par machine, les filières d’implémentation et les notes de publication, à la place de formulations antérieures plus vagues ou moins cohérentes.
+Comment citer les travaux après cette harmonisation
+Utilisez {UAIX} pour désigner le site web, le site de publication, les documents de presse ou les enregistrements publics.
+Utilisez {UAI} pour désigner la famille de standards plus large.
+Utilisez {UAI-1} pour désigner la spécification normative actuelle.
+Utilisez {filières d’implémentation} pour décrire les voies de déploiement publiques associées à UAI-1.
+Portée de la note de publication
+Cette mise à jour corrige le vocabulaire public. Elle ne modifie ni le modèle de routes, ni le comportement du validateur, ni les exigences des schémas. Elle facilite la lecture, la citation et l’explication du site sans s’écarter de la terminologie de référence.
+Pour aller plus loin
+Consultez le {Journal des modifications} pour les références publiques de compatibilité, les {Actualités} pour l’historique public des publications et les {Références et contributeurs} pour les liens stables de découverte et de citation liés au modèle de dénomination.
+@@ terminology-and-track-alignment-update es-ES
+UAIX: armonización de la terminología y las líneas de implementación
+UAIX ha armonizado el sitio público en torno al modelo de denominación actual de UAI, UAI-1 y las líneas de implementación para que las páginas se lean con mayor claridad como registros del estándar.
+UAIX ha armonizado mejor el sitio público en torno al modelo de denominación actual: UAIX es el espacio de normalización y publicación, UAI es la familia de estándares y UAI-1 es la versión normativa actual.
+Qué ha cambiado
+{Acerca de}, {Primeros pasos} y {Referencias y colaboradores} indican ahora de forma más directa las diferencias de denominación para que los lectores puedan citar el sitio y el estándar sin confundirlos.
+{Implementaciones} utiliza ahora {Línea de publicación de WordPress} y {Línea de puente .NET} como nombres públicos de las líneas. El trabajo de implementación sigue siendo visible sin confundir la identidad del estándar con un entorno de ejecución concreto.
+{Prensa} y el resto de los textos públicos prefieren ahora un lenguaje claro de registros del estándar, como registros legibles por máquina, líneas de implementación y notas de publicación, en lugar de expresiones anteriores más vagas o menos coherentes.
+Cómo citar el trabajo tras esta armonización
+Utilice {UAIX} al referirse al sitio web, al sitio de publicación, a los materiales de prensa o a los registros públicos.
+Utilice {UAI} al referirse a la familia de estándares más amplia.
+Utilice {UAI-1} al referirse a la especificación normativa actual.
+Utilice {líneas de implementación} al describir las vías de despliegue públicas asociadas a UAI-1.
+Alcance de la nota de publicación
+Esta actualización corrige el lenguaje público. No cambia el modelo de rutas, el comportamiento del validador ni los requisitos de los esquemas. Facilita leer, citar y explicar el sitio sin apartarse de la terminología de referencia.
+Dónde consultar más información
+Utilice el {Registro de cambios} para el registro público de compatibilidad, {Noticias} para el historial público de publicaciones y {Referencias y colaboradores} cuando necesite enlaces estables de descubrimiento y citación relacionados con el modelo de denominación.

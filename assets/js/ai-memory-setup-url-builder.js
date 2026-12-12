@@ -47,7 +47,10 @@
   }
 
   function setSelectionFromLocation(root, options) {
-    const parameters = new URL(root.dataset.publicSelection ? JSON.parse(root.dataset.publicSelection).url : window.location.href).searchParams;
+    const incoming = root.dataset.publicSelection ? JSON.parse(root.dataset.publicSelection) : null;
+    const parameters = incoming && incoming.operation !== "create" ? new URLSearchParams() : new URL(incoming ? (incoming.url || incoming.candidateUrl) : window.location.href).searchParams;
+    const visibility = root.querySelector("[data-create-visibility]");
+    if (visibility) visibility.value = parameters.get("visibility") || "";
     const memoryParameter = options.memory_parameter || "memory";
     const requestedMemory = parameters.get(memoryParameter) || "";
     const memoryInputs = Array.prototype.slice.call(root.querySelectorAll("[data-memory-url-memory]"));
@@ -90,6 +93,8 @@
       return target;
     }
 
+    const visibility = root.querySelector("[data-create-visibility]");
+    if (visibility && visibility.value) url.searchParams.set("visibility", visibility.value);
     if (memoryValue) {
       url.searchParams.set(memoryParameter, memoryValue);
     }
@@ -140,20 +145,20 @@
     const row = box.querySelector("[data-setup-custom-role-row]");
     const active = !!(multi && multi.checked && !multi.disabled && selectedPromptMode(root, options.prompt_builder || {}) !== "update");
     box.hidden = !active; box.inert = !active; select.disabled = !active;
-    if (!active) { select.value = ""; custom.value = ""; row.hidden = true; custom.disabled = true; return; }
+    if (!active) { row.hidden = true; custom.disabled = true; return; }
     const data = JSON.parse(box.dataset.roleCatalog);
     const project = window.UAIXNativeProject ? window.UAIXNativeProject.selection(root) : null;
     const ids = project ? project.project_types : [];
     const wanted = new Set(Object.keys(data.roles).filter(id => id.startsWith("common.")));
     ids.forEach(id => (data.projectRoleIds[id] || []).forEach(role => wanted.add(role)));
-    const previous = select.value;
-    const special = select.querySelector('option[value="__custom__"]');
-    select.querySelectorAll('option[data-role-option]').forEach(node => node.remove());
-    Object.keys(data.roles).filter(id => wanted.has(id)).forEach(id => {
-      const option = document.createElement("option"); option.value = id; option.textContent = data.roles[id].label;
-      option.setAttribute("data-role-option", ""); select.insertBefore(option, special);
-    });
-    select.value = wanted.has(previous) || previous === "__custom__" ? previous : "";
+    const previous=select.value;
+    if(select.dataset.roleScope!==ids.join(",")||!select.dataset.roleInitialized){
+      if(window.UAIXCatalogPicker)window.UAIXCatalogPicker.replaceRoleOptions(select,data,ids.length?ids:["__shared_only__"]);
+      else {const special=select.querySelector('option[value="__custom__"]');select.querySelectorAll('option[data-role-option]').forEach(n=>n.remove());for(const id of wanted){const option=document.createElement("option");option.value=id;option.textContent=data.roles[id].label;option.dataset.roleOption="";select.insertBefore(option,special);}}
+      select.value=wanted.has(previous)||previous==="__custom__"?previous:"";
+      select.dataset.roleScope=ids.join(",");select.dataset.roleInitialized="1";
+      if(window.UAIXCatalogPicker)window.UAIXCatalogPicker.refresh(box);
+    }
     if (select.value !== "__custom__") custom.value = "";
     row.hidden = select.value !== "__custom__"; custom.disabled = row.hidden;
     box.querySelector("[data-setup-role-hint]").textContent = selectedPromptMode(root, options.prompt_builder || {}) === "update" ? box.dataset.roleUpdateHint : box.dataset.roleCreateHint;
@@ -170,14 +175,11 @@
     return phase + " " + choice + " Inspect the actual project and author reusable approved role instructions under its single root .uai/ memory. Share via authorized source control. Distinguish role definition, member, assignment, task and grant. Selecting a role is advisory, not enrollment, permission or runtime activation. Use the public role guidance at https://uaix.org/docs/project-types/role-authoring.html only as needed; no additional human page is required. Individual assignments resolve approved role memory and revision before work.";
   }
 
-  // Update is intentionally independent of any hidden Create defaults. Recover actual settings locally.
-  function updateEntryUrl(options) {
-    return options.agent_update.url;
-  }
+  // Update targets are sparse; never borrow hidden Create defaults.
   function buildExistingUpdatePrompt(root, options, entryUrl) {
     const request = root.querySelector("[data-update-request]").value.trim();
-    return ["Refresh and repair the existing UAIX AI memory for this project. Use the project knowledge you already have and your authorized tools. Read " + entryUrl + " and apply the following workflow. Follow the operation and scope selected in this generated prompt. No generated ZIP, upload or MCP connection is required.",
-      request ? "Specific user request (local task scope, not automatic permission): " + request : "No configuration change requested. Perform a full memory health check and repair.",
+    return ["Update / Maintenance. Read " + entryUrl + ". The URL carries explicit target changes only; recover and preserve omitted options, including unknown original values. Review current public guidance. Use authorized local tools.",
+      request ? "Specific user request (local task scope, not automatic permission): " + request : "Perform a full health check and apply only explicit targets in the URL.",
       ...options.agent_update.steps].join("\n\n");
   }
 
@@ -226,9 +228,9 @@
       let instruction = file && file[modeId] ? String(file[modeId]) : "";
       if (nonCode && file) {
         const projectInstructions = {
-          ".uai/memory-maintenance.uai": "Maintain only relevant current memory; remove reviewed obsolete or wrong records, no automatic archive. Keep useful reports private in the selected target or .uai/reports/ if none selected.",
-          ".uai/archives/": "Do not create an archive by default; retain only useful or required evidence in the selected private memory arrangement.",
-          ".uai/report-synthesis.uai": "Distill useful reports into their owning memory records and link to retained private reports in the selected target or .uai/reports/ when none is selected.",
+          ".uai/memory-maintenance.uai": "Maintain only relevant current memory; remove reviewed obsolete or wrong records, no automatic archive. Keep useful reports according to the approved visibility policy in the selected target or .uai/reports/ if none selected.",
+          ".uai/archives/": "Do not create an archive by default; retain only useful or required evidence in the selected visibility-appropriate memory arrangement.",
+          ".uai/report-synthesis.uai": "Distill useful reports into their owning memory records and link to retained visibility-classified reports in the selected target or .uai/reports/ when none is selected.",
           ".uai/stack.uai": "Describe actual authoring, production, research and delivery tools. Do not invent a software stack.",
           ".uai/architecture.uai": "Describe the actual project structure and source relationships; document software architecture only for real code.",
           ".uai/coding-standards.uai": "Preserve the canonical required record; state software-specific rules are not applicable if inspection confirms no code. Apply coding standards to any code found.",
@@ -240,12 +242,13 @@
 
       // Owner direction applies to every project type, not only non-code projects.
       if (file && file.path === ".uai/archives/") return;
-      if (file && file.path === ".uai/memory-maintenance.uai") instruction = "Maintain current relevant memory in one authoritative root. Replace wrong or obsolete facts through reviewed maintenance; no automatic archives. Keep useful reports in the selected private durable target, or .uai/reports/ if no target is selected.";
+      if (file && file.path === ".uai/memory-maintenance.uai") instruction = "Maintain current relevant memory in one authoritative root. Replace wrong or obsolete facts through reviewed maintenance; no automatic archives. Keep useful reports in the selected visibility-appropriate durable target, or .uai/reports/ if no target is selected.";
       if (file && file.path && instruction) {
         lines.push("- " + String(file.path) + ": " + instruction);
       }
     });
     lines.push("");
+    lines.push("Memory visibility target: " + (root.querySelector("[data-create-visibility]")?.value || "restricted until reviewed (preserve existing approved policy if setup already exists)") + ". Independent of storage; no permission to publish. See https://uaix.org/assets/agent-setup-guidance/visibility.txt.");
     lines.push(String(labels.selected_memory || "Selected long-term memory") + ": " + String(memoryOption.label || memoryId));
     if (memoryGuidance[modeId]) {
       lines.push(String(memoryGuidance[modeId]));
@@ -326,6 +329,7 @@
       if (!existing()) return buildWizardUrl(root, options);
       const url = new URL(root.getAttribute("data-wizard-target-url"), document.baseURI);
       url.searchParams.set("operation", mode());
+      if (isUpdate()) updateOnly.querySelectorAll("[data-update-param]").forEach(el=>{const v=el.value.trim();if(v)url.searchParams.set(el.dataset.updateParam,v);});
       if (mode()==="add-agent-type") {const id=addAgent.querySelector("[data-add-agent-role]").value;if(id)url.searchParams.set("role",id);}
       if (mode()==="add-project-type") {const id=addProject.querySelector("[data-add-project-type]").value;if(id)url.searchParams.set("project",id);}
       return url.toString();
@@ -338,11 +342,22 @@
     const primary = root.querySelector("[data-project-primary]");
     const invalid = root.querySelector("[data-invalid-selection]");
     let invalidUrl = !JSON.parse(root.dataset.publicSelection || "{}").selectionValid;
+    function updateValid() {
+      if (!isUpdate()) return true;
+      const field = key => updateOnly.querySelector('[data-update-param="'+key+'"]').value.trim();
+      const list=key=>field(key)?field(key).split(","):[];
+      const ids=list("project"), add=list("project-add"), remove=list("project-remove"), primaryTarget=field("primary");
+      const known=new Set(Array.from(updateOnly.querySelectorAll("datalist option"),el=>el.value));
+      const validList=xs=>xs.every(id=>known.has(id))&&new Set(xs).size===xs.length;
+      const ok=[ids,add,remove].every(validList)&&(!primaryTarget||known.has(primaryTarget))&&!(ids.length&&(add.length||remove.length||primaryTarget))&&!add.some(id=>remove.includes(id))&&!remove.includes(primaryTarget)&&!(field("advanced-persona")==="0"&&field("persona-safety-overlay")==="1");
+      updateOnly.querySelector("[data-update-conflict]").hidden=ok;
+      return ok;
+    }
     function canRender() {
       if (invalidUrl) return false;
       if (!gated) return true;
       if (existing() && !isUpdate()) return !!(operation() && Array.isArray(options.agent_operations.workflows[mode()]));
-      if (isUpdate()) return !!(options.agent_update && typeof options.agent_update.url === "string" && Array.isArray(options.agent_update.steps) && options.agent_update.steps.length);
+      if (isUpdate()) return updateValid() && !!(options.agent_update && typeof options.agent_update.url === "string" && Array.isArray(options.agent_update.steps) && options.agent_update.steps.length);
       const selector = root.querySelector("[data-simple-project-selector]");
       return !!(primary && primary.value && selector && ["bound","ready"].includes(selector.dataset.projectControlsState) && options.prompt_builder && options.prompt_builder.schema && window.UAIXNativeProject && (primary.value === "__discover__" || window.UAIXNativeProject.selection(root)));
     }
@@ -352,7 +367,7 @@
         createOnly.hidden = updating; createOnly.inert = updating;
         updateOnly.hidden = !isUpdate(); updateOnly.inert = !isUpdate();
         createOnly.querySelectorAll("input,select,textarea").forEach(el => {el.disabled=updating;});
-        updateOnly.querySelector("[data-update-request]").disabled = !isUpdate();
+        updateOnly.querySelectorAll("input,select,textarea").forEach(el=>el.disabled=!isUpdate());
         [[addAgent,"add-agent-type"],[addProject,"add-project-type"]].forEach(([box,id])=>{if(!box)return;const active=mode()===id;box.hidden=!active;box.inert=!active;box.querySelectorAll("input,select").forEach(el=>el.disabled=!active);});
         if(addAgent){const custom=addAgent.querySelector("[data-add-agent-role]").value==="__custom__";addAgent.querySelector("[data-add-agent-custom-row]").hidden=!custom;addAgent.querySelector("[data-add-agent-custom]").disabled=addAgent.hidden||!custom;}
         if(addProject){const custom=addProject.querySelector("[data-add-project-type]").value==="custom";addProject.querySelector("[data-add-project-custom-row]").hidden=!custom;addProject.querySelector("[data-add-project-custom]").disabled=addProject.hidden||!custom;}
@@ -405,12 +420,22 @@
 
     if (window.UAIXNativeProject) window.UAIXNativeProject.mount(root, controls, false);
     setSelectionFromLocation(root, options);
-    const params = new URL(root.dataset.publicSelection ? JSON.parse(root.dataset.publicSelection).url : window.location.href).searchParams;
+    const params = new URL(root.dataset.publicSelection ? (JSON.parse(root.dataset.publicSelection).url || JSON.parse(root.dataset.publicSelection).candidateUrl) : window.location.href).searchParams;
     const requestedOperation = params.get("operation");
     if ((options.agent_operations.entries || []).some(op=>op.id===requestedOperation)) { const radio=root.querySelector('[data-memory-prompt-mode="'+requestedOperation+'"]'); if(radio)radio.checked=true; }
     if (mode()==="add-agent-type" && params.has("role")) addAgent.querySelector("[data-add-agent-role]").value=params.get("role");
     if (mode()==="add-project-type" && params.has("project")) addProject.querySelector("[data-add-project-type]").value=params.get("project");
     if (mode()==="create" && params.has("role")) {syncRoleOptions(root,options);root.querySelector("[data-setup-role]").value=params.get("role");}
+    if(window.UAIXCatalogPicker){
+      const picker=window.UAIXCatalogPicker,projectGroups=()=>picker.projectGroups(root.querySelector("[data-project-primary]"));
+      const roleBox=root.querySelector("[data-setup-roles]"),catalog=JSON.parse(roleBox.dataset.roleCatalog);
+      const createRole=roleBox.querySelector("[data-setup-role]");
+      picker.mount(createRole,{key:"create-role",role:true,groups:()=>{const p=window.UAIXNativeProject.selection(root);return picker.roleGroups(catalog,p?.project_types?.length?p.project_types:["__shared_only__"],createRole,root);}});
+      const addRole=addAgent.querySelector("[data-add-agent-role]");
+      picker.mount(addRole,{key:"add-role",role:true,groups:()=>picker.roleGroups(catalog,null,addRole,root)});
+      picker.mount(addProject.querySelector("[data-add-project-type]"),{key:"add-project",groups:projectGroups});
+      for(const key of ["project","project-add","project-remove","primary"]){const f=updateOnly.querySelector('[data-update-param="'+key+'"]');picker.mount(f,{key:"update-"+key,multiple:key!=="primary",ordered:key==="project",primary:key==="project",empty:f.placeholder,groups:projectGroups});}
+    }
     render();
     if (window.UAIXNativeProject) window.UAIXNativeProject.ready(root);
     if(root.querySelector("[data-simple-project-selector]")){
@@ -421,8 +446,10 @@
     }
 
     if (controls) {
-      controls.addEventListener("change", function(){invalidUrl=false;if(invalid)invalid.hidden=true;render();});
-      controls.addEventListener("input", function(event){if(event.target.matches("[data-project-custom], [data-setup-custom-role], [data-update-request], [data-add-agent-target], [data-add-agent-custom], [data-add-project-custom]"))render();});
+      controls.addEventListener("change", function(){render();});
+      const resetInvalid=root.querySelector("[data-reset-invalid-url]");
+      if(resetInvalid)resetInvalid.addEventListener("click",function(){invalidUrl=false;if(invalid)invalid.hidden=true;resetInvalid.hidden=true;render();});
+      controls.addEventListener("input", function(event){if(event.target.matches("[data-project-custom], [data-setup-custom-role], [data-update-request], [data-add-agent-target], [data-add-agent-custom], [data-add-project-custom], [data-update-param]"))render();});
     }
 
     if (copyButton) {

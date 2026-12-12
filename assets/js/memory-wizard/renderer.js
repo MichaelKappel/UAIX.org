@@ -125,7 +125,7 @@
         const profile = window.UAIXNativeProject && window.UAIXNativeProject.selection(s.root);
         const ids = profile && Array.isArray(profile.project_types) ? profile.project_types : [];
         const recommended = ids.length ? Array.from(new Set(ids.flatMap(id => mapping[id] || []))) : Object.keys(roles);
-        return { roles, recommended, key: ids.join(",") };
+        return { roles, recommended, mapping, ids, key: ids.join(",") };
       }
 
   function typeTemplate(role) {
@@ -148,7 +148,8 @@
         select.setAttribute("data-wizard-agent-index", String(index));
         const option = (value, text) => { const opt = document.createElement("option"); opt.value = value; opt.textContent = s.uiText(text); select.appendChild(opt); };
         option("", "Select agent type");
-        data.recommended.forEach(id => { if (data.roles[id]) option(id, data.roles[id].label); });
+        if(window.UAIXCatalogPicker){window.UAIXCatalogPicker.replaceRoleOptions(select,{roles:data.roles,projectRoleIds:data.mapping},data.ids);}
+        else data.recommended.forEach(id => { if (data.roles[id]) option(id, data.roles[id].label); });
         if (data.roles[record.role] && !data.recommended.includes(record.role)) option(record.role, data.roles[record.role].label + " (existing selection)");
         option("__uaix_other__", "Other");
         const existingCustom = !!record.role && !data.roles[record.role];
@@ -193,6 +194,7 @@
         label.append(title, select);
         wrapper.append(label, custom.label, button);
         showApplicable();
+        if(window.UAIXCatalogPicker)window.UAIXCatalogPicker.mount(select,{key:"wizard-role-"+index,role:true,groups:()=>window.UAIXCatalogPicker.roleGroups({roles:data.roles,projectRoleIds:data.mapping},data.ids,select,s.root)});
         return wrapper;
       }
 

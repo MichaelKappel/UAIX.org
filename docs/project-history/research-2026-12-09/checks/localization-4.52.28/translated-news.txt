@@ -1,0 +1,264 @@
+@@ conformance-packet-and-regression-guidance-update zh-CN
+UAIX 一致性证据材料包与回归测试指引更新
+UAIX 明确了验证器导出结果、测试用例基线和发布链接应如何一并作为可复用的公开一致性证据。
+UAIX 已明确当前公开一致性证据应如何从验证器传递至发布材料包和可重复的回归检查。
+变更内容
+{实施}现已为达到发布就绪条件的实现定义更明确的当前公开一致性证据材料包。
+{工具}现已更直接地说明基于测试用例的回归检查和导出的验证器结果应如何随发布记录一并保留。
+{验证器}现已区分当前公开一致性证据与尚未发布的独立认证或徽章计划。
+{治理}现已将可复用的公开一致性证据材料包列为近期信任建设工作，先于对更广泛保障范围的声明。
+如何使用本次更新
+使用{验证器}生成与审查所用的确切配置文件、模式、注册表及测试用例路径相关联的证据。
+通过{实施}、{变更日志}和{新闻}保留这些证据，使发布声明始终可供审查。
+将通过验证的结果视为符合已发布记录的当前公开证据，而非永久认证标志或合作伙伴背书。
+为何重要
+当一致性证明易于重新运行、引用和跨版本比较时，UAIX 更容易获得信任。本次更新强化了公开证据层，并未虚构网站尚未发布的认证计划。
+@@ conformance-packet-and-regression-guidance-update fr-FR
+UAIX : mise à jour du dossier de conformité et des consignes de non-régression
+UAIX a précisé comment les exports du validateur, les jeux de test de référence et les liens de version doivent être conservés ensemble comme preuves publiques de conformité réutilisables.
+UAIX a précisé comment les preuves publiques actuelles de conformité doivent passer du validateur aux dossiers de publication et aux vérifications de non-régression reproductibles.
+Ce qui a changé
+La page {Implémentations} définit désormais plus clairement le dossier public de conformité actuel pour les implémentations prêtes à être publiées.
+La page {Outils} indique désormais plus directement comment les vérifications de non-régression fondées sur des jeux de test et les résultats exportés du validateur doivent rester associés à l’historique des publications.
+Le {Validateur} distingue désormais les preuves publiques actuelles de conformité d’un éventuel programme distinct de certification ou de badges qui n’a pas encore été publié.
+La page {Gouvernance} considère désormais les dossiers publics de conformité réutilisables comme un travail de confiance à court terme, avant toute revendication de garanties plus étendues.
+Comment utiliser cette mise à jour
+Utilisez le {Validateur} pour produire des preuves liées aux profils, schémas, registres et chemins des jeux de test exacts utilisés lors de la revue.
+Conservez ces preuves dans les rubriques {Implémentations}, {Journal des modifications} et {Actualités} afin que les déclarations de publication restent vérifiables.
+Considérez un résultat positif comme une preuve publique actuelle d’alignement sur les publications, et non comme une marque de certification permanente ou un soutien de la part d’un partenaire.
+Pourquoi c’est important
+UAIX inspire davantage confiance lorsque ses preuves de conformité sont faciles à reproduire, à citer et à comparer entre versions. Cette mise à jour renforce ce dispositif de preuve publique sans inventer de programme de certification qui n’aurait pas encore été publié sur le site.
+@@ conformance-packet-and-regression-guidance-update es-ES
+UAIX: actualización del expediente de conformidad y las orientaciones de regresión
+UAIX ha aclarado cómo deben conservarse juntos los resultados exportados del validador, las referencias de los casos de prueba y los enlaces de versiones como evidencias públicas de conformidad reutilizables.
+UAIX ha aclarado cómo deben pasar las evidencias públicas de conformidad actuales del validador a los expedientes de publicación y las comprobaciones de regresión repetibles.
+Qué ha cambiado
+{Implementaciones} define ahora con mayor claridad el expediente público de conformidad actual para implementaciones listas para su publicación.
+{Herramientas} indica ahora más directamente cómo deben mantenerse las comprobaciones de regresión basadas en casos de prueba y los resultados exportados del validador vinculados al historial de publicaciones.
+El {Validador} distingue ahora las evidencias públicas de conformidad actuales de un programa independiente de certificación o distintivos que aún no se ha publicado.
+{Gobernanza} considera ahora los expedientes públicos de conformidad reutilizables una tarea de confianza a corto plazo, antes de formular afirmaciones sobre garantías más amplias.
+Cómo utilizar esta actualización
+Utilice el {Validador} para generar evidencias vinculadas a los perfiles, esquemas, registros y rutas de casos de prueba exactos empleados durante la revisión.
+Mantenga esas evidencias vinculadas a {Implementaciones}, el {Registro de cambios} y las {Noticias} para que las declaraciones sobre publicaciones sigan siendo revisables.
+Considere un resultado satisfactorio como evidencia pública actual de alineación con la documentación publicada, no como un sello de certificación permanente ni como aval de un socio.
+Por qué es importante
+UAIX resulta más fiable cuando sus pruebas de conformidad son fáciles de repetir, citar y comparar entre versiones. Esta actualización refuerza ese conjunto de evidencias públicas sin inventar un programa de certificación que el sitio aún no haya publicado.
+@@ proof-packet-and-roadmap-signals-update zh-CN
+UAIX 首份证明材料包与路线图信号更新
+UAIX 明确了首份公开证明的工作流程，并解释读者应如何根据当前已发布记录理解路线图信号。
+UAIX 增添了更实用的首份证明流程和路线图阅读指引，使采用者能够从评估阶段进入可复用的公开证据材料包准备阶段，而无需猜测网站后续工作的优先级。
+变更内容
+{快速入门}现已说明团队如何首次执行公开验证，以组装首个可移植证据材料包。
+{工具}现已提供入门级一致性验证路径，将一个示例或候选消息转化为可复用的审查制品。
+{治理}和{参考资料与贡献者}现已说明，在独立路线图或贡献者页面正式发布之前，如何根据已发布记录解读当前路线图信号。
+如何使用本次更新
+需要从首次阅读到首份证明材料包的最短当前路径时，请从{快速入门}开始。
+使用{工具}和{验证器}将一个配置文件、示例或候选消息转化为可供审查的一致性证据。
+在明确发布更广泛的渠道之前，请将{治理}、{参考资料与贡献者}、{变更日志}和{新闻}作为当前公开路线图和参与渠道。
+为何重要
+当首份证明材料包和近期路线图均可从公开记录本身还原时，UAIX 更易于参与，也更便于据此交付实现。本次更新降低了参与门槛，但未声称网站尚未发布的公开联系渠道、问题跟踪系统或生态计划已经存在。
+@@ proof-packet-and-roadmap-signals-update fr-FR
+UAIX : mise à jour du premier dossier de preuves et des indications de la feuille de route
+UAIX a clarifié le premier processus de preuve publique et expliqué comment interpréter les indications de la feuille de route à partir des publications en vigueur.
+UAIX a ajouté des indications plus pratiques pour constituer un premier dossier de preuves et lire la feuille de route, afin que les équipes puissent passer de l’évaluation à un dossier public réutilisable sans devoir deviner les prochaines priorités du site.
+Ce qui a changé
+La page {Premiers pas} explique désormais une première exécution de validation publique pour les équipes qui constituent leur premier dossier de preuves portable.
+La page {Outils} propose désormais un parcours élémentaire de vérification de conformité qui transforme un exemple ou un message candidat en artefact de revue réutilisable.
+Les rubriques {Gouvernance} et {Références et contributeurs} expliquent désormais comment lire les indications actuelles de la feuille de route dans les publications, en attendant la publication officielle d’un espace distinct consacré à la feuille de route ou aux contributeurs.
+Comment utiliser cette mise à jour
+Commencez par {Premiers pas} pour suivre le parcours actuel le plus court entre la première lecture et le premier dossier de preuves.
+Utilisez les {Outils} et le {Validateur} pour transformer un profil, un exemple ou un message candidat en preuves de conformité vérifiables.
+Consultez {Gouvernance}, {Références et contributeurs}, le {Journal des modifications} et les {Actualités} pour connaître la feuille de route publique et les possibilités de participation actuelles, jusqu’à la publication explicite de canaux plus étendus.
+Pourquoi c’est important
+Il est plus facile de participer à UAIX et de livrer des implémentations qui s’y appuient lorsque le premier dossier de preuves et la feuille de route à court terme peuvent tous deux être reconstitués à partir des publications. Cette mise à jour facilite la participation sans revendiquer de canaux de contact publics, de systèmes de suivi des tickets ou de programmes d’écosystème non encore publiés sur le site.
+@@ proof-packet-and-roadmap-signals-update es-ES
+UAIX: actualización del primer expediente de evidencias y las señales de la hoja de ruta
+UAIX ha aclarado el primer flujo de demostración pública y explicado cómo interpretar las señales de la hoja de ruta a partir de la documentación publicada vigente.
+UAIX ha incorporado orientaciones más prácticas para obtener la primera prueba y consultar la hoja de ruta, de modo que los equipos puedan pasar de la evaluación a un expediente público reutilizable sin tener que adivinar las próximas prioridades del sitio.
+Qué ha cambiado
+{Primeros pasos} explica ahora una primera ejecución de validación pública para los equipos que preparan su primer expediente de evidencias portátil.
+{Herramientas} ofrece ahora un recorrido básico de comprobación de conformidad que convierte un ejemplo o mensaje candidato en un artefacto de revisión reutilizable.
+{Gobernanza} y {Referencias y colaboradores} explican ahora cómo interpretar las señales actuales de la hoja de ruta a partir de la documentación publicada, hasta que se publique formalmente un espacio independiente para la hoja de ruta o los colaboradores.
+Cómo utilizar esta actualización
+Comience por {Primeros pasos} cuando necesite el recorrido actual más corto desde la primera lectura hasta el primer expediente de evidencias.
+Utilice {Herramientas} y el {Validador} para convertir un perfil, un ejemplo o un mensaje candidato en evidencias de conformidad que puedan revisarse.
+Consulte {Gobernanza}, {Referencias y colaboradores}, el {Registro de cambios} y las {Noticias} como espacios públicos actuales de hoja de ruta y participación hasta que se publiquen explícitamente canales más amplios.
+Por qué es importante
+Resulta más fácil participar en UAIX y entregar implementaciones basadas en él cuando tanto el primer expediente de evidencias como la hoja de ruta a corto plazo pueden reconstruirse a partir de la propia documentación pública. Esta actualización facilita la participación sin afirmar la existencia de canales públicos de contacto, sistemas de seguimiento de incidencias ni programas del ecosistema que el sitio aún no haya publicado.
+@@ evaluation-and-maturity-guidance-update zh-CN
+UAIX 评估与成熟度指引更新
+UAIX 明确了外部读者应如何评估当前成熟度、已发布的支持范围和面向外部的公开标准服务描述。
+UAIX 已明确外部读者应如何评估当前公开网站，使采用者能够区分已发布的基础设施与面向未来的工作，而无需猜测组织规模。
+变更内容
+{快速入门}现已为判断当前公开记录是否足以开展初次采用工作的团队提供更快捷的评估清单。
+{关于}现已将已发布的内容与更广泛的治理、政策及生态服务区分开来；除非明确发布，后者仍属于未来工作。
+{新闻媒体}现已提供更严谨的成熟度表述框架，使对外摘要聚焦已发布记录，而不夸大规模、人员配置或组织完备程度。
+如何使用本次更新
+需要最快速地评估当前上线内容时，请从{快速入门}开始。
+需要清楚了解 UAIX 当前的定位及其成熟度评估方法时，请参阅{关于}。
+当目录、记者、研究人员或面向合作伙伴的说明需要严格符合已发布事实的对外表述时，请参阅{新闻媒体}。
+一并保留{参考资料与贡献者}、{变更日志}和{新闻}，使评估和发布背景可追溯。
+为何重要
+当正当性、持久性和采用者的信心来自可见的公开记录而非暗示存在的私有组织结构时，UAIX 更容易获得信任。本次更新缩短了评估路径，并未声称网站尚未发布的公开渠道或治理层级已经存在。
+@@ evaluation-and-maturity-guidance-update fr-FR
+UAIX : mise à jour des consignes d’évaluation et de maturité
+UAIX a précisé comment les lecteurs externes doivent évaluer la maturité actuelle, la prise en charge publiée et les descriptions externes du dispositif public de normalisation.
+UAIX a précisé comment les lecteurs externes doivent évaluer le site public actuel, afin que les équipes puissent distinguer l’infrastructure publiée des travaux futurs sans devoir supposer l’envergure de l’organisation.
+Ce qui a changé
+La page {Premiers pas} propose désormais une liste de contrôle d’évaluation plus rapide pour les équipes qui déterminent si les publications actuelles suffisent à une première adoption.
+La rubrique {À propos} distingue désormais ce qui est déjà publié des dispositifs plus larges de gouvernance, de politique et d’écosystème, qui restent des travaux futurs tant qu’ils ne sont pas explicitement publiés.
+La rubrique {Presse} encadre désormais plus précisément la présentation de la maturité, de sorte que les synthèses externes mettent l’accent sur les publications sans exagérer la taille, les effectifs ni le degré d’achèvement institutionnel.
+Comment utiliser cette mise à jour
+Commencez par {Premiers pas} pour évaluer le plus rapidement possible l’état actuel du dispositif de lancement.
+Consultez {À propos} pour comprendre ce qu’est UAIX aujourd’hui et comment évaluer sa maturité actuelle.
+Consultez {Presse} lorsqu’un annuaire, un journaliste, un chercheur ou une note destinée à un partenaire requiert des formulations externes strictement conformes aux faits publiés.
+Conservez les {Références et contributeurs}, le {Journal des modifications} et les {Actualités} pour que le contexte d’évaluation et de publication reste traçable.
+Pourquoi c’est important
+UAIX inspire davantage confiance lorsque la légitimité, la pérennité et la confiance des équipes reposent sur des publications visibles plutôt que sur une structure privée supposée. Cette mise à jour accélère l’évaluation sans revendiquer de canaux publics ou de niveaux de gouvernance non encore publiés sur le site.
+@@ evaluation-and-maturity-guidance-update es-ES
+UAIX: actualización de las orientaciones de evaluación y madurez
+UAIX ha aclarado cómo deben evaluar los lectores externos la madurez actual, el soporte publicado y las descripciones externas del conjunto público de estándares.
+UAIX ha aclarado cómo deben evaluar los lectores externos el sitio público actual, para que los equipos puedan distinguir la infraestructura publicada del trabajo futuro sin tener que suponer la escala de la organización.
+Qué ha cambiado
+{Primeros pasos} incluye ahora una lista de comprobación de evaluación más rápida para los equipos que deciden si la documentación pública actual basta para iniciar la adopción.
+{Acerca de} distingue ahora lo ya publicado de los ámbitos más amplios de gobernanza, política y ecosistema, que siguen siendo trabajo futuro mientras no se publiquen explícitamente.
+{Prensa} ofrece ahora un marco de madurez más preciso para que los resúmenes externos destaquen la documentación publicada sin exagerar el tamaño, la plantilla ni el grado de desarrollo institucional.
+Cómo utilizar esta actualización
+Comience por {Primeros pasos} cuando necesite evaluar con la mayor rapidez el estado actual del conjunto de recursos del lanzamiento.
+Consulte {Acerca de} cuando necesite la explicación más clara de qué es UAIX hoy y cómo evaluar su madurez actual.
+Consulte {Prensa} cuando un directorio, periodista, investigador o nota destinada a socios requiera formulaciones externas ajustadas a los hechos publicados.
+Mantenga vinculados {Referencias y colaboradores}, el {Registro de cambios} y las {Noticias} para que el contexto de evaluación y publicación siga siendo trazable.
+Por qué es importante
+UAIX resulta más fiable cuando la legitimidad, la continuidad y la confianza de quienes lo adoptan provienen de documentación pública visible, en lugar de una estructura privada supuesta. Esta actualización agiliza la evaluación sin afirmar la existencia de canales públicos o niveles de gobernanza que el sitio aún no haya publicado.
+@@ public-publication-surface-launch zh-CN
+UAIX 公开发布平台上线
+UAIX 公开标准网站、首条公开 UAI-1 验证路径及初始引用和发布记录的上线说明。
+通用人工智能交换（Universal Artificial Intelligence Exchange，UAIX）已为 UAI 开设专门的公开标准与发布网站，以 UAI-1 为首个规范性版本，围绕规范、模式、注册表记录、示例、治理说明、参考资料、实施路径和版本化发布包构建。
+上线内容
+{UAI-1}、{模式}、{注册表}、{示例}和{验证器}建立了首条公开验证路径。
+{实施}建立了发布与运行时路径，将记录转化为可部署的证据。
+{参考资料与贡献者}、{新闻媒体}和{变更日志}建立了引用指引、经认可的表述及发布历史。
+如何使用本上线记录
+将{UAI-1}作为当前规范性版本阅读。
+依据{模式}、{注册表}、{示例}和{验证器}执行验证。
+为发布或运行时工作选择相关的{实施}路径。
+将{变更日志}和{新闻}作为持续更新的公开发布记录。
+上线立场
+本说明标志着公开网站的启用。后续变更日志和新闻归档条目将记录规范、验证路径、发现文件及实施证据自此如何演变。
+@@ public-publication-surface-launch fr-FR
+UAIX : lancement de l’espace de publication publique
+Note de lancement du site public de normalisation UAIX, du premier parcours public de validation UAI-1 et des premières références de citation et de publication.
+Universal Artificial Intelligence Exchange (UAIX) a ouvert un site public consacré aux normes et aux publications UAI. UAI-1 en constitue la première version normative, structurée autour des spécifications, des schémas, des entrées de registre, des exemples, des notes de gouvernance, des références, des filières de mise en œuvre et des paquets de publication versionnés.
+Ce qui a été lancé
+{UAI-1}, les {Schémas}, le {Registre}, les {Exemples} et le {Validateur} établissent le premier parcours public de validation.
+La rubrique {Implémentations} définit les filières de publication et d’exécution qui transforment les publications en preuves déployables.
+Les {Références et contributeurs}, la {Presse} et le {Journal des modifications} établissent les consignes de citation, les formulations approuvées et l’historique des publications.
+Comment utiliser cette note de lancement
+Lisez {UAI-1} comme la version normative actuelle.
+Effectuez la validation à l’aide des {Schémas}, du {Registre}, des {Exemples} et du {Validateur}.
+Choisissez la filière d’{implémentation} pertinente pour vos travaux de publication ou d’exécution.
+Utilisez le {Journal des modifications} et les {Actualités} comme historique public continu des publications.
+Positionnement au lancement
+Cette note marque l’ouverture du site public. Les entrées ultérieures du journal des modifications et des archives d’actualités consigneront l’évolution de la spécification, du parcours de validation, des fichiers de découverte et des preuves de mise en œuvre à partir de ce lancement.
+@@ public-publication-surface-launch es-ES
+UAIX: lanzamiento del espacio público de publicación
+Nota de lanzamiento del sitio público de estándares de UAIX, el primer recorrido público de validación UAI-1 y el registro inicial de citas y publicaciones.
+Universal Artificial Intelligence Exchange (UAIX) ha abierto un sitio público dedicado a los estándares y publicaciones de UAI, con UAI-1 como primera versión normativa, estructurado en torno a especificaciones, esquemas, registros, ejemplos, notas de gobernanza, referencias, vías de implementación y paquetes de publicación versionados.
+Qué se ha lanzado
+{UAI-1}, los {Esquemas}, el {Registro}, los {Ejemplos} y el {Validador} establecen el primer recorrido público de validación.
+{Implementaciones} establece las vías de publicación y ejecución que convierten la documentación en evidencias desplegables.
+{Referencias y colaboradores}, {Prensa} y el {Registro de cambios} establecen las orientaciones para las citas, el lenguaje aprobado y el historial de publicaciones.
+Cómo utilizar este registro de lanzamiento
+Lea {UAI-1} como la versión normativa actual.
+Valide conforme a los {Esquemas}, el {Registro}, los {Ejemplos} y el {Validador}.
+Elija la vía de {implementación} pertinente para las tareas de publicación o ejecución.
+Utilice el {Registro de cambios} y las {Noticias} como historial público continuo de publicaciones.
+Posición en el lanzamiento
+Esta nota marca la apertura del sitio público. Las entradas posteriores del registro de cambios y del archivo de noticias documentarán cómo evolucionan desde este punto la especificación, el recorrido de validación, los archivos de descubrimiento y las evidencias de implementación.
+@@ program-model-and-adoption-kit-update zh-CN
+UAIX 项目运作模式与采用工具包更新
+UAIX 明确了当前公开工作通过记录类别和实施路径组织，以及采用工具包由已发布记录组装而成。
+UAIX 已明确当前公开项目的运作模式，并进一步说明采用工具包的组装路径，使新读者了解网站当前的预期使用方式。
+变更内容
+{关于}和{快速入门}现已更直接地说明，UAIX 当前通过记录类别和实施路径运作，而非依托更广泛的活动或会员体系。
+{实施}现已说明，当前采用工具包由已发布记录组装而成，而不是作为独立下载包分发。
+{新闻}现已在归档路由呈现其页面级指引，使读者浏览更新时即可了解发布说明的定位。
+如何使用本次更新
+在推断更广泛的组织结构之前，请使用{快速入门}和{关于}了解当前公开运作模式。
+从{UAI-1}、{模式}、{注册表}、{示例}、{验证器}和{实施}组装当前采用材料包。
+一并保留{参考资料与贡献者}、{变更日志}和{新闻}，使材料包同时携带发现信息、兼容性和发布背景。
+为何重要
+当网站明确说明已存在的内容以及读者应如何组装当前公开记录时，UAIX 更易于评估。本次更新改善了运作透明度，并未虚构网站尚未发布的新项目服务。
+@@ program-model-and-adoption-kit-update fr-FR
+UAIX : mise à jour du modèle de fonctionnement et du kit d’adoption
+UAIX a précisé que ses travaux publics actuels sont organisés en familles de documents et en filières de mise en œuvre, et que le kit d’adoption est constitué à partir des publications.
+UAIX a clarifié son modèle de fonctionnement public actuel et explicité la procédure de constitution du kit d’adoption, afin que les nouveaux lecteurs comprennent comment utiliser le site aujourd’hui.
+Ce qui a changé
+Les rubriques {À propos} et {Premiers pas} indiquent désormais plus directement qu’UAIX fonctionne actuellement par familles de documents et filières de mise en œuvre, et non par un dispositif plus large d’événements ou d’adhésion.
+La page {Implémentations} explique désormais que le kit d’adoption actuel est constitué à partir des publications, et non distribué sous forme de téléchargement autonome distinct.
+La rubrique {Actualités} affiche désormais ses consignes générales sur la route d’archivage, afin que les orientations relatives aux notes de version soient visibles là où les lecteurs parcourent les mises à jour.
+Comment utiliser cette mise à jour
+Consultez {Premiers pas} et {À propos} pour comprendre le modèle public actuel avant de supposer l’existence d’une structure institutionnelle plus vaste.
+Constituez le dossier d’adoption actuel à partir de {UAI-1}, des {Schémas}, du {Registre}, des {Exemples}, du {Validateur} et des {Implémentations}.
+Conservez les {Références et contributeurs}, le {Journal des modifications} et les {Actualités} pour que le dossier réunisse les informations de découverte, de compatibilité et de publication.
+Pourquoi c’est important
+UAIX est plus facile à évaluer lorsque le site précise à la fois ce qui existe déjà et comment les lecteurs doivent constituer le dossier public actuel. Cette mise à jour clarifie le fonctionnement sans inventer de nouveau dispositif qui n’aurait pas encore été publié sur le site.
+@@ program-model-and-adoption-kit-update es-ES
+UAIX: actualización del modelo de funcionamiento y el kit de adopción
+UAIX ha aclarado que su trabajo público actual se organiza en familias de documentos y vías de implementación, y que el kit de adopción se prepara a partir de la documentación publicada.
+UAIX ha aclarado el modelo de funcionamiento público actual y ha hecho más explícito el proceso de preparación del kit de adopción, para que los nuevos lectores comprendan cómo está previsto utilizar el sitio hoy.
+Qué ha cambiado
+{Acerca de} y {Primeros pasos} indican ahora más directamente que UAIX funciona actualmente mediante familias de documentos y vías de implementación, no mediante una estructura más amplia de eventos o membresía.
+{Implementaciones} explica ahora que el kit de adopción actual se prepara a partir de la documentación publicada en lugar de distribuirse como una descarga independiente.
+{Noticias} muestra ahora sus orientaciones generales en la ruta del archivo para que la posición sobre las notas de versión sea visible donde los lectores consultan las actualizaciones.
+Cómo utilizar esta actualización
+Consulte {Primeros pasos} y {Acerca de} para comprender el modelo de funcionamiento público actual antes de inferir una estructura institucional más amplia.
+Prepare el expediente de adopción actual a partir de {UAI-1}, los {Esquemas}, el {Registro}, los {Ejemplos}, el {Validador} y {Implementaciones}.
+Mantenga vinculados {Referencias y colaboradores}, el {Registro de cambios} y las {Noticias} para que el expediente reúna el contexto de descubrimiento, compatibilidad y publicación.
+Por qué es importante
+UAIX resulta más fácil de evaluar cuando el sitio explica tanto lo que ya existe como la forma en que los lectores deben reunir la documentación pública actual. Esta actualización aporta claridad sobre su funcionamiento sin inventar un nuevo programa que el sitio aún no haya publicado.
+@@ homepage-orientation-and-trust-surface-update zh-CN
+UAIX 首页导览与信任信息更新
+UAIX 更新了首页和公开入口指引，使首次访问的读者更清楚地了解当前信任信息、支持边界和采用路径。
+UAIX 已更新首页及其他公开入口指引，使首次访问的读者能够了解当前信任信息、支持边界和采用路径，而无需从更深层的页面自行推断。
+变更内容
+首页现已在入口处更直接地说明当前已发布的实施路径、信任立场和支持边界。
+首页导览文案现已引导读者将{快速入门}、{UAI-1}、{实施}和{治理}作为评估的主要入口。
+首页的信任说明现已与{参考资料与贡献者}、{变更日志}及公开发布记录更加一致，使访问者能够了解当前已发布的内容和仍属于未来工作的事项。
+如何使用本次更新
+使用{首页}获取当前上线内容与信任立场的最简公开摘要。
+需要评估和入门路径时，请继续阅读{快速入门}。
+需要了解当前支持边界、发布纪律和公开政策立场时，请参阅{实施}和{治理}。
+当入口摘要需要持久的公开验证依据时，请一并保留{参考资料与贡献者}和{变更日志}。
+为何重要
+当入口清楚说明更深入的记录已经证明的内容时，UAIX 更容易获得信任。本次更新提高了首次阅读页面的准确性，并未虚构网站尚未发布的更广泛的合作伙伴、治理或认证结构。
+@@ homepage-orientation-and-trust-surface-update fr-FR
+UAIX : mise à jour de l’orientation sur la page d’accueil et des informations de confiance
+UAIX a actualisé la page d’accueil et les points d’entrée publics pour que les nouveaux lecteurs comprennent mieux les informations de confiance actuelles, les limites de prise en charge et le parcours d’adoption.
+UAIX a actualisé la page d’accueil et les autres points d’entrée publics pour que les nouveaux lecteurs comprennent les informations de confiance actuelles, les limites de prise en charge et le parcours d’adoption sans devoir les déduire de pages plus approfondies.
+Ce qui a changé
+La page d’accueil indique désormais plus directement, dès l’entrée, les filières publiées actuelles, les orientations en matière de confiance et les limites de prise en charge.
+Le texte d’orientation de la page d’accueil dirige désormais les lecteurs vers {Premiers pas}, {UAI-1}, {Implémentations} et {Gouvernance} comme principaux points d’entrée pour l’évaluation.
+Les informations de confiance de la page d’accueil sont désormais mieux alignées sur les {Références et contributeurs}, le {Journal des modifications} et l’historique des publications publiques, afin que les visiteurs distinguent les éléments déjà publiés des travaux futurs.
+Comment utiliser cette mise à jour
+Consultez l’{Accueil} pour obtenir le résumé public le plus court du dispositif de lancement actuel et des orientations en matière de confiance.
+Poursuivez avec {Premiers pas} lorsque vous avez besoin du parcours d’évaluation et d’intégration initiale.
+Consultez {Implémentations} et {Gouvernance} pour connaître les limites actuelles de prise en charge, les règles de publication et les orientations publiques en matière de politique.
+Conservez les {Références et contributeurs} et le {Journal des modifications} lorsque le résumé des points d’entrée nécessite des preuves publiques durables.
+Pourquoi c’est important
+UAIX inspire davantage confiance lorsque sa page d’entrée expose clairement ce que les publications détaillées démontrent déjà. Cette mise à jour améliore la précision de la première lecture sans inventer de structure plus large de partenariat, de gouvernance ou de certification qui n’aurait pas encore été publiée sur le site.
+@@ homepage-orientation-and-trust-surface-update es-ES
+UAIX: actualización de la orientación de la página de inicio y la información de confianza
+UAIX ha actualizado la página de inicio y las indicaciones de acceso público para que los nuevos lectores comprendan mejor la información de confianza actual, los límites del soporte y el recorrido de adopción.
+UAIX ha actualizado la página de inicio y otras indicaciones de acceso público para que los nuevos lectores comprendan la información de confianza actual, los límites del soporte y el recorrido de adopción sin tener que deducirlos de páginas más detalladas.
+Qué ha cambiado
+La página de inicio indica ahora más directamente, desde el primer acceso, las vías publicadas actuales, la posición sobre confianza y los límites del soporte.
+El texto de orientación de la portada dirige ahora a los lectores hacia {Primeros pasos}, {UAI-1}, {Implementaciones} y {Gobernanza} como puntos principales de entrada para la evaluación.
+La información de confianza de la página de inicio se ajusta ahora mejor a {Referencias y colaboradores}, el {Registro de cambios} y el historial público de publicaciones, para que los visitantes puedan distinguir lo publicado de lo que sigue siendo trabajo futuro.
+Cómo utilizar esta actualización
+Consulte {Inicio} para obtener el resumen público más breve del conjunto actual de recursos del lanzamiento y la posición sobre confianza.
+Continúe con {Primeros pasos} cuando necesite el recorrido de evaluación e incorporación inicial.
+Consulte {Implementaciones} y {Gobernanza} cuando necesite conocer los límites del soporte, las reglas de publicación y la posición sobre políticas públicas actuales.
+Mantenga vinculados {Referencias y colaboradores} y el {Registro de cambios} cuando el resumen de los puntos de entrada necesite evidencias públicas duraderas.
+Por qué es importante
+UAIX resulta más fiable cuando el punto de entrada explica claramente lo que ya demuestra la documentación más detallada. Esta actualización mejora la precisión de la primera lectura sin inventar una estructura más amplia de socios, gobernanza o certificación que el sitio aún no haya publicado.

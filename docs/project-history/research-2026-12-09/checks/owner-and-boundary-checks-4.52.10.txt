@@ -1,0 +1,12 @@
+PASS parent SHA-256 45d371a91fad41b799c72fe34ec6263db7e7ce0f50f79ce05019d16da0800d58 and 2636 payload entries (parent preflight).
+PASS 2566 inherited payload files outside explicitly allowed campaign/typed-owner changes unchanged, including all public runtime, configuration, anchors, contacts, historical deployments.
+PASS ten original attachment byte digests match inherited intake; no report removed.
+PASS 215 source locators in receipt suite; 28 owner readback proofs checked against actual owner-section bytes and exact text.
+PASS all 32 prior figure receipts unchanged; limited legibility and rights remain.
+PASS both typed exports 43 file digests refreshed.
+PASS 18 reference bundles / 404 members validated against corresponding local prebuilt payload inventory (bundle-readback-4.52.10.json).
+PASS continuation text equals persisted typed next_loop fields.
+PASS: 2639 files byte and mtime_ns identical across all three test suites and two read-only gate runs; gate stdout byte-identical.
+PASS fresh read-only gate 10 active, zero missing/unexpected/duplicate paths, zero retirement candidates.
+PASS 46 tests, 56 local setup resolver/SSR/browser assertions, 34 local HTTP assertions. Four export checks are filename-marker absence only.
+BLOCKED complete semantic, citation, rights, protected durable retention; no independent acceptance, external CI or deployment; no remote origin/cache probe without new evidence.

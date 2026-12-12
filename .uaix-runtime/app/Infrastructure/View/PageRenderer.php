@@ -60,8 +60,11 @@ final class PageRenderer
         ]);
 
         return Response::html($html, $status, [
-            'Cache-Control' => str_contains($requestPath, '/tools/ai-memory-setup-url-builder') || str_contains($requestPath, '/tools/ai-memory-package-wizard') ? 'no-cache, must-revalidate' : 'public, max-age=300, stale-while-revalidate=86400',
+            'Cache-Control' => ($this->site['package_identity_required'] ?? false) && ($this->site['package_identity_status'] ?? '') !== 'valid'
+                ? 'no-store'
+                : (str_contains($requestPath, '/tools/ai-memory-setup-url-builder') || str_contains($requestPath, '/tools/ai-memory-package-wizard') ? 'no-cache, must-revalidate' : 'public, max-age=300, stale-while-revalidate=86400'),
             'Content-Language' => $locale->tag,
+            'X-UAIX-Package-Version' => (string) (($this->site['package_version'] ?? '') ?: 'unavailable'),
             'Vary' => 'Accept-Encoding',
             ...$headers,
         ]);
@@ -361,11 +364,16 @@ final class PageRenderer
      * @param array<string, string> $labels
      * @return list<array{label: string, path: string, current: bool}>
      */
-    public static function documentBreadcrumbs(string $path, string $title, array $labels): array
+    public static function documentBreadcrumbs(string $path, string $title, array $labels, ?string $parentPath = null): array
     {
         $items = [['label' => 'UAIX', 'path' => '', 'current' => false]];
+        // The declared parent may omit a URL-only grouping segment with no page.
+        // Keep the current item's full canonical path while walking real parents.
+        $hierarchy = $parentPath !== null && $path !== ''
+            ? ($parentPath === '' ? basename($path) : $parentPath . '/' . basename($path))
+            : $path;
         $segments = array_values(
-            array_filter(explode('/', trim($path, '/')), static fn (string $part): bool => $part !== '')
+            array_filter(explode('/', trim($hierarchy, '/')), static fn (string $part): bool => $part !== '')
         );
         $currentPath = '';
         $lastIndex = count($segments) - 1;
@@ -378,7 +386,7 @@ final class PageRenderer
                     : ($labels['section:' . $currentPath]
                         ?? $labels['section:' . $segment]
                         ?? self::humanizePathSegment($segment)),
-                'path' => $currentPath,
+                'path' => $current ? $path : $currentPath,
                 'current' => $current,
             ];
         }

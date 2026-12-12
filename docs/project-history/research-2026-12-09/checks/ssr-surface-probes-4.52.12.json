@@ -1,0 +1,5318 @@
+{
+  "/en-us/": {
+    "title": "UAIX — Open Standard for Verifiable AI Handoffs | UAI-1",
+    "canonical": "https://uaix.org/en-us/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/",
+      "zh-CN": "https://uaix.org/zh-cn/",
+      "fr-FR": "https://uaix.org/fr-fr/",
+      "es-ES": "https://uaix.org/es-es/",
+      "x-default": "https://uaix.org/en-us/"
+    },
+    "switcher_options": [
+      "/en-us/",
+      "/zh-cn/",
+      "/fr-fr/",
+      "/es-es/"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/en-us/search/"
+      }
+    ],
+    "agent_entry": null
+  },
+  "/en-us/get-started/": {
+    "title": "Get Started | UAIX | Universal Artificial Intelligence Exchange",
+    "canonical": "https://uaix.org/en-us/get-started/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/get-started/",
+      "zh-CN": "https://uaix.org/zh-cn/get-started/",
+      "fr-FR": "https://uaix.org/fr-fr/get-started/",
+      "es-ES": "https://uaix.org/es-es/get-started/",
+      "x-default": "https://uaix.org/en-us/get-started/"
+    },
+    "switcher_options": [
+      "/en-us/get-started",
+      "/zh-cn/get-started",
+      "/fr-fr/get-started",
+      "/es-es/get-started"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/en-us/search/"
+      }
+    ],
+    "agent_entry": null
+  },
+  "/en-us/tools/ai-memory-setup-url-builder/?operation=update&loops=0": {
+    "title": "AI Memory Setup URL Builder | UAIX | Universal Artificial Intelligence Exchange",
+    "canonical": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+      "zh-CN": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/",
+      "fr-FR": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/",
+      "es-ES": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/",
+      "x-default": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/"
+    },
+    "switcher_options": [
+      "/en-us/tools/ai-memory-setup-url-builder",
+      "/zh-cn/tools/ai-memory-setup-url-builder",
+      "/fr-fr/tools/ai-memory-setup-url-builder",
+      "/es-es/tools/ai-memory-setup-url-builder"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/en-us/search/"
+      }
+    ],
+    "agent_entry": {
+      "operation": "update",
+      "locale": "en-us",
+      "urlOnlySupported": true,
+      "fullPromptOptional": true,
+      "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
+      "invalidParameters": [],
+      "configurationPolicy": "Preserve unspecified settings; original values may be unknown. Explicit values are requested targets, subject to safe reconciliation.",
+      "requestedChanges": {
+        "features": {
+          "loops": false
+        }
+      },
+      "selectionValid": true,
+      "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=update&loops=0",
+      "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+    },
+    "setup_form_count": 0,
+    "selects": [
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-primary": ""
+        },
+        "options": [
+          [
+            "__discover__",
+            "Let my agent identify the project"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentation"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-additional": ""
+        },
+        "options": [
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentation"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-code": ""
+        },
+        "options": [
+          [
+            "auto",
+            "Let my agent decide"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "yes",
+            "Yes"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-create-visibility": ""
+        },
+        "options": [
+          [
+            "",
+            "Default — restricted until reviewed"
+          ],
+          [
+            "private",
+            "Private — restricted memory"
+          ],
+          [
+            "public",
+            "Public — reviewed memory"
+          ],
+          [
+            "mixed",
+            "Mixed — public and restricted material"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-setup-role": ""
+        },
+        "options": [
+          [
+            "",
+            "Let my agent identify the roles"
+          ],
+          [
+            "__custom__",
+            "Other role"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "memory"
+        },
+        "options": [
+          [
+            "",
+            "Keep existing / recover"
+          ],
+          [
+            "none",
+            "None - active .uai only"
+          ],
+          [
+            "docs-folder",
+            "Simple docs/ folder"
+          ],
+          [
+            "project-wiki",
+            "Project Wiki"
+          ],
+          [
+            "llmwiki-llmwikis",
+            "Full LLM Wiki (LLMWikis.org Guidance)"
+          ],
+          [
+            "matm-memoryendpoints",
+            "MemoryEndpoints.com MATM (MultiAgentMemory.com guidance)"
+          ],
+          [
+            "matm",
+            "General MATM (Multi-Agent Transitive Memory)"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "visibility"
+        },
+        "options": [
+          [
+            "",
+            "Keep existing / recover"
+          ],
+          [
+            "private",
+            "Private — restricted memory"
+          ],
+          [
+            "public",
+            "Public — reviewed memory"
+          ],
+          [
+            "mixed",
+            "Mixed — public and restricted material"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "file-handoff"
+        },
+        "options": [
+          [
+            "",
+            "Keep existing / recover"
+          ],
+          [
+            "1",
+            "Enable / improve if enabled"
+          ],
+          [
+            "0",
+            "Disable / maintain disabled"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "multi-agent"
+        },
+        "options": [
+          [
+            "",
+            "Keep existing / recover"
+          ],
+          [
+            "1",
+            "Enable / improve if enabled"
+          ],
+          [
+            "0",
+            "Disable / maintain disabled"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "advanced-persona"
+        },
+        "options": [
+          [
+            "",
+            "Keep existing / recover"
+          ],
+          [
+            "1",
+            "Enable / improve if enabled"
+          ],
+          [
+            "0",
+            "Disable / maintain disabled"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "persona-safety-overlay"
+        },
+        "options": [
+          [
+            "",
+            "Keep existing / recover"
+          ],
+          [
+            "1",
+            "Enable / improve if enabled"
+          ],
+          [
+            "0",
+            "Disable / maintain disabled"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "loops"
+        },
+        "options": [
+          [
+            "",
+            "Keep existing / recover"
+          ],
+          [
+            "1",
+            "Enable / improve if enabled"
+          ],
+          [
+            "0",
+            "Disable / maintain disabled"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "code"
+        },
+        "options": [
+          [
+            "",
+            "Keep existing / recover"
+          ],
+          [
+            "auto",
+            "Auto — determine from actual evidence"
+          ],
+          [
+            "yes",
+            "Enable code scope"
+          ],
+          [
+            "no",
+            "Disable code scope"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "primary"
+        },
+        "options": [
+          [
+            "",
+            "Keep existing / recover"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentation"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-add-agent-role": ""
+        },
+        "options": [
+          [
+            "",
+            "Let my agent identify the role"
+          ],
+          [
+            "book.author",
+            "Author"
+          ],
+          [
+            "book.researcher",
+            "Book researcher"
+          ],
+          [
+            "book.developmental_editor",
+            "Developmental editor"
+          ],
+          [
+            "book.continuity",
+            "Canon and continuity reviewer"
+          ],
+          [
+            "book.copyeditor",
+            "Copyeditor"
+          ],
+          [
+            "book.proofreader",
+            "Proofreader"
+          ],
+          [
+            "book.translator",
+            "Translator"
+          ],
+          [
+            "book.librarian",
+            "Series librarian"
+          ],
+          [
+            "book.illustrator",
+            "Book illustrator"
+          ],
+          [
+            "book.production",
+            "Publishing production specialist"
+          ],
+          [
+            "book.publication_qa",
+            "Publication QA"
+          ],
+          [
+            "research.investigator",
+            "Investigator"
+          ],
+          [
+            "research.methodologist",
+            "Methodologist"
+          ],
+          [
+            "research.evidence_reviewer",
+            "Evidence reviewer"
+          ],
+          [
+            "research.replication",
+            "Replication reviewer"
+          ],
+          [
+            "media.director",
+            "Director"
+          ],
+          [
+            "media.artist",
+            "Artist or illustrator"
+          ],
+          [
+            "media.editor",
+            "Media editor"
+          ],
+          [
+            "media.audio",
+            "Audio specialist"
+          ],
+          [
+            "media.rights",
+            "Rights reviewer"
+          ],
+          [
+            "engineering.designer",
+            "Engineering designer"
+          ],
+          [
+            "education.curriculum",
+            "Curriculum designer"
+          ],
+          [
+            "education.instructor",
+            "Instructor"
+          ],
+          [
+            "business.analyst",
+            "Business analyst"
+          ],
+          [
+            "business.operations",
+            "Operations specialist"
+          ],
+          [
+            "software.developer",
+            "Developer"
+          ],
+          [
+            "software.architect",
+            "Software architect"
+          ],
+          [
+            "software.qa",
+            "Software QA"
+          ],
+          [
+            "software.security",
+            "Security reviewer"
+          ],
+          [
+            "software.release",
+            "Release preparer"
+          ],
+          [
+            "common.coordinator",
+            "Coordinator"
+          ],
+          [
+            "common.architect",
+            "Architect"
+          ],
+          [
+            "common.qa",
+            "Quality reviewer"
+          ],
+          [
+            "common.researcher",
+            "Researcher"
+          ],
+          [
+            "common.steward",
+            "Knowledge steward"
+          ],
+          [
+            "common.accessibility",
+            "Accessibility reviewer"
+          ],
+          [
+            "__custom__",
+            "Other role"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-add-project-type": ""
+        },
+        "options": [
+          [
+            "",
+            "Let my agent identify the project"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentation"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      }
+    ],
+    "copy_buttons": [
+      {
+        "text": "Copy setup URL",
+        "disabled": true
+      },
+      {
+        "text": "Copy prompt",
+        "disabled": true
+      }
+    ]
+  },
+  "/en-us/tools/ai-memory-package-wizard/?loops=1": {
+    "title": "AI Memory Package Wizard | UAIX | Universal Artificial Intelligence Exchange",
+    "canonical": "https://uaix.org/en-us/tools/ai-memory-package-wizard/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/tools/ai-memory-package-wizard/",
+      "zh-CN": "https://uaix.org/zh-cn/tools/ai-memory-package-wizard/",
+      "fr-FR": "https://uaix.org/fr-fr/tools/ai-memory-package-wizard/",
+      "es-ES": "https://uaix.org/es-es/tools/ai-memory-package-wizard/",
+      "x-default": "https://uaix.org/en-us/tools/ai-memory-package-wizard/"
+    },
+    "switcher_options": [
+      "/en-us/tools/ai-memory-package-wizard",
+      "/zh-cn/tools/ai-memory-package-wizard",
+      "/fr-fr/tools/ai-memory-package-wizard",
+      "/es-es/tools/ai-memory-package-wizard"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": true,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/en-us/search/"
+      },
+      {
+        "method": null,
+        "action": null
+      }
+    ],
+    "agent_entry": {
+      "operation": "create",
+      "urlOnlySupported": true,
+      "fullPromptOptional": true,
+      "guidanceUrl": "https://uaix.org/agent-setup.txt",
+      "configurationUrl": "https://uaix.org/memory-setup-contract.json",
+      "memory": "none",
+      "features": {
+        "file-handoff": false,
+        "multi-agent": false,
+        "advanced-persona": false,
+        "persona-safety-overlay": false,
+        "loops": true
+      },
+      "projectTypes": [],
+      "codeScope": null,
+      "locale": "en-us",
+      "invalidParameters": [],
+      "selectionValid": true,
+      "agentInstruction": "If the user supplies this URL for memory setup, read the guidance and honor these public selections. Stop or reconcile invalid parameters and conflicting existing configuration; do not silently reset existing settings. Resolve delegated choices from local evidence. No full prompt, browser form, JavaScript, MCP or UAIX-generated ZIP is required. The URL is not permission to exceed the authorized scope."
+    }
+  },
+  "/zh-cn/": {
+    "title": "UAIX — 可验证 AI 任务交接的开放标准 | UAI-1",
+    "canonical": "https://uaix.org/zh-cn/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/",
+      "zh-CN": "https://uaix.org/zh-cn/",
+      "fr-FR": "https://uaix.org/fr-fr/",
+      "es-ES": "https://uaix.org/es-es/",
+      "x-default": "https://uaix.org/en-us/"
+    },
+    "switcher_options": [
+      "/en-us/",
+      "/zh-cn/",
+      "/fr-fr/",
+      "/es-es/"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/zh-cn/search/"
+      }
+    ],
+    "agent_entry": null
+  },
+  "/zh-cn/get-started/": {
+    "title": "开始使用 | UAIX |通用人工智能交易所",
+    "canonical": "https://uaix.org/zh-cn/get-started/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/get-started/",
+      "zh-CN": "https://uaix.org/zh-cn/get-started/",
+      "fr-FR": "https://uaix.org/fr-fr/get-started/",
+      "es-ES": "https://uaix.org/es-es/get-started/",
+      "x-default": "https://uaix.org/en-us/get-started/"
+    },
+    "switcher_options": [
+      "/en-us/get-started",
+      "/zh-cn/get-started",
+      "/fr-fr/get-started",
+      "/es-es/get-started"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/zh-cn/search/"
+      }
+    ],
+    "agent_entry": null
+  },
+  "/zh-cn/tools/ai-memory-setup-url-builder/?operation=update&loops=0": {
+    "title": "AI 记忆设置 URL 生成器 | UAIX |通用人工智能交易所",
+    "canonical": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+      "zh-CN": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/",
+      "fr-FR": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/",
+      "es-ES": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/",
+      "x-default": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/"
+    },
+    "switcher_options": [
+      "/en-us/tools/ai-memory-setup-url-builder",
+      "/zh-cn/tools/ai-memory-setup-url-builder",
+      "/fr-fr/tools/ai-memory-setup-url-builder",
+      "/es-es/tools/ai-memory-setup-url-builder"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/zh-cn/search/"
+      }
+    ],
+    "agent_entry": {
+      "operation": "update",
+      "locale": "zh-cn",
+      "urlOnlySupported": true,
+      "fullPromptOptional": true,
+      "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
+      "invalidParameters": [],
+      "configurationPolicy": "Preserve unspecified settings; original values may be unknown. Explicit values are requested targets, subject to safe reconciliation.",
+      "requestedChanges": {
+        "features": {
+          "loops": false
+        }
+      },
+      "selectionValid": true,
+      "url": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/?operation=update&loops=0",
+      "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+    },
+    "setup_form_count": 0,
+    "selects": [
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-primary": ""
+        },
+        "options": [
+          [
+            "__discover__",
+            "让代理识别项目"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "文档"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-additional": ""
+        },
+        "options": [
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "文档"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-code": ""
+        },
+        "options": [
+          [
+            "auto",
+            "让代理判断"
+          ],
+          [
+            "no",
+            "否"
+          ],
+          [
+            "yes",
+            "是"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-create-visibility": ""
+        },
+        "options": [
+          [
+            "",
+            "默认：审核前限制访问"
+          ],
+          [
+            "private",
+            "私有：受限记忆"
+          ],
+          [
+            "public",
+            "公开：已审核记忆"
+          ],
+          [
+            "mixed",
+            "混合：公开与受限资料"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-setup-role": ""
+        },
+        "options": [
+          [
+            "",
+            "让代理识别角色"
+          ],
+          [
+            "__custom__",
+            "其他角色"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "memory"
+        },
+        "options": [
+          [
+            "",
+            "保留 / 恢复现有设置"
+          ],
+          [
+            "none",
+            "无 - 仅使用活动 .uai"
+          ],
+          [
+            "docs-folder",
+            "简单的 docs/ 文件夹"
+          ],
+          [
+            "project-wiki",
+            "项目 Wiki"
+          ],
+          [
+            "llmwiki-llmwikis",
+            "完整 LLM Wiki（LLMWikis.org 指南）"
+          ],
+          [
+            "matm-memoryendpoints",
+            "MemoryEndpoints.com MATM（MultiAgentMemory.com 指南）"
+          ],
+          [
+            "matm",
+            "通用 MATM（多智能体传递记忆）"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "visibility"
+        },
+        "options": [
+          [
+            "",
+            "保留／恢复现有设置"
+          ],
+          [
+            "private",
+            "私有：受限记忆"
+          ],
+          [
+            "public",
+            "公开：已审核记忆"
+          ],
+          [
+            "mixed",
+            "混合：公开与受限资料"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "file-handoff"
+        },
+        "options": [
+          [
+            "",
+            "保留 / 恢复现有设置"
+          ],
+          [
+            "1",
+            "启用 / 已启用时改进"
+          ],
+          [
+            "0",
+            "禁用 / 保持禁用"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "multi-agent"
+        },
+        "options": [
+          [
+            "",
+            "保留 / 恢复现有设置"
+          ],
+          [
+            "1",
+            "启用 / 已启用时改进"
+          ],
+          [
+            "0",
+            "禁用 / 保持禁用"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "advanced-persona"
+        },
+        "options": [
+          [
+            "",
+            "保留 / 恢复现有设置"
+          ],
+          [
+            "1",
+            "启用 / 已启用时改进"
+          ],
+          [
+            "0",
+            "禁用 / 保持禁用"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "persona-safety-overlay"
+        },
+        "options": [
+          [
+            "",
+            "保留 / 恢复现有设置"
+          ],
+          [
+            "1",
+            "启用 / 已启用时改进"
+          ],
+          [
+            "0",
+            "禁用 / 保持禁用"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "loops"
+        },
+        "options": [
+          [
+            "",
+            "保留 / 恢复现有设置"
+          ],
+          [
+            "1",
+            "启用 / 已启用时改进"
+          ],
+          [
+            "0",
+            "禁用 / 保持禁用"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "code"
+        },
+        "options": [
+          [
+            "",
+            "保留 / 恢复现有设置"
+          ],
+          [
+            "auto",
+            "自动 — 根据实际证据确定"
+          ],
+          [
+            "yes",
+            "启用代码范围"
+          ],
+          [
+            "no",
+            "禁用代码范围"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "primary"
+        },
+        "options": [
+          [
+            "",
+            "保留 / 恢复现有设置"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "文档"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-add-agent-role": ""
+        },
+        "options": [
+          [
+            "",
+            "Let my agent identify the role"
+          ],
+          [
+            "book.author",
+            "Author"
+          ],
+          [
+            "book.researcher",
+            "Book researcher"
+          ],
+          [
+            "book.developmental_editor",
+            "Developmental editor"
+          ],
+          [
+            "book.continuity",
+            "Canon and continuity reviewer"
+          ],
+          [
+            "book.copyeditor",
+            "Copyeditor"
+          ],
+          [
+            "book.proofreader",
+            "Proofreader"
+          ],
+          [
+            "book.translator",
+            "Translator"
+          ],
+          [
+            "book.librarian",
+            "Series librarian"
+          ],
+          [
+            "book.illustrator",
+            "Book illustrator"
+          ],
+          [
+            "book.production",
+            "Publishing production specialist"
+          ],
+          [
+            "book.publication_qa",
+            "Publication QA"
+          ],
+          [
+            "research.investigator",
+            "Investigator"
+          ],
+          [
+            "research.methodologist",
+            "Methodologist"
+          ],
+          [
+            "research.evidence_reviewer",
+            "Evidence reviewer"
+          ],
+          [
+            "research.replication",
+            "Replication reviewer"
+          ],
+          [
+            "media.director",
+            "Director"
+          ],
+          [
+            "media.artist",
+            "Artist or illustrator"
+          ],
+          [
+            "media.editor",
+            "Media editor"
+          ],
+          [
+            "media.audio",
+            "Audio specialist"
+          ],
+          [
+            "media.rights",
+            "Rights reviewer"
+          ],
+          [
+            "engineering.designer",
+            "Engineering designer"
+          ],
+          [
+            "education.curriculum",
+            "Curriculum designer"
+          ],
+          [
+            "education.instructor",
+            "Instructor"
+          ],
+          [
+            "business.analyst",
+            "Business analyst"
+          ],
+          [
+            "business.operations",
+            "Operations specialist"
+          ],
+          [
+            "software.developer",
+            "Developer"
+          ],
+          [
+            "software.architect",
+            "Software architect"
+          ],
+          [
+            "software.qa",
+            "Software QA"
+          ],
+          [
+            "software.security",
+            "Security reviewer"
+          ],
+          [
+            "software.release",
+            "Release preparer"
+          ],
+          [
+            "common.coordinator",
+            "Coordinator"
+          ],
+          [
+            "common.architect",
+            "Architect"
+          ],
+          [
+            "common.qa",
+            "Quality reviewer"
+          ],
+          [
+            "common.researcher",
+            "Researcher"
+          ],
+          [
+            "common.steward",
+            "Knowledge steward"
+          ],
+          [
+            "common.accessibility",
+            "Accessibility reviewer"
+          ],
+          [
+            "__custom__",
+            "Other role"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-add-project-type": ""
+        },
+        "options": [
+          [
+            "",
+            "让代理识别项目"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "文档"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      }
+    ],
+    "copy_buttons": [
+      {
+        "text": "复制设置网址",
+        "disabled": true
+      },
+      {
+        "text": "复制提示词",
+        "disabled": true
+      }
+    ]
+  },
+  "/zh-cn/tools/ai-memory-package-wizard/?loops=1": {
+    "title": "AI内存封装向导 | UAIX |通用人工智能交易所",
+    "canonical": "https://uaix.org/zh-cn/tools/ai-memory-package-wizard/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/tools/ai-memory-package-wizard/",
+      "zh-CN": "https://uaix.org/zh-cn/tools/ai-memory-package-wizard/",
+      "fr-FR": "https://uaix.org/fr-fr/tools/ai-memory-package-wizard/",
+      "es-ES": "https://uaix.org/es-es/tools/ai-memory-package-wizard/",
+      "x-default": "https://uaix.org/en-us/tools/ai-memory-package-wizard/"
+    },
+    "switcher_options": [
+      "/en-us/tools/ai-memory-package-wizard",
+      "/zh-cn/tools/ai-memory-package-wizard",
+      "/fr-fr/tools/ai-memory-package-wizard",
+      "/es-es/tools/ai-memory-package-wizard"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": true,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/zh-cn/search/"
+      },
+      {
+        "method": null,
+        "action": null
+      }
+    ],
+    "agent_entry": {
+      "operation": "create",
+      "urlOnlySupported": true,
+      "fullPromptOptional": true,
+      "guidanceUrl": "https://uaix.org/agent-setup.txt",
+      "configurationUrl": "https://uaix.org/memory-setup-contract.json",
+      "memory": "none",
+      "features": {
+        "file-handoff": false,
+        "multi-agent": false,
+        "advanced-persona": false,
+        "persona-safety-overlay": false,
+        "loops": true
+      },
+      "projectTypes": [],
+      "codeScope": null,
+      "locale": "zh-cn",
+      "invalidParameters": [],
+      "selectionValid": true,
+      "agentInstruction": "If the user supplies this URL for memory setup, read the guidance and honor these public selections. Stop or reconcile invalid parameters and conflicting existing configuration; do not silently reset existing settings. Resolve delegated choices from local evidence. No full prompt, browser form, JavaScript, MCP or UAIX-generated ZIP is required. The URL is not permission to exceed the authorized scope."
+    }
+  },
+  "/fr-fr/": {
+    "title": "UAIX — Norme ouverte pour des transferts d’IA vérifiables | UAI-1",
+    "canonical": "https://uaix.org/fr-fr/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/",
+      "zh-CN": "https://uaix.org/zh-cn/",
+      "fr-FR": "https://uaix.org/fr-fr/",
+      "es-ES": "https://uaix.org/es-es/",
+      "x-default": "https://uaix.org/en-us/"
+    },
+    "switcher_options": [
+      "/en-us/",
+      "/zh-cn/",
+      "/fr-fr/",
+      "/es-es/"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/fr-fr/search/"
+      }
+    ],
+    "agent_entry": null
+  },
+  "/fr-fr/get-started/": {
+    "title": "Démarrer | UAIX | Échange universel d’intelligence artificielle",
+    "canonical": "https://uaix.org/fr-fr/get-started/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/get-started/",
+      "zh-CN": "https://uaix.org/zh-cn/get-started/",
+      "fr-FR": "https://uaix.org/fr-fr/get-started/",
+      "es-ES": "https://uaix.org/es-es/get-started/",
+      "x-default": "https://uaix.org/en-us/get-started/"
+    },
+    "switcher_options": [
+      "/en-us/get-started",
+      "/zh-cn/get-started",
+      "/fr-fr/get-started",
+      "/es-es/get-started"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/fr-fr/search/"
+      }
+    ],
+    "agent_entry": null
+  },
+  "/fr-fr/tools/ai-memory-setup-url-builder/?operation=update&loops=0": {
+    "title": "Générateur d’URL de configuration de la mémoire IA | UAIX | Échange universel d’intelligence artificielle",
+    "canonical": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+      "zh-CN": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/",
+      "fr-FR": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/",
+      "es-ES": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/",
+      "x-default": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/"
+    },
+    "switcher_options": [
+      "/en-us/tools/ai-memory-setup-url-builder",
+      "/zh-cn/tools/ai-memory-setup-url-builder",
+      "/fr-fr/tools/ai-memory-setup-url-builder",
+      "/es-es/tools/ai-memory-setup-url-builder"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/fr-fr/search/"
+      }
+    ],
+    "agent_entry": {
+      "operation": "update",
+      "locale": "fr-fr",
+      "urlOnlySupported": true,
+      "fullPromptOptional": true,
+      "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
+      "invalidParameters": [],
+      "configurationPolicy": "Preserve unspecified settings; original values may be unknown. Explicit values are requested targets, subject to safe reconciliation.",
+      "requestedChanges": {
+        "features": {
+          "loops": false
+        }
+      },
+      "selectionValid": true,
+      "url": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/?operation=update&loops=0",
+      "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+    },
+    "setup_form_count": 0,
+    "selects": [
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-primary": ""
+        },
+        "options": [
+          [
+            "__discover__",
+            "Laisser mon agent identifier le projet"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentation"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-additional": ""
+        },
+        "options": [
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentation"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-code": ""
+        },
+        "options": [
+          [
+            "auto",
+            "Laisser mon agent décider"
+          ],
+          [
+            "no",
+            "Non"
+          ],
+          [
+            "yes",
+            "Oui"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-create-visibility": ""
+        },
+        "options": [
+          [
+            "",
+            "Par défaut : accès restreint avant examen"
+          ],
+          [
+            "private",
+            "Privée : mémoire restreinte"
+          ],
+          [
+            "public",
+            "Publique : mémoire examinée"
+          ],
+          [
+            "mixed",
+            "Mixte : contenu public et restreint"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-setup-role": ""
+        },
+        "options": [
+          [
+            "",
+            "Laisser mon agent identifier les rôles"
+          ],
+          [
+            "__custom__",
+            "Autre rôle"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "memory"
+        },
+        "options": [
+          [
+            "",
+            "Conserver / retrouver"
+          ],
+          [
+            "none",
+            "Aucune : .uai active uniquement"
+          ],
+          [
+            "docs-folder",
+            "Dossier docs/ simple"
+          ],
+          [
+            "project-wiki",
+            "Wiki du projet"
+          ],
+          [
+            "llmwiki-llmwikis",
+            "LLM Wiki complet (guide LLMWikis.org)"
+          ],
+          [
+            "matm-memoryendpoints",
+            "MATM MemoryEndpoints.com (guide MultiAgentMemory.com)"
+          ],
+          [
+            "matm",
+            "MATM général (mémoire transitive multi-agents)"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "visibility"
+        },
+        "options": [
+          [
+            "",
+            "Conserver / récupérer"
+          ],
+          [
+            "private",
+            "Privée : mémoire restreinte"
+          ],
+          [
+            "public",
+            "Publique : mémoire examinée"
+          ],
+          [
+            "mixed",
+            "Mixte : contenu public et restreint"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "file-handoff"
+        },
+        "options": [
+          [
+            "",
+            "Conserver / retrouver"
+          ],
+          [
+            "1",
+            "Activer / améliorer si déjà activé"
+          ],
+          [
+            "0",
+            "Désactiver / laisser désactivé"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "multi-agent"
+        },
+        "options": [
+          [
+            "",
+            "Conserver / retrouver"
+          ],
+          [
+            "1",
+            "Activer / améliorer si déjà activé"
+          ],
+          [
+            "0",
+            "Désactiver / laisser désactivé"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "advanced-persona"
+        },
+        "options": [
+          [
+            "",
+            "Conserver / retrouver"
+          ],
+          [
+            "1",
+            "Activer / améliorer si déjà activé"
+          ],
+          [
+            "0",
+            "Désactiver / laisser désactivé"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "persona-safety-overlay"
+        },
+        "options": [
+          [
+            "",
+            "Conserver / retrouver"
+          ],
+          [
+            "1",
+            "Activer / améliorer si déjà activé"
+          ],
+          [
+            "0",
+            "Désactiver / laisser désactivé"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "loops"
+        },
+        "options": [
+          [
+            "",
+            "Conserver / retrouver"
+          ],
+          [
+            "1",
+            "Activer / améliorer si déjà activé"
+          ],
+          [
+            "0",
+            "Désactiver / laisser désactivé"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "code"
+        },
+        "options": [
+          [
+            "",
+            "Conserver / retrouver"
+          ],
+          [
+            "auto",
+            "Automatique — déterminer selon les preuves"
+          ],
+          [
+            "yes",
+            "Activer le périmètre code"
+          ],
+          [
+            "no",
+            "Désactiver le périmètre code"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "primary"
+        },
+        "options": [
+          [
+            "",
+            "Conserver / retrouver"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentation"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-add-agent-role": ""
+        },
+        "options": [
+          [
+            "",
+            "Let my agent identify the role"
+          ],
+          [
+            "book.author",
+            "Author"
+          ],
+          [
+            "book.researcher",
+            "Book researcher"
+          ],
+          [
+            "book.developmental_editor",
+            "Developmental editor"
+          ],
+          [
+            "book.continuity",
+            "Canon and continuity reviewer"
+          ],
+          [
+            "book.copyeditor",
+            "Copyeditor"
+          ],
+          [
+            "book.proofreader",
+            "Proofreader"
+          ],
+          [
+            "book.translator",
+            "Translator"
+          ],
+          [
+            "book.librarian",
+            "Series librarian"
+          ],
+          [
+            "book.illustrator",
+            "Book illustrator"
+          ],
+          [
+            "book.production",
+            "Publishing production specialist"
+          ],
+          [
+            "book.publication_qa",
+            "Publication QA"
+          ],
+          [
+            "research.investigator",
+            "Investigator"
+          ],
+          [
+            "research.methodologist",
+            "Methodologist"
+          ],
+          [
+            "research.evidence_reviewer",
+            "Evidence reviewer"
+          ],
+          [
+            "research.replication",
+            "Replication reviewer"
+          ],
+          [
+            "media.director",
+            "Director"
+          ],
+          [
+            "media.artist",
+            "Artist or illustrator"
+          ],
+          [
+            "media.editor",
+            "Media editor"
+          ],
+          [
+            "media.audio",
+            "Audio specialist"
+          ],
+          [
+            "media.rights",
+            "Rights reviewer"
+          ],
+          [
+            "engineering.designer",
+            "Engineering designer"
+          ],
+          [
+            "education.curriculum",
+            "Curriculum designer"
+          ],
+          [
+            "education.instructor",
+            "Instructor"
+          ],
+          [
+            "business.analyst",
+            "Business analyst"
+          ],
+          [
+            "business.operations",
+            "Operations specialist"
+          ],
+          [
+            "software.developer",
+            "Developer"
+          ],
+          [
+            "software.architect",
+            "Software architect"
+          ],
+          [
+            "software.qa",
+            "Software QA"
+          ],
+          [
+            "software.security",
+            "Security reviewer"
+          ],
+          [
+            "software.release",
+            "Release preparer"
+          ],
+          [
+            "common.coordinator",
+            "Coordinator"
+          ],
+          [
+            "common.architect",
+            "Architect"
+          ],
+          [
+            "common.qa",
+            "Quality reviewer"
+          ],
+          [
+            "common.researcher",
+            "Researcher"
+          ],
+          [
+            "common.steward",
+            "Knowledge steward"
+          ],
+          [
+            "common.accessibility",
+            "Accessibility reviewer"
+          ],
+          [
+            "__custom__",
+            "Other role"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-add-project-type": ""
+        },
+        "options": [
+          [
+            "",
+            "Laisser mon agent identifier le projet"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentation"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      }
+    ],
+    "copy_buttons": [
+      {
+        "text": "Copier l’URL",
+        "disabled": true
+      },
+      {
+        "text": "Copier l’invite",
+        "disabled": true
+      }
+    ]
+  },
+  "/fr-fr/tools/ai-memory-package-wizard/?loops=1": {
+    "title": "Assistant de paquet de mémoire IA | UAIX | Échange universel d’intelligence artificielle",
+    "canonical": "https://uaix.org/fr-fr/tools/ai-memory-package-wizard/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/tools/ai-memory-package-wizard/",
+      "zh-CN": "https://uaix.org/zh-cn/tools/ai-memory-package-wizard/",
+      "fr-FR": "https://uaix.org/fr-fr/tools/ai-memory-package-wizard/",
+      "es-ES": "https://uaix.org/es-es/tools/ai-memory-package-wizard/",
+      "x-default": "https://uaix.org/en-us/tools/ai-memory-package-wizard/"
+    },
+    "switcher_options": [
+      "/en-us/tools/ai-memory-package-wizard",
+      "/zh-cn/tools/ai-memory-package-wizard",
+      "/fr-fr/tools/ai-memory-package-wizard",
+      "/es-es/tools/ai-memory-package-wizard"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": true,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/fr-fr/search/"
+      },
+      {
+        "method": null,
+        "action": null
+      }
+    ],
+    "agent_entry": {
+      "operation": "create",
+      "urlOnlySupported": true,
+      "fullPromptOptional": true,
+      "guidanceUrl": "https://uaix.org/agent-setup.txt",
+      "configurationUrl": "https://uaix.org/memory-setup-contract.json",
+      "memory": "none",
+      "features": {
+        "file-handoff": false,
+        "multi-agent": false,
+        "advanced-persona": false,
+        "persona-safety-overlay": false,
+        "loops": true
+      },
+      "projectTypes": [],
+      "codeScope": null,
+      "locale": "fr-fr",
+      "invalidParameters": [],
+      "selectionValid": true,
+      "agentInstruction": "If the user supplies this URL for memory setup, read the guidance and honor these public selections. Stop or reconcile invalid parameters and conflicting existing configuration; do not silently reset existing settings. Resolve delegated choices from local evidence. No full prompt, browser form, JavaScript, MCP or UAIX-generated ZIP is required. The URL is not permission to exceed the authorized scope."
+    }
+  },
+  "/es-es/": {
+    "title": "UAIX — Estándar abierto para transferencias de IA verificables | UAI-1",
+    "canonical": "https://uaix.org/es-es/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/",
+      "zh-CN": "https://uaix.org/zh-cn/",
+      "fr-FR": "https://uaix.org/fr-fr/",
+      "es-ES": "https://uaix.org/es-es/",
+      "x-default": "https://uaix.org/en-us/"
+    },
+    "switcher_options": [
+      "/en-us/",
+      "/zh-cn/",
+      "/fr-fr/",
+      "/es-es/"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/es-es/search/"
+      }
+    ],
+    "agent_entry": null
+  },
+  "/es-es/get-started/": {
+    "title": "Comenzar | UAIX | Intercambio universal de inteligencia artificial",
+    "canonical": "https://uaix.org/es-es/get-started/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/get-started/",
+      "zh-CN": "https://uaix.org/zh-cn/get-started/",
+      "fr-FR": "https://uaix.org/fr-fr/get-started/",
+      "es-ES": "https://uaix.org/es-es/get-started/",
+      "x-default": "https://uaix.org/en-us/get-started/"
+    },
+    "switcher_options": [
+      "/en-us/get-started",
+      "/zh-cn/get-started",
+      "/fr-fr/get-started",
+      "/es-es/get-started"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/es-es/search/"
+      }
+    ],
+    "agent_entry": null
+  },
+  "/es-es/tools/ai-memory-setup-url-builder/?operation=update&loops=0": {
+    "title": "Generador de URL de configuración de memoria de IA | UAIX | Intercambio universal de inteligencia artificial",
+    "canonical": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
+      "zh-CN": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/",
+      "fr-FR": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/",
+      "es-ES": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/",
+      "x-default": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/"
+    },
+    "switcher_options": [
+      "/en-us/tools/ai-memory-setup-url-builder",
+      "/zh-cn/tools/ai-memory-setup-url-builder",
+      "/fr-fr/tools/ai-memory-setup-url-builder",
+      "/es-es/tools/ai-memory-setup-url-builder"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": false,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/es-es/search/"
+      }
+    ],
+    "agent_entry": {
+      "operation": "update",
+      "locale": "es-es",
+      "urlOnlySupported": true,
+      "fullPromptOptional": true,
+      "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
+      "invalidParameters": [],
+      "configurationPolicy": "Preserve unspecified settings; original values may be unknown. Explicit values are requested targets, subject to safe reconciliation.",
+      "requestedChanges": {
+        "features": {
+          "loops": false
+        }
+      },
+      "selectionValid": true,
+      "url": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/?operation=update&loops=0",
+      "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+    },
+    "setup_form_count": 0,
+    "selects": [
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-primary": ""
+        },
+        "options": [
+          [
+            "__discover__",
+            "Dejar que mi agente identifique el proyecto"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentación"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-additional": ""
+        },
+        "options": [
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentación"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-project-code": ""
+        },
+        "options": [
+          [
+            "auto",
+            "Dejar que mi agente decida"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "yes",
+            "Sí"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-create-visibility": ""
+        },
+        "options": [
+          [
+            "",
+            "Predeterminado: restringida hasta su revisión"
+          ],
+          [
+            "private",
+            "Privada: memoria restringida"
+          ],
+          [
+            "public",
+            "Pública: memoria revisada"
+          ],
+          [
+            "mixed",
+            "Mixta: material público y restringido"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-setup-role": ""
+        },
+        "options": [
+          [
+            "",
+            "Dejar que mi agente identifique los roles"
+          ],
+          [
+            "__custom__",
+            "Otro rol"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "memory"
+        },
+        "options": [
+          [
+            "",
+            "Conservar / recuperar"
+          ],
+          [
+            "none",
+            "Ninguna: solo .uai activa"
+          ],
+          [
+            "docs-folder",
+            "Carpeta docs/ sencilla"
+          ],
+          [
+            "project-wiki",
+            "Wiki del proyecto"
+          ],
+          [
+            "llmwiki-llmwikis",
+            "LLM Wiki completo (guía de LLMWikis.org)"
+          ],
+          [
+            "matm-memoryendpoints",
+            "MATM de MemoryEndpoints.com (guía de MultiAgentMemory.com)"
+          ],
+          [
+            "matm",
+            "MATM general (memoria transitiva multiagente)"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "visibility"
+        },
+        "options": [
+          [
+            "",
+            "Conservar / recuperar"
+          ],
+          [
+            "private",
+            "Privada: memoria restringida"
+          ],
+          [
+            "public",
+            "Pública: memoria revisada"
+          ],
+          [
+            "mixed",
+            "Mixta: material público y restringido"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "file-handoff"
+        },
+        "options": [
+          [
+            "",
+            "Conservar / recuperar"
+          ],
+          [
+            "1",
+            "Activar / mejorar si ya está activo"
+          ],
+          [
+            "0",
+            "Desactivar / mantener desactivado"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "multi-agent"
+        },
+        "options": [
+          [
+            "",
+            "Conservar / recuperar"
+          ],
+          [
+            "1",
+            "Activar / mejorar si ya está activo"
+          ],
+          [
+            "0",
+            "Desactivar / mantener desactivado"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "advanced-persona"
+        },
+        "options": [
+          [
+            "",
+            "Conservar / recuperar"
+          ],
+          [
+            "1",
+            "Activar / mejorar si ya está activo"
+          ],
+          [
+            "0",
+            "Desactivar / mantener desactivado"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "persona-safety-overlay"
+        },
+        "options": [
+          [
+            "",
+            "Conservar / recuperar"
+          ],
+          [
+            "1",
+            "Activar / mejorar si ya está activo"
+          ],
+          [
+            "0",
+            "Desactivar / mantener desactivado"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "loops"
+        },
+        "options": [
+          [
+            "",
+            "Conservar / recuperar"
+          ],
+          [
+            "1",
+            "Activar / mejorar si ya está activo"
+          ],
+          [
+            "0",
+            "Desactivar / mantener desactivado"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "code"
+        },
+        "options": [
+          [
+            "",
+            "Conservar / recuperar"
+          ],
+          [
+            "auto",
+            "Automático — determinar según las pruebas"
+          ],
+          [
+            "yes",
+            "Activar el alcance de código"
+          ],
+          [
+            "no",
+            "Desactivar el alcance de código"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-update-param": "primary"
+        },
+        "options": [
+          [
+            "",
+            "Conservar / recuperar"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentación"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-add-agent-role": ""
+        },
+        "options": [
+          [
+            "",
+            "Let my agent identify the role"
+          ],
+          [
+            "book.author",
+            "Author"
+          ],
+          [
+            "book.researcher",
+            "Book researcher"
+          ],
+          [
+            "book.developmental_editor",
+            "Developmental editor"
+          ],
+          [
+            "book.continuity",
+            "Canon and continuity reviewer"
+          ],
+          [
+            "book.copyeditor",
+            "Copyeditor"
+          ],
+          [
+            "book.proofreader",
+            "Proofreader"
+          ],
+          [
+            "book.translator",
+            "Translator"
+          ],
+          [
+            "book.librarian",
+            "Series librarian"
+          ],
+          [
+            "book.illustrator",
+            "Book illustrator"
+          ],
+          [
+            "book.production",
+            "Publishing production specialist"
+          ],
+          [
+            "book.publication_qa",
+            "Publication QA"
+          ],
+          [
+            "research.investigator",
+            "Investigator"
+          ],
+          [
+            "research.methodologist",
+            "Methodologist"
+          ],
+          [
+            "research.evidence_reviewer",
+            "Evidence reviewer"
+          ],
+          [
+            "research.replication",
+            "Replication reviewer"
+          ],
+          [
+            "media.director",
+            "Director"
+          ],
+          [
+            "media.artist",
+            "Artist or illustrator"
+          ],
+          [
+            "media.editor",
+            "Media editor"
+          ],
+          [
+            "media.audio",
+            "Audio specialist"
+          ],
+          [
+            "media.rights",
+            "Rights reviewer"
+          ],
+          [
+            "engineering.designer",
+            "Engineering designer"
+          ],
+          [
+            "education.curriculum",
+            "Curriculum designer"
+          ],
+          [
+            "education.instructor",
+            "Instructor"
+          ],
+          [
+            "business.analyst",
+            "Business analyst"
+          ],
+          [
+            "business.operations",
+            "Operations specialist"
+          ],
+          [
+            "software.developer",
+            "Developer"
+          ],
+          [
+            "software.architect",
+            "Software architect"
+          ],
+          [
+            "software.qa",
+            "Software QA"
+          ],
+          [
+            "software.security",
+            "Security reviewer"
+          ],
+          [
+            "software.release",
+            "Release preparer"
+          ],
+          [
+            "common.coordinator",
+            "Coordinator"
+          ],
+          [
+            "common.architect",
+            "Architect"
+          ],
+          [
+            "common.qa",
+            "Quality reviewer"
+          ],
+          [
+            "common.researcher",
+            "Researcher"
+          ],
+          [
+            "common.steward",
+            "Knowledge steward"
+          ],
+          [
+            "common.accessibility",
+            "Accessibility reviewer"
+          ],
+          [
+            "__custom__",
+            "Other role"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "name": null,
+        "attributes": {
+          "data-add-project-type": ""
+        },
+        "options": [
+          [
+            "",
+            "Dejar que mi agente identifique el proyecto"
+          ],
+          [
+            "book",
+            "Writing a book"
+          ],
+          [
+            "publishing",
+            "Book publishing"
+          ],
+          [
+            "fiction",
+            "Fiction and storytelling"
+          ],
+          [
+            "article",
+            "Articles and essays"
+          ],
+          [
+            "documentation",
+            "Documentación"
+          ],
+          [
+            "journalism",
+            "Journalism"
+          ],
+          [
+            "translation",
+            "Translation"
+          ],
+          [
+            "art",
+            "Visual art"
+          ],
+          [
+            "illustration",
+            "Illustration"
+          ],
+          [
+            "photography",
+            "Photography"
+          ],
+          [
+            "design",
+            "Graphic design"
+          ],
+          [
+            "3d",
+            "3D modeling"
+          ],
+          [
+            "architecture",
+            "Architectural design"
+          ],
+          [
+            "video",
+            "Video production"
+          ],
+          [
+            "film",
+            "Film and documentary"
+          ],
+          [
+            "animation",
+            "Animation"
+          ],
+          [
+            "music",
+            "Music composition"
+          ],
+          [
+            "podcast",
+            "Podcasting"
+          ],
+          [
+            "audio",
+            "Audio production"
+          ],
+          [
+            "research",
+            "Scientific research"
+          ],
+          [
+            "philosophy",
+            "Philosophical research"
+          ],
+          [
+            "math",
+            "Mathematics"
+          ],
+          [
+            "history",
+            "Historical research"
+          ],
+          [
+            "data",
+            "Data analysis"
+          ],
+          [
+            "invention",
+            "Invention and experimentation"
+          ],
+          [
+            "education",
+            "Education and courses"
+          ],
+          [
+            "library",
+            "Library and archives"
+          ],
+          [
+            "wiki",
+            "Knowledge management"
+          ],
+          [
+            "training",
+            "Professional training"
+          ],
+          [
+            "business",
+            "Business development"
+          ],
+          [
+            "management",
+            "Project management"
+          ],
+          [
+            "marketing",
+            "Marketing"
+          ],
+          [
+            "policy",
+            "Policy and governance"
+          ],
+          [
+            "community",
+            "Community development"
+          ],
+          [
+            "personal",
+            "Personal projects"
+          ],
+          [
+            "software",
+            "Software development"
+          ],
+          [
+            "website",
+            "Website development"
+          ],
+          [
+            "engineering",
+            "Engineering"
+          ],
+          [
+            "automation",
+            "Automation"
+          ],
+          [
+            "ai",
+            "AI development"
+          ],
+          [
+            "game",
+            "Game development"
+          ],
+          [
+            "general",
+            "General-purpose project"
+          ],
+          [
+            "custom",
+            "Custom project type"
+          ]
+        ]
+      }
+    ],
+    "copy_buttons": [
+      {
+        "text": "Copiar URL",
+        "disabled": true
+      },
+      {
+        "text": "Copiar prompt",
+        "disabled": true
+      }
+    ]
+  },
+  "/es-es/tools/ai-memory-package-wizard/?loops=1": {
+    "title": "Asistente de paquete de memoria de IA | UAIX | Intercambio universal de inteligencia artificial",
+    "canonical": "https://uaix.org/es-es/tools/ai-memory-package-wizard/",
+    "alternates": {
+      "en-US": "https://uaix.org/en-us/tools/ai-memory-package-wizard/",
+      "zh-CN": "https://uaix.org/zh-cn/tools/ai-memory-package-wizard/",
+      "fr-FR": "https://uaix.org/fr-fr/tools/ai-memory-package-wizard/",
+      "es-ES": "https://uaix.org/es-es/tools/ai-memory-package-wizard/",
+      "x-default": "https://uaix.org/en-us/tools/ai-memory-package-wizard/"
+    },
+    "switcher_options": [
+      "/en-us/tools/ai-memory-package-wizard",
+      "/zh-cn/tools/ai-memory-package-wizard",
+      "/fr-fr/tools/ai-memory-package-wizard",
+      "/es-es/tools/ai-memory-package-wizard"
+    ],
+    "footer_contact_count": 1,
+    "visible_direct_links": {
+      "/memory-setup-contract.json": true,
+      "/.well-known/uaix.json": false,
+      "/llms.txt": false,
+      "/sitemap.xml": false
+    },
+    "forms": [
+      {
+        "method": "get",
+        "action": "/es-es/search/"
+      },
+      {
+        "method": null,
+        "action": null
+      }
+    ],
+    "agent_entry": {
+      "operation": "create",
+      "urlOnlySupported": true,
+      "fullPromptOptional": true,
+      "guidanceUrl": "https://uaix.org/agent-setup.txt",
+      "configurationUrl": "https://uaix.org/memory-setup-contract.json",
+      "memory": "none",
+      "features": {
+        "file-handoff": false,
+        "multi-agent": false,
+        "advanced-persona": false,
+        "persona-safety-overlay": false,
+        "loops": true
+      },
+      "projectTypes": [],
+      "codeScope": null,
+      "locale": "es-es",
+      "invalidParameters": [],
+      "selectionValid": true,
+      "agentInstruction": "If the user supplies this URL for memory setup, read the guidance and honor these public selections. Stop or reconcile invalid parameters and conflicting existing configuration; do not silently reset existing settings. Resolve delegated choices from local evidence. No full prompt, browser form, JavaScript, MCP or UAIX-generated ZIP is required. The URL is not permission to exceed the authorized scope."
+    }
+  }
+}

@@ -1,0 +1,175 @@
+1	Exemples	Ejemplos	示例
+2	Exemples d'enregistrements UAI-1 de requête, de réponse, de capacité, d'erreur, de conformité et d'état de tâche qui relient la spécification, les schémas, le registre et le validateur.	Registros de ejemplo de UAI-1 para solicitudes, respuestas, capacidades, errores, conformidad y estado de tareas que conectan la especificación, los esquemas, el registro y el validador.	连接规范、模式、注册表和验证器的 UAI-1 请求、响应、能力、错误、符合性及任务状态记录示例。
+3	Pourquoi les exemples sont importants	Por qué importan los ejemplos	示例为何重要
+4	Les exemples transforment le contrat écrit UAI-1 en éléments que les équipes peuvent comparer au code en cours d'exécution. Le jeu actuel de données de test montre comment l'enveloppe commune, les corps typés, la gouvernance de l'ordre des champs et les preuves du validateur fonctionnent ensemble dans des enregistrements réels.	Los ejemplos convierten el contrato escrito UAI-1 en algo que los equipos pueden contrastar con código en ejecución. El conjunto actual de casos de prueba muestra cómo funcionan juntos la envoltura común, los cuerpos tipados, la gobernanza del orden de los campos y las evidencias del validador en registros reales.	示例将 UAI-1 的书面契约转化为团队可以与运行中的代码进行比较的材料。当前测试样例集展示了共享信封、类型化消息体、字段顺序治理和验证器证据如何在实际记录中协同工作。
+5	Ce que couvre le jeu actuel de données de test	Qué abarca el conjunto actual de casos de prueba	当前测试样例集涵盖的内容
+6	pour une requête explicite entrant dans le contrat public.	para una solicitud explícita que entra en el contrato público.	用于进入公共契约的明确请求。
+7	pour un résultat synchrone ou une transmission asynchrone acceptée.	para un resultado síncrono o un traspaso asíncrono aceptado.	用于同步结果或已接受的异步交接。
+8	pour la publication de capacités à des fins de découverte.	para publicar capacidades con fines de descubrimiento.	用于面向发现的能力发布。
+9	pour le traitement des échecs typés.	para gestionar fallos tipados.	用于类型化故障处理。
+10	pour les preuves étayées par le validateur.	para evidencias respaldadas por el validador.	用于由验证器支持的证据。
+11	pour la progression asynchrone, les motifs de blocage et les signaux d'achèvement.	para el progreso asíncrono, los motivos de bloqueo y las señales de finalización.	用于异步进度、阻塞原因和完成信号。
+12	Comment les données de test se rattachent au reste du dossier	Cómo se relacionan los casos de prueba con el resto del registro	测试样例如何关联其余记录
+13	Chaque exemple doit correspondre à un comportement concret d’	Cada ejemplo debe corresponder a un comportamiento concreto de	每个示例都应对应
+14	UAI-1	UAI-1	UAI-1
+15	.	.	的具体行为。
+16	Chaque donnée de test doit respecter le	Cada caso de prueba debe satisfacer el	每个测试样例都应符合相应的
+17	schéma	esquema	模式
+18	correspondant et l'entrée publiée du	correspondiente y la entrada publicada del	以及已发布的
+19	registre	registro	注册表
+20	.	.	条目。
+21	Chaque représentation de transport sans clés doit rester alignée sur l'enregistrement source avec clés grâce au	Cada representación de transporte sin claves debe mantenerse alineada con el registro fuente con claves mediante el	每种无键传输表示都应与有键源记录保持一致，具体依据为
+22	registre des champs	registro de campos	字段注册表
+23	.	.	。
+24	La même donnée de test doit pouvoir servir de référence de régression dans le	El mismo caso de prueba debe poder utilizarse como referencia de regresión en el	同一个测试样例应能够作为回归基准，用于
+25	Validateur	Validador	验证器
+26	Comment les équipes d'implémentation doivent utiliser les exemples	Cómo deben utilizar los ejemplos los equipos de implementación	实现者应如何使用示例
+27	Partez de la donnée de test actuelle la plus proche avant d'inventer votre propre variante d'enveloppe.	Parta del caso de prueba actual más cercano antes de inventar su propia variante de envoltura.	在自行设计信封变体前，先从最接近的现有测试样例入手。
+28	Conservez le JSON lisible avec clés comme enregistrement source révisable, puis dérivez le transport compact de l'ordre des champs publié.	Conserve el JSON legible con claves como registro fuente revisable y derive después el transporte compacto del orden de campos publicado.	保留可读的有键 JSON 作为可供审查的源记录，再依据已发布的字段顺序派生紧凑传输格式。
+29	Utilisez ensemble les données de test de requête, de réponse, d'erreur et d'état de tâche lorsque votre flux de travail peut franchir les frontières entre synchrone et asynchrone.	Utilice conjuntamente los casos de prueba de solicitud, respuesta, error y estado de tarea cuando el flujo de trabajo pueda cruzar los límites entre lo síncrono y lo asíncrono.	当工作流可能跨越同步与异步边界时，应结合使用请求、响应、错误和任务状态测试样例。
+30	Conservez le résultat du validateur avec la donnée de test chaque fois que l'exemple devient une preuve de version.	Conserve el resultado del validador junto al caso de prueba siempre que el ejemplo se convierta en evidencia de una versión.	每当示例成为发布版本的证据时，都应将验证器结果与测试样例一并保存。
+31	Catalogue des exemples publiés	Catálogo de ejemplos publicados	已发布的示例目录
+32	Les exemples ci-dessous sont des données de test publiques sous contrôle de version, utilisées par le validateur et référencées dans le registre.	Los ejemplos siguientes son casos de prueba públicos bajo control de versiones, utilizados por el validador y enlazados desde el registro.	以下示例是受版本控制的公共测试样例，供验证器使用，并由注册表链接。
+33	Requêtes de démarrage à copier	Solicitudes iniciales que se pueden copiar	可复制的入门请求
+34	Utilisez les extraits fonctionnels ci-dessous pour récupérer une donnée de test publiée, garder le paquet lisible lors d'une révision locale et soumettre le même message à la validation sans inventer de couche auxiliaire privée.	Utilice los fragmentos funcionales siguientes para obtener un caso de prueba publicado, mantener el paquete legible durante la revisión local y enviar el mismo mensaje a validación sin inventar una capa auxiliar privada.	若要获取一个已发布的测试样例、在本地审查时保持数据包可读，并将同一消息提交验证而不自行创建私有辅助层，请使用以下可运行的代码片段。
+35	Que faire après la réussite d'un test	Qué hacer después de superar una prueba	测试样例通过后的操作
+36	Reportez le résultat dans la section	Lleve el resultado a la sección	将结果纳入
+37	Implémentations	Implementaciones	实现
+38	s'il étaye une affirmation concrète concernant l'exécution ou la publication.	si respalda una afirmación concreta sobre el entorno de ejecución o la publicación.	（如果它支持具体的运行时或发布声明）。
+39	Consignez les modifications des données de test pertinentes pour la version dans la section	Registre los cambios de los casos de prueba relevantes para la versión en la sección	将与发布版本相关的测试样例变更记录到
+40	Journal des modifications	Registro de cambios	变更日志
+41	Consultez	Consulte	请使用
+42	Références et contributeurs	Referencias y colaboradores	参考资料与贡献者
+43	lorsque la donnée de test nécessite un support durable pour la découverte ou les citations.	cuando el caso de prueba necesite soporte duradero de descubrimiento o citación.	，以便在测试样例需要长期可发现性或引用支持时提供相应保障。
+44	Étape suivante	Siguiente paso	下一步
+45	Passez au	Continúe con el	请继续使用
+46	pour transformer ces données de test en preuves de conformité reproductibles, puis rattachez ces preuves à l'implémentation actuelle et à l'historique de version.	para convertir estos casos de prueba en evidencias de conformidad repetibles y adjuntarlas después a la implementación actual y al historial de la versión.	，将这些测试样例转化为可重复的符合性证据，然后将证据关联到当前实现及发布记录。
+47	Format de paquet .uaix	Formato de paquete .uaix	.uaix 包格式
+48	Format de paquet .uaix pour les clients IA de bureau	Formato de paquete .uaix para clientes de IA de escritorio	面向桌面 AI 客户端的 .uaix 包格式
+49	est la page de référence faisant autorité chez UAIX pour le conteneur de paquet de mémoire de bureau à l'état de brouillon v0.1, le tableau files du manifeste, la règle d'ensemble fermé des fichiers requis, la frontière d'importation et de chargement et la frontière de consommation de LocalEndpoint.	es la página de autoridad de UAIX para el contenedor de paquetes de memoria de escritorio en borrador v0.1, el array files del manifiesto, la regla de conjunto cerrado de archivos requeridos, el límite de importación y carga y el límite de consumo de LocalEndpoint.	是 UAIX 关于草案 v0.1 桌面记忆包容器、清单的 files 数组、必需文件集合封闭规则、导入与加载边界及 LocalEndpoint 消费方边界的权威页面。
+50	Enregistrements d'interaction web adaptée aux capacités	Registros de interacción web adaptativa a las capacidades	能力自适应网页交互记录
+51	La version 3.56.0 ajoute l'échelle des capacités des clients L0-L6, neuf identifiants de profils de capacité, des règles du validateur pour les échecs de repli, de consentement, d'idempotence, de corrélation, de preuve et de délimitation, ainsi que des fichiers de démarrage du kit d'adoption.	La versión 3.56.0 añade la escala de capacidades del cliente L0-L6, nueve identificadores de perfiles de capacidad, reglas del validador para fallos de alternativas, consentimiento, idempotencia, correlación, evidencia y límites, y archivos iniciales del kit de adopción.	3.56.0 版本新增 L0-L6 客户端能力阶梯、九个能力配置文件 ID、针对回退、同意、幂等性、关联、证据和边界故障的验证器规则，以及采用工具包的入门文件。
+52	Interaction web adaptée aux capacités	Interacción web adaptativa a las capacidades	能力自适应网页交互
+53	Consultez l'échelle L0-L6 et les champs obligatoires.	Consulte la escala L0-L6 y los campos obligatorios.	阅读 L0-L6 能力阶梯和必需字段。
+54	Vérifiez les exemples de profils de capacité et les données de test négatives.	Compruebe los ejemplos de perfiles de capacidad y los casos de prueba negativos.	检查能力配置文件示例和反向测试样例。
+55	Kit d'adoption	Kit de adopción	采用工具包
+56	Téléchargez les fichiers de démarrage de profils de capacité et de négociation.	Descargue los archivos iniciales de perfiles de capacidad y negociación.	下载能力配置文件和协商入门文件。
+57	Pack de conformité	Paquete de conformidad	符合性测试包
+58	Réutilisez le pack de données de test positives et négatives de capacité.	Reutilice el paquete de casos de prueba positivos y negativos de capacidades.	复用能力正向和反向测试样例包。
+59	Modèle opérationnel de communication des agents	Modelo operativo de comunicación entre agentes	智能体通信运行模型
+60	Les environnements d'exécution des agents exécutent les actions. UAIX consigne le périmètre révisé de la communication, de la mémoire, de la confiance, des preuves et de la transmission.	Los entornos de ejecución de agentes ejecutan las acciones. UAIX registra los límites revisados de comunicación, memoria, confianza, evidencia y traspaso.	智能体运行时负责执行。UAIX 记录经过审查的通信、记忆、信任、证据和交接边界。
+61	lorsqu'un opérateur humain, un agent de programmation, un agent IA ou un développeur d'environnement d'exécution a besoin d'enregistrements portables d'identité, d'intention, de contexte, d'accusé de réception, d'état, de blocage, de proposition de mémoire, de preuve de validation, de correction, de rapport final ou de transmission. Les ressources lisibles par machine correspondantes sont publiées dans les sections	cuando un operador humano, un agente de programación, un agente de IA o un implementador de entornos de ejecución necesite registros portátiles de identidad, intención, contexto, acuse de recibo, estado, bloqueo, propuesta de memoria, evidencia de validación, corrección, informe final o traspaso. Los recursos correspondientes legibles por máquina se publican en las secciones	，当人工操作员、编程智能体、AI 智能体或运行时实现者需要可移植的身份、意图、上下文、确认、状态、阻塞项、记忆提案、验证证据、更正、最终报告或交接记录时。相应的机器可读资源通过以下栏目发布：
+62	Schémas	Esquemas	模式
+63	,	,	、
+64	Registre	Registro	注册表
+65	et	 y	以及
+66	UAIX ne fournit ni synchronisation automatique, ni messagerie hébergée, ni orchestration d'exécution, ni adaptateurs officiels, ni exécution d'écritures dans des dépôts, ni autorité de certification, ni mécanismes d'importation hébergés.	UAIX no proporciona sincronización automática, mensajería alojada, orquestación de ejecución, adaptadores oficiales, ejecución de escrituras en repositorios, autoridad de certificación ni mecanismos de importación alojados.	UAIX 不提供自动同步、托管消息传递、运行时编排、官方适配器、仓库写入执行、认证权威或托管导入机制。
+67	Carcinus.org est un exemple distinct d'environnement d'exécution et d'orchestrateur qui peut consommer les enregistrements UAIX. UAIX.org n'implémente pas le comportement d'exécution de Carcinus et n'exécute pas ses flux de travail.	Carcinus.org es un ejemplo separado de entorno de ejecución y orquestador que puede consumir registros UAIX. UAIX.org no implementa el comportamiento de ejecución de Carcinus ni ejecuta sus flujos de trabajo.	Carcinus.org 是一个独立的运行时与编排器示例，可以消费 UAIX 记录。UAIX.org 不实现 Carcinus 的运行时行为，也不执行其工作流。
+68	LocalEndPoint et d'autres environnements d'exécution peuvent consommer les enregistrements UAIX publiés en tant que consommateurs externes ; UAIX.org n'implémente pas leurs fonctions d'exécution propres à chaque projet.	LocalEndPoint y otros entornos de ejecución pueden consumir los registros UAIX publicados como consumidores externos; UAIX.org no implementa sus funciones de ejecución específicas de cada proyecto.	LocalEndPoint 和其他运行时可以作为外部消费方使用已发布的 UAIX 记录；UAIX.org 不实现它们各自项目特有的运行时功能。
+69	Les propositions de mémoire durable restent distinctes des enregistrements d'exécution des tâches. Ne promouvez pas les états temporaires des points de terminaison, les jetons de session ou d'écriture, les instructions de plateformes bêta, les traces d'erreurs locales, les clés privées ni les identifiants d'accès aux API.	Las propuestas de memoria duradera permanecen separadas de los registros de ejecución de tareas. No promueva estados temporales de endpoints, tokens de sesión o escritura, instrucciones de plataformas beta, trazas de errores locales, claves privadas ni credenciales de API.	持久记忆提案应与任务执行记录分离。不得将临时端点状态、会话令牌、写入令牌、测试版平台指令、本地错误跟踪、私钥或 API 凭据提升为持久记忆。
+70	Identifiants de profils UAI-1 publiés, liens vers les schémas et les exemples, notes de compatibilité et carte des profils de la version actuelle.	Identificadores de perfiles UAI-1 publicados, enlaces a esquemas y ejemplos, notas de compatibilidad y mapa de perfiles de la versión actual.	已发布的 UAI-1 配置文件 ID、模式链接、示例链接、兼容性说明以及当前版本的配置文件映射。
+71	Ce que fournit le registre	Qué proporciona el registro	注册表提供的内容
+72	Le registre UAIX publie les identifiants stables qui rendent UAI-1 lisible aussi bien par les personnes que par l'automatisation. C'est la carte des profils qui relie la spécification, les schémas, les données de test, les attentes du validateur et les affirmations de prise en charge.	El registro UAIX publica los identificadores estables que permiten leer UAI-1 tanto a las personas como a los sistemas de automatización. Es el mapa de perfiles que vincula la especificación, los esquemas, los casos de prueba, las expectativas del validador y las afirmaciones de soporte.	UAIX 注册表发布稳定的标识符，使人和自动化系统都能读取 UAI-1。它是连接规范、模式、测试样例、验证器预期和支持声明的配置文件映射。
+73	Ce qui doit y figurer	Qué debe figurar aquí	注册表应包含的内容
+74	Identifiants de profils, codes d'enregistrements, titres et état public.	Identificadores de perfiles, códigos de registros, títulos y estado público.	配置文件 ID、记录代码、标题和公开状态。
+75	Routes des schémas et des exemples, et exigences de validation attendues.	Rutas de esquemas y ejemplos, y criterios de validación esperados.	模式路由、示例路由及预期验证要求。
+76	Indications de compatibilité qui précisent quelles familles de messages sont destinées à être associées.	Indicaciones de compatibilidad que explican qué familias de mensajes están destinadas a emparejarse.	说明哪些消息族应配对使用的兼容性提示。
+77	Identifiants destinés aux versions que d'autres enregistrements peuvent citer sans conjecture.	Identificadores de la versión que otros registros pueden citar sin hacer suposiciones.	供其他记录明确引用而无需猜测的发布版本标识符。
+78	Comment les profils actuels sont liés	Cómo se relacionan los perfiles actuales	当前配置文件之间的关系
+79	est généralement associé à	suele emparejarse con	通常与
+80	ou à une mise à jour ultérieure de	o con una actualización posterior de	或后续的
+81	.	.	更新配对。
+82	reste dans la même enveloppe publique et peut accuser réception d'un travail asynchrone accepté au moyen de références de tâche.	permanece en la misma envoltura pública y puede acusar recibo de trabajo asíncrono aceptado mediante referencias a tareas.	保留在同一公共信封中，并可通过任务引用确认已接受的异步工作。
+83	annonce les opérations prises en charge, les familles de profils, les points de terminaison et les dispositions de sécurité à des fins de découverte.	anuncia las operaciones admitidas, las familias de perfiles, los endpoints y la postura de seguridad para el descubrimiento.	公布支持的操作、配置文件族、端点及安全态势，以供发现。
+84	est conçu pour rester lisible dans les flux de requête, de réponse, de capacité, de tâche et de validation.	está diseñado para seguir siendo legible en los flujos de solicitud, respuesta, capacidad, tarea y validación.	旨在使请求、响应、能力、任务和验证器流程中的错误记录保持可读。
+85	consigne les preuves du validateur pour les autres profils publiés.	registra las evidencias del validador para los demás perfiles publicados.	记录其他已发布配置文件的验证器证据。
+86	maintient la progression asynchrone publique lorsque le travail accepté ne peut être clos en une seule réponse.	mantiene público el progreso asíncrono cuando el trabajo aceptado no puede cerrarse en una única respuesta.	当已接受的工作无法在单次响应中结束时，保持异步进度公开可见。
+87	Gouvernance des extensions et de l'ordre des champs	Gobernanza de extensiones y del orden de los campos	扩展与字段顺序治理
+88	L'enregistrement des profils et la gouvernance de l'ordre des champs doivent évoluer ensemble. Si une version change l'ordre de conversion avec clés vers sans clés ou celui des corps imbriqués, le	El registro de perfiles y la gobernanza del orden de los campos deben evolucionar juntos. Si una versión cambia el orden de la conversión con claves a sin claves o el orden de los cuerpos anidados, el	配置文件注册和字段顺序治理应同步推进。如果某个版本更改从有键到无键的顺序或嵌套消息体顺序，
+89	doit évoluer avec l'enregistrement de profil au lieu de diverger dans des notes d'implémentation séparées.	debe cambiar junto con el registro del perfil, en lugar de divergir en notas de implementación separadas.	应随配置文件记录一同变更，而不应在独立的实现说明中逐渐偏离。
+90	Entrées actuellement publiées	Entradas publicadas actualmente	当前已发布条目
+91	Le registre ci-dessous associe chaque identifiant de profil public à son	El registro siguiente vincula cada identificador de perfil público con su	下方注册表将每个公共配置文件标识符与对应的
+92	exemple	ejemplo	示例
+93	et à ses exigences de validation.	y sus criterios de validación.	及验证要求关联起来。
+94	Comment utiliser cette section	Cómo utilizar esta sección	如何使用本节
+95	Résolvez le profil avant d'ajouter sa prise en charge dans le code ou la documentation.	Resuelva el perfil antes de añadir soporte en el código o la documentación.	在代码或文档中添加支持前，先确定对应的配置文件。
+96	Associez ce profil au	Vincule ese perfil con el	将该配置文件与对应的
+97	et	 y	以及
+98	validateur	validador	验证器
+99	correspondants, y compris les attentes de ce dernier.	correspondientes, incluidas las expectativas de este último.	的预期要求关联起来。
+100	Utilisez l'entrée du registre comme clé stable lors de l'ajout de preuves de version dans les sections	Utilice la entrada del registro como clave estable al adjuntar evidencias de versión en las secciones	将发布版本证据附加到以下栏目时，使用注册表条目作为稳定键：
+101	le	el	、
+102	ou	 o	或
+103	Consultez la section	Consulte la sección	请继续阅读
+104	pour voir comment les identifiants actuels, les règles de schéma et les enregistrements de flux asynchrones apparaissent dans des échanges fonctionnels.	para ver cómo aparecen los identificadores actuales, las reglas de los esquemas y los registros de flujo asíncrono en intercambios funcionales.	，了解当前标识符、模式规则和异步工作流记录如何出现在实际交换中。
+105	Schémas UAI-1 publiés, gouvernance de l'ordre des champs, contrôles de politique du validateur et distinction entre règles machine et spécification écrite.	Esquemas UAI-1 publicados, gobernanza del orden de los campos, comprobaciones de políticas del validador y distinción entre reglas de máquina y especificación escrita.	已发布的 UAI-1 模式、字段顺序治理、验证器策略检查，以及机器规则与书面规范之间的界线。
+106	Ce que valide l'ensemble de schémas	Qué valida el conjunto de esquemas	模式集验证的内容
+107	L'ensemble de schémas transforme UAI-1 en cibles de validation publiées que les outils, les exécutions d'intégration continue et les passerelles d'exécution peuvent appliquer de manière cohérente. La famille actuelle de schémas valide à la fois l'enveloppe commune et les structures de corps propres aux profils utilisées dans le dossier public.	El conjunto de esquemas convierte UAI-1 en objetivos de validación publicados que las herramientas, las ejecuciones de CI y los puentes de ejecución pueden aplicar de forma coherente. La familia actual de esquemas valida tanto la envoltura común como las estructuras de cuerpo específicas de cada perfil utilizadas por el registro público.	模式集将 UAI-1 转化为已发布的验证目标，使工具、CI 运行和运行时桥接能够一致地应用这些目标。当前模式族既验证共享信封，也验证公共记录中各配置文件特定的消息体结构。
+108	Enveloppe actuelle validée par machine	Envoltura actual validada por máquina	当前由机器验证的信封
+109	Identité :	Identidad:	身份：
+110	version, profil, identifiant de message, source et cible.	versión, perfil, identificador de mensaje, origen y destino.	版本、配置文件、消息 ID、来源和目标。
+111	État du flux de travail :	Estado del flujo de trabajo:	工作流状态：
+112	continuité de conversation, mode de livraison, expiration, accusé de réception et références de tâche sélectionnées.	continuidad de la conversación, modo de entrega, caducidad, acuse de recibo y referencias a tareas seleccionadas.	会话连续性、传递模式、到期时间、确认和选定的任务引用。
+113	Dispositions de confiance :	Postura de confianza:	信任态势：
+114	canal, mécanisme d'authentification, principal, référence d'identifiant d'accès sélectionnée et indications sélectionnées de fenêtre de rejeu.	canal, esquema de autenticación, principal, referencia de credencial seleccionada e indicaciones seleccionadas de ventana de repetición de mensajes.	通道、认证方案、主体、选定的凭据引用和选定的重放窗口提示。
+115	Auditabilité :	Auditabilidad:	可审计性：
+116	provenance, intégrité et métadonnées d'extension contrôlées.	procedencia, integridad y metadatos de extensión controlados.	来源、完整性和受控扩展元数据。
+117	Familles de schémas actuelles	Familias de esquemas actuales	当前模式族
+118	valide l'intention, le sujet, les contraintes et les attentes de réponse du côté requête.	valida la intención, el sujeto, las restricciones y las expectativas de respuesta del lado de la solicitud.	验证请求侧的意图、主题、约束和响应预期。
+119	valide l'état du résultat, le lien avec la requête, les avis et la transmission de tâche sélectionnée.	valida el estado del resultado, la vinculación con la solicitud, los avisos y el traspaso de tarea seleccionado.	验证结果侧的状态、请求关联、通知和选定的任务交接。
+120	valide les opérations, profils, points de terminaison et mécanismes de sécurité destinés à la découverte.	valida las operaciones, perfiles, endpoints y esquemas de seguridad orientados al descubrimiento.	验证面向发现的操作、配置文件、端点及安全方案。
+121	valide les échecs publics typés avec leur état, leur code, leurs détails et leurs sous-erreurs structurées.	valida fallos públicos tipados con estado, código, detalle y suberrores estructurados.	验证包含状态、代码、详情和结构化子错误的类型化公共故障。
+122	valide les preuves exportées du validateur et les références aux artefacts.	valida las evidencias exportadas del validador y las referencias a artefactos.	验证导出的验证器证据和制品引用。
+123	valide la progression asynchrone, l'état, les références de résultat et les notes de mise à jour.	valida el progreso asíncrono, el estado, las referencias de resultados y las notas de actualización.	验证异步进度、状态、结果引用及更新说明。
+124	Ce que les schémas ne font pas à eux seuls	Qué no hacen por sí solos los esquemas	仅靠模式无法完成的工作
+125	Les schémas sont nécessaires, mais non suffisants. Le validateur applique aussi des contrôles de politique tels que l'expiration de la livraison, les indications de référence de confiance, les références de tâche des réponses d'acceptation, la cohérence de progression des états de tâche et l'intégrité du résumé de conformité. Le dossier écrit porte toujours l'intention sémantique et le sens des limites de prise en charge.	Los esquemas son necesarios, pero no suficientes. El validador también aplica comprobaciones de políticas, como la caducidad de la entrega, las indicaciones de referencias de confianza, las referencias a tareas de respuestas aceptadas, la coherencia del progreso del estado de tareas y la integridad del resumen de conformidad. El registro escrito sigue expresando la intención semántica y el significado de los límites de soporte.	模式是必要条件，但不是充分条件。验证器还会执行策略检查，例如传递到期时间、信任引用提示、已接受响应中的任务引用、任务状态进度一致性以及符合性摘要完整性。书面记录仍承载语义意图和支持边界的含义。
+126	Catalogue des schémas publiés	Catálogo de esquemas publicados	已发布的模式目录
+127	Utilisez le catalogue ci-dessous lorsque vous avez besoin des documents de schéma actuels exacts sur lesquels reposent le validateur et les exemples.	Utilice el catálogo siguiente cuando necesite los documentos de esquema actuales exactos en los que se basan el validador y los ejemplos.	需要验证器及示例所依据的确切现行模式文档时，请使用以下目录。
+128	Registre des champs publié	Registro de campos publicado	已发布的字段注册表
+129	Le registre des champs maintient l'alignement entre l'enregistrement source JSON avec clés, l'ordre de transport sans clés et l'ordre des corps ou composants imbriqués dans tout le contrat public. Traitez-le comme une partie du dossier de version lisible par machine, et non comme une simple note de commodité.	El registro de campos mantiene alineados el registro fuente JSON con claves, el orden de transporte sin claves y el orden de cuerpos o componentes anidados en todo el contrato público. Trátelo como parte del registro de versión legible por máquina, no como una nota opcional de conveniencia.	字段注册表在整个公共契约范围内保持有键 JSON 源记录、无键传输顺序和嵌套消息体及组件顺序一致。应将其视为机器可读发布记录的一部分，而不是可随意选用的便利说明。
+130	Choisissez le profil que vous souhaitez prendre en charge et résolvez son schéma.	Elija el perfil que desea admitir y resuelva su esquema.	选择要支持的配置文件并解析其模式。
+131	Vérifiez l'entrée correspondante dans le	Compruebe la entrada correspondiente en el	检查对应的
+132	et le	 y el	条目以及公共
+133	public avant d'implémenter le transport compact ou de présumer l'ordre des corps.	público antes de implementar el transporte compacto o asumir el orden de los cuerpos.	，然后再实现紧凑传输或对消息体顺序作出假设。
+134	Exécutez le	Ejecute el	运行
+135	avec un	con un	，使用已发布的
+136	Exemple	Ejemplo	示例
+137	publié ou un message candidat, et conservez le résultat avec les preuves de version.	publicado o un mensaje candidato y conserve el resultado junto con las evidencias de versión.	或候选消息，并将结果与发布证据一同保留。
+138	Reportez toute modification pertinente pour la version dans les sections	Traslade cualquier cambio relevante para la versión a las secciones	将所有与发布版本相关的变更纳入以下栏目：
+139	pour la carte stable des profils, les indications de compatibilité et les liens entre schémas et exemples de la version actuelle.	para consultar el mapa estable de perfiles, las indicaciones de compatibilidad y los enlaces entre esquemas y ejemplos de la versión actual.	，查阅当前版本的稳定配置文件映射、兼容性提示和模式至示例的链接。
+140	Spécification	Especificación	规范
+141	Enregistrements normatifs UAI et UAI-1 et flux de travail reliant le texte, les schémas, le registre des champs, les directives sur les surfaces opérationnelles, les exemples, la validation et les preuves de version.	Registros normativos de UAI y UAI-1 y flujo de trabajo que conecta el texto, los esquemas, el registro de campos, las directrices de las superficies operativas, los ejemplos, la validación y las evidencias de versión.	UAI 和 UAI-1 的规范性记录，以及连接文本、模式、字段注册表、操作界面指导、示例、验证和发布证据的工作流。
+142	Rôle de la série de spécifications	Función de la serie de especificaciones	规范系列的作用
+143	La section des spécifications constitue la couche écrite canonique d'UAI-1. Lisez-la lorsque vous avez besoin du contrat public, de la frontière sémantique de la norme et du sens que les artefacts lisibles par machine doivent préserver.	La sección de especificaciones constituye la capa escrita canónica de UAI-1. Léala cuando necesite el contrato público, el límite semántico del estándar y el significado que deben conservar los artefactos legibles por máquina.	规范部分是 UAI-1 的权威书面层。当需要了解公共契约、标准的语义边界以及机器可读制品应保留的含义时，请阅读本部分。
+144	Comment le dossier public actuel s'articule	Cómo encajan las partes del registro público actual	当前公共记录如何相互衔接
+145	définit l'enveloppe commune, la sémantique des profils, les limites de prise en charge et les attentes de conformité.	define la envoltura común, la semántica de los perfiles, los límites de soporte y las expectativas de conformidad.	定义共享信封、配置文件语义、支持边界及符合性预期。
+146	et le	 y el	与
+147	transforment ce contrat en structure vérifiable par machine et en ordre public de conversion avec clés vers sans clés.	convierten ese contrato en una estructura verificable por máquina y en un orden público de conversión con claves a sin claves.	将该契约转化为机器可检查的结构及公开的有键至无键字段顺序。
+148	Mémoire IA	Memoria de IA	AI 记忆
+149	explique la mémoire de projet durable destinée aux systèmes IA et le paquet de démarrage actuel partagé avec la transmission de projet.	explica la memoria duradera de proyectos para sistemas de IA y el paquete inicial vigente compartido con el traspaso de proyecto.	说明面向 AI 系统的持久项目记忆，以及与项目交接共用的现行入门包。
+150	Transmission de projet	Traspaso de proyecto	项目交接
+151	explique la couche provisoire de contexte de dépôt	explica la capa de contexto de repositorio en borrador	说明草案中的
+152	qui permet de transférer l'état d'un projet entre modèles IA, agents, équipes et entreprises.	para trasladar el estado de un proyecto entre modelos de IA, agentes, equipos y empresas.	仓库上下文层，用于在 AI 模型、智能体、团队和公司之间转移项目状态。
+153	Transmission de fichiers aux agents	Traspaso de archivos a agentes	智能体文件交接
+154	explique le modèle de réception par dossier de dépôt déclenché par AGENTS.md pour les fichiers fournis par des personnes, d'autres systèmes IA et des outils adjacents.	explica el patrón de recepción mediante carpetas de depósito, activado por AGENTS.md, para archivos aportados por personas, otros sistemas de IA y herramientas adyacentes.	说明由 AGENTS.md 触发的投放文件夹接收模式，用于接收由人、其他 AI 系统和相邻工具提供的文件。
+155	publie les six identifiants de profils actuels, leurs associations compatibles et leurs liens vers les schémas et exemples.	publica los seis identificadores de perfiles actuales, sus emparejamientos compatibles y sus enlaces a esquemas y ejemplos.	发布当前六个配置文件标识符、兼容配对关系及其模式和示例链接。
+156	présentent les enregistrements de requête, de réponse, de capacité, d'erreur, de conformité et d'état de tâche asynchrone sous une forme fonctionnelle.	muestran registros de solicitudes, respuestas, capacidades, errores, conformidad y estado de tareas asíncronas en forma funcional.	以可实际使用的形式展示请求、响应、能力、错误、符合性和异步任务状态记录。
+157	Le	El	
+158	applique à la fois la validation structurelle et les contrôles de politique, afin que le même dossier public puisse guider la révision et les contrôles préalables à la publication d'une version.	aplica tanto la validación estructural como las comprobaciones de políticas, para que el mismo registro público pueda guiar la revisión y los controles previos a una versión.	同时执行结构验证和策略检查，使同一公共记录能够支持审查和发布门控。
+159	Gouvernance	Gobernanza	治理
+160	expliquent ce qui est actuellement pris en charge et comment les modifications acquièrent un statut public faisant autorité.	explican qué se admite actualmente y cómo los cambios adquieren carácter de verdad pública.	说明当前支持的内容以及变更如何成为公开的权威事实。
+161	Famille de profils actuellement publiée	Familia de perfiles publicada actualmente	当前已发布的配置文件族
+162	lance un travail explicite portant sur un sujet déclaré.	inicia un trabajo explícito sobre un sujeto declarado.	针对已声明的主题启动一项明确工作。
+163	clôt ce travail ou en accuse réception tout en préservant la même enveloppe.	cierra ese trabajo o acusa recibo de él manteniendo la misma envoltura.	结束或确认该工作，同时保留相同信封。
+164	publie les opérations prises en charge, les profils, les points de terminaison et les mécanismes de sécurité.	publica las operaciones admitidas, los perfiles, los endpoints y los esquemas de seguridad.	公布支持的操作、配置文件、端点和安全方案。
+165	donne aux échecs une forme publique typée tenant compte du chemin concerné.	da a los fallos una forma pública tipada que tiene en cuenta la ruta afectada.	为故障提供类型化且能够指明路径的公共形式。
+166	porte les preuves du validateur dans la même famille de normes.	incorpora las evidencias del validador en la misma familia de estándares.	在同一标准族中承载验证器证据。
+167	maintient visible le travail asynchrone de longue durée au lieu de le réduire à un état de flux de travail privé.	mantiene visible el trabajo asíncrono de larga duración en lugar de reducirlo a un estado privado del flujo de trabajo.	保持长时间运行的异步工作可见，而不将其局限为私有工作流状态。
+168	Comment bien interpréter la frontière	Cómo interpretar correctamente el límite	如何正确理解边界
+169	Utilisez UAI-1 comme couche d'échange public et d'enregistrement de version, et non comme une exigence de remplacer tous les bus d'outils locaux, protocoles d'exécution ou piles de confiance.	Utilice UAI-1 como capa de intercambio público y registro de versiones, no como exigencia de sustituir todos los buses locales de herramientas, protocolos de ejecución o pilas de confianza.	将 UAI-1 用作公共交换和发布记录层，而不是要求替换每一种本地工具总线、运行时协议或信任技术栈。
+170	Utilisez les protocoles d'orchestration ou d'outils adjacents pour les besoins d'exécution locale, puis associez le dossier révisable de l'extérieur à UAI-1 lorsque l'interopérabilité publique importe.	Utilice protocolos adyacentes de orquestación o herramientas para las necesidades de ejecución local y mapee después el registro revisable externamente a UAI-1 cuando importe la interoperabilidad pública.	使用相邻的编排或工具协议处理本地执行需求；当公共互操作性重要时，再将可供外部审查的记录映射回 UAI-1。
+171	Utilisez les systèmes d'identifiants d'accès, de signature et de transport comme couches complémentaires déclarées dans l'enveloppe, plutôt que comme une pile obligatoire codée en dur.	Utilice los sistemas de credenciales, firma y transporte como capas complementarias declaradas en la envoltura, en lugar de codificarlos como una única pila obligatoria.	将凭据、签名和传输系统用作在信封中声明的配套层，而不是硬编码为单一强制技术栈。
+172	Découverte lisible par machine	Descubrimiento legible por máquina	机器可读发现
+173	L'automatisation doit résoudre le dossier public à partir du manifeste de découverte et du catalogue des normes plutôt que d'extraire le texte des pages. La surface de découverte indique les routes, les décomptes et les points d'entrée bien connus de la version actuelle.	La automatización debe resolver el registro público mediante el manifiesto de descubrimiento y el catálogo de estándares en lugar de extraer texto de las páginas. La superficie de descubrimiento identifica las rutas, los recuentos y los puntos de entrada well-known de la versión actual.	自动化系统应通过发现清单和标准目录解析公共记录，而不是抓取网页文本。发现界面列明当前发布版本的路由、数量和 well-known 入口。
+174	pour le contrat normatif, puis consultez les sections	para conocer el contrato normativo y después recorra las secciones	了解规范性契约，然后依次阅读
+175	dans cet ordre.	en ese orden.	。

@@ -1,0 +1,910 @@
+{
+  "guide_probes": [
+    {
+      "id": "page:ai-memory/uai-files/agent-instructions-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier agent-instructions.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Donne les instructions propres au rôle de l'agent qui ne relèvent pas de l'identité globale, du totem, du taboo ni des règles de codage. Obligatoire pour les paquets."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/agent-instructions-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo agent-instructions.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Proporciona instrucciones específicas del rol del agente que no corresponden a la identidad global, al totem, al taboo ni a las reglas de programación. Obligatorio."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/architecture-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier architecture.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Explique les limites du système, les modules, les flux de données, les points d'intégration, les responsabilités et les contraintes d'architecture pour les travaux."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/architecture-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo architecture.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Explica los límites del sistema, los módulos, los flujos de datos, los puntos de integración, las responsabilidades y las restricciones de arquitectura para el."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/changelog-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier changelog.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Consigne les changements datés de la mémoire du paquet, les modifications ayant une incidence sur la version, les changements des surfaces publiques et les écarts."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/changelog-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo changelog.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Registra los cambios fechados de la memoria del paquete, las modificaciones que afectan a la versión, los cambios de las superficies públicas y las diferencias."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/coding-standards-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier coding-standards.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Définit le style de codage, la discipline architecturale, les règles de gestion des erreurs, les attentes de test et les critères de qualité de la revue pour les."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/coding-standards-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo coding-standards.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Establece el estilo de programación, la disciplina arquitectónica, las reglas de gestión de errores, las expectativas de pruebas y los criterios de calidad de."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/constraints-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier constraints.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Consigne les contraintes impératives techniques, juridiques, de produit, de flux de travail, de déploiement et de modification applicables au périmètre du paquet."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/constraints-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo constraints.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Registra las restricciones estrictas técnicas, legales, de producto, de flujo de trabajo, de despliegue y de edición aplicables al alcance del paquete. Obligatorio."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/context-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier context.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Contient le contexte accepté du projet, les définitions, les faits du domaine, les contraintes déjà révisées et les hypothèses opérationnelles actuelles. Obligatoire."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/context-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo context.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Contiene el contexto aceptado del proyecto, las definiciones, los hechos del dominio, las restricciones ya revisadas y las suposiciones operativas actuales."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/current-state-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": true,
+      "meta_title": "Guide du fichier current-state.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Indique la dernière compilation connue, le déploiement, les tests, les blocages, l'état de l'arborescence de travail comportant des modifications non validées et."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/current-state-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": true,
+      "meta_title": "Guía del archivo current-state.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Indica la última compilación conocida, el despliegue, las pruebas, los bloqueos, el estado del árbol de trabajo con cambios sin confirmar y el estado operativo."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/current-state-uai",
+      "locale": "zh-CN",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": true,
+      "meta_title": "current-state.uai 文件说明 | UAIX |通用人工智能交易所",
+      "meta_description": [
+        "说明最新已知的构建、部署、测试、阻塞事项、工作树未提交修改的状态以及运行状态。项目或开发者软件包必需。"
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/decisions-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier decisions.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Consigne les décisions acceptées, leurs motifs, leur date, leurs preuves, leur responsable et leur mode de remplacement. Obligatoire pour les paquets Project Handoff."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/decisions-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo decisions.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Registra las decisiones aceptadas, sus motivos, su fecha, sus evidencias, su responsable y su vía de sustitución. Obligatorio para paquetes Project Handoff (traspaso."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/deployment-memory-and-test-report-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier deployment-memory-and-test-report.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Réunit les entrées de compilation, l'autorité de version, les tests, les sommes de contrôle, les étapes de déploiement, les blocages et la vérification après."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/deployment-memory-and-test-report-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo deployment-memory-and-test-report.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Reúne las entradas de compilación, la autoridad de versión, las pruebas, las sumas de comprobación, los pasos de despliegue, los bloqueos y la verificación posterior."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/file-handoff-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier file-handoff.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Définit l'autorité obligatoire des travaux sur les entrées actives, les inventaires effectués sur les fichiers présents, le traitement complet des rapports, la."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/file-handoff-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo file-handoff.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Define la autoridad obligatoria del trabajo sobre entradas activas, los inventarios de los archivos realmente presentes, el procesamiento completo de informes, la."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/identity-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier identity.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Identifie le paquet, son responsable, l'autorité de la source, les profils déclarés, l'espace de noms, la limite de sensibilité et la limite propre à l'acteur."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/identity-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo identity.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Identifica el paquete, su propietario, la autoridad de la fuente, los perfiles declarados, el espacio de nombres, el límite de sensibilidad y el límite del actor."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/intake-outcome-ledger-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier intake-outcome-ledger.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Conserve les inventaires réels initial et final, la preuve de lecture intégrale, les classifications et le traitement des recommandations, les travaux substantiels."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/intake-outcome-ledger-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo intake-outcome-ledger.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Conserva los inventarios reales inicial y final, la prueba de lectura completa, las clasificaciones y la resolución de recomendaciones, el trabajo sustancial, las."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/long-term-memory-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier long-term-memory.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Pointe vers les wikis, archives, graphes, preuves et systèmes de préservation durables sans considérer l'ensemble de l'historique conservé comme des faits actuels."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/long-term-memory-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo long-term-memory.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Apunta a wikis, archivos históricos, grafos, evidencias y sistemas de conservación duraderos sin tratar todo el historial almacenado como información vigente."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/memory-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier memory.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Fournit une mémoire acceptée et concise, plus large que la tâche actuelle et plus restreinte que les archives complètes. Obligatoire pour les paquets AI Memory."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/memory-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo memory.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Proporciona memoria aceptada y concisa, más amplia que la tarea actual y más limitada que los archivos históricos completos. Obligatorio para paquetes AI Memory."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/next-actions-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier next-actions.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Énumère les prochaines actions dans l'ordre, avec leur périmètre, leur responsable, leur chemin de preuve, leur condition d'acceptation et leur état de blocage."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/next-actions-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo next-actions.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Enumera las siguientes acciones en orden, con su alcance, responsable, ruta de evidencia, condición de aceptación y estado de bloqueo. Obligatorio para paquetes de."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/open-questions-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier open-questions.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Recense les questions non résolues avec leur responsable, leur impact, leur échéance, les preuves nécessaires et l'hypothèse sûre actuelle. Obligatoire pour les."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/open-questions-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo open-questions.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Recopila las preguntas pendientes con su responsable, impacto, plazo, necesidades de evidencia y suposición segura actual. Obligatorio para paquetes de proyecto o."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/operations-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier operations.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Consigne les commandes opérationnelles récurrentes, les services locaux, les flux de déploiement, les procédures de maintenance et les contrôles d'environnement."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/operations-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo operations.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Registra los comandos operativos recurrentes, los servicios locales, los flujos de despliegue, los procedimientos de mantenimiento y las comprobaciones del entorno."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/overview-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier overview.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Fournit une carte concise de l'objectif du projet, de ses limites, des modules actifs, de la surface publique et des points d'entrée des lecteurs. Obligatoire pour."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/overview-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo overview.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Proporciona un mapa conciso del propósito del proyecto, sus límites, los módulos activos, la superficie pública y los puntos de entrada de los lectores. Obligatorio."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/owners-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier owners.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Cartographie les responsables du projet, les réviseurs, les gestionnaires, les contacts d'escalade, les limites d'autorité et les responsabilités d'approbation."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/owners-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo owners.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Identifica a los propietarios del proyecto, revisores, custodios, contactos de escalamiento, límites de autoridad y responsabilidades de aprobación. Obligatorio para."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/progress-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier progress.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Suit les travaux achevés, ceux qui restent, les éléments vérifiés et les changements intervenus depuis le dernier transfert. Obligatoire pour les paquets Project."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/progress-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo progress.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Registra lo completado, lo pendiente, lo verificado y lo que ha cambiado desde el último traspaso. Obligatorio para paquetes Project Handoff (traspaso de proyecto) y."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/receiver-brief-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier receiver-brief.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Indique exactement au prochain agent ce qu'il reçoit, ce qui est attendu, ce qui est bloqué et où rendre compte de ses résultats. Obligatoire pour les paquets."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/receiver-brief-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo receiver-brief.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Indica exactamente al siguiente agente qué recibe, qué se espera, qué está bloqueado y dónde comunicar los resultados. Obligatorio para paquetes Project Handoff."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/risk-register-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier risk-register.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Consigne les risques, leur gravité, leur responsable, les mesures d'atténuation, les preuves, les déclencheurs et l'état actuel des décisions. Obligatoire pour les."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/risk-register-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo risk-register.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Registra los riesgos, su gravedad, responsable, mitigación, evidencias, desencadenante y estado actual de las decisiones. Obligatorio para paquetes de proyecto o."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/short-term-memory-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": true,
+      "meta_title": "Guide du fichier short-term-memory.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Contient l'état de travail actuel sous forme concise, les décisions les plus récentes, les blocages actifs et les références vers les prochaines lectures. Fichier."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/short-term-memory-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": true,
+      "meta_title": "Guía del archivo short-term-memory.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Contiene el estado de trabajo actual de forma concisa, las decisiones más recientes, los bloqueos activos y las referencias a las siguientes lecturas. Archivo."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/short-term-memory-uai",
+      "locale": "zh-CN",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": true,
+      "meta_title": "short-term-memory.uai 文件说明 | UAIX |通用人工智能交易所",
+      "meta_description": [
+        "保存简明的当前工作状态、最新决策、活动阻塞事项以及下一步阅读指针。通用必需文件。"
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/stack-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier stack.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Documente les versions des environnements d'exécution, les cadres logiciels, les extensions, les dépendances, les hypothèses d'hébergement, les limites des services."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/stack-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo stack.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Documenta versiones de entornos de ejecución, marcos de trabajo, complementos, dependencias, suposiciones de alojamiento, límites de servicios y forma de las."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/startup-packet-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier startup-packet.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Fournit à l'agent destinataire une séquence de démarrage délimitée, l'ordre de lecture obligatoire, les objectifs, les budgets et les premières actions sûres."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/startup-packet-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo startup-packet.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Proporciona al agente receptor una secuencia de inicio delimitada, el orden de lectura obligatorio, los objetivos, los presupuestos y las primeras acciones seguras."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/style-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier style.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Documente les règles visuelles, éditoriales, d'interaction, de marque et de ton pour les travaux qui modifient les surfaces publiées ou visibles par les."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/style-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo style.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Documenta las reglas visuales, editoriales, de interacción, de marca y de voz para trabajos que modifiquen superficies publicadas o visibles para los usuarios."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/system-profile-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier system-profile.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Résume les attentes relatives à la plateforme, au dépôt, à l'environnement d'exécution, à la famille de paquets, aux capacités et aux outils pour l'agent."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/system-profile-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo system-profile.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Resume las expectativas de plataforma, repositorio, entorno de ejecución, familia de paquetes, capacidades y herramientas para el agente receptor. Obligatorio para."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/taboo-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier taboo.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Ancrage de garde-fous par défaut fixant les limites strictes. Les agents doivent le lire et le respecter avant toute exécution étendue ; les générateurs de paquets."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/taboo-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo taboo.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Anclaje de salvaguardas predeterminado que establece límites estrictos. Los agentes deben leerlo y obedecerlo antes de una ejecución amplia; los generadores de."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/talisman-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier talisman.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Ancrage de gouvernance et de contrôle des changements par défaut. Les agents doivent le lire et le respecter avant toute exécution étendue ; les générateurs de."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/talisman-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo talisman.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Anclaje de gobernanza y control de cambios predeterminado. Los agentes deben leerlo y obedecerlo antes de una ejecución amplia; los generadores de paquetes lo."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/test-plan-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier test-plan.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Définit les commandes de validation, les contrôles manuels d'assurance qualité, les attentes de couverture, les blocages connus et les contrôles de préparation à la."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/test-plan-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo test-plan.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Define los comandos de validación, los controles manuales de aseguramiento de calidad, las expectativas de cobertura, los bloqueos conocidos y las comprobaciones de."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/totem-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier totem.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Ancrage de garde-fous positifs par défaut. Les agents doivent le lire et le respecter avant toute exécution étendue ; les générateurs de paquets le produisent, le."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/totem-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo totem.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Anclaje de salvaguardas positivas predeterminado. Los agentes deben leerlo y obedecerlo antes de una ejecución amplia; los generadores de paquetes lo generan."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/world-context-uai",
+      "locale": "fr-FR",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guide du fichier world-context.uai | UAIX | Échange universel d’intelligence artificielle",
+      "meta_description": [
+        "Consigne l'environnement actuel, la racine de l'espace de travail, les emplacements canoniques, les systèmes externes, la limite temporelle et le contexte de."
+      ]
+    },
+    {
+      "id": "page:ai-memory/uai-files/world-context-uai",
+      "locale": "es-ES",
+      "authored_body_blocks_exact": true,
+      "indexable": true,
+      "links_code_digest_preserved": true,
+      "raw_digest_in_source": false,
+      "meta_title": "Guía del archivo world-context.uai | UAIX | Intercambio universal de inteligencia artificial",
+      "meta_description": [
+        "Registra el entorno actual, la raíz del espacio de trabajo, las ubicaciones canónicas, los sistemas externos, el límite temporal y el contexto de enrutamiento."
+      ]
+    }
+  ],
+  "sitemaps": [
+    {
+      "locale": "en-US",
+      "prior_urls": 217,
+      "new_urls": 217,
+      "added_urls": [],
+      "removed_urls": [],
+      "xml_alternates_match_actual_html": true,
+      "html_titles_verified": true
+    },
+    {
+      "locale": "zh-CN",
+      "prior_urls": 201,
+      "new_urls": 203,
+      "added_urls": [
+        "https://uaix.org/zh-cn/ai-memory/uai-files/current-state-uai/",
+        "https://uaix.org/zh-cn/ai-memory/uai-files/short-term-memory-uai/"
+      ],
+      "removed_urls": [],
+      "xml_alternates_match_actual_html": true,
+      "html_titles_verified": true
+    },
+    {
+      "locale": "fr-FR",
+      "prior_urls": 167,
+      "new_urls": 199,
+      "added_urls": [
+        "https://uaix.org/fr-fr/ai-memory/uai-files/agent-instructions-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/architecture-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/changelog-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/coding-standards-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/constraints-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/context-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/current-state-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/decisions-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/deployment-memory-and-test-report-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/file-handoff-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/identity-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/intake-outcome-ledger-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/long-term-memory-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/memory-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/next-actions-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/open-questions-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/operations-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/overview-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/owners-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/progress-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/receiver-brief-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/risk-register-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/short-term-memory-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/stack-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/startup-packet-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/style-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/system-profile-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/taboo-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/talisman-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/test-plan-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/totem-uai/",
+        "https://uaix.org/fr-fr/ai-memory/uai-files/world-context-uai/"
+      ],
+      "removed_urls": [],
+      "xml_alternates_match_actual_html": true,
+      "html_titles_verified": true
+    },
+    {
+      "locale": "es-ES",
+      "prior_urls": 167,
+      "new_urls": 199,
+      "added_urls": [
+        "https://uaix.org/es-es/ai-memory/uai-files/agent-instructions-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/architecture-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/changelog-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/coding-standards-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/constraints-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/context-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/current-state-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/decisions-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/deployment-memory-and-test-report-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/file-handoff-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/identity-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/intake-outcome-ledger-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/long-term-memory-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/memory-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/next-actions-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/open-questions-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/operations-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/overview-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/owners-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/progress-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/receiver-brief-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/risk-register-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/short-term-memory-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/stack-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/startup-packet-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/style-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/system-profile-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/taboo-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/talisman-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/test-plan-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/totem-uai/",
+        "https://uaix.org/es-es/ai-memory/uai-files/world-context-uai/"
+      ],
+      "removed_urls": [],
+      "xml_alternates_match_actual_html": true,
+      "html_titles_verified": true
+    }
+  ],
+  "route_count": 872,
+  "indexable": 819,
+  "noindex": 53,
+  "notices": 50,
+  "exact_authorized_route_delta": true,
+  "all_indexable_alternates_reciprocal": true,
+  "scope": "actual native PHP CLI, not browser or origin"
+}

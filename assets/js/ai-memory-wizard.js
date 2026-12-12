@@ -27,8 +27,8 @@
   },
   {
     "id": "rendering",
-    "integrity": "sha384-mopWTXbAu9EDwWSL90hyxI6CQ6mfR/NW2/vi9m6iVoYzDXnSHFQb7R8RNFzTBRRT",
-    "url": "/assets/js/memory-wizard/renderer.js?v=05556a098b01b737"
+    "integrity": "sha384-yhL0MA12qHqcWP9tEK8y/J0Ey9oYA6+nL+P7R/2Frq1BZtaBzP5S8jd68moMozjm",
+    "url": "/assets/js/memory-wizard/renderer.js?v=1f3c3abf99271f7d"
   },
   {
     "id": "validation",

@@ -12,6 +12,69 @@ if (!isset($setupOptions) || !is_array($setupOptions)) {
 $translate = isset($t) && is_callable($t)
     ? $t
     : static fn (string $source): string => $source;
+// Localized Update controls; upstream locale regeneration/review remains a separate release gate.
+$updateUiLocale=strtolower((string)($locale->tag??'en-us'));
+$updateUiCopy=[
+    'es-es'=>[
+        'Original setup is unknown to this form. Keep existing means recover and preserve the actual setting, not assume a default. Select only changes you want; current UAIX guidance is reviewed in every Update.'=>'La configuración original no se conoce en este formulario. Conservar significa recuperar y mantener el valor real, no suponer un valor predeterminado. Selecciona solo los cambios deseados; cada actualización revisa las directrices actuales de UAIX.',
+        'Keep existing / recover'=>'Conservar / recuperar',
+        'Enable / improve if enabled'=>'Activar / mejorar si ya está activo',
+        'Disable / maintain disabled'=>'Desactivar / mantener desactivado',
+        'Persona safety-overlay export'=>'Exportación de capa de seguridad de personalidad',
+        'Project types — replace desired set only when explicitly selected (first is primary)'=>'Tipos de proyecto — reemplazar el conjunto solo si se especifica (el primero es el principal)',
+        'Choose either a complete replacement or incremental changes below. Use comma-separated public type IDs; leave blank to preserve unknown types. Private custom details stay in the agent conversation.'=>'Elige un reemplazo completo o cambios incrementales. Usa identificadores públicos separados por comas; deja en blanco para conservar tipos desconocidos. Los detalles privados permanecen en la conversación con el agente.',
+        'Add project types — preserve other types'=>'Añadir tipos de proyecto — conservar los demás',
+        'Remove project types from active scope — preserve evidence'=>'Retirar tipos del alcance activo — conservar las pruebas',
+        'Change primary project type — must exist or be added'=>'Cambiar el tipo principal — debe existir o añadirse',
+        'Invalid or conflicting project type or persona selections. Correct before copying.'=>'Selecciones de tipo de proyecto o personalidad no válidas o incompatibles. Corrige antes de copiar.',
+        'Invalid or conflicting URL selections. Review the retained selections and explicitly discard invalid URL input before copying.'=>'Selecciones de URL no válidas o incompatibles. Revisa los valores conservados y descarta explícitamente la entrada no válida antes de copiar.',
+        'Discard invalid URL input and use reviewed form selections'=>'Descartar la URL no válida y usar las selecciones revisadas',
+        'Auto — determine from actual evidence'=>'Automático — determinar según las pruebas',
+        'Enable code scope'=>'Activar el alcance de código',
+        'Disable code scope'=>'Desactivar el alcance de código',
+        'Private notes are not in the URL. Send them in the agent conversation or copy the optional full prompt.'=>'Las notas privadas no están en la URL. Envíalas en la conversación con el agente o copia el prompt completo opcional.',
+    ],
+    'fr-fr'=>[
+        'Original setup is unknown to this form. Keep existing means recover and preserve the actual setting, not assume a default. Select only changes you want; current UAIX guidance is reviewed in every Update.'=>'Ce formulaire ne connaît pas la configuration d’origine. Conserver signifie retrouver et préserver le réglage réel, sans supposer une valeur par défaut. Sélectionnez uniquement les changements souhaités ; chaque mise à jour examine les directives UAIX actuelles.',
+        'Keep existing / recover'=>'Conserver / retrouver',
+        'Enable / improve if enabled'=>'Activer / améliorer si déjà activé',
+        'Disable / maintain disabled'=>'Désactiver / laisser désactivé',
+        'Persona safety-overlay export'=>'Export avec couche de sécurité du persona',
+        'Project types — replace desired set only when explicitly selected (first is primary)'=>'Types de projet — remplacer l’ensemble uniquement sur demande explicite (le premier est principal)',
+        'Choose either a complete replacement or incremental changes below. Use comma-separated public type IDs; leave blank to preserve unknown types. Private custom details stay in the agent conversation.'=>'Choisissez un remplacement complet ou des changements incrémentaux. Utilisez les identifiants publics séparés par des virgules ; laissez vide pour préserver les types inconnus. Les détails privés restent dans la conversation avec l’agent.',
+        'Add project types — preserve other types'=>'Ajouter des types de projet — conserver les autres',
+        'Remove project types from active scope — preserve evidence'=>'Retirer des types du périmètre actif — préserver les preuves',
+        'Change primary project type — must exist or be added'=>'Changer le type principal — doit exister ou être ajouté',
+        'Invalid or conflicting project type or persona selections. Correct before copying.'=>'Sélections de type de projet ou de persona invalides ou incompatibles. Corrigez avant de copier.',
+        'Invalid or conflicting URL selections. Review the retained selections and explicitly discard invalid URL input before copying.'=>'Sélections d’URL invalides ou incompatibles. Vérifiez les valeurs conservées et écartez explicitement la saisie invalide avant de copier.',
+        'Discard invalid URL input and use reviewed form selections'=>'Écarter la saisie d’URL invalide et utiliser les sélections vérifiées',
+        'Auto — determine from actual evidence'=>'Automatique — déterminer selon les preuves',
+        'Enable code scope'=>'Activer le périmètre code',
+        'Disable code scope'=>'Désactiver le périmètre code',
+        'Private notes are not in the URL. Send them in the agent conversation or copy the optional full prompt.'=>'Les notes privées ne figurent pas dans l’URL. Transmettez-les dans la conversation avec l’agent ou copiez le prompt complet facultatif.',
+    ],
+    'zh-cn'=>[
+        'Original setup is unknown to this form. Keep existing means recover and preserve the actual setting, not assume a default. Select only changes you want; current UAIX guidance is reviewed in every Update.'=>'此表单不知道原始配置。“保留”表示恢复并保留实际设置，而不是假定默认值。仅选择所需的更改；每次更新都会审查 UAIX 当前指南。',
+        'Keep existing / recover'=>'保留 / 恢复现有设置',
+        'Enable / improve if enabled'=>'启用 / 已启用时改进',
+        'Disable / maintain disabled'=>'禁用 / 保持禁用',
+        'Persona safety-overlay export'=>'人格安全叠加层导出',
+        'Project types — replace desired set only when explicitly selected (first is primary)'=>'项目类型 — 仅在明确选择时替换完整集合（第一个为主要类型）',
+        'Choose either a complete replacement or incremental changes below. Use comma-separated public type IDs; leave blank to preserve unknown types. Private custom details stay in the agent conversation.'=>'请选择完整替换或下方的增量更改。使用逗号分隔的公开类型 ID；留空以保留未知类型。私密自定义信息留在代理对话中。',
+        'Add project types — preserve other types'=>'添加项目类型 — 保留其他类型',
+        'Remove project types from active scope — preserve evidence'=>'从活动范围移除项目类型 — 保留证据',
+        'Change primary project type — must exist or be added'=>'更改主要项目类型 — 必须已存在或同时添加',
+        'Invalid or conflicting project type or persona selections. Correct before copying.'=>'项目类型或人格选项无效或冲突。请在复制前修正。',
+        'Invalid or conflicting URL selections. Review the retained selections and explicitly discard invalid URL input before copying.'=>'URL 选项无效或冲突。请审查保留的选项，并在复制前明确丢弃无效输入。',
+        'Discard invalid URL input and use reviewed form selections'=>'丢弃无效 URL 输入并使用已审查的表单选项',
+        'Auto — determine from actual evidence'=>'自动 — 根据实际证据确定',
+        'Enable code scope'=>'启用代码范围',
+        'Disable code scope'=>'禁用代码范围',
+        'Private notes are not in the URL. Send them in the agent conversation or copy the optional full prompt.'=>'私密备注不包含在 URL 中。请在代理对话中提供，或复制可选的完整提示。',
+    ],
+];
+$baseTranslate=$translate;
+$translate=static fn(string $source):string => $updateUiCopy[$updateUiLocale][$source]??(string)$baseTranslate($source);
 $text = static fn (string $source): string => Escaper::html((string) $translate($source));
 $attribute = static fn (mixed $value): string => Escaper::attribute(
     is_scalar($value) ? (string) $value : ''
@@ -20,14 +83,14 @@ foreach ($setupOptions['prompt_builder']['modes'] ?? [] as $i => $mode) {
     if (($mode['id'] ?? '') === 'create') {
         $setupOptions['prompt_builder']['modes'][$i]['description'] = 'Inspect actual project artifacts, create missing required memory records, and apply code requirements only to actual code-bearing work.';
     } elseif (($mode['id'] ?? '') === 'update') {
-        $setupOptions['prompt_builder']['modes'][$i]['description'] = 'Refresh and repair existing memory, reports and Loops.';
+        $setupOptions['prompt_builder']['modes'][$i]['description'] = 'Refresh guidance, repair memory and optionally change setup selections.';
     }
 }
 $agentContract = json_decode(file_get_contents(dirname(__DIR__,4).'/memory-setup-contract.json'), true, 64, JSON_THROW_ON_ERROR);
 $setupOptions['agent_operations'] = ['entries'=>$agentContract['operations'], 'workflows'=>$agentContract['workflows']];
 $setupOptions['agent_update'] = ['url'=>$agentContract['agentEntry']['updateGuidanceUrl'], 'steps'=>$agentContract['workflows']['update']];
 // Add current execution guidance to the Create prompt, not to the visible form.
-$setupOptions['prompt_builder']['completion'][] = $agentContract['workflows']['create'][count($agentContract['workflows']['create'])-1];
+foreach ($agentContract['workflows']['create'] as $step) { if (str_starts_with($step, 'Visibility is independent of memory architecture.') || str_starts_with($step, 'Optional public configuration: visibility=')) $setupOptions['prompt_builder']['completion'][] = $step; }
 $promptContract = is_array($setupOptions['prompt_builder'] ?? null)
     ? $setupOptions['prompt_builder']
     : [];
@@ -54,12 +117,13 @@ $query = ['operation'=>$defaultPromptMode];
 $allowed = ['operation'];
 if (isset($_GET['operation']) && $_GET['operation'] !== $defaultPromptMode) $public['invalidParameters'][]='operation';
 if ($defaultPromptMode === 'create') {
-    $allowed = array_merge($allowed,['memory','project','code','role'],array_column($agentContract['features'],'queryParameter'));
+    $allowed = array_merge($allowed,['memory','visibility','project','code','role'],array_column($agentContract['features'],'queryParameter'));
     $memory = $_GET['memory'] ?? '';
     $public['memory']='none';
     foreach ($agentContract['memoryOptions'] as $m) if ($memory === $m['queryValue']) $public['memory']=$m['id'];
     if (!in_array($memory,array_column($agentContract['memoryOptions'],'queryValue'),true)) $public['invalidParameters'][]='memory';
     elseif ($memory !== '') $query['memory']=$memory;
+    if (isset($_GET['visibility'])) { $v=$_GET['visibility']; if(!in_array($v,['private','public','mixed'],true)) $public['invalidParameters'][]='visibility'; else {$public['visibility']=$v;$query['visibility']=$v;} }
     $public['features']=[];
     foreach ($agentContract['features'] as $f) {
         $key=$f['queryParameter']; $value=$_GET[$key]??($f['default']?'1':'0');
@@ -72,30 +136,62 @@ if ($defaultPromptMode === 'create') {
     if (isset($_GET['project'])) { $ids=is_string($_GET['project'])?explode(',',$_GET['project']):[]; if (!$ids||array_diff($ids,$agentContract['projectTypeIds'])||count(array_unique($ids))!==count($ids)) $public['invalidParameters'][]='project'; else {$public['projectTypes']=$ids;$query['project']=implode(',',$ids);} }
     if ($public['projectTypes']) { $code=$_GET['code']??'auto'; if(in_array($code,['auto','yes','no'],true)) {$public['codeScope']=$code;$query['code']=$code;} else $public['invalidParameters'][]='code'; } elseif(isset($_GET['code'])) $public['invalidParameters'][]='code';
     if (isset($_GET['role'])) { $role=$_GET['role']; $allowedRoles=array_filter(array_keys($roleCatalogForUrl['roles']),fn($id)=>str_starts_with($id,'common.')); foreach($public['projectTypes'] as $id) $allowedRoles=array_merge($allowedRoles,$roleCatalogForUrl['projectRoleIds'][$id]??[]); if (!$public['features']['multi-agent']||!is_string($role)||($role!=='__custom__'&&!in_array($role,$allowedRoles,true))) $public['invalidParameters'][]='role'; else {$public['role']=$role;$query['role']=$role;} }
+ } elseif ($defaultPromptMode === 'update') {
+    // Sparse requested changes, not a reconstruction of the original setup.
+    $allowed = array_merge($allowed,['memory','visibility','project','project-add','project-remove','primary','code'],array_column($agentContract['features'],'queryParameter'));
+    $public['configurationPolicy']='Preserve unspecified settings; original values may be unknown. Explicit values are requested targets, subject to safe reconciliation.';
+    $public['requestedChanges'] = new \stdClass();
+    $changes = [];
+    if (isset($_GET['visibility'])) { $v=$_GET['visibility']; if(!in_array($v,['private','public','mixed'],true)) $public['invalidParameters'][]='visibility'; else {$changes['visibility']=$v;$query['visibility']=$v;} }
+    if (isset($_GET['memory'])) { $v=$_GET['memory']; $ids=array_column($agentContract['memoryOptions'],'id'); if(!is_string($v)||!in_array($v,$ids,true)) $public['invalidParameters'][]='memory'; else {$changes['memory']=$v;$query['memory']=$v;} }
+    foreach($agentContract['features'] as $f) { $k=$f['queryParameter']; if(isset($_GET[$k])) { $v=$_GET[$k]; if(!in_array($v,['0','1'],true)) $public['invalidParameters'][]=$k; else {$changes['features'][$f['id']]=$v==='1';$query[$k]=$v;} } }
+    if (($changes['features']['persona-safety-overlay']??null)===true && ($changes['features']['advanced-persona']??null)===false) $public['invalidParameters'][]='persona-safety-overlay';
+    if (isset($_GET['project'])) { $ids=is_string($_GET['project'])?explode(',',$_GET['project']):[]; if(!$ids||array_diff($ids,$agentContract['projectTypeIds'])||count(array_unique($ids))!==count($ids)) $public['invalidParameters'][]='project'; else {$changes['projectTypes']=$ids;$query['project']=implode(',',$ids);} }
+    foreach(['project-add'=>'projectTypesAdd','project-remove'=>'projectTypesRemove'] as $param=>$key)if(isset($_GET[$param])){
+        $ids=is_string($_GET[$param])?explode(',',$_GET[$param]):[];
+        if(!$ids||array_diff($ids,$agentContract['projectTypeIds'])||count(array_unique($ids))!==count($ids))$public['invalidParameters'][]=$param;
+        else {$changes[$key]=$ids;$query[$param]=implode(',',$ids);}
+    }
+    if(isset($_GET['primary'])){$v=$_GET['primary'];if(!is_string($v)||!in_array($v,$agentContract['projectTypeIds'],true))$public['invalidParameters'][]='primary';else{$changes['primaryProjectType']=$v;$query['primary']=$v;}}
+    if(isset($changes['projectTypes'])&&array_intersect(array_keys($changes),['projectTypesAdd','projectTypesRemove','primaryProjectType']))$public['invalidParameters'][]='project-type-conflict';
+    if(array_intersect($changes['projectTypesAdd']??[],$changes['projectTypesRemove']??[])||in_array($changes['primaryProjectType']??null,$changes['projectTypesRemove']??[],true))$public['invalidParameters'][]='project-type-conflict';
+    if(isset($_GET['code'])) { $v=$_GET['code']; if(!in_array($v,['auto','yes','no'],true)) $public['invalidParameters'][]='code'; else {$changes['codeScope']=$v;$query['code']=$v;} }
+    $public['requestedChanges']=(object)$changes;
 } elseif ($defaultPromptMode === 'add-agent-type') {
     $allowed[]='role'; if(isset($_GET['role'])) { $role=$_GET['role']; if(!is_string($role)||($role!=='__custom__'&&!isset($roleCatalogForUrl['roles'][$role]))) $public['invalidParameters'][]='role'; else {$public['role']=$role;$query['role']=$role;} }
 } elseif ($defaultPromptMode === 'add-project-type') {
     $allowed[]='project'; if(isset($_GET['project'])) { $type=$_GET['project']; if(!is_string($type)||!in_array($type,$agentContract['projectTypeIds'],true)) $public['invalidParameters'][]='project'; else {$public['projectType']=$type;$query['project']=$type;} }
 }
-$allKeys=array_merge(['operation','role','project','code','memory'],array_column($agentContract['features'],'queryParameter'));
+$allKeys=array_merge(['operation','role','project','project-add','project-remove','primary','code','memory','visibility'],array_column($agentContract['features'],'queryParameter'));
 $seen=[]; foreach(explode('&',(string)($_SERVER['QUERY_STRING']??'')) as $pair) { if($pair==='')continue; $key=urldecode(explode('=',$pair,2)[0]); if(in_array($key,$allKeys,true)){if(isset($seen[$key])||!in_array($key,$allowed,true))$public['invalidParameters'][]=$key;$seen[$key]=true;} elseif(in_array(explode('[',$key,2)[0],$allKeys,true))$public['invalidParameters'][]='ambiguous-public-key'; }
+// All six operations use a closed public target vocabulary. Reject aliases, malformed
+// escapes, unknown keys and dropped parameters before they can change operation intent.
+{
+    foreach(explode('&',(string)($_SERVER['QUERY_STRING']??'')) as $pair) {
+        if($pair==='')continue;
+        $parts=explode('=',$pair,2);$key=urldecode($parts[0]);
+        if(count($parts)!==2||preg_match('/%(?![0-9a-fA-F]{2})/',$pair)||!in_array($key,$allowed,true)||!array_key_exists($key,$_GET)||!is_string($_GET[$key])||$_GET[$key]!==urldecode($parts[1]))$public['invalidParameters'][]='invalid-public-query';
+    }
+}
 $public['invalidParameters']=array_values(array_unique($public['invalidParameters']));
 $public['selectionValid']=!$public['invalidParameters'];
-$public['url']=$builderUrl.'?'.http_build_query($query,'','&',PHP_QUERY_RFC3986);
+$candidateUrl=$builderUrl.'?'.http_build_query($query,'','&',PHP_QUERY_RFC3986);
+$public['url']=$public['selectionValid']?$candidateUrl:null;
+if(!$public['selectionValid'])$public['candidateUrl']=$candidateUrl; // review only, never an executable entry
 $public['privateInputs']='Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed.';
 $guidancePath=parse_url($operation['guidanceUrl'],PHP_URL_PATH);
 $guidance=file_get_contents(dirname(__DIR__,4).$guidancePath);
 $workflow = $agentContract['workflows'][$defaultPromptMode];
 $guidanceParts = array_map('trim', $workflow);
 if (!in_array(trim($guidance), $guidanceParts, true)) array_unshift($guidanceParts, trim($guidance));
-$serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflicting public selection parameters before execution.\n\n').$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve reviewed settings for existing-project operations.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".implode("\n\n",$guidanceParts);
+$serverPrompt=$public['selectionValid']?$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve unspecified settings; apply explicitly requested Update targets only after evidence and migration checks.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".implode("\n\n",$guidanceParts):"STOP: invalid or conflicting public selections. No authorized executable URL or prompt. Review the requested changes and submit a corrected URL.";
 ?>
 <section
     class="uaix-memory-setup-url-builder"
     data-memory-setup-url-builder
     data-memory-setup-options="<?= Escaper::attribute(Json::encode($setupOptions)) ?>"
     data-wizard-target-url="<?= $attribute($builderUrl) ?>"
-    data-public-selection="<?= $attribute(Json::encode($public)) ?>"
+    data-public-selection="<?= $attribute(Json::encode($public)) ?>" data-picker-locale="<?= $attribute(strtolower((string) ($locale->tag ?? 'en-us'))) ?>"
     data-copy-success="<?= $attribute($translate('Copied')) ?>"
     data-copy-failed="<?= $attribute($translate('Copy unavailable')) ?>"
     data-prompt-copy-success="<?= $attribute($translate('Prompt copied')) ?>"
@@ -123,7 +219,7 @@ $serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflict
         $slabel=static fn(int $i): string => Escaper::html($sl[$i]);
         $registry=json_decode(file_get_contents(dirname(__DIR__,4).'/assets/project-types/project-types.json'),true,512,JSON_THROW_ON_ERROR);
         $groups=[];foreach($registry['types'] as $type){$groups[$type['group']][]=$type;}
-        $projectOptions=static function()use($groups,$attribute,$text){foreach($groups as $group=>$types){echo '<optgroup label="'.$attribute($group).'">';foreach($types as $type){echo '<option value="'.$attribute($type['id']).'">'.$text($type['label']).'</option>';}echo '</optgroup>';}};
+        $projectOptions=static function()use($groups,$attribute,$text,$translate){foreach($groups as $group=>$types){echo '<optgroup label="'.$attribute($translate($group)).'">';foreach($types as $type){echo '<option value="'.$attribute($type['id']).'">'.$text($type['label']).'</option>';}echo '</optgroup>';}};
         ?>
         <fieldset class="uaix-memory-setup-url-builder__prompt-mode">
             <legend><?= $text('Agent prompt intent') ?></legend>
@@ -155,6 +251,14 @@ $serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflict
             </p>
         </fieldset>
 
+<?php
+$visCopy=[
+'en-us'=>['Memory visibility','Default — restricted until reviewed','Keep existing / recover','Private — restricted memory','Public — reviewed memory','Mixed — public and restricted material','Independent of storage. This selects a memory policy, not repository visibility or permission to publish. Sensitive and unreviewed material stays restricted.'],
+'es-es'=>['Visibilidad de la memoria','Predeterminado: restringida hasta su revisión','Conservar / recuperar','Privada: memoria restringida','Pública: memoria revisada','Mixta: material público y restringido','Independiente del almacenamiento. Selecciona una política de memoria, no la visibilidad del repositorio ni permiso para publicar. El material sensible y no revisado sigue restringido.'],
+'fr-fr'=>['Visibilité de la mémoire','Par défaut : accès restreint avant examen','Conserver / récupérer','Privée : mémoire restreinte','Publique : mémoire examinée','Mixte : contenu public et restreint','Indépendant du stockage. Sélectionne une politique de mémoire, pas la visibilité du dépôt ni une autorisation de publier. Le contenu sensible et non examiné reste restreint.'],
+'zh-cn'=>['记忆可见性','默认：审核前限制访问','保留／恢复现有设置','私有：受限记忆','公开：已审核记忆','混合：公开与受限资料','独立于存储方式。此选项仅指定记忆策略，不改变仓库可见性，也不授权发布。敏感及未审核资料仍受限制。']];
+$vl=$visCopy[$tag]??$visCopy['en-us'];
+?>
         <div data-create-only <?= $defaultPromptMode==='create'?'':'hidden inert' ?>>
         <p class="uaix-memory-wizard__hint" data-setup-defaults><?= Escaper::html($flow[1]) ?></p>
         <fieldset class="uaix-project-selector" data-uaix-project-selector data-simple-project-selector data-project-controls-state="pending">
@@ -201,6 +305,7 @@ $serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflict
             </div>
         </fieldset>
 
+<fieldset class="uaix-memory-wizard__setup-url-memory"><legend><?= $attribute($vl[0]) ?></legend><label><select data-create-visibility aria-label="<?= $attribute($vl[0]) ?>"><option value=""><?= $text($vl[1]) ?></option><?php foreach(['private','public','mixed'] as $i=>$v): ?><option value="<?= $v ?>" <?= ($public['visibility']??null)===$v?'selected':'' ?>><?= $attribute($vl[$i+3]) ?></option><?php endforeach; ?></select></label><p class="uaix-memory-wizard__hint"><?= $attribute($vl[6]) ?></p></fieldset>
         <fieldset class="uaix-memory-wizard__setup-url-features">
             <legend><?= $text('Setup behaviors') ?></legend>
             <div class="uaix-memory-wizard__setup-url-options uaix-memory-wizard__setup-url-options--features">
@@ -231,6 +336,11 @@ $serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflict
 
         <?php
         $roleCatalog = json_decode(file_get_contents(dirname(__DIR__,4).'/assets/project-types/role-options.json'), true, 512, JSON_THROW_ON_ERROR);
+        // This catalog instance is a presentation projection; the canonical registry and IDs stay unchanged.
+        foreach ($roleCatalog['roles'] as &$displayRole) {
+            $displayRole['label'] = $translate($displayRole['label']);
+        }
+        unset($displayRole);
         $roleLabels = [
           'en-us'=>['Project roles (optional)', 'Let my agent identify the roles', 'Other role', 'Role name', 'After initial setup, configure the selected role if needed.', 'Review or add the selected role in the existing project.'],
           'fr-fr'=>['Rôles du projet (facultatif)', 'Laisser mon agent identifier les rôles', 'Autre rôle', 'Nom du rôle', 'Après la configuration initiale, configurer le rôle si nécessaire.', 'Vérifier ou ajouter le rôle dans le projet existant.'],
@@ -252,15 +362,43 @@ $serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflict
           'es-es'=>['¿Algo específico que corregir o cambiar? (opcional)', 'Deja vacío para revisar y reparar la memoria.', 'Enlace de actualización para el agente', 'Copiar enlace', 'Envía este enlace a tu agente para reparar la memoria existente.'],
           'zh-cn'=>['需要修复或更改什么？（可选）', '留空即可全面检查并修复记忆。', '代理更新链接', '复制代理链接', '将此链接发送给代理以修复现有记忆。']];
         $ul=$updateLabels[strtolower((string) ($locale->tag ?? 'en-us'))] ?? $updateLabels['en-us'];
+        $pickerLabels=[
+          'en-us'=>['Memory & setup behaviors','Project structure','Add or remove individual project types','Replace the entire project type set','Choose one approach: incremental changes preserve other types; replacement specifies the complete ordered set. First selected is primary.','Private changes & notes','Browse the public role catalog by project type. Shared roles are reusable across project types; selecting the same role in another category selects the same ID. The agent checks the actual project and association; selection does not activate a role.'],
+          'es-es'=>['Memoria y opciones','Estructura del proyecto','Añadir o retirar tipos de proyecto','Reemplazar todos los tipos de proyecto','Elige un método: los cambios incrementales conservan los demás tipos; el reemplazo indica el conjunto completo ordenado. El primero es el principal.','Cambios y notas privadas','Explora el catálogo por tipo de proyecto. Los roles comunes se reutilizan entre tipos de proyecto. El agente verifica el proyecto real y la asociación; la selección no activa un rol.'],
+          'fr-fr'=>['Mémoire et options','Structure du projet','Ajouter ou retirer des types de projet','Remplacer tous les types de projet','Choisissez une méthode : les modifications incrémentales préservent les autres types ; le remplacement définit la liste complète ordonnée. Le premier est principal.','Modifications et notes privées','Parcourez le catalogue par type de projet. Les rôles communs apparaissent une fois. L’agent vérifie le projet réel et l’association ; le choix n’active aucun rôle.'],
+          'zh-cn'=>['记忆和设置选项','项目结构','添加或移除单个项目类型','替换所有项目类型','请选择一种方式：增量更改保留其他类型；替换指定完整的有序类型列表。首项为主要类型。','私密更改和备注','按项目类型浏览公开角色目录。通用角色可在多个项目类型中重复使用。代理核实实际项目和关联；选择不会激活角色。']];
+        $pl=$pickerLabels[strtolower((string) ($locale->tag ?? 'en-us'))]??$pickerLabels['en-us']; $pick=static fn(int $i):string=>Escaper::html($pl[$i]);
         ?>
         <fieldset class="uaix-project-selector" data-update-only <?= $defaultPromptMode==='update'?'':'hidden inert' ?>>
-            <legend><?= Escaper::html($ul[0]) ?></legend>
-            <textarea aria-label="<?= $attribute($ul[0]) ?>" data-update-request maxlength="1000" rows="3" placeholder="<?= $attribute($ul[1]) ?>" disabled autocomplete="off"></textarea>
+            <legend><?= $text('Update / Maintenance') ?></legend>
+            <p><?= $text('Original setup is unknown to this form. Keep existing means recover and preserve the actual setting, not assume a default. Select only changes you want; current UAIX guidance is reviewed in every Update.') ?></p>
+            <?php $uc=(array)($public['requestedChanges']??[]); ?>
+            <section class="uaix-update-section"><h3><?= $pick(0) ?></h3><div class="uaix-update-grid">
+            <label><?= $text('Long-term memory') ?><select data-update-param="memory"><option value=""><?= $text('Keep existing / recover') ?></option><?php foreach($agentContract['memoryOptions'] as $m): ?><option value="<?= $attribute($m['id']) ?>" <?= ($uc['memory']??null)===$m['id']?'selected':'' ?>><?= $text($m['label']) ?></option><?php endforeach; ?></select></label>
+<label><?= $attribute($vl[0]) ?><select data-update-param="visibility"><option value=""><?= $attribute($vl[2]) ?></option><?php foreach(['private','public','mixed'] as $i=>$v): ?><option value="<?= $v ?>" <?= ($uc['visibility']??null)===$v?'selected':'' ?>><?= $attribute($vl[$i+3]) ?></option><?php endforeach; ?></select><small><?= $attribute($vl[6]) ?></small></label>
+            <?php foreach($agentContract['features'] as $f): $uv=$uc['features'][$f['id']]??null; ?>
+            <label><?= $text($f['label']) ?><select data-update-param="<?= $attribute($f['queryParameter']) ?>"><option value=""><?= $text('Keep existing / recover') ?></option><option value="1" <?= $uv===true?'selected':'' ?>><?= $text('Enable / improve if enabled') ?></option><option value="0" <?= $uv===false?'selected':'' ?>><?= $text('Disable / maintain disabled') ?></option></select></label>
+            <?php endforeach; ?>
+            <label><?= $text('Code scope') ?><select data-update-param="code"><option value=""><?= $text('Keep existing / recover') ?></option><?php foreach(['auto','yes','no'] as $v): ?><option value="<?= $v ?>" <?= ($uc['codeScope']??null)===$v?'selected':'' ?>><?= $text(['auto'=>'Auto — determine from actual evidence','yes'=>'Enable code scope','no'=>'Disable code scope'][$v]) ?></option><?php endforeach; ?></select></label>
+</div></section>
+<section class="uaix-update-section"><h3><?= $pick(1) ?></h3><p><?= $pick(4) ?></p>
+            <datalist id="uaix-update-project-types"><?php foreach($agentContract['projectTypeIds'] as $id): ?><option value="<?= $attribute($id) ?>"></option><?php endforeach; ?></datalist>
+<details class="uaix-update-structure" <?= (!empty($uc['projectTypesAdd'])||!empty($uc['projectTypesRemove'])||!empty($uc['primaryProjectType']))?'open':'' ?>><summary><?= $pick(2) ?></summary>
+            <label><?= $text('Add project types — preserve other types') ?><input data-update-param="project-add" value="<?= $attribute(implode(',', $uc['projectTypesAdd']??[])) ?>" placeholder="<?= $attribute($translate('Keep existing / recover')) ?>" autocomplete="off"></label>
+            <label><?= $text('Remove project types from active scope — preserve evidence') ?><input data-update-param="project-remove" value="<?= $attribute(implode(',', $uc['projectTypesRemove']??[])) ?>" placeholder="<?= $attribute($translate('Keep existing / recover')) ?>" autocomplete="off"></label>
+            <label><?= $text('Change primary project type — must exist or be added') ?><select data-update-param="primary"><option value=""><?= $text('Keep existing / recover') ?></option><?php foreach($groups as $group=>$types): ?><optgroup label="<?= $attribute($translate($group)) ?>"><?php foreach($types as $type): $id=$type['id']; ?><option value="<?= $attribute($id) ?>" <?= ($uc['primaryProjectType']??null)===$id?'selected':'' ?>><?= $text($type['label']) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?></select></label>
+</details>
+<details class="uaix-update-structure" <?= !empty($uc['projectTypes'])?'open':'' ?>><summary><?= $pick(3) ?></summary>
+            <label><?= $text('Project types — replace desired set only when explicitly selected (first is primary)') ?><input data-update-param="project" value="<?= $attribute(implode(',', $uc['projectTypes']??[])) ?>" placeholder="<?= $attribute($translate('Keep existing / recover')) ?>" autocomplete="off"></label>
+</details>
+            <p data-update-conflict role="alert" hidden><?= $text('Invalid or conflicting project type or persona selections. Correct before copying.') ?></p>
+            </section><section class="uaix-update-section"><h3><?= $pick(5) ?></h3><small><?= $text('Private notes are not in the URL. Send them in the agent conversation or copy the optional full prompt.') ?></small>
+            <textarea aria-label="<?= $attribute($ul[0]) ?>" data-update-request maxlength="1000" rows="3" placeholder="<?= $attribute($ul[1]) ?>" disabled autocomplete="off"></textarea></section>
         </fieldset>
         <fieldset class="uaix-project-selector" data-add-agent-only <?= $defaultPromptMode==='add-agent-type'?'':'hidden inert' ?>>
-            <legend><?= $text('Agent type to add') ?></legend>
+            <legend><?= $text('Agent type to add') ?></legend><p><?= $pick(6) ?></p>
             <label><?= $text('Existing agent (optional if known)') ?><input data-add-agent-target maxlength="120" autocomplete="off" disabled></label>
-            <label><?= $text('Agent type (optional if known)') ?><select data-add-agent-role disabled><option value=""><?= $text('Let my agent identify the role') ?></option><?php foreach ($roleCatalog['roles'] as $id=>$role): ?><option value="<?= $attribute($id) ?>"><?= $text($role['label']) ?></option><?php endforeach; ?><option value="__custom__"><?= $text('Other role') ?></option></select></label>
+            <label><?= $text('Agent type (optional if known)') ?><select data-add-agent-role disabled><option value=""><?= $text('Let my agent identify the role') ?></option><?php $seenRoles=[]; foreach($groups as $group=>$types): foreach($types as $type): $domainRoles=array_filter($roleCatalog['projectRoleIds'][$type['id']]??[],fn($id)=>!str_starts_with($id,'common.')&&!isset($seenRoles[$id])); if(!$domainRoles)continue; ?><optgroup label="<?= $attribute($translate($type['label'])) ?>"><?php foreach($domainRoles as $id): $seenRoles[$id]=true; ?><option value="<?= $attribute($id) ?>"><?= $text($roleCatalog['roles'][$id]['label']) ?></option><?php endforeach; ?></optgroup><?php endforeach; endforeach; ?><optgroup label="<?= $attribute($translate('Shared across project types')) ?>"><?php foreach($roleCatalog['roles'] as $id=>$role): if(isset($seenRoles[$id]))continue; ?><option value="<?= $attribute($id) ?>"><?= $text($role['label']) ?></option><?php endforeach; ?></optgroup><option value="__custom__"><?= $text('Other role') ?></option></select></label>
             <label data-add-agent-custom-row hidden><?= $text('Role name') ?><input data-add-agent-custom maxlength="120" autocomplete="off" disabled></label>
             <small><?= $text('Requires Multi-Agent. Add one type at a time; existing types stay available. The work prompt selects the active type.') ?></small>
         </fieldset>
@@ -271,7 +409,8 @@ $serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflict
             <small><?= $text('Your existing project type and settings are preserved.') ?></small>
         </fieldset>
         <p data-handoff-only <?= ($operation['operationKind']??'')==='session-handoff'?'':'hidden' ?> class="uaix-memory-wizard__hint"><?= $text('Use the attached project handoff or authorized workspace. Recover its existing settings; no new project configuration is needed.') ?></p>
-        <p role="alert" data-invalid-selection <?= $public['selectionValid'] ? 'hidden' : '' ?>><?= $text('Invalid or conflicting URL selections. Review and change the form before copying.') ?></p>
+        <p role="alert" data-invalid-selection <?= $public['selectionValid'] ? 'hidden' : '' ?>><?= $text('Invalid or conflicting URL selections. Review the retained selections and explicitly discard invalid URL input before copying.') ?></p>
+        <button type="button" data-reset-invalid-url <?= $public['selectionValid'] ? 'hidden' : '' ?>><?= $text('Discard invalid URL input and use reviewed form selections') ?></button>
         <div data-project-gated-controls>
         <label class="uaix-memory-wizard__setup-url-output">
             <span><?= $text('Agent setup URL') ?></span>
@@ -296,8 +435,9 @@ $serverPrompt=($public['selectionValid']?'':'STOP: reconcile invalid or conflict
 </section>
 <p class="uaix-project-type-documentation">deployment 2026.12.06.52</p>
 <script type="application/json" data-agent-url-only-entry><?= json_encode($public,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR) ?></script>
-<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.39">
+<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.52-picker-03">
 <script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/native-interface.js?v=2026.12.06.52" defer></script>
-<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.52" defer></script>
+<script src="/assets/project-types/catalog-picker.js?v=2026.12.06.52-picker-03" defer></script>
+<script src="/assets/project-types/native-interface.js?v=2026.12.06.52-picker-03" defer></script>
+<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.06.52-picker-03" defer></script>

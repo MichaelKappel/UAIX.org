@@ -1,0 +1,2975 @@
+{
+  "reviewed": 84,
+  "source_articles": 28,
+  "review_type": "Owner-authorized same-assistant comparison of titles, summaries, headings, paragraphs and lists with English source, technical and historical scope, followed by exact preservation and native-render checks. No independent human approval or deployment.",
+  "records": [
+    {
+      "id": "post:uaix-implementation-evidence-checklist-release",
+      "locale": "zh-CN",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "a665df7fa4a451b74b9ff3e7c5820ada41f31ed4c4630e631d51b453bace5237",
+      "source_body_sha256": "d7f0ecd6586bbde3e097f0eba9699a40f0556beb7e81f27ba95055865baef1b9",
+      "prior_translated_body_sha256": "25adcd6ab6059fc0ecb1c8dd626d86b2956b3468027b7a77eb533004702941ca",
+      "prior_runtime_sha256": "d54e54d4427c6414026a896c3a1ddac70caaf9550e07bd0f75d671b3655ebd43",
+      "reviewed_record_sha256": "de41bf4b6182d099855d30d8c8f27fb27a938ab2c4f12da9bab8b570719ac8de",
+      "reviewed_title": "UAIX 实施证据检查清单发布",
+      "reviewed_excerpt": "UAIX 现已在采用工具包和一致性工具包中发布实施证据检查清单，使上线审查材料能够同时记录证明、范围和支持边界。",
+      "reviewed_body_sha256": "f68a761ba8b2afb5d8c4cd05470b7e7cfd04eb9e9993ed294359e9b9e860a698",
+      "runtime_shard": "locales/zh-CN/records/27b36a2fd99be27aac6d8d2420a47df0d5ba3d9d7e4ddf5e415dd89bd25b93e5.json",
+      "runtime_sha256": "27b36a2fd99be27aac6d8d2420a47df0d5ba3d9d7e4ddf5e415dd89bd25b93e5",
+      "body_blocks": 12,
+      "anchors": 5,
+      "code_literals": 0,
+      "contextual_check": "Checklist scope; one validator result proves only the reviewed packet; profiles are not configuration files.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "配置文件",
+          "after": "消息配置规范",
+          "occurrences": 2
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-role-paths-and-policy-posture-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "5dfed22ccd66ed59fd68ae739ffbe432685eae81532dcc9fb3a8b19b66656f6e",
+      "source_body_sha256": "724b0ae5769e7fa500acd971b1d7173125a4996ef082c7016f20287da6db344e",
+      "prior_translated_body_sha256": "ea2b2a85dbf281400e4d455b2d7d301205a100436a5c317ccc9528ab911654fe",
+      "prior_runtime_sha256": "112b1ffde771cf3eb22c357c982ae0e500a25778a42167123731cc2e9eb8282c",
+      "reviewed_record_sha256": "f2b42535b695a1f949047965d0ae59b11f4f48610a9f7213627bfe85bb299277",
+      "reviewed_title": "UAIX 按角色划分的阅读路径与政策立场更新",
+      "reviewed_excerpt": "UAIX 明确了按角色划分的阅读路径，并进一步阐明当前关于隐私、无障碍和分析统计的公开政策立场。",
+      "reviewed_body_sha256": "ea2b2a85dbf281400e4d455b2d7d301205a100436a5c317ccc9528ab911654fe",
+      "runtime_shard": "locales/zh-CN/records/d14710d56285cb73226b4f68bf90f3cae42ad6c267f2904209cf44deb367b25a.json",
+      "runtime_sha256": "d14710d56285cb73226b4f68bf90f3cae42ad6c267f2904209cf44deb367b25a",
+      "body_blocks": 11,
+      "anchors": 7,
+      "code_literals": 0,
+      "contextual_check": "Role-based paths, privacy/accessibility/analytics plans and site policies, not governmental policy.",
+      "corrections": [
+        {
+          "field": "title",
+          "before": "UAIX 阅读路径与政策立场更新",
+          "after": "UAIX 按角色划分的阅读路径与政策立场更新",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-adoption-packet-and-sitemap-surface-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "0f56839833a8d0ea31208cd23d571cbfbe41735def868f84fcc6f91b67a5e46e",
+      "source_body_sha256": "9933da3ff3b0cd827478fb755abf5b87ad62ee6b6890f96c179d44c43e6a40ba",
+      "prior_translated_body_sha256": "aec2e643ddef395cb13cee76a4f62165e7ce1b96b9947ccef33735d28d75cf3d",
+      "prior_runtime_sha256": "b156a31b0c2961b3924f763a09cbeb54cc61b05bba35aeb7551ee04943745291",
+      "reviewed_record_sha256": "443638379d8bdb9b82005887ac0dc3c295ec90e54a2750b863129d02452efe6c",
+      "reviewed_title": "UAIX 采用材料包与站点地图入口更新",
+      "reviewed_excerpt": "UAIX 明确了首次发布所需的采用材料包，并加强了对根路径及带语言地区前缀的站点地图入口的质量保证覆盖。",
+      "reviewed_body_sha256": "aec2e643ddef395cb13cee76a4f62165e7ce1b96b9947ccef33735d28d75cf3d",
+      "runtime_shard": "locales/zh-CN/records/b156a31b0c2961b3924f763a09cbeb54cc61b05bba35aeb7551ee04943745291.json",
+      "runtime_sha256": "b156a31b0c2961b3924f763a09cbeb54cc61b05bba35aeb7551ee04943745291",
+      "body_blocks": 11,
+      "anchors": 7,
+      "code_literals": 4,
+      "contextual_check": "Starter adoption packet and exact four historical sitemap paths; no broadened support.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-implementation-scope-and-release-archive-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "908568898f84ec9fd0b924a68e7f66d444a16dc6cf3380ecccd743a3a22fc68e",
+      "source_body_sha256": "9c3913f254a3cc9129f7db86ad5fcbbbcd2c4235b14f26c30930cbfc6c5ccf1d",
+      "prior_translated_body_sha256": "cbd958a7fc313994041e375234eecba82aed5d76cf0ef3b267aac0243b166937",
+      "prior_runtime_sha256": "d44eea87f75ce3706463d85dab9fc2dba834655dd4ce42726b01f2fd97c08747",
+      "reviewed_record_sha256": "86dfe51b14813ded8b29573047569825929dae944be740b7b542755429a02ab8",
+      "reviewed_title": "UAIX 实施范围与发布档案更新",
+      "reviewed_excerpt": "UAIX 明确了当前公开实施范围，并更直接地说明新闻档案以发布说明为主，而不是更广泛的社区渠道。",
+      "reviewed_body_sha256": "cbd958a7fc313994041e375234eecba82aed5d76cf0ef3b267aac0243b166937",
+      "runtime_shard": "locales/zh-CN/records/d44eea87f75ce3706463d85dab9fc2dba834655dd4ce42726b01f2fd97c08747.json",
+      "runtime_sha256": "d44eea87f75ce3706463d85dab9fc2dba834655dd4ce42726b01f2fd97c08747",
+      "body_blocks": 11,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Only historical WordPress and .NET publication tracks; archive is not a community forum.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-operating-layer-and-ownership-clarity-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "108cd007772b185f8cb744880a04030f995148161703ea5bd1eb45684e075e97",
+      "source_body_sha256": "22fc137c8f87553b6fe2713cb4235c80c4ed77e3cf02111ad9761e761e987744",
+      "prior_translated_body_sha256": "a24049e2cd6191a4c1d2448990232711e20198bf53847c7868a30745a87532c3",
+      "prior_runtime_sha256": "9ab7b0e136499832a08b102503699c1dc1894a10e43f5f6197f4203cf84db4e7",
+      "reviewed_record_sha256": "49466008635f4ea79ba3e63743352342e1de57bae051777436b5084645523127",
+      "reviewed_title": "UAIX 运行层与责任归属说明更新",
+      "reviewed_excerpt": "UAIX 进一步明确了治理、贡献者交接和实施支持预期方面的当前运行层。",
+      "reviewed_body_sha256": "a24049e2cd6191a4c1d2448990232711e20198bf53847c7868a30745a87532c3",
+      "runtime_shard": "locales/zh-CN/records/9ab7b0e136499832a08b102503699c1dc1894a10e43f5f6197f4203cf84db4e7.json",
+      "runtime_sha256": "9ab7b0e136499832a08b102503699c1dc1894a10e43f5f6197f4203cf84db4e7",
+      "body_blocks": 11,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Ownership, named contact and future support criteria; avoid government policy implication.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-use-cases-and-positioning-guidance-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "c3f0ee71681b950e0badeded22fb56ce5e81d59655db916badaa3647934deb13",
+      "source_body_sha256": "df49b3c85db88272307819b92c88ce4289abbadf9cd54e28cbf6fe5817ac8af5",
+      "prior_translated_body_sha256": "de58f5826c9f096c8c4f74b13e92bae35615e902f1dc905b9c4a93ffa9e24c9d",
+      "prior_runtime_sha256": "dcaf79d30896373f7ea0703456c40d27bf263066362fe5325eb6667795b9444d",
+      "reviewed_record_sha256": "53e21eac05010e4d08378d106ffe3705e4a4bdd4a1d2e3328ddd54c4603546e9",
+      "reviewed_title": "UAIX 使用场景与定位指引更新",
+      "reviewed_excerpt": "UAIX 在关于、参考资料和新闻媒体页面中，明确了实际使用场景、贡献者交接预期和面向外部的定位指引。",
+      "reviewed_body_sha256": "de58f5826c9f096c8c4f74b13e92bae35615e902f1dc905b9c4a93ffa9e24c9d",
+      "runtime_shard": "locales/zh-CN/records/dcaf79d30896373f7ea0703456c40d27bf263066362fe5325eb6667795b9444d.json",
+      "runtime_sha256": "dcaf79d30896373f7ea0703456c40d27bf263066362fe5325eb6667795b9444d",
+      "body_blocks": 12,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Use cases, contributor packet and approved external positioning; no invented partners or structure.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-implementation-evidence-checklist-release",
+      "locale": "fr-FR",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "a665df7fa4a451b74b9ff3e7c5820ada41f31ed4c4630e631d51b453bace5237",
+      "source_body_sha256": "d7f0ecd6586bbde3e097f0eba9699a40f0556beb7e81f27ba95055865baef1b9",
+      "prior_translated_body_sha256": "ed07cde6c7b6929fb9ae79e4cad342e57dda85cd64952e048d728686dac74875",
+      "prior_runtime_sha256": "1362fe04351aeb588780ed35accbae1f3efb099c64160acd5a720ceecc645327",
+      "reviewed_record_sha256": "da729cd4cc2d5ec1c88d6119150939cb056a6cddde846f23401bd3589f1fc415",
+      "reviewed_title": "UAIX : publication de la liste de contrôle des preuves de mise en œuvre",
+      "reviewed_excerpt": "UAIX publie désormais une liste de contrôle des preuves de mise en œuvre dans le kit d’adoption et le kit de conformité, afin que les dossiers de revue de lancement réunissent les preuves, le périmètre et les limites de prise en charge.",
+      "reviewed_body_sha256": "c9861b8e23f7e4b319f9642bdd34a5c5c51ca0184585d3867dea3744eddf8329",
+      "runtime_shard": "locales/fr-FR/records/ef3315c1355ba78b75084188f86d13b765cc4979f2d006ec3d83a09c88d024f6.json",
+      "runtime_sha256": "ef3315c1355ba78b75084188f86d13b765cc4979f2d006ec3d83a09c88d024f6",
+      "body_blocks": 12,
+      "anchors": 5,
+      "code_literals": 0,
+      "contextual_check": "Checklist scope; one validator result proves only the reviewed packet; profiles are not configuration files.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "Un résultat positif du validateur ne démontre la conformité que d’un paquet examiné.",
+          "after": "Un résultat positif du validateur ne constitue une preuve que pour le paquet examiné.",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-role-paths-and-policy-posture-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "5dfed22ccd66ed59fd68ae739ffbe432685eae81532dcc9fb3a8b19b66656f6e",
+      "source_body_sha256": "724b0ae5769e7fa500acd971b1d7173125a4996ef082c7016f20287da6db344e",
+      "prior_translated_body_sha256": "e069e31fab086baf541cd001ead6209d3f21810f6dcc56e329fc5b753ec64258",
+      "prior_runtime_sha256": "1b8e7fd763ae037e3082ae18ec483b402e23ccff15e235c3d7419f0bbf7f02a2",
+      "reviewed_record_sha256": "3cd36648005ff4d57da317d459efccfdc19322fdd6d2a6e530d440df5fba0a95",
+      "reviewed_title": "UAIX : mise à jour des parcours par rôle et des orientations relatives aux politiques publiées",
+      "reviewed_excerpt": "UAIX a clarifié les parcours de lecture par rôle et explicité ses orientations publiques actuelles en matière de confidentialité, d’accessibilité et de mesure d’audience.",
+      "reviewed_body_sha256": "d54b7f9bef5ae8d3e4df55c110a6dbda56a365d2c3f4bc92c8fa9c96c43fcd7e",
+      "runtime_shard": "locales/fr-FR/records/80fee50ab2d03940c26c0e179fb88619f6ec21e9c22da30df99126124ad4c9c9.json",
+      "runtime_sha256": "80fee50ab2d03940c26c0e179fb88619f6ec21e9c22da30df99126124ad4c9c9",
+      "body_blocks": 11,
+      "anchors": 7,
+      "code_literals": 0,
+      "contextual_check": "Role-based paths, privacy/accessibility/analytics plans and site policies, not governmental policy.",
+      "corrections": [
+        {
+          "field": "title",
+          "before": "orientations de politique publique",
+          "after": "orientations relatives aux politiques publiées",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "sujets de politique publique",
+          "after": "questions relatives aux politiques du projet",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-adoption-packet-and-sitemap-surface-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "0f56839833a8d0ea31208cd23d571cbfbe41735def868f84fcc6f91b67a5e46e",
+      "source_body_sha256": "9933da3ff3b0cd827478fb755abf5b87ad62ee6b6890f96c179d44c43e6a40ba",
+      "prior_translated_body_sha256": "5c8058c60f25072e7f066b3c5cc43c4ccc0b3af74a2deda0a46cb153a1db11b6",
+      "prior_runtime_sha256": "67603dadb825837088025b299146467cb0f9e324492c4caa78183e583115140c",
+      "reviewed_record_sha256": "fbba7cbeab64247d03ffb422f71fe852b595058d247d9b57ff82c37f6bfab2bd",
+      "reviewed_title": "UAIX : mise à jour du dossier d’adoption et des plans du site",
+      "reviewed_excerpt": "UAIX a clarifié le dossier d’adoption pour une première version et renforcé les contrôles qualité des plans du site à la racine et sur les chemins préfixés par la langue.",
+      "reviewed_body_sha256": "5c8058c60f25072e7f066b3c5cc43c4ccc0b3af74a2deda0a46cb153a1db11b6",
+      "runtime_shard": "locales/fr-FR/records/67603dadb825837088025b299146467cb0f9e324492c4caa78183e583115140c.json",
+      "runtime_sha256": "67603dadb825837088025b299146467cb0f9e324492c4caa78183e583115140c",
+      "body_blocks": 11,
+      "anchors": 7,
+      "code_literals": 4,
+      "contextual_check": "Starter adoption packet and exact four historical sitemap paths; no broadened support.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-implementation-scope-and-release-archive-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "908568898f84ec9fd0b924a68e7f66d444a16dc6cf3380ecccd743a3a22fc68e",
+      "source_body_sha256": "9c3913f254a3cc9129f7db86ad5fcbbbcd2c4235b14f26c30930cbfc6c5ccf1d",
+      "prior_translated_body_sha256": "9be2c237daf6620acf885cdbf17589ff9ac1fdb1ca226d0251632025b2a16af2",
+      "prior_runtime_sha256": "79b6b5bab9d2bc9f127194098c9775eca5d5a7eee5a04b3443f1106e0cb73eec",
+      "reviewed_record_sha256": "5479dbd8601b38d955849572fa6a973e7f93328a6d9fccef02c270efc7df8d16",
+      "reviewed_title": "UAIX : mise à jour du périmètre d’implémentation et des archives de publication",
+      "reviewed_excerpt": "UAIX a clarifié le périmètre actuel des implémentations publiques et précisé que les archives d’actualités sont principalement consacrées aux notes de version, plutôt qu’à un espace communautaire généraliste.",
+      "reviewed_body_sha256": "9be2c237daf6620acf885cdbf17589ff9ac1fdb1ca226d0251632025b2a16af2",
+      "runtime_shard": "locales/fr-FR/records/79b6b5bab9d2bc9f127194098c9775eca5d5a7eee5a04b3443f1106e0cb73eec.json",
+      "runtime_sha256": "79b6b5bab9d2bc9f127194098c9775eca5d5a7eee5a04b3443f1106e0cb73eec",
+      "body_blocks": 11,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Only historical WordPress and .NET publication tracks; archive is not a community forum.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-operating-layer-and-ownership-clarity-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "108cd007772b185f8cb744880a04030f995148161703ea5bd1eb45684e075e97",
+      "source_body_sha256": "22fc137c8f87553b6fe2713cb4235c80c4ed77e3cf02111ad9761e761e987744",
+      "prior_translated_body_sha256": "5b4d88c815fbb1f15b05b895413fd9249b6b3a70a07276a073a275ebfee08d10",
+      "prior_runtime_sha256": "9376dfc354c523d1bee3b2db64f8a48d26b7ab109512bcd87133bcdc4ad2aa63",
+      "reviewed_record_sha256": "813e9f055285efc49974992b129e904cb9ff12fff9475e9a2da4156fa9e8ecb2",
+      "reviewed_title": "UAIX : clarification du cadre opérationnel et des responsabilités",
+      "reviewed_excerpt": "UAIX a précisé son cadre opérationnel actuel en matière de gouvernance, de transmission aux contributeurs et d’attentes relatives à la prise en charge des implémentations.",
+      "reviewed_body_sha256": "66af16b92dc55e62a300f5f907fb468974956fe93af46c8341a21330f6719d66",
+      "runtime_shard": "locales/fr-FR/records/0fc4e71dc370ec5f1ff8ee559fa62800cc70ac42342c3ee920e3e364f4843113.json",
+      "runtime_sha256": "0fc4e71dc370ec5f1ff8ee559fa62800cc70ac42342c3ee920e3e364f4843113",
+      "body_blocks": 11,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Ownership, named contact and future support criteria; avoid government policy implication.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "espaces de politique publique",
+          "after": "pages consacrées aux politiques du projet",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-use-cases-and-positioning-guidance-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "c3f0ee71681b950e0badeded22fb56ce5e81d59655db916badaa3647934deb13",
+      "source_body_sha256": "df49b3c85db88272307819b92c88ce4289abbadf9cd54e28cbf6fe5817ac8af5",
+      "prior_translated_body_sha256": "239b7fd4d9cd16b6c75e5a67fcfd669a89d04a928a127ef8ec231603f9290f26",
+      "prior_runtime_sha256": "eb8afd54c5391dacd4e63e0f46517bd24c0b372e35d1a4e8b297f23235e52343",
+      "reviewed_record_sha256": "503ff2cdc9a660c814fbb80774c87544a3e72fe419af9a8c7b19ba7100e73681",
+      "reviewed_title": "UAIX : mise à jour des cas d’usage et des orientations de positionnement",
+      "reviewed_excerpt": "UAIX a clarifié les cas d’usage pratiques, les attentes relatives à la transmission aux contributeurs et les orientations de communication externe dans les rubriques À propos, Références et Presse.",
+      "reviewed_body_sha256": "fc9ca4e4658b77d63b616a5f0a924a0b7e5c8174db4ff086e5f297a9886b0042",
+      "runtime_shard": "locales/fr-FR/records/638ff4aeb59573899247697ba8387bc486714e9d89ba20060333d4966e4cf234.json",
+      "runtime_sha256": "638ff4aeb59573899247697ba8387bc486714e9d89ba20060333d4966e4cf234",
+      "body_blocks": 12,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Use cases, contributor packet and approved external positioning; no invented partners or structure.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "de UAIX",
+          "after": "d’UAIX",
+          "occurrences": 2
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-implementation-evidence-checklist-release",
+      "locale": "es-ES",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "a665df7fa4a451b74b9ff3e7c5820ada41f31ed4c4630e631d51b453bace5237",
+      "source_body_sha256": "d7f0ecd6586bbde3e097f0eba9699a40f0556beb7e81f27ba95055865baef1b9",
+      "prior_translated_body_sha256": "b67bd4aed2ec6c2abe541703243ccf65774957fa6eb0d834d5b33a73c0146d75",
+      "prior_runtime_sha256": "f4f53cffe27ce794a2802cf593c2993513f4e06fb1ce33e96a23837e1cb3e6e5",
+      "reviewed_record_sha256": "ee055db6dde15d454d00c3d110b556023049e76c762caa6fb31e513d73b3f168",
+      "reviewed_title": "UAIX: publicación de la lista de comprobación de evidencias de implementación",
+      "reviewed_excerpt": "UAIX publica ahora una lista de comprobación de evidencias de implementación en el kit de adopción y el paquete de conformidad, para reunir las pruebas, el alcance y los límites del soporte en los expedientes de revisión del lanzamiento.",
+      "reviewed_body_sha256": "b67bd4aed2ec6c2abe541703243ccf65774957fa6eb0d834d5b33a73c0146d75",
+      "runtime_shard": "locales/es-ES/records/f4f53cffe27ce794a2802cf593c2993513f4e06fb1ce33e96a23837e1cb3e6e5.json",
+      "runtime_sha256": "f4f53cffe27ce794a2802cf593c2993513f4e06fb1ce33e96a23837e1cb3e6e5",
+      "body_blocks": 12,
+      "anchors": 5,
+      "code_literals": 0,
+      "contextual_check": "Checklist scope; one validator result proves only the reviewed packet; profiles are not configuration files.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-role-paths-and-policy-posture-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "5dfed22ccd66ed59fd68ae739ffbe432685eae81532dcc9fb3a8b19b66656f6e",
+      "source_body_sha256": "724b0ae5769e7fa500acd971b1d7173125a4996ef082c7016f20287da6db344e",
+      "prior_translated_body_sha256": "5c0765ce5e9e9d2a8bc8d908418a90f7cb736cfaafb19570e875a0aaeebf0dba",
+      "prior_runtime_sha256": "7b168136fd8b814afda3f88105de99535141b7c49cd8ec43880bdc7384b9888b",
+      "reviewed_record_sha256": "aaaf67d53ab65cfc8b2debd368d0fcea94d585c010bdb6ebc6d82a3d78f778ab",
+      "reviewed_title": "UAIX: actualización de los itinerarios por función y de las orientaciones sobre las políticas publicadas",
+      "reviewed_excerpt": "UAIX ha aclarado los itinerarios de lectura por función y ha hecho más explícita su posición pública actual sobre privacidad, accesibilidad y analítica.",
+      "reviewed_body_sha256": "7d70386808a0df5762c3a72266fdfa8f64fd421ee3726f38c841d67d66f7a3e9",
+      "runtime_shard": "locales/es-ES/records/667e24fc1b0feede3df4d0d2784125f8c7bf5dee888aa04ee529df33564fe75a.json",
+      "runtime_sha256": "667e24fc1b0feede3df4d0d2784125f8c7bf5dee888aa04ee529df33564fe75a",
+      "body_blocks": 11,
+      "anchors": 7,
+      "code_literals": 0,
+      "contextual_check": "Role-based paths, privacy/accessibility/analytics plans and site policies, not governmental policy.",
+      "corrections": [
+        {
+          "field": "title",
+          "before": "orientaciones de política pública",
+          "after": "orientaciones sobre las políticas publicadas",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "asuntos de política pública",
+          "after": "asuntos relativos a las políticas del proyecto",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-adoption-packet-and-sitemap-surface-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "0f56839833a8d0ea31208cd23d571cbfbe41735def868f84fcc6f91b67a5e46e",
+      "source_body_sha256": "9933da3ff3b0cd827478fb755abf5b87ad62ee6b6890f96c179d44c43e6a40ba",
+      "prior_translated_body_sha256": "ed807710adc63a3a0daa89dd31db10788bb0ad711c9a6e92a8434f3f3d760077",
+      "prior_runtime_sha256": "2ec5288bc357576759e6db4ac3ed7dddc4de7819f1c437033e55671c51781dc5",
+      "reviewed_record_sha256": "55aa9e6a336e2f9a2902c3f998da4f8c14d98e313b45050ddfe89e8a84ff374d",
+      "reviewed_title": "UAIX: actualización del expediente de adopción y de los mapas del sitio",
+      "reviewed_excerpt": "UAIX ha aclarado el expediente de adopción de la primera versión y ha reforzado los controles de calidad de los mapas del sitio, tanto en la raíz como en las rutas con prefijo de idioma.",
+      "reviewed_body_sha256": "ed807710adc63a3a0daa89dd31db10788bb0ad711c9a6e92a8434f3f3d760077",
+      "runtime_shard": "locales/es-ES/records/2ec5288bc357576759e6db4ac3ed7dddc4de7819f1c437033e55671c51781dc5.json",
+      "runtime_sha256": "2ec5288bc357576759e6db4ac3ed7dddc4de7819f1c437033e55671c51781dc5",
+      "body_blocks": 11,
+      "anchors": 7,
+      "code_literals": 4,
+      "contextual_check": "Starter adoption packet and exact four historical sitemap paths; no broadened support.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-implementation-scope-and-release-archive-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "908568898f84ec9fd0b924a68e7f66d444a16dc6cf3380ecccd743a3a22fc68e",
+      "source_body_sha256": "9c3913f254a3cc9129f7db86ad5fcbbbcd2c4235b14f26c30930cbfc6c5ccf1d",
+      "prior_translated_body_sha256": "ef13ec568e2a0ca0d098fe75bf09a637dee7df1551fbcd223eb9de882ce0bcc8",
+      "prior_runtime_sha256": "5a98b7b2fcf3a7d06fd9b3ab06462f205c67bcb881aa7e6079b221e8877cfe03",
+      "reviewed_record_sha256": "3a8eda01c30508522c8d1c80039edea2ce311b6ff85c9e2a335082c78f8bbe68",
+      "reviewed_title": "UAIX: actualización del alcance de implementación y del archivo de publicaciones",
+      "reviewed_excerpt": "UAIX ha aclarado el alcance actual de las implementaciones públicas y ha señalado más directamente que el archivo de noticias se centra en las notas de versión, en lugar de ser un canal comunitario general.",
+      "reviewed_body_sha256": "0dddfe69ef460f2cd1848cbcf90315b2882abd2010d2ff7a7beaca6a768ab76b",
+      "runtime_shard": "locales/es-ES/records/65e1035206f51529c8187ca2387e8738d4e9fa3444db281ee0c5c1efdca5b31d.json",
+      "runtime_sha256": "65e1035206f51529c8187ca2387e8738d4e9fa3444db281ee0c5c1efdca5b31d",
+      "body_blocks": 11,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Only historical WordPress and .NET publication tracks; archive is not a community forum.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "compatibles con el soporte ofrecido en el sitio",
+          "after": "incluidos en el soporte ofrecido en el sitio",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-operating-layer-and-ownership-clarity-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "108cd007772b185f8cb744880a04030f995148161703ea5bd1eb45684e075e97",
+      "source_body_sha256": "22fc137c8f87553b6fe2713cb4235c80c4ed77e3cf02111ad9761e761e987744",
+      "prior_translated_body_sha256": "73185b1ff814997de64056f6d8ae8bc1e4069430152aa757a6a226025604b802",
+      "prior_runtime_sha256": "90d49a2004995bb7a222741890444201e17d472e87d9037c67c1dbed5fa3337c",
+      "reviewed_record_sha256": "2cf643e373abacf372794fa562cca08b38f0f121f837517e3a04acd4be32e344",
+      "reviewed_title": "UAIX: aclaración del marco operativo y de las responsabilidades",
+      "reviewed_excerpt": "UAIX ha concretado su marco operativo actual en materia de gobernanza, transferencia a colaboradores y expectativas de soporte de las implementaciones.",
+      "reviewed_body_sha256": "b04e90fab42a7f4ce4eccdd9f7f4c56cf9e1505b251881f5bbea54b2d06d44b9",
+      "runtime_shard": "locales/es-ES/records/7babe45e765ff83b43a61110da95d97bad686a6013a7a81ac2f0d5cb888f192e.json",
+      "runtime_sha256": "7babe45e765ff83b43a61110da95d97bad686a6013a7a81ac2f0d5cb888f192e",
+      "body_blocks": 11,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Ownership, named contact and future support criteria; avoid government policy implication.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "espacios de política pública",
+          "after": "páginas de políticas del proyecto",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-use-cases-and-positioning-guidance-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.27",
+      "source_record_sha256": "c3f0ee71681b950e0badeded22fb56ce5e81d59655db916badaa3647934deb13",
+      "source_body_sha256": "df49b3c85db88272307819b92c88ce4289abbadf9cd54e28cbf6fe5817ac8af5",
+      "prior_translated_body_sha256": "deee13367f2b54365dadd55abc00842cc226a8a19866782df2a757c90b629b9e",
+      "prior_runtime_sha256": "c22a6060d5f7bbaf290103e84a64a65caa094802fff99cb7453317e54d7429cd",
+      "reviewed_record_sha256": "2b8395901f85110f11ffd2c067c368efe2174674572cb33d3045484d187c2137",
+      "reviewed_title": "UAIX: actualización de los casos de uso y las orientaciones de posicionamiento",
+      "reviewed_excerpt": "UAIX ha aclarado los casos de uso prácticos, las expectativas de transferencia a colaboradores y las orientaciones de comunicación externa en Acerca de, Referencias y Prensa.",
+      "reviewed_body_sha256": "deee13367f2b54365dadd55abc00842cc226a8a19866782df2a757c90b629b9e",
+      "runtime_shard": "locales/es-ES/records/c22a6060d5f7bbaf290103e84a64a65caa094802fff99cb7453317e54d7429cd.json",
+      "runtime_sha256": "c22a6060d5f7bbaf290103e84a64a65caa094802fff99cb7453317e54d7429cd",
+      "body_blocks": 12,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Use cases, contributor packet and approved external positioning; no invented partners or structure.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-conformance-packet-and-regression-guidance-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "06a0805b86a66d31a8d82bfca9397bd0f0e08318b2c9dc904c980015a43f88c6",
+      "source_body_sha256": "ae8132f5a243628bfe2580c315b4aa9027380c1fbbbaa6753fcf83d1a61130d9",
+      "prior_translated_body_sha256": "ff7968b058950d5df997828936739553283c88f03f3fa3e5b9e8b50c05e810a1",
+      "prior_runtime_sha256": "aae4f723ce4b8f961eeef033279e656db4ecc0dce6920588817698bcc60ca998",
+      "reviewed_record_sha256": "8599327cf4aede1040984b42e6abc5b62fd1ec53b60ba5a0e87b6a5c3df0b0b9",
+      "reviewed_title": "UAIX 一致性证据材料包与回归测试指引更新",
+      "reviewed_excerpt": "UAIX 明确了验证器导出结果、测试用例基线和发布链接应如何一并作为可复用的公开一致性证据。",
+      "reviewed_body_sha256": "d19773d64af62f75c3db8942b11eb885769845ae35ac0afb6ffcb1539ee6e32d",
+      "runtime_shard": "locales/zh-CN/records/062fbefd80319cae2bb61930cea10cbc74b5e364ee6ed6112dc4ae20696dc9f3.json",
+      "runtime_sha256": "062fbefd80319cae2bb61930cea10cbc74b5e364ee6ed6112dc4ae20696dc9f3",
+      "body_blocks": 12,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Fixture evidence and repeatable validation; no separate certification or badge implied.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "配置文件",
+          "after": "消息配置规范",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-proof-packet-and-roadmap-signals-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "b4a3a3e29e43ba821cbd8d0e6afe34400b70535b41194a7f9b9f509ccee8edf1",
+      "source_body_sha256": "67db9499f21d37a44bb67189aefbc2555bfea0fc04dff927ce1a1978fbaa9c06",
+      "prior_translated_body_sha256": "09a1fa33e6c73aab0fe299d71864351b525c8c1fc3df4907a6abf502e1daf0f9",
+      "prior_runtime_sha256": "f0422d20ef3ee27710ad01d43c9a5889a1fac528177e9337a0a88eb744e7727b",
+      "reviewed_record_sha256": "2e02d1401787ec742a6ca6e1752ce428c6d0c5bca441a2fcfc763c42cc108773",
+      "reviewed_title": "UAIX 首份证明材料包与路线图信号更新",
+      "reviewed_excerpt": "UAIX 明确了首份公开证明的工作流程，并解释读者应如何根据当前已发布记录理解路线图信号。",
+      "reviewed_body_sha256": "3f08ca007610a3b5486f7eadb2ac89f61da53ae78bbdd689a2b5223d388e2de7",
+      "runtime_shard": "locales/zh-CN/records/c79f5eae6ad1c2c8d82d432de7409590a7398ee6eb0e65705d7ba1ba476a71f4.json",
+      "runtime_sha256": "c79f5eae6ad1c2c8d82d432de7409590a7398ee6eb0e65705d7ba1ba476a71f4",
+      "body_blocks": 11,
+      "anchors": 11,
+      "code_literals": 0,
+      "contextual_check": "First proof and roadmap signals; no invented issue tracker or public contact route.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "配置文件",
+          "after": "消息配置规范",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-evaluation-and-maturity-guidance-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "774239255be5c1ac535dc54d604dd55267343a1e319ad1d6b663b87176487b1f",
+      "source_body_sha256": "6311b078a8488533e6d60d730b939296422788d3a768bdf74f905d8459ce59f7",
+      "prior_translated_body_sha256": "053b18b21ca904738d0f3d017bc1058de7903f842df1ccf7880b58831ba73b42",
+      "prior_runtime_sha256": "59f0dfe73b530ff3a7c71155fc3e57468316c5d9e206d58ac5fcf898a22d2e46",
+      "reviewed_record_sha256": "eb6e6b977247d5eb5c3f49fc569b73ac42e094b4348077b0558b45e49bb3d371",
+      "reviewed_title": "UAIX 评估与成熟度指引更新",
+      "reviewed_excerpt": "UAIX 明确了外部读者应如何评估当前成熟度、已发布的支持范围和面向外部的公开标准资源的描述。",
+      "reviewed_body_sha256": "053b18b21ca904738d0f3d017bc1058de7903f842df1ccf7880b58831ba73b42",
+      "runtime_shard": "locales/zh-CN/records/476e98e5c8ccb8f8fe312ff4c669936c447a0fe6baced7f553c448d573252f7e.json",
+      "runtime_sha256": "476e98e5c8ccb8f8fe312ff4c669936c447a0fe6baced7f553c448d573252f7e",
+      "body_blocks": 12,
+      "anchors": 9,
+      "code_literals": 0,
+      "contextual_check": "Maturity framing and no overstated institutional size; current public resources distinguished from future work.",
+      "corrections": [
+        {
+          "field": "excerpt",
+          "before": "公开标准服务描述",
+          "after": "公开标准资源的描述",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-public-publication-surface-launch",
+      "locale": "zh-CN",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "d5da9e6af78715c94a2fb614664429a2e654e1559f27f503aff81118bde0b09c",
+      "source_body_sha256": "31d5c4e13d3dffa5c9fb13519abf7d8b9e6e1e253c88cb2f894061c6696272dd",
+      "prior_translated_body_sha256": "f46c945815a558b304d8ec5941c6403482f98999adfdc04ebe9ce17260281b4a",
+      "prior_runtime_sha256": "3a5112c2ba6142905496dd19a47a3d38bb045fb9df07524e72ac3f0c83d59597",
+      "reviewed_record_sha256": "8e7917976ea56261927098723ed34e3fd7db4e44cce9513549300cde66c569bd",
+      "reviewed_title": "UAIX 公开发布平台上线",
+      "reviewed_excerpt": "UAIX 公开标准网站、首条公开 UAI-1 验证路径及初始引用和发布记录的上线说明。",
+      "reviewed_body_sha256": "f46c945815a558b304d8ec5941c6403482f98999adfdc04ebe9ce17260281b4a",
+      "runtime_shard": "locales/zh-CN/records/3a5112c2ba6142905496dd19a47a3d38bb045fb9df07524e72ac3f0c83d59597.json",
+      "runtime_sha256": "3a5112c2ba6142905496dd19a47a3d38bb045fb9df07524e72ac3f0c83d59597",
+      "body_blocks": 12,
+      "anchors": 17,
+      "code_literals": 0,
+      "contextual_check": "Historical launch and first normative release; no assertion of current deployed runtime.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-program-model-and-adoption-kit-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "2ee07f4012e7eabd45c8355effde5c7e5d60ba4e14fed81422d9eee8d07a5a96",
+      "source_body_sha256": "abfab3bb11fdc1f20454691bc002dce5c969e3c7ae461566f28f75d8aa7803d0",
+      "prior_translated_body_sha256": "8cdfc81fdacd90ed5a1a739ff4735f86ea4d6de028cc95c449142b8b3a2e6036",
+      "prior_runtime_sha256": "0528006072b50b31a6d383fa9c182a6e011c762cfdae26120e9846cdd7a5cded",
+      "reviewed_record_sha256": "bd611dc1ba0a42a2f7bed5da04cf97435f1daccf2536fb466aee77fe2ef92826",
+      "reviewed_title": "UAIX 项目运作模式与采用工具包更新",
+      "reviewed_excerpt": "UAIX 明确了当前公开工作通过记录类别和实施路径组织，以及采用工具包由已发布记录组装而成。",
+      "reviewed_body_sha256": "8cdfc81fdacd90ed5a1a739ff4735f86ea4d6de028cc95c449142b8b3a2e6036",
+      "runtime_shard": "locales/zh-CN/records/0528006072b50b31a6d383fa9c182a6e011c762cfdae26120e9846cdd7a5cded.json",
+      "runtime_sha256": "0528006072b50b31a6d383fa9c182a6e011c762cfdae26120e9846cdd7a5cded",
+      "body_blocks": 11,
+      "anchors": 15,
+      "code_literals": 0,
+      "contextual_check": "Historical kit assembled from records, not separate download at that time; participation boundaries.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-homepage-orientation-and-trust-surface-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "66a3c4370a0ebedabc4d21c2a18aca5e24d65f0a6cb05255285b1a73f282a71e",
+      "source_body_sha256": "9676370210430bd812342a50290f94c19a52e53d935d51cdeccc2d0040e5fef1",
+      "prior_translated_body_sha256": "d47432a9503077a1031dd4f8cb49aa3d25d1c5c778af9f16da052ffcd9c68ca9",
+      "prior_runtime_sha256": "8711a29053ee5e7a541cf98132983a36885c4af8a1c16b603f05224ef885f2b4",
+      "reviewed_record_sha256": "dade410a84da77fce70f0e470ae44d0155f168a796c8d7a522cd4679cc8b2602",
+      "reviewed_title": "UAIX 首页导览与信任信息更新",
+      "reviewed_excerpt": "UAIX 更新了首页和公开入口指引，使首次访问的读者更清楚地了解当前信任信息、支持边界和采用路径。",
+      "reviewed_body_sha256": "d47432a9503077a1031dd4f8cb49aa3d25d1c5c778af9f16da052ffcd9c68ca9",
+      "runtime_shard": "locales/zh-CN/records/8711a29053ee5e7a541cf98132983a36885c4af8a1c16b603f05224ef885f2b4.json",
+      "runtime_sha256": "8711a29053ee5e7a541cf98132983a36885c4af8a1c16b603f05224ef885f2b4",
+      "body_blocks": 12,
+      "anchors": 12,
+      "code_literals": 0,
+      "contextual_check": "Homepage orientation and support limits; published project policies rather than government policy.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-conformance-packet-and-regression-guidance-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "06a0805b86a66d31a8d82bfca9397bd0f0e08318b2c9dc904c980015a43f88c6",
+      "source_body_sha256": "ae8132f5a243628bfe2580c315b4aa9027380c1fbbbaa6753fcf83d1a61130d9",
+      "prior_translated_body_sha256": "f69c67efde3b33d0f6846d930ca2de010f36a8a512d72ad2092f1bbb343d3db6",
+      "prior_runtime_sha256": "5dd51f9a64bb7fb55955af3f2c4fd2a27cb92605ca2302783bfab59ecaff09a6",
+      "reviewed_record_sha256": "5ea7b98455b941b2ba4b1da0ebd5466ca778dae48a37daa6f8a053cf03b000f7",
+      "reviewed_title": "UAIX : mise à jour du dossier de conformité et des consignes de non-régression",
+      "reviewed_excerpt": "UAIX a précisé comment les exports du validateur, les jeux de test de référence et les liens de version doivent être conservés ensemble comme preuves publiques de conformité réutilisables.",
+      "reviewed_body_sha256": "f69c67efde3b33d0f6846d930ca2de010f36a8a512d72ad2092f1bbb343d3db6",
+      "runtime_shard": "locales/fr-FR/records/5dd51f9a64bb7fb55955af3f2c4fd2a27cb92605ca2302783bfab59ecaff09a6.json",
+      "runtime_sha256": "5dd51f9a64bb7fb55955af3f2c4fd2a27cb92605ca2302783bfab59ecaff09a6",
+      "body_blocks": 12,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Fixture evidence and repeatable validation; no separate certification or badge implied.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-proof-packet-and-roadmap-signals-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "b4a3a3e29e43ba821cbd8d0e6afe34400b70535b41194a7f9b9f509ccee8edf1",
+      "source_body_sha256": "67db9499f21d37a44bb67189aefbc2555bfea0fc04dff927ce1a1978fbaa9c06",
+      "prior_translated_body_sha256": "8f8df7d41b6eada92b7612a216460f5a3c47764ceab9d791a39964a78af8c437",
+      "prior_runtime_sha256": "5ebb3a0109aaf57173ecb26eacec30f30ff08e79a57f5c83eb83ece6db947e3c",
+      "reviewed_record_sha256": "8d09d4c9109c8854cbf474961d651f8254f67f5c9cfb31170bbcc42c1fe11b5e",
+      "reviewed_title": "UAIX : mise à jour du premier dossier de preuves et des indications de la feuille de route",
+      "reviewed_excerpt": "UAIX a clarifié le premier processus de preuve publique et expliqué comment interpréter les indications de la feuille de route à partir des publications en vigueur.",
+      "reviewed_body_sha256": "8f8df7d41b6eada92b7612a216460f5a3c47764ceab9d791a39964a78af8c437",
+      "runtime_shard": "locales/fr-FR/records/5ebb3a0109aaf57173ecb26eacec30f30ff08e79a57f5c83eb83ece6db947e3c.json",
+      "runtime_sha256": "5ebb3a0109aaf57173ecb26eacec30f30ff08e79a57f5c83eb83ece6db947e3c",
+      "body_blocks": 11,
+      "anchors": 11,
+      "code_literals": 0,
+      "contextual_check": "First proof and roadmap signals; no invented issue tracker or public contact route.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-evaluation-and-maturity-guidance-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "774239255be5c1ac535dc54d604dd55267343a1e319ad1d6b663b87176487b1f",
+      "source_body_sha256": "6311b078a8488533e6d60d730b939296422788d3a768bdf74f905d8459ce59f7",
+      "prior_translated_body_sha256": "f2d102d0eba9d8245f736378a4a5c79865c84463c7e73a902eb63d861af92377",
+      "prior_runtime_sha256": "c09954fdf010a3f90ab68068498a77e5f3ca565f327dfad8f3553c5037241975",
+      "reviewed_record_sha256": "e0c306a9b3da7fd6409a245da8c22c04ecaf5c965b65c67a3c5e496831d4c424",
+      "reviewed_title": "UAIX : mise à jour des consignes d’évaluation et de maturité",
+      "reviewed_excerpt": "UAIX a précisé comment les lecteurs externes doivent évaluer la maturité actuelle, la prise en charge publiée et les descriptions externes du dispositif public de normalisation.",
+      "reviewed_body_sha256": "f2d102d0eba9d8245f736378a4a5c79865c84463c7e73a902eb63d861af92377",
+      "runtime_shard": "locales/fr-FR/records/c09954fdf010a3f90ab68068498a77e5f3ca565f327dfad8f3553c5037241975.json",
+      "runtime_sha256": "c09954fdf010a3f90ab68068498a77e5f3ca565f327dfad8f3553c5037241975",
+      "body_blocks": 12,
+      "anchors": 9,
+      "code_literals": 0,
+      "contextual_check": "Maturity framing and no overstated institutional size; current public resources distinguished from future work.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-public-publication-surface-launch",
+      "locale": "fr-FR",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "d5da9e6af78715c94a2fb614664429a2e654e1559f27f503aff81118bde0b09c",
+      "source_body_sha256": "31d5c4e13d3dffa5c9fb13519abf7d8b9e6e1e253c88cb2f894061c6696272dd",
+      "prior_translated_body_sha256": "d0fa5a0b801f4bd0b75ffcb14b9697d1ae160acfb864174645b3be854a87dda0",
+      "prior_runtime_sha256": "aa53e43674d26316f3e6810e97c8f5015385d99f9ab051e291a9bb28df00d501",
+      "reviewed_record_sha256": "9922e4e121bd6d7e6223aafb7dc89821772ea4d959c8850d8f58890aa38b532b",
+      "reviewed_title": "UAIX : lancement de l’espace de publication publique",
+      "reviewed_excerpt": "Note de lancement du site public de normalisation UAIX, du premier parcours public de validation UAI-1 et des premières références de citation et de publication.",
+      "reviewed_body_sha256": "d0fa5a0b801f4bd0b75ffcb14b9697d1ae160acfb864174645b3be854a87dda0",
+      "runtime_shard": "locales/fr-FR/records/aa53e43674d26316f3e6810e97c8f5015385d99f9ab051e291a9bb28df00d501.json",
+      "runtime_sha256": "aa53e43674d26316f3e6810e97c8f5015385d99f9ab051e291a9bb28df00d501",
+      "body_blocks": 12,
+      "anchors": 17,
+      "code_literals": 0,
+      "contextual_check": "Historical launch and first normative release; no assertion of current deployed runtime.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-program-model-and-adoption-kit-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "2ee07f4012e7eabd45c8355effde5c7e5d60ba4e14fed81422d9eee8d07a5a96",
+      "source_body_sha256": "abfab3bb11fdc1f20454691bc002dce5c969e3c7ae461566f28f75d8aa7803d0",
+      "prior_translated_body_sha256": "fd86b03347aac3733457d056f273bf88d2ddecaa5c8b98e797c095cba8118ef8",
+      "prior_runtime_sha256": "914bb955911336861c41f6b7dcc41846bca14e45436233c528b58cc89027abb6",
+      "reviewed_record_sha256": "a349fbc1674f63525d2389d2eaf34ac8ce63a66ef868c3393018e7b583cfaa17",
+      "reviewed_title": "UAIX : mise à jour du modèle de fonctionnement et du kit d’adoption",
+      "reviewed_excerpt": "UAIX a précisé que ses travaux publics actuels sont organisés en familles de documents et en filières de mise en œuvre, et que le kit d’adoption est constitué à partir des publications.",
+      "reviewed_body_sha256": "fd86b03347aac3733457d056f273bf88d2ddecaa5c8b98e797c095cba8118ef8",
+      "runtime_shard": "locales/fr-FR/records/914bb955911336861c41f6b7dcc41846bca14e45436233c528b58cc89027abb6.json",
+      "runtime_sha256": "914bb955911336861c41f6b7dcc41846bca14e45436233c528b58cc89027abb6",
+      "body_blocks": 11,
+      "anchors": 15,
+      "code_literals": 0,
+      "contextual_check": "Historical kit assembled from records, not separate download at that time; participation boundaries.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-homepage-orientation-and-trust-surface-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "66a3c4370a0ebedabc4d21c2a18aca5e24d65f0a6cb05255285b1a73f282a71e",
+      "source_body_sha256": "9676370210430bd812342a50290f94c19a52e53d935d51cdeccc2d0040e5fef1",
+      "prior_translated_body_sha256": "fd180b35c4a18b0b82003426ccb139444db5e89b5b01f9306298c1dfa8b58220",
+      "prior_runtime_sha256": "3c8a8c65e08572a10ae307ff322afa48318be747dd7b7563320e486ced044386",
+      "reviewed_record_sha256": "6dc1343e1c7e1b414807af1d275c12cd7fd9787cbd35b1f97db37a12703b39fd",
+      "reviewed_title": "UAIX : mise à jour de l’orientation sur la page d’accueil et des informations de confiance",
+      "reviewed_excerpt": "UAIX a actualisé la page d’accueil et les points d’entrée publics pour que les nouveaux lecteurs comprennent mieux les informations de confiance actuelles, les limites de prise en charge et le parcours d’adoption.",
+      "reviewed_body_sha256": "108f6ec91facd315627345772e15daf40878dd7c0a19ea2b109f2da171ebba05",
+      "runtime_shard": "locales/fr-FR/records/b41563e82f9ec1d5d0c3206e8e1c02c66ae71e648ce66e5662b85dca7c9161cc.json",
+      "runtime_sha256": "b41563e82f9ec1d5d0c3206e8e1c02c66ae71e648ce66e5662b85dca7c9161cc",
+      "body_blocks": 12,
+      "anchors": 12,
+      "code_literals": 0,
+      "contextual_check": "Homepage orientation and support limits; published project policies rather than government policy.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "orientations publiques en matière de politique",
+          "after": "orientations relatives aux politiques publiées du projet",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-conformance-packet-and-regression-guidance-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "06a0805b86a66d31a8d82bfca9397bd0f0e08318b2c9dc904c980015a43f88c6",
+      "source_body_sha256": "ae8132f5a243628bfe2580c315b4aa9027380c1fbbbaa6753fcf83d1a61130d9",
+      "prior_translated_body_sha256": "2c7be75d5cc561184f4bd5d2eb1fe73d31e80d86376ebf1907902ebdaad413b7",
+      "prior_runtime_sha256": "0f0519c969c1f9747c7c1f717ea60671b29cd267bb54d807aaf0e0bc3b1cd0d5",
+      "reviewed_record_sha256": "8584d62f2c9825a2ef1cb993b56d7aeacbedbb54504fd1f261d5800b6bc1be5a",
+      "reviewed_title": "UAIX: actualización del expediente de conformidad y las orientaciones de regresión",
+      "reviewed_excerpt": "UAIX ha aclarado cómo deben conservarse juntos los resultados exportados del validador, las referencias de los casos de prueba y los enlaces de versiones como evidencias públicas de conformidad reutilizables.",
+      "reviewed_body_sha256": "2c7be75d5cc561184f4bd5d2eb1fe73d31e80d86376ebf1907902ebdaad413b7",
+      "runtime_shard": "locales/es-ES/records/0f0519c969c1f9747c7c1f717ea60671b29cd267bb54d807aaf0e0bc3b1cd0d5.json",
+      "runtime_sha256": "0f0519c969c1f9747c7c1f717ea60671b29cd267bb54d807aaf0e0bc3b1cd0d5",
+      "body_blocks": 12,
+      "anchors": 8,
+      "code_literals": 0,
+      "contextual_check": "Fixture evidence and repeatable validation; no separate certification or badge implied.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-proof-packet-and-roadmap-signals-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "b4a3a3e29e43ba821cbd8d0e6afe34400b70535b41194a7f9b9f509ccee8edf1",
+      "source_body_sha256": "67db9499f21d37a44bb67189aefbc2555bfea0fc04dff927ce1a1978fbaa9c06",
+      "prior_translated_body_sha256": "c9efa1cc6926e1da5faff5ade441112016b0685a53abfec25c4816ee5145f662",
+      "prior_runtime_sha256": "f62be99738ff0cc5eef1e1245decfe4aed107295b1b57b3de731d5ae38965554",
+      "reviewed_record_sha256": "326f330c573356449d1d6a9d31de43dbb6427edc2bb16e7cedf555377b90b2ee",
+      "reviewed_title": "UAIX: actualización del primer expediente de evidencias y las señales de la hoja de ruta",
+      "reviewed_excerpt": "UAIX ha aclarado el primer flujo de demostración pública y explicado cómo interpretar las señales de la hoja de ruta a partir de la documentación publicada vigente.",
+      "reviewed_body_sha256": "c9efa1cc6926e1da5faff5ade441112016b0685a53abfec25c4816ee5145f662",
+      "runtime_shard": "locales/es-ES/records/f62be99738ff0cc5eef1e1245decfe4aed107295b1b57b3de731d5ae38965554.json",
+      "runtime_sha256": "f62be99738ff0cc5eef1e1245decfe4aed107295b1b57b3de731d5ae38965554",
+      "body_blocks": 11,
+      "anchors": 11,
+      "code_literals": 0,
+      "contextual_check": "First proof and roadmap signals; no invented issue tracker or public contact route.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-evaluation-and-maturity-guidance-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "774239255be5c1ac535dc54d604dd55267343a1e319ad1d6b663b87176487b1f",
+      "source_body_sha256": "6311b078a8488533e6d60d730b939296422788d3a768bdf74f905d8459ce59f7",
+      "prior_translated_body_sha256": "7102ca0725f0dd5375b547b76a5e5cede13001a9a95490e063e2ed55f2944d03",
+      "prior_runtime_sha256": "35a210c10b2004a68ae9694e1ec2849c8b4163a70031c3b7d9e304bbcc7a5fa2",
+      "reviewed_record_sha256": "5a34f467c879fd9f42376639bc79717096f7da2b24704faeb49cc6583c9c098e",
+      "reviewed_title": "UAIX: actualización de las orientaciones de evaluación y madurez",
+      "reviewed_excerpt": "UAIX ha aclarado cómo deben evaluar los lectores externos la madurez actual, el soporte publicado y las descripciones externas del conjunto público de estándares.",
+      "reviewed_body_sha256": "7102ca0725f0dd5375b547b76a5e5cede13001a9a95490e063e2ed55f2944d03",
+      "runtime_shard": "locales/es-ES/records/35a210c10b2004a68ae9694e1ec2849c8b4163a70031c3b7d9e304bbcc7a5fa2.json",
+      "runtime_sha256": "35a210c10b2004a68ae9694e1ec2849c8b4163a70031c3b7d9e304bbcc7a5fa2",
+      "body_blocks": 12,
+      "anchors": 9,
+      "code_literals": 0,
+      "contextual_check": "Maturity framing and no overstated institutional size; current public resources distinguished from future work.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-public-publication-surface-launch",
+      "locale": "es-ES",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "d5da9e6af78715c94a2fb614664429a2e654e1559f27f503aff81118bde0b09c",
+      "source_body_sha256": "31d5c4e13d3dffa5c9fb13519abf7d8b9e6e1e253c88cb2f894061c6696272dd",
+      "prior_translated_body_sha256": "650d7aca02ad363f02fc0ad9ee605c5876e910100f5b8c602bab90dc3c481102",
+      "prior_runtime_sha256": "fcba5dc18b7f7f17ee7c18ffe40b8010b68a6da37e2f108557f16593f93d1b8e",
+      "reviewed_record_sha256": "283af403246c27e73fe86fe8788995424c7543c6920e40caa07833fe1e5fb45e",
+      "reviewed_title": "UAIX: lanzamiento del espacio público de publicación",
+      "reviewed_excerpt": "Nota de lanzamiento del sitio público de estándares de UAIX, el primer recorrido público de validación UAI-1 y el registro inicial de citas y publicaciones.",
+      "reviewed_body_sha256": "650d7aca02ad363f02fc0ad9ee605c5876e910100f5b8c602bab90dc3c481102",
+      "runtime_shard": "locales/es-ES/records/fcba5dc18b7f7f17ee7c18ffe40b8010b68a6da37e2f108557f16593f93d1b8e.json",
+      "runtime_sha256": "fcba5dc18b7f7f17ee7c18ffe40b8010b68a6da37e2f108557f16593f93d1b8e",
+      "body_blocks": 12,
+      "anchors": 17,
+      "code_literals": 0,
+      "contextual_check": "Historical launch and first normative release; no assertion of current deployed runtime.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-program-model-and-adoption-kit-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "2ee07f4012e7eabd45c8355effde5c7e5d60ba4e14fed81422d9eee8d07a5a96",
+      "source_body_sha256": "abfab3bb11fdc1f20454691bc002dce5c969e3c7ae461566f28f75d8aa7803d0",
+      "prior_translated_body_sha256": "e523b1484ab55c8ecc11fc100a55994f8ad00af95615f296a2b96912a1ad3792",
+      "prior_runtime_sha256": "e718a50ba2154f74632686948224dd5352c9aef3641590697a6d09eb8d735aa1",
+      "reviewed_record_sha256": "b5031785613683957f90c4e539f23295b2bfa73bab708abb94c942d779462c39",
+      "reviewed_title": "UAIX: actualización del modelo de funcionamiento y el kit de adopción",
+      "reviewed_excerpt": "UAIX ha aclarado que su trabajo público actual se organiza en familias de documentos y vías de implementación, y que el kit de adopción se prepara a partir de la documentación publicada.",
+      "reviewed_body_sha256": "e523b1484ab55c8ecc11fc100a55994f8ad00af95615f296a2b96912a1ad3792",
+      "runtime_shard": "locales/es-ES/records/e718a50ba2154f74632686948224dd5352c9aef3641590697a6d09eb8d735aa1.json",
+      "runtime_sha256": "e718a50ba2154f74632686948224dd5352c9aef3641590697a6d09eb8d735aa1",
+      "body_blocks": 11,
+      "anchors": 15,
+      "code_literals": 0,
+      "contextual_check": "Historical kit assembled from records, not separate download at that time; participation boundaries.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-homepage-orientation-and-trust-surface-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.28",
+      "source_record_sha256": "66a3c4370a0ebedabc4d21c2a18aca5e24d65f0a6cb05255285b1a73f282a71e",
+      "source_body_sha256": "9676370210430bd812342a50290f94c19a52e53d935d51cdeccc2d0040e5fef1",
+      "prior_translated_body_sha256": "1ae2cfbaef1851ce6da069f3a1d0de4b044fd8a44cd61a396fd36e8fabc878fb",
+      "prior_runtime_sha256": "14f0f2a777a2fc0dc4d5b751cd476f8679beaa2a1b3d5e3e4187b9655bc2092b",
+      "reviewed_record_sha256": "9d5a039e66063c86a1c677a82bd51d346c8829062d0cf9701c2df75c3b730b01",
+      "reviewed_title": "UAIX: actualización de la orientación de la página de inicio y la información de confianza",
+      "reviewed_excerpt": "UAIX ha actualizado la página de inicio y las indicaciones de acceso público para que los nuevos lectores comprendan mejor la información de confianza actual, los límites del soporte y el recorrido de adopción.",
+      "reviewed_body_sha256": "0801fa5f883718b429f2076877aed404ed3ad0aa09577da5b17a6da0613cc8db",
+      "runtime_shard": "locales/es-ES/records/d7ca8cba599e6ec482c46b9a5cc0d41a8e5b40743f29316119dc27b073a44b77.json",
+      "runtime_sha256": "d7ca8cba599e6ec482c46b9a5cc0d41a8e5b40743f29316119dc27b073a44b77",
+      "body_blocks": 12,
+      "anchors": 12,
+      "code_literals": 0,
+      "contextual_check": "Homepage orientation and support limits; published project policies rather than government policy.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "posición sobre políticas públicas actuales",
+          "after": "posición actual sobre las políticas publicadas del proyecto",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-adoption-kit-route-and-page-release",
+      "locale": "zh-CN",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "7b0a3293b3e39ce771fb0c29174aea6074cc25a0612f2d85ee250b4f484d3ccd",
+      "source_body_sha256": "eef646b82bb499069c9f1d13353502df0d2c5356ac781a8757e9020a378ab33f",
+      "prior_translated_body_sha256": "6d6c18210ce0e17f6139a1ad40c0e263bdbdb2145bcdac08a6a8c05619cf53b2",
+      "prior_runtime_sha256": "cff70ec0950f18462d109717cfa41f92933b637355de183a8cbcf36b94abe86c",
+      "reviewed_record_sha256": "0dcd2f40c048a5f6a5504fc2d42ca94b8e178d81dc9138541b4580a472b40d20",
+      "reviewed_title": "UAIX 发布采用工具包页面与路由",
+      "reviewed_excerpt": "UAIX 发布了专用采用工具包页面和机器可读路由，让首次验证的入门工作可以从一套可复用的公开材料开始。",
+      "reviewed_body_sha256": "6d6c18210ce0e17f6139a1ad40c0e263bdbdb2145bcdac08a6a8c05619cf53b2",
+      "runtime_shard": "locales/zh-CN/records/cff70ec0950f18462d109717cfa41f92933b637355de183a8cbcf36b94abe86c.json",
+      "runtime_sha256": "cff70ec0950f18462d109717cfa41f92933b637355de183a8cbcf36b94abe86c",
+      "body_blocks": 12,
+      "anchors": 13,
+      "code_literals": 1,
+      "contextual_check": "Historical adoption-kit REST path and nested code preserved; support distinct from compatibility.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-conformance-fixture-pack-release",
+      "locale": "zh-CN",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "d89405164f77c7f5bdd82bb28fa002ac02d385123cd0f1a7e4c600b101e6d4d1",
+      "source_body_sha256": "e7a383ba31259dfe6a4893978912f2af79e939af43ec8c28db71d95e21652014",
+      "prior_translated_body_sha256": "5f6f724755e0d4ed12988b3b2b3065432dcc06d2eaad2fae33afe6e7b5708697",
+      "prior_runtime_sha256": "bbf7621b46688833b294c6b8a5069386470538859e98df69d888dfbe0e9e797f",
+      "reviewed_record_sha256": "318d39053d9e5b5dacb89c42693bde30ac1f0ef737a9d5d6aa90900196b24587",
+      "reviewed_title": "UAIX 发布一致性测试用例包",
+      "reviewed_excerpt": "UAIX 在采用工具包和一致性材料包中发布可复用的正向与负向一致性测试用例，用于发布审查中的回归检查。",
+      "reviewed_body_sha256": "5f6f724755e0d4ed12988b3b2b3065432dcc06d2eaad2fae33afe6e7b5708697",
+      "runtime_shard": "locales/zh-CN/records/bbf7621b46688833b294c6b8a5069386470538859e98df69d888dfbe0e9e797f.json",
+      "runtime_sha256": "bbf7621b46688833b294c6b8a5069386470538859e98df69d888dfbe0e9e797f",
+      "body_blocks": 13,
+      "anchors": 6,
+      "code_literals": 0,
+      "contextual_check": "Positive and negative fixture kinds and future alias/binary status; historical production-check description only.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-developer-onramp-and-protocol-fit-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "7c6a576c84dcb81db3504f244caed2085f43d3a44db2911ce7a75adbb7a03c1a",
+      "source_body_sha256": "6e269121171115c0cd9f5c63f9b07ba407b7ae49b41d1fbf5e68b00990460672",
+      "prior_translated_body_sha256": "d5db77b8f2a05abdb7aef2fbcc60d6ff2a35825b5dc3004472946b13d9518732",
+      "prior_runtime_sha256": "5d1a0c48d4fa7a916c572b93f0a1a9f4bf51ba4e5894477a495324cbc1012749",
+      "reviewed_record_sha256": "13e2c1ce9894cea604602488206ce21a9cb488001e630e0912aaa912f30b884b",
+      "reviewed_title": "UAIX 开发者入门与协议定位更新",
+      "reviewed_excerpt": "UAIX 优化了 UAI-1 的入门说明，明确其与 MCP 和 A2A 的关系，并更直接地说明目前已发布和未发布的内容。",
+      "reviewed_body_sha256": "07c69ff7c17b187f8c344643baf6c2c969a6dde1cad2b01d3ede22d5bf00d75f",
+      "runtime_shard": "locales/zh-CN/records/b58309f9af774eff90ce0b06d98ecc067ca16a5eebdfc56de3cb80157ba4a464.json",
+      "runtime_sha256": "b58309f9af774eff90ce0b06d98ecc067ca16a5eebdfc56de3cb80157ba4a464",
+      "body_blocks": 12,
+      "anchors": 10,
+      "code_literals": 0,
+      "contextual_check": "UAI-1 envelope, trust and evidence next to MCP/A2A, not replacement or implemented adapters.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "公开信封",
+          "after": "公开消息封装",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-governance-and-validator-workflow-clarity-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "8d4d92087dfb7c839fd7298acb94db28a32e62540b2390f3bc891363960376ca",
+      "source_body_sha256": "9886e7951ea0444ed9597b03bb1ea38361f8171d74346729c3fa5ea3dfb45486",
+      "prior_translated_body_sha256": "f0ceca0f30318c1e5367f3dba8cb603d727edb9c30927b5c395d213071cefada",
+      "prior_runtime_sha256": "9646896deee6c55b0531af0163933ce9dace61665a29cce51c3a7fb67725d593",
+      "reviewed_record_sha256": "0c264e21316ec5268c043345ff5964727a43c5dcafacd5f85ab08fd2209dead8",
+      "reviewed_title": "UAIX 治理与验证器工作流程说明更新",
+      "reviewed_excerpt": "UAIX 明确了公开治理交接、贡献者背景和验证器工作流程，使关乎信任的运行层更易使用。",
+      "reviewed_body_sha256": "f0ceca0f30318c1e5367f3dba8cb603d727edb9c30927b5c395d213071cefada",
+      "runtime_shard": "locales/zh-CN/records/9646896deee6c55b0531af0163933ce9dace61665a29cce51c3a7fb67725d593.json",
+      "runtime_sha256": "9646896deee6c55b0531af0163933ce9dace61665a29cce51c3a7fb67725d593",
+      "body_blocks": 13,
+      "anchors": 11,
+      "code_literals": 1,
+      "contextual_check": "Human validator versus machine JSON POST, governance and contributor boundaries.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-implementer-workflow-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "15e95003ebe856148788b8507d3ef6e0ade941859d6eee983353d3f284c35f48",
+      "source_body_sha256": "2f1c60cab5791230e1421cd041b5665619187198fa9e8e442461469ff8662dff",
+      "prior_translated_body_sha256": "f1374c9652787ef29615b0f020320e62d60f81fbdfdf4bbce35aebe4663756b6",
+      "prior_runtime_sha256": "e376373cb5c68e220daaf0b6bc55d5e8397f587a5c2e5efff72cc30be673bb2f",
+      "reviewed_record_sha256": "3f87273306ae4fb166f0e061d4e4a4b1ad76e0ab53b5e9f63f2259ea692b11a7",
+      "reviewed_title": "UAIX 实施者工作流程更新",
+      "reviewed_excerpt": "UAIX 强化了从 UAI-1 入门到模式、注册表、示例、验证及实施发布说明的公开路径。",
+      "reviewed_body_sha256": "f1374c9652787ef29615b0f020320e62d60f81fbdfdf4bbce35aebe4663756b6",
+      "runtime_shard": "locales/zh-CN/records/e376373cb5c68e220daaf0b6bc55d5e8397f587a5c2e5efff72cc30be673bb2f.json",
+      "runtime_sha256": "e376373cb5c68e220daaf0b6bc55d5e8397f587a5c2e5efff72cc30be673bb2f",
+      "body_blocks": 15,
+      "anchors": 22,
+      "code_literals": 0,
+      "contextual_check": "Implementation workflow and exact non-change to routes/API, WordPress/.NET tracks.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-protocol-contract-and-field-registry-release",
+      "locale": "zh-CN",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "d6835c8b616b054266ca14574a2f87ee5dcb104d8f7df35d2738728f842fc03b",
+      "source_body_sha256": "5dcb77e4a8f4cc5b5fd00459deec9c88ad3550cc4029f63974cdbe8f0e9fd414",
+      "prior_translated_body_sha256": "a18aa6f6cc714e51e1c79bdab20fa569a2bb453e55ae8e6efc383cb271bc50bb",
+      "prior_runtime_sha256": "70b65f30b389b6240672066c377ee87de148139b8d567e4b5d4e6a007746190e",
+      "reviewed_record_sha256": "58bb972f8c24e38a287b34ea355d008e23e985aebd9db2b88da3c31b1cbc20af",
+      "reviewed_title": "UAIX 发布协议契约和字段注册表",
+      "reviewed_excerpt": "UAIX 扩展了 UAI-1，使其成为更丰富的公开交换契约，包含字段注册表、异步任务状态支持及更充分的验证器支持协议指引。",
+      "reviewed_body_sha256": "407d7542a1a93605a5abced0e19534587a3e8290af5cc120f4f56a72b3b61ffc",
+      "runtime_shard": "locales/zh-CN/records/fa94b0947f35b4a3c90861560da990218aa9a23e7c7ee2585a8855ac3a59c9e4.json",
+      "runtime_sha256": "fa94b0947f35b4a3c90861560da990218aa9a23e7c7ee2585a8855ac3a59c9e4",
+      "body_blocks": 13,
+      "anchors": 15,
+      "code_literals": 1,
+      "contextual_check": "Six historical profiles, async task status and canonical field order; no current profile-count assertion.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "共享信封",
+          "after": "共享消息封装",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "通用信封",
+          "after": "通用消息封装",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "新的信封",
+          "after": "新的消息封装",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-technical-record-map-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "c4c5dc2d5e639c45e1a057cabd6ceb4720403e8ad7cfe9019b2dc0a9426d986d",
+      "source_body_sha256": "917dab389e9f3fddce604348cb55e9718019fa4e9ec6f1ba445dcbf831601f5d",
+      "prior_translated_body_sha256": "9cee0f24a8458f4ab0746f3984c440bd13f703eaf6ac7f371d196c58b9e69a3b",
+      "prior_runtime_sha256": "8dab0c026a757682996ae1e57e059ed09aa74ac612d0d3812a25ea8db4d56e80",
+      "reviewed_record_sha256": "5f4418361bb894f442b52ff4b5cf5b98b35c6a954917daa77a2d0ccbba49c042",
+      "reviewed_title": "UAIX 技术记录导航更新",
+      "reviewed_excerpt": "UAIX 明确了当前已发布消息配置规范系列如何贯穿 UAI-1、模式、注册表条目、示例、验证器输出和实施证据。",
+      "reviewed_body_sha256": "0dc6762d035a2575ddb03c6c68f13614fd6047ff76cca9c6dd6dd145d41d6fce",
+      "runtime_shard": "locales/zh-CN/records/9754a914014f0cf0b73dc822a8359bb4d76cd87bb3cf2a311ecf9cdd200b589c.json",
+      "runtime_sha256": "9754a914014f0cf0b73dc822a8359bb4d76cd87bb3cf2a311ecf9cdd200b589c",
+      "body_blocks": 12,
+      "anchors": 14,
+      "code_literals": 0,
+      "contextual_check": "Profile family and normative-to-schema-to-evidence path; no invented SDKs.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "规范性信封",
+          "after": "规范性消息封装",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-terminology-and-track-alignment-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "d3bdf0f4dca00bc74d7d3685868662bef46a047021f92f7acd810ab3c36f1191",
+      "source_body_sha256": "c3dfbc3776d13f36f8211ece41bf4f79e353d83f47893e080f404641ab61210e",
+      "prior_translated_body_sha256": "981b4a077124f475ee46019be7b43b82c59c54a71f905e31b92849b60bb11d47",
+      "prior_runtime_sha256": "90b0ecd6012bfe58fb41a3795b3b01b5b1eb90b8823ea6d2e83e14b91b84b418",
+      "reviewed_record_sha256": "d247b595aadb4029d4c4edcb8c24b8b59d048563c68136f4cb434d883c929664",
+      "reviewed_title": "UAIX 术语与实施路线统一更新",
+      "reviewed_excerpt": "UAIX 围绕当前 UAI、UAI-1 和实施路线命名模型统一了公开网站，使页面更清晰地呈现为标准记录。",
+      "reviewed_body_sha256": "981b4a077124f475ee46019be7b43b82c59c54a71f905e31b92849b60bb11d47",
+      "runtime_shard": "locales/zh-CN/records/90b0ecd6012bfe58fb41a3795b3b01b5b1eb90b8823ea6d2e83e14b91b84b418.json",
+      "runtime_sha256": "90b0ecd6012bfe58fb41a3795b3b01b5b1eb90b8823ea6d2e83e14b91b84b418",
+      "body_blocks": 14,
+      "anchors": 10,
+      "code_literals": 0,
+      "contextual_check": "UAIX/UAI/UAI-1 naming, implementation track identity and no runtime/schema change.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-adoption-kit-route-and-page-release",
+      "locale": "fr-FR",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "7b0a3293b3e39ce771fb0c29174aea6074cc25a0612f2d85ee250b4f484d3ccd",
+      "source_body_sha256": "eef646b82bb499069c9f1d13353502df0d2c5356ac781a8757e9020a378ab33f",
+      "prior_translated_body_sha256": "356084fa99d37da792c48017fcf730ae61cb6caedf367a2ed8db152c169d773f",
+      "prior_runtime_sha256": "90df953075d8026d8c6f2368ab99999e2a9522e12cd6a34a1ac6e65a5b50a110",
+      "reviewed_record_sha256": "d6b62da59fe6c24135be359710426f52c94c9b4e6f4978f1a7079c990a06b458",
+      "reviewed_title": "UAIX : publication de la page et de la route du kit d’adoption",
+      "reviewed_excerpt": "UAIX publie une page dédiée au kit d’adoption et une route lisible par machine pour commencer une première validation à partir d’un ensemble public réutilisable.",
+      "reviewed_body_sha256": "356084fa99d37da792c48017fcf730ae61cb6caedf367a2ed8db152c169d773f",
+      "runtime_shard": "locales/fr-FR/records/90df953075d8026d8c6f2368ab99999e2a9522e12cd6a34a1ac6e65a5b50a110.json",
+      "runtime_sha256": "90df953075d8026d8c6f2368ab99999e2a9522e12cd6a34a1ac6e65a5b50a110",
+      "body_blocks": 12,
+      "anchors": 13,
+      "code_literals": 1,
+      "contextual_check": "Historical adoption-kit REST path and nested code preserved; support distinct from compatibility.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-conformance-fixture-pack-release",
+      "locale": "fr-FR",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "d89405164f77c7f5bdd82bb28fa002ac02d385123cd0f1a7e4c600b101e6d4d1",
+      "source_body_sha256": "e7a383ba31259dfe6a4893978912f2af79e939af43ec8c28db71d95e21652014",
+      "prior_translated_body_sha256": "a4ea35b69a8cfb2a07359630b0255dd1f84fafe605896e8ab6edf0d08bd2cba7",
+      "prior_runtime_sha256": "180a7ee678aa0e44e3e1a4efe81940a425f9ae66f3e10420f7a620ddc13ec50d",
+      "reviewed_record_sha256": "defd2a6274e67bf942ae8fbba844f320fdc040ade4b13b413c11ca38c55ac279",
+      "reviewed_title": "UAIX : publication du jeu de tests de conformité",
+      "reviewed_excerpt": "UAIX publie des cas de test de conformité positifs et négatifs réutilisables dans le kit d’adoption et le dossier de conformité pour les vérifications de non-régression lors de la revue de lancement.",
+      "reviewed_body_sha256": "e7b6a56bc6d8b0bddabe6e1874db32d57402f8cecb885e98e7b29fdb05aef690",
+      "runtime_shard": "locales/fr-FR/records/29df7851a6ce867e690751b217f7fa019dfc4c08ffc775553add5b88505ef2b7.json",
+      "runtime_sha256": "29df7851a6ce867e690751b217f7fa019dfc4c08ffc775553add5b88505ef2b7",
+      "body_blocks": 13,
+      "anchors": 6,
+      "code_literals": 0,
+      "contextual_check": "Positive and negative fixture kinds and future alias/binary status; historical production-check description only.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "que UAIX",
+          "after": "qu’UAIX",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-developer-onramp-and-protocol-fit-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "7c6a576c84dcb81db3504f244caed2085f43d3a44db2911ce7a75adbb7a03c1a",
+      "source_body_sha256": "6e269121171115c0cd9f5c63f9b07ba407b7ae49b41d1fbf5e68b00990460672",
+      "prior_translated_body_sha256": "5f593a532e97a9c72fe949e220dbc146e368fcfb1ac0cba8fc2bb9c6fe382d08",
+      "prior_runtime_sha256": "b325e2c5b65f2184b85221e051ad3279fa1c6788a3ed38420912aa9e28331911",
+      "reviewed_record_sha256": "1e4c7c27c3e7ac0828dcd256102c6b22be3b33a5d40c1f353de1d644e7cffc9d",
+      "reviewed_title": "UAIX : mise à jour du parcours développeur et du positionnement des protocoles",
+      "reviewed_excerpt": "UAIX a clarifié l’introduction à UAI-1, précisé sa place aux côtés de MCP et d’A2A et indiqué plus directement ce qui est publié ou non à ce jour.",
+      "reviewed_body_sha256": "5f593a532e97a9c72fe949e220dbc146e368fcfb1ac0cba8fc2bb9c6fe382d08",
+      "runtime_shard": "locales/fr-FR/records/b325e2c5b65f2184b85221e051ad3279fa1c6788a3ed38420912aa9e28331911.json",
+      "runtime_sha256": "b325e2c5b65f2184b85221e051ad3279fa1c6788a3ed38420912aa9e28331911",
+      "body_blocks": 12,
+      "anchors": 10,
+      "code_literals": 0,
+      "contextual_check": "UAI-1 envelope, trust and evidence next to MCP/A2A, not replacement or implemented adapters.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-governance-and-validator-workflow-clarity-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "8d4d92087dfb7c839fd7298acb94db28a32e62540b2390f3bc891363960376ca",
+      "source_body_sha256": "9886e7951ea0444ed9597b03bb1ea38361f8171d74346729c3fa5ea3dfb45486",
+      "prior_translated_body_sha256": "cd231071dcf15d948bdd737f707439f4f8bf738c0aba3f4da83de1efd8997218",
+      "prior_runtime_sha256": "e91ba01bf4911d679c268b46c0fd06694f2496d51b0030a045f1afc9338fe982",
+      "reviewed_record_sha256": "60cae4f344cebcc8f0222930c9476dcebb0f762442b4c8e03c597dc439bba83d",
+      "reviewed_title": "UAIX : clarification de la gouvernance et du parcours de validation",
+      "reviewed_excerpt": "UAIX a précisé la transmission des informations de gouvernance, le contexte des contributeurs et le parcours de validation publics pour faciliter l’utilisation de la couche opérationnelle essentielle à la confiance.",
+      "reviewed_body_sha256": "97a5a56baf460fd6c6f2603dec5e0037d14ad8c68d6efd7daaf3fe4af4bed4c2",
+      "runtime_shard": "locales/fr-FR/records/035126abada50547665a98b91b2da4ffabe79787ea65af361d2e0be316e2de0f.json",
+      "runtime_sha256": "035126abada50547665a98b91b2da4ffabe79787ea65af361d2e0be316e2de0f",
+      "body_blocks": 13,
+      "anchors": 11,
+      "code_literals": 1,
+      "contextual_check": "Human validator versus machine JSON POST, governance and contributor boundaries.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "que UAIX",
+          "after": "qu’UAIX",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-implementer-workflow-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "15e95003ebe856148788b8507d3ef6e0ade941859d6eee983353d3f284c35f48",
+      "source_body_sha256": "2f1c60cab5791230e1421cd041b5665619187198fa9e8e442461469ff8662dff",
+      "prior_translated_body_sha256": "7b57f4f002e142ae9c3999c79a7eefd7931bb6b3c299f63c2f0654646fd067f1",
+      "prior_runtime_sha256": "3754214fc506da2e487b2c89281a82a22f03c64d0a792a978e403021c08cba83",
+      "reviewed_record_sha256": "cb92ddb304d1dd27f42884c5e2cd030fa7660b53f31fd1121b2be0c8dd38e495",
+      "reviewed_title": "UAIX : mise à jour du parcours d’implémentation",
+      "reviewed_excerpt": "UAIX a renforcé le parcours public depuis la découverte d’UAI-1 jusqu’aux schémas, au registre, aux exemples, à la validation et aux notes de publication des implémentations.",
+      "reviewed_body_sha256": "7b57f4f002e142ae9c3999c79a7eefd7931bb6b3c299f63c2f0654646fd067f1",
+      "runtime_shard": "locales/fr-FR/records/3754214fc506da2e487b2c89281a82a22f03c64d0a792a978e403021c08cba83.json",
+      "runtime_sha256": "3754214fc506da2e487b2c89281a82a22f03c64d0a792a978e403021c08cba83",
+      "body_blocks": 15,
+      "anchors": 22,
+      "code_literals": 0,
+      "contextual_check": "Implementation workflow and exact non-change to routes/API, WordPress/.NET tracks.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-protocol-contract-and-field-registry-release",
+      "locale": "fr-FR",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "d6835c8b616b054266ca14574a2f87ee5dcb104d8f7df35d2738728f842fc03b",
+      "source_body_sha256": "5dcb77e4a8f4cc5b5fd00459deec9c88ad3550cc4029f63974cdbe8f0e9fd414",
+      "prior_translated_body_sha256": "88f7d4493c31a754a3c47f5bb63d99fab167d59ec5b9d5af2ef1b9db527526e6",
+      "prior_runtime_sha256": "ad9336ae978b351790a83440149628755156a513c5323591b06eb7ae5fa6b660",
+      "reviewed_record_sha256": "25ff8a986b68fe61e4c2942366e6cf484b691ff962c0d5e819977eb5b5a884ec",
+      "reviewed_title": "UAIX : publication du contrat de protocole et du registre des champs",
+      "reviewed_excerpt": "UAIX a enrichi UAI-1 pour en faire un contrat d’échange public plus complet, avec un registre des champs, la prise en compte des états de tâches asynchrones et des indications de protocole mieux étayées par le validateur.",
+      "reviewed_body_sha256": "88f7d4493c31a754a3c47f5bb63d99fab167d59ec5b9d5af2ef1b9db527526e6",
+      "runtime_shard": "locales/fr-FR/records/ad9336ae978b351790a83440149628755156a513c5323591b06eb7ae5fa6b660.json",
+      "runtime_sha256": "ad9336ae978b351790a83440149628755156a513c5323591b06eb7ae5fa6b660",
+      "body_blocks": 13,
+      "anchors": 15,
+      "code_literals": 1,
+      "contextual_check": "Six historical profiles, async task status and canonical field order; no current profile-count assertion.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-technical-record-map-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "c4c5dc2d5e639c45e1a057cabd6ceb4720403e8ad7cfe9019b2dc0a9426d986d",
+      "source_body_sha256": "917dab389e9f3fddce604348cb55e9718019fa4e9ec6f1ba445dcbf831601f5d",
+      "prior_translated_body_sha256": "737756c929d4f353f15fbe11849a997abd0ad4178479a829ccae91619732eaa1",
+      "prior_runtime_sha256": "2842a967e76d358722a307ce02cb9d2dc6a38323d79708f1ac1d61bdd1caf678",
+      "reviewed_record_sha256": "7fb58986e9106075834695f511b9cc0fd9a42c7a4baf67ee902aefe55641ae2c",
+      "reviewed_title": "UAIX : mise à jour du parcours des références techniques",
+      "reviewed_excerpt": "UAIX a précisé comment la famille de profils actuellement publiée se retrouve dans UAI-1, les schémas, les entrées du registre, les exemples, les résultats du validateur et les preuves d’implémentation.",
+      "reviewed_body_sha256": "737756c929d4f353f15fbe11849a997abd0ad4178479a829ccae91619732eaa1",
+      "runtime_shard": "locales/fr-FR/records/2842a967e76d358722a307ce02cb9d2dc6a38323d79708f1ac1d61bdd1caf678.json",
+      "runtime_sha256": "2842a967e76d358722a307ce02cb9d2dc6a38323d79708f1ac1d61bdd1caf678",
+      "body_blocks": 12,
+      "anchors": 14,
+      "code_literals": 0,
+      "contextual_check": "Profile family and normative-to-schema-to-evidence path; no invented SDKs.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-terminology-and-track-alignment-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "d3bdf0f4dca00bc74d7d3685868662bef46a047021f92f7acd810ab3c36f1191",
+      "source_body_sha256": "c3dfbc3776d13f36f8211ece41bf4f79e353d83f47893e080f404641ab61210e",
+      "prior_translated_body_sha256": "abed1e30903520ca3c4bf32419420457c0dd212430d84b81e429a2d33c2fb9a9",
+      "prior_runtime_sha256": "876d3071f31b38f07d7a6390bd7b9437cf0b9c69858a6b5c5b39fa9e2a97655d",
+      "reviewed_record_sha256": "361f2e3438784bad6032310d8a0e60daa63b8eb5691a1e7f3ec7e3970059d596",
+      "reviewed_title": "UAIX : harmonisation de la terminologie et des filières d’implémentation",
+      "reviewed_excerpt": "UAIX a harmonisé le site public autour du modèle de dénomination actuel d’UAI, d’UAI-1 et des filières d’implémentation afin que les pages se lisent plus clairement comme des publications de référence du standard.",
+      "reviewed_body_sha256": "abed1e30903520ca3c4bf32419420457c0dd212430d84b81e429a2d33c2fb9a9",
+      "runtime_shard": "locales/fr-FR/records/876d3071f31b38f07d7a6390bd7b9437cf0b9c69858a6b5c5b39fa9e2a97655d.json",
+      "runtime_sha256": "876d3071f31b38f07d7a6390bd7b9437cf0b9c69858a6b5c5b39fa9e2a97655d",
+      "body_blocks": 14,
+      "anchors": 10,
+      "code_literals": 0,
+      "contextual_check": "UAIX/UAI/UAI-1 naming, implementation track identity and no runtime/schema change.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-adoption-kit-route-and-page-release",
+      "locale": "es-ES",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "7b0a3293b3e39ce771fb0c29174aea6074cc25a0612f2d85ee250b4f484d3ccd",
+      "source_body_sha256": "eef646b82bb499069c9f1d13353502df0d2c5356ac781a8757e9020a378ab33f",
+      "prior_translated_body_sha256": "b4e5b8e85e2ad04f25dd133e69f290916f56fd089d06518ddcfe3273255e0d43",
+      "prior_runtime_sha256": "048e21063c878a10776fdb6e64fb0e3e043704976d0b3ee277e9edc55c09717a",
+      "reviewed_record_sha256": "6f5f27891fbcbf337b3c1a0f61debee19f5127b53e01b8012d658077b8b8b41f",
+      "reviewed_title": "UAIX: publicación de la página y la ruta del kit de adopción",
+      "reviewed_excerpt": "UAIX publica una página dedicada al kit de adopción y una ruta legible por máquina para iniciar una primera validación a partir de un conjunto público reutilizable.",
+      "reviewed_body_sha256": "a3c84c11ee5a38439495df29c42e94891703ec5845827f49d2863578f36047a1",
+      "runtime_shard": "locales/es-ES/records/4a7c4cb417a5375b5d47ca6e46f07b5ccdb9587d6dec53e08d0af993caf81702.json",
+      "runtime_sha256": "4a7c4cb417a5375b5d47ca6e46f07b5ccdb9587d6dec53e08d0af993caf81702",
+      "body_blocks": 12,
+      "anchors": 13,
+      "code_literals": 1,
+      "contextual_check": "Historical adoption-kit REST path and nested code preserved; support distinct from compatibility.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "declaración de compatibilidad admitida",
+          "after": "declaración sobre el alcance del soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "sin exagerar la compatibilidad de los entornos de ejecución",
+          "after": "sin exagerar el soporte para los entornos de ejecución",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-conformance-fixture-pack-release",
+      "locale": "es-ES",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "d89405164f77c7f5bdd82bb28fa002ac02d385123cd0f1a7e4c600b101e6d4d1",
+      "source_body_sha256": "e7a383ba31259dfe6a4893978912f2af79e939af43ec8c28db71d95e21652014",
+      "prior_translated_body_sha256": "f794ae2b2d985d311c4fafbe66dc538c0c7133d1e2e8572442c29322ab47cf4b",
+      "prior_runtime_sha256": "dac7cdecc0dfa18a35cf4759c60cf186d856b138f09e905a75aac3cf9ea2e4a2",
+      "reviewed_record_sha256": "e934de0843956e22175e7c31492aef1d0ae983e454d4c870a8d0ed946829ddee",
+      "reviewed_title": "UAIX: publicación del conjunto de pruebas de conformidad",
+      "reviewed_excerpt": "UAIX publica casos de prueba de conformidad positivos y negativos reutilizables en el kit de adopción y el paquete de conformidad para las comprobaciones de regresión de la revisión de lanzamiento.",
+      "reviewed_body_sha256": "b9647a6caff656ab1cbbaa4b20c0ce41f8dca55aafe1996d03cb04cb2a771d58",
+      "runtime_shard": "locales/es-ES/records/17b703fc6492f1cee1ef7913912d2e87f4702d00f3d87a619c850ba2d4651a9e.json",
+      "runtime_sha256": "17b703fc6492f1cee1ef7913912d2e87f4702d00f3d87a619c850ba2d4651a9e",
+      "body_blocks": 13,
+      "anchors": 6,
+      "code_literals": 0,
+      "contextual_check": "Positive and negative fixture kinds and future alias/binary status; historical production-check description only.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "declaraciones de compatibilidad admitida",
+          "after": "declaraciones sobre el alcance del soporte",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-developer-onramp-and-protocol-fit-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "7c6a576c84dcb81db3504f244caed2085f43d3a44db2911ce7a75adbb7a03c1a",
+      "source_body_sha256": "6e269121171115c0cd9f5c63f9b07ba407b7ae49b41d1fbf5e68b00990460672",
+      "prior_translated_body_sha256": "176cede2e40b1d57a924edd3f65d96bdab995bb57b71679cf1b7adc8e079fbea",
+      "prior_runtime_sha256": "4bc4422d6ad62f966bccfbb5dff1c88ee345bf91aa9812329d40aad99748e697",
+      "reviewed_record_sha256": "8a6038de1bec71d4cf78f2f07d0ebfe0df23c338cf91bedd866f69d9fab0bfcf",
+      "reviewed_title": "UAIX: actualización de la iniciación de desarrolladores y del encaje entre protocolos",
+      "reviewed_excerpt": "UAIX ha aclarado la introducción a UAI-1, precisado su relación con MCP y A2A e indicado de forma más directa qué se ha publicado y qué no a día de hoy.",
+      "reviewed_body_sha256": "7892b4c0f86c4010136804392e3f733de4105979e41ccd6d4d83de47e9e223c5",
+      "runtime_shard": "locales/es-ES/records/7de57200133cabe9e2099100aae979acf94e87da326f1463405ca798fb2db2ac.json",
+      "runtime_sha256": "7de57200133cabe9e2099100aae979acf94e87da326f1463405ca798fb2db2ac",
+      "body_blocks": 12,
+      "anchors": 10,
+      "code_literals": 0,
+      "contextual_check": "UAI-1 envelope, trust and evidence next to MCP/A2A, not replacement or implemented adapters.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "como compatible públicamente",
+          "after": "como parte del soporte público",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-governance-and-validator-workflow-clarity-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "8d4d92087dfb7c839fd7298acb94db28a32e62540b2390f3bc891363960376ca",
+      "source_body_sha256": "9886e7951ea0444ed9597b03bb1ea38361f8171d74346729c3fa5ea3dfb45486",
+      "prior_translated_body_sha256": "776389973ec089f83ffdca1c04cacbfb1e07541f4b2dae1099dc94a9ad908800",
+      "prior_runtime_sha256": "3f0c68cae590abe96d4191c1127877ebb4bc6ec92e99610fa291fd4b0ef753df",
+      "reviewed_record_sha256": "6f52f519756f0dfaf1e3089d4212e09caee2c3fb305f4492f31cde17660b9ee3",
+      "reviewed_title": "UAIX: aclaración de la gobernanza y del flujo de trabajo del validador",
+      "reviewed_excerpt": "UAIX ha aclarado la transmisión pública de información de gobernanza, el contexto de los colaboradores y el flujo de validación para facilitar el uso de la capa operativa esencial para la confianza.",
+      "reviewed_body_sha256": "776389973ec089f83ffdca1c04cacbfb1e07541f4b2dae1099dc94a9ad908800",
+      "runtime_shard": "locales/es-ES/records/3f0c68cae590abe96d4191c1127877ebb4bc6ec92e99610fa291fd4b0ef753df.json",
+      "runtime_sha256": "3f0c68cae590abe96d4191c1127877ebb4bc6ec92e99610fa291fd4b0ef753df",
+      "body_blocks": 13,
+      "anchors": 11,
+      "code_literals": 1,
+      "contextual_check": "Human validator versus machine JSON POST, governance and contributor boundaries.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-implementer-workflow-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "15e95003ebe856148788b8507d3ef6e0ade941859d6eee983353d3f284c35f48",
+      "source_body_sha256": "2f1c60cab5791230e1421cd041b5665619187198fa9e8e442461469ff8662dff",
+      "prior_translated_body_sha256": "6707b16d39b3f7db2913a2ab510ae95c77c39219712b0b3517b7e2c3c2f2dbb1",
+      "prior_runtime_sha256": "9034260ae42177fe6c1fe2bd4fd09d2916582a75cdbae7b90c43ec585dea8111",
+      "reviewed_record_sha256": "a672cb36271f8fd22856daf442fa451bceb25e0e326ce9a7db11ac4455da5419",
+      "reviewed_title": "UAIX: actualización del flujo de trabajo de implementación",
+      "reviewed_excerpt": "UAIX ha reforzado el recorrido público desde la introducción a UAI-1 hasta los esquemas, el registro, los ejemplos, la validación y las notas de publicación de implementaciones.",
+      "reviewed_body_sha256": "6707b16d39b3f7db2913a2ab510ae95c77c39219712b0b3517b7e2c3c2f2dbb1",
+      "runtime_shard": "locales/es-ES/records/9034260ae42177fe6c1fe2bd4fd09d2916582a75cdbae7b90c43ec585dea8111.json",
+      "runtime_sha256": "9034260ae42177fe6c1fe2bd4fd09d2916582a75cdbae7b90c43ec585dea8111",
+      "body_blocks": 15,
+      "anchors": 22,
+      "code_literals": 0,
+      "contextual_check": "Implementation workflow and exact non-change to routes/API, WordPress/.NET tracks.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-protocol-contract-and-field-registry-release",
+      "locale": "es-ES",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "d6835c8b616b054266ca14574a2f87ee5dcb104d8f7df35d2738728f842fc03b",
+      "source_body_sha256": "5dcb77e4a8f4cc5b5fd00459deec9c88ad3550cc4029f63974cdbe8f0e9fd414",
+      "prior_translated_body_sha256": "6969dc6d5528d5ae55bba92c7191aed137be11c6bcf07b911326e95390ff823b",
+      "prior_runtime_sha256": "f43a7164e2ab5efb3e46345f5d28c6ef5e8ba61bbd03b54a48107d7498b069a8",
+      "reviewed_record_sha256": "501fcd4109508217af68265c0dc6793e9cebe7f2c737eeb7cec0535c68b4375f",
+      "reviewed_title": "UAIX: publicación del contrato de protocolo y del registro de campos",
+      "reviewed_excerpt": "UAIX amplió UAI-1 hasta convertirlo en un contrato público de intercambio más completo, con un registro de campos, cobertura de estados de tareas asíncronas y orientaciones de protocolo mejor respaldadas por el validador.",
+      "reviewed_body_sha256": "aa41adfe4c1b39818ac6bb419015c1fa34900cc1f4de788192eddc18dac1b7fd",
+      "runtime_shard": "locales/es-ES/records/8b09074f46fa2ca3b403f40fb3cce6a6b1db8cf4f6922f134ef17620835a3c75.json",
+      "runtime_sha256": "8b09074f46fa2ca3b403f40fb3cce6a6b1db8cf4f6922f134ef17620835a3c75",
+      "body_blocks": 13,
+      "anchors": 15,
+      "code_literals": 1,
+      "contextual_check": "Six historical profiles, async task status and canonical field order; no current profile-count assertion.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "declaración de compatibilidad admitida",
+          "after": "declaración sobre el alcance del soporte",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-technical-record-map-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "c4c5dc2d5e639c45e1a057cabd6ceb4720403e8ad7cfe9019b2dc0a9426d986d",
+      "source_body_sha256": "917dab389e9f3fddce604348cb55e9718019fa4e9ec6f1ba445dcbf831601f5d",
+      "prior_translated_body_sha256": "e3c871f2c281dc8cafdb04bf7319b1ebc0c8b04e37e06b03801980ad17be36ff",
+      "prior_runtime_sha256": "8f15e1aa55fce15bd23ddc015fe6628c47567a9bc15486324109b5ee1ff9620b",
+      "reviewed_record_sha256": "7203a2f635182dbd174102469dafd43dca297b5f39e404e6e85a1084a5a3a252",
+      "reviewed_title": "UAIX: actualización del mapa de registros técnicos",
+      "reviewed_excerpt": "UAIX ha aclarado cómo se refleja la familia de perfiles publicada actualmente en UAI-1, los esquemas, las entradas del registro, los ejemplos, los resultados del validador y las evidencias de implementación.",
+      "reviewed_body_sha256": "e3c871f2c281dc8cafdb04bf7319b1ebc0c8b04e37e06b03801980ad17be36ff",
+      "runtime_shard": "locales/es-ES/records/8f15e1aa55fce15bd23ddc015fe6628c47567a9bc15486324109b5ee1ff9620b.json",
+      "runtime_sha256": "8f15e1aa55fce15bd23ddc015fe6628c47567a9bc15486324109b5ee1ff9620b",
+      "body_blocks": 12,
+      "anchors": 14,
+      "code_literals": 0,
+      "contextual_check": "Profile family and normative-to-schema-to-evidence path; no invented SDKs.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-terminology-and-track-alignment-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.29",
+      "source_record_sha256": "d3bdf0f4dca00bc74d7d3685868662bef46a047021f92f7acd810ab3c36f1191",
+      "source_body_sha256": "c3dfbc3776d13f36f8211ece41bf4f79e353d83f47893e080f404641ab61210e",
+      "prior_translated_body_sha256": "c36de7b8a4f7a51478e87a60561cf40330596c808b473595c65f0ba6ec768a2a",
+      "prior_runtime_sha256": "4066d8b156516474a78935152ad6878975762100318afa0aadcaeb06081c2824",
+      "reviewed_record_sha256": "4e97c212a8ba6b4c174329bc3a420ff283508652486180aa06557cff54a65719",
+      "reviewed_title": "UAIX: armonización de la terminología y las líneas de implementación",
+      "reviewed_excerpt": "UAIX ha armonizado el sitio público en torno al modelo de denominación actual de UAI, UAI-1 y las líneas de implementación para que las páginas se lean con mayor claridad como registros del estándar.",
+      "reviewed_body_sha256": "c36de7b8a4f7a51478e87a60561cf40330596c808b473595c65f0ba6ec768a2a",
+      "runtime_shard": "locales/es-ES/records/4066d8b156516474a78935152ad6878975762100318afa0aadcaeb06081c2824.json",
+      "runtime_sha256": "4066d8b156516474a78935152ad6878975762100318afa0aadcaeb06081c2824",
+      "body_blocks": 14,
+      "anchors": 10,
+      "code_literals": 0,
+      "contextual_check": "UAIX/UAI/UAI-1 naming, implementation track identity and no runtime/schema change.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-agent-communication-operating-model-release",
+      "locale": "zh-CN",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "700e793527bba2d3e4553138bc881e7bbc67eee43a4adb8bd7e2e24771ae5c76",
+      "source_body_sha256": "894dc6d361d0800986fe5328bf15d5289d0c16c3215f124cbd8180126ab1f80b",
+      "prior_translated_body_sha256": "5519e454ac0a9393f44a35776d31afc5f2093b61e44ce340eebf9921446c6f1b",
+      "prior_runtime_sha256": "1cd1b4af28dd47600a36c325d1317d871c62131cfd74e379b8acbb4eac00bd82",
+      "reviewed_record_sha256": "ba3a8f814281398cd86f9abe8bb7514d5cb3204fc3ad5aa73cdb5a1b7b22bca7",
+      "reviewed_title": "UAIX 智能体通信运行模型发布",
+      "reviewed_excerpt": "UAIX 发布了智能体通信运行模型，包含八种智能体通信配置规范、模式、测试样例、验证器策略检查、一致性测试案例及向导输出边界。",
+      "reviewed_body_sha256": "d880e18b77c7a2152bc4e845966f270e73f272f218da1fd4a61e40c93e92e1cd",
+      "runtime_shard": "locales/zh-CN/records/6a7723ac0d1b5c80c6185ba6545288bd64cd80c4f48fcadc6bd446fa5b25a9a8.json",
+      "runtime_sha256": "6a7723ac0d1b5c80c6185ba6545288bd64cd80c4f48fcadc6bd446fa5b25a9a8",
+      "body_blocks": 12,
+      "anchors": 7,
+      "code_literals": 1,
+      "contextual_check": "Eight historical profiles and portable files, not hosted messaging or orchestration; external consumer boundaries.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "规范消息信封",
+          "after": "规范消息封装",
+          "occurrences": 2
+        },
+        {
+          "field": "content",
+          "before": "认证权威",
+          "after": "认证机构",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-api-reference-conformance-pack-and-policy-surface-release",
+      "locale": "zh-CN",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "a85300dada8f3b1b508095417243a695df8570491d4405c35568d62ab611907d",
+      "source_body_sha256": "692fb4ac188bc41e6230c3cd8f23ebf482f6a17bc3f45aa4329a09d55bfcee78",
+      "prior_translated_body_sha256": "20382f0d33fc1c6d1168b22997c8a4624cc4121bf71202615861aa5ca9208d40",
+      "prior_runtime_sha256": "5f41cfab5e5a2c641a3b338e1882796cd8414d90dba209680fdfcca0e867e5f8",
+      "reviewed_record_sha256": "cbbb7344d218a764e8405e2e9baff005b681d824696cd8faa518b9890efa6b67",
+      "reviewed_title": "UAIX API 参考、一致性测试包和策略页面发布",
+      "reviewed_excerpt": "UAIX 新增路由级 API 参考、可复用的一致性测试包，以及供上线前审查使用的专门策略与安全页面。",
+      "reviewed_body_sha256": "20382f0d33fc1c6d1168b22997c8a4624cc4121bf71202615861aa5ca9208d40",
+      "runtime_shard": "locales/zh-CN/records/5f41cfab5e5a2c641a3b338e1882796cd8414d90dba209680fdfcca0e867e5f8.json",
+      "runtime_sha256": "5f41cfab5e5a2c641a3b338e1882796cd8414d90dba209680fdfcca0e867e5f8",
+      "body_blocks": 13,
+      "anchors": 12,
+      "code_literals": 2,
+      "contextual_check": "Historical API routes and launch policy; no claim of present route availability or institutionalization.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-endpoint-and-package-surface-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "939dc543667e77d16c922b6ee68cd0708733f71298649a9cdad25e98ed57ac3d",
+      "source_body_sha256": "fbaba1bca5aa3df07102e74ac989daad8e35bd8e4c17d1d14770eca0b2234c05",
+      "prior_translated_body_sha256": "7ca2b0cf1997957118169f3fb45756c060940d5ee38e76e667cce86a456f1260",
+      "prior_runtime_sha256": "908f46a547e01959f1af6260fd897a097ace016db89ead4a0917fee917764aff",
+      "reviewed_record_sha256": "0d9978b4c727f9eb23e28b9a9ed16253c93824f3cee3791acc97627690d40962",
+      "reviewed_title": "UAIX 端点与软件包发布内容更新",
+      "reviewed_excerpt": "UAIX 在工具、验证器、实现及所有权记录中进一步明确了当前机器接口路由和 WordPress 软件包系列。",
+      "reviewed_body_sha256": "7ca2b0cf1997957118169f3fb45756c060940d5ee38e76e667cce86a456f1260",
+      "runtime_shard": "locales/zh-CN/records/908f46a547e01959f1af6260fd897a097ace016db89ead4a0917fee917764aff.json",
+      "runtime_sha256": "908f46a547e01959f1af6260fd897a097ace016db89ead4a0917fee917764aff",
+      "body_blocks": 12,
+      "anchors": 24,
+      "code_literals": 15,
+      "contextual_check": "Historical REST routes and seven versioned WordPress ZIP names; no implied current SDK.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-policy-and-trust-surface-posture-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "a391b75b9c2a74f9f1a68fb452f933314342fbc475d9d307399375a4547ab5cb",
+      "source_body_sha256": "4c6abd34caf7206ed570a905d9e3f2519c701e36bbd627f6494391c9e706caaa",
+      "prior_translated_body_sha256": "0cc0d081cdd423f8eb05eb446ead8ba16e0a50f187d9bc93894d3e3906dd9092",
+      "prior_runtime_sha256": "707218f71d5ed3a2029785557e3cd537c6ad3f92ae7c06168ecf9512ca9b590d",
+      "reviewed_record_sha256": "753d8407ae2eee355e8abeb90a250c276f5ac2fb0091ec60d48b8a37d27a2da9",
+      "reviewed_title": "UAIX 策略与信任页面立场更新",
+      "reviewed_excerpt": "UAIX 明确了上线相关内容中有关隐私、无障碍和分析统计的当前公开立场。",
+      "reviewed_body_sha256": "0cc0d081cdd423f8eb05eb446ead8ba16e0a50f187d9bc93894d3e3906dd9092",
+      "runtime_shard": "locales/zh-CN/records/707218f71d5ed3a2029785557e3cd537c6ad3f92ae7c06168ecf9512ca9b590d.json",
+      "runtime_sha256": "707218f71d5ed3a2029785557e3cd537c6ad3f92ae7c06168ecf9512ca9b590d",
+      "body_blocks": 12,
+      "anchors": 9,
+      "code_literals": 0,
+      "contextual_check": "Project privacy, accessibility and analytics policy, not consent/certification program.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-public-security-header-and-trust-hardening-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "84504ccb2a3b0ce364ed9c644f4753fba341d2b8965cb9e151d01a08ca4c805f",
+      "source_body_sha256": "e9c5dd65d84ea0c6ce6a4113dcae21a6b59acd0f05eaa4851d0ce70cb7c4132f",
+      "prior_translated_body_sha256": "2c11c639ad5e33212836d02ba0433058344d36ff7d31f43af0ebe5d62e74b3e3",
+      "prior_runtime_sha256": "c1381bc7e265a4b56b33dd2e22371285b6be7bf61bd44139ead3b41b168954c9",
+      "reviewed_record_sha256": "e6afa771b69b16f086ddb0cd53c4f7e37d3dd39cdf820fcfccf8c229d80e8cfb",
+      "reviewed_title": "UAIX 公开安全响应头与信任加固更新",
+      "reviewed_excerpt": "UAIX 为公开 WordPress 响应增加了可见的安全响应头，并将其直接纳入策略和 API 审查内容。",
+      "reviewed_body_sha256": "2c11c639ad5e33212836d02ba0433058344d36ff7d31f43af0ebe5d62e74b3e3",
+      "runtime_shard": "locales/zh-CN/records/c1381bc7e265a4b56b33dd2e22371285b6be7bf61bd44139ead3b41b168954c9.json",
+      "runtime_sha256": "c1381bc7e265a4b56b33dd2e22371285b6be7bf61bd44139ead3b41b168954c9",
+      "body_blocks": 13,
+      "anchors": 9,
+      "code_literals": 5,
+      "contextual_check": "Exact HTTP headers including frame-ancestors, historical WordPress enforcement versus edge obligations.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-release-readiness-and-support-claim-guidance-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "c5b3957bd95161e2069f00ee0e14781a07009e67d44d1e21483283677dfffbc3",
+      "source_body_sha256": "15aa03e965e3c78850e3e563bc64d9b236bf29533ad2a1f356884aa7f2c1b505",
+      "prior_translated_body_sha256": "34cf0b8908bed25b03dead9e66ea4a5490e28b8e312c64a6744d6d55c1431327",
+      "prior_runtime_sha256": "80cb6c385ac26dd668a1104f584bd3ac9070d62a42112ab9cf6afafe22c946f4",
+      "reviewed_record_sha256": "c4801d680de79261105cebb1a26a65f4fe47ee409537ef28cd3c9a1731e47a0e",
+      "reviewed_title": "UAIX 发布就绪与支持声明指南更新",
+      "reviewed_excerpt": "UAIX 明确了验证器通过结果、发布就绪资料包及当前公开支持声明之间的区别。",
+      "reviewed_body_sha256": "e1d77d5541751a719d2393a3b4c17165eac26fcdbce01709f49e7215faac7b65",
+      "runtime_shard": "locales/zh-CN/records/17faac17ef8057232733d5c15411b74ef05a65bc6ff2b612edde16ebf6fe8884.json",
+      "runtime_sha256": "17faac17ef8057232733d5c15411b74ef05a65bc6ff2b612edde16ebf6fe8884",
+      "body_blocks": 13,
+      "anchors": 10,
+      "code_literals": 0,
+      "contextual_check": "Validation versus release-ready evidence versus supported implementation; support not blanket compatibility.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "公开实现轨道记录",
+          "after": "公开实施路线记录",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-standards-conformance-safety-update",
+      "locale": "zh-CN",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "34632c7ba5820c16183490364abdf3c8b6a99c26ea0f9dbc26fd0d59c7533cff",
+      "source_body_sha256": "b370c99c66d0ef6baa8c78dbd22245481f3b17d1e5f6c6ee034190c3e2b0c77f",
+      "prior_translated_body_sha256": "1d346282cadfdd52bd54fb9d0d1f8ef9943416e0d142476fe98ef5d049492160",
+      "prior_runtime_sha256": "9d101ac9b66eab569b0f8c2a9becd778cc830235d909e1ba5077253d13d1e4f5",
+      "reviewed_record_sha256": "63a293cd167640cf07730437ba9bd256c96838bf899ea6dd19bf15c6f46e3397",
+      "reviewed_title": "UAIX 标准、一致性与安全更新",
+      "reviewed_excerpt": "UAIX 围绕开放标准流程、验证器指南、可审计交换及明确反对隐蔽通信通道的立场，对公开 UAI 和 UAI-1 网站进行了统一调整。",
+      "reviewed_body_sha256": "a250d3cb8aef63f1828c06929bd8d3a177d2aabc42047b9f4391a61df6623ba6",
+      "runtime_shard": "locales/zh-CN/records/143621ec0aefeb946b25d4077c3b6b2069fd40e3181e86befe988c103a9a8c8b.json",
+      "runtime_sha256": "143621ec0aefeb946b25d4077c3b6b2069fd40e3181e86befe988c103a9a8c8b",
+      "body_blocks": 13,
+      "anchors": 13,
+      "code_literals": 0,
+      "contextual_check": "Declared semantics, auditable exchange and no covert channels; governance and future work scope.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "声明式机器通信",
+          "after": "明确声明的机器通信",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-transport-trust-and-conformance-surface-release",
+      "locale": "zh-CN",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "1e2d7366d5c97d8ff09ea40dae5393b77a0680cdbc75e9cf6d0c1307576f3934",
+      "source_body_sha256": "ab5a8a9afeea1ac3d1aca5e54d9f7ae535d7645c61c3fcf6d1430875f8d0185b",
+      "prior_translated_body_sha256": "d677871b9136f08fdcb87e0a275928b338e5a4c5c92de061b0a33bf96e18dbd7",
+      "prior_runtime_sha256": "a58a8dd5bd6f56ec944e491f38add1def1cebc7eca1b00452400435eead067ba",
+      "reviewed_record_sha256": "952a5ed869635f03712a3c71838cd7d673c4ea2e66d5afe468941de69d5d6eac",
+      "reviewed_title": "UAIX 传输、信任与一致性内容发布",
+      "reviewed_excerpt": "UAIX 发布了传输绑定、信任通道、错误注册表及一致性级别，使 UAI-1 支持声明可以更加精确。",
+      "reviewed_body_sha256": "d677871b9136f08fdcb87e0a275928b338e5a4c5c92de061b0a33bf96e18dbd7",
+      "runtime_shard": "locales/zh-CN/records/a58a8dd5bd6f56ec944e491f38add1def1cebc7eca1b00452400435eead067ba.json",
+      "runtime_sha256": "a58a8dd5bd6f56ec944e491f38add1def1cebc7eca1b00452400435eead067ba",
+      "body_blocks": 13,
+      "anchors": 13,
+      "code_literals": 0,
+      "contextual_check": "Historical transport/trust/error/conformance layers and protocol fit; support evidence not compatibility guarantee.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-agent-communication-operating-model-release",
+      "locale": "fr-FR",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "700e793527bba2d3e4553138bc881e7bbc67eee43a4adb8bd7e2e24771ae5c76",
+      "source_body_sha256": "894dc6d361d0800986fe5328bf15d5289d0c16c3215f124cbd8180126ab1f80b",
+      "prior_translated_body_sha256": "67d1c72561e054d8f1528077a8e40bd90af5d81c26b54ceaed56cb02e384a9c9",
+      "prior_runtime_sha256": "8ed4c7c68d5a35ad3f85f0a4606f5350c1326ca7e90de4df96e25e8bd65ead45",
+      "reviewed_record_sha256": "168bb6dea5be95fa50f1da15674ea777e47561429f934752e75a3bc06a8d7531",
+      "reviewed_title": "Publication du modèle opérationnel de communication entre agents UAIX",
+      "reviewed_excerpt": "UAIX a publié le modèle opérationnel de communication entre agents, avec huit profils, des schémas, des jeux d’essai, des contrôles de politique du validateur, des cas de conformité et les limites des sorties de l’assistant.",
+      "reviewed_body_sha256": "67d1c72561e054d8f1528077a8e40bd90af5d81c26b54ceaed56cb02e384a9c9",
+      "runtime_shard": "locales/fr-FR/records/8ed4c7c68d5a35ad3f85f0a4606f5350c1326ca7e90de4df96e25e8bd65ead45.json",
+      "runtime_sha256": "8ed4c7c68d5a35ad3f85f0a4606f5350c1326ca7e90de4df96e25e8bd65ead45",
+      "body_blocks": 12,
+      "anchors": 7,
+      "code_literals": 1,
+      "contextual_check": "Eight historical profiles and portable files, not hosted messaging or orchestration; external consumer boundaries.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-api-reference-conformance-pack-and-policy-surface-release",
+      "locale": "fr-FR",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "a85300dada8f3b1b508095417243a695df8570491d4405c35568d62ab611907d",
+      "source_body_sha256": "692fb4ac188bc41e6230c3cd8f23ebf482f6a17bc3f45aa4329a09d55bfcee78",
+      "prior_translated_body_sha256": "451efe1464e92a6947f3354082dc53117366414277342b761433e51d4f602c07",
+      "prior_runtime_sha256": "67c30fb6ee3d4c1803a628cd93914ca892ff8f117b44dfab556ef4fedff09b92",
+      "reviewed_record_sha256": "2b1a4204b665d760db67be3a1e4670605ba09388e663d17f1f5aa7911ed341bd",
+      "reviewed_title": "Publication de la référence API, du dossier de conformité et des pages de politiqu’UAIX",
+      "reviewed_excerpt": "UAIX a ajouté une référence API détaillée par route, un dossier de conformité réutilisable et une section dédiée aux politiques et à la sécurité pour l’examen préalable au lancement.",
+      "reviewed_body_sha256": "63ac2121d3b42b035bfbe6d5a9b603597cefd97044ec1800ce76725ba42f4d6a",
+      "runtime_shard": "locales/fr-FR/records/2da12d977629c818984f25dd7fcc7ae5e19557ecfd3ee9cf8d0180aed4b29aab.json",
+      "runtime_sha256": "2da12d977629c818984f25dd7fcc7ae5e19557ecfd3ee9cf8d0180aed4b29aab",
+      "body_blocks": 13,
+      "anchors": 12,
+      "code_literals": 2,
+      "contextual_check": "Historical API routes and launch policy; no claim of present route availability or institutionalization.",
+      "corrections": [
+        {
+          "field": "title",
+          "before": "que UAIX",
+          "after": "qu’UAIX",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "de UAIX",
+          "after": "d’UAIX",
+          "occurrences": 2
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-endpoint-and-package-surface-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "939dc543667e77d16c922b6ee68cd0708733f71298649a9cdad25e98ed57ac3d",
+      "source_body_sha256": "fbaba1bca5aa3df07102e74ac989daad8e35bd8e4c17d1d14770eca0b2234c05",
+      "prior_translated_body_sha256": "3e36d36a17252bed19a00164b31f5e12cd98e76fba263deda00271b8bca04afb",
+      "prior_runtime_sha256": "5d12010141bff9fa1c68889ea8832ca66f7dafd1024b3e693daad8f25ed4172e",
+      "reviewed_record_sha256": "60e0873407b627aa5e4599e0414b6aee987bdc556eb5603b8fd11061f4f7a47a",
+      "reviewed_title": "Mise à jour des points de terminaison et des paquets UAIX",
+      "reviewed_excerpt": "UAIX a précisé les routes destinées aux machines et la famille de paquets WordPress actuels dans les outils, le validateur, les implémentations et le registre de responsabilité.",
+      "reviewed_body_sha256": "3e36d36a17252bed19a00164b31f5e12cd98e76fba263deda00271b8bca04afb",
+      "runtime_shard": "locales/fr-FR/records/5d12010141bff9fa1c68889ea8832ca66f7dafd1024b3e693daad8f25ed4172e.json",
+      "runtime_sha256": "5d12010141bff9fa1c68889ea8832ca66f7dafd1024b3e693daad8f25ed4172e",
+      "body_blocks": 12,
+      "anchors": 24,
+      "code_literals": 15,
+      "contextual_check": "Historical REST routes and seven versioned WordPress ZIP names; no implied current SDK.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-policy-and-trust-surface-posture-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "a391b75b9c2a74f9f1a68fb452f933314342fbc475d9d307399375a4547ab5cb",
+      "source_body_sha256": "4c6abd34caf7206ed570a905d9e3f2519c701e36bbd627f6494391c9e706caaa",
+      "prior_translated_body_sha256": "9a6bf6e8f6c124b1129cd19a5bc798399f78ed55dc80e987aa4f7ced2c1cd49e",
+      "prior_runtime_sha256": "cd835914d7215795cb7e343fc3d09cf743b3546a487e1ee49bd62cc20e55ae5c",
+      "reviewed_record_sha256": "2df4630ece2a759201564ea28771d2da3e8003a34c87ff73c1bda4b23dbe3fa8",
+      "reviewed_title": "Mise à jour de la position d’UAIX en matière de politiques et de confiance",
+      "reviewed_excerpt": "UAIX a clarifié sa position publique actuelle concernant la confidentialité, l’accessibilité et les statistiques d’usage dans les ressources de lancement.",
+      "reviewed_body_sha256": "9a6bf6e8f6c124b1129cd19a5bc798399f78ed55dc80e987aa4f7ced2c1cd49e",
+      "runtime_shard": "locales/fr-FR/records/c28caf38b52f07f04b77c939c8e678a26b0487cd1e2f6334aac535f41526b1fb.json",
+      "runtime_sha256": "c28caf38b52f07f04b77c939c8e678a26b0487cd1e2f6334aac535f41526b1fb",
+      "body_blocks": 12,
+      "anchors": 9,
+      "code_literals": 0,
+      "contextual_check": "Project privacy, accessibility and analytics policy, not consent/certification program.",
+      "corrections": [
+        {
+          "field": "title",
+          "before": "de UAIX",
+          "after": "d’UAIX",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-public-security-header-and-trust-hardening-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "84504ccb2a3b0ce364ed9c644f4753fba341d2b8965cb9e151d01a08ca4c805f",
+      "source_body_sha256": "e9c5dd65d84ea0c6ce6a4113dcae21a6b59acd0f05eaa4851d0ce70cb7c4132f",
+      "prior_translated_body_sha256": "e9dd1f854f7a52eadbe766b4c51662ff935b0d337c00ef811cce1521be4a11b4",
+      "prior_runtime_sha256": "6a709155333e61d2066226ab34535fa9bdd9417e72a797ce0d2422788f29396b",
+      "reviewed_record_sha256": "0826c9569630553e626719b468e2f5765da54f03f73c13aea31586aaea557c98",
+      "reviewed_title": "Mise à jour des en-têtes de sécurité publics et du renforcement de la confiance UAIX",
+      "reviewed_excerpt": "UAIX a ajouté des en-têtes de sécurité visibles aux réponses publiques WordPress et les a directement reliés aux pages d’examen des politiques et de l’API.",
+      "reviewed_body_sha256": "e9dd1f854f7a52eadbe766b4c51662ff935b0d337c00ef811cce1521be4a11b4",
+      "runtime_shard": "locales/fr-FR/records/6a709155333e61d2066226ab34535fa9bdd9417e72a797ce0d2422788f29396b.json",
+      "runtime_sha256": "6a709155333e61d2066226ab34535fa9bdd9417e72a797ce0d2422788f29396b",
+      "body_blocks": 13,
+      "anchors": 9,
+      "code_literals": 5,
+      "contextual_check": "Exact HTTP headers including frame-ancestors, historical WordPress enforcement versus edge obligations.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-release-readiness-and-support-claim-guidance-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "c5b3957bd95161e2069f00ee0e14781a07009e67d44d1e21483283677dfffbc3",
+      "source_body_sha256": "15aa03e965e3c78850e3e563bc64d9b236bf29533ad2a1f356884aa7f2c1b505",
+      "prior_translated_body_sha256": "bf778c7d06cd7d2e2cb0b78a362a895b40226288becf31dfa38f758c92d83104",
+      "prior_runtime_sha256": "a081437bac2ab7f92c6ed4549ea8c594761e2a23913a122bc4ee37f639177901",
+      "reviewed_record_sha256": "23c1ae421a7752d6d350addd0c1d504c386a77d51b2664795106bfe3424df1d5",
+      "reviewed_title": "Mise à jour des recommandations UAIX sur l’aptitude à la publication et les déclarations de prise en charge",
+      "reviewed_excerpt": "UAIX a clarifié la distinction entre un résultat de validation positif, un dossier prêt à être publié et une déclaration publique actuelle de prise en charge.",
+      "reviewed_body_sha256": "bf778c7d06cd7d2e2cb0b78a362a895b40226288becf31dfa38f758c92d83104",
+      "runtime_shard": "locales/fr-FR/records/a081437bac2ab7f92c6ed4549ea8c594761e2a23913a122bc4ee37f639177901.json",
+      "runtime_sha256": "a081437bac2ab7f92c6ed4549ea8c594761e2a23913a122bc4ee37f639177901",
+      "body_blocks": 13,
+      "anchors": 10,
+      "code_literals": 0,
+      "contextual_check": "Validation versus release-ready evidence versus supported implementation; support not blanket compatibility.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-standards-conformance-safety-update",
+      "locale": "fr-FR",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "34632c7ba5820c16183490364abdf3c8b6a99c26ea0f9dbc26fd0d59c7533cff",
+      "source_body_sha256": "b370c99c66d0ef6baa8c78dbd22245481f3b17d1e5f6c6ee034190c3e2b0c77f",
+      "prior_translated_body_sha256": "65e5be64176543c1dc11f01ca38494767fca6c31c0436d82ead5af13d0cb9fb7",
+      "prior_runtime_sha256": "6df520c62b24fa3465608f609d80aef1268ae5acba6b3c8dafb38800f0f42a70",
+      "reviewed_record_sha256": "2e0c1de6b42803fe96e59a4e6a814e77c4a78bef60696621b2acf98c066bcbe3",
+      "reviewed_title": "Mise à jour UAIX sur les standards, la conformité et la sécurité",
+      "reviewed_excerpt": "UAIX a harmonisé le site public UAI et UAI-1 autour d’un processus de normalisation ouvert, de recommandations de validation, d’échanges auditables et d’une position explicite contre les canaux de communication dissimulés.",
+      "reviewed_body_sha256": "65e5be64176543c1dc11f01ca38494767fca6c31c0436d82ead5af13d0cb9fb7",
+      "runtime_shard": "locales/fr-FR/records/6df520c62b24fa3465608f609d80aef1268ae5acba6b3c8dafb38800f0f42a70.json",
+      "runtime_sha256": "6df520c62b24fa3465608f609d80aef1268ae5acba6b3c8dafb38800f0f42a70",
+      "body_blocks": 13,
+      "anchors": 13,
+      "code_literals": 0,
+      "contextual_check": "Declared semantics, auditable exchange and no covert channels; governance and future work scope.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-transport-trust-and-conformance-surface-release",
+      "locale": "fr-FR",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "1e2d7366d5c97d8ff09ea40dae5393b77a0680cdbc75e9cf6d0c1307576f3934",
+      "source_body_sha256": "ab5a8a9afeea1ac3d1aca5e54d9f7ae535d7645c61c3fcf6d1430875f8d0185b",
+      "prior_translated_body_sha256": "a20d5f504929110e3a8abf9ea53600ebc6ab347fec7f63729d8f2d7f0ca87381",
+      "prior_runtime_sha256": "f6df9fd8c739888d98e1aebafeda8e722c9fdc8e8465fc6df83ef9a8cf2d9e69",
+      "reviewed_record_sha256": "0d48847c0e7eda4c27202a3a8051e6ddbfd85a3747d635561a6205b44dc64e76",
+      "reviewed_title": "Publication des interfaces de transport, de confiance et de conformité UAIX",
+      "reviewed_excerpt": "UAIX a publié les liaisons de transport, les canaux de confiance, un registre des erreurs et les niveaux de conformité afin de préciser les déclarations de prise en charge de UAI-1.",
+      "reviewed_body_sha256": "a20d5f504929110e3a8abf9ea53600ebc6ab347fec7f63729d8f2d7f0ca87381",
+      "runtime_shard": "locales/fr-FR/records/f6df9fd8c739888d98e1aebafeda8e722c9fdc8e8465fc6df83ef9a8cf2d9e69.json",
+      "runtime_sha256": "f6df9fd8c739888d98e1aebafeda8e722c9fdc8e8465fc6df83ef9a8cf2d9e69",
+      "body_blocks": 13,
+      "anchors": 13,
+      "code_literals": 0,
+      "contextual_check": "Historical transport/trust/error/conformance layers and protocol fit; support evidence not compatibility guarantee.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-agent-communication-operating-model-release",
+      "locale": "es-ES",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "700e793527bba2d3e4553138bc881e7bbc67eee43a4adb8bd7e2e24771ae5c76",
+      "source_body_sha256": "894dc6d361d0800986fe5328bf15d5289d0c16c3215f124cbd8180126ab1f80b",
+      "prior_translated_body_sha256": "af9b4aa13c4f8fc0fd168527d81a9b2c4516e2dafb5996eb69e2b19941aa464f",
+      "prior_runtime_sha256": "035327b7ce5db645a9b50e10d21427fa85eca6e788f3a0beef945553c586c870",
+      "reviewed_record_sha256": "e82b8d94b06b5c1250f3708f6791c79aba522d736b2186cf0b22ba2512538944",
+      "reviewed_title": "Publicación del modelo operativo de comunicación entre agentes de UAIX",
+      "reviewed_excerpt": "UAIX publicó el modelo operativo de comunicación entre agentes, con ocho perfiles, esquemas, casos de prueba, comprobaciones de políticas del validador, casos de conformidad y límites de salida del asistente.",
+      "reviewed_body_sha256": "92e9004518130e8b3d51cf9d8db94bd0e27fba57a749dc4f7599d472f9b49618",
+      "runtime_shard": "locales/es-ES/records/d27df847db59584134e4de03d8c30c1b8ff510d3f6e7063517d896c69dc706b5.json",
+      "runtime_sha256": "d27df847db59584134e4de03d8c30c1b8ff510d3f6e7063517d896c69dc706b5",
+      "body_blocks": 12,
+      "anchors": 7,
+      "code_literals": 1,
+      "contextual_check": "Eight historical profiles and portable files, not hosted messaging or orchestration; external consumer boundaries.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "límites de compatibilidad",
+          "after": "límites del soporte",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-api-reference-conformance-pack-and-policy-surface-release",
+      "locale": "es-ES",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "a85300dada8f3b1b508095417243a695df8570491d4405c35568d62ab611907d",
+      "source_body_sha256": "692fb4ac188bc41e6230c3cd8f23ebf482f6a17bc3f45aa4329a09d55bfcee78",
+      "prior_translated_body_sha256": "5d28a06ba7f4e088ec618731206b50cc47974f78cd15fff6096c6fa7d67f915c",
+      "prior_runtime_sha256": "1f4938e85aa238b588363ede7a2a9029f383eeae58c9b845e2e678ddfa0bf8b9",
+      "reviewed_record_sha256": "ec2dd95d139f2e089306d786c9f3da6edea94128f3cb8eca558ee5965b0c5d20",
+      "reviewed_title": "Publicación de la referencia de API, el paquete de conformidad y las páginas de políticas de UAIX",
+      "reviewed_excerpt": "UAIX añadió una referencia de API por ruta, un paquete de conformidad reutilizable y una sección específica de políticas y seguridad para la revisión previa al lanzamiento.",
+      "reviewed_body_sha256": "5ee89adc2068068565678b60baf0800675f0466fd64a0e77825b5211eb45c766",
+      "runtime_shard": "locales/es-ES/records/99341a584bb2f8b14f68bd803c613f3cb2d3d4b49637f56577dc4cece5f5f67b.json",
+      "runtime_sha256": "99341a584bb2f8b14f68bd803c613f3cb2d3d4b49637f56577dc4cece5f5f67b",
+      "body_blocks": 13,
+      "anchors": 12,
+      "code_literals": 2,
+      "contextual_check": "Historical API routes and launch policy; no claim of present route availability or institutionalization.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "declaración pública de compatibilidad",
+          "after": "declaración pública de soporte",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-endpoint-and-package-surface-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "939dc543667e77d16c922b6ee68cd0708733f71298649a9cdad25e98ed57ac3d",
+      "source_body_sha256": "fbaba1bca5aa3df07102e74ac989daad8e35bd8e4c17d1d14770eca0b2234c05",
+      "prior_translated_body_sha256": "017eb457c292b7ca5e3b9b46bc9151b5c7433a230a9f327e5321d81cb2ce30d7",
+      "prior_runtime_sha256": "47c4aaebded8e0da2a3b87975876bda7188e1b9bbee4ad82609150288db4b5f6",
+      "reviewed_record_sha256": "f19bec3a057a992a896fc4c8f4cb4286f3cca9f87a72973e3ba9b1bd10a89a40",
+      "reviewed_title": "Actualización de los puntos de conexión y los paquetes de UAIX",
+      "reviewed_excerpt": "UAIX concretó las rutas orientadas a máquinas y la familia de paquetes de WordPress vigentes en las herramientas, el validador, las implementaciones y el registro de titularidad.",
+      "reviewed_body_sha256": "020afef6b6cd4f3dcddbbc9f2c8aa11c1bf4442de01103ba6333e7fe38015129",
+      "runtime_shard": "locales/es-ES/records/c0b0bbb51994b8a2914d3c717848a7cdc35e14e68b8221fcdb2cb0290b1f7106.json",
+      "runtime_sha256": "c0b0bbb51994b8a2914d3c717848a7cdc35e14e68b8221fcdb2cb0290b1f7106",
+      "body_blocks": 12,
+      "anchors": 24,
+      "code_literals": 15,
+      "contextual_check": "Historical REST routes and seven versioned WordPress ZIP names; no implied current SDK.",
+      "corrections": [
+        {
+          "field": "content",
+          "before": "declaración pública de compatibilidad",
+          "after": "declaración pública de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "límites de compatibilidad",
+          "after": "límites del soporte",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-policy-and-trust-surface-posture-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "a391b75b9c2a74f9f1a68fb452f933314342fbc475d9d307399375a4547ab5cb",
+      "source_body_sha256": "4c6abd34caf7206ed570a905d9e3f2519c701e36bbd627f6494391c9e706caaa",
+      "prior_translated_body_sha256": "c4c934aa07af206a3175f8e1dd7d6ce521ff8db1c2f52ae0c5ee4c52186b5f35",
+      "prior_runtime_sha256": "909bdcc6753fcf449ac9377cfdbdb93f129372aac55249ed33d5fcf43ba1113f",
+      "reviewed_record_sha256": "695f5de93b707ae3238ee58cc65b7bae6381203f7d9e3486ef490276d9d35b95",
+      "reviewed_title": "Actualización de la postura de UAIX sobre políticas y confianza",
+      "reviewed_excerpt": "UAIX aclaró su postura pública vigente sobre privacidad, accesibilidad y analítica en los recursos de lanzamiento.",
+      "reviewed_body_sha256": "c4c934aa07af206a3175f8e1dd7d6ce521ff8db1c2f52ae0c5ee4c52186b5f35",
+      "runtime_shard": "locales/es-ES/records/909bdcc6753fcf449ac9377cfdbdb93f129372aac55249ed33d5fcf43ba1113f.json",
+      "runtime_sha256": "909bdcc6753fcf449ac9377cfdbdb93f129372aac55249ed33d5fcf43ba1113f",
+      "body_blocks": 12,
+      "anchors": 9,
+      "code_literals": 0,
+      "contextual_check": "Project privacy, accessibility and analytics policy, not consent/certification program.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-public-security-header-and-trust-hardening-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "84504ccb2a3b0ce364ed9c644f4753fba341d2b8965cb9e151d01a08ca4c805f",
+      "source_body_sha256": "e9c5dd65d84ea0c6ce6a4113dcae21a6b59acd0f05eaa4851d0ce70cb7c4132f",
+      "prior_translated_body_sha256": "faff2ea9e84707517e72795bc5d0600e4e6a77c692cce073ebcbabaf49b2b6ba",
+      "prior_runtime_sha256": "f2ec39ad032163658c1386d859c65f0679f2029e138766b81e1c1184dd4c2ec0",
+      "reviewed_record_sha256": "346ce4a6dbafc55c68301642ff7101fc3516baa22eaf128322197c4950c3dcc9",
+      "reviewed_title": "Actualización de las cabeceras de seguridad públicas y el refuerzo de la confianza de UAIX",
+      "reviewed_excerpt": "UAIX añadió cabeceras de seguridad visibles a las respuestas públicas de WordPress y las vinculó directamente con las páginas de revisión de políticas y API.",
+      "reviewed_body_sha256": "faff2ea9e84707517e72795bc5d0600e4e6a77c692cce073ebcbabaf49b2b6ba",
+      "runtime_shard": "locales/es-ES/records/f2ec39ad032163658c1386d859c65f0679f2029e138766b81e1c1184dd4c2ec0.json",
+      "runtime_sha256": "f2ec39ad032163658c1386d859c65f0679f2029e138766b81e1c1184dd4c2ec0",
+      "body_blocks": 13,
+      "anchors": 9,
+      "code_literals": 5,
+      "contextual_check": "Exact HTTP headers including frame-ancestors, historical WordPress enforcement versus edge obligations.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-release-readiness-and-support-claim-guidance-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "c5b3957bd95161e2069f00ee0e14781a07009e67d44d1e21483283677dfffbc3",
+      "source_body_sha256": "15aa03e965e3c78850e3e563bc64d9b236bf29533ad2a1f356884aa7f2c1b505",
+      "prior_translated_body_sha256": "d1e1bff51b3530cb59ceab9d8f7771d69a7fe8de870eca47f1e67e9b99a3949b",
+      "prior_runtime_sha256": "295e80476f7ee8c4e6f3fab1526525e19f372cffbea00b70d927b63beab7845c",
+      "reviewed_record_sha256": "d0433a247634dea84431877fc60d0ce6fb6d1193e8fc21ca2cdc8ff8de8824cf",
+      "reviewed_title": "Actualización de la guía de UAIX sobre preparación para la publicación y declaraciones de soporte",
+      "reviewed_excerpt": "UAIX aclaró la diferencia entre un resultado positivo del validador, un paquete listo para publicación y una declaración pública vigente de soporte.",
+      "reviewed_body_sha256": "af90bb1936c76ced98c402ebfdc309318c5ba061a50894a68b5cf234baf29ba0",
+      "runtime_shard": "locales/es-ES/records/ea2bb67d904a98123699d593f3ce5ff42074d3c990cc8d6cf9460230ba261603.json",
+      "runtime_sha256": "ea2bb67d904a98123699d593f3ce5ff42074d3c990cc8d6cf9460230ba261603",
+      "body_blocks": 13,
+      "anchors": 10,
+      "code_literals": 0,
+      "contextual_check": "Validation versus release-ready evidence versus supported implementation; support not blanket compatibility.",
+      "corrections": [
+        {
+          "field": "title",
+          "before": "declaraciones de compatibilidad",
+          "after": "declaraciones de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "excerpt",
+          "before": "declaración pública vigente de compatibilidad",
+          "after": "declaración pública vigente de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaración pública vigente de compatibilidad",
+          "after": "declaración pública vigente de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaración pública de compatibilidad",
+          "after": "declaración pública de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaraciones de compatibilidad",
+          "after": "declaraciones de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaración de compatibilidad de una publicación",
+          "after": "declaración de soporte de una versión publicada",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "compatibilidad pública vigente",
+          "after": "soporte público vigente",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "límites de compatibilidad",
+          "after": "límites del soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "compatibilidad de todo el ecosistema",
+          "after": "soporte para todo el ecosistema",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "compatibilidad con SDK",
+          "after": "soporte para SDK",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-standards-conformance-safety-update",
+      "locale": "es-ES",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "34632c7ba5820c16183490364abdf3c8b6a99c26ea0f9dbc26fd0d59c7533cff",
+      "source_body_sha256": "b370c99c66d0ef6baa8c78dbd22245481f3b17d1e5f6c6ee034190c3e2b0c77f",
+      "prior_translated_body_sha256": "91080d15838f5b7e1dd190d0b320fc53bb97ae53d38cd07d7e13714681e5a68a",
+      "prior_runtime_sha256": "2b07ef8486969663868120173af143670aa9f90d00179fc6de5d13b8e0e4c7e5",
+      "reviewed_record_sha256": "0e33e7933d0ab50b98bb0628b82f9cf685156e8407842d39c89de334b67b32ad",
+      "reviewed_title": "Actualización de UAIX sobre estándares, conformidad y seguridad",
+      "reviewed_excerpt": "UAIX armonizó el sitio público UAI y UAI-1 en torno a un proceso abierto de normalización, orientaciones de validación, intercambio auditable y una postura explícita contra los canales de comunicación encubiertos.",
+      "reviewed_body_sha256": "91080d15838f5b7e1dd190d0b320fc53bb97ae53d38cd07d7e13714681e5a68a",
+      "runtime_shard": "locales/es-ES/records/2b07ef8486969663868120173af143670aa9f90d00179fc6de5d13b8e0e4c7e5.json",
+      "runtime_sha256": "2b07ef8486969663868120173af143670aa9f90d00179fc6de5d13b8e0e4c7e5",
+      "body_blocks": 13,
+      "anchors": 13,
+      "code_literals": 0,
+      "contextual_check": "Declared semantics, auditable exchange and no covert channels; governance and future work scope.",
+      "corrections": [],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "post:uaix-transport-trust-and-conformance-surface-release",
+      "locale": "es-ES",
+      "draft_version": "4.52.30",
+      "source_record_sha256": "1e2d7366d5c97d8ff09ea40dae5393b77a0680cdbc75e9cf6d0c1307576f3934",
+      "source_body_sha256": "ab5a8a9afeea1ac3d1aca5e54d9f7ae535d7645c61c3fcf6d1430875f8d0185b",
+      "prior_translated_body_sha256": "ed371f82656a22000f51dde7a5f50bed8ea5e21a9fcc11d42bb0d3dc21e74537",
+      "prior_runtime_sha256": "78fc879512e8fc39cf3b0ed07ea0bf2484cb584469380bfff346e6d79911992d",
+      "reviewed_record_sha256": "9f23f3eb62f86fc32fece9041ea27a8c5c38f31c3b587516921036098f6eeb5c",
+      "reviewed_title": "Publicación de las interfaces de transporte, confianza y conformidad de UAIX",
+      "reviewed_excerpt": "UAIX publicó vinculaciones de transporte, canales de confianza, un registro de errores y niveles de conformidad para precisar las declaraciones de soporte de UAI-1.",
+      "reviewed_body_sha256": "0dca9078dcacfeeb9a7d79a0cb02d16c59cb3045f7251d616647386876c6cbe5",
+      "runtime_shard": "locales/es-ES/records/c6d9a5cb857e31cc33ae7de9289baff32537826e1eff16c65ec2fb37c641d0ba.json",
+      "runtime_sha256": "c6d9a5cb857e31cc33ae7de9289baff32537826e1eff16c65ec2fb37c641d0ba",
+      "body_blocks": 13,
+      "anchors": 13,
+      "code_literals": 0,
+      "contextual_check": "Historical transport/trust/error/conformance layers and protocol fit; support evidence not compatibility guarantee.",
+      "corrections": [
+        {
+          "field": "excerpt",
+          "before": "declaraciones de compatibilidad",
+          "after": "declaraciones de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaraciones de compatibilidad",
+          "after": "declaraciones de soporte",
+          "occurrences": 3
+        },
+        {
+          "field": "content",
+          "before": "declaración de compatibilidad",
+          "after": "declaración de soporte",
+          "occurrences": 1
+        }
+      ],
+      "status": "reviewed",
+      "reviewer": "same assistant, owner-authorized quality check",
+      "independent_approval": false,
+      "publication_authorized": false
+    }
+  ],
+  "corrections": [
+    {
+      "id": "post:uaix-implementation-evidence-checklist-release",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "content",
+          "before": "配置文件",
+          "after": "消息配置规范",
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-role-paths-and-policy-posture-update",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "title",
+          "before": "UAIX 阅读路径与政策立场更新",
+          "after": "UAIX 按角色划分的阅读路径与政策立场更新",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-implementation-evidence-checklist-release",
+      "locale": "fr-FR",
+      "changes": [
+        {
+          "field": "content",
+          "before": "Un résultat positif du validateur ne démontre la conformité que d’un paquet examiné.",
+          "after": "Un résultat positif du validateur ne constitue une preuve que pour le paquet examiné.",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-role-paths-and-policy-posture-update",
+      "locale": "fr-FR",
+      "changes": [
+        {
+          "field": "title",
+          "before": "orientations de politique publique",
+          "after": "orientations relatives aux politiques publiées",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "sujets de politique publique",
+          "after": "questions relatives aux politiques du projet",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-operating-layer-and-ownership-clarity-update",
+      "locale": "fr-FR",
+      "changes": [
+        {
+          "field": "content",
+          "before": "espaces de politique publique",
+          "after": "pages consacrées aux politiques du projet",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-use-cases-and-positioning-guidance-update",
+      "locale": "fr-FR",
+      "changes": [
+        {
+          "field": "content",
+          "before": "de UAIX",
+          "after": "d’UAIX",
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-role-paths-and-policy-posture-update",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "title",
+          "before": "orientaciones de política pública",
+          "after": "orientaciones sobre las políticas publicadas",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "asuntos de política pública",
+          "after": "asuntos relativos a las políticas del proyecto",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-implementation-scope-and-release-archive-update",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "compatibles con el soporte ofrecido en el sitio",
+          "after": "incluidos en el soporte ofrecido en el sitio",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-operating-layer-and-ownership-clarity-update",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "espacios de política pública",
+          "after": "páginas de políticas del proyecto",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-conformance-packet-and-regression-guidance-update",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "content",
+          "before": "配置文件",
+          "after": "消息配置规范",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-proof-packet-and-roadmap-signals-update",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "content",
+          "before": "配置文件",
+          "after": "消息配置规范",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-evaluation-and-maturity-guidance-update",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "excerpt",
+          "before": "公开标准服务描述",
+          "after": "公开标准资源的描述",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-homepage-orientation-and-trust-surface-update",
+      "locale": "fr-FR",
+      "changes": [
+        {
+          "field": "content",
+          "before": "orientations publiques en matière de politique",
+          "after": "orientations relatives aux politiques publiées du projet",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-homepage-orientation-and-trust-surface-update",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "posición sobre políticas públicas actuales",
+          "after": "posición actual sobre las políticas publicadas del proyecto",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-developer-onramp-and-protocol-fit-update",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "content",
+          "before": "公开信封",
+          "after": "公开消息封装",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-protocol-contract-and-field-registry-release",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "content",
+          "before": "共享信封",
+          "after": "共享消息封装",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "通用信封",
+          "after": "通用消息封装",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "新的信封",
+          "after": "新的消息封装",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-technical-record-map-update",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "content",
+          "before": "规范性信封",
+          "after": "规范性消息封装",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-conformance-fixture-pack-release",
+      "locale": "fr-FR",
+      "changes": [
+        {
+          "field": "content",
+          "before": "que UAIX",
+          "after": "qu’UAIX",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-governance-and-validator-workflow-clarity-update",
+      "locale": "fr-FR",
+      "changes": [
+        {
+          "field": "content",
+          "before": "que UAIX",
+          "after": "qu’UAIX",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-adoption-kit-route-and-page-release",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "declaración de compatibilidad admitida",
+          "after": "declaración sobre el alcance del soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "sin exagerar la compatibilidad de los entornos de ejecución",
+          "after": "sin exagerar el soporte para los entornos de ejecución",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-conformance-fixture-pack-release",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "declaraciones de compatibilidad admitida",
+          "after": "declaraciones sobre el alcance del soporte",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-developer-onramp-and-protocol-fit-update",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "como compatible públicamente",
+          "after": "como parte del soporte público",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-protocol-contract-and-field-registry-release",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "declaración de compatibilidad admitida",
+          "after": "declaración sobre el alcance del soporte",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-agent-communication-operating-model-release",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "content",
+          "before": "规范消息信封",
+          "after": "规范消息封装",
+          "occurrences": 2
+        },
+        {
+          "field": "content",
+          "before": "认证权威",
+          "after": "认证机构",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-release-readiness-and-support-claim-guidance-update",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "content",
+          "before": "公开实现轨道记录",
+          "after": "公开实施路线记录",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-standards-conformance-safety-update",
+      "locale": "zh-CN",
+      "changes": [
+        {
+          "field": "content",
+          "before": "声明式机器通信",
+          "after": "明确声明的机器通信",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-api-reference-conformance-pack-and-policy-surface-release",
+      "locale": "fr-FR",
+      "changes": [
+        {
+          "field": "title",
+          "before": "que UAIX",
+          "after": "qu’UAIX",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "de UAIX",
+          "after": "d’UAIX",
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-policy-and-trust-surface-posture-update",
+      "locale": "fr-FR",
+      "changes": [
+        {
+          "field": "title",
+          "before": "de UAIX",
+          "after": "d’UAIX",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-agent-communication-operating-model-release",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "límites de compatibilidad",
+          "after": "límites del soporte",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-api-reference-conformance-pack-and-policy-surface-release",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "declaración pública de compatibilidad",
+          "after": "declaración pública de soporte",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-endpoint-and-package-surface-update",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "content",
+          "before": "declaración pública de compatibilidad",
+          "after": "declaración pública de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "límites de compatibilidad",
+          "after": "límites del soporte",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-release-readiness-and-support-claim-guidance-update",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "title",
+          "before": "declaraciones de compatibilidad",
+          "after": "declaraciones de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "excerpt",
+          "before": "declaración pública vigente de compatibilidad",
+          "after": "declaración pública vigente de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaración pública vigente de compatibilidad",
+          "after": "declaración pública vigente de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaración pública de compatibilidad",
+          "after": "declaración pública de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaraciones de compatibilidad",
+          "after": "declaraciones de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaración de compatibilidad de una publicación",
+          "after": "declaración de soporte de una versión publicada",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "compatibilidad pública vigente",
+          "after": "soporte público vigente",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "límites de compatibilidad",
+          "after": "límites del soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "compatibilidad de todo el ecosistema",
+          "after": "soporte para todo el ecosistema",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "compatibilidad con SDK",
+          "after": "soporte para SDK",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "id": "post:uaix-transport-trust-and-conformance-surface-release",
+      "locale": "es-ES",
+      "changes": [
+        {
+          "field": "excerpt",
+          "before": "declaraciones de compatibilidad",
+          "after": "declaraciones de soporte",
+          "occurrences": 1
+        },
+        {
+          "field": "content",
+          "before": "declaraciones de compatibilidad",
+          "after": "declaraciones de soporte",
+          "occurrences": 3
+        },
+        {
+          "field": "content",
+          "before": "declaración de compatibilidad",
+          "after": "declaración de soporte",
+          "occurrences": 1
+        }
+      ]
+    }
+  ],
+  "corrected_records": 33,
+  "corrected_occurrences": 58,
+  "replaced_runtime_shards": [
+    "locales/es-ES/records/035327b7ce5db645a9b50e10d21427fa85eca6e788f3a0beef945553c586c870.json",
+    "locales/es-ES/records/048e21063c878a10776fdb6e64fb0e3e043704976d0b3ee277e9edc55c09717a.json",
+    "locales/es-ES/records/14f0f2a777a2fc0dc4d5b751cd476f8679beaa2a1b3d5e3e4187b9655bc2092b.json",
+    "locales/es-ES/records/1f4938e85aa238b588363ede7a2a9029f383eeae58c9b845e2e678ddfa0bf8b9.json",
+    "locales/es-ES/records/295e80476f7ee8c4e6f3fab1526525e19f372cffbea00b70d927b63beab7845c.json",
+    "locales/es-ES/records/47c4aaebded8e0da2a3b87975876bda7188e1b9bbee4ad82609150288db4b5f6.json",
+    "locales/es-ES/records/4bc4422d6ad62f966bccfbb5dff1c88ee345bf91aa9812329d40aad99748e697.json",
+    "locales/es-ES/records/5a98b7b2fcf3a7d06fd9b3ab06462f205c67bcb881aa7e6079b221e8877cfe03.json",
+    "locales/es-ES/records/78fc879512e8fc39cf3b0ed07ea0bf2484cb584469380bfff346e6d79911992d.json",
+    "locales/es-ES/records/7b168136fd8b814afda3f88105de99535141b7c49cd8ec43880bdc7384b9888b.json",
+    "locales/es-ES/records/90d49a2004995bb7a222741890444201e17d472e87d9037c67c1dbed5fa3337c.json",
+    "locales/es-ES/records/dac7cdecc0dfa18a35cf4759c60cf186d856b138f09e905a75aac3cf9ea2e4a2.json",
+    "locales/es-ES/records/f43a7164e2ab5efb3e46345f5d28c6ef5e8ba61bbd03b54a48107d7498b069a8.json",
+    "locales/fr-FR/records/1362fe04351aeb588780ed35accbae1f3efb099c64160acd5a720ceecc645327.json",
+    "locales/fr-FR/records/180a7ee678aa0e44e3e1a4efe81940a425f9ae66f3e10420f7a620ddc13ec50d.json",
+    "locales/fr-FR/records/1b8e7fd763ae037e3082ae18ec483b402e23ccff15e235c3d7419f0bbf7f02a2.json",
+    "locales/fr-FR/records/3c8a8c65e08572a10ae307ff322afa48318be747dd7b7563320e486ced044386.json",
+    "locales/fr-FR/records/67c30fb6ee3d4c1803a628cd93914ca892ff8f117b44dfab556ef4fedff09b92.json",
+    "locales/fr-FR/records/9376dfc354c523d1bee3b2db64f8a48d26b7ab109512bcd87133bcdc4ad2aa63.json",
+    "locales/fr-FR/records/cd835914d7215795cb7e343fc3d09cf743b3546a487e1ee49bd62cc20e55ae5c.json",
+    "locales/fr-FR/records/e91ba01bf4911d679c268b46c0fd06694f2496d51b0030a045f1afc9338fe982.json",
+    "locales/fr-FR/records/eb8afd54c5391dacd4e63e0f46517bd24c0b372e35d1a4e8b297f23235e52343.json",
+    "locales/zh-CN/records/112b1ffde771cf3eb22c357c982ae0e500a25778a42167123731cc2e9eb8282c.json",
+    "locales/zh-CN/records/1cd1b4af28dd47600a36c325d1317d871c62131cfd74e379b8acbb4eac00bd82.json",
+    "locales/zh-CN/records/59f0dfe73b530ff3a7c71155fc3e57468316c5d9e206d58ac5fcf898a22d2e46.json",
+    "locales/zh-CN/records/5d1a0c48d4fa7a916c572b93f0a1a9f4bf51ba4e5894477a495324cbc1012749.json",
+    "locales/zh-CN/records/70b65f30b389b6240672066c377ee87de148139b8d567e4b5d4e6a007746190e.json",
+    "locales/zh-CN/records/80cb6c385ac26dd668a1104f584bd3ac9070d62a42112ab9cf6afafe22c946f4.json",
+    "locales/zh-CN/records/8dab0c026a757682996ae1e57e059ed09aa74ac612d0d3812a25ea8db4d56e80.json",
+    "locales/zh-CN/records/9d101ac9b66eab569b0f8c2a9becd778cc830235d909e1ba5077253d13d1e4f5.json",
+    "locales/zh-CN/records/aae4f723ce4b8f961eeef033279e656db4ecc0dce6920588817698bcc60ca998.json",
+    "locales/zh-CN/records/d54e54d4427c6414026a896c3a1ddac70caaf9550e07bd0f75d671b3655ebd43.json",
+    "locales/zh-CN/records/f0422d20ef3ee27710ad01d43c9a5889a1fac528177e9337a0a88eb744e7727b.json"
+  ],
+  "new_runtime_shards": [
+    "locales/es-ES/records/17b703fc6492f1cee1ef7913912d2e87f4702d00f3d87a619c850ba2d4651a9e.json",
+    "locales/es-ES/records/4a7c4cb417a5375b5d47ca6e46f07b5ccdb9587d6dec53e08d0af993caf81702.json",
+    "locales/es-ES/records/65e1035206f51529c8187ca2387e8738d4e9fa3444db281ee0c5c1efdca5b31d.json",
+    "locales/es-ES/records/667e24fc1b0feede3df4d0d2784125f8c7bf5dee888aa04ee529df33564fe75a.json",
+    "locales/es-ES/records/7babe45e765ff83b43a61110da95d97bad686a6013a7a81ac2f0d5cb888f192e.json",
+    "locales/es-ES/records/7de57200133cabe9e2099100aae979acf94e87da326f1463405ca798fb2db2ac.json",
+    "locales/es-ES/records/8b09074f46fa2ca3b403f40fb3cce6a6b1db8cf4f6922f134ef17620835a3c75.json",
+    "locales/es-ES/records/99341a584bb2f8b14f68bd803c613f3cb2d3d4b49637f56577dc4cece5f5f67b.json",
+    "locales/es-ES/records/c0b0bbb51994b8a2914d3c717848a7cdc35e14e68b8221fcdb2cb0290b1f7106.json",
+    "locales/es-ES/records/c6d9a5cb857e31cc33ae7de9289baff32537826e1eff16c65ec2fb37c641d0ba.json",
+    "locales/es-ES/records/d27df847db59584134e4de03d8c30c1b8ff510d3f6e7063517d896c69dc706b5.json",
+    "locales/es-ES/records/d7ca8cba599e6ec482c46b9a5cc0d41a8e5b40743f29316119dc27b073a44b77.json",
+    "locales/es-ES/records/ea2bb67d904a98123699d593f3ce5ff42074d3c990cc8d6cf9460230ba261603.json",
+    "locales/fr-FR/records/035126abada50547665a98b91b2da4ffabe79787ea65af361d2e0be316e2de0f.json",
+    "locales/fr-FR/records/0fc4e71dc370ec5f1ff8ee559fa62800cc70ac42342c3ee920e3e364f4843113.json",
+    "locales/fr-FR/records/29df7851a6ce867e690751b217f7fa019dfc4c08ffc775553add5b88505ef2b7.json",
+    "locales/fr-FR/records/2da12d977629c818984f25dd7fcc7ae5e19557ecfd3ee9cf8d0180aed4b29aab.json",
+    "locales/fr-FR/records/638ff4aeb59573899247697ba8387bc486714e9d89ba20060333d4966e4cf234.json",
+    "locales/fr-FR/records/80fee50ab2d03940c26c0e179fb88619f6ec21e9c22da30df99126124ad4c9c9.json",
+    "locales/fr-FR/records/b41563e82f9ec1d5d0c3206e8e1c02c66ae71e648ce66e5662b85dca7c9161cc.json",
+    "locales/fr-FR/records/c28caf38b52f07f04b77c939c8e678a26b0487cd1e2f6334aac535f41526b1fb.json",
+    "locales/fr-FR/records/ef3315c1355ba78b75084188f86d13b765cc4979f2d006ec3d83a09c88d024f6.json",
+    "locales/zh-CN/records/062fbefd80319cae2bb61930cea10cbc74b5e364ee6ed6112dc4ae20696dc9f3.json",
+    "locales/zh-CN/records/143621ec0aefeb946b25d4077c3b6b2069fd40e3181e86befe988c103a9a8c8b.json",
+    "locales/zh-CN/records/17faac17ef8057232733d5c15411b74ef05a65bc6ff2b612edde16ebf6fe8884.json",
+    "locales/zh-CN/records/27b36a2fd99be27aac6d8d2420a47df0d5ba3d9d7e4ddf5e415dd89bd25b93e5.json",
+    "locales/zh-CN/records/476e98e5c8ccb8f8fe312ff4c669936c447a0fe6baced7f553c448d573252f7e.json",
+    "locales/zh-CN/records/6a7723ac0d1b5c80c6185ba6545288bd64cd80c4f48fcadc6bd446fa5b25a9a8.json",
+    "locales/zh-CN/records/9754a914014f0cf0b73dc822a8359bb4d76cd87bb3cf2a311ecf9cdd200b589c.json",
+    "locales/zh-CN/records/b58309f9af774eff90ce0b06d98ecc067ca16a5eebdfc56de3cb80157ba4a464.json",
+    "locales/zh-CN/records/c79f5eae6ad1c2c8d82d432de7409590a7398ee6eb0e65705d7ba1ba476a71f4.json",
+    "locales/zh-CN/records/d14710d56285cb73226b4f68bf90f3cae42ad6c267f2904209cf44deb367b25a.json",
+    "locales/zh-CN/records/fa94b0947f35b4a3c90861560da990218aa9a23e7c7ee2585a8855ac3a59c9e4.json"
+  ],
+  "ledger_counts": {
+    "en-US": {
+      "authoritative": 211,
+      "reviewed": 0,
+      "availability_notice": 0
+    },
+    "zh-CN": {
+      "authoritative": 0,
+      "reviewed": 203,
+      "availability_notice": 8
+    },
+    "fr-FR": {
+      "authoritative": 0,
+      "reviewed": 169,
+      "availability_notice": 42
+    },
+    "es-ES": {
+      "authoritative": 0,
+      "reviewed": 169,
+      "availability_notice": 42
+    }
+  },
+  "source_status_sha256": "7d15af1eb51519a2e86f4a28c1aebdfb3a9dc6489361c1c9baf1ed03ab8c3ae4"
+}

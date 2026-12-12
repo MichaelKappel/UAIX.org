@@ -1,0 +1,1173 @@
+{
+  "native_pages": 872,
+  "unique_local_link_targets": 11728,
+  "resolved_native_or_static_targets": 11399,
+  "query_link_occurrences_skipped": 72,
+  "external_or_non_http_link_occurrences_skipped": 2338,
+  "api_and_root_targets_separate": 215,
+  "missing_fragment_candidates": [],
+  "other_targets": [
+    {
+      "target": "/en-us/sitemap/",
+      "source_count": 218,
+      "examples": [
+        "/en-us/",
+        "/en-us/about/",
+        "/en-us/about/contact-and-review/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/sitemap.xml",
+      "source_count": 16,
+      "examples": [
+        "/en-us/about/references/",
+        "/en-us/governance/launch-readiness/",
+        "/en-us/governance/privacy-and-data/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/robots.txt",
+      "source_count": 4,
+      "examples": [
+        "/en-us/about/references/",
+        "/es-es/about/references/",
+        "/fr-fr/about/references/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/sitemap.html",
+      "source_count": 8,
+      "examples": [
+        "/en-us/about/references/",
+        "/en-us/tools/",
+        "/es-es/about/references/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/sitemap.xml",
+      "source_count": 2,
+      "examples": [
+        "/en-us/about/references/",
+        "/en-us/tools/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/sitemap.html",
+      "source_count": 2,
+      "examples": [
+        "/en-us/about/references/",
+        "/en-us/tools/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/agent-capability-framework.json/",
+      "source_count": 80,
+      "examples": [
+        "/en-us/agent-capability-framework/",
+        "/en-us/ecosystem-authority-boundaries/",
+        "/en-us/evaluation-packet-scaffolding/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/uaix-agent-capability-catalog.json/",
+      "source_count": 80,
+      "examples": [
+        "/en-us/agent-capability-framework/",
+        "/en-us/ecosystem-authority-boundaries/",
+        "/en-us/evaluation-packet-scaffolding/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/uai-1-profiles.json/",
+      "source_count": 80,
+      "examples": [
+        "/en-us/agent-capability-framework/",
+        "/en-us/ecosystem-authority-boundaries/",
+        "/en-us/evaluation-packet-scaffolding/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/uai-1-field-registry.json/",
+      "source_count": 80,
+      "examples": [
+        "/en-us/agent-capability-framework/",
+        "/en-us/ecosystem-authority-boundaries/",
+        "/en-us/evaluation-packet-scaffolding/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/uai-1-evaluation-packets.json/",
+      "source_count": 80,
+      "examples": [
+        "/en-us/agent-capability-framework/",
+        "/en-us/ecosystem-authority-boundaries/",
+        "/en-us/evaluation-packet-scaffolding/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/uai-1-no-op-triggers.json/",
+      "source_count": 80,
+      "examples": [
+        "/en-us/agent-capability-framework/",
+        "/en-us/ecosystem-authority-boundaries/",
+        "/en-us/evaluation-packet-scaffolding/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/uai-1-authority-boundaries.json/",
+      "source_count": 80,
+      "examples": [
+        "/en-us/agent-capability-framework/",
+        "/en-us/ecosystem-authority-boundaries/",
+        "/en-us/evaluation-packet-scaffolding/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/uai-1-conformance-targets.json/",
+      "source_count": 80,
+      "examples": [
+        "/en-us/agent-capability-framework/",
+        "/en-us/ecosystem-authority-boundaries/",
+        "/en-us/evaluation-packet-scaffolding/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai_memory/uai-ai-memory-starter.zip",
+      "source_count": 1,
+      "examples": [
+        "/en-us/ai-memory/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/specification/project-handoff/uai-project-handoff-starter.zip",
+      "source_count": 3,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/specification/project-handoff/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-agent-session-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-onboarding-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-decision-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-external-handoff-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-incident-audit-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-llm-wiki-export-memory-starter.zip",
+      "source_count": 3,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/ai-memory/llm-wiki/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-office-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-executive-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-personal-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-chatbot-friend-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-companion-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-tutor-coach-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-creative-partner-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-household-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-customer-front-desk-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-general-non-project-ai-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/en-us/ai-memory/",
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-files/persona-uai/personality-packs/uaix-advanced-persona-profile-package.uaix",
+      "source_count": 4,
+      "examples": [
+        "/en-us/ai-memory/uai-files/persona-uai/personality-packs/",
+        "/es-es/ai-memory/uai-files/persona-uai/personality-packs/",
+        "/fr-fr/ai-memory/uai-files/persona-uai/personality-packs/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-files/persona-uai/personality-packs/uaix-advanced-persona-profile-package.zip",
+      "source_count": 4,
+      "examples": [
+        "/en-us/ai-memory/uai-files/persona-uai/personality-packs/",
+        "/es-es/ai-memory/uai-files/persona-uai/personality-packs/",
+        "/fr-fr/ai-memory/uai-files/persona-uai/personality-packs/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-files/persona-uai/personality-packs/uaix-advanced-persona-profile-package.txt",
+      "source_count": 4,
+      "examples": [
+        "/en-us/ai-memory/uai-files/persona-uai/personality-packs/",
+        "/es-es/ai-memory/uai-files/persona-uai/personality-packs/",
+        "/fr-fr/ai-memory/uai-files/persona-uai/personality-packs/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/memory-firewall.json/",
+      "source_count": 4,
+      "examples": [
+        "/en-us/governance/principles/",
+        "/es-es/governance/principles/",
+        "/fr-fr/governance/principles/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/evaluation-packet-scaffolding.json/",
+      "source_count": 4,
+      "examples": [
+        "/en-us/governance/principles/",
+        "/es-es/governance/principles/",
+        "/fr-fr/governance/principles/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/minimal-access-tier.json/",
+      "source_count": 24,
+      "examples": [
+        "/en-us/guides/agent-capability-ladder/",
+        "/en-us/guides/chatbot-access/",
+        "/en-us/guides/get-action-pattern/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/get-action-pattern.json/",
+      "source_count": 24,
+      "examples": [
+        "/en-us/guides/agent-capability-ladder/",
+        "/en-us/guides/chatbot-access/",
+        "/en-us/guides/get-action-pattern/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/wp-content/themes/uaix-authority-theme/assets/downloads/uaix-talisman-client-v3.198.0.zip",
+      "source_count": 4,
+      "examples": [
+        "/en-us/guides/uaix-talisman-client/",
+        "/es-es/guides/uaix-talisman-client/",
+        "/fr-fr/guides/uaix-talisman-client/"
+      ],
+      "status": 301,
+      "location": "http://127.0.0.1:18741/downloads/uaix-talisman-client-v3.198.0.zip"
+    },
+    {
+      "target": "/wp-content/themes/uaix-authority-theme/assets/downloads/uaix-uai-1-agent-skill-v0.1.0.zip",
+      "source_count": 4,
+      "examples": [
+        "/en-us/guides/uaix-uai-1-agent-skill/",
+        "/es-es/guides/uaix-uai-1-agent-skill/",
+        "/fr-fr/guides/uaix-uai-1-agent-skill/"
+      ],
+      "status": 301,
+      "location": "http://127.0.0.1:18741/downloads/uaix-uai-1-agent-skill-v0.1.0.zip"
+    },
+    {
+      "target": "/agent-compatibility.json/",
+      "source_count": 16,
+      "examples": [
+        "/en-us/spec/",
+        "/en-us/spec/agent-fallbacks/",
+        "/en-us/spec/capability-adaptive-agent-interoperability/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/en-us/ai-memory/uai-ai-memory-starter.zip",
+      "source_count": 1,
+      "examples": [
+        "/en-us/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/wp-content/themes/uaix-authority-theme/assets/downloads/uai-memory-management-v3.198.0.zip",
+      "source_count": 8,
+      "examples": [
+        "/en-us/tools/uai-memory-management/",
+        "/en-us/tools/uaix-agents-protocol/",
+        "/es-es/tools/uai-memory-management/"
+      ],
+      "status": 301,
+      "location": "http://127.0.0.1:18741/downloads/uai-memory-management-v3.198.0.zip"
+    },
+    {
+      "target": "/en-us/governance/cognitive-liberty-charter/history/",
+      "source_count": 1,
+      "examples": [
+        "/en-us/governance/cognitive-liberty-charter/history/2026-06-15/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/sitemap/",
+      "source_count": 218,
+      "examples": [
+        "/zh-cn/",
+        "/zh-cn/about/",
+        "/zh-cn/about/contact-and-review/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/sitemap.xml",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/about/references/",
+        "/zh-cn/tools/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/sitemap.html",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/about/references/",
+        "/zh-cn/tools/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai_memory/uai-ai-memory-starter.zip",
+      "source_count": 1,
+      "examples": [
+        "/zh-cn/ai-memory/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/specification/project-handoff/uai-project-handoff-starter.zip",
+      "source_count": 3,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/specification/project-handoff/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-agent-session-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-onboarding-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-decision-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-external-handoff-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-incident-audit-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-llm-wiki-export-memory-starter.zip",
+      "source_count": 3,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/ai-memory/llm-wiki/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-office-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-executive-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-personal-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-chatbot-friend-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-companion-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-tutor-coach-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-creative-partner-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-household-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-customer-front-desk-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-general-non-project-ai-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/zh-cn/ai-memory/",
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/ai-memory/uai-ai-memory-starter.zip",
+      "source_count": 1,
+      "examples": [
+        "/zh-cn/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/zh-cn/governance/cognitive-liberty-charter/history/",
+      "source_count": 1,
+      "examples": [
+        "/zh-cn/governance/cognitive-liberty-charter/history/2026-06-15/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/sitemap/",
+      "source_count": 218,
+      "examples": [
+        "/fr-fr/",
+        "/fr-fr/about/",
+        "/fr-fr/about/contact-and-review/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/sitemap.xml",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/about/references/",
+        "/fr-fr/tools/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/sitemap.html",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/about/references/",
+        "/fr-fr/tools/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai_memory/uai-ai-memory-starter.zip",
+      "source_count": 1,
+      "examples": [
+        "/fr-fr/ai-memory/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/specification/project-handoff/uai-project-handoff-starter.zip",
+      "source_count": 3,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/specification/project-handoff/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-agent-session-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-onboarding-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-decision-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-external-handoff-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-incident-audit-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-llm-wiki-export-memory-starter.zip",
+      "source_count": 3,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/ai-memory/llm-wiki/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-office-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-executive-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-personal-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-chatbot-friend-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-companion-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-tutor-coach-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-creative-partner-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-household-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-customer-front-desk-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-general-non-project-ai-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/fr-fr/ai-memory/",
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/ai-memory/uai-ai-memory-starter.zip",
+      "source_count": 1,
+      "examples": [
+        "/fr-fr/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/fr-fr/governance/cognitive-liberty-charter/history/",
+      "source_count": 1,
+      "examples": [
+        "/fr-fr/governance/cognitive-liberty-charter/history/2026-06-15/"
+      ],
+      "status": 404,
+      "location": null
+    },
+    {
+      "target": "/es-es/sitemap/",
+      "source_count": 218,
+      "examples": [
+        "/es-es/",
+        "/es-es/about/",
+        "/es-es/about/contact-and-review/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/sitemap.xml",
+      "source_count": 2,
+      "examples": [
+        "/es-es/about/references/",
+        "/es-es/tools/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/sitemap.html",
+      "source_count": 2,
+      "examples": [
+        "/es-es/about/references/",
+        "/es-es/tools/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai_memory/uai-ai-memory-starter.zip",
+      "source_count": 1,
+      "examples": [
+        "/es-es/ai-memory/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/specification/project-handoff/uai-project-handoff-starter.zip",
+      "source_count": 3,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/specification/project-handoff/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-agent-session-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-onboarding-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-decision-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-external-handoff-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-incident-audit-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-llm-wiki-export-memory-starter.zip",
+      "source_count": 3,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/ai-memory/llm-wiki/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-office-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-executive-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-personal-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-chatbot-friend-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-companion-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-tutor-coach-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-creative-partner-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-household-assistant-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-customer-front-desk-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-general-non-project-ai-memory-starter.zip",
+      "source_count": 2,
+      "examples": [
+        "/es-es/ai-memory/",
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/ai-memory/uai-ai-memory-starter.zip",
+      "source_count": 1,
+      "examples": [
+        "/es-es/tools/ai-memory-package-wizard/"
+      ],
+      "status": 200,
+      "location": null
+    },
+    {
+      "target": "/es-es/governance/cognitive-liberty-charter/history/",
+      "source_count": 1,
+      "examples": [
+        "/es-es/governance/cognitive-liberty-charter/history/2026-06-15/"
+      ],
+      "status": 404,
+      "location": null
+    }
+  ]
+}

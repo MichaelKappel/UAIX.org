@@ -1,0 +1,76 @@
+{
+  "scope": "Four actual PHP CLI SSR renders, not HTTP, live origin or hydrated browser. View explicitly strips complete-package controls and inserts separate draft-only interface; controller draft path serializes indexed .txt previews plus unreviewed_draft/installable false. Local Chromium navigation attempts with all requests intercepted were blocked by environment before hydration; no actual download or browser test pass. No external fetch or publication. No bypass attempted after blocker.",
+  "source_hashes": {
+    ".uaix-runtime/resources/views/tools/wizard.php": "a1a69bf67b993a7fa085e5d7b03ce498a06d0ad4eb4e485bb1a499b985614322",
+    "assets/js/memory-wizard/controller.js": "0ddc17e9cc0d6c9564b58e1d5c24ec5efe1af532c43a9f2f7fb4cfe1c3acf837",
+    "assets/js/ai-memory-wizard-core.js": "ab141ba77a73f355aa7341bec7d32d85590ca4eedaa0300b7e560099d5049617"
+  },
+  "view_line_refs": [
+    63,
+    88,
+    89
+  ],
+  "controller_line_refs": [
+    63,
+    70,
+    111,
+    117,
+    217,
+    234
+  ],
+  "results": [
+    {
+      "locale": "en-us",
+      "route": "/en-us/tools/ai-memory-package-wizard/?advanced-persona=1&loops=1",
+      "render_sha256": "68a2f366858e8276f997446fed302ceec075612af8b74cc7099f73be388dd03d",
+      "bytes": 281470,
+      "full_zip_controls": 0,
+      "draft_zip_controls": 1,
+      "draft_control_text": "Download draft ZIP",
+      "draft_boundary_text": "Inspect what your selections will produce. Drafts are private, unreviewed templates, not finished project memory. Do not enter secrets."
+    },
+    {
+      "locale": "zh-cn",
+      "route": "/zh-cn/tools/ai-memory-package-wizard/?advanced-persona=1&loops=1",
+      "render_sha256": "b2646edafae0cc4a4b3987f48594d797ec99262fe7624476968078451a6fc620",
+      "bytes": 275731,
+      "full_zip_controls": 0,
+      "draft_zip_controls": 1,
+      "draft_control_text": "Download draft ZIP",
+      "draft_boundary_text": "Inspect what your selections will produce. Drafts are private, unreviewed templates, not finished project memory. Do not enter secrets."
+    },
+    {
+      "locale": "fr-fr",
+      "route": "/fr-fr/tools/ai-memory-package-wizard/?advanced-persona=1&loops=1",
+      "render_sha256": "2771e286bd6bb4a12236e906646370f3bdc4ef9020da0a5c58add38bef59391a",
+      "bytes": 296963,
+      "full_zip_controls": 0,
+      "draft_zip_controls": 1,
+      "draft_control_text": "Download draft ZIP",
+      "draft_boundary_text": "Inspect what your selections will produce. Drafts are private, unreviewed templates, not finished project memory. Do not enter secrets."
+    },
+    {
+      "locale": "es-es",
+      "route": "/es-es/tools/ai-memory-package-wizard/?advanced-persona=1&loops=1",
+      "render_sha256": "c23bf37561c31060ba07bc25ecf36401ebc5b15ec44cd17bb25d81c6cab15a4d",
+      "bytes": 293841,
+      "full_zip_controls": 0,
+      "draft_zip_controls": 1,
+      "draft_control_text": "Download draft ZIP",
+      "draft_boundary_text": "Inspect what your selections will produce. Drafts are private, unreviewed templates, not finished project memory. Do not enter secrets."
+    }
+  ],
+  "browser_attempts": [
+    {
+      "target": "intercepted canonical origin replay",
+      "result": "net::ERR_BLOCKED_BY_ADMINISTRATOR",
+      "stage": "page.goto before hydration"
+    },
+    {
+      "target": "loopback replay",
+      "result": "net::ERR_BLOCKED_BY_ADMINISTRATOR",
+      "stage": "page.goto before hydration"
+    }
+  ],
+  "browser_log": "checks/wizard-browser-blocker-4.52.24.txt"
+}

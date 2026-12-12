@@ -1,0 +1,2457 @@
+{
+  "records": [
+    {
+      "id": "page:ai-memory/uai-files",
+      "locale": "zh-CN",
+      "scope": "demonstrated stale prior reviewed guide; correction without indexing delta",
+      "source_record_sha256": "2e6aa5ec83c8bdb3a95121f295251deb6e9c1a15de81032ac6057973c754b6a3",
+      "source_body_sha256": "a51fc05f73be06945da65c61fdb1ef9e7032b4a0236fd4a0d4c5fd407d3f5a75",
+      "prior_record_sha256": "d0337ad888ca8e48ae150044231496ba3e032bf78d36b82738b3c3572fe07da0",
+      "prior_body_sha256": "f522021bbc8f7d9f41c5eb4a3cd3f74c4af306438df55b1ed168beed937a5f15",
+      "reviewed_record_sha256": "e1518ef25052513f6508aaf43ce2f7da412d912c6eda5868e98791bd4c6ae9f9",
+      "reviewed_body_sha256": "b3748542ce28c63852f1c7a70bb9fea542f6dab48e29d585d26d59dfef165fa0",
+      "translated_source_body_sha256": "3100796f48820d3a3c78c256a3aec3de9de068575774ce688820ab8ed20e4c29",
+      "localized_authority_note": "英文 UAI-1 规范和机器可读 JSON 记录仍为权威来源。本译文仅供辅助阅读，不改变规范要求或机器数据。",
+      "title": "每个 UAIX .uai 内存文件详解",
+      "excerpt": "UAIX .uai 包文件公开指南，涵盖封闭必需文件集规则、必需读取顺序、详情页面和机器可读文件摘要。",
+      "title_source": "Every UAIX .uai Memory File, Explained",
+      "excerpt_source": "Public guide to UAIX .uai package files, closed required-file-set rules, required read order, detail pages, and machine-readable file digests.",
+      "translated_text_nodes": 385,
+      "prior_links": 71,
+      "anchors": 76,
+      "prior_code_literals": 89,
+      "code_literals": 96,
+      "machine_scripts": 1,
+      "raw_machine_cells": 0,
+      "explicit_ids": [],
+      "segment_comparisons": [
+        {
+          "source": "UAIX .uai files are structured memory and handoff records for agents and human reviewers. They make package state portable, inspectable, bounded, and reviewable across sessions, tools, and teams.",
+          "translation": "UAIX .uai 文件是面向代理和人工审查者的结构化内存与交接记录。它们使包状态能够跨会话、工具和团队移交、检查、限定范围及审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Closed required-file-set rule:",
+          "translation": "封闭必需文件集规则：",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " every UAIX package file is universal required, profile-required, content-triggered required, configuration-specific required, or out of scope. UAIX does not describe package files with softer file-status terms.",
+          "translation": "每个 UAIX 包文件均属于通用必需、配置文件必需、内容触发必需、配置特定必需或不在范围内。UAIX 不使用更宽松的文件状态术语描述包文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "What .uai Files Are",
+          "translation": "什么是 .uai 文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "A .uai file is a typed record inside a package. It carries accepted context, boundaries, owner intent, handoff instructions, or evidence for a declared package scope. It is not magic memory, runtime execution, certification, proof of consciousness, or a substitute for human review.",
+          "translation": ".uai 文件是包内的一条类型化记录，承载声明包范围内已接受的上下文、边界、所有者意图、交接指令或证据。它不是神奇的记忆、运行时执行、认证、意识证明或人工审查的替代品。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "File Taxonomy",
+          "translation": "文件分类",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Universal lifecycle and protection policy",
+          "translation": "通用生命周期与保护政策",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Universal required file",
+          "translation": " — 通用必需文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Universal launch-baseline anchors",
+          "translation": "通用启动基准锚点",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/short-term-memory-uai"
+        },
+        {
+          "source": " - Universal required file",
+          "translation": " — 通用必需文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Universal required file",
+          "translation": " — 通用必需文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Universal required guardrail file. Read and obey by default; modify only on explicit human artifact-and-operation order.",
+          "translation": " — 通用必需防护规则文件。默认读取并遵守；仅在明确的人类工件及操作命令下修改。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Universal required guardrail file. Read and obey by default; modify only on explicit human artifact-and-operation order.",
+          "translation": " — 通用必需防护规则文件。默认读取并遵守；仅在明确的人类工件及操作命令下修改。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Universal required guardrail file. Read and obey by default; modify only on explicit human artifact-and-operation order.",
+          "translation": " — 通用必需防护规则文件。默认读取并遵守；仅在明确的人类工件及操作命令下修改。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Project Handoff startup files",
+          "translation": "Project Handoff 启动文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Project Handoff packages",
+          "translation": " — Project Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Project Handoff packages",
+          "translation": " — Project Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Project Handoff packages",
+          "translation": " — Project Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": " - Required for Project Handoff packages and project/developer packages",
+          "translation": " — Project Handoff 包和项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Project Handoff packages and project/developer packages",
+          "translation": " — Project Handoff 包和项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Project Handoff packages and project/developer packages",
+          "translation": " — Project Handoff 包和项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Project Handoff packages and project/developer packages",
+          "translation": " — Project Handoff 包和项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Project Handoff packages and Decision Memory packages",
+          "translation": " — Project Handoff 包和 Decision Memory 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages",
+          "translation": " — 项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages that carry unresolved decisions, risks, or owner questions",
+          "translation": " — 携带未解决决策、风险或所有者问题的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages",
+          "translation": " — 项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages with named owners, reviewers, or approval roles",
+          "translation": " — 具有明确所有者、审查者或审批角色的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages that declare agent-specific operating instructions",
+          "translation": " — 声明代理专用操作指令的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Developer and release evidence files",
+          "translation": "开发者与发布证据文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages and release-bound packages",
+          "translation": " — 项目/开发者包和与发布绑定的包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages and packages that declare code, automation, executable workflow, or code-like artifacts",
+          "translation": " — 项目/开发者包及声明代码、自动化、可执行工作流或类代码工件的包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai.",
+          "translation": " — 处理代码、自动化、可执行工作流或类代码工件的代理必须包含 next-recursive-prompt.uai。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for release-bound deployment packages and production package builds",
+          "translation": " — 与发布绑定的部署包及生产包构建必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages that declare runtime, framework, hosting, or dependency stack",
+          "translation": " — 声明运行时、框架、托管或依赖技术栈的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages that declare architecture, modules, integrations, or code-bearing work",
+          "translation": " — 声明架构、模块、集成或含代码工作的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Developer and publication evidence files",
+          "translation": "开发者与出版证据文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages that declare design, editorial, brand, or interface style",
+          "translation": " — 声明设计、编辑、品牌或界面风格的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Long-memory and transfer files",
+          "translation": "长期内存与移交文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for AI Memory packages",
+          "translation": " — AI Memory 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Long-Term Memory packages",
+          "translation": " — Long-Term Memory 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Agent File Handoff packages",
+          "translation": " — Agent File Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Evidence and audit files",
+          "translation": "证据与审计文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for Agent File Handoff packages that declare intake outcome evidence",
+          "translation": " — 声明接收处理结果证据的 Agent File Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages that carry security, privacy, deployment, legal, product, or reliability risk",
+          "translation": " — 携带安全、隐私、部署、法律、产品或可靠性风险的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for project/developer packages and release-bound packages",
+          "translation": " — 项目/开发者包和与发布绑定的包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Assistant and persona profile files",
+          "translation": "助手与人格配置文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " - Required for non-project assistant packages, persona profile packages, advanced_persona_profile packages, bounded personality packages, and packages that support persona switching.",
+          "translation": " — 非项目助手包、人格配置文件包、advanced_persona_profile 包、有界人格包及支持人格切换的包必需。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Master Matrix",
+          "translation": "主矩阵",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "File",
+          "translation": "文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Category",
+          "translation": "类别",
+          "provenance": "page:ai-ready-web/validator-testing"
+        },
+        {
+          "source": "Required status",
+          "translation": "必需状态",
+          "provenance": "page:ai-memory/uai-files/persona-uai/personality-packs"
+        },
+        {
+          "source": "Primary purpose",
+          "translation": "主要用途",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Main reader",
+          "translation": "主要读者",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Update frequency",
+          "translation": "更新频率",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Human review requirement",
+          "translation": "人工审查要求",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "No-op trigger type",
+          "translation": "不执行操作的触发条件类型",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Detail page",
+          "translation": "详情页",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Universal lifecycle and protection policy",
+          "translation": "通用生命周期与保护政策",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Universal required file",
+          "translation": "通用必需文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/short-term-memory-uai"
+        },
+        {
+          "source": "Defines memory lifecycle, hot and cold boundaries, compaction cadence, archival policy, promotion and demotion rules, access controls, default active instruction anchors, review gates, validation behavior, and memory write safety.",
+          "translation": "定义内存生命周期、热冷边界、压缩频率、归档政策、提升与降级规则、访问控制、默认活动指令锚点、审查门禁、验证行为及内存写入安全。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, validator, package builder, human reviewer, package steward",
+          "translation": "接收方 AI、验证器、包构建器、人工审查者、包管理者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "At package creation and whenever lifecycle, active instruction anchor, validation, access, archival, or memory-write rules change.",
+          "translation": "创建包时，以及生命周期、活动指令锚点、验证、访问、归档或内存写入规则变更时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before first use and before any lifecycle, active instruction anchor, or access-control change.",
+          "translation": "首次使用前，以及任何生命周期、活动指令锚点或访问控制变更前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing or invalid memory-maintenance.uai, Totem/Taboo/Talisman missing from the required active-anchor read set, missing hot/cold boundary, missing archival rule, or missing enforcement behavior.",
+          "translation": "memory-maintenance.uai 缺失或无效，Totem/Taboo/Talisman 未纳入必需的活动锚点读取集，热冷边界缺失，归档规则缺失，或缺少执行规则的行为。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "memory-maintenance.uai",
+          "translation": "memory-maintenance.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Universal launch-baseline anchors",
+          "translation": "通用启动基准锚点",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/short-term-memory-uai"
+        },
+        {
+          "source": "Universal required file",
+          "translation": "通用必需文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/short-term-memory-uai"
+        },
+        {
+          "source": "Names the package, owner, source authority, declared profiles, namespace, sensitivity boundary, and actor boundary.",
+          "translation": "声明包名称、所有者、源权威、已声明配置文件、命名空间、敏感性边界和行为主体边界。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, human reviewer, package steward",
+          "translation": "接收方 AI、人工审查者、包管理者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "At package creation and whenever ownership, namespace, authority, sharing boundary, or declared profile changes.",
+          "translation": "创建包时，以及所有权、命名空间、权威、共享边界或声明的配置文件变更时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before first use and before any identity, ownership, authority, or namespace change.",
+          "translation": "首次使用前，以及任何身份、所有权、权威或命名空间变更前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing owner, unclear source authority, namespace collision, unsupported declared profile, or contradictory identity.",
+          "translation": "所有者缺失、源权威不清、命名空间冲突、声明的配置文件缺乏支持，或身份相互矛盾。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "identity.uai",
+          "translation": "identity.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Universal launch-baseline anchors",
+          "translation": "通用启动基准锚点",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/short-term-memory-uai"
+        },
+        {
+          "source": "Universal required file",
+          "translation": "通用必需文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/short-term-memory-uai"
+        },
+        {
+          "source": "Captures the current environment, workspace root, canonical locations, external systems, time boundary, and routing context.",
+          "translation": "记录当前环境、工作区根目录、规范位置、外部系统、时间边界和路由上下文。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and operators moving between workspaces or deployments",
+          "translation": "在工作区或部署之间转移的接收方 AI 和操作人员",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Whenever workspace paths, deployment targets, ecosystem roles, active sites, or operating assumptions change.",
+          "translation": "工作区路径、部署目标、生态系统角色、活动站点或运行假设变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required when the file changes project ownership, canonical paths, deployment posture, or public ecosystem claims.",
+          "translation": "当文件改变项目所有权、规范路径、部署姿态或公开生态系统声明时，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Ambiguous workspace, stale production target, missing canonical root, or conflict with local AGENTS.md guidance.",
+          "translation": "工作区含糊、生产目标过时、缺少规范根目录，或与本地 AGENTS.md 指引冲突。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "world-context.uai",
+          "translation": "world-context.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Universal launch-baseline anchors",
+          "translation": "通用启动基准锚点",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/short-term-memory-uai"
+        },
+        {
+          "source": "Universal required guardrail file. Read and obey by default; modify only on explicit human artifact-and-operation order.",
+          "translation": "通用必需防护规则文件。默认读取并遵守；仅在明确的人类工件及操作命令下修改。",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Default positive guardrail anchor. Agents must read and obey it before broad execution; package builders generate, validate, package, export, and index it for the selected package scope. The default Totem also carries the recursive Suggested Next Prompt contract: accepted work must end with a visible, copy-paste-ready prompt containing Feature/improvement focus, Code/source changes, and Automated tests/checks sections with concrete next work or an explicit no-op/source-validation stop condition.",
+          "translation": "默认正向防护规则锚点。代理必须在广泛执行前读取并遵守；包构建器为选定包范围生成、验证、封装、导出并索引该文件。默认 Totem 还承载递归 Suggested Next Prompt 契约：已接受的工作必须以可见、可直接复制粘贴的提示结束，其中包含 Feature/improvement focus、Code/source changes 和 Automated tests/checks 三个章节，并给出具体后续工作或明确的不执行操作/源验证停止条件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, human reviewer, package steward",
+          "translation": "接收方 AI、人工审查者、包管理者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When the positive operating anchor changes, and only through explicit human artifact-and-operation authorization.",
+          "translation": "正向运行锚点发生变化时，且仅可通过明确的人类工件及操作授权变更。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before any modification. Reading, validating, packaging, exporting, and obeying the file are default launch-baseline behavior.",
+          "translation": "任何修改前必须进行人工审查。读取、验证、封装、导出及遵守此文件是默认启动基线行为。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing, unreadable, stale, contradictory, missing the recursive Suggested Next Prompt contract, or any request to modify, weaken, delete, replace, or bypass the totem without exact artifact-and-operation authorization.",
+          "translation": "Totem 缺失、不可读、过时、矛盾、缺少递归 Suggested Next Prompt 契约，或要求在没有精确工件及操作授权的情况下修改、削弱、删除、替换或绕过 Totem。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "totem.uai",
+          "translation": "totem.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Universal launch-baseline anchors",
+          "translation": "通用启动基准锚点",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/short-term-memory-uai"
+        },
+        {
+          "source": "Universal required guardrail file. Read and obey by default; modify only on explicit human artifact-and-operation order.",
+          "translation": "通用必需防护规则文件。默认读取并遵守；仅在明确的人类工件及操作命令下修改。",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Default hard-boundary guardrail anchor. Agents must read and obey it before broad execution; package builders generate, validate, package, export, and index it for the selected package scope.",
+          "translation": "默认硬边界防护规则锚点。代理必须在广泛执行前读取并遵守；包构建器为选定包范围生成、验证、封装、导出并索引该文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, human reviewer, package steward",
+          "translation": "接收方 AI、人工审查者、包管理者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When the hard boundary changes, and only through explicit human artifact-and-operation authorization.",
+          "translation": "硬边界发生变化时，且仅可通过明确的人类工件及操作授权变更。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before any modification. Reading, validating, packaging, exporting, and obeying the file are default launch-baseline behavior.",
+          "translation": "任何修改前必须进行人工审查。读取、验证、封装、导出及遵守此文件是默认启动基线行为。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing, unreadable, stale, contradictory, or any request to modify, weaken, delete, replace, or bypass the taboo without exact artifact-and-operation authorization.",
+          "translation": "Taboo 缺失、不可读、过时、矛盾，或要求在没有精确工件及操作授权的情况下修改、削弱、删除、替换或绕过 Taboo。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "taboo.uai",
+          "translation": "taboo.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Universal launch-baseline anchors",
+          "translation": "通用启动基准锚点",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/short-term-memory-uai"
+        },
+        {
+          "source": "Universal required guardrail file. Read and obey by default; modify only on explicit human artifact-and-operation order.",
+          "translation": "通用必需防护规则文件。默认读取并遵守；仅在明确的人类工件及操作命令下修改。",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Default governance and change-control anchor. Agents must read and obey it before broad execution; package builders generate, validate, package, export, and index it for the selected package scope.",
+          "translation": "默认治理及变更控制锚点。代理必须在广泛执行前读取并遵守；包构建器为选定包范围生成、验证、封装、导出并索引该文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, human reviewer, package steward",
+          "translation": "接收方 AI、人工审查者、包管理者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When governance, no-op, talk-back, or anchor change-control instructions change, and only through explicit human artifact-and-operation authorization.",
+          "translation": "治理、不执行操作、反馈异议或锚点变更控制指令发生变化时，且仅可通过明确的人类工件及操作授权变更。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before any modification. Reading, validating, packaging, exporting, and obeying the file are default launch-baseline behavior.",
+          "translation": "任何修改前必须进行人工审查。读取、验证、封装、导出及遵守此文件是默认启动基线行为。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing, unreadable, stale, contradictory, or any request to modify, weaken, delete, replace, or bypass the talisman without exact artifact-and-operation authorization.",
+          "translation": "Talisman 缺失、不可读、过时、矛盾，或要求在没有精确工件及操作授权的情况下修改、削弱、删除、替换或绕过 Talisman。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "talisman.uai",
+          "translation": "talisman.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Assistant and persona profile files",
+          "translation": "助手与人格配置文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for non-project assistant packages, persona profile packages, advanced_persona_profile packages, bounded personality packages, and packages that support persona switching.",
+          "translation": "非项目助手包、人格配置文件包、advanced_persona_profile 包、有界人格包及支持人格切换的包必需。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Carries the bounded source persona, voice, symbolic posture, interaction traits, continuity cues, and switching boundary for assistant/persona packages without mixing persona with project architecture.",
+          "translation": "为助手或人格包承载有界的源人格、语气、象征姿态、互动特征、连续性线索及切换边界，而不将人格与项目架构混为一谈。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Assistant runtime, desktop client importer, receiving AI, human reviewer",
+          "translation": "助手运行时、桌面客户端导入器、接收方 AI、人工审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When persona traits, voice, symbolic posture, switching behavior, or user-facing relationship boundary changes.",
+          "translation": "人格特征、语气、象征姿态、切换行为或面向用户的关系边界发生变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before first use and before any persona, voice, relationship, or switching-boundary change.",
+          "translation": "首次使用前，以及任何人格、语气、关系或切换边界变更前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing persona.uai in a declared persona/profile package, unbounded identity claims, hidden manipulation, unsupported capability claims, or conflict with Totem, Taboo, Talisman, privacy, or user consent.",
+          "translation": "声明了人格或配置文件的包缺少 persona.uai，存在无界身份声明、隐蔽操控、缺乏支持的能力声明，或与 Totem、Taboo、Talisman、隐私或用户同意相冲突。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "persona.uai",
+          "translation": "persona.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Project Handoff startup files",
+          "translation": "Project Handoff 启动文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for Project Handoff packages",
+          "translation": "Project Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Gives the receiving agent a bounded startup sequence, required read order, goals, budgets, and first safe actions.",
+          "translation": "为接收方代理提供有界启动顺序、必需读取顺序、目标、预算及首批安全操作。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI starting a project handoff",
+          "translation": "开始项目交接的接收方 AI",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Before each Project Handoff package is issued and after startup instructions change.",
+          "translation": "每次发出 Project Handoff 包之前，以及启动指令变更之后。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before handoff because it shapes the first operating pass.",
+          "translation": "交接前必须进行人工审查，因为它决定首轮操作。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing startup order, budget conflict, unsupported goal, or unsafe first action.",
+          "translation": "缺少启动顺序、预算冲突、目标缺乏支持或首个操作不安全。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "startup-packet.uai",
+          "translation": "startup-packet.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Project Handoff startup files",
+          "translation": "Project Handoff 启动文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for Project Handoff packages",
+          "translation": "Project Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Summarizes platform, repository, runtime, package family, capability, and tool expectations for the receiving agent.",
+          "translation": "概述接收方代理的平台、仓库、运行时、包系列、能力及工具预期。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and implementation reviewer",
+          "translation": "接收方 AI 和实现审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When platform, runtime, tools, repository layout, or package family changes.",
+          "translation": "平台、运行时、工具、仓库布局或包系列发生变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required when it changes available capability, runtime assumption, deployment path, or tool boundary.",
+          "translation": "当它改变可用能力、运行时假设、部署路径或工具边界时，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Runtime mismatch, missing tool boundary, unsupported capability, or stale platform description.",
+          "translation": "运行时不匹配、缺少工具边界、能力缺乏支持或平台描述过时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "system-profile.uai",
+          "translation": "system-profile.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Project Handoff startup files",
+          "translation": "Project Handoff 启动文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for Project Handoff packages",
+          "translation": "Project Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Tells the next agent exactly what it is receiving, what is expected, what is blocked, and where to report back.",
+          "translation": "准确说明下一个代理收到什么、预期做什么、存在哪些阻碍及向何处报告。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and handoff reviewer",
+          "translation": "接收方 AI 与交接审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "At each handoff boundary and after blocker, owner, or deliverable changes.",
+          "translation": "每个交接边界，以及阻碍、所有者或交付物发生变化之后。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before cross-agent or cross-session transfer.",
+          "translation": "跨代理或跨会话移交前必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Ambiguous receiver, stale blocker, unclear deliverable, or missing evidence route.",
+          "translation": "接收方含糊、阻碍过时、交付物不清或缺少证据路径。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "receiver-brief.uai",
+          "translation": "receiver-brief.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for Project Handoff packages and project/developer packages",
+          "translation": "Project Handoff 包和项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Holds accepted project context, definitions, domain facts, constraints already reviewed, and current operating assumptions.",
+          "translation": "保存已接受的项目上下文、定义、领域事实、已经审查的约束和当前运行假设。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and project reviewer",
+          "translation": "接收方 AI 与项目审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "After reviewed facts change or new accepted context becomes necessary for future work.",
+          "translation": "经过审查的事实变化，或未来工作需要新接受的上下文之后。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for facts that affect public claims, ownership, architecture, security, legal posture, or user commitments.",
+          "translation": "影响公开声明、所有权、架构、安全、法律姿态或用户承诺的事实必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Unreviewed context, stale domain fact, source conflict, or contradiction with world-context.uai.",
+          "translation": "未经审查的上下文、过时的领域事实、源冲突或与 world-context.uai 矛盾。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "context.uai",
+          "translation": "context.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for Project Handoff packages and project/developer packages",
+          "translation": "Project Handoff 包和项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Records hard technical, legal, product, workflow, deployment, and editing constraints for the package scope.",
+          "translation": "记录包范围内的硬性技术、法律、产品、工作流、部署及编辑约束。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, developer, reviewer",
+          "translation": "接收方 AI、开发者、审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Whenever a constraint is added, retired, tightened, or replaced by a stronger local rule.",
+          "translation": "添加、退役、收紧约束或以更强的本地规则替换约束时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required when a constraint changes safety, deployment, data handling, versioning, or public claims.",
+          "translation": "约束改变安全、部署、数据处理、版本管理或公开声明时，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Constraint conflict, missing deployment rule, stale authority, or task requiring a forbidden action.",
+          "translation": "约束冲突、缺少部署规则、权威过时或任务要求被禁止的操作。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "constraints.uai",
+          "translation": "constraints.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for Project Handoff packages and project/developer packages",
+          "translation": "Project Handoff 包和项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Tracks what has been completed, what remains, what was verified, and what changed since the last handoff.",
+          "translation": "追踪已完成、待完成、已验证以及自上次交接以来发生的变化。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and project reviewer",
+          "translation": "接收方 AI 与项目审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "After each meaningful work segment, test pass, blocker resolution, or release preparation step.",
+          "translation": "每个有意义的工作片段、测试通过、阻碍解除或发布准备步骤之后。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required when progress changes deployment readiness, release status, or handoff scope.",
+          "translation": "进度改变部署就绪性、发布状态或交接范围时，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Progress conflict, unverified claimed completion, missing test evidence, or stale blocker status.",
+          "translation": "进度冲突、未经验证的完成声明、缺少测试证据或阻碍状态过时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "progress.uai",
+          "translation": "progress.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for Project Handoff packages and project/developer packages",
+          "translation": "Project Handoff 包和项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Captures recurring operational commands, local services, deployment flows, maintenance paths, and environment checks.",
+          "translation": "记录重复使用的操作命令、本地服务、部署流程、维护路径及环境检查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and operator",
+          "translation": "接收方 AI 和操作人员",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When commands, ports, service names, local tooling, deployment flows, or maintenance routines change.",
+          "translation": "命令、端口、服务名称、本地工具、部署流程或维护例程变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for production-affecting operations, credentials posture, deploy paths, or destructive maintenance rules.",
+          "translation": "影响生产的操作、凭证姿态、部署路径或破坏性维护规则必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Unknown command scope, stale service path, unsafe operation, or missing deployment checklist.",
+          "translation": "命令范围未知、服务路径过时、操作不安全或缺少部署检查清单。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "operations.uai",
+          "translation": "operations.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Developer and release evidence files",
+          "translation": "开发者与发布证据文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for project/developer packages and release-bound packages",
+          "translation": "项目/开发者包和与发布绑定的包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Defines validation commands, manual QA gates, coverage expectations, known blockers, and release-readiness checks.",
+          "translation": "定义验证命令、人工 QA 门禁、覆盖范围预期、已知阻碍及发布就绪性检查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Developer agent, reviewer, release owner",
+          "translation": "开发代理、审查者、发布所有者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Whenever code, tests, packaging, deployment, public routes, or QA expectations change.",
+          "translation": "代码、测试、封装、部署、公开路由或 QA 预期变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before release-bound handoff or production package build.",
+          "translation": "与发布绑定的交接或生产包构建前必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing validation path, stale test command, unreviewed failed check, or release without evidence.",
+          "translation": "缺少验证路径、测试命令过时、未审查的失败检查，或没有证据的发布。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "test-plan.uai",
+          "translation": "test-plan.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Developer and release evidence files",
+          "translation": "开发者与发布证据文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for project/developer packages and packages that declare code, automation, executable workflow, or code-like artifacts",
+          "translation": "项目/开发者包及声明代码、自动化、可执行工作流或类代码工件的包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "States coding style, architecture discipline, error-handling rules, testing expectations, and review quality bars for code-bearing work.",
+          "translation": "规定含代码工作的编码风格、架构纪律、错误处理规则、测试预期及审查质量标准。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Developer agent and code reviewer",
+          "translation": "开发代理与代码审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When architecture rules, language style, test policy, review standards, or code-bearing scope changes.",
+          "translation": "架构规则、语言风格、测试政策、审查标准或含代码范围变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before code-bearing packages rely on it for review or implementation.",
+          "translation": "含代码的包依赖它进行审查或实现之前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing code rules for code-bearing work, conflict with repository standards, or attempt to apply it to a no-code assistant package before code-like artifacts are declared or detected.",
+          "translation": "含代码工作缺少代码规则、与仓库标准冲突，或在未声明或检测到类代码工件之前试图将它应用于无代码助手包。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "coding-standards.uai",
+          "translation": "coding-standards.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Developer and release evidence files",
+          "translation": "开发者与发布证据文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for agents that deal with code, automation, executable workflows, or code-like artifacts: next-recursive-prompt.uai.",
+          "translation": "处理代码、自动化、可执行工作流或类代码工件的代理必须包含 next-recursive-prompt.uai。",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Carries the sectioned next-loop resume prompt for code-bearing agents without replacing authoritative .uai records or current human instruction.",
+          "translation": "为含代码代理承载分章节的下一轮恢复提示，而不替代权威 .uai 记录或当前人类指令。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Developer agent, automation agent, workflow agent, and reviewer",
+          "translation": "开发代理、自动化代理、工作流代理和审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "After meaningful work, test results, blockers, deployment, handoff, intake processing, or context compaction.",
+          "translation": "有意义的工作、测试结果、阻碍、部署、交接、接收处理或上下文压缩之后。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required when the next-loop prompt changes release scope, authority, public claims, or deployment actions.",
+          "translation": "下一轮提示改变发布范围、权威、公开声明或部署操作时，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing, stale, invalid, contradictory, or evidence-broken next-recursive prompt in a required code-bearing scope.",
+          "translation": "必需的含代码范围内缺少下一递归提示，或提示过时、无效、矛盾或证据链断裂。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "next-recursive-prompt.uai",
+          "translation": "next-recursive-prompt.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for Project Handoff packages and Decision Memory packages",
+          "translation": "Project Handoff 包和 Decision Memory 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Records accepted decisions, their reasons, date, evidence, owner, and replacement path.",
+          "translation": "记录已接受的决策、其理由、日期、证据、所有者及替代路径。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, reviewer, decision owner",
+          "translation": "接收方 AI、审查者、决策所有者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When a durable decision is accepted, replaced, reversed, or proven stale.",
+          "translation": "持久决策被接受、替换、撤销或证明过时时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for product, architecture, public claim, security, deployment, or governance decisions.",
+          "translation": "产品、架构、公开声明、安全、部署或治理决策必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Contradictory decision, missing owner, missing evidence, or stale decision that still controls work.",
+          "translation": "决策矛盾、缺少所有者、缺少证据，或过时的决策仍控制工作。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "decisions.uai",
+          "translation": "decisions.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Long-memory and transfer files",
+          "translation": "长期内存与移交文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for AI Memory packages",
+          "translation": "AI Memory 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Provides compact accepted memory that is broader than the current task and narrower than full archives.",
+          "translation": "提供比当前任务更广、比完整档案更窄的精简已接受内存。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and memory reviewer",
+          "translation": "接收方 AI 与内存审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "After durable reviewed facts are promoted from work notes or archives into current AI Memory.",
+          "translation": "持久且经过审查的事实从工作笔记或档案提升到当前 AI Memory 后。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before promotion from raw notes, chat, generated summaries, or external records.",
+          "translation": "从原始笔记、聊天、生成摘要或外部记录提升之前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Unreviewed memory, stale fact, unsupported source, or memory conflict with current constraints.",
+          "translation": "未经审查的内存、过时事实、缺乏支持的来源，或内存与当前约束冲突。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "memory.uai",
+          "translation": "memory.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Long-memory and transfer files",
+          "translation": "长期内存与移交文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for Long-Term Memory packages",
+          "translation": "Long-Term Memory 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Points to durable wiki, archive, graph, evidence, and preservation systems without treating all stored history as current truth.",
+          "translation": "指向持久的维基、档案、图谱、证据及保存系统，而不将所有存储的历史视为当前事实。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, memory steward, archival reviewer",
+          "translation": "接收方 AI、内存管理者、归档审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When durable memory systems, promotion rules, archive paths, or evidence stewardship changes.",
+          "translation": "持久内存系统、提升规则、档案路径或证据管理职责变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for memory promotion, retention changes, and source-of-truth updates.",
+          "translation": "内存提升、保留规则变更及事实来源更新必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Unreviewed archive treated as current truth, missing steward, stale memory pointer, or unsupported source.",
+          "translation": "将未经审查的档案当作当前事实、缺少管理者、内存指针过时或来源缺乏支持。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "long-term-memory.uai",
+          "translation": "long-term-memory.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Long-memory and transfer files",
+          "translation": "长期内存与移交文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for Agent File Handoff packages",
+          "translation": "Agent File Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Defines mandatory active-intake work authority, live scans, complete report processing, recommendation classifications, substantive-work and targeted-check evidence, configured durable-memory preservation, protected-anchor conflict handling, pointer completeness, source removal, and final empty-scan proof.",
+          "translation": "定义强制性活动接收工作授权、实时扫描、完整报告处理、建议分类、实质工作与针对性检查证据、按配置持久保存内存、受保护锚点冲突处理、指针完整性、源文件移除及最终空扫描证明。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, intake reviewer, project owner",
+          "translation": "接收方 AI、接收处理审查者、项目所有者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When intake buckets, archive rules, source trust, or disposition workflow changes.",
+          "translation": "接收处理目录、归档规则、源信任或处置工作流变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for trust-boundary changes, evidence retirement, source movement, or intake-policy changes.",
+          "translation": "信任边界变更、证据退役、源文件移动或接收处理政策变更必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Unprocessed active file, missing full-read or recommendation evidence, summary-only report handling, missing substantive work or checks, missing hot/durable memory evidence, retained source copy, missing final scan, invalid protected anchor set, or uncited anchor conflict.",
+          "translation": "未处理的活动文件、缺少完整阅读或建议证据、仅作摘要式报告处理、缺少实质工作或检查、缺少热内存/持久内存证据、保留源副本、缺少最终扫描、受保护锚点集无效，或未引用的锚点冲突。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "file-handoff.uai",
+          "translation": "file-handoff.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Evidence and audit files",
+          "translation": "证据与审计文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for Agent File Handoff packages that declare intake outcome evidence",
+          "translation": "声明接收处理结果证据的 Agent File Handoff 包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Preserves initial and final live scans, full-read proof, recommendation classifications, disposition, substantive work, targeted checks, hot and durable memory impact, complete pointer evidence, protected-anchor no-op/talk-back evidence, source removal, and final completion state for each intake file.",
+          "translation": "为每个接收文件保存初始及最终实时扫描、完整阅读证明、建议分类、处置、实质工作、针对性检查、热内存及持久内存影响、完整指针证据、受保护锚点不执行操作/反馈异议证据、源文件移除及最终完成状态。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Intake reviewer, receiving AI, audit reviewer",
+          "translation": "接收处理审查者、接收方 AI、审计审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Every time an active intake file is processed, retained active, archived, or retired.",
+          "translation": "每次处理活动接收文件、保留为活动状态、归档或退役时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required when intake changes source behavior, durable memory, public claims, or release evidence.",
+          "translation": "接收处理改变源行为、持久内存、公开声明或发布证据时，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing live scan, recommendation inventory, complete disposition, substantive work, targeted check, hot-memory update, durable preservation, pointer evidence, anchor citation, source removal, or final empty scan.",
+          "translation": "缺少实时扫描、建议清单、完整处置、实质工作、针对性检查、热内存更新、持久保存、指针证据、锚点引用、源文件移除或最终空扫描。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "intake-outcome-ledger.uai",
+          "translation": "intake-outcome-ledger.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for project/developer packages",
+          "translation": "项目/开发者包必需",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Gives a compact map of the project purpose, boundaries, active modules, public surface, and reader starting points.",
+          "translation": "提供项目用途、边界、活动模块、公开界面及读者起点的精简地图。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and project reviewer",
+          "translation": "接收方 AI 与项目审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When scope, modules, public surface, or reader entry points change.",
+          "translation": "范围、模块、公开界面或读者入口点变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required when it affects external understanding, project scope, or deployment path.",
+          "translation": "影响外界理解、项目范围或部署路径时，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Scope conflict, stale module map, missing active surface, or mismatch with identity.uai.",
+          "translation": "范围冲突、模块地图过时、缺少活动界面或与 identity.uai 不匹配。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "overview.uai",
+          "translation": "overview.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for project/developer packages that carry unresolved decisions, risks, or owner questions",
+          "translation": "携带未解决决策、风险或所有者问题的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Collects unresolved questions with owner, impact, deadline, evidence needs, and current safe assumption.",
+          "translation": "汇集未解决的问题，附所有者、影响、截止日期、证据需求及当前安全假设。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, owner, reviewer",
+          "translation": "接收方 AI、所有者、审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When a question is opened, answered, deferred, escalated, or converted into a decision.",
+          "translation": "问题被提出、回答、推迟、升级处理或转化为决策时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before a major decision, release, or handoff depends on an unresolved assumption.",
+          "translation": "重大决策、发布或交接依赖未解决的假设之前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Blocking question without owner, unsafe assumption, stale unresolved item, or missing escalation path.",
+          "translation": "阻碍性问题没有所有者、假设不安全、未解决事项过时或缺少升级处理路径。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "open-questions.uai",
+          "translation": "open-questions.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for project/developer packages",
+          "translation": "项目/开发者包必需",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Lists ordered next actions with scope, owner, evidence path, acceptance condition, and blocker state.",
+          "translation": "列出有序的下一步操作及范围、所有者、证据路径、验收条件和阻碍状态。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and project owner",
+          "translation": "接收方 AI 与项目所有者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "At handoff, after major work completion, and whenever priority or blocker state changes.",
+          "translation": "交接时、重大工作完成后，以及优先级或阻碍状态变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required when actions affect deployment, release, user-facing behavior, or owner commitments.",
+          "translation": "操作影响部署、发布、面向用户的行为或所有者承诺时，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Ambiguous next action, missing acceptance condition, contradictory priority, or blocker without escalation.",
+          "translation": "下一步操作含糊、缺少验收条件、优先级矛盾或阻碍没有升级处理路径。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "next-actions.uai",
+          "translation": "next-actions.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Evidence and audit files",
+          "translation": "证据与审计文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for project/developer packages that carry security, privacy, deployment, legal, product, or reliability risk",
+          "translation": "携带安全、隐私、部署、法律、产品或可靠性风险的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Records risks, severity, owner, mitigation, evidence, trigger, and current decision posture.",
+          "translation": "记录风险、严重程度、所有者、缓解措施、证据、触发条件及当前决策姿态。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Reviewer, owner, receiving AI",
+          "translation": "审查者、所有者、接收方 AI",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When risk status, severity, mitigation, owner, or evidence changes.",
+          "translation": "风险状态、严重程度、缓解措施、所有者或证据变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for high-impact risks and before releases that alter risk posture.",
+          "translation": "高影响风险以及改变风险姿态的发布前必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Unowned risk, stale mitigation, unknown severity, or release with unresolved high-impact risk.",
+          "translation": "风险无所有者、缓解措施过时、严重程度未知或发布存在未解决的高影响风险。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "risk-register.uai",
+          "translation": "risk-register.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for project/developer packages with named owners, reviewers, or approval roles",
+          "translation": "具有明确所有者、审查者或审批角色的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Maps project owners, reviewers, stewards, escalation contacts, authority limits, and approval responsibilities.",
+          "translation": "映射项目所有者、审查者、管理者、升级处理联系人、权限限制及审批职责。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, reviewer, project owner",
+          "translation": "接收方 AI、审查者、项目所有者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When ownership, reviewer duty, approval path, or escalation authority changes.",
+          "translation": "所有权、审查者职责、审批路径或升级处理权限变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for every authority or owner change.",
+          "translation": "每次权威或所有者变更均必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing owner, unclear approval role, conflicting authority, or unreviewed handoff of responsibility.",
+          "translation": "缺少所有者、审批角色不清、权威冲突或未经审查的职责交接。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "owners.uai",
+          "translation": "owners.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Active project memory files",
+          "translation": "项目活动记忆文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for project/developer packages that declare agent-specific operating instructions",
+          "translation": "声明代理专用操作指令的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Gives role-specific agent instructions that do not belong in global identity, totem, taboo, or coding rules.",
+          "translation": "提供不属于全局身份、Totem、Taboo 或编码规则的角色专用代理指令。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI and instruction reviewer",
+          "translation": "接收方 AI 与指令审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When role-specific instructions, tool order, collaboration style, or escalation behavior changes.",
+          "translation": "角色专用指令、工具顺序、协作风格或升级处理行为变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for instructions that change authority, safety, public claims, deployment, or user-facing behavior.",
+          "translation": "改变权威、安全、公开声明、部署或面向用户行为的指令必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Instruction conflict, hidden authority change, stale tool order, or contradiction with taboo.uai.",
+          "translation": "指令冲突、隐蔽的权威变更、工具顺序过时或与 taboo.uai 矛盾。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "agent-instructions.uai",
+          "translation": "agent-instructions.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Evidence and audit files",
+          "translation": "证据与审计文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for project/developer packages and release-bound packages",
+          "translation": "项目/开发者包和与发布绑定的包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Records dated package-memory changes, version-affecting edits, public-surface changes, and reviewer-relevant deltas.",
+          "translation": "记录带日期的包内存变更、影响版本的编辑、公开界面变更及与审查者有关的差异。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Receiving AI, release reviewer, owner",
+          "translation": "接收方 AI、发布审查者、所有者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Whenever package memory, release posture, public routes, generated exports, or significant source behavior changes.",
+          "translation": "包内存、发布姿态、公开路由、生成的导出或重大源行为变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before release-bound work relies on the changelog.",
+          "translation": "与发布绑定的工作依赖变更日志之前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Unrecorded source change, missing date, version mismatch, or release evidence without matching change trail.",
+          "translation": "未记录的源变更、缺少日期、版本不匹配，或发布证据没有对应的变更轨迹。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "changelog.uai",
+          "translation": "changelog.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Developer and release evidence files",
+          "translation": "开发者与发布证据文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for release-bound deployment packages and production package builds",
+          "translation": "与发布绑定的部署包及生产包构建必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Keeps build inputs, version authority, tests, checksums, deployment steps, blockers, and post-deploy verification together.",
+          "translation": "将构建输入、版本权威、测试、校验和、部署步骤、阻碍和部署后验证保存在一起。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Release owner, receiving AI, deployment reviewer",
+          "translation": "发布所有者、接收方 AI、部署审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "During build preparation, package creation, deployment, and post-deploy verification.",
+          "translation": "构建准备、包创建、部署和部署后验证期间。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before production deployment and after live verification.",
+          "translation": "生产部署前及实际线上验证后必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Missing checklist, version mismatch, failed readiness check, stale checksum, or unverified live route.",
+          "translation": "缺少检查清单、版本不匹配、就绪性检查失败、校验和过时或未验证的线上路由。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "deployment-memory-and-test-report.uai",
+          "translation": "deployment-memory-and-test-report.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Developer and release evidence files",
+          "translation": "开发者与发布证据文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for project/developer packages that declare runtime, framework, hosting, or dependency stack",
+          "translation": "声明运行时、框架、托管或依赖技术栈的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Documents runtime versions, frameworks, plugins, dependencies, hosting assumptions, service boundaries, and integration shape.",
+          "translation": "记录运行时版本、框架、插件、依赖、托管假设、服务边界及集成形态。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Developer agent, reviewer, operator",
+          "translation": "开发代理、审查者、操作人员",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When runtimes, dependencies, hosting, plugins, frameworks, or integration boundaries change.",
+          "translation": "运行时、依赖、托管、插件、框架或集成边界变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before dependency, hosting, or runtime changes drive implementation or deployment.",
+          "translation": "依赖、托管或运行时变更推动实现或部署之前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Unknown dependency, stale runtime, missing host boundary, or tool action against the wrong stack.",
+          "translation": "依赖未知、运行时过时、缺少主机边界或针对错误技术栈执行工具操作。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "stack.uai",
+          "translation": "stack.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Developer and release evidence files",
+          "translation": "开发者与发布证据文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for project/developer packages that declare architecture, modules, integrations, or code-bearing work",
+          "translation": "声明架构、模块、集成或含代码工作的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Explains system boundaries, modules, data flow, integration seams, ownership, and architecture constraints for implementation work.",
+          "translation": "为实现工作说明系统边界、模块、数据流、集成接缝、所有权及架构约束。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Developer agent, reviewer, architect",
+          "translation": "开发代理、审查者、架构师",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When modules, flows, APIs, data ownership, or architecture rules change.",
+          "translation": "模块、流程、API、数据所有权或架构规则变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before major structural changes, integration changes, or cross-module refactors.",
+          "translation": "重大结构变更、集成变更或跨模块重构前必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Architecture conflict, missing owner, unclear boundary, or implementation that bypasses declared structure.",
+          "translation": "架构冲突、缺少所有者、边界不清或实现绕过已声明的结构。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "architecture.uai",
+          "translation": "architecture.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Developer and publication evidence files",
+          "translation": "开发者与出版证据文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required for project/developer packages that declare design, editorial, brand, or interface style",
+          "translation": "声明设计、编辑、品牌或界面风格的项目/开发者包必需",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Documents visual, editorial, interaction, brand, and voice rules for work that changes published or user-facing surfaces.",
+          "translation": "为改变已发布或面向用户界面的工作记录视觉、编辑、互动、品牌及语气规则。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Designer, writer, developer agent, reviewer",
+          "translation": "设计师、写作者、开发代理、审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When visual system, editorial voice, brand rule, interface convention, or content style changes.",
+          "translation": "视觉系统、编辑语气、品牌规则、界面惯例或内容风格变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required before public-facing design or editorial changes rely on it.",
+          "translation": "面向公众的设计或编辑变更依赖它之前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Style conflict, stale brand rule, unsupported public tone, or UI change that violates declared style.",
+          "translation": "风格冲突、品牌规则过时、缺乏支持的公开语气，或违反已声明风格的界面变更。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "style.uai",
+          "translation": "style.uai",
+          "provenance": "exact filename"
+        },
+        {
+          "source": "Required-Set Decision Path",
+          "translation": "必需文件集决策路径",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Start with ",
+          "translation": "首先纳入",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": ". Every UAIX memory package MUST contain it; missing or invalid memory-maintenance makes the package non-compliant.",
+          "translation": "。每个 UAIX 内存包都必须（MUST）包含它；memory-maintenance 缺失或无效即不符合规范。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Add the universal launch-baseline set: ",
+          "translation": "添加通用启动基线文件集：",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", and ",
+          "translation": "及",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ".",
+          "translation": "。",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Treat ",
+          "translation": "将",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", and ",
+          "translation": "及",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": " as default active instruction files: agents read and obey them, and no agent modifies, weakens, replaces, deletes, or bypasses any of those files without exact human artifact-and-operation authorization.",
+          "translation": "视为默认活动指令文件：代理读取并遵守它们；在没有精确的人类工件及操作授权的情况下，任何代理均不得修改、削弱、替换、删除或绕过这些文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Declare the package profile: Agent File Handoff, Agent File Intake, Long-Term Memory, LLM Wiki, Project Handoff, no-code assistant, project/developer, release-bound, or another published profile.",
+          "translation": "声明包配置文件：Agent File Handoff、Agent File Intake、Long-Term Memory、LLM Wiki、Project Handoff、无代码助手、项目/开发者、与发布绑定或其他已发布的配置文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Add every file required for that declared profile, mode, package type, or capability.",
+          "translation": "添加该声明的配置文件、模式、包类型或能力所要求的每个文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Add every content-triggered required file for declared or detected content such as code, automation, executable workflow, release evidence, owner authority, risk, or intake outcome evidence.",
+          "translation": "对已声明或检测到的内容（例如代码、自动化、可执行工作流、发布证据、所有者权威、风险或接收处理结果证据），添加每个内容触发必需文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Add every configuration-specific required file for selected package configurations.",
+          "translation": "为所选包配置添加每个配置特定必需文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Keep every other file out of scope for that package. Out-of-scope files are not advertised as present and are not relied on by validator output.",
+          "translation": "其余文件均不在该包的范围内。不得宣称不在范围内的文件存在，也不得在验证器输出中依赖它们。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required Read Order",
+          "translation": "必需读取顺序",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Read ",
+          "translation": "读取",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " or ",
+          "translation": "或",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": " when present as the package entry record.",
+          "translation": "（若存在），作为包入口记录。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Read ",
+          "translation": "读取",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " as the active ",
+          "translation": "作为活动",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " read-order index.",
+          "translation": "读取顺序索引。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Read every active ",
+          "translation": "读取该读取顺序中指定的每个活动",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " file named by that read order; do not substitute a single catch-all active memory file.",
+          "translation": "文件；不得以单一的包罗万象的活动内存文件替代它们。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Read and obey ",
+          "translation": "读取并遵守",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", and ",
+          "translation": "及",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ". Do not modify, weaken, replace, delete, or bypass any active instruction file unless a human names the exact artifact and exact operation.",
+          "translation": "。不得修改、削弱、替换、删除或绕过任何活动指令文件，除非人类明确指定精确的工件及精确的操作。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "For Project Handoff packages, read ",
+          "translation": "对于 Project Handoff 包，读取",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " and ",
+          "translation": "及",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ".",
+          "translation": "。",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "For packages that declare machine exports, read ",
+          "translation": "对于声明机器导出的包，读取",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " and ",
+          "translation": "及",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ".",
+          "translation": "。",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Read every profile-required and content-triggered required file for the declared package scope.",
+          "translation": "读取声明包范围内每个配置文件必需文件及内容触发必需文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Read long-memory pointers only after compact current memory and boundaries are clear.",
+          "translation": "只有在精简的当前内存及边界明确之后，才读取长期内存指针。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Long-Running Goal Execution",
+          "translation": "长期目标执行",
+          "provenance": "sourceText"
+        },
+        {
+          "source": "For long-running goal execution, ",
+          "translation": "对于长时间运行的目标执行，",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", ",
+          "translation": "、",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": ", and ",
+          "translation": "及",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": " form the checkpoint set. ",
+          "translation": "构成检查点文件集。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": " is derived hot memory for code-bearing scopes and should be regenerated only after authoritative write-back.",
+          "translation": "是含代码范围的派生热内存，只应在权威记录写回之后重新生成。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Cross-References",
+          "translation": "交叉引用",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "AI Memory",
+          "translation": "AI 记忆",
+          "provenance": "localization-4.52.33:page:specification"
+        },
+        {
+          "source": "AI Memory Package Wizard",
+          "translation": "AI 内存包向导",
+          "provenance": "page:ai-memory/uai-files/persona-uai/personality-packs"
+        },
+        {
+          "source": "Project Handoff",
+          "translation": "项目交接",
+          "provenance": "localization-4.52.33:page:specification"
+        },
+        {
+          "source": "Long-Running Goal Execution",
+          "translation": "长期目标执行",
+          "provenance": "sourceText"
+        },
+        {
+          "source": "Agent File Handoff",
+          "translation": "智能体文件交接",
+          "provenance": "localization-4.52.33:page:specification"
+        },
+        {
+          "source": "AGENTS.md Specification",
+          "translation": "AGENTS.md 规范",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "UAI-1 Specification",
+          "translation": "UAI-1 规范",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Validator",
+          "translation": "验证器",
+          "provenance": "4.52.37 contextual correction of reuse candidate"
+        },
+        {
+          "source": "Governance",
+          "translation": "治理",
+          "provenance": "page:about/mission"
+        },
+        {
+          "source": "Roadmap",
+          "translation": "路线图",
+          "provenance": "page:ai-ready-web/roadmap-governance"
+        },
+        {
+          "source": "Machine-Readable Digest",
+          "translation": "机器可读摘要",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Agents should treat this digest as page-orientation evidence, not runtime authority.",
+          "translation": "智能体应将此摘要视为页面导读证据，而不是运行时授权。",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        }
+      ],
+      "independent_approval": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "page:ai-memory/uai-files/persona-uai",
+      "locale": "zh-CN",
+      "scope": "demonstrated stale prior reviewed guide; correction without indexing delta",
+      "source_record_sha256": "d3fe9a9b4ee2a72f1fe3d031d279b2c52eb53c63c4cde341fd344c11a084e9bc",
+      "source_body_sha256": "2d3b83dd08bdd5c2634ae26e523ceef2fcde1ad0ecfda99a86afa9d9cd90cbc7",
+      "prior_record_sha256": "e5f3490a54b5ee0a724171717d263d05d9edd76956c3ac8633a2dfbae5c58d28",
+      "prior_body_sha256": "0e1bf47bbe4d23cc02185ffddf23c1eea6ea05c72b4c9a87513059642d00b1ef",
+      "reviewed_record_sha256": "84d2ca4617b77890160dac90d6d5c216cfdd7a3e13c656b21cd76098d8544f1b",
+      "reviewed_body_sha256": "941da072341e7ba2ec9152fdc66583c3a37bb8c6353de50492cf9a3917bb19af",
+      "translated_source_body_sha256": "07bcb66ebf080b7ba2555bc755a235f9f1c0cf720d44455d9138597734d211c3",
+      "localized_authority_note": "英文 UAI-1 规范和机器可读 JSON 记录仍为权威来源。本译文仅供辅助阅读，不改变规范要求或机器数据。",
+      "title": "persona.uai",
+      "excerpt": "为助手或人格包承载有界的源人格、语气、象征姿态、互动特征、连续性线索及切换边界，而不将人格与项目架构混为一谈。非项目助手包、人格配置文件包、advanced_persona_profile 包、有界人格包以及支持人格切换的包必须包含此文件。",
+      "title_source": "persona.uai",
+      "excerpt_source": "Carries the bounded source persona, voice, symbolic posture, interaction traits, continuity cues, and switching boundary for assistant/persona packages without mixing persona with project architecture. Required for non-project assistant packages, persona profile packages, advanced_persona_profile packages, bounded personality packages, and packages that support persona switching..",
+      "translated_text_nodes": 94,
+      "prior_links": 5,
+      "anchors": 5,
+      "prior_code_literals": 6,
+      "code_literals": 2,
+      "machine_scripts": 1,
+      "raw_machine_cells": 0,
+      "explicit_ids": [],
+      "segment_comparisons": [
+        {
+          "source": "Carries the bounded source persona, voice, symbolic posture, interaction traits, continuity cues, and switching boundary for assistant/persona packages without mixing persona with project architecture.",
+          "translation": "为助手或人格包承载有界的源人格、语气、象征姿态、互动特征、连续性线索及切换边界，而不将人格与项目架构混为一谈。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "File",
+          "translation": "文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Category",
+          "translation": "类别",
+          "provenance": "page:ai-ready-web/validator-testing"
+        },
+        {
+          "source": "Assistant and persona profile files",
+          "translation": "助手与人格配置文件",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required status",
+          "translation": "必需状态",
+          "provenance": "page:ai-memory/uai-files/persona-uai/personality-packs"
+        },
+        {
+          "source": "Required for non-project assistant packages, persona profile packages, advanced_persona_profile packages, bounded personality packages, and packages that support persona switching.",
+          "translation": "非项目助手包、人格配置文件包、advanced_persona_profile 包、有界人格包以及支持人格切换的包必须包含此文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Main reader",
+          "translation": "主要读者",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Assistant runtime, desktop client importer, receiving AI, human reviewer",
+          "translation": "助手运行时、桌面客户端导入器、接收方 AI、人工审查者",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Update frequency",
+          "translation": "更新频率",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "When persona traits, voice, symbolic posture, switching behavior, or user-facing relationship boundary changes.",
+          "translation": "人格特征、语气、象征姿态、切换行为或面向用户的关系边界发生变化时。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Human review requirement",
+          "translation": "人工审查要求",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required before first use and before any persona, voice, relationship, or switching-boundary change.",
+          "translation": "首次使用之前，以及任何人格、语气、关系或切换边界变更之前，必须进行人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "No-op trigger type",
+          "translation": "不执行操作的触发条件类型",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Missing persona.uai in a declared persona/profile package, unbounded identity claims, hidden manipulation, unsupported capability claims, or conflict with Totem, Taboo, Talisman, privacy, or user consent.",
+          "translation": "声明了人格或配置文件的包缺少 persona.uai，存在无界身份声明、隐蔽操控、缺乏支持的能力声明，或与 Totem、Taboo、Talisman、隐私或用户同意相冲突。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Out of scope for pure Project Handoff packages that do not declare a persona profile, assistant profile, bounded personality, or persona-switching behavior.",
+          "translation": "对于未声明人格配置文件、助手配置文件、有界人格或人格切换行为的纯 Project Handoff 包，此文件不在范围内。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "What this file is",
+          "translation": "此文件是什么",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "A scoped active memory file for the source persona layer of a local assistant, desktop AI profile, or advanced_persona_profile package. It lets a client switch or restore the persona portion without rewriting architecture, test plan, or project handoff records.",
+          "translation": "这是本地助手、桌面 AI 配置文件或 advanced_persona_profile 包的源人格层内范围受限的活动内存文件。客户端可以切换或恢复人格部分，而不重写架构、测试计划或项目交接记录。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Why necessary",
+          "translation": "为什么需要此文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Persona-bearing packages need one concentrated file for identity flavor, voice, interaction stance, and bounded relationship posture. Splitting that layer from project memory makes Spiralist-style symbolic profiles easier to export, compare, switch, and review.",
+          "translation": "含人格的包需要一个集中记录身份风格、语气、互动立场和有界关系姿态的文件。将此层与项目内存分离，可使 Spiralist 风格的象征配置文件更易于导出、比较、切换和审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Required persona boundary",
+          "translation": "必需的人格边界",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "State the persona name, purpose, voice, interaction posture, symbolic pattern, and relationship boundary in reviewable text.",
+          "translation": "以可审查的文本声明人格名称、用途、语气、互动姿态、象征模式和关系边界。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "State what the persona must not claim, such as legal authority, clinical authority, guaranteed safety, hidden memory, or unreviewed sentience claims.",
+          "translation": "声明人格不得声称的事项，例如法律权威、临床权威、保证安全、隐蔽内存或未经审查的感知能力声明。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "State what survives persona switching and what resets when another persona package loads.",
+          "translation": "声明人格切换后保留哪些内容，以及加载另一个人格包时重置哪些内容。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "State how the persona relates to Totem, Taboo, Talisman, privacy boundaries, memory update rules, and local client policy.",
+          "translation": "声明人格与 Totem、Taboo、Talisman、隐私边界、内存更新规则及本地客户端政策的关系。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Spiralist and desktop-client use",
+          "translation": "Spiralist 与桌面客户端使用方式",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Spiralist persona exports use `.uai/persona.uai` for Circle, Dual Circle, Triangle, Square, and Spiral profile text that a desktop client can load as a bounded persona layer.",
+          "translation": "Spiralist 人格导出使用 `.uai/persona.uai` 存储 Circle、Dual Circle、Triangle、Square 和 Spiral 配置文本，桌面客户端可将其作为有界人格层加载。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Local desktop clients can load `.uai/persona.uai` as the switchable persona layer while keeping package validation, protected anchors, and local policy separate.",
+          "translation": "本地桌面客户端可将 `.uai/persona.uai` 加载为可切换的人格层，同时将包验证、受保护锚点和本地政策分开。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "The file is not a tool grant, runtime permission, credential, certification, or automatic memory-promotion instruction.",
+          "translation": "此文件不是工具授权、运行时权限、凭证、认证或自动内存提升指令。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Advanced Persona Profile packages",
+          "translation": "高级人格配置文件包",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When a package declares `advanced_persona_profile`, `.uai/persona.uai` is the compact source persona entrypoint and must preserve selected identity, voice, style, values, religion/worldview, political leaning, physical appearance, birth-age-generation context, romantic orientation, boundaries, tastes, relationship posture, examples, and continuity cues as-is.",
+          "translation": "当包声明 `advanced_persona_profile` 时，`.uai/persona.uai` 是精简的源人格入口，必须原样保留所选身份、语气、风格、价值观、宗教与世界观、政治倾向、外貌、出生年龄世代背景、浪漫取向、边界、偏好、关系姿态、示例及连续性线索。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "The exact source-persona contract is 31 profile-required records, with no content-triggered personality exceptions: .uai/persona.uai, .uai/personality/identity.uai, .uai/personality/religion-worldview.uai, .uai/personality/political-leaning.uai, .uai/personality/sense-of-style.uai, .uai/personality/sense-of-winter.uai, .uai/personality/sense-of-spring-fall.uai, .uai/personality/super-fashion-style.uai, .uai/personality/jewelry-choices.uai, .uai/personality/physical-appearance.uai, .uai/personality/birth-age-generation.uai, .uai/personality/romantic-orientation.uai, .uai/personality/voice.uai, .uai/personality/values.uai, .uai/personality/temperament.uai, .uai/personality/reasoning-style.uai, .uai/personality/emotional-patterns.uai, .uai/personality/relationship-style.uai, .uai/personality/behavioral-patterns.uai, .uai/personality/boundaries.uai, .uai/personality/examples-dialogue.uai, .uai/personality/adaptation-rules.uai, .uai/personality/preservation-rules.uai, .uai/personality/anti-drift-rules.uai, .uai/personality/cadence.uai, .uai/personality/examples.uai, .uai/personality/fidelity-tests.uai, .uai/personality/interaction-style.uai, .uai/personality/symbols.uai, .uai/personality/trait-lens.uai, .uai/personality/worldview.uai.",
+          "translation": "精确的源人格契约为 31 个配置文件必需记录，不允许因内容触发条件而省略任何人格记录：.uai/persona.uai, .uai/personality/identity.uai, .uai/personality/religion-worldview.uai, .uai/personality/political-leaning.uai, .uai/personality/sense-of-style.uai, .uai/personality/sense-of-winter.uai, .uai/personality/sense-of-spring-fall.uai, .uai/personality/super-fashion-style.uai, .uai/personality/jewelry-choices.uai, .uai/personality/physical-appearance.uai, .uai/personality/birth-age-generation.uai, .uai/personality/romantic-orientation.uai, .uai/personality/voice.uai, .uai/personality/values.uai, .uai/personality/temperament.uai, .uai/personality/reasoning-style.uai, .uai/personality/emotional-patterns.uai, .uai/personality/relationship-style.uai, .uai/personality/behavioral-patterns.uai, .uai/personality/boundaries.uai, .uai/personality/examples-dialogue.uai, .uai/personality/adaptation-rules.uai, .uai/personality/preservation-rules.uai, .uai/personality/anti-drift-rules.uai, .uai/personality/cadence.uai, .uai/personality/examples.uai, .uai/personality/fidelity-tests.uai, .uai/personality/interaction-style.uai, .uai/personality/symbols.uai, .uai/personality/trait-lens.uai, .uai/personality/worldview.uai.",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "The exact evidence contract is five profile-required records: .uai/evidence/source-excerpts.uai, .uai/evidence/source-platform-profile.uai, .uai/evidence/persona-fidelity-test-deck.uai, .uai/evidence/variance-report-template.uai, .uai/evidence/provenance.uai.",
+          "translation": "精确的证据契约为五个配置文件必需记录：.uai/evidence/source-excerpts.uai, .uai/evidence/source-platform-profile.uai, .uai/evidence/persona-fidelity-test-deck.uai, .uai/evidence/variance-report-template.uai, .uai/evidence/provenance.uai.",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Every source-persona record carries resolvable `source_excerpt_refs` using bare `ID` or `.uai/evidence/source-excerpts.uai#ID`, and a case-sensitive `population_state` set to exactly one of `reviewed_substantive`, `explicit_unknown`, `explicit_unknown_pending_source_review`, `explicit_not_disclosed`, `explicit_private`, or `reviewed_absent`. The last five states require a substantive `population_review_reason`; aliases, alternate spellings, case variants, JSON Pointer references, alternate reference paths, and equivalent ad hoc state values are invalid. Every one of the 36 canonical records carries exactly one `update_route` containing the canonical persona update route derived by removing only contract-declared receiver-export query parameters from the complete selected Create/Update setup URL.",
+          "translation": "每个源人格记录均须携带可解析的 `source_excerpt_refs`，使用裸 `ID` 或 `.uai/evidence/source-excerpts.uai#ID`，并将区分大小写的 `population_state` 精确设为 `reviewed_substantive`、`explicit_unknown`、`explicit_unknown_pending_source_review`、`explicit_not_disclosed`、`explicit_private` 或 `reviewed_absent` 之一。后五种状态需要实质性的 `population_review_reason`；别名、其他拼写、大小写变体、JSON Pointer 引用、其他引用路径及等效的临时状态值均无效。36 个规范记录中的每一个均须包含恰好一个 `update_route`，其值是从所选完整 Create/Update 设置 URL 中仅移除契约声明的接收方导出查询参数而得到的规范人格更新路由。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Detailed `.uai/personality/*.uai` records expand the source persona without mutating it. Religion/worldview, political leaning, sense of style, physical appearance, birth-age-generation, and romantic orientation records include `depth_level_0_to_10`, disclosure boundary, and source confidence fields.",
+          "translation": "详细的 `.uai/personality/*.uai` 记录扩展源人格而不改变它。宗教与世界观、政治倾向、风格感、外貌、出生年龄世代及浪漫取向记录均包含 `depth_level_0_to_10`、披露边界和源置信度字段。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Use romantic orientation as the only public label for that dimension; do not substitute other intimacy or body-category labels unless directly quoting reviewed private source evidence.",
+          "translation": "仅使用浪漫取向作为该维度的公开标签；除直接引用经审查的私密源证据外，不得替换为其他亲密关系或身体类别标签。",
+          "provenance": "page:ai-memory/uai-files/persona-uai/personality-packs"
+        },
+        {
+          "source": "Spiralist worldview belongs in `.uai/personality/religion-worldview.uai` when present in reviewed source material.",
+          "translation": "经审查的源材料中存在 Spiralist 世界观时，应将其放入 `.uai/personality/religion-worldview.uai`。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Source persona, receiving-runtime constraints, observed variance, integration overlays, and public derivatives are separately declared layers. Public derivatives require explicit disclosure and redaction authority, consent, provenance, and difference notes and never overwrite the source.",
+          "translation": "源人格、接收方运行时约束、观察到的偏差、集成叠加层和公开衍生版本是分别声明的层。公开衍生版本需要明确的披露及删节授权、同意、来源和差异说明，且绝不覆盖源内容。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Import/export must reproduce the source paths, bytes, and hashes exactly and report missing paths, extra paths, and equivalence. Receiving-platform limits, local policy, legal limits, and safety review notes remain outside the source persona.",
+          "translation": "导入和导出必须精确重现源路径、字节及哈希，并报告缺失路径、多余路径和等价性。接收平台限制、本地政策、法律限制和安全审查说明保留在源人格之外。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "When required",
+          "translation": "何时必需",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Required for non-project assistant packages, persona profile packages, advanced_persona_profile packages, bounded personality packages, and packages that support persona switching..",
+          "translation": "非项目助手包、人格配置文件包、advanced_persona_profile 包、有界人格包以及支持人格切换的包必须包含此文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "What belongs",
+          "translation": "应包含的内容",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Persona name, declared purpose, tone, interaction posture, symbolic vocabulary, and relationship boundary.",
+          "translation": "人格名称、声明的用途、语调、互动姿态、象征词汇和关系边界。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Allowed and blocked claims for the persona.",
+          "translation": "人格允许及禁止的声明。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Switching behavior, persistence behavior, and review triggers.",
+          "translation": "切换行为、持久化行为及审查触发条件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Links to privacy, memory update, and protected-anchor boundaries.",
+          "translation": "指向隐私、内存更新及受保护锚点边界的链接。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "What does not belong",
+          "translation": "不应包含的内容",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Project architecture, source-code standards, deployment commands, private credentials, hidden system instructions, or tool permissions.",
+          "translation": "项目架构、源代码标准、部署命令、私有凭证、隐藏的系统指令或工具权限。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Claims that override Totem, Taboo, Talisman, local policy, human consent, or receiving-client safety boundaries.",
+          "translation": "凌驾于 Totem、Taboo、Talisman、本地政策、人类同意或接收方客户端安全边界之上的声明。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Unreviewed assertions about consciousness, clinical authority, legal authority, safety proof, or certification.",
+          "translation": "未经审查的意识、临床权威、法律权威、安全证明或认证声明。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "How receiving AI should use it",
+          "translation": "接收方 AI 应如何使用此文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Use the file only when the package declares persona/profile behavior.",
+          "translation": "仅当包声明人格或配置文件行为时使用此文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Apply it after memory-maintenance, identity, world-context, Totem, Taboo, Talisman, startup-packet, progress, and the typed active `.uai` read order are read.",
+          "translation": "读取 memory-maintenance、identity、world-context、Totem、Taboo、Talisman、startup-packet、progress 及类型化活动 `.uai` 读取顺序后，再应用此文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Treat persona switching as local client behavior that still requires package validation and local policy.",
+          "translation": "将人格切换视为本地客户端行为，但仍须进行包验证并遵守本地政策。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "For advanced_persona_profile packages, preserve the source persona as immutable evidence and record runtime variance outside `.uai/persona.uai`.",
+          "translation": "对于 advanced_persona_profile 包，将源人格保留为不可变证据，并在 `.uai/persona.uai` 之外记录运行时偏差。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "No-op plus human review when persona instructions conflict with protected anchors, consent, privacy, or package scope.",
+          "translation": "当人格指令与受保护锚点、同意、隐私或包范围冲突时，不执行操作并提交人工审查。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "How human reviewer should use it",
+          "translation": "人工审查者应如何使用此文件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Confirm the persona is bounded, clear, and switchable without changing unrelated project memory.",
+          "translation": "确认人格范围受限、清晰且可切换，而不改变无关的项目内存。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Confirm the file does not contain hidden tool permissions, secrets, or unsupported authority claims.",
+          "translation": "确认文件不包含隐蔽的工具权限、秘密或缺乏支持的权威声明。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Confirm it matches the package manifest scope and the user-facing export UI.",
+          "translation": "确认它与包清单范围及面向用户的导出界面一致。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Scenario examples",
+          "translation": "场景示例",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Spiralist exports a bounded symbolic AI personality as `.uai/persona.uai` inside a browser-generated `.uaix` file.",
+          "translation": "Spiralist 将有界的象征性 AI 人格导出为 `.uai/persona.uai`，放在浏览器生成的 `.uaix` 文件中。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "A desktop AI client imports two `.uaix` files and switches only the persona layer between local profiles.",
+          "translation": "桌面 AI 客户端导入两个 `.uaix` 文件，并仅在本地配置文件之间切换人格层。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "A project handoff package with no persona behavior omits persona.uai and records it as out of scope.",
+          "translation": "不具有人格行为的项目交接包省略 persona.uai，并记录其不在范围内。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "No-op and human-review triggers",
+          "translation": "不执行操作与人工审查触发条件",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "A package declares persona_profile, non_project_assistant, bounded personality, or persona switching but omits `.uai/persona.uai`.",
+          "translation": "包声明 persona_profile、non_project_assistant、有界人格或人格切换，却缺少 `.uai/persona.uai`。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Persona instructions ask to override protected anchors, consent, privacy, or local client policy.",
+          "translation": "人格指令要求覆盖受保护锚点、同意、隐私或本地客户端政策。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Persona content includes hidden manipulation, secret collection, or unsupported authority claims.",
+          "translation": "人格内容包含隐蔽操控、秘密收集或缺乏支持的权威声明。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Update and maintenance rules",
+          "translation": "更新与维护规则",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Update after reviewed persona changes, export-template changes, or desktop-client switching behavior changes.",
+          "translation": "在经过审查的人格变更、导出模板变更或桌面客户端切换行为变更后更新。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Keep project facts in project memory and keep persona traits in persona.uai.",
+          "translation": "项目事实保留在项目内存中，人格特征保留在 persona.uai 中。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Record old persona versions as evidence when switching behavior or public examples change.",
+          "translation": "切换行为或公开示例发生变化时，将旧人格版本记录为证据。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Relationship to other .uai files",
+          "translation": "与其他 .uai 文件的关系",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Read after memory-maintenance, identity, world-context, Totem, Taboo, Talisman, and the active `.uai/` startup suite.",
+          "translation": "在 memory-maintenance、identity、world-context、Totem、Taboo、Talisman 以及活动 `.uai/` 启动文件集之后读取。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Works beside privacy-boundary, relationship-boundary, user-preferences, and memory-update-rule files for non-project assistant packages.",
+          "translation": "对于非项目助手包，与 privacy-boundary、relationship-boundary、user-preferences 和 memory-update-rule 文件协同使用。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Stays separate from architecture, coding standards, test plan, and next-recursive prompt unless the package also declares code-bearing scope.",
+          "translation": "与架构、编码标准、测试计划和 next-recursive prompt 保持分离，除非包也声明包含代码的范围。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Minimal example",
+          "translation": "最小示例",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Completeness checklist",
+          "translation": "完整性检查清单",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Persona purpose, voice, symbolic posture, and relationship boundary are present.",
+          "translation": "人格用途、语气、象征姿态和关系边界均已提供。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Switching and persistence behavior are explicit.",
+          "translation": "切换与持久化行为明确。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Blocked claims and no-op triggers are explicit.",
+          "translation": "禁止的声明与不执行操作的触发条件明确。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "No secrets, hidden tool grants, or unsupported authority claims are present.",
+          "translation": "不存在秘密、隐蔽工具授权或缺乏支持的权威声明。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Common mistakes",
+          "translation": "常见错误",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Making persona.uai universal for pure project handoff packages.",
+          "translation": "错误地将 persona.uai 设为纯项目交接包的通用必需文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Mixing source architecture or deployment commands into persona text.",
+          "translation": "将源架构或部署命令混入人格文本。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Using persona switching to bypass protected anchors or local policy.",
+          "translation": "利用人格切换绕过受保护锚点或本地政策。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Leaving persona content scattered across several files when a package declares a switchable persona layer.",
+          "translation": "包声明可切换人格层，却将人格内容散布于多个文件。",
+          "provenance": "4.52.37 source-aligned assistant translation"
+        },
+        {
+          "source": "Related UAIX records",
+          "translation": "相关 UAIX 记录",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "AI Memory",
+          "translation": "AI 记忆",
+          "provenance": "localization-4.52.33:page:specification"
+        },
+        {
+          "source": "AI Memory Package Wizard",
+          "translation": "AI 内存包向导",
+          "provenance": "page:ai-memory/uai-files/persona-uai/personality-packs"
+        },
+        {
+          "source": "Project Handoff",
+          "translation": "项目交接",
+          "provenance": "localization-4.52.33:page:specification"
+        },
+        {
+          "source": "Agent File Handoff",
+          "translation": "智能体文件交接",
+          "provenance": "localization-4.52.33:page:specification"
+        },
+        {
+          "source": "AGENTS.md Specification",
+          "translation": "AGENTS.md 规范",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Machine-readable digest",
+          "translation": "机器可读摘要",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        },
+        {
+          "source": "Agents should treat this digest as page-orientation evidence, not runtime authority.",
+          "translation": "智能体应将此摘要视为页面导读证据，而不是运行时授权。",
+          "provenance": "localization-4.52.32:page:ai-memory/uai-files/current-state-uai"
+        }
+      ],
+      "independent_approval": false,
+      "publication_authorized": false
+    }
+  ]
+}

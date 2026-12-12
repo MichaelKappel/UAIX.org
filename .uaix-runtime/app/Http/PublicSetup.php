@@ -31,21 +31,57 @@ final class PublicSetup {
         }
         if($name===self::NAMES[3]){$this->check($a,['mode'],['mode']);$mode=$this->enum($a['mode'],array_keys($this->config['workflows']));return $base+['mode'=>$mode,'guidanceUrl'=>$this->config['agentEntry']['operationGuidanceUrls'][$mode],'steps'=>$this->config['workflows'][$mode],'validation'=>$this->config['validation'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities']];}
         if($name!==self::NAMES[1])throw new \OutOfBoundsException('Unknown setup tool');
-        $this->check($a,['mode','memory','features','projectTypes','codeScope','locale'],['mode']);$mode=$this->enum($a['mode'],['create','update']);
-        $mems=array_column($this->config['memoryOptions'],null,'id');$memory=$this->enum(array_key_exists('memory',$a)?$a['memory']:($mode==='create'?'none':null),array_keys($mems));$m=$mems[$memory];
-        $fs=array_column($this->config['features'],null,'id');if(array_key_exists('features',$a)&&!$a['features'] instanceof \stdClass)throw new \InvalidArgumentException('Features must be an object.');$f=get_object_vars($a['features']??(object)[]);$this->check($f,array_keys($fs),$mode==='update'?array_keys($fs):[]);
+        $mode=$this->enum($a['mode']??null,['create','update']);$this->check($a,array_merge(['mode','memory','visibility','features','projectTypes','codeScope','locale'],$mode==='update'?['projectTypesAdd','projectTypesRemove','primaryProjectType']:[]),['mode']);
+        if($mode==='update') return $base+$this->resolveUpdate($a);
+        $mems=array_column($this->config['memoryOptions'],null,'id');$memory=$this->enum(array_key_exists('memory',$a)?$a['memory']:'none',array_keys($mems));$m=$mems[$memory];
+        $fs=array_column($this->config['features'],null,'id');if(array_key_exists('features',$a)&&!$a['features'] instanceof \stdClass)throw new \InvalidArgumentException('Features must be an object.');$f=get_object_vars($a['features']??(object)[]);$this->check($f,array_keys($fs),[]);
         $selection=[];foreach($fs as $id=>$entry){$v=array_key_exists($id,$f)?$f[$id]:$entry['default'];if(!is_bool($v))throw new \InvalidArgumentException('Feature values must be booleans.');$selection[$id]=$v;}
         if($selection['persona-safety-overlay']&&!$selection['advanced-persona'])throw new \InvalidArgumentException('Select Advanced Persona explicitly with its safety-overlay export.');
         $locale=$this->enum(array_key_exists('locale',$a)?$a['locale']:'en-us',$this->config['locales']);$types=array_key_exists('projectTypes',$a)?$a['projectTypes']:[];if(!is_array($types)||count($types)>43)throw new \InvalidArgumentException('Invalid project type list.');foreach($types as $t)$this->enum($t,$this->config['projectTypeIds']);if(count(array_unique($types))!==count($types))throw new \InvalidArgumentException('Duplicate project type.');
         if(!$types&&array_key_exists('codeScope',$a))throw new \InvalidArgumentException('Code scope requires a project type.');$code=$types?$this->enum(array_key_exists('codeScope',$a)?$a['codeScope']:'auto',['auto','yes','no']):null;
         if($types){$primary=$types[0];$types=array_merge([$primary],array_values(array_filter($this->config['projectTypeIds'],fn($t)=>$t!==$primary&&in_array($t,$types,true))));}
-        $query=[];if($m['queryValue']!=='')$query[$this->config['memoryParameter']]=$m['queryValue'];foreach($fs as $id=>$entry){if($selection[$id])$query[$entry['queryParameter']]=$this->config['booleanTrueValue'];elseif($entry['default'])$query[$entry['queryParameter']]=$this->config['booleanFalseValue'];}
+        $visibility=array_key_exists('visibility',$a)?$this->enum($a['visibility'],['private','public','mixed']):null;
+        $query=[];if($visibility!==null)$query['visibility']=$visibility;if($m['queryValue']!=='')$query[$this->config['memoryParameter']]=$m['queryValue'];foreach($fs as $id=>$entry){if($selection[$id])$query[$entry['queryParameter']]=$this->config['booleanTrueValue'];elseif($entry['default'])$query[$entry['queryParameter']]=$this->config['booleanFalseValue'];}
         if($types){$query['project']=implode(',',$types);$query['code']=$code;}
         $query=['operation'=>'create']+$query;
         $url='https://uaix.org/'.$locale.'/tools/ai-memory-setup-url-builder/'.($query?'?'.http_build_query($query,'','&',PHP_QUERY_RFC1738):'');
         $setup=$m['setupModeId'];if($selection['file-handoff'])foreach($m['legacySetupModeIds'] as $x){if(str_starts_with($x,'file-handoff')&&isset($this->modes[$x])){$setup=$x;break;}}
         if($selection['multi-agent']&&$memory==='none'&&!$selection['file-handoff'])$setup='multi-agent-communication';
         $bundle=$this->modes[$setup]['bundle'];if(!isset($this->bundles[$bundle]))throw new \RuntimeException('Bundle resolution failed');
-        return $base+['contractVersion'=>$this->config['version'],'mode'=>$mode,'canonicalSetupUrl'=>$url,'operationUrl'=>$mode==='create'?$url:'https://uaix.org/'.$locale.'/tools/ai-memory-setup-url-builder/?operation=update','memory'=>$memory,'features'=>$selection,'projectTypes'=>$types,'codeScope'=>$code,'locale'=>$locale,'startingSetupMode'=>$setup,'startingBundle'=>$bundle,'bundleShardUrl'=>self::API.'/bundles/'.$bundle,'wizardClientUrl'=>self::API.'/client','guidanceUrl'=>$this->config['guidanceUrl'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities'],'boundary'=>'Human setup URL and optional full prompt: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/ . Technical reference: https://uaix.org/agent-setup.txt . Follow reviewed selections; no additional form needed by the receiving agent. Advisory recipe only; receiving agent authors actual project-specific files locally and creates its own ZIP only if requested. No UAIX-generated project ZIP required. Preserve existing exact update URL and choices unless a reviewed change is authorized. No role selection during Create.'];
+        return $base+($visibility!==null?['visibility'=>$visibility]:[])+['contractVersion'=>$this->config['version'],'mode'=>$mode,'canonicalSetupUrl'=>$url,'operationUrl'=>$url,'memory'=>$memory,'features'=>$selection,'projectTypes'=>$types,'codeScope'=>$code,'locale'=>$locale,'startingSetupMode'=>$setup,'startingBundle'=>$bundle,'bundleShardUrl'=>self::API.'/bundles/'.$bundle,'wizardClientUrl'=>self::API.'/client','guidanceUrl'=>$this->config['guidanceUrl'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities'],'boundary'=>'Human setup URL and optional full prompt: https://uaix.org/en-us/tools/ai-memory-setup-url-builder/ . Technical reference: https://uaix.org/agent-setup.txt . Follow reviewed selections; no additional form needed by the receiving agent. Advisory recipe only; receiving agent authors actual project-specific files locally and creates its own ZIP only if requested. No UAIX-generated project ZIP required. Preserve existing exact update URL and choices unless a reviewed change is authorized. No role selection during Create.'];
     }
+    /** Update is a requested delta, not recovered project state. */
+    private function resolveUpdate(array $a):array {
+        $locale=$this->enum(array_key_exists('locale',$a)?$a['locale']:'en-us',$this->config['locales']);
+        $query=['operation'=>'update'];$changes=[];
+        if(array_key_exists('visibility',$a))$changes['visibility']=$query['visibility']=$this->enum($a['visibility'],['private','public','mixed']);
+        if(array_key_exists('memory',$a)){$changes['memory']=$query['memory']=$this->enum($a['memory'],array_column($this->config['memoryOptions'],'id'));}
+        if(array_key_exists('features',$a)){
+            if(!$a['features'] instanceof \stdClass)throw new \InvalidArgumentException('Features must be an object.');
+            $f=get_object_vars($a['features']);$fs=array_column($this->config['features'],null,'id');$this->check($f,array_keys($fs));
+            foreach($fs as $id=>$entry)if(array_key_exists($id,$f)){
+                if(!is_bool($f[$id]))throw new \InvalidArgumentException('Feature values must be booleans.');
+                $changes['features'][$id]=$f[$id];$query[$entry['queryParameter']]=$f[$id]?'1':'0';
+            }
+            if(($f['persona-safety-overlay']??null)===true&&($f['advanced-persona']??null)===false)throw new \InvalidArgumentException('Conflicting persona targets.');
+        }
+        if(array_key_exists('projectTypes',$a)){
+            $types=$a['projectTypes'];if(!is_array($types)||!array_is_list($types)||!count($types)||count($types)>count($this->config['projectTypeIds']))throw new \InvalidArgumentException('Select a nonempty complete desired project type set or omit it.');
+            foreach($types as $t)$this->enum($t,$this->config['projectTypeIds']);if(count(array_unique($types))!==count($types))throw new \InvalidArgumentException('Duplicate project type.');
+            $changes['projectTypes']=$types;$query['project']=implode(',',$types);
+        }
+        // Partial structural intent can be supplied without knowing the prior type set.
+        foreach(['projectTypesAdd'=>'project-add','projectTypesRemove'=>'project-remove'] as $key=>$param){
+            if(!array_key_exists($key,$a))continue;
+            $ids=$a[$key];if(!is_array($ids)||!array_is_list($ids)||!count($ids)||count($ids)>count($this->config['projectTypeIds']))throw new \InvalidArgumentException('Invalid project type change list.');
+            foreach($ids as $t)$this->enum($t,$this->config['projectTypeIds']);if(count(array_unique($ids))!==count($ids))throw new \InvalidArgumentException('Duplicate project type.');
+            $changes[$key]=$ids;$query[$param]=implode(',',$ids);
+        }
+        if(array_key_exists('primaryProjectType',$a))$changes['primaryProjectType']=$query['primary']=$this->enum($a['primaryProjectType'],$this->config['projectTypeIds']);
+        if(isset($changes['projectTypes'])&&array_intersect(array_keys($changes),['projectTypesAdd','projectTypesRemove','primaryProjectType']))throw new \InvalidArgumentException('Choose full replacement or incremental project type changes, not both.');
+        if(array_intersect($changes['projectTypesAdd']??[],$changes['projectTypesRemove']??[])||in_array($changes['primaryProjectType']??null,$changes['projectTypesRemove']??[],true))throw new \InvalidArgumentException('Conflicting project type changes.');
+        if(array_key_exists('codeScope',$a))$changes['codeScope']=$query['code']=$this->enum($a['codeScope'],['auto','yes','no']);
+        return ['contractVersion'=>$this->config['version'],'mode'=>'update','locale'=>$locale,'operationUrl'=>'https://uaix.org/'.$locale.'/tools/ai-memory-setup-url-builder/?'.http_build_query($query,'','&',PHP_QUERY_RFC3986),'requestedChanges'=>(object)$changes,'configurationPolicy'=>'Omitted fields are unspecified; recover and preserve actual choices. Explicit targets require local dependency, authority and migration checks. This response is not recovered state.','guidanceUrl'=>$this->config['agentEntry']['updateGuidanceUrl'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities'],'boundary'=>'Public advisory only; no project inspection, writes, access grants or canonical configuration reconstruction.'];
+    }
+
 }

@@ -1,5 +1,7 @@
 UAIX agent-authored file guidance — apply current agent-setup.txt policy first.
 
+Visibility is independent of memory architecture. Recover established owner-approved publication policy and exact resource/surface scope before work; keep existing reviewed public memory public, and default new or unclassified material to restricted pending review. Private projects/private memory, public projects/private memory, public projects/public memory and mixed visibility are supported. Reviewed .uai records (including Totem, Taboo, Talisman), AGENTS.md, reports, decisions, progress, evidence and handoff prompts may be intentionally public. Do not require an authorized public repository to become private, remove reviewed memory or create a competing root. Protect secrets, credentials, private personal data, sensitive hosting configuration, restricted third-party content and unreviewed sensitive evidence regardless of project visibility. Test intended public retrieval and correct revision; test restricted resources for unauthorized denial (GET/HEAD and alternate API/cache/storage routes as applicable); verify both independently for mixed visibility. Public read or artifact preparation is not authority to commit, push, publish, deploy or grant access. See https://uaix.org/assets/agent-setup-guidance/visibility.txt.
+
 Per-file authoring guidance (conditional examples; use the selected canonical profile rules, not this list as a universal required inventory):
 - AGENTS.md
   Create: Create or normalize the single agent front door, point it to the exact startup order and update URL, and keep detailed current memory in typed .uai files.
@@ -11,8 +13,8 @@ Per-file authoring guidance (conditional examples; use the selected canonical pr
   Create: Index actual required and conditional records, startup order, derived exports and selected durable pointers; no default archive.
   Update: Reconcile the index with files that actually exist and the selected setup; repair stale paths or ordering without inventing a second source of truth.
 - .uai/memory-maintenance.uai
-  Create: Maintain one authoritative current root; reviewed replacement/pruning, useful private evidence and reports, no default archive.
-  Update: Maintain one authoritative current root; reviewed replacement/pruning, useful private evidence and reports, no default archive.
+  Create: Maintain one authoritative current root; reviewed replacement/pruning, useful visibility-classified evidence and reports, no default archive.
+  Update: Maintain one authoritative current root; reviewed replacement/pruning, useful visibility-classified evidence and reports, no default archive.
 - .uai/identity.uai
   Create: Record stable project identity, target scope, responsible parties, authority boundaries, and aliases from verified repository evidence.
   Update: Keep stable identifiers stable; update renamed targets, ownership, aliases, or authority only when current evidence supports the change.
@@ -38,8 +40,8 @@ Per-file authoring guidance (conditional examples; use the selected canonical pr
   Create: When durable memory is selected, create a semantic pointer ledger with stable IDs, paths or endpoint routes, section-level deep links when available, routing summaries, authority, review evidence, truth boundaries, source identity, and supersession metadata; never paste full durable bodies into it.
   Update: Preserve stable pointer identities, verify every target and useful heading anchor, refresh stale routing or review metadata, add missing authoritative targets, and mark supersession without copying durable bodies into hot memory.
 - .uai/report-synthesis.uai
-  Create: Distill useful reports into owning memory records and link to retained private reports in the selected target, or .uai/reports/ when none is selected. Do not create a second authority.
-  Update: Directly inventory relevant incoming/unprocessed reports; inspect full sources, classify findings and distribute accepted actionable knowledge into the existing typed owners. Keep precise section links and disposition evidence; verify retained private reports in the selected target or .uai/reports/ when none is selected. Do not merely summarize reports or create a second authority. See https://uaix.org/assets/agent-setup-guidance/update.txt.
+  Create: Distill useful reports into owning memory records and link to retained visibility-classified reports in the selected target, or .uai/reports/ when none is selected. Do not create a second authority.
+  Update: Directly inventory relevant incoming/unprocessed reports; inspect full sources, classify findings and distribute accepted actionable knowledge into the existing typed owners. Keep precise section links and disposition evidence; verify retained visibility-classified reports in the selected target or .uai/reports/ when none is selected. Do not merely summarize reports or create a second authority. See https://uaix.org/assets/agent-setup-guidance/update.txt.
 - .uai/stack.uai
   Create: Derive languages, frameworks, runtimes, package managers, data stores, APIs, build tools, and deployment targets from real files. Apply to actual domain tools, artifacts, workflows and verification; software requirements only to actual code scope. Record inapplicability where permitted.
   Update: Compare the recorded stack to current manifests and source; preserve intentional choices and correct removed, upgraded, or newly introduced components.

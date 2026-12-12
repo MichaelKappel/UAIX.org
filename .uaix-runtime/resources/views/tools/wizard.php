@@ -19,13 +19,15 @@ if ($rootEnd === false || !str_starts_with(ltrim($wizardMarkup), '<section class
 // Keep original verified markup and historical export implementation intact for reference compatibility.
 $operationContract = json_decode(file_get_contents(dirname(__DIR__,4).'/memory-setup-contract.json'),true,64,JSON_THROW_ON_ERROR);
 $tag = strtolower((string) ($locale->tag ?? 'en-us'));
+$wizardTranslate = isset($t) && is_callable($t) ? $t : static fn (string $source): string => $source;
+$wizardText = static fn (string $source): string => htmlspecialchars($wizardTranslate($source), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 $builder = '/'.rawurlencode($tag).'/tools/ai-memory-setup-url-builder/';
-$agentGuidance = '<nav class="uaix-project-type-documentation" aria-label="Memory operations"><strong>What do you want to do?</strong> · ';
+$agentGuidance = '<nav class="uaix-project-type-documentation" aria-label="'.$wizardText('Memory operations').'"><strong>'.$wizardText('What do you want to do?').'</strong> · ';
 foreach($operationContract['operations'] as $op) {
-    $label = htmlspecialchars($op['label'], ENT_QUOTES, 'UTF-8');
+    $label = $wizardText($op['label']);
     $agentGuidance .= $op['id']==='create' ? '<strong aria-current="page">'.$label.'</strong> · ' : '<a href="'.$builder.'?operation='.$op['id'].'">'.$label.'</a> · ';
 }
-$agentGuidance .= '<a href="'.$builder.'">Setup prompt form</a></nav><p class="uaix-memory-wizard__hint">A configured Wizard URL alone is sufficient for an AI agent. Review the form before copying its URL or optional full prompt. Your agent creates and verifies project-specific memory; no upload or generated project ZIP is required.</p>';
+$agentGuidance .= '<a href="'.$builder.'">'.$wizardText('Setup prompt form').'</a></nav><p class="uaix-memory-wizard__hint">'.$wizardText('A configured Wizard URL alone is sufficient for an AI agent. Review the form before copying its URL or optional full prompt. Your agent creates and verifies project-specific memory; no upload or generated project ZIP is required.').'</p>';
 $publicSelection = ['operation'=>'create','urlOnlySupported'=>true,'fullPromptOptional'=>true,'guidanceUrl'=>$operationContract['agentEntry']['instructionsUrl'],'configurationUrl'=>'https://uaix.org/memory-setup-contract.json','memory'=>'none','features'=>[],'projectTypes'=>[],'codeScope'=>null,'locale'=>$tag,'invalidParameters'=>[]];
 foreach ($operationContract['memoryOptions'] as $m) { if (isset($_GET['memory']) && $_GET['memory']===$m['queryValue']) $publicSelection['memory']=$m['id']; }
 if (isset($_GET['memory']) && !in_array($_GET['memory'],array_column($operationContract['memoryOptions'],'queryValue'),true)) $publicSelection['invalidParameters'][]='memory';
@@ -51,22 +53,22 @@ $publicSelection['selectionValid']=!$publicSelection['invalidParameters'];
 $publicSelection['agentInstruction']='If the user supplies this URL for memory setup, read the guidance and honor these public selections. Stop or reconcile invalid parameters and conflicting existing configuration; do not silently reset existing settings. Resolve delegated choices from local evidence. No full prompt, browser form, JavaScript, MCP or UAIX-generated ZIP is required. The URL is not permission to exceed the authorized scope.';
 $escAgent = static fn(string $value): string => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 // Keep the exact same selection visible to text-only readers that omit script contents.
-$agentGuidance .= '<section data-agent-url-only-readable aria-label="Configured agent entry"><h2>Configured agent entry — Create</h2><p>' . $escAgent($publicSelection['agentInstruction']) . '</p><p><a href="'.$escAgent($publicSelection['guidanceUrl']).'">Read the complete receiving-agent instructions</a> · <a href="'.$escAgent($publicSelection['configurationUrl']).'">Public configuration contract</a></p><pre>'.$escAgent(json_encode($publicSelection,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)).'</pre></section>';
+$agentGuidance .= '<section data-agent-url-only-readable aria-label="'.$wizardText('Configured agent entry').'"><h2>'.$wizardText('Configured agent entry — Create').'</h2><p>' . $wizardText($publicSelection['agentInstruction']) . '</p><p><a href="'.$escAgent($publicSelection['guidanceUrl']).'">'.$wizardText('Read the complete receiving-agent instructions').'</a> · <a href="'.$escAgent($publicSelection['configurationUrl']).'">'.$wizardText('Public configuration contract').'</a></p><pre>'.$escAgent(json_encode($publicSelection,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)).'</pre></section>';
 $agentGuidance .= '<script type="application/json" data-agent-url-only-entry>' .json_encode($publicSelection,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR).'</script>';
-$draftPreviewMarkup = <<<'HTML'
+$draftPreviewMarkup = <<<HTML
 <details class="uaix-wizard-draft-preview" data-wizard-draft-preview>
- <summary><strong>Live preview &amp; downloads</strong> <span>Available at every step</span></summary>
+ <summary><strong>{$wizardText('Live preview & downloads')}</strong> <span>{$wizardText('Available at every step')}</span></summary>
  <div class="uaix-wizard-draft-body">
-  <p>Inspect what your selections will produce. Drafts are private, unreviewed templates, not finished project memory. Do not enter secrets.</p>
+  <p>{$wizardText('Inspect what your selections will produce. Drafts are private, unreviewed templates, not finished project memory. Do not enter secrets.')}</p>
   <div class="uaix-wizard-draft-actions">
-   <button type="button" data-draft-download-config disabled>Download configuration</button>
-   <button type="button" data-draft-download-zip disabled>Download draft ZIP</button>
-   <button type="button" data-draft-retry disabled>Retry file previews</button>
+   <button type="button" data-draft-download-config disabled>{$wizardText('Download configuration')}</button>
+   <button type="button" data-draft-download-zip disabled>{$wizardText('Download draft ZIP')}</button>
+   <button type="button" data-draft-retry disabled>{$wizardText('Retry file previews')}</button>
   </div>
-  <p role="status" data-draft-status>Waiting for Wizard initialization…</p>
-  <label>Preview <select data-draft-file disabled><option value="config">Configuration and planned files</option></select></label>
-  <pre tabindex="0" data-draft-content>Open to see your current draft.</pre>
-  <button type="button" data-draft-download-file disabled>Download selected file preview</button>
+  <p role="status" data-draft-status>{$wizardText('Waiting for Wizard initialization…')}</p>
+  <label>{$wizardText('Preview')} <select data-draft-file disabled><option value="config">{$wizardText('Configuration and planned files')}</option></select></label>
+  <pre tabindex="0" data-draft-content>{$wizardText('Open to see your current draft.')}</pre>
+  <button type="button" data-draft-download-file disabled>{$wizardText('Download selected file preview')}</button>
  </div>
 </details>
 HTML;
@@ -75,6 +77,10 @@ $roleCatalog = [];
 foreach (['role-options', 'role-guidance-seeds'] as $name) {
     $roleCatalog[$name] = json_decode(file_get_contents(dirname(__DIR__,4).'/assets/project-types/'.$name.'.json'),true,64,JSON_THROW_ON_ERROR);
 }
+foreach ($roleCatalog['role-options']['roles'] as &$displayRole) {
+    $displayRole['label'] = $wizardTranslate($displayRole['label']);
+}
+unset($displayRole);
 $roleMarkup = '<script type="application/json" data-wizard-agent-types>'.json_encode($roleCatalog, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_THROW_ON_ERROR).'</script>';
 $agentMarkup = substr($wizardMarkup, 0, $rootEnd + 1) . $agentGuidance . $projectMarkup . $roleMarkup . substr($wizardMarkup, $rootEnd + 1);
 $agentMarkup = preg_replace('~(<div class="uaix-memory-wizard__assistive-row">)~', $draftPreviewMarkup . '$1', $agentMarkup, 1);
@@ -91,13 +97,14 @@ if (!is_string($agentMarkup)) { throw new RuntimeException('Unable to render age
 echo $agentMarkup;
 ?>
 <script src="/assets/js/advanced-persona-validator.js" defer></script>
-<p class="uaix-project-type-documentation"><a href="/docs/project-types/advanced-persona-readiness.html" lang="en">Advanced Persona readiness and corrected generic review scaffold (English)</a> — structure is not activation.</p>
-<p class="uaix-project-type-documentation"><a href="/uaix-project-types.html">Universal project types</a> · <a href="/assets/project-types/project-types.json">Project type registry (JSON)</a> · deployment 2026.12.06.52</p>
-<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.39">
+<p class="uaix-project-type-documentation"><a href="/docs/project-types/advanced-persona-readiness.html" lang="en">Advanced Persona readiness and corrected generic review scaffold (English)</a> — <?= $wizardText('structure is not activation.') ?></p>
+<p class="uaix-project-type-documentation"><a href="/uaix-project-types.html"><?= $wizardText('Universal project types') ?></a> · <a href="/assets/project-types/project-types.json"><?= $wizardText('Project type registry (JSON)') ?></a> · deployment 2026.12.06.52</p>
+<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.52-picker-03">
 <script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/book-workspace.js?v=2026.12.06.16" defer></script>
 <script src="/assets/project-types/book-ui.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/native-interface.js?v=2026.12.06.39" defer></script>
+<script src="/assets/project-types/catalog-picker.js?v=2026.12.06.52-picker-03" defer></script>
+<script src="/assets/project-types/native-interface.js?v=2026.12.06.52-picker-03" defer></script>
 <link rel="stylesheet" href="/assets/project-types/wizard-draft.css?v=2026.12.06.45">
-<script src="/assets/js/ai-memory-wizard.js?v=2026.12.06.45" defer></script>
+<script src="/assets/js/ai-memory-wizard.js?v=2026.12.06.52-picker-03" defer></script>

@@ -5,6 +5,7 @@ declare(strict_types=1);
 use Uaix\Support\Environment;
 use Uaix\Domain\Locale\LocaleCatalog;
 use Uaix\Support\SafeNativeCall;
+use Uaix\Support\ReleaseIdentity;
 
 $root = dirname(__DIR__);
 $origin = rtrim(Environment::string('APP_ORIGIN', 'https://uaix.org'), '/');
@@ -68,7 +69,8 @@ return [
     'api_rate_window_seconds' => max(1, (int) Environment::string('API_RATE_WINDOW_SECONDS', '300')),
     'api_rate_limit_file' => $apiRateLimitFile,
     'version' => '3.198.0',
-    'deployment_version' => '2026.12.06.52',
+    ...ReleaseIdentity::load($publicDirectory, defined('UAIX_PUBLIC_DIRECTORY') ? $root . '/config/release-identity.json' : null),
+    'package_identity_required' => defined('UAIX_PUBLIC_DIRECTORY'),
     'standard' => 'UAI-1 v1.0',
     'attribution' => 'Michael Kappel and the UAIX contributors',
     'locales' => $localeCatalog->locales(),

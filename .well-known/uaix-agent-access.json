@@ -1826,7 +1826,7 @@
   },
   "agent_setup_entry": {
     "format": "uaix.agent-setup-entry.v1",
-    "version": "1.1.7",
+    "version": "1.3.0",
     "instructionsUrl": "https://uaix.org/agent-setup.txt",
     "configurationUrl": "https://uaix.org/memory-setup-contract.json",
     "projectCatalogUrl": "https://uaix.org/assets/project-types/project-types.json",
@@ -1843,15 +1843,18 @@
       "The exact original URL controls public selections in both paths. Read its visible or machine-readable digest without JavaScript. Reject invalid or repeated public parameters. The optional prompt can add local context but cannot override public selections. The public __custom__ role sentinel selects a custom type; private definition stays local. A material missing local input is a blocker, not a requirement to use the form or full prompt.",
       "First identify the intended project root and available capabilities using current conversation, user-approved choices, local instructions, project files and actual connected-tool capabilities. Read existing AGENTS.md or equivalent and the declared .uai startup order when present. Distinguish an absent record from an inaccessible or uninspected record. Do not infer absence from failure to read. Do not send project names, paths, descriptions, excerpts, secrets, private URLs, or files to UAIX.",
       "Infer Create only after authorized inspection finds no active UAIX setup. If existing .uai or established UAIX guidance exists and no explicit extension operation was requested, use Update and preserve its reviewed architecture, roles, persona, permissions, naming, and exact selected update URL. Inspect all available URL anchors; a conflict, unrecognized legacy URL or inaccessible existing state requires reconciliation, not a guessed default. Never treat the bare builder URL as an existing configuration. A user-supplied configured Wizard URL is a selection, not a grant; reconcile it with actual existing choices before any write.",
-      "For Create, use the selected primary project type, or infer one from actual artifacts and purpose only if the form delegates discovery. Do not ask for secondary types; inspect any cross-domain work and verify its actual scope independently. For Update or an extension, recover the already approved project profile; do not ask the user to select a type or silently replace it. Preserve legacy multi-type configurations when already approved. Use the exact public IDs in section 4. Determine actual code, automation or executable scope independently of the project label. Choose code=yes only for evidenced executable scope, no only after verifying absence, otherwise auto. Unknown type may remain unclassified; do not block useful general discovery. Do not fabricate evidence or guess the name of a book, repository, publisher, stack, or test suite.",
+      "For Create, use the selected primary project type, or infer one from actual artifacts and purpose only if the form delegates discovery. Do not ask for secondary types; inspect any cross-domain work and verify its actual scope independently. For Update or an extension, recover the already approved project profile; do not ask the user to reselect unchanged options; explicit Update targets can change the selected set after safe reconciliation. Preserve legacy multi-type configurations when already approved. Use the exact public IDs in section 4. Determine actual code, automation or executable scope independently of the project label. Choose code=yes only for evidenced executable scope, no only after verifying absence, otherwise auto. Unknown type may remain unclassified; do not block useful general discovery. Do not fabricate evidence or guess the name of a book, repository, publisher, stack, or test suite.",
       "For a new setup with no contrary evidence or user preference, use active .uai only, File Handoff off, Multi-Agent off, Advanced Persona off, safety overlay off, Loops on. These are the visible form defaults; respect the states in the supplied URL or generated prompt. Recommend changes if warranted; do not silently change selections. For Update, recover every existing option; do not use Create defaults to change existing choices.",
       "Use known project conventions and requirements without a questionnaire. A documented team, multiple roles or requested agent collaboration supports Multi-Agent; an actual active file intake workflow supports File Handoff. A reviewed project-owned docs memory convention or explicitly intended local reports supports docs-folder; a confirmed project wiki supports project-wiki; an established/requested governed LLM Wiki supports llmwiki-llmwikis. Use MATM only for a selected, verified provider contract and authorized access; never provision a service or choose a hosted provider by inference. The existence of a docs folder, one report, multiple files, source control, or an AI personality label alone does not select a backend or persona. Advanced Persona requires established or explicit persona-preservation intent and appropriate source authority; separate safety overlay requires explicit selection plus actual disclosed receiver text.",
       "Proceed independently with reversible, scoped, authorized work. The setup request authorizes only its applicable scope subject to host permissions; never invent authorization or circumvent platform confirmation. Ask one focused question only if a material unresolved choice, conflicting authority, inaccessible destination, or consequential/destructive action prevents safe progress. Otherwise document the assumption or unknown and continue with work that is safe. Do not force routine human confirmation of every inferred option. If write access is unavailable, prepare locally authored output or a precise handoff, and state that persistence was not verified.",
       "Keep one authoritative project-root .uai/ shared through authorized source control or selected storage; scoped book, volume, chapter and role records belong beneath it. Initial Create is role-neutral even with Multi-Agent. Do not enroll members, grant authority or instantiate an external runtime from a role label. Only when Multi-Agent is enabled, infer applicable reusable roles from the actual work and public advisory catalog https://uaix.org/assets/project-types/role-options.json. For initial Create, complete and verify role-neutral setup first; afterward author approved roles as a separate existing-project step. For role authoring guidance use https://uaix.org/docs/project-types/role-authoring.html. Missing role definitions or associations use https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt; the manual route is https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type. No role configuration when Multi-Agent is disabled; preserve existing records and do not silently delete them. For individual assignments read https://uaix.org/assets/agent-setup-guidance/individual-work.txt directly (not a setup operation); the optional human composer is https://uaix.org/docs/project-types/existing-project-work-prompt.html. A missing definition or required association uses https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt; do not rerun setup to start work.",
       "UAIX supplies configuration, specifications and instructions only. The receiving agent authors project-specific files from reviewed evidence, using its own authorized tools. Do not generate or download a UAIX project ZIP as a prerequisite. If explicitly needed, author and verify your own project-specific ZIP locally. Optional public reference bundles are not finished installations and never override project evidence or the current instructions here.",
-      "Keep current knowledge once; replace reviewed incorrect or obsolete facts and reconcile references. No default archives/ or archive/session-log. Retain necessary evidence and useful reports privately in the selected durable target, or .uai/reports/ on demand when none is selected. Do not create unselected backends or duplicate authoritative records. Preserve protected Totem, Taboo, Talisman and source persona bytes; never fabricate provenance.",
-      "For public hosting, enforce actual server/access protection for .uai, standalone records, private reports, backups, exports and credentials. Verify unauthorized retrieval fails, including GET/HEAD and alternate API/cache surfaces as applicable. robots.txt or noindex is not access control. Do not deploy, publish, push, merge, spend money or transfer data externally without the applicable authorization.",
-      "For Update, perform the memory-health and repair workflow at https://uaix.org/assets/agent-setup-guidance/update.txt (restore startup, report distribution, Loops, pickup, and current evidence; preserve settings unless explicitly changed). Complete the actual local work, not merely a recommendation or a URL. Validate required files, readback, current source authority, exact URL and links, selected feature requirements, domain-specific evidence and privacy. Report created, changed, preserved, skipped and blocked files; state actual persistence and tests, not unsupported claims. With Loops on, provide one bounded next action and a standalone suggested next prompt or a truthful stop condition when blocked or no useful authorized work remains; do not claim background execution. At ordinary work boundaries follow https://uaix.org/assets/agent-setup-guidance/individual-work.txt for domain resolution, work-end reconciliation and fresh pickup, with no role activation for single-agent work."
+      "Keep current knowledge once; replace reviewed incorrect or obsolete facts and reconcile references. No default archives/ or archive/session-log. Retain necessary evidence and useful reports in the selected visibility-appropriate durable target, or .uai/reports/ on demand when none is selected. Do not create unselected backends or duplicate authoritative records. Preserve protected Totem, Taboo, Talisman and source persona bytes; never fabricate provenance.",
+      "Visibility is independent of memory architecture. Recover established owner-approved publication policy and exact resource/surface scope before work; keep existing reviewed public memory public, and default new or unclassified material to restricted pending review. Private projects/private memory, public projects/private memory, public projects/public memory and mixed visibility are supported. Reviewed .uai records (including Totem, Taboo, Talisman), AGENTS.md, reports, decisions, progress, evidence and handoff prompts may be intentionally public. Do not require an authorized public repository to become private, remove reviewed memory or create a competing root. Protect secrets, credentials, private personal data, sensitive hosting configuration, restricted third-party content and unreviewed sensitive evidence regardless of project visibility. Test intended public retrieval and correct revision; test restricted resources for unauthorized denial (GET/HEAD and alternate API/cache/storage routes as applicable); verify both independently for mixed visibility. Public read or artifact preparation is not authority to commit, push, publish, deploy or grant access. See https://uaix.org/assets/agent-setup-guidance/visibility.txt. robots.txt or noindex is not access control.",
+      "For Update, perform the memory-health and repair workflow at https://uaix.org/assets/agent-setup-guidance/update.txt (restore startup, report distribution, Loops, pickup, and current evidence; preserve settings unless explicitly changed). Complete the actual local work, not merely a recommendation or a URL. Validate required files, readback, current source authority, exact URL and links, selected feature requirements, domain-specific evidence and privacy. Report created, changed, preserved, skipped and blocked files; state actual persistence and tests, not unsupported claims. With Loops on, provide one bounded next action and a standalone suggested next prompt or a truthful stop condition when blocked or no useful authorized work remains; do not claim background execution. At ordinary work boundaries follow https://uaix.org/assets/agent-setup-guidance/individual-work.txt for domain resolution, work-end reconciliation and fresh pickup, with no role activation for single-agent work.",
+      "Update uses sparse explicit targets: omitted parameters recover/preserve actual settings, including unknowns; never Create defaults. memory=none or public memory ID; five feature keys=0/1; project=ordered complete target set; code=auto/yes/no. Adopt current applicable guidance, verify dependencies and safe migrations; preserve unrelated settings and protected bytes.",
+      "Recover and verify publication policy independently of backend and operational authority; see https://uaix.org/assets/agent-setup-guidance/visibility.txt.",
+      "Optional public configuration: visibility=private|public|mixed on Create and Update only. Omitted Create defaults new or unclassified memory to restricted; omitted Update recovers and preserves existing policy, including unknowns. Explicit values request a memory policy, not repository visibility or permission to publish. Public and mixed require review of resource/surface scope; private requests do not authorize remote takedowns, history rewriting or access changes. Preserve existing approved scope until dependent changes are verified; unresolved targets stay blocked. Never put private policy details in a URL."
     ],
     "fileGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/files.txt",
     "selectedGuidanceUrls": {
@@ -1867,12 +1870,12 @@
       "persona-safety-overlay": "https://uaix.org/assets/agent-setup-guidance/persona-safety-overlay.txt",
       "loops": "https://uaix.org/assets/agent-setup-guidance/loops.txt"
     },
-    "instructionSha256": "a909eaab8060a4013c483388f0cbc919c5107ecf09cd82f5b8e02b4cbe5cb9ff",
+    "instructionSha256": "11e3e6c3a58b6848836a25d27cf4fbb8778275571b38e4ceee4aaccbdd401222",
     "roleOptionsUrl": "https://uaix.org/assets/project-types/role-options.json",
     "updateGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
-    "updateGuidanceSha256": "bb989764c4b8ad69d5b081a0cc4e53a723cff165586c11ee96f61bfd0abaa95e",
+    "updateGuidanceSha256": "c052958017288b02dda577377976a5f54795570828f9e3749810f4fdf68bf664",
     "repairVerificationUrl": "https://uaix.org/assets/agent-setup-guidance/repair-verification.txt",
-    "repairVerificationSha256": "2ac8cb11e6af5ab7572b973cefc4c0f4c8a917887289983600339c47b884a8f7",
+    "repairVerificationSha256": "5e9e5a3d854fb832d1d76051e73d3ea6743b8ab94641c7c4d435136a2a994dd3",
     "operationGuidanceUrls": {
       "create": "https://uaix.org/agent-setup.txt",
       "add-agent-type": "https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt",
@@ -1882,15 +1885,15 @@
       "reinforce-and-clean-for-pre-handoff": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt"
     },
     "operationGuidanceSha256": {
-      "add-agent-type": "dcb10a1f9e0daa0eb9f618aa6c2e522ff898c6bc2fbb38685b1034e8b4773f72",
-      "add-project-type": "b715e28038b20d31636911ce0542a16c4349a781e9d04552d4cdbbdb1b5db0c0",
-      "update": "bb989764c4b8ad69d5b081a0cc4e53a723cff165586c11ee96f61bfd0abaa95e",
-      "create": "a909eaab8060a4013c483388f0cbc919c5107ecf09cd82f5b8e02b4cbe5cb9ff",
-      "restore-from-handoff": "29e7bb60a54a8399a769e80b5308ce059142163f1d86422bd2ee4e69bb5aa7d2",
-      "reinforce-and-clean-for-pre-handoff": "ad82fe650f846fc8e42301320a726f1079bd371d5ffe6797b9efd9b7e6958431"
+      "add-agent-type": "876690fa7ed2554895e46f52341b73ec534b98106536023da37576c495897853",
+      "add-project-type": "f2487ed5216ed4aa179c65172b090b3bc0b1b8b591ada2c9d031f027fe05ff8b",
+      "update": "c052958017288b02dda577377976a5f54795570828f9e3749810f4fdf68bf664",
+      "create": "11e3e6c3a58b6848836a25d27cf4fbb8778275571b38e4ceee4aaccbdd401222",
+      "restore-from-handoff": "5615591c085d262cdab473a5d6dd32f14470715e5076a24567934e4a2db5a128",
+      "reinforce-and-clean-for-pre-handoff": "6ecdf7133f13c6c4aed2335888affbf08d28bb5ff79613eb9532bde286d6cf1c"
     },
     "individualWorkGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/individual-work.txt",
-    "individualWorkGuidanceSha256": "1ea13b1ef8d436c7e920f39412de812ac47c70400bfb21e63dd7c5f02937217c",
+    "individualWorkGuidanceSha256": "d47e5484de629e1261d15d5c03ebc521ab380eed8602f222f3218510bbb7754a",
     "sessionHandoff": {
       "format": "uaix.session-handoff-prompts.v1",
       "pageUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
@@ -1899,9 +1902,9 @@
         {
           "id": "finish-project",
           "label": "Reinforce and Clean for Pre-Handoff",
-          "purpose": "Consolidate useful current-session knowledge and reports, clean and verify memory, and return a new verified private ZIP when closing an archive.",
+          "purpose": "Consolidate useful current-session knowledge and reports, clean and verify memory, and return a new verified ZIP for the authorized recipient when closing an archive.",
           "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
-          "sha256": "ad82fe650f846fc8e42301320a726f1079bd371d5ffe6797b9efd9b7e6958431",
+          "sha256": "6ecdf7133f13c6c4aed2335888affbf08d28bb5ff79613eb9532bde286d6cf1c",
           "execution": "receiving-agent-only",
           "builderOperation": "reinforce-and-clean-for-pre-handoff",
           "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"
@@ -1911,7 +1914,7 @@
           "label": "Restore from Handoff",
           "purpose": "Start a fresh chat or agent using a project ZIP or folder with existing .uai memory.",
           "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/open-project.txt",
-          "sha256": "29e7bb60a54a8399a769e80b5308ce059142163f1d86422bd2ee4e69bb5aa7d2",
+          "sha256": "5615591c085d262cdab473a5d6dd32f14470715e5076a24567934e4a2db5a128",
           "execution": "receiving-agent-only",
           "builderOperation": "restore-from-handoff",
           "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff"
@@ -1931,6 +1934,39 @@
       "update": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=update",
       "restore-from-handoff": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff",
       "reinforce-and-clean-for-pre-handoff": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"
-    }
+    },
+    "updateSelectionPolicy": "Update targets are sparse; omitted fields preserve verified or unknown state. The receiving agent verifies dependencies, stages recoverable groups, commits and reads back effective configuration before generating Loops continuation. No historical URL reconstruction from defaults. Project type changes support full replacement or incremental add/remove and primary selection; never assume unmentioned types are absent.",
+    "visibilityGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/visibility.txt",
+    "visibilityGuidanceSha256": "7cdf362cccac589954aae06bfa623b31b074e4462a0b0988af535001cfd12474"
+  },
+  "visibility_policy": {
+    "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/visibility.txt",
+    "sha256": "7cdf362cccac589954aae06bfa623b31b074e4462a0b0988af535001cfd12474",
+    "default": "restricted-if-new-or-unclassified",
+    "architectureIndependent": true,
+    "preserveExistingOwnerPolicy": true,
+    "supportedModes": [
+      "private-project-private-memory",
+      "public-project-private-memory",
+      "public-project-public-memory",
+      "mixed-visibility"
+    ],
+    "scope": "resource or reviewed collection, revision, intended readers and publication surface",
+    "publicVerification": "intended retrieval and correct identity/revision",
+    "restrictedVerification": "unauthorized access denial; authorized access where applicable",
+    "publicationAuthority": "separate; no inferred external writes",
+    "urlParameter": "visibility",
+    "values": [
+      "private",
+      "public",
+      "mixed"
+    ],
+    "operations": [
+      "create",
+      "update"
+    ],
+    "omittedCreate": "restricted-if-new-or-unclassified",
+    "omittedUpdate": "recover-and-preserve",
+    "targetIsPublicationAuthority": false
   }
 }

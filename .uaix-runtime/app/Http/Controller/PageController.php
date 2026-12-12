@@ -20,6 +20,7 @@ use Uaix\Infrastructure\Tool\ToolViewService;
 use Uaix\Infrastructure\View\PageRenderer;
 use Uaix\Infrastructure\View\ViewRenderer;
 use Uaix\Support\Escaper;
+use Uaix\Support\Json;
 
 final class PageController
 {
@@ -119,6 +120,17 @@ final class PageController
         }
 
         $localized = $this->expandToolViews($this->localizer->localize($record, $locale), $locale);
+        $pack = $this->localizer->pack($locale);
+        $translate = fn (string $source): string => $this->localizer->literal($pack, $source);
+        if ($record->path === ArchitecturePublication::PATH && !$locale->default) {
+            $aid = $this->architecturePublication?->readingAid($locale->tag, Json::objectOrEmpty($pack['sourceText'] ?? null));
+            if ($aid !== null) {
+                // Full local reading aid, not a change in the proposal's publication/indexing policy.
+                $localized = new LocalizedContent(
+                    $record, $locale, $aid['title'], $aid['excerpt'], $aid['html'], false, $aid['notice']
+                );
+            }
+        }
         $hmcRelatedPaths = [
             'specification', 'specification/uai-1', 'guides/agent-communication-operating-model',
         ];
@@ -128,9 +140,10 @@ final class PageController
                 $locale,
                 $localized->title,
                 $localized->excerpt,
-                $localized->html . '<p lang="en"><a href="/en-us/human-machine-communication/" hreflang="en">'
-                    . 'Human–Machine Communication: HMC-1 (English proposed draft)</a>. '
-                    . 'Separate human communication principles; stable UAI-1 remains unchanged.</p>',
+                $localized->html . '<p lang="' . Escaper::attribute($locale->default ? 'en' : $locale->tag)
+                    . '"><a href="/en-us/human-machine-communication/" hreflang="en">'
+                    . Escaper::html($translate('Human–Machine Communication: HMC-1 (English proposed draft)')) . '</a>. '
+                    . Escaper::html($translate('Separate human communication principles; stable UAI-1 remains unchanged.')) . '</p>',
                 $localized->reviewed,
                 $localized->translationState
             );
@@ -155,6 +168,7 @@ final class PageController
                 'content' => $localized,
                 'record' => $record,
                 'locale' => $locale,
+                't' => $translate,
                 'url' => fn (string $target = ''): string => $this->urls->localized($locale, $target),
                 'escape' => static fn (mixed $value): string => Escaper::html(is_scalar($value) ? (string) $value : ''),
             ]),
@@ -203,7 +217,7 @@ final class PageController
         if (str_contains($html, 'data-memory-setup-url-builder')) {
             $html = str_replace([
                 'Build one exact, shareable setup URL and a tailored agent prompt before opening the full AI Memory Package Wizard.',
-                'Choose the durable-memory shape and project behaviors, then copy either a Create prompt for inspected first-time setup or an Update prompt that preserves an established package.',
+                'Choose the durable-memory shape and project behaviors, then copy either a Create prompt for inspected first-time setup or an Update prompt that preserves unspecified settings and applies explicit desired changes after local verification.',
                 'verify the created ZIP by exact path, byte, and hash readback',
                 'After choosing the URL options, open the',
                 'to complete package metadata, credential inventory, source authority, receiver guidance, review, and export.',

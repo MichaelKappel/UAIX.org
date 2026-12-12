@@ -37,6 +37,26 @@ if ($segments !== [] && in_array(strtolower($segments[0]), $localePaths, true)) 
 }
 $switchPath = implode('/', $segments);
 $currentPath = $switchPath;
+$switchSuffix = $switchPath === '' ? '' : $switchPath . '/';
+// No-JS language links retain only the existing public setup query vocabulary.
+// Keep the raw encoding/order (including repeated keys) so the target parser can reject ambiguity.
+// Never copy arbitrary/private note fields into locale links. JS retains the current URL query and hash.
+$switchQuery = '';
+if (in_array($switchPath, ['tools/ai-memory-setup-url-builder', 'tools/ai-memory-package-wizard'], true)) {
+    $rawQuery = (string) ($_SERVER['QUERY_STRING'] ?? '');
+    $publicKeys = ['operation','role','project','project-add','project-remove','primary','code','memory','visibility',
+        'file-handoff','multi-agent','advanced-persona','persona-safety-overlay','loops'];
+    $publicOnly = $rawQuery !== '' && strlen($rawQuery) <= 4096;
+    foreach (explode('&', $rawQuery) as $pair) {
+        $parts = explode('=', $pair, 2);
+        if (count($parts) !== 2 || !in_array(rawurldecode($parts[0]), $publicKeys, true)
+            || preg_match('/\A[A-Za-z0-9_.-]*(?:,[A-Za-z0-9_.-]+)*\z/D', rawurldecode($parts[1])) !== 1) {
+            $publicOnly = false;
+            break;
+        }
+    }
+    if ($publicOnly) { $switchQuery = '?' . $rawQuery; }
+}
 
 $containsCurrent = static function (array $item) use (&$containsCurrent, $currentPath): bool {
     $path = is_scalar($item['path'] ?? null) ? (string) $item['path'] : '';
@@ -163,13 +183,13 @@ $renderItems = static function (
                         <label for="uaix-locale-switcher" class="screen-reader-text"><?= $escape($t('Change page language')) ?></label>
                         <select id="uaix-locale-switcher" data-locale-switcher>
 <?php foreach ($locales as $availableLocale): ?>
-                            <option value="<?= $escape($url('/' . $availableLocale->urlTag . '/' . $switchPath)) ?>"<?= $availableLocale->tag === $locale->tag ? ' selected' : '' ?>><?= $escape($availableLocale->nativeName) ?></option>
+                            <option value="<?= $escape($url('/' . $availableLocale->urlTag . '/' . $switchSuffix)) ?>"<?= $availableLocale->tag === $locale->tag ? ' selected' : '' ?>><?= $escape($availableLocale->nativeName) ?></option>
 <?php endforeach; ?>
                         </select>
                     </div>
                     <noscript>
 <?php foreach ($locales as $availableLocale): ?>
-                        <a href="/<?= $escape($availableLocale->urlTag) ?>/<?= $escape($switchPath) ?>"><?= $escape($availableLocale->nativeName) ?></a>
+                        <a href="/<?= $escape($availableLocale->urlTag) ?>/<?= $escape($switchSuffix . $switchQuery) ?>"><?= $escape($availableLocale->nativeName) ?></a>
 <?php endforeach; ?>
                     </noscript>
                 </div>
@@ -214,6 +234,11 @@ $renderItems = static function (
             <p class="site-footer__eyebrow"><?= $escape($t('Public standards site')) ?></p>
             <p class="site-footer__brand">UAIX</p>
             <p class="site-footer__summary"><?= $escape($t('UAIX publishes the UAI-1 message standard, supporting schemas, examples, validator guidance, an API reference, a reusable conformance pack, implementation tracks, governance notes, a public roadmap, and a public changelog.')) ?></p>
+            <div class="site-footer__support">
+                <h2><?= $escape((['en-US' => 'UAIX Support', 'es-ES' => 'Soporte de UAIX', 'fr-FR' => 'Assistance UAIX', 'zh-CN' => 'UAIX 支持'])[$locale->tag] ?? 'UAIX Support') ?></h2>
+                <p><a href="mailto:Support@UAIX.org">Support@UAIX.org</a><br><a href="tel:+17082302304">(708) 230-2304</a></p>
+                <p><a href="<?= $escape($url('about/contact-and-review')) ?>"><?= $escape((['en-US' => 'Contact and Review', 'es-ES' => 'Contacto y revisión', 'fr-FR' => 'Contact et révision', 'zh-CN' => '联系与审查'])[$locale->tag] ?? 'Contact and Review') ?></a></p>
+            </div>
         </div>
         <div class="site-footer__columns">
             <div class="site-footer__column"><h2><?= $escape($t('Core Record')) ?></h2><?php $renderItems(array_slice($navigation->group('primary'), 0, 8)); ?></div>
@@ -234,7 +259,7 @@ $renderItems = static function (
             </div>
         </div>
     </div>
-    <div class="site-footer__meta"><div class="uaix-container site-footer__meta-inner"><p><?= $escape($t('UAIX is the public standards and publication site for UAI and the current UAI-1 release.')) ?></p><p>Native PHP publication · deployment <?= $escape((string) ($site['deployment_version'] ?? '2026.12.06.52')) ?> · <a href="/uaix-project-types.html">Project types</a> · <a href="/docs/project-types/agent-discovery.html" lang="en">Agent discovery (English)</a> · <a href="/docs/project-types/authoritative-answers.html" lang="en">Authoritative answers (English)</a></p></div></div>
+    <div class="site-footer__meta"><div class="uaix-container site-footer__meta-inner"><p><?= $escape($t('UAIX is the public standards and publication site for UAI and the current UAI-1 release.')) ?></p><p><?= $escape($t('Native PHP publication')) ?> · <span data-uaix-package-version="<?= $escape($site['package_version'] ?? '') ?>"><?= $escape($t('Package version')) ?> <?= $escape(($site['package_version'] ?? '') !== '' ? $site['package_version'] : $t('Unavailable')) ?></span><?php if (($site['base_deployment'] ?? '') !== ''): ?> · <span data-uaix-base-deployment="<?= $escape($site['base_deployment']) ?>"><?= $escape($t('Base deployment')) ?> <?= $escape($site['base_deployment']) ?></span><?php endif; ?> · <a href="/uaix-project-types.html"><?= $escape($t('Project types (English)')) ?></a> · <a href="/docs/project-types/agent-discovery.html" lang="en"><?= $escape($t('Agent discovery (English)')) ?></a> · <a href="/docs/project-types/authoritative-answers.html" lang="en"><?= $escape($t('Authoritative answers (English)')) ?></a></p></div></div>
 </footer>
 <script src="/assets/js/navigation.js?v=<?= $escape((string) ($site['navigation_asset_version'] ?? '')) ?>" defer></script>
 </body>

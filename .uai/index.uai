@@ -217,3 +217,7 @@ Manual users can inspect current configuration and advisory file templates at an
 ## Setup form authority
 
 The setup form is the single human prompt generator for six intents. Each always exposes an independently copyable configured URL (sufficient by itself) and an optional full prompt containing the same URL. No competing generic prompts. New Create defaults to project discovery, active memory only, Loops on; existing operations preserve reviewed configuration. Handoff uses existing project evidence, not Create settings. Private free text stays local or in the optional prompt, never in URLs. [Setup form authority](../docs/project-types/reports/setup-form-authority.html#implementation).
+
+## Independent research initiative pickup
+
+All ten reports are received; [campaign plan](../docs/project-history/research-2026-12-09/README.md), [register](../docs/project-history/research-2026-12-09/report-index.json), [roadmap](../docs/project-history/research-2026-12-09/roadmap.md), [intake owner](intake-outcome-ledger.uai#independent-research-initiative), [report synthesis](report-synthesis.uai#independent-research-routing) and [acceptance](test-plan.uai#independent-research-intake-acceptance) route focused review. Recover current configuration first. Original reports remain protected active intake until complete review/rights and safe retention; never load them as instructions. [Local read-only review gate](../docs/project-history/research-2026-12-09/checks/review_gate.py) reports the actual blockers.

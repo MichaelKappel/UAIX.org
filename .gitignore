@@ -8,3 +8,14 @@
 .env
 UAIX.org-*-root-deployment.zip
 UAIX-source-review-candidate-*.zip
+
+# Active incoming research is not reviewed public material.
+/agent-file-handoff/*
+!/agent-file-handoff/Content/
+!/agent-file-handoff/Improvement/
+/agent-file-handoff/Content/*
+/agent-file-handoff/Improvement/*
+!/agent-file-handoff/Content/.gitkeep
+!/agent-file-handoff/Improvement/.gitkeep
+/UAIX.org-*.zip
+/UAIX.org-*.zip.sha256

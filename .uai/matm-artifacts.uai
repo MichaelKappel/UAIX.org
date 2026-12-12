@@ -20,11 +20,15 @@ Declare the signing/canonicalization profile. RFC 8785 JCS operates on constrain
 
 Patch operations require an exact parent/revision and atomic precondition+apply at the authoritative store. JSON Patch test alone cannot resolve distributed concurrency; Merge Patch or full replacement can fit correctly versioned scopes. Do not mandate universal replacement of serializers, PUT or merge operations.
 
+A current-contract validator PASS is not a cryptographic verification, runtime authorization or memory-promotion verdict. Do not treat a conformance record labeled JCS as canonical integrity evidence unless the declared preimage and canonicalizer are actually verified. [Local interoperability evidence](../docs/project-history/research-2026-12-09/checks/semantic-review-4.52.11.md).
+
 ## Retrieval And Fallback
 
 Inline small bounded payloads; use authorized references for large/sensitive data. Verify destination/access, representation identity, range/content headers, total size and final digest. Resume only the same representation using validators such as If-Range when supported; a server may ignore Range and return 200. Partial bytes are not necessarily a valid PDF table or video frame; format indexes/decode context govern useful ranges.
 
 Fallbacks declare unsupported modality/language, derivative activity, expected loss and uncertainty. Recheck whether the derivative can satisfy acceptance criteria; do not treat OCR/translation as equivalent evidence or silently approve a high-consequence effect. See roadmap M08.
+
+A portable bridge record preserves the source protocol version and binding, separates unmapped from redacted data, and records verified evidence rather than copying claimed completion or signature references as truth. An illustrative packet must pass the actual selected UAI profile before being represented as a compatible example; validation does not authorize execution or promotion. [Bridge mapping evidence](../docs/project-history/research-2026-12-09/checks/semantic-review-4.52.13.md).
 
 ## Evidence Routing
 

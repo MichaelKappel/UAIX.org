@@ -1,0 +1,375 @@
+@@ agent-communication-operating-model-release zh-CN
+UAIX 智能体通信运行模型发布
+UAIX 发布了智能体通信运行模型，包含八种智能体通信配置规范、模式、测试样例、验证器策略检查、一致性测试案例及向导输出边界。
+UAIX 现将智能体通信运行模型作为公开、机器可读的多智能体通信标准发布。此次发布新增面向读者的指南、八种与 UAI-1 兼容的智能体通信配置规范、严格的 JSON 模式、安全有效的测试样例、验证器策略检查、一致性测试案例，以及 AI 记忆包向导的多智能体通信预设。
+主要变更
+{智能体通信运行模型}解释规范消息信封、源与目标身份、关联 ID、幂等性、交付回退、确认、任务状态、阻碍、记忆提案、交接、最终报告、更正、能力协商、验证证据及支持边界。
+{模式}、{注册表}和{示例}现发布八种 {uai.agent.*.v1} 配置规范及规范消息信封测试样例。
+{验证器}和{一致性测试包}现包含针对身份、UTC 时间戳、过期、关联、幂等性、回退指令、不受支持的运行时声明、秘密信息、最终报告、阻碍审查及冷记忆提升的回归测试覆盖。
+{AI 记忆包向导}可以生成可移植的多智能体通信文件，但不提供托管消息传递、自动同步或运行时编排。
+支持边界
+{智能体运行时负责执行。UAIX 记录经过审查的通信、记忆、信任、证据和交接边界。} UAIX 不提供自动同步、托管消息传递、运行时编排、官方适配器、仓库写入执行、认证权威或托管导入机制。
+关于 Carcinus 的说明
+Carcinus.org 是独立的运行时或编排器示例，可以使用 UAIX 记录。UAIX.org 不实现 Carcinus 的运行时行为，也不执行 Carcinus 工作流。
+关于 LocalEndPoint 的说明
+LocalEndPoint 和其他运行时可以作为外部使用方读取已发布的 UAIX 记录；UAIX.org 不实现这些项目特有的运行时功能。
+@@ agent-communication-operating-model-release fr-FR
+Publication du modèle opérationnel de communication entre agents UAIX
+UAIX a publié le modèle opérationnel de communication entre agents, avec huit profils, des schémas, des jeux d’essai, des contrôles de politique du validateur, des cas de conformité et les limites des sorties de l’assistant.
+UAIX publie désormais le modèle opérationnel de communication entre agents comme standard public et lisible par machine de communication multi-agents. Cette publication ajoute un guide destiné aux lecteurs, huit profils de communication compatibles avec UAI-1, des schémas JSON stricts, des jeux d’essai valides et sûrs, des contrôles de politique du validateur, des cas de conformité et un préréglage de communication multi-agents pour l’assistant de création de paquets de mémoire IA.
+Principales modifications
+{Le modèle opérationnel de communication entre agents} explique l’enveloppe canonique, l’identité de la source et de la cible, les identifiants de corrélation, l’idempotence, le repli de livraison, l’accusé de réception, l’état des tâches, les blocages, les propositions de mémoire, la passation, le rapport final, la correction, la négociation des capacités, les preuves de validation et les limites de prise en charge.
+{Les schémas}, {le registre} et {les exemples} publient désormais les huit profils {uai.agent.*.v1} et les jeux d’essai d’enveloppes canoniques.
+{Le validateur} et {le dossier de conformité} couvrent désormais les tests de régression relatifs à l’identité, aux horodatages UTC, à l’expiration, à la corrélation, à l’idempotence, aux directives de repli, aux déclarations d’exécution non prises en charge, aux secrets, aux rapports finaux, à l’examen des blocages et à la promotion de la mémoire froide.
+{L’assistant de création de paquets de mémoire IA} peut générer des fichiers portables de communication multi-agents sans devenir un service de messagerie hébergé, de synchronisation automatique ou d’orchestration d’exécution.
+Limites de prise en charge
+{Les environnements d’exécution des agents exécutent les opérations. UAIX consigne les limites examinées en matière de communication, de mémoire, de confiance, de preuves et de passation.} UAIX ne fournit ni synchronisation automatique, ni messagerie hébergée, ni orchestration d’exécution, ni adaptateurs officiels, ni exécution d’écritures dans les dépôts, ni autorité de certification, ni mécanismes d’importation hébergés.
+Précision concernant Carcinus
+Carcinus.org est un exemple distinct d’environnement d’exécution ou d’orchestrateur susceptible de consommer des enregistrements UAIX. UAIX.org n’implémente pas le comportement d’exécution de Carcinus et n’exécute pas ses flux de travail.
+Précision concernant LocalEndPoint
+LocalEndPoint et d’autres environnements d’exécution peuvent consommer les enregistrements UAIX publiés en tant que consommateurs externes ; UAIX.org n’implémente pas leurs fonctions d’exécution propres à ces projets.
+@@ agent-communication-operating-model-release es-ES
+Publicación del modelo operativo de comunicación entre agentes de UAIX
+UAIX publicó el modelo operativo de comunicación entre agentes, con ocho perfiles, esquemas, casos de prueba, comprobaciones de políticas del validador, casos de conformidad y límites de salida del asistente.
+UAIX publica ahora el modelo operativo de comunicación entre agentes como estándar público y legible por máquina de comunicación multiagente. La publicación añade una guía para lectores, ocho perfiles de comunicación compatibles con UAI-1, esquemas JSON estrictos, casos de prueba válidos y seguros, comprobaciones de políticas del validador, casos de conformidad y una configuración predefinida de comunicación multiagente para el asistente de paquetes de memoria de IA.
+Cambios principales
+{El modelo operativo de comunicación entre agentes} explica el sobre canónico, la identidad del origen y el destino, los identificadores de correlación, la idempotencia, las alternativas de entrega, el acuse de recibo, el estado de las tareas, los bloqueos, las propuestas de memoria, el traspaso, el informe final, la corrección, la negociación de capacidades, las evidencias de validación y los límites de compatibilidad.
+{Los esquemas}, {el registro} y {los ejemplos} publican ahora los ocho perfiles {uai.agent.*.v1} y los casos de prueba del sobre canónico.
+{El validador} y {el paquete de conformidad} incluyen ahora cobertura de regresión para la identidad, las marcas temporales UTC, la caducidad, la correlación, la idempotencia, las directivas alternativas, las afirmaciones de ejecución no admitidas, los secretos, los informes finales, la revisión de bloqueos y la promoción de memoria fría.
+{El asistente de paquetes de memoria de IA} puede generar archivos portátiles de comunicación multiagente sin convertirse en un servicio de mensajería alojada, sincronización automática u orquestación de ejecución.
+Límites de compatibilidad
+{Los entornos de ejecución de agentes ejecutan las operaciones. UAIX registra los límites revisados de comunicación, memoria, confianza, evidencias y traspaso.} UAIX no ofrece sincronización automática, mensajería alojada, orquestación de ejecución, adaptadores oficiales, ejecución de escrituras en repositorios, autoridad de certificación ni mecanismos de importación alojados.
+Aclaración sobre Carcinus
+Carcinus.org es un ejemplo independiente de entorno de ejecución u orquestador que puede consumir registros de UAIX. UAIX.org no implementa el comportamiento de ejecución de Carcinus ni ejecuta sus flujos de trabajo.
+Aclaración sobre LocalEndPoint
+LocalEndPoint y otros entornos de ejecución pueden consumir los registros publicados de UAIX como consumidores externos; UAIX.org no implementa sus funciones de ejecución específicas de cada proyecto.
+@@ api-reference-conformance-pack-and-policy-surface-release zh-CN
+UAIX API 参考、一致性测试包和策略页面发布
+UAIX 新增路由级 API 参考、可复用的一致性测试包，以及供上线前审查使用的专门策略与安全页面。
+UAIX 扩展了面向上线的支持内容，使实现者无需逆向分析网站，即可从书面标准进入机器接口集成及上线信任审查。
+主要变更
+{API 参考}现发布当前 UAIX REST 接口的在线路由清单、入门请求和 OpenAPI 导出。
+{一致性测试包}现将当前公开模式、注册表记录、测试样例、运行指南及上线相关链接汇集为一个可复用的 JSON 包。
+{策略与安全}现说明上线阶段在许可、隐私、无障碍、分析统计及安全敏感发布纪律方面的当前立场。
+面向机器的 {/wp-json/uaix/v1/openapi.json} 和 {/wp-json/uaix/v1/conformance-pack} 路由现向自动化系统提供公开页面所说明的同一上线资料包。
+如何使用此次更新
+需要准确的 REST 契约、不含语言区域的基础路径和入门调用时，请先查阅 {API 参考}。
+需要将验证器证据、记录清单和上线相关链接作为可复用审查资料一并传递时，请使用 {一致性测试包}。
+当上线审查取决于当前信任立场，而不仅是路由行为时，请结合 {策略与安全} 和 {治理}。
+这些内容支持公开发布或支持声明时，请同时保留 {变更日志}、{新闻} 和 {实现}。
+更新意义
+新实现者能够将机器接口契约、可复用证据包和上线阶段信任立场视为相互关联的支持内容，而不是零散提示，这有助于采用 UAIX。此次更新使网站更接近这一目标，同时如实说明哪些工作已经制度化、哪些尚未完成。
+@@ api-reference-conformance-pack-and-policy-surface-release fr-FR
+Publication de la référence API, du dossier de conformité et des pages de politique UAIX
+UAIX a ajouté une référence API détaillée par route, un dossier de conformité réutilisable et une section dédiée aux politiques et à la sécurité pour l’examen préalable au lancement.
+UAIX a élargi les ressources de prise en charge destinées au lancement pour permettre aux intégrateurs de passer du standard écrit à l’intégration machine et à l’examen de la confiance avant lancement sans procéder à une rétro-ingénierie du site.
+Principales modifications
+{La référence API} publie désormais l’inventaire des routes actives, des requêtes de démarrage et l’export OpenAPI de l’interface REST actuelle de UAIX.
+{Le dossier de conformité} rassemble désormais les schémas publics, les enregistrements du registre, les jeux d’essai, les consignes opérationnelles et les liens relatifs au lancement dans un paquet JSON réutilisable.
+{Politiques et sécurité} expose désormais la position actuelle au stade du lancement concernant les licences, la confidentialité, l’accessibilité, les statistiques d’usage et la rigueur des publications sensibles du point de vue de la sécurité.
+Les routes destinées aux machines {/wp-json/uaix/v1/openapi.json} et {/wp-json/uaix/v1/conformance-pack} fournissent désormais aux outils d’automatisation le même dossier de lancement que celui décrit dans les pages publiques.
+Comment utiliser cette mise à jour
+Commencez par {la référence API} si vous avez besoin du contrat REST exact, du chemin de base indépendant de la langue et des appels de démarrage.
+Utilisez {le dossier de conformité} lorsque les preuves du validateur, l’inventaire des enregistrements et les liens de lancement doivent être transmis ensemble comme éléments d’examen réutilisables.
+Consultez {Politiques et sécurité} avec {Gouvernance} lorsque l’examen du lancement dépend de la position actuelle en matière de confiance et pas uniquement du comportement des routes.
+Joignez {le journal des modifications}, {les actualités} et {les implémentations} lorsque ces ressources étayent une publication ou une déclaration publique de prise en charge.
+Pourquoi cette mise à jour est importante
+L’adoption de UAIX est facilitée lorsqu’un nouvel intégrateur peut consulter le contrat machine, le dossier de preuves réutilisable et la position de confiance au lancement comme un ensemble cohérent de ressources de prise en charge plutôt que comme des indications dispersées. Cette mise à jour rapproche le site de cet objectif tout en restant explicite sur ce qui est déjà institutionnalisé et ce qui ne l’est pas encore.
+@@ api-reference-conformance-pack-and-policy-surface-release es-ES
+Publicación de la referencia de API, el paquete de conformidad y las páginas de políticas de UAIX
+UAIX añadió una referencia de API por ruta, un paquete de conformidad reutilizable y una sección específica de políticas y seguridad para la revisión previa al lanzamiento.
+UAIX ha ampliado los recursos de soporte destinados al lanzamiento para que los implementadores puedan pasar del estándar escrito a la integración con máquinas y a la revisión de confianza antes del lanzamiento sin aplicar ingeniería inversa al sitio.
+Cambios principales
+{La referencia de API} publica ahora el inventario de rutas activas, solicitudes iniciales y la exportación OpenAPI de la interfaz REST actual de UAIX.
+{El paquete de conformidad} reúne ahora los esquemas públicos, los registros, los casos de prueba, las orientaciones operativas y los enlaces de lanzamiento en un paquete JSON reutilizable.
+{Políticas y seguridad} expone ahora la postura vigente en la fase de lanzamiento sobre licencias, privacidad, accesibilidad, analítica y disciplina de publicación en materia de seguridad.
+Las rutas orientadas a máquinas {/wp-json/uaix/v1/openapi.json} y {/wp-json/uaix/v1/conformance-pack} proporcionan ahora a la automatización el mismo paquete de lanzamiento que explican las páginas públicas.
+Cómo utilizar esta actualización
+Empiece por {la referencia de API} cuando necesite el contrato REST exacto, la ruta base independiente del idioma y las llamadas iniciales.
+Utilice {el paquete de conformidad} cuando las evidencias del validador, el inventario de registros y los enlaces de lanzamiento deban transmitirse juntos como material de revisión reutilizable.
+Consulte {Políticas y seguridad} junto con {Gobernanza} cuando una revisión de lanzamiento dependa de la postura actual de confianza y no solo del comportamiento de las rutas.
+Adjunte {el registro de cambios}, {las noticias} y {las implementaciones} cuando estos recursos respalden una publicación o una declaración pública de compatibilidad.
+Por qué importa
+La adopción de UAIX resulta más sencilla cuando un nuevo implementador puede consultar el contrato orientado a máquinas, el paquete de evidencias reutilizable y la postura de confianza en la fase de lanzamiento como recursos de soporte conectados, en lugar de indicaciones dispersas. Esta actualización acerca el sitio a ese objetivo sin dejar de explicar qué se ha institucionalizado y qué sigue pendiente.
+@@ endpoint-and-package-surface-update zh-CN
+UAIX 端点与软件包发布内容更新
+UAIX 在工具、验证器、实现及所有权记录中进一步明确了当前机器接口路由和 WordPress 软件包系列。
+UAIX 在公开记录中进一步明确了当前机器接口路由系列和 WordPress 软件包发布内容，使采用者能够了解现有内容，而无需推断尚未发布的 SDK 或服务。
+主要变更
+{关于}和{参考资料与贡献者}现更直接地列出当前公开署名、公开制品系列及具体路由系列。
+{工具}和{验证器}现引导读者查阅面向机器的目录、发现、状态、模块、模式、注册表、示例及验证路由，作为当前工具体系的一部分。
+{实现}、{WordPress 发布轨道}和{.NET 桥接轨道}现更具体地描述当前软件包系列，并更直接地说明尚未发布的内容。
+如何使用此次更新
+需要当前机器路由与软件包制品的简要公开列表时，请使用{参考资料与贡献者}。
+需要面向自动化的 REST 接口时，请使用{工具}和{验证器}，包括 {/wp-json/uaix/v1/catalog}、{/wp-json/uaix/v1/discovery}、{/wp-json/uaix/v1/status}、{/wp-json/uaix/v1/modules}、{/wp-json/uaix/v1/schemas}、{/wp-json/uaix/v1/registry}、{/wp-json/uaix/v1/examples} 和 {/wp-json/uaix/v1/validate}。
+需要当前软件包系列及其支持边界说明时，请使用{实现}、{WordPress 发布轨道}和{.NET 桥接轨道}，相关软件包包括 {uaix-authority-theme-v2.8.0.zip}、{uaix-theme-v2.8.0.zip}、{uaix-core-v2.8.0.zip}、{uaix-modules-v2.8.0.zip}、{uaix-bridge-v2.8.0.zip}、{uaix-locale-router-v3.0.0.zip} 和 {uaix-seo-sweep-v2.8.0.zip}。
+当这些内容支持公开发布或支持声明时，请同时保留{变更日志}、{新闻}和{参考资料与贡献者}。
+更新意义
+具体列出正在运行的代码和已发布的记录接口，有助于增强对 UAIX 的信任。此次更新提升了这种可信度，同时并未虚构网站尚未发布的独立软件包注册表、公开 SDK 目录或运行时支持接口。
+@@ endpoint-and-package-surface-update fr-FR
+Mise à jour des points de terminaison et des paquets UAIX
+UAIX a précisé les routes destinées aux machines et la famille de paquets WordPress actuels dans les outils, le validateur, les implémentations et le registre de responsabilité.
+UAIX a rendu plus explicites, dans son registre public, la famille de routes destinées aux machines et les paquets WordPress disponibles afin que les adoptants sachent ce qui existe sans supposer l’existence de SDK ou de services non publiés.
+Principales modifications
+{À propos} et {Références et contributeurs} indiquent désormais plus directement les attributions publiées, la famille d’artefacts publics et les routes concrètes.
+{Les outils} et {le validateur} orientent désormais les lecteurs vers les routes de catalogue, de découverte, d’état, de modules, de schémas, de registre, d’exemples et de validation destinées aux machines, dans le cadre des outils actuels.
+{Les implémentations}, {la filière de publication WordPress} et {la filière de passerelle .NET} décrivent désormais plus concrètement la famille de paquets actuelle et précisent ce qui n’a pas encore été publié.
+Comment utiliser cette mise à jour
+Consultez {Références et contributeurs} pour obtenir la liste publique la plus concise des routes machine et des artefacts empaquetés actuels.
+Utilisez {les outils} et {le validateur} pour accéder à l’interface REST destinée à l’automatisation, notamment {/wp-json/uaix/v1/catalog}, {/wp-json/uaix/v1/discovery}, {/wp-json/uaix/v1/status}, {/wp-json/uaix/v1/modules}, {/wp-json/uaix/v1/schemas}, {/wp-json/uaix/v1/registry}, {/wp-json/uaix/v1/examples} et {/wp-json/uaix/v1/validate}.
+Consultez {les implémentations}, {la filière de publication WordPress} et {la filière de passerelle .NET} pour connaître la famille de paquets actuelle et ses limites de prise en charge : {uaix-authority-theme-v2.8.0.zip}, {uaix-theme-v2.8.0.zip}, {uaix-core-v2.8.0.zip}, {uaix-modules-v2.8.0.zip}, {uaix-bridge-v2.8.0.zip}, {uaix-locale-router-v3.0.0.zip} et {uaix-seo-sweep-v2.8.0.zip}.
+Joignez {le journal des modifications}, {les actualités} et {Références et contributeurs} lorsque ces ressources étayent une publication ou une déclaration publique de prise en charge.
+Pourquoi cette mise à jour est importante
+Il est plus facile de faire confiance à UAIX lorsque le code en cours d’exécution et les interfaces de publication des enregistrements sont nommés précisément. Cette mise à jour renforce cette crédibilité sans inventer de registre de paquets autonome, de catalogue de SDK publics ni d’interface de prise en charge d’exécution que le site n’a pas encore publiés.
+@@ endpoint-and-package-surface-update es-ES
+Actualización de los puntos de conexión y los paquetes de UAIX
+UAIX concretó las rutas orientadas a máquinas y la familia de paquetes de WordPress vigentes en las herramientas, el validador, las implementaciones y el registro de titularidad.
+UAIX ha explicitado en el registro público la familia de rutas orientadas a máquinas y los paquetes de WordPress disponibles para que quienes adopten el estándar sepan qué existe sin inferir SDK o servicios no publicados.
+Cambios principales
+{Acerca de} y {Referencias y colaboradores} identifican ahora de forma más directa la atribución publicada, la familia de artefactos públicos y las rutas concretas.
+{Las herramientas} y {el validador} dirigen ahora a los lectores a las rutas orientadas a máquinas de catálogo, descubrimiento, estado, módulos, esquemas, registro, ejemplos y validación como parte del conjunto actual de herramientas.
+{Las implementaciones}, {la línea de publicación de WordPress} y {la línea de integración mediante .NET} describen ahora de forma más concreta la familia de paquetes actual y especifican qué sigue sin publicarse.
+Cómo utilizar esta actualización
+Consulte {Referencias y colaboradores} cuando necesite la lista pública más concisa de rutas para máquinas y artefactos empaquetados actuales.
+Utilice {las herramientas} y {el validador} cuando necesite la interfaz REST para automatización, incluidas {/wp-json/uaix/v1/catalog}, {/wp-json/uaix/v1/discovery}, {/wp-json/uaix/v1/status}, {/wp-json/uaix/v1/modules}, {/wp-json/uaix/v1/schemas}, {/wp-json/uaix/v1/registry}, {/wp-json/uaix/v1/examples} y {/wp-json/uaix/v1/validate}.
+Consulte {las implementaciones}, {la línea de publicación de WordPress} y {la línea de integración mediante .NET} para conocer la familia de paquetes vigente y sus límites de compatibilidad: {uaix-authority-theme-v2.8.0.zip}, {uaix-theme-v2.8.0.zip}, {uaix-core-v2.8.0.zip}, {uaix-modules-v2.8.0.zip}, {uaix-bridge-v2.8.0.zip}, {uaix-locale-router-v3.0.0.zip} y {uaix-seo-sweep-v2.8.0.zip}.
+Adjunte {el registro de cambios}, {las noticias} y {Referencias y colaboradores} cuando estos recursos respalden una publicación o una declaración pública de compatibilidad.
+Por qué importa
+Resulta más fácil confiar en UAIX cuando se identifican concretamente el código en ejecución y las interfaces de publicación de registros. Esta actualización refuerza esa credibilidad sin inventar un registro independiente de paquetes, un catálogo público de SDK ni una interfaz de soporte de ejecución que el sitio aún no haya publicado.
+@@ policy-and-trust-surface-posture-update zh-CN
+UAIX 策略与信任页面立场更新
+UAIX 明确了上线相关内容中有关隐私、无障碍和分析统计的当前公开立场。
+UAIX 明确了有关隐私、无障碍和分析统计的当前公开项目策略，使上线相关内容更便于作为具有信任基础的标准网站来评估，而不仅仅是技术档案。
+主要变更
+{治理}现更具体地说明当前策略立场，包括已经发布的内容、应随发布记录传递的内容，以及仍需完成的工作。
+{参考资料与贡献者}现为涉及策略的审查资料包和当前策略状态问题提供更清晰的公开阅读路径。
+{关于}和{新闻媒体}现使读者更容易准确描述信任相关内容，而不暗示网站尚未发布的独立完整策略体系已经完成。
+如何使用此次更新
+请将{治理}作为隐私、无障碍、影响分析统计的变更及发布纪律的当前规范公开立场。
+审查者需要有关策略相关发布或澄清的发现、引用及交接记录时，请使用{参考资料与贡献者}。
+向外部读者描述信任相关内容且需要准确措辞、避免夸大制度完整性时，请使用{新闻媒体}。
+当发布改变公开数据暴露、遥测立场、无障碍行为或其他影响信任的接口行为时，请同时保留{变更日志}和{新闻}。
+更新意义
+将隐私、无障碍和分析统计作为可见的治理事项，而非隐含的内部实践，有助于增强对 UAIX 的信任。此次更新加强了这一运行层，同时没有虚构网站尚未发布的独立同意、联系或认证体系。
+@@ policy-and-trust-surface-posture-update fr-FR
+Mise à jour de la position de UAIX en matière de politiques et de confiance
+UAIX a clarifié sa position publique actuelle concernant la confidentialité, l’accessibilité et les statistiques d’usage dans les ressources de lancement.
+UAIX a clarifié sa position publique actuelle concernant ses propres politiques de confidentialité, d’accessibilité et de statistiques d’usage, afin que les ressources de lancement puissent être évaluées comme celles d’un site de normalisation digne de confiance et non comme de simples archives techniques.
+Principales modifications
+{Gouvernance} expose désormais plus concrètement la position actuelle, notamment ce qui est déjà publié, ce qui doit accompagner la trace des publications et ce qui reste à faire.
+{Références et contributeurs} offre désormais un parcours de lecture public plus clair pour les dossiers d’examen liés aux politiques et les questions concernant leur état actuel.
+{À propos} et {Presse} facilitent désormais une description exacte des ressources relatives à la confiance sans laisser entendre qu’un programme autonome de politiques non encore publié par le site est achevé.
+Comment utiliser cette mise à jour
+Utilisez {Gouvernance} comme référence publique canonique actuelle pour la confidentialité, l’accessibilité, les changements ayant une incidence sur les statistiques d’usage et la rigueur des publications.
+Consultez {Références et contributeurs} lorsqu’un examinateur a besoin des informations de découverte, de citation et de passation concernant une publication ou une clarification liée aux politiques.
+Utilisez {Presse} pour présenter les ressources relatives à la confiance à des lecteurs externes qui ont besoin de formulations précises sans exagération de la maturité institutionnelle.
+Joignez {le journal des modifications} et {les actualités} lorsqu’une publication modifie l’exposition publique des données, la position relative à la télémétrie, le comportement d’accessibilité ou tout autre comportement affectant la confiance.
+Pourquoi cette mise à jour est importante
+Il est plus facile de faire confiance à UAIX lorsque la confidentialité, l’accessibilité et les statistiques d’usage sont traitées comme des questions de gouvernance visibles plutôt que comme des pratiques internes implicites. Cette mise à jour renforce ce cadre opérationnel sans inventer de dispositifs distincts de consentement, de contact ou de certification que le site n’a pas encore publiés.
+@@ policy-and-trust-surface-posture-update es-ES
+Actualización de la postura de UAIX sobre políticas y confianza
+UAIX aclaró su postura pública vigente sobre privacidad, accesibilidad y analítica en los recursos de lanzamiento.
+UAIX ha aclarado su postura pública vigente respecto a sus propias políticas de privacidad, accesibilidad y analítica para facilitar la evaluación de los recursos de lanzamiento como parte de un sitio de estándares digno de confianza, no como un mero archivo técnico.
+Cambios principales
+{Gobernanza} expone ahora de forma más concreta la postura vigente, incluido lo que ya se ha publicado, lo que debe acompañar al historial de publicaciones y lo que aún queda pendiente.
+{Referencias y colaboradores} ofrece ahora un recorrido de lectura público más claro para los paquetes de revisión relacionados con las políticas y las preguntas sobre su estado actual.
+{Acerca de} y {Prensa} facilitan ahora la descripción precisa de los recursos de confianza sin dar a entender que el sitio ya ha completado un programa independiente de políticas que aún no ha publicado.
+Cómo utilizar esta actualización
+Utilice {Gobernanza} como referencia pública canónica vigente para la privacidad, la accesibilidad, los cambios que afectan a la analítica y la disciplina de publicación.
+Consulte {Referencias y colaboradores} cuando una persona revisora necesite los registros de descubrimiento, citación y traspaso relativos a una publicación o aclaración de políticas.
+Utilice {Prensa} para describir los recursos de confianza a lectores externos que necesiten un lenguaje preciso sin exagerar la madurez institucional.
+Adjunte {el registro de cambios} y {las noticias} cuando una publicación modifique la exposición pública de datos, la postura sobre telemetría, el comportamiento de accesibilidad u otro comportamiento significativo para la confianza.
+Por qué importa
+Resulta más fácil confiar en UAIX cuando la privacidad, la accesibilidad y la analítica se tratan como cuestiones visibles de gobernanza en lugar de prácticas internas implícitas. Esta actualización refuerza esa capa operativa sin inventar programas separados de consentimiento, contacto o certificación que el sitio aún no haya publicado.
+@@ public-security-header-and-trust-hardening-update zh-CN
+UAIX 公开安全响应头与信任加固更新
+UAIX 为公开 WordPress 响应增加了可见的安全响应头，并将其直接纳入策略和 API 审查内容。
+UAIX 通过为 WordPress 渲染的响应添加公开安全响应头，并在网站上直接记录结果，将上线阶段信任立场的一部分从路线图文字落实为可观察的运行时行为。
+主要变更
+{策略与安全}现发布当前响应头策略，包括 WordPress 强制实施的内容和仍由部署基础设施负责的内容。
+{API 参考}现将同一加固措施展示在在线 REST 手册旁，使面向机器的审查不必依赖零散说明。
+公开 WordPress 渲染的 HTML 和 REST 响应现发送 {X-Content-Type-Options}、{Referrer-Policy}、{Permissions-Policy}、{X-Frame-Options} 和 {Content-Security-Policy: frame-ancestors 'self'}；主机额外添加的版本响应头仍属于部署侧清理任务。
+如何使用此次更新
+上线审查需要集中了解当前信任立场时，请使用{策略与安全}。
+需要检查机器接口是否仍与书面立场一致时，请使用{API 参考}、{验证器}和{一致性测试包}。
+更广泛的 HTTPS 或边缘层变更实施时，请同时保留{治理}、{变更日志}和{新闻}，因为这些部署层步骤仍与 WordPress 响应层相互独立。
+边界说明
+此次加固使公开 WordPress 接口更加真实且便于审查，但并不取代边缘层职责。仍应在上线主机验证 HTTPS 重定向、HSTS、直接提供的静态根文件的行为一致性，以及对主机级版本信息泄露的抑制。
+更新意义
+当策略页面发布的安全立场可在实际响应中观察到，而不只是路线图文字时，UAIX 更易获得信任。此次更新缩小了部分差距，同时使上线声明保持在完整生产安全体系以下的范围内。
+@@ public-security-header-and-trust-hardening-update fr-FR
+Mise à jour des en-têtes de sécurité publics et du renforcement de la confiance UAIX
+UAIX a ajouté des en-têtes de sécurité visibles aux réponses publiques WordPress et les a directement reliés aux pages d’examen des politiques et de l’API.
+UAIX a concrétisé une partie de sa position de confiance au lancement, jusque-là décrite dans la feuille de route, en ajoutant des en-têtes de sécurité publics aux réponses générées par WordPress et en documentant directement le résultat sur le site.
+Principales modifications
+{Politiques et sécurité} publie désormais la politique actuelle des en-têtes de réponse, notamment ce qui est appliqué dans WordPress et ce qui relève encore de l’infrastructure de déploiement.
+{La référence API} présente désormais le même renforcement à côté du manuel REST actif, afin que l’examen de l’interface machine ne dépende pas de notes dispersées.
+Les réponses publiques HTML et REST générées par WordPress émettent désormais {X-Content-Type-Options}, {Referrer-Policy}, {Permissions-Policy}, {X-Frame-Options} et {Content-Security-Policy: frame-ancestors 'self'} ; la suppression des en-têtes de version ajoutés par l’hébergeur reste une tâche de déploiement.
+Comment utiliser cette mise à jour
+Consultez {Politiques et sécurité} lorsqu’un examen de lancement nécessite de retrouver en un seul endroit la position actuelle en matière de confiance.
+Utilisez {la référence API}, {le validateur} et {le dossier de conformité} pour vérifier que l’interface destinée aux machines et la position écrite concordent toujours.
+Joignez {Gouvernance}, {le journal des modifications} et {les actualités} lorsque des changements HTTPS ou de périphérie plus larges sont mis en œuvre, car ces étapes de déploiement restent distinctes de la couche de réponse WordPress.
+Précision sur les limites
+Ce renforcement rend l’interface publique WordPress plus fidèle aux déclarations et plus facile à examiner, mais ne remplace pas les responsabilités de l’infrastructure périphérique. Les redirections HTTPS, HSTS, la parité des fichiers statiques directement servis à la racine et la suppression de la divulgation des versions au niveau de l’hôte doivent toujours être vérifiées sur l’hôte de lancement.
+Pourquoi cette mise à jour est importante
+Il est plus facile de faire confiance à UAIX lorsque la politique de sécurité publiée est visible dans les réponses réelles plutôt que seulement décrite dans la feuille de route. Cette mise à jour réduit une partie de cet écart tout en limitant les déclarations de lancement à une portée inférieure à celle d’un programme complet de sécurité en production.
+@@ public-security-header-and-trust-hardening-update es-ES
+Actualización de las cabeceras de seguridad públicas y el refuerzo de la confianza de UAIX
+UAIX añadió cabeceras de seguridad visibles a las respuestas públicas de WordPress y las vinculó directamente con las páginas de revisión de políticas y API.
+UAIX ha trasladado parte de su postura de confianza en la fase de lanzamiento desde el texto de la hoja de ruta hasta un comportamiento observable en ejecución, al añadir cabeceras de seguridad públicas a las respuestas generadas por WordPress y documentar el resultado directamente en el sitio.
+Cambios principales
+{Políticas y seguridad} publica ahora la política vigente de cabeceras de respuesta, incluido lo que se aplica en WordPress y lo que sigue siendo responsabilidad de la infraestructura de despliegue.
+{La referencia de API} muestra ahora el mismo refuerzo junto al manual REST activo para que la revisión de la interfaz orientada a máquinas no dependa de notas dispersas.
+Las respuestas públicas HTML y REST generadas por WordPress emiten ahora {X-Content-Type-Options}, {Referrer-Policy}, {Permissions-Policy}, {X-Frame-Options} y {Content-Security-Policy: frame-ancestors 'self'}; la eliminación de cabeceras de versión añadidas por el alojamiento sigue siendo una tarea de despliegue.
+Cómo utilizar esta actualización
+Consulte {Políticas y seguridad} cuando una revisión de lanzamiento necesite reunir en un solo lugar la postura vigente de confianza.
+Utilice {la referencia de API}, {el validador} y {el paquete de conformidad} cuando la siguiente comprobación sea verificar que la interfaz para máquinas y la postura escrita siguen coincidiendo.
+Adjunte {Gobernanza}, {el registro de cambios} y {las noticias} cuando se incorporen cambios más amplios en HTTPS o en la infraestructura perimetral, pues esas medidas de despliegue siguen siendo independientes de la capa de respuestas de WordPress.
+Nota sobre los límites
+Este refuerzo hace que la interfaz pública de WordPress sea más fiel a lo declarado y más fácil de revisar, pero no sustituye las responsabilidades de la infraestructura perimetral. Las redirecciones HTTPS, HSTS, la paridad de los archivos estáticos servidos directamente desde la raíz y la supresión de la divulgación de versiones a nivel del alojamiento deben seguir verificándose en el servidor de lanzamiento.
+Por qué importa
+Es más fácil confiar en UAIX cuando la postura de seguridad publicada se observa en respuestas reales en vez de existir únicamente como texto de la hoja de ruta. Esta actualización reduce parte de esa diferencia sin ampliar las afirmaciones de lanzamiento al alcance de un programa completo de seguridad en producción.
+@@ release-readiness-and-support-claim-guidance-update zh-CN
+UAIX 发布就绪与支持声明指南更新
+UAIX 明确了验证器通过结果、发布就绪资料包及当前公开支持声明之间的区别。
+UAIX 明确了通过验证、达到发布就绪要求的证据包和当前公开支持声明之间的区别，使采用者能够准确描述就绪程度，而不夸大成熟度。
+主要变更
+{快速入门}现解释团队在首次验证后、组装发布资料包后以及公开实现轨道记录存在后，可以如实作出哪些声明。
+{实现}现定义更清晰的支持声明阶梯，从已验证候选版本到可审查发布，再到当前公开支持。
+{WordPress 发布轨道}和{.NET 桥接轨道}现更直接地说明支持边界，使读者不将一次轨道运行成功误认为整个生态系统均受支持。
+{验证器}现更直接地说明通过结果能证明什么、不能证明什么，以及公开网站发布支持声明前还需要什么。
+如何使用此次更新
+请使用{验证器}获得一条消息或测试样例在审查时与已发布记录一致的当前证据。
+判断证据是否已转化为包含版本、发现链接及兼容性说明的发布就绪资料包时，请使用{实现}和相应轨道页面。
+当发布需要其他读者无需私有构建说明即可验证的公开支持声明时，请使用{变更日志}和{新闻}。
+当结果需要持久的发现与引用背景时，请同时保留{参考资料与贡献者}。
+更新意义
+公开声明严格限定于已发布证据，而非隐含的成熟程度，有助于增强对 UAIX 的信任。此次更新加强了这一信任基础，同时没有虚构网站尚未发布的认证、SDK 支持或更广泛的生态系统承诺。
+@@ release-readiness-and-support-claim-guidance-update fr-FR
+Mise à jour des recommandations UAIX sur l’aptitude à la publication et les déclarations de prise en charge
+UAIX a clarifié la distinction entre un résultat de validation positif, un dossier prêt à être publié et une déclaration publique actuelle de prise en charge.
+UAIX a clarifié la distinction entre une validation réussie, un dossier de preuves prêt à être publié et une déclaration publique actuelle de prise en charge, afin que les adoptants puissent décrire leur niveau de préparation sans exagérer leur maturité.
+Principales modifications
+{Premiers pas} explique désormais ce que les équipes peuvent légitimement déclarer après une première validation, après la constitution d’un dossier de publication et après l’existence d’un enregistrement public de la filière d’implémentation.
+{Les implémentations} définissent désormais une progression plus claire des déclarations de prise en charge, des candidats validés aux publications examinables, puis à la prise en charge publique actuelle.
+{La filière de publication WordPress} et {la filière de passerelle .NET} précisent désormais plus directement leurs limites de prise en charge afin qu’une exécution réussie sur une filière ne soit pas confondue avec la prise en charge de tout l’écosystème.
+{Le validateur} indique désormais plus directement ce qu’un résultat positif prouve, ce qu’il ne prouve pas et les éléments supplémentaires nécessaires pour qu’une déclaration de prise en charge d’une publication figure sur le site public.
+Comment utiliser cette mise à jour
+Utilisez {le validateur} pour obtenir une preuve actuelle qu’un message ou un jeu d’essai était conforme au registre publié au moment de l’examen.
+Consultez {les implémentations} et la page de la filière concernée pour déterminer si ces preuves ont été intégrées à un dossier prêt à être publié, avec versions, liens de découverte et notes de compatibilité.
+Utilisez {le journal des modifications} et {les actualités} lorsque la publication nécessite une déclaration publique de prise en charge vérifiable sans notes de compilation privées.
+Joignez {Références et contributeurs} lorsque le résultat nécessite un contexte durable de découverte et de citation.
+Pourquoi cette mise à jour est importante
+Il est plus facile de faire confiance à UAIX lorsque les déclarations publiques restent limitées aux preuves publiées plutôt qu’à une maturité implicite. Cette mise à jour renforce ces ressources de confiance sans inventer de certification, de prise en charge de SDK ou d’engagements plus larges envers l’écosystème que le site n’a pas encore publiés.
+@@ release-readiness-and-support-claim-guidance-update es-ES
+Actualización de la guía de UAIX sobre preparación para la publicación y declaraciones de compatibilidad
+UAIX aclaró la diferencia entre un resultado positivo del validador, un paquete listo para publicación y una declaración pública vigente de compatibilidad.
+UAIX ha aclarado la diferencia entre una validación satisfactoria, un paquete de evidencias listo para publicación y una declaración pública vigente de compatibilidad, para que quienes adopten el estándar puedan describir su grado de preparación sin exagerar su madurez.
+Cambios principales
+{Primeros pasos} explica ahora qué pueden afirmar legítimamente los equipos después de una primera validación, tras reunir un paquete de publicación y cuando existe un registro público de la línea de implementación.
+{Las implementaciones} definen ahora una progresión más clara de declaraciones de compatibilidad, desde candidatos validados hasta publicaciones revisables y, posteriormente, compatibilidad pública vigente.
+{La línea de publicación de WordPress} y {la línea de integración mediante .NET} indican ahora más directamente sus límites de compatibilidad para que una ejecución satisfactoria en una línea no se confunda con la compatibilidad de todo el ecosistema.
+{El validador} indica ahora más directamente qué demuestra un resultado positivo, qué no demuestra y qué elementos adicionales hacen falta para incluir una declaración de compatibilidad de una publicación en el sitio público.
+Cómo utilizar esta actualización
+Utilice {el validador} para obtener evidencias vigentes de que un mensaje o caso de prueba coincidía con el registro publicado en el momento de la revisión.
+Consulte {las implementaciones} y la página de la línea pertinente para determinar si esas evidencias se han convertido en un paquete listo para publicación, con versiones, enlaces de descubrimiento y notas de compatibilidad.
+Utilice {el registro de cambios} y {las noticias} cuando la publicación requiera una declaración pública de compatibilidad que otra persona pueda verificar sin notas privadas de compilación.
+Adjunte {Referencias y colaboradores} cuando el resultado necesite un contexto duradero de descubrimiento y citación.
+Por qué importa
+Resulta más fácil confiar en UAIX cuando las declaraciones públicas se limitan a las evidencias publicadas en lugar de sugerir una madurez implícita. Esta actualización refuerza esa base de confianza sin inventar certificaciones, compatibilidad con SDK ni compromisos más amplios con el ecosistema que el sitio aún no haya publicado.
+@@ standards-conformance-safety-update zh-CN
+UAIX 标准、一致性与安全更新
+UAIX 围绕开放标准流程、验证器指南、可审计交换及明确反对隐蔽通信通道的立场，对公开 UAI 和 UAI-1 网站进行了统一调整。
+UAIX 更新了公开的 UAI 和 UAI-1 网站，将该工作呈现为一个服务公共利益的开放标准项目，以版本化发布、验证证据和可见治理为基础。
+网站现将规范、模式、示例、验证器指南、治理说明、发现清单、实现轨道和发布包视为协调一致的公开记录。重点不仅在于发布规范，还在于使声明式机器通信可测试、可审查、可自动化，并具有运行上的可信度。
+主要变更
+{关于}、{规范}和 {UAI-1} 现将 UAI 描述为具有明确版本、来源及验证预期的公开标准系列。
+{模式}、{示例}和{验证器}现强调配置规范声明、便于审计的记录、可下载的验证结果，以及在部署前发现偏差的检查。
+{治理}现更直接地说明权威模型：公开审查、稳定记录、兼容性说明、发现元数据和实现证据是 UAIX 赢得信任的组成部分。
+{变更日志}、{新闻}和{参考资料与贡献者}页面现更明确地承载公开发布及引用记录。
+安全立场
+UAIX 不将隐藏或隐蔽的机器通信视为功能。公开 UAI 记录现明确优先采用已声明的语义、已发布的配置规范、来源元数据、完整性检查、可审查日志和机器可读发现机制，而非私密或不透明的交换捷径。
+如何阅读此次更新
+请将此说明作为更广泛标准定位变更的公开叙述。使用{变更日志}查阅公开兼容性记录，使用{新闻}查阅公开更新档案，需要稳定的发现和引用链接时使用{参考资料与贡献者}。
+后续发布步骤
+后续工作将继续扩展验证轨道，包括验证器检查、可导出的结果记录、测试样例、注册表标识、发现清单和实现证据，使标准保持易于采用且便于审计。
+@@ standards-conformance-safety-update fr-FR
+Mise à jour UAIX sur les standards, la conformité et la sécurité
+UAIX a harmonisé le site public UAI et UAI-1 autour d’un processus de normalisation ouvert, de recommandations de validation, d’échanges auditables et d’une position explicite contre les canaux de communication dissimulés.
+UAIX a mis à jour le site public UAI et UAI-1 afin de présenter ces travaux comme un programme ouvert de normalisation d’intérêt public, fondé sur des publications versionnées, des preuves de validation et une gouvernance visible.
+Le site traite désormais les spécifications, schémas, exemples, recommandations de validation, notes de gouvernance, manifestes de découverte, filières d’implémentation et paquets de publication comme un registre public coordonné. Il s’agit non seulement de publier une spécification, mais aussi de rendre les communications machine déclarées testables, examinables, automatisables et crédibles sur le plan opérationnel.
+Principales modifications
+{À propos}, {Spécification} et {UAI-1} décrivent désormais UAI comme une famille de standards publics assortie d’exigences explicites de versionnement, de provenance et de validation.
+{Les schémas}, {les exemples} et {le validateur} mettent désormais l’accent sur les déclarations de profils, les enregistrements facilitant l’audit, les résultats de validation téléchargeables et les contrôles détectant les écarts avant le déploiement.
+{Gouvernance} énonce désormais plus directement le modèle d’autorité : l’examen public, les enregistrements stables, les notes de compatibilité, les métadonnées de découverte et les preuves d’implémentation contribuent à établir la confiance dans UAIX.
+{Le journal des modifications}, {les actualités} et {Références et contributeurs} retracent désormais plus explicitement les publications et les citations publiques.
+Position en matière de sécurité
+UAIX ne présente pas les communications machine cachées ou dissimulées comme une fonctionnalité. Le registre public UAI privilégie désormais explicitement les sémantiques déclarées, les profils publiés, les métadonnées de provenance, les contrôles d’intégrité, les journaux examinables et la découverte lisible par machine plutôt que les raccourcis d’échange privés ou opaques.
+Comment lire cette mise à jour
+Utilisez cette note comme présentation publique du changement plus général de positionnement du standard. Consultez {le journal des modifications} pour le registre public de compatibilité, {les actualités} pour les archives des mises à jour publiques et {Références et contributeurs} pour les liens de découverte et de citation stables.
+Prochaines étapes de publication
+Les travaux suivants continueront d’élargir la filière de validation avec des contrôles du validateur, des enregistrements de résultats exportables, des jeux d’essai, des identifiants du registre, des manifestes de découverte et des preuves d’implémentation, afin que le standard reste pratique à adopter et facile à auditer.
+@@ standards-conformance-safety-update es-ES
+Actualización de UAIX sobre estándares, conformidad y seguridad
+UAIX armonizó el sitio público UAI y UAI-1 en torno a un proceso abierto de normalización, orientaciones de validación, intercambio auditable y una postura explícita contra los canales de comunicación encubiertos.
+UAIX ha actualizado el sitio público UAI y UAI-1 para presentar el trabajo como un programa abierto de estándares de interés público, basado en publicaciones versionadas, evidencias de validación y gobernanza visible.
+El sitio trata ahora las especificaciones, esquemas, ejemplos, orientaciones de validación, notas de gobernanza, manifiestos de descubrimiento, líneas de implementación y paquetes de publicación como un registro público coordinado. El objetivo no es solo publicar una especificación, sino hacer que la comunicación declarada entre máquinas pueda probarse, revisarse y automatizarse, y resulte operativamente creíble.
+Cambios principales
+{Acerca de}, {Especificación} y {UAI-1} describen ahora UAI como una familia de estándares públicos con expectativas explícitas de versionado, procedencia y validación.
+{Los esquemas}, {los ejemplos} y {el validador} destacan ahora las declaraciones de perfiles, los registros que facilitan la auditoría, los resultados de validación descargables y las comprobaciones que detectan desviaciones antes del despliegue.
+{Gobernanza} expone ahora más directamente el modelo de autoridad: la revisión pública, los registros estables, las notas de compatibilidad, los metadatos de descubrimiento y las evidencias de implementación contribuyen a que UAIX se gane la confianza.
+{El registro de cambios}, {las noticias} y {Referencias y colaboradores} documentan ahora de manera más explícita las publicaciones y las citas públicas.
+Postura de seguridad
+UAIX no presenta la comunicación oculta o encubierta entre máquinas como una funcionalidad. El registro público UAI favorece ahora explícitamente la semántica declarada, los perfiles publicados, los metadatos de procedencia, las comprobaciones de integridad, los registros revisables y el descubrimiento legible por máquina frente a los atajos de intercambio privados u opacos.
+Cómo leer esta actualización
+Utilice esta nota como descripción pública del cambio más amplio de posicionamiento del estándar. Consulte {el registro de cambios} para el registro público de compatibilidad, {las noticias} para el archivo de actualizaciones públicas y {Referencias y colaboradores} cuando necesite enlaces estables de descubrimiento y citación.
+Próximos pasos de publicación
+Los trabajos posteriores seguirán ampliando la línea de validación con comprobaciones del validador, registros de resultados exportables, casos de prueba, identificadores del registro, manifiestos de descubrimiento y evidencias de implementación, para que el estándar siga siendo práctico de adoptar y fácil de auditar.
+@@ transport-trust-and-conformance-surface-release zh-CN
+UAIX 传输、信任与一致性内容发布
+UAIX 发布了传输绑定、信任通道、错误注册表及一致性级别，使 UAI-1 支持声明可以更加精确。
+UAIX 再次扩展 UAI-1，发布早期协议中通常保持隐含的运行接口：传输绑定、信任通道指南、公开错误注册表，以及支持声明的一致性阶梯。
+主要变更
+{UAI-1} 现解释协议如何与 A2A、MCP、W3C Trace Context、RFC 9457 问题详情及基于 VC 的信任层协同，而不再将这一边界留作模糊的未来说明。
+{工具}和{验证器}现提供机器可读的传输、信任、错误及一致性路由，与现有目录、模式、注册表、示例和验证接口并列。
+当前{示例}和{模式}现展示指向上述运行接口制品的能力记录及一致性记录。
+{实现}和公开发布记录现可以更精确地描述支持声明，因为一致性阶梯已经公开，而非仅仅隐含存在。
+如何使用此次更新
+请使用 {UAI-1} 查阅规范边界及新增的相邻协议适配说明。
+自动化系统需要在线路由系列时请使用{工具}，人工需要工作台及问题导出时请使用{验证器}。
+评估互操作性或支持声明时，请将新增的传输、信任、错误及一致性记录与{模式}、{示例}及验证器输出一并传递。
+需要这些新增接口的持久发布记录时，请结合{变更日志}和{新闻}档案。
+更新意义
+当协议能够回答消息如何传递、信任如何表达、失败如何命名，以及支持声明实际意味着什么时，协议就会更易使用。此次更新使 UAI-1 更接近这一目标，并增强面向读者和自动化系统的公开记录。
+@@ transport-trust-and-conformance-surface-release fr-FR
+Publication des interfaces de transport, de confiance et de conformité UAIX
+UAIX a publié les liaisons de transport, les canaux de confiance, un registre des erreurs et les niveaux de conformité afin de préciser les déclarations de prise en charge de UAI-1.
+UAIX a de nouveau étendu UAI-1 en publiant les interfaces opérationnelles qui restent souvent implicites dans les protocoles à leurs débuts : liaisons de transport, recommandations relatives aux canaux de confiance, registre public des erreurs et niveaux de conformité pour les déclarations de prise en charge.
+Principales modifications
+{UAI-1} explique désormais comment le protocole s’articule avec A2A, MCP, W3C Trace Context, les détails de problèmes du RFC 9457 et les couches de confiance fondées sur les VC, au lieu de laisser cette limite à l’état de vague projet futur.
+{Les outils} et {le validateur} exposent désormais les routes de transport, de confiance, d’erreurs et de conformité lisibles par machine aux côtés des interfaces existantes de catalogue, de schémas, de registre, d’exemples et de validation.
+{Les exemples} et {les schémas} actuels présentent désormais des enregistrements de capacités et de conformité qui renvoient à ces artefacts des interfaces opérationnelles.
+{Les implémentations} et le suivi public des publications peuvent désormais décrire les déclarations de prise en charge plus précisément, puisque les niveaux de conformité sont publiés et non plus implicites.
+Comment utiliser cette mise à jour
+Consultez {UAI-1} pour la limite normative et la nouvelle explication de son articulation avec les protocoles voisins.
+Utilisez {les outils} lorsque l’automatisation a besoin des routes actives et {le validateur} lorsqu’une personne a besoin de l’espace de travail et de l’export des problèmes.
+Joignez les nouveaux enregistrements de transport, de confiance, d’erreurs et de conformité aux {schémas}, {exemples} et résultats du validateur lors de l’évaluation de l’interopérabilité ou des déclarations de prise en charge.
+Consultez conjointement {le journal des modifications} et les archives des {actualités} pour retrouver le registre durable de publication de ces nouvelles interfaces.
+Pourquoi cette mise à jour est importante
+Les protocoles deviennent beaucoup plus utilisables lorsqu’ils expliquent comment les messages circulent, comment la confiance s’exprime, comment les échecs sont nommés et ce que signifie réellement une déclaration de prise en charge. Cette mise à jour rapproche UAI-1 de cet objectif et renforce le registre public pour les personnes comme pour l’automatisation.
+@@ transport-trust-and-conformance-surface-release es-ES
+Publicación de las interfaces de transporte, confianza y conformidad de UAIX
+UAIX publicó vinculaciones de transporte, canales de confianza, un registro de errores y niveles de conformidad para precisar las declaraciones de compatibilidad de UAI-1.
+UAIX ha ampliado de nuevo UAI-1 al publicar las interfaces operativas que suelen permanecer implícitas en los primeros protocolos: vinculaciones de transporte, orientaciones sobre canales de confianza, un registro público de errores y niveles de conformidad para las declaraciones de compatibilidad.
+Cambios principales
+{UAI-1} explica ahora cómo se articula el protocolo con A2A, MCP, W3C Trace Context, los detalles de problemas de RFC 9457 y las capas de confianza basadas en VC, en vez de dejar ese límite como una vaga cuestión futura.
+{Las herramientas} y {el validador} exponen ahora rutas de transporte, confianza, errores y conformidad legibles por máquina junto a las interfaces existentes de catálogo, esquemas, registro, ejemplos y validación.
+{Los ejemplos} y {los esquemas} actuales muestran ahora registros de capacidades y conformidad que remiten a esos artefactos de las interfaces operativas.
+{Las implementaciones} y el historial público de publicaciones pueden describir ahora las declaraciones de compatibilidad con mayor precisión porque los niveles de conformidad se publican en lugar de quedar implícitos.
+Cómo utilizar esta actualización
+Consulte {UAI-1} para conocer el límite normativo y la nueva explicación de su relación con los protocolos próximos.
+Utilice {las herramientas} cuando la automatización necesite las rutas activas y {el validador} cuando una persona necesite el área de trabajo y la exportación de incidencias.
+Adjunte los nuevos registros de transporte, confianza, errores y conformidad a los {esquemas}, {ejemplos} y resultados del validador al evaluar la interoperabilidad o las declaraciones de compatibilidad.
+Consulte conjuntamente {el registro de cambios} y el archivo de {noticias} cuando necesite el registro duradero de publicación de estas nuevas interfaces.
+Por qué importa
+Los protocolos son mucho más utilizables cuando explican cómo circulan los mensajes, cómo se expresa la confianza, cómo se denominan los fallos y qué significa realmente una declaración de compatibilidad. Esta actualización acerca UAI-1 a ese objetivo y refuerza el registro público tanto para las personas como para la automatización.

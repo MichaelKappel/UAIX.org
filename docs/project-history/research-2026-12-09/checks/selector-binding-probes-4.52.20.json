@@ -1,0 +1,548 @@
+{
+  "scope": "Local PHP SSR machine-readable setup selection only; bracket query from R08 proposed native HTML name=project[] vs current closed public grammar. Not a human form implementation or browser/AT/remote test.",
+  "source_line": 252,
+  "report_sha256": "da4d25223933b0cc0b36d80f8d0a4feaef79e407699d7da4b2e34728f8177ebf",
+  "contract_sha256": "64ed9be8ff39c9f145d745b1c52d5036e9d66e1d6d9563162e9bd17331e49266",
+  "results": [
+    {
+      "locale": "en-us",
+      "case": "single bracket",
+      "query": "operation=create&project%5B%5D=documentation",
+      "selectionValid": false,
+      "invalidParameters": [
+        "project",
+        "ambiguous-public-key",
+        "invalid-public-query"
+      ],
+      "entry": {
+        "operation": "create",
+        "locale": "en-us",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [
+          "project",
+          "ambiguous-public-key",
+          "invalid-public-query"
+        ],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [],
+        "codeScope": null,
+        "selectionValid": false,
+        "url": null,
+        "candidateUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=create&loops=1",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "en-us",
+      "case": "repeated bracket",
+      "query": "operation=create&project%5B%5D=documentation&project%5B%5D=website",
+      "selectionValid": false,
+      "invalidParameters": [
+        "project",
+        "ambiguous-public-key",
+        "invalid-public-query"
+      ],
+      "entry": {
+        "operation": "create",
+        "locale": "en-us",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [
+          "project",
+          "ambiguous-public-key",
+          "invalid-public-query"
+        ],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [],
+        "codeScope": null,
+        "selectionValid": false,
+        "url": null,
+        "candidateUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=create&loops=1",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "en-us",
+      "case": "single canonical",
+      "query": "operation=create&project=documentation",
+      "selectionValid": true,
+      "invalidParameters": [],
+      "entry": {
+        "operation": "create",
+        "locale": "en-us",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [
+          "documentation"
+        ],
+        "codeScope": "auto",
+        "selectionValid": true,
+        "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=create&loops=1&project=documentation&code=auto",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "en-us",
+      "case": "ordered canonical",
+      "query": "operation=create&project=documentation%2Cwebsite",
+      "selectionValid": true,
+      "invalidParameters": [],
+      "entry": {
+        "operation": "create",
+        "locale": "en-us",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [
+          "documentation",
+          "website"
+        ],
+        "codeScope": "auto",
+        "selectionValid": true,
+        "url": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=create&loops=1&project=documentation%2Cwebsite&code=auto",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "zh-cn",
+      "case": "single bracket",
+      "query": "operation=create&project%5B%5D=documentation",
+      "selectionValid": false,
+      "invalidParameters": [
+        "project",
+        "ambiguous-public-key",
+        "invalid-public-query"
+      ],
+      "entry": {
+        "operation": "create",
+        "locale": "zh-cn",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [
+          "project",
+          "ambiguous-public-key",
+          "invalid-public-query"
+        ],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [],
+        "codeScope": null,
+        "selectionValid": false,
+        "url": null,
+        "candidateUrl": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/?operation=create&loops=1",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "zh-cn",
+      "case": "repeated bracket",
+      "query": "operation=create&project%5B%5D=documentation&project%5B%5D=website",
+      "selectionValid": false,
+      "invalidParameters": [
+        "project",
+        "ambiguous-public-key",
+        "invalid-public-query"
+      ],
+      "entry": {
+        "operation": "create",
+        "locale": "zh-cn",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [
+          "project",
+          "ambiguous-public-key",
+          "invalid-public-query"
+        ],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [],
+        "codeScope": null,
+        "selectionValid": false,
+        "url": null,
+        "candidateUrl": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/?operation=create&loops=1",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "zh-cn",
+      "case": "single canonical",
+      "query": "operation=create&project=documentation",
+      "selectionValid": true,
+      "invalidParameters": [],
+      "entry": {
+        "operation": "create",
+        "locale": "zh-cn",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [
+          "documentation"
+        ],
+        "codeScope": "auto",
+        "selectionValid": true,
+        "url": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/?operation=create&loops=1&project=documentation&code=auto",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "zh-cn",
+      "case": "ordered canonical",
+      "query": "operation=create&project=documentation%2Cwebsite",
+      "selectionValid": true,
+      "invalidParameters": [],
+      "entry": {
+        "operation": "create",
+        "locale": "zh-cn",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [
+          "documentation",
+          "website"
+        ],
+        "codeScope": "auto",
+        "selectionValid": true,
+        "url": "https://uaix.org/zh-cn/tools/ai-memory-setup-url-builder/?operation=create&loops=1&project=documentation%2Cwebsite&code=auto",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "fr-fr",
+      "case": "single bracket",
+      "query": "operation=create&project%5B%5D=documentation",
+      "selectionValid": false,
+      "invalidParameters": [
+        "project",
+        "ambiguous-public-key",
+        "invalid-public-query"
+      ],
+      "entry": {
+        "operation": "create",
+        "locale": "fr-fr",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [
+          "project",
+          "ambiguous-public-key",
+          "invalid-public-query"
+        ],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [],
+        "codeScope": null,
+        "selectionValid": false,
+        "url": null,
+        "candidateUrl": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/?operation=create&loops=1",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "fr-fr",
+      "case": "repeated bracket",
+      "query": "operation=create&project%5B%5D=documentation&project%5B%5D=website",
+      "selectionValid": false,
+      "invalidParameters": [
+        "project",
+        "ambiguous-public-key",
+        "invalid-public-query"
+      ],
+      "entry": {
+        "operation": "create",
+        "locale": "fr-fr",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [
+          "project",
+          "ambiguous-public-key",
+          "invalid-public-query"
+        ],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [],
+        "codeScope": null,
+        "selectionValid": false,
+        "url": null,
+        "candidateUrl": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/?operation=create&loops=1",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "fr-fr",
+      "case": "single canonical",
+      "query": "operation=create&project=documentation",
+      "selectionValid": true,
+      "invalidParameters": [],
+      "entry": {
+        "operation": "create",
+        "locale": "fr-fr",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [
+          "documentation"
+        ],
+        "codeScope": "auto",
+        "selectionValid": true,
+        "url": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/?operation=create&loops=1&project=documentation&code=auto",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "fr-fr",
+      "case": "ordered canonical",
+      "query": "operation=create&project=documentation%2Cwebsite",
+      "selectionValid": true,
+      "invalidParameters": [],
+      "entry": {
+        "operation": "create",
+        "locale": "fr-fr",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [
+          "documentation",
+          "website"
+        ],
+        "codeScope": "auto",
+        "selectionValid": true,
+        "url": "https://uaix.org/fr-fr/tools/ai-memory-setup-url-builder/?operation=create&loops=1&project=documentation%2Cwebsite&code=auto",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "es-es",
+      "case": "single bracket",
+      "query": "operation=create&project%5B%5D=documentation",
+      "selectionValid": false,
+      "invalidParameters": [
+        "project",
+        "ambiguous-public-key",
+        "invalid-public-query"
+      ],
+      "entry": {
+        "operation": "create",
+        "locale": "es-es",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [
+          "project",
+          "ambiguous-public-key",
+          "invalid-public-query"
+        ],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [],
+        "codeScope": null,
+        "selectionValid": false,
+        "url": null,
+        "candidateUrl": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/?operation=create&loops=1",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "es-es",
+      "case": "repeated bracket",
+      "query": "operation=create&project%5B%5D=documentation&project%5B%5D=website",
+      "selectionValid": false,
+      "invalidParameters": [
+        "project",
+        "ambiguous-public-key",
+        "invalid-public-query"
+      ],
+      "entry": {
+        "operation": "create",
+        "locale": "es-es",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [
+          "project",
+          "ambiguous-public-key",
+          "invalid-public-query"
+        ],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [],
+        "codeScope": null,
+        "selectionValid": false,
+        "url": null,
+        "candidateUrl": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/?operation=create&loops=1",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "es-es",
+      "case": "single canonical",
+      "query": "operation=create&project=documentation",
+      "selectionValid": true,
+      "invalidParameters": [],
+      "entry": {
+        "operation": "create",
+        "locale": "es-es",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [
+          "documentation"
+        ],
+        "codeScope": "auto",
+        "selectionValid": true,
+        "url": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/?operation=create&loops=1&project=documentation&code=auto",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    },
+    {
+      "locale": "es-es",
+      "case": "ordered canonical",
+      "query": "operation=create&project=documentation%2Cwebsite",
+      "selectionValid": true,
+      "invalidParameters": [],
+      "entry": {
+        "operation": "create",
+        "locale": "es-es",
+        "urlOnlySupported": true,
+        "fullPromptOptional": true,
+        "guidanceUrl": "https://uaix.org/agent-setup.txt",
+        "invalidParameters": [],
+        "memory": "none",
+        "features": {
+          "file-handoff": false,
+          "multi-agent": false,
+          "advanced-persona": false,
+          "persona-safety-overlay": false,
+          "loops": true
+        },
+        "projectTypes": [
+          "documentation",
+          "website"
+        ],
+        "codeScope": "auto",
+        "selectionValid": true,
+        "url": "https://uaix.org/es-es/tools/ai-memory-setup-url-builder/?operation=create&loops=1&project=documentation%2Cwebsite&code=auto",
+        "privateInputs": "Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed."
+      }
+    }
+  ]
+}

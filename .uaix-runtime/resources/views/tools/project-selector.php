@@ -4,6 +4,7 @@ $uaixProjectRegistry = json_decode(file_get_contents(dirname(__DIR__, 4) . '/ass
 $uaixGroups = [];
 foreach ($uaixProjectRegistry['types'] as $uaixType) { $uaixGroups[$uaixType['group']][] = $uaixType; }
 $uaixEscape = static fn (string $v): string => htmlspecialchars($v, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+$uaixTranslate = isset($t) && is_callable($t) ? $t : static fn (string $source): string => $source;
 $uaixLabels = [
 'en-us'=>['1. What are you working on?', 'Choose your project type before selecting memory and collaboration options. The current starter package contract is unchanged.', 'Primary project type', 'Additional project types', 'Code scope', 'Custom description (local only)', 'Unspecified — inspect actual project', 'Auto — discover actual scope', 'No code declared', 'Code or executable workflows included', 'Project controls are displayed, but the interactive prompt composer has not initialized. Do not use a generated prompt until this warning clears.', 'Book writing workspace'],
 'fr-fr'=>['1. Quel est votre projet ?', 'Choisissez le type de projet avant les options de mémoire et de collaboration. Le contrat de base reste inchangé.', 'Type de projet principal', 'Types de projet supplémentaires', 'Périmètre du code', 'Description personnalisée (locale uniquement)', 'Non précisé — examiner le projet', 'Auto — examiner le périmètre', 'Aucun code déclaré', 'Code ou processus exécutables inclus', 'Les contrôles sont visibles, mais le générateur interactif n’est pas initialisé.', 'Espace de rédaction de livres'],
@@ -14,8 +15,8 @@ $uaixL = $uaixLabels[$uaixLocale] ?? $uaixLabels['en-us'];
 ?>
 <fieldset class="uaix-project-selector" data-uaix-project-selector data-simple-project-selector data-project-controls-state="pending">
  <legend><?= $uaixEscape($uaixL[0]) ?></legend>
- <label><?= $uaixEscape($uaixL[2]) ?> <select data-project-primary><option value=""><?= $uaixEscape($uaixL[6]) ?></option><?php foreach ($uaixGroups as $uaixGroup => $uaixTypes) : ?><optgroup label="<?= $uaixEscape($uaixGroup) ?>"><?php foreach ($uaixTypes as $uaixType) : ?><option value="<?= $uaixEscape($uaixType['id']) ?>"><?= $uaixEscape($uaixType['label']) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?></select></label>
- <details data-simple-project-more><summary>Code scope</summary><label><?= $uaixEscape($uaixL[4]) ?> <select data-project-code><option value="auto"><?= $uaixEscape($uaixL[7]) ?></option><option value="no"><?= $uaixEscape($uaixL[8]) ?></option><option value="yes"><?= $uaixEscape($uaixL[9]) ?></option></select></label></details>
+ <label><?= $uaixEscape($uaixL[2]) ?> <select data-project-primary><option value=""><?= $uaixEscape($uaixL[6]) ?></option><?php foreach ($uaixGroups as $uaixGroup => $uaixTypes) : ?><optgroup label="<?= $uaixEscape($uaixTranslate($uaixGroup)) ?>"><?php foreach ($uaixTypes as $uaixType) : ?><option value="<?= $uaixEscape($uaixType['id']) ?>"><?= $uaixEscape($uaixTranslate($uaixType['label'])) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?></select></label>
+ <details data-simple-project-more><summary><?= $uaixEscape($uaixL[4]) ?></summary><label><?= $uaixEscape($uaixL[4]) ?> <select data-project-code><option value="auto"><?= $uaixEscape($uaixL[7]) ?></option><option value="no"><?= $uaixEscape($uaixL[8]) ?></option><option value="yes"><?= $uaixEscape($uaixL[9]) ?></option></select></label></details>
  <label data-simple-custom hidden><?= $uaixEscape($uaixL[5]) ?> <input data-project-custom maxlength="240" autocomplete="off"></label>
  <p role="alert" data-project-init-warning><?= $uaixEscape($uaixL[10]) ?></p>
  <p role="status" data-project-status></p>

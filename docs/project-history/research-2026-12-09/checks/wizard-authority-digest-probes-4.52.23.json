@@ -1,0 +1,48 @@
+{
+  "scope": "Actual unmodified Wizard model factory and packageRequiredAuthorityRecords with synthetic inert scope and explicit validator availability controls; actual bundled validator sha256Hex for positive control, independent Node SHA-256 recomputation. No DOM/browser, whole manifest/ZIP export, complete package validator execution, mutation or network. Static consumer source review only.",
+  "node": "v22.16.0",
+  "source_hashes": {
+    "assets/js/memory-wizard/model.js": "2a9b5a23556614c35620056958fd88e7bbf64c203a69976d64a7460489bb94e4",
+    "assets/js/ai-memory-wizard-strings.json": "12f274b73b9f4b4769696864ec4f43ce73a592406941ab7ad4b9cd9c1440603f",
+    "assets/js/advanced-persona-validator.js": "1e877c64846c5391f7471e3aedd7c61af3a1db4a3c4d5dffc5066ae6119f752b",
+    "assets/js/memory-wizard/exporters.js": "7889e48060697a14af0dbf7bf680bb2fbf15bd2071aad136cdaf5a89eb53b7bb"
+  },
+  "source_locations": {
+    "model": "1130–1206, notably 1187–1189; exported factory entry 4816",
+    "strings": "strings[161]",
+    "consumer": "advanced-persona-validator.js 2158–2190 checks required-authority digest against bundled bytes",
+    "exporter": "2339–2346 separate receiver-computed placeholder; 2452–2540 manifestText, not evidence of whole archive generation"
+  },
+  "synthetic_input": {
+    "id": "synthetic-authority",
+    "label": "Synthetic inert source",
+    "sourceUrl": "https://example.invalid/synthetic.txt",
+    "packagePath": "authorities/synthetic.txt",
+    "mediaType": "text/plain",
+    "content": "Inert test content; no instruction authority.\n"
+  },
+  "results": [
+    {
+      "case": "actual_validator",
+      "returned_record_count": 1,
+      "digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "recomputed_exact_content_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "digest_matches": true
+    },
+    {
+      "case": "validator_missing",
+      "returned_record_count": 1,
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "recomputed_exact_content_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "digest_matches": false
+    },
+    {
+      "case": "hash_method_missing",
+      "returned_record_count": 1,
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "recomputed_exact_content_digest": "1c35384b7e896d8ecedc061eb588f6347d3710fc003d98215b8739acfd125eb6",
+      "digest_matches": false
+    }
+  ],
+  "interpretation": "Model returns all-zero metadata digest when validator or digest method is absent. Inspected complete Advanced Persona validator recomputes bundled authority bytes and rejects mismatch; that path was not executed here. Do not claim normal browser exports or all manifest checks are defective; producer fallback must remain unverified."
+}

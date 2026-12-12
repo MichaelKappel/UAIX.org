@@ -1,0 +1,68 @@
+PASS local contract version 1.3.0
+PASS 18 bundles and 37 modes in actual local contract
+mode shape {'id': 'base', 'bundleId': 'project-ai-memory', 'legacyFragment': ''}
+bundle shape ['id', 'label', 'downloadUrl', 'fingerprint', 'canonicalFileCount']
+entry version 1.3.0
+PASS all setup-mode bundle references resolve
+PASS operation guidance digest create
+PASS operation guidance digest add-agent-type
+PASS operation guidance digest add-project-type
+PASS operation guidance digest update
+PASS operation guidance digest restore-from-handoff
+PASS operation guidance digest reinforce-and-clean-for-pre-handoff
+PASS guidance digest repairVerification
+PASS guidance digest updateGuidance
+PASS guidance digest visibilityGuidance
+PASS en-us rejects &memory=
+PASS en-us rejects &loops=true
+PASS en-us rejects &loops=1&loops=0
+PASS en-us rejects &loops=1&loops=1
+PASS en-us rejects &%6Coops=0&loops=1
+PASS en-us rejects &loops%5B%5D=1
+PASS en-us rejects &x-future=1
+PASS en-us rejects &loops
+PASS en-us rejects &loops=%ZZ
+PASS en-us rejects &project=software&project-add=book
+PASS en-us decoded comma order
+PASS en-us omit vs explicit {}
+PASS en-us omit vs explicit {'memory': 'none'}
+PASS zh-cn rejects &memory=
+PASS zh-cn rejects &loops=true
+PASS zh-cn rejects &loops=1&loops=0
+PASS zh-cn rejects &loops=1&loops=1
+PASS zh-cn rejects &%6Coops=0&loops=1
+PASS zh-cn rejects &loops%5B%5D=1
+PASS zh-cn rejects &x-future=1
+PASS zh-cn rejects &loops
+PASS zh-cn rejects &loops=%ZZ
+PASS zh-cn rejects &project=software&project-add=book
+PASS zh-cn decoded comma order
+PASS zh-cn omit vs explicit {}
+PASS zh-cn omit vs explicit {'memory': 'none'}
+PASS fr-fr rejects &memory=
+PASS fr-fr rejects &loops=true
+PASS fr-fr rejects &loops=1&loops=0
+PASS fr-fr rejects &loops=1&loops=1
+PASS fr-fr rejects &%6Coops=0&loops=1
+PASS fr-fr rejects &loops%5B%5D=1
+PASS fr-fr rejects &x-future=1
+PASS fr-fr rejects &loops
+PASS fr-fr rejects &loops=%ZZ
+PASS fr-fr rejects &project=software&project-add=book
+PASS fr-fr decoded comma order
+PASS fr-fr omit vs explicit {}
+PASS fr-fr omit vs explicit {'memory': 'none'}
+PASS es-es rejects &memory=
+PASS es-es rejects &loops=true
+PASS es-es rejects &loops=1&loops=0
+PASS es-es rejects &loops=1&loops=1
+PASS es-es rejects &%6Coops=0&loops=1
+PASS es-es rejects &loops%5B%5D=1
+PASS es-es rejects &x-future=1
+PASS es-es rejects &loops
+PASS es-es rejects &loops=%ZZ
+PASS es-es rejects &project=software&project-add=book
+PASS es-es decoded comma order
+PASS es-es omit vs explicit {}
+PASS es-es omit vs explicit {'memory': 'none'}
+TOTAL 64

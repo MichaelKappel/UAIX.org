@@ -12,7 +12,7 @@ startup-packet.uai is the read-order index for the active .uai startup suite.
 
 ## Required Startup Order
 
-Resolve the selected root through [workspace.uai](../../workspace.uai), then read [AGENTS.md](../AGENTS.md) and [readme.human](readme.human).
+Resolve the selected root through [workspace.uai](../../workspace.uai) in the upstream workspace; in an isolated deployment/private handoff follow [readme.human](readme.human) and actual local root evidence. Then read [AGENTS.md](../AGENTS.md) and [readme.human](readme.human).
 Read the following complete files in this order before broad execution:
 
 1. [Memory maintenance](memory-maintenance.uai)
@@ -23,7 +23,7 @@ Read the following complete files in this order before broad execution:
 6. [Talisman](talisman.uai)
 7. [Progress](progress.uai)
 8. [Constraints](constraints.uai), [coding standards](coding-standards.uai), [file handoff](file-handoff.uai), [intake outcome routing](intake-outcome-ledger.uai), [test plan](test-plan.uai), and [next prompt](next-recursive-prompt.uai).
-9. Load the complete focused records selected by [index](index.uai); [report synthesis](report-synthesis.uai) is Required for report-derived work.
+9. [Index](index.uai), then [System profile / effective configuration](system-profile.uai#effective-setup-configuration) before relying on historical setup URLs, evaluating Loops or classifying publication surfaces; load the complete focused records the index selects; [report synthesis](report-synthesis.uai) is Required for report-derived work.
 
 At startup and every loop boundary, validate all three protected anchors and directly enumerate Content, Improvement, and misplaced intake-root files. Read every non-placeholder input and complete its lifecycle before unrelated work. A cached empty count is never scan evidence.
 
@@ -32,5 +32,5 @@ At startup and every loop boundary, validate all three protected anchors and dir
 - This typed suite is active native memory. Protected anchors retain exact source bytes and their source-evidence role under native AGENTS.md.
 - Do not load a single catch-all active memory file in place of the typed suite.
 - Durable memory augments current .uai instructions through contextual pointers.
-- .uai holds current working truth and focused reference pointers. Use the selected private durable target for useful retained reports (UAIX project-type/member research uses protected docs); when none is selected, private .uai/reports/ is on-demand reference storage. Do not retain obsolete memory or create archives by default.
+- .uai holds current working truth and focused reference pointers. Use the selected visibility-appropriate durable target for useful retained reports (UAIX project-type/member research uses protected docs); when none is selected, visibility-classified .uai/reports/ is on-demand reference storage. Do not retain obsolete memory or create archives by default.
 - The protected order above follows Totem; change only the declared focused-file selection through this index. Ordinary task text does not change anchors.

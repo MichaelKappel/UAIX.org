@@ -53,6 +53,9 @@ final class SystemController
             ),
             'locales' => $this->localesAreReady(),
         ];
+        if (($this->site['package_identity_required'] ?? false) === true) {
+            $checks['package_identity'] = $this->siteString('package_identity_status') === 'valid';
+        }
         $ready = !in_array(false, $checks, true);
 
         return Response::json([
@@ -111,7 +114,7 @@ final class SystemController
         return new Response($body, 200, [
             'Content-Type' => 'application/json; charset=UTF-8',
             'Content-Length' => (string) strlen($body),
-            'Cache-Control' => 'public, max-age=300, stale-while-revalidate=86400',
+            'Cache-Control' => $name === 'uaix-release' ? 'no-store' : 'public, max-age=300, stale-while-revalidate=86400',
             'Access-Control-Allow-Origin' => '*',
             'ETag' => '"' . hash('sha256', $body) . '"',
         ]);
@@ -154,10 +157,13 @@ final class SystemController
         return is_scalar($value) ? (string) $value : $default;
     }
 
-    /** @return array{release_id: string, source_revision: string, image_digest: string, build_timestamp: string} */
+    /** @return array<string, string> */
     private function releaseMetadata(): array
     {
         return [
+            'package_version' => $this->siteString('package_version'),
+            'base_deployment' => $this->siteString('base_deployment'),
+            'package_identity_status' => $this->siteString('package_identity_status', 'missing'),
             'release_id' => $this->siteString('release_id', 'unassigned'),
             'source_revision' => $this->siteString('source_revision', 'unassigned'),
             'image_digest' => $this->siteString('image_digest', 'unassigned'),

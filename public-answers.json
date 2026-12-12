@@ -248,7 +248,7 @@
     {
       "id": "privacy",
       "question": "How should private AI project memory and research be protected?",
-      "answer": "Restrict .uai directories, standalone .uai files, retained reports and private exports by default. Apply actual hosting or repository authorization and verify denied access. Crawler directives are not access control. Private source-control repositories need separate protection.",
+      "answer": "Memory visibility is independent of storage architecture. Preserve owner-approved public .uai records and reports, and restrict new or unclassified material pending review. Verify intended public retrieval and correct revisions, and unauthorized denial for restricted resources; mixed projects require both. Crawler directives are not access control. Public visibility is not publication authority.",
       "url": "https://uaix.org/docs/project-types/authoritative-answers.html#privacy",
       "source_url": "https://uaix.org/docs/project-types/private-memory-access.html",
       "status": "policy",

@@ -1,0 +1,61 @@
+test_actual_and_repeat (__main__.Tests.test_actual_and_repeat) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_missing (__main__.Tests.test_missing) ... ok
+test_owner_missing (__main__.Tests.test_owner_missing) ... ok
+test_partial (__main__.Tests.test_partial) ... ok
+test_restricted (__main__.Tests.test_restricted) ... ok
+test_reviewed (__main__.Tests.test_reviewed) ... ok
+test_revised (__main__.Tests.test_revised) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.325s
+
+OK
+test_actual_repeat (__main__.GateTests.test_actual_repeat) ... ok
+test_assignment_not_return (__main__.GateTests.test_assignment_not_return) ... ok
+test_bad_copy (__main__.GateTests.test_bad_copy) ... ok
+test_bad_source_locator (__main__.GateTests.test_bad_source_locator) ... ok
+test_duplicate_and_misplaced (__main__.GateTests.test_duplicate_and_misplaced) ... ok
+test_missing_check_evidence (__main__.GateTests.test_missing_check_evidence) ... ok
+test_missing_retention (__main__.GateTests.test_missing_retention) ... ok
+test_missing_return (__main__.GateTests.test_missing_return) ... ok
+test_partial_review (__main__.GateTests.test_partial_review) ... ok
+test_restricted (__main__.GateTests.test_restricted) ... ok
+test_revised_original (__main__.GateTests.test_revised_original) ... ok
+test_rights_missing (__main__.GateTests.test_rights_missing) ... ok
+test_stale_proof (__main__.GateTests.test_stale_proof) ... ok
+test_summary_only (__main__.GateTests.test_summary_only) ... ok
+test_symlink_intake (__main__.GateTests.test_symlink_intake) ... ok
+test_symlink_retention (__main__.GateTests.test_symlink_retention) ... ok
+test_verified_fixture_no_delete (__main__.GateTests.test_verified_fixture_no_delete) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.591s
+
+OK
+test_case_collision (__main__.ArchiveTests.test_case_collision) ... ok
+test_crc_corrupt (__main__.ArchiveTests.test_crc_corrupt) ... ok
+test_directory_prefix_collision (__main__.ArchiveTests.test_directory_prefix_collision) ... ok
+test_duplicate (__main__.ArchiveTests.test_duplicate) ... ok
+test_encrypted_flag (__main__.ArchiveTests.test_encrypted_flag) ... ok
+test_expansion_ceiling (__main__.ArchiveTests.test_expansion_ceiling) ... ok
+test_file_parent_collision_both_orders (__main__.ArchiveTests.test_file_parent_collision_both_orders) ... ok
+test_manifest_parity_and_tamper (__main__.ArchiveTests.test_manifest_parity_and_tamper) ... ok
+test_member_count_and_container_ceiling (__main__.ArchiveTests.test_member_count_and_container_ceiling) ... ok
+test_missing_root (__main__.ArchiveTests.test_missing_root) ... ok
+test_nested_root (__main__.ArchiveTests.test_nested_root) ... ok
+test_nfc_collision (__main__.ArchiveTests.test_nfc_collision) ... ok
+test_permission_only_mode_and_unicode_dotfiles (__main__.ArchiveTests.test_permission_only_mode_and_unicode_dotfiles) ... ok
+test_portable_ambiguous_names (__main__.ArchiveTests.test_portable_ambiguous_names) ... ok
+test_ratio_ceiling (__main__.ArchiveTests.test_ratio_ceiling) ... ok
+test_repeat_read_only (__main__.ArchiveTests.test_repeat_read_only) ... ok
+test_symlink_and_special_file (__main__.ArchiveTests.test_symlink_and_special_file) ... ok
+test_traversal_absolute_drive_and_backslash (__main__.ArchiveTests.test_traversal_absolute_drive_and_backslash) ... ok
+test_truncated_name (__main__.ArchiveTests.test_truncated_name) ... ok
+test_type_mismatch (__main__.ArchiveTests.test_type_mismatch) ... ok
+test_unsupported_compression (__main__.ArchiveTests.test_unsupported_compression) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.018s
+
+OK

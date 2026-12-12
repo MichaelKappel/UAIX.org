@@ -1,0 +1,72 @@
+1	Tous les fichiers de mémoire UAIX .uai expliqués	Explicación de todos los archivos de memoria UAIX .uai
+2	Guide public des fichiers de paquets UAIX .uai, des règles d’ensemble fermé de fichiers obligatoires, de l’ordre de lecture obligatoire, des pages détaillées et des résumés de fichiers lisibles par machine.	Guía pública de los archivos de paquetes UAIX .uai, las reglas del conjunto cerrado de archivos obligatorios, el orden de lectura obligatorio, las páginas detalladas y los resúmenes de archivos legibles por máquina.
+3	Les fichiers UAIX .uai sont des enregistrements structurés de mémoire et de transfert destinés aux agents et aux réviseurs humains. Ils rendent l’état du paquet portable, inspectable, délimité et révisable entre sessions, outils et équipes.	Los archivos UAIX .uai son registros estructurados de memoria y transferencia para agentes y revisores humanos. Permiten que el estado del paquete sea portable, inspeccionable, delimitado y revisable entre sesiones, herramientas y equipos.
+4	Règle de l’ensemble fermé de fichiers obligatoires :	Regla del conjunto cerrado de archivos obligatorios:
+5	 chaque fichier d’un paquet UAIX est universellement obligatoire, obligatoire pour le profil, obligatoire en fonction du contenu, obligatoire pour la configuration ou hors périmètre. UAIX ne décrit pas les fichiers de paquets avec des termes de statut moins stricts.	 cada archivo de un paquete UAIX es universalmente obligatorio, obligatorio para el perfil, obligatorio en función del contenido, obligatorio según la configuración o está fuera de alcance. UAIX no describe los archivos de paquetes con términos de estado menos estrictos.
+6	Nature des fichiers .uai	Qué son los archivos .uai
+7	Un fichier .uai est un enregistrement typé à l’intérieur d’un paquet. Il contient le contexte accepté, les limites, l’intention du responsable, les instructions de transfert ou les preuves d’un périmètre de paquet déclaré. Ce n’est ni une mémoire magique, ni une exécution, ni une certification, ni une preuve de conscience, ni un substitut à la revue humaine.	Un archivo .uai es un registro tipado dentro de un paquete. Contiene contexto aceptado, límites, intención del responsable, instrucciones de transferencia o evidencia de un alcance de paquete declarado. No es memoria mágica, ejecución, certificación, prueba de consciencia ni sustituto de la revisión humana.
+8	Taxonomie des fichiers	Taxonomía de archivos
+9	 - Fichier universellement obligatoire	 - Archivo universalmente obligatorio
+10	 - Fichier de garde-fou universellement obligatoire. Le lire et lui obéir par défaut ; ne le modifier que sur ordre humain explicite désignant l’artefact et l’opération.	 - Archivo de salvaguarda universalmente obligatorio. Leerlo y obedecerlo por defecto; modificarlo solo por orden humana explícita que identifique el artefacto y la operación.
+11	 - Obligatoire pour les paquets de transfert de projet (Project Handoff)	 - Obligatorio para los paquetes de transferencia de proyectos (Project Handoff)
+12	 - Obligatoire pour les paquets de transfert de projet et les paquets de projet/développeur	 - Obligatorio para los paquetes de transferencia de proyectos y de proyecto/desarrollador
+13	 - Obligatoire pour les paquets de transfert de projet et de mémoire de décisions (Decision Memory)	 - Obligatorio para los paquetes de transferencia de proyectos y memoria de decisiones (Decision Memory)
+14	 - Obligatoire pour les paquets de projet/développeur	 - Obligatorio para los paquetes de proyecto/desarrollador
+15	 - Obligatoire pour les paquets de projet/développeur contenant des décisions non résolues, des risques ou des questions au responsable	 - Obligatorio para los paquetes de proyecto/desarrollador que contengan decisiones sin resolver, riesgos o preguntas al responsable
+16	 - Obligatoire pour les paquets de projet/développeur avec responsables, réviseurs ou rôles d’approbation désignés	 - Obligatorio para los paquetes de proyecto/desarrollador con responsables, revisores o roles de aprobación designados
+17	 - Obligatoire pour les paquets de projet/développeur déclarant des instructions opérationnelles propres aux agents	 - Obligatorio para los paquetes de proyecto/desarrollador que declaren instrucciones operativas específicas de agentes
+18	 - Obligatoire pour les paquets de projet/développeur et les paquets liés à une version publiée	 - Obligatorio para los paquetes de proyecto/desarrollador y los paquetes vinculados a una versión publicada
+19	 - Obligatoire pour les paquets de projet/développeur et ceux qui déclarent du code, de l’automatisation, un flux de travail exécutable ou des artefacts assimilables à du code	 - Obligatorio para los paquetes de proyecto/desarrollador y los que declaren código, automatización, flujos de trabajo ejecutables o artefactos similares al código
+20	 - Obligatoire pour les agents traitant du code, de l’automatisation, des flux de travail exécutables ou des artefacts assimilables à du code : next-recursive-prompt.uai.	 - Obligatorio para los agentes que trabajen con código, automatización, flujos de trabajo ejecutables o artefactos similares al código: next-recursive-prompt.uai.
+21	 - Obligatoire pour les paquets de déploiement liés à une version et les builds de paquets de production	 - Obligatorio para los paquetes de despliegue vinculados a una versión y las compilaciones de paquetes de producción
+22	 - Obligatoire pour les paquets de projet/développeur déclarant un environnement d’exécution, un framework, un hébergement ou une pile de dépendances	 - Obligatorio para los paquetes de proyecto/desarrollador que declaren entorno de ejecución, framework, alojamiento o pila de dependencias
+23	 - Obligatoire pour les paquets de projet/développeur déclarant une architecture, des modules, des intégrations ou un travail comportant du code	 - Obligatorio para los paquetes de proyecto/desarrollador que declaren arquitectura, módulos, integraciones o trabajo que incluya código
+24	 - Obligatoire pour les paquets de projet/développeur déclarant un style de conception, éditorial, de marque ou d’interface	 - Obligatorio para los paquetes de proyecto/desarrollador que declaren estilo de diseño, editorial, de marca o de interfaz
+25	 - Obligatoire pour les paquets de mémoire IA (AI Memory)	 - Obligatorio para los paquetes de memoria de IA (AI Memory)
+26	 - Obligatoire pour les paquets de mémoire à long terme (Long-Term Memory)	 - Obligatorio para los paquetes de memoria a largo plazo (Long-Term Memory)
+27	 - Obligatoire pour les paquets de transfert de fichiers d’agents (Agent File Handoff)	 - Obligatorio para los paquetes de transferencia de archivos de agentes (Agent File Handoff)
+28	 - Obligatoire pour les paquets de transfert de fichiers d’agents déclarant des preuves des résultats de la réception	 - Obligatorio para los paquetes de transferencia de archivos de agentes que declaren evidencia del resultado de la recepción
+29	 - Obligatoire pour les paquets de projet/développeur comportant un risque de sécurité, de confidentialité, de déploiement, juridique, de produit ou de fiabilité	 - Obligatorio para los paquetes de proyecto/desarrollador que impliquen riesgos de seguridad, privacidad, despliegue, legales, de producto o de fiabilidad
+30	 - Obligatoire pour les paquets d’assistant hors projet, les profils de persona, les paquets advanced_persona_profile, les personnalités délimitées et les paquets prenant en charge le changement de persona.	 - Obligatorio para los paquetes de asistentes ajenos a proyectos, los perfiles de persona, los paquetes advanced_persona_profile, las personalidades delimitadas y los paquetes que admiten el cambio de persona.
+31	Matrice générale	Matriz general
+32	But principal	Propósito principal
+33	Page détaillée	Página detallada
+34	Détermination de l’ensemble obligatoire	Determinación del conjunto obligatorio
+35	Commencer par 	Comenzar por 
+36	. Chaque paquet de mémoire UAIX DOIT le contenir ; un fichier memory-maintenance absent ou invalide rend le paquet non conforme.	. Cada paquete de memoria UAIX DEBE contenerlo; un archivo memory-maintenance ausente o inválido hace que el paquete no sea conforme.
+37	Ajouter l’ensemble universel de base au démarrage : 	Añadir el conjunto básico universal de inicio: 
+38	, 	, 
+39	 et 	 y 
+40	.	.
+41	Traiter 	Tratar 
+42	 comme des fichiers d’instructions actifs par défaut : les agents les lisent et leur obéissent, et aucun agent ne modifie, n’affaiblit, ne remplace, ne supprime ni ne contourne ces fichiers sans autorisation humaine exacte portant sur l’artefact et l’opération.	 como archivos de instrucciones activos por defecto: los agentes los leen y obedecen, y ningún agente modifica, debilita, sustituye, elimina ni elude ninguno de esos archivos sin autorización humana exacta del artefacto y la operación.
+43	Déclarer le profil du paquet : transfert de fichiers d’agents (Agent File Handoff), réception de fichiers d’agents (Agent File Intake), mémoire à long terme (Long-Term Memory), LLM Wiki, transfert de projet (Project Handoff), assistant sans code, projet/développeur, lié à une version ou autre profil publié.	Declarar el perfil del paquete: transferencia de archivos de agentes (Agent File Handoff), recepción de archivos de agentes (Agent File Intake), memoria a largo plazo (Long-Term Memory), LLM Wiki, transferencia de proyectos (Project Handoff), asistente sin código, proyecto/desarrollador, vinculado a una versión u otro perfil publicado.
+44	Ajouter chaque fichier obligatoire pour ce profil, mode, type de paquet ou capacité déclaré.	Añadir cada archivo obligatorio para ese perfil, modo, tipo de paquete o capacidad declarado.
+45	Ajouter chaque fichier rendu obligatoire par le contenu déclaré ou détecté, comme le code, l’automatisation, un flux de travail exécutable, les preuves de version, l’autorité du responsable, les risques ou les preuves des résultats de la réception.	Añadir cada archivo obligatorio por el contenido declarado o detectado, como código, automatización, flujos de trabajo ejecutables, evidencia de versión, autoridad del responsable, riesgos o evidencia del resultado de la recepción.
+46	Ajouter chaque fichier obligatoire en fonction des configurations de paquet sélectionnées.	Añadir cada archivo obligatorio según las configuraciones de paquete seleccionadas.
+47	Maintenir tous les autres fichiers hors périmètre de ce paquet. Les fichiers hors périmètre ne sont pas annoncés comme présents et les résultats du validateur ne s’appuient pas sur eux.	Mantener todos los demás archivos fuera del alcance de ese paquete. Los archivos fuera de alcance no se anuncian como presentes ni se utilizan como base de los resultados del validador.
+48	Ordre de lecture obligatoire	Orden de lectura obligatorio
+49	Lire 	Leer 
+50	 ou 	 o 
+51	 lorsqu’il est présent comme enregistrement d’entrée du paquet.	 cuando esté presente como registro de entrada del paquete.
+52	 comme index actif de l’ordre de lecture des fichiers 	 como índice activo del orden de lectura de los archivos 
+53	.	.
+54	Lire chaque fichier actif 	Leer cada archivo activo 
+55	 désigné par cet ordre de lecture ; ne pas lui substituer un fichier unique de mémoire active fourre-tout.	 indicado por ese orden de lectura; no sustituirlo por un único archivo general de memoria activa.
+56	Lire et obéir à 	Leer y obedecer 
+57	. Ne modifier, affaiblir, remplacer, supprimer ni contourner aucun fichier d’instructions actif, sauf si un humain désigne l’artefact exact et l’opération exacte.	. No modificar, debilitar, sustituir, eliminar ni eludir ningún archivo de instrucciones activo a menos que una persona identifique el artefacto exacto y la operación exacta.
+58	Pour les paquets de transfert de projet, lire 	Para los paquetes de transferencia de proyectos, leer 
+59	 et 	 y 
+60	Pour les paquets déclarant des exportations machine, lire 	Para los paquetes que declaren exportaciones para máquinas, leer 
+61	Lire chaque fichier obligatoire pour le profil et chaque fichier rendu obligatoire par le contenu du périmètre déclaré du paquet.	Leer todos los archivos obligatorios para el perfil y por el contenido del alcance declarado del paquete.
+62	Lire les pointeurs de mémoire à long terme uniquement après avoir clarifié la mémoire actuelle compacte et ses limites.	Leer los punteros de memoria a largo plazo solo después de aclarar la memoria actual compacta y sus límites.
+63	Exécution d’objectifs de longue durée	Ejecución de objetivos de larga duración
+64	Pour l’exécution d’objectifs de longue durée, 	Para la ejecución de objetivos de larga duración, 
+65	 forment l’ensemble de points de contrôle. 	 forman el conjunto de puntos de control. 
+66	 est une mémoire chaude dérivée pour les périmètres comportant du code et ne doit être régénérée qu’après la mise à jour de la source faisant autorité.	 es memoria caliente derivada para los alcances que incluyen código y debe regenerarse solo después de actualizar la fuente de autoridad.
+67	Renvois	Referencias cruzadas
+68	Spécification UAI-1	Especificación UAI-1
+69	Validateur	Validador
+70	Gouvernance	Gobernanza
+71	Feuille de route	Hoja de ruta
+72	Résumé lisible par machine	Resumen legible por máquina
