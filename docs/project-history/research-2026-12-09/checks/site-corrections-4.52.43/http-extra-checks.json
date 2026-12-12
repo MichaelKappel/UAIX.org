@@ -1,0 +1,313 @@
+{
+  "additional_checks": [
+    {
+      "url": "/en-us/sitemap.xml",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/en-us/sitemap.html",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/fr-fr/sitemap.xml",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/fr-fr/sitemap.html",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/es-es/sitemap.xml",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/es-es/sitemap.html",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/zh-cn/sitemap.xml",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/zh-cn/sitemap.html",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/healthz",
+      "status": 200,
+      "identity": "4.52.43",
+      "cache": "no-store"
+    },
+    {
+      "url": "/readyz",
+      "status": 200,
+      "identity": "4.52.43",
+      "cache": "no-store"
+    },
+    {
+      "url": "/uaix-release.json",
+      "status": 200,
+      "identity": "4.52.43",
+      "cache": "no-store"
+    },
+    {
+      "url": "/.uai/exports/private-handoff-manifest.json",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/.uai/totem.uai",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/.uai/taboo.uai",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/.uai/talisman.uai",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/.uaix-runtime/config/app.php",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/.uaix-runtime/DEPLOYMENT-MANIFEST.json",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/agent-file-handoff/Improvement/",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/docs/project-history/",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/docs/project-types/reports/",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/docs/project-types/report-index.json",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/%2euai/exports/private-handoff-manifest.json",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/UAIX.org-4.52.42.zip",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/pickup.py",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/.uai/exports/manifest.json",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/.uai/exports/knowledge-graph.json",
+      "status": 403,
+      "protected": true
+    },
+    {
+      "url": "/",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/assets/js/navigation.js",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/assets/css/site.css",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/uaix-project-types.html",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/docs/project-types/agent-discovery.html",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/docs/project-types/authoritative-answers.html",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/downloads/manifest.json",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/memory-setup-contract.json",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/public-operations.json",
+      "status": 200,
+      "parent_parity": true
+    },
+    {
+      "url": "/agent-capability-framework.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/uaix-agent-capability-catalog.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/uai-1-profiles.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/uai-1-field-registry.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/uai-1-evaluation-packets.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/uai-1-no-op-triggers.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/uai-1-authority-boundaries.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/uai-1-conformance-targets.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/memory-firewall.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/evaluation-packet-scaffolding.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/minimal-access-tier.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/get-action-pattern.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/agent-compatibility.json/",
+      "parent_status": 200,
+      "status": 200,
+      "exact_file_bytes": true
+    },
+    {
+      "url": "/en-us/governance/cognitive-liberty-charter/history/",
+      "parent_status": 301,
+      "status": 301,
+      "destination": "/en-us/governance/cognitive-liberty-charter/history/2026-06-15/",
+      "destination_status": 200
+    },
+    {
+      "url": "/fr-fr/governance/cognitive-liberty-charter/history/",
+      "parent_status": 301,
+      "status": 301,
+      "destination": "/fr-fr/governance/cognitive-liberty-charter/history/2026-06-15/",
+      "destination_status": 200
+    },
+    {
+      "url": "/es-es/governance/cognitive-liberty-charter/history/",
+      "parent_status": 301,
+      "status": 301,
+      "destination": "/es-es/governance/cognitive-liberty-charter/history/2026-06-15/",
+      "destination_status": 200
+    },
+    {
+      "url": "/zh-cn/governance/cognitive-liberty-charter/history/",
+      "parent_status": 301,
+      "status": 301,
+      "destination": "/zh-cn/governance/cognitive-liberty-charter/history/2026-06-15/",
+      "destination_status": 200
+    },
+    {
+      "url": "/uaix-release.json/",
+      "HEAD_status": 200,
+      "no_body": true
+    },
+    {
+      "url": "/agent-capability-framework.json/",
+      "HEAD_status": 200,
+      "no_body": true
+    },
+    {
+      "url": "/deployment-manifest.json/",
+      "status": 403,
+      "denied_or_missing": true
+    },
+    {
+      "url": "/not-a-public-artifact.json/",
+      "status": 404,
+      "denied_or_missing": true
+    },
+    {
+      "url": "/.uai/exports/private-handoff-manifest.json/",
+      "status": 403,
+      "denied_or_missing": true
+    }
+  ]
+}

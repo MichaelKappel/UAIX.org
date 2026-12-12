@@ -1,0 +1,47 @@
+{
+  "schema": "uaix.private-purpose-bound-package-retention.v1",
+  "owner": ".uai/memory-maintenance.uai#whole-package-retention-gate",
+  "review_parent_sha256": "ed4acba59cb61d1431c37f7d62d246d840712e85a977a588a123c8d1cd0a8eb9",
+  "review_reason": "Owner-authorized correction of demonstrated locale contract omissions, invalid machine digest, and stale copyable update guidance. Preserve existing public downloads and protected evidence; add only compact current source/body pins and a reusable check. No disposal of unique evidence without verified purpose review; compressed ceiling unchanged.",
+  "approved_archive_max_bytes": 42500000,
+  "approved_baseline": {
+    "file_count": 3091,
+    "payload_bytes": 115346550,
+    "historical_files": 917,
+    "historical_bytes": 47982977,
+    "historical_sha256": "1898efee983fa3bbdffb6a5c6becf6c37f4672e1a8350d993f76a38e45bb5150",
+    "historical_classes": {
+      "current_dependency": {
+        "files": 150,
+        "bytes": 5161153
+      },
+      "held_source": {
+        "files": 34,
+        "bytes": 6580902
+      },
+      "historical_manifest": {
+        "files": 50,
+        "bytes": 20964284
+      },
+      "historical_unique_or_dependency_review_pending": {
+        "files": 683,
+        "bytes": 15276638
+      }
+    },
+    "duplicate_groups": 182,
+    "duplicate_extra_copies": 218,
+    "duplicate_extra_bytes": 2988776,
+    "historical_duplicate_extra_bytes": 121780
+  },
+  "metadata_limits_bytes": {
+    "docs/project-history/research-2026-12-09/checks/package-retention/policy.json": 5000,
+    "docs/project-history/research-2026-12-09/checks/package-retention/current-result.json": 6000
+  },
+  "retention_classes": {
+    "historical_manifest": "exact release identity and recovery; retain until separately authorized replacement",
+    "held_source": "source provenance, research and rights holds; no retirement",
+    "current_dependency": "actual current verification or evidence resolver dependency; consolidate when dependency changes",
+    "historical_unique_or_dependency_review_pending": "no disposal authority established; review item-specific purpose and dependencies before next justified cleanup; evidence-only, not current instruction"
+  },
+  "scope_note": "Counts exclude self-referential policy, current compact receipt and outer manifest; sealed archive compressed ceiling covers all three. Gate binds exact history and limits total payload/file/duplicate growth. It does not infer human authority from matching metadata."
+}

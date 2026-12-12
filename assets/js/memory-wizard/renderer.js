@@ -668,22 +668,9 @@
   function renderNudges() {
 
         s.currentNudges = s.nudgeSuggestions();
-        const signature = JSON.stringify(s.currentNudges);
-
-        if (signature !== s.lastNudgeSignature) {
-          s.lastNudgeSignature = signature;
-          if (s.currentNudges.length > 0) {
-            s.nudgeLog.push({
-              at: s.wizardNowIso(),
-              step: s.activeStep,
-              count: s.currentNudges.length,
-              issues: s.currentNudges.map(function (item) {
-                return item.issue;
-              })
-            });
-            s.nudgeLog = s.nudgeLog.slice(-30);
-          }
-        }
+        // Current suggestions are ephemeral; never accumulate a nudge journal.
+        s.lastNudgeSignature = JSON.stringify(s.currentNudges);
+        s.nudgeLog = [];
 
         if (!s.nudgesNode) {
           return;

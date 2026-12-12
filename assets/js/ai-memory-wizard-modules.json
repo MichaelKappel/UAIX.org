@@ -1422,9 +1422,9 @@
       "id": "rendering",
       "delivery": "initial-module",
       "asset": "/assets/js/memory-wizard/renderer.js",
-      "bytes": 109708,
-      "gzip_bytes": 21518,
-      "sha256": "05556a098b01b737ebb8c272d36bc8050bab0950f89439e18b99ba5aba1c2353",
+      "bytes": 109733,
+      "gzip_bytes": 21580,
+      "sha256": "3d2c4ad25f1029aab752508f2bc6874446788b65df9f1dc9937e012fbd0873f1",
       "functions": [
         {
           "name": "status",
@@ -1894,9 +1894,9 @@
       "id": "persistence",
       "delivery": "initial-module",
       "asset": "/assets/js/memory-wizard/persistence.js",
-      "bytes": 7686,
-      "gzip_bytes": 2053,
-      "sha256": "2a31131266d3629a7da888399270c5a7e93fda896ca52e4129142abcd2547d91",
+      "bytes": 8297,
+      "gzip_bytes": 2314,
+      "sha256": "fcd26c7603310347348b726c6fc20fb4181da2ec9f3520df4cbab62666bcc250",
       "functions": [
         {
           "name": "redactSecretValues",
@@ -2209,9 +2209,9 @@
       "id": "export-documents",
       "delivery": "initial-module",
       "asset": "/assets/js/memory-wizard/exporters.js",
-      "bytes": 150244,
-      "gzip_bytes": 25664,
-      "sha256": "7889e48060697a14af0dbf7bf680bb2fbf15bd2071aad136cdaf5a89eb53b7bb",
+      "bytes": 149930,
+      "gzip_bytes": 25676,
+      "sha256": "5fec62f03f322f80156203859ef240f7c9e2f84002dce7d52b86f0cca840ebdf",
       "functions": [
         {
           "name": "collaborationGuidance",
@@ -3100,5 +3100,16 @@
   ],
   "state_boundary": "Wizard fields, checks, preset, and output mode use uaix.memory-wizard.state.v1 as the normalized authority. DOM controls are synchronized views and event inputs; draft and URL serializers consume model accessors.",
   "deployment_patch": "2026.12.06.45",
-  "function_hash_scope": "upstream generator snapshot; module-level hashes reflect deployed bytes"
+  "function_hash_scope": "upstream generator snapshot; module-level hashes reflect deployed bytes",
+  "local_overlay_4_52_43": {
+    "scope": "Actual local export, persistence and nudge-renderer changes; upstream function hashes remain import provenance",
+    "assets": [
+      "assets/js/memory-wizard/exporters.js",
+      "assets/js/memory-wizard/renderer.js",
+      "assets/js/memory-wizard/persistence.js",
+      "assets/js/ai-memory-wizard-strings.json",
+      "assets/js/ai-memory-wizard-strings.bin",
+      "assets/js/ai-memory-wizard.js"
+    ]
+  }
 }

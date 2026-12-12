@@ -2353,30 +2353,7 @@
       }
 
   function sessionLogText(_bundle, _overlay) {
-        const lines = [
-          "# Session Log",
-          "",
-          s.wizardStrings[1116],
-          "",
-          "| Time | Event | Step | Detail |",
-          "|---|---|---|---|",
-          "| " + s.wizardNowIso() + s.wizardStrings[1249]
-        ];
-
-        s.nudgeLog.forEach(function (entry) {
-          lines.push("| " + entry.at + " | prompt_nudge | " + s.stepSlug(entry.step || 1) + " | " + (entry.issues || []).join("; ") + " |");
-        });
-
-        lines.push(
-          "",
-          "## Raw Notes",
-          "",
-          s.wizardStrings[1250],
-          s.wizardStrings[1251],
-          s.wizardStrings[1252]
-        );
-
-        return lines.join("\n") + "\n";
+        return ["# Purpose-bound Evidence References", "", "Reference-only draft; no execution authority.", "", "This path is required for applicable profiles, not authority to retain session history.", "No continuing evidence purpose is declared; no entries are retained.", "Keep only minimal authorized evidence outside ordinary instruction pickup.", ""].join("\n");
       }
 
   function dtmiPolicyText(bundle, overlay) {

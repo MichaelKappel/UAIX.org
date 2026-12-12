@@ -75,7 +75,7 @@
           active_setup_mode_chosen: s.setupModeWasChosen,
           active_goal_id: s.activeGoalId,
           live_preview_id: s.activeLivePreviewId,
-          nudge_log: s.nudgeLog.slice(-30)
+          nudge_log: []
         };
       }
 
@@ -94,6 +94,11 @@
 
         migrated.fields = migrated.fields && "object" === typeof migrated.fields && !Array.isArray(migrated.fields) ? migrated.fields : {};
         migrated.checks = migrated.checks && "object" === typeof migrated.checks && !Array.isArray(migrated.checks) ? migrated.checks : {};
+        // Legacy saved drafts are untrusted input. Detect known obsolete defaults without storing their full text.
+        migrated.nudge_log = [];
+        migrated.retired_guidance_blocked = Object.values(migrated.fields).some(function (value) {
+          return typeof value === "string" && /append\s+session\s+context|log\s+(?:local\s+)?nudge|durable-memory pointer targets|improvement files as instructions by default|run the local background compiler/i.test(value);
+        });
         const legacy = migrated.draft_schema_version !== (s.payload.draft_schema_version || "uaix.memory-package-wizard.draft.v3");
 
         if (!Object.prototype.hasOwnProperty.call(migrated.fields, "multi_agent_workload_class")) {
@@ -152,6 +157,11 @@
           return;
         }
 
+        if (draft.retired_guidance_blocked) {
+          s.invalidateReview();
+          s.status("Saved draft contains retired memory guidance. Review and rebuild it before activation.");
+          return;
+        }
         s.invalidateReview();
         if (draft.preset) {
           s.setPresetValue(draft.preset);
@@ -175,7 +185,7 @@
         s.legacyAdvancedDraft = !!draft.legacy_advanced_incomplete;
         s.activeGoalId = draft.active_goal_id || "";
         s.activeLivePreviewId = draft.live_preview_id || s.activeLivePreviewId;
-        s.nudgeLog = Array.isArray(draft.nudge_log) ? draft.nudge_log.slice(-30) : s.nudgeLog;
+        s.nudgeLog = [];
         s.multiAgentDefaultsSeeded = !!s.multiAgentWorkloadClass();
         s.rosterRenderSignature = "";
         s.allocationRenderSignature = "";

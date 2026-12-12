@@ -3,10 +3,10 @@
 
   const rootSelector = ".uaix-memory-wizard";
   const stringPool = Object.freeze({
-    readableUrl: "/assets/js/ai-memory-wizard-strings.json?v=ce3757c32a691053",
-    readableIntegrity: "sha384-ifoGgxRt4S058zTMvMmpxtnow0+hSXS1y99oz1yoas9eAfx0mZpuUgjxls0KMIQe",
-    compressedUrl: "/assets/js/ai-memory-wizard-strings.bin?v=424e301737351a9a",
-    compressedIntegrity: "sha384-HitO1/BteFff5+ScNEcWywZdTYMCCmnGzfrVUbNCSGdG/NgnPNk32yzoOSC71EIx",
+    readableUrl: "/assets/js/ai-memory-wizard-strings.json?v=2058571ee4a91d01",
+    readableIntegrity: "sha384-BFGnwlEwyWFIfRdANvHu2b6p7NpTi6sXqW46179C7pGHY9EygSWNz5GJfOGlUSHr",
+    compressedUrl: "/assets/js/ai-memory-wizard-strings.bin?v=a478f5948e38b777",
+    compressedIntegrity: "sha384-OdEgNGJbN5N7BEXfWsMVUj5x0UX+BFrrzSGRvdz/euiFGoX6pWoz7u9XrnSMMPV1",
   });
   const httpModule = Object.freeze({
     id: "http",
@@ -27,8 +27,8 @@
   },
   {
     "id": "rendering",
-    "integrity": "sha384-yhL0MA12qHqcWP9tEK8y/J0Ey9oYA6+nL+P7R/2Frq1BZtaBzP5S8jd68moMozjm",
-    "url": "/assets/js/memory-wizard/renderer.js?v=1f3c3abf99271f7d"
+    "integrity": "sha384-Var3y4zg/g83ql/DOGKLs1uDvZSIeH8ItsSwSpTrM/AAVtSFzfg+26C5gguIMAOV",
+    "url": "/assets/js/memory-wizard/renderer.js?v=3d2c4ad25f1029aa"
   },
   {
     "id": "validation",
@@ -37,8 +37,8 @@
   },
   {
     "id": "persistence",
-    "integrity": "sha384-xE/NAId5H4qwdhsjZvdts8mMnwc4pzrGDTWyG+yaUgUCW/Jex1THw/Saa+VZ6hAA",
-    "url": "/assets/js/memory-wizard/persistence.js?v=2a31131266d3629a"
+    "integrity": "sha384-FYFAkX2w/SlBrO8g4BFP6IvcwyKxxFKeIu2fNKRsNAbJn6IpT/VVwMF4JKETpu53",
+    "url": "/assets/js/memory-wizard/persistence.js?v=fcd26c7603310347"
   },
   {
     "id": "url-serialization",
@@ -47,8 +47,8 @@
   },
   {
     "id": "export-documents",
-    "integrity": "sha384-2oBYBP3y5ZRTCXCWxoTDlkYWp1cUaUfbT7v1INallsY7KLuyKbh7E9rfyUO+TjBM",
-    "url": "/assets/js/memory-wizard/exporters.js?v=7889e48060697a14"
+    "integrity": "sha384-/GVim8AgUOf6LKVsYgNbiDeY8Ei2lnnyjQLO3yf7olOaVSkEPboI8eBIUg+jxJrU",
+    "url": "/assets/js/memory-wizard/exporters.js?v=5fec62f03f322f80"
   },
   {
     "id": "export-persona",

@@ -1,0 +1,109 @@
+{
+  "forms": [
+    {
+      "locale": "en-US",
+      "fields": 145,
+      "changed_execution_defaults": [
+        "session_start_hook",
+        "prompt_nudge_policy",
+        "environment_discovery_prompt",
+        "background_compilation_policy",
+        "dreaming_memory_scope",
+        "memory_update_targets",
+        "first_task",
+        "llm_wiki_knowledge_graph_retrieval_policy",
+        "llm_wiki_workspace_interaction",
+        "dtmi_actions"
+      ],
+      "form_sha256": "7da137f8e3b9dbce3e9326f2ac675cf37f0d39186452aac5013ff57709d4c4e0"
+    },
+    {
+      "locale": "fr-FR",
+      "fields": 145,
+      "changed_execution_defaults": [
+        "session_start_hook",
+        "prompt_nudge_policy",
+        "environment_discovery_prompt",
+        "background_compilation_policy",
+        "dreaming_memory_scope",
+        "memory_update_targets",
+        "first_task",
+        "llm_wiki_knowledge_graph_retrieval_policy",
+        "llm_wiki_workspace_interaction",
+        "dtmi_actions"
+      ],
+      "form_sha256": "4beefb3d75d231bb30e93414827ed7091303add09adb596723e997e85833c665"
+    },
+    {
+      "locale": "es-ES",
+      "fields": 145,
+      "changed_execution_defaults": [
+        "session_start_hook",
+        "prompt_nudge_policy",
+        "environment_discovery_prompt",
+        "background_compilation_policy",
+        "dreaming_memory_scope",
+        "memory_update_targets",
+        "first_task",
+        "llm_wiki_knowledge_graph_retrieval_policy",
+        "llm_wiki_workspace_interaction",
+        "dtmi_actions"
+      ],
+      "form_sha256": "94a5a3629ac9a3cdb53d12d65e4734c66f8a853a9155a10b735604b227f70c7f"
+    },
+    {
+      "locale": "zh-CN",
+      "fields": 145,
+      "changed_execution_defaults": [
+        "session_start_hook",
+        "prompt_nudge_policy",
+        "environment_discovery_prompt",
+        "background_compilation_policy",
+        "dreaming_memory_scope",
+        "memory_update_targets",
+        "first_task",
+        "llm_wiki_knowledge_graph_retrieval_policy",
+        "llm_wiki_workspace_interaction",
+        "dtmi_actions"
+      ],
+      "form_sha256": "608f8a7e16b5a02721991772781d9efd1e0e859caeedba3c72ab9e2667508542"
+    }
+  ],
+  "known_retired_fingerprints": {
+    "session_start_hook": "fc760c6b7220975e2929ef2ccf53670da44e7a97b99aa60c16ea4bfd274aaf08",
+    "prompt_nudge_policy": "19a85a767ad570ebaceab904c69a7bb47138eb73ef061a842bc82ae9995d4ee6",
+    "environment_discovery_prompt": "e6c6d8ab21d2ac9924f747cb32cbc0a42c3aaf547e27c040f15d44e9629f9bd8",
+    "background_compilation_policy": "35e4a717b6391ad93dd0a1d9afc7866f707544c0b7d5ee656441dfee0c7783cc",
+    "dreaming_memory_scope": "371823095bb5f4055a9a9e05f9e1675f1e283248ef88c40a13ef1c053807e585",
+    "memory_update_targets": "6391850973ba2e2874346894bdae60fe35642045166c576559fbf1e164d3a7c4",
+    "first_task": "e2deab19f2ac8afbcb79beb15b4d9307e83527268bade9544e630d252a520c24",
+    "llm_wiki_knowledge_graph_retrieval_policy": "ddee777ab63c9e9f8af89e31fba44129afd8ad9f468aaa47e470106b9f0e648e",
+    "llm_wiki_workspace_interaction": "194a571e88d76395137b748d194041d9613b478207a896225a7a22b37d23b7d0",
+    "dtmi_actions": "5897f068c694ecaae9931201f3ad5e185a86dc43b662378963edaaae9a845243"
+  },
+  "string_indices_corrected": [
+    74,
+    268,
+    273,
+    274,
+    279,
+    358,
+    359,
+    406,
+    502,
+    536,
+    897,
+    1025,
+    1123,
+    1124,
+    1250,
+    1251,
+    1252,
+    1280
+  ],
+  "five_presets_updated": true,
+  "reference_bundle_bytes_unchanged": true,
+  "actual_exporter": "empty purpose-bound record",
+  "draft_restore": "known retired defaults blocked; nudge history removed from imported/exported draft",
+  "limits": "English execution instructions by design; browser hydration not independently executed; source, HTTP and Node module tests required."
+}

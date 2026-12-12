@@ -1,0 +1,370 @@
+{
+  "routes": [],
+  "prompt_checks": [
+    {
+      "locale": "en-US",
+      "operation": "create",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "en-US",
+      "operation": "update",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "en-US",
+      "operation": "add-agent-type",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "en-US",
+      "operation": "add-project-type",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "en-US",
+      "operation": "restore-from-handoff",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "en-US",
+      "operation": "reinforce-and-clean-for-pre-handoff",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "en-US",
+      "query": "operation=update&loops=1&loops=0",
+      "valid": false
+    },
+    {
+      "locale": "en-US",
+      "query": "operation=update&project=software&project-add=documentation",
+      "valid": false
+    },
+    {
+      "locale": "en-US",
+      "query": "operation=create&project%5B%5D=software",
+      "valid": false
+    },
+    {
+      "locale": "en-US",
+      "query": "operation=update&private-note=local",
+      "valid": false
+    },
+    {
+      "locale": "fr-FR",
+      "operation": "create",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "fr-FR",
+      "operation": "update",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "fr-FR",
+      "operation": "add-agent-type",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "fr-FR",
+      "operation": "add-project-type",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "fr-FR",
+      "operation": "restore-from-handoff",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "fr-FR",
+      "operation": "reinforce-and-clean-for-pre-handoff",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "fr-FR",
+      "query": "operation=update&loops=1&loops=0",
+      "valid": false
+    },
+    {
+      "locale": "fr-FR",
+      "query": "operation=update&project=software&project-add=documentation",
+      "valid": false
+    },
+    {
+      "locale": "fr-FR",
+      "query": "operation=create&project%5B%5D=software",
+      "valid": false
+    },
+    {
+      "locale": "fr-FR",
+      "query": "operation=update&private-note=local",
+      "valid": false
+    },
+    {
+      "locale": "es-ES",
+      "operation": "create",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "es-ES",
+      "operation": "update",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "es-ES",
+      "operation": "add-agent-type",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "es-ES",
+      "operation": "add-project-type",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "es-ES",
+      "operation": "restore-from-handoff",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "es-ES",
+      "operation": "reinforce-and-clean-for-pre-handoff",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "es-ES",
+      "query": "operation=update&loops=1&loops=0",
+      "valid": false
+    },
+    {
+      "locale": "es-ES",
+      "query": "operation=update&project=software&project-add=documentation",
+      "valid": false
+    },
+    {
+      "locale": "es-ES",
+      "query": "operation=create&project%5B%5D=software",
+      "valid": false
+    },
+    {
+      "locale": "es-ES",
+      "query": "operation=update&private-note=local",
+      "valid": false
+    },
+    {
+      "locale": "zh-CN",
+      "operation": "create",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "zh-CN",
+      "operation": "update",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "zh-CN",
+      "operation": "add-agent-type",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "zh-CN",
+      "operation": "add-project-type",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "zh-CN",
+      "operation": "restore-from-handoff",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "zh-CN",
+      "operation": "reinforce-and-clean-for-pre-handoff",
+      "valid": true,
+      "policy_exactly_once": true,
+      "selection_unchanged": true
+    },
+    {
+      "locale": "zh-CN",
+      "query": "operation=update&loops=1&loops=0",
+      "valid": false
+    },
+    {
+      "locale": "zh-CN",
+      "query": "operation=update&project=software&project-add=documentation",
+      "valid": false
+    },
+    {
+      "locale": "zh-CN",
+      "query": "operation=create&project%5B%5D=software",
+      "valid": false
+    },
+    {
+      "locale": "zh-CN",
+      "query": "operation=update&private-note=local",
+      "valid": false
+    }
+  ],
+  "bundle_checks": [
+    {
+      "id": "project-ai-memory",
+      "files": 30,
+      "sha256": "22db4c29e828346efc7336b8f39432b60f5e40a0b61b83a5af892cf6dae836a7",
+      "shard_response_sha256": "18ecbf0a4b167d99ea482bde076630453628d0b7b951cd5e60d5dd06218cfcea"
+    },
+    {
+      "id": "project-handoff",
+      "files": 31,
+      "sha256": "b32d6e82b6d012d70cd3df3bf6fdf05c4c4c36e4e62fb016e05c46999fd724b5",
+      "shard_response_sha256": "0967df9df53348246fdffeab505687830ad3ed43adfee956ed4927334dd19031"
+    },
+    {
+      "id": "agent-session-memory",
+      "files": 18,
+      "sha256": "91570bd31931b2df5f2ad9c73002dfba3780ba20f1e4235c5e18e435bafcd425",
+      "shard_response_sha256": "68e5518faffa0610e36b615026382d1eff0f26283bcc26183d26fb4763d00b68"
+    },
+    {
+      "id": "onboarding-memory",
+      "files": 18,
+      "sha256": "15784040e4a57cb7c6b0ebb1ff766eaeec96c03768b24eabf63f390f909747c7",
+      "shard_response_sha256": "b938ff00d8299bb4b0b8c2699c7fe8ccabb9692f87323b394b203df5f4de3ffa"
+    },
+    {
+      "id": "decision-memory",
+      "files": 17,
+      "sha256": "b1de09c2437b0ec5ea89da65cb6fef7466779333a0aa3fe9196ae296a5393631",
+      "shard_response_sha256": "7485056d51887b54d2cde59ce3798bdcc4f5aeeba0891ea4dd5fbb2d37b72363"
+    },
+    {
+      "id": "external-handoff-memory",
+      "files": 19,
+      "sha256": "d5cb689a3798eb2109d1d86fce77243295c87f2435e6374940100cdc2f9400fb",
+      "shard_response_sha256": "4b270d4c91d074e756b3ca6c4fbd8a910bf83238f5116b02afc7df4e3fb9ff64"
+    },
+    {
+      "id": "incident-audit-memory",
+      "files": 18,
+      "sha256": "f1354fccf6f4f75f2d8af189d0f7de6a5072d43a852afb14c1e7e18fa8a1d844",
+      "shard_response_sha256": "520f0c5cc2d554c2ee0052c5cb401bc5395145589fc8203824bec5dbb4cf71a9"
+    },
+    {
+      "id": "llm-wiki-export-memory",
+      "files": 20,
+      "sha256": "ed2e5bb86e41041645c27996ee423d7e45ea05d22bd5ddfe787e8025b64ae986",
+      "shard_response_sha256": "c3b50c0e77d4be2b9445196467d9d56c9882a0e4381e8c242db79695e80d4db3"
+    },
+    {
+      "id": "office-assistant-memory",
+      "files": 23,
+      "sha256": "7c00314a39406b4a8258f4c8bd0f9d4d4e482940e3f6174420beee680c3243f3",
+      "shard_response_sha256": "e2f142dfbfbf76b05b8719eeec812df1d50ccb29b32e96d825ab5ce446a86861"
+    },
+    {
+      "id": "executive-assistant-memory",
+      "files": 26,
+      "sha256": "847670dc883ac896ff319aa694733d1f4841e22103c02cc5640830a290857a2c",
+      "shard_response_sha256": "03fb679040e727a2c94676448c0cf5398d17e0f59d5e65532180a1d54a9114a5"
+    },
+    {
+      "id": "personal-assistant-memory",
+      "files": 24,
+      "sha256": "e1bf59bb5ecb741634c3397d4701a86a1c967ab51fded04c5008c7fd2dca36fb",
+      "shard_response_sha256": "e0225a5fc17ab6386f65aff3909d29e7ab0c30e3ffae324dc2dce985bc21109c"
+    },
+    {
+      "id": "chatbot-friend-memory",
+      "files": 23,
+      "sha256": "c26ba663b9707f2c05db7f8bb85441c8eda738db41f8f6321533b1c4ac5d1461",
+      "shard_response_sha256": "d123baabb8c989a0d728a907254df94ccab4b2c8e1335465389905327c0454dd"
+    },
+    {
+      "id": "companion-memory",
+      "files": 23,
+      "sha256": "19f39ee197cafc3e9773763b4997b862529eebb48d2e693f63aac2b0e1301b94",
+      "shard_response_sha256": "a16ce20906fa25dd233d667d8a83fc0e83444576783c9ddb98eb9e7e4fd6c67b"
+    },
+    {
+      "id": "tutor-coach-memory",
+      "files": 23,
+      "sha256": "d6d8118f3f82ba0238a2cd8bd5b0d47d500cb139e6f643a9ad31262c51c094e4",
+      "shard_response_sha256": "c09202cd31d029d6f929582dcd06d4eef6063b325cf7883fa960b3f020a1fceb"
+    },
+    {
+      "id": "creative-partner-memory",
+      "files": 22,
+      "sha256": "f01c686f1312b367e7cfc519846a63dcb6bf8f8289dfcfd21c545f129a574e36",
+      "shard_response_sha256": "c65770b7e6367c9c0836068e8b5c4c26f3930197c400f109666b3c72342f939f"
+    },
+    {
+      "id": "household-assistant-memory",
+      "files": 24,
+      "sha256": "bf58099d1699153ef87a7b8f61cfd535521c14acab7f068efe13689fdf22f75d",
+      "shard_response_sha256": "1cac598f7be4d54b1f586c242645537999a39992bb2b052a841e199503ed0767"
+    },
+    {
+      "id": "customer-front-desk-memory",
+      "files": 24,
+      "sha256": "5cca622f035100901955fc7c4753891660f00ad4b1940e2bc713c0f442607b07",
+      "shard_response_sha256": "3544a79d0616edcf543e30abd240d2d61e4e2950a8eb43462bb66e5767f1f1f9"
+    },
+    {
+      "id": "general-non-project-ai-memory",
+      "files": 21,
+      "sha256": "0edbbf348abd5f5e50960b7f9c550f506f91285e80238da203c7dec2f87c0a9f",
+      "shard_response_sha256": "5190e9b744c33c4a30b7963f623a1c8945594e8c19a183cd7f64686c51842b33"
+    }
+  ],
+  "source_locale_records": 0,
+  "policy_readbacks": 0,
+  "native_service_calls": 24,
+  "skill_snapshot_files": 25,
+  "sitemap_pairs": 4,
+  "indexable": 0,
+  "scope": "actual local HTTP, current source-aligned corrections and draft checks; no browser, independent linguistic or independent agent acceptance"
+}

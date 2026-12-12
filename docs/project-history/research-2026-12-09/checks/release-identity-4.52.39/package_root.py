@@ -34,6 +34,16 @@ def seal(root,parent,version,trust,output):
     old={x['path']:x for x in prior['entries']}
     for path in prior['historical_release_manifests']+['.uai/totem.uai','.uai/taboo.uai','.uai/talisman.uai']:
         assert digest((root/path).read_bytes())==old[path]['sha256'],path
+    policy=root/"docs/project-history/research-2026-12-09/checks/package-retention/policy.json"
+    policy_rel=policy.relative_to(root).as_posix()
+    if policy_rel in old and not policy.is_file():raise ValueError("required retention policy missing")
+    if policy.is_file():
+        sys.path.insert(0,str(policy.parent))
+        import retention
+        approval=read(policy)
+        if policy_rel not in old or digest(policy.read_bytes())!=old[policy_rel]['sha256']:
+            assert approval['review_parent_sha256']==trust and approval['review_reason'].strip(), 'new retention baseline requires explicit parent-bound purpose review'
+        retention.check(root)
     entries=[]
     for p in sorted(root.rglob('*')):
         assert not p.is_symlink(),p
@@ -48,6 +58,8 @@ def seal(root,parent,version,trust,output):
     with zipfile.ZipFile(output,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
         for p in sorted(root.rglob('*')):
             if p.is_file():z.write(p,p.relative_to(root).as_posix())
+    if policy.is_file() and output.stat().st_size>read(policy)["approved_archive_max_bytes"]:
+        output.unlink();raise ValueError("unapproved compressed archive growth")
     identity(root,archive=output,parent=parent);print('Sealed',output.name,'SHA-256',inspect(output)['archive_sha256'])
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('action',choices=['stage','seal']);ap.add_argument('root',type=Path);ap.add_argument('parent',type=Path);ap.add_argument('version');ap.add_argument('parent_sha256');ap.add_argument('--output',type=Path);a=ap.parse_args();root=a.root.resolve();parent=a.parent.resolve()
