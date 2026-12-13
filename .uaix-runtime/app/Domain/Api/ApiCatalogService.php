@@ -49,11 +49,19 @@ final class ApiCatalogService
         }
         $payload = $this->artifacts->document($document);
         if ($resource === 'status') {
+            foreach (['standard_family', 'protocol'] as $field) {
+                if (isset($payload[$field]) && is_string($payload[$field])) $payload[$field] = \Uaix\Support\InteroperabilityFoundation::brand($payload[$field]);
+            }
             $payload['booted_at'] = $this->clock->now()->format(DATE_ATOM);
             $payload['php_version'] = PHP_VERSION;
             $payload['environment'] = 'production';
         }
 
+        if (in_array($resource, ['status','discovery'], true)) {
+            $payload['current_terminology'] = ['AI'=>'Advanced Intelligence','UAIX'=>\Uaix\Support\InteroperabilityFoundation::NAME,'UAI'=>'Universal Advanced Intelligence'];
+            $payload['safe_url_interaction_draft'] = \Uaix\Support\InteroperabilityFoundation::transitionAdvisory();
+        $payload['capability_definition_draft'] = \Uaix\Support\InteroperabilityFoundation::capabilityAdvisory();
+        }
         return $this->proposals === null ? $payload : $this->proposalOverlay($resource, $payload);
     }
 

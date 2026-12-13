@@ -1,0 +1,159 @@
+{
+  "format": "uaix.capability-definition-draft",
+  "version": "0.1.0",
+  "status": "proposed-not-normative",
+  "scope": "Derived public-safe projection of current project planning definitions; no adopted profile, runtime support or permission claim.",
+  "definition": {
+    "schema": "uaix.capability-definition-draft.v0",
+    "status": "proposed-not-normative",
+    "legacySources": {
+      "agent-capability-ladder.json": {
+        "sha256": "a0e8856a255704af34cf8f3971ad62ab89196a5bf569f81d8b95a921e486a827",
+        "levels": {
+          "L0": "URL-only chatbot",
+          "L1": "Single-step URL synthesizer",
+          "L2": "Schema-capable tool user",
+          "L3": "Scoped autonomous workflow agent",
+          "L4": "Multi-step workflow coordinator",
+          "L5": "Governed multi-agent or audited system"
+        }
+      },
+      "agent-capability-framework.json": {
+        "sha256": "f3c8ebb8cf138ae71da25f56731158f0ae3d383e912f25b7e3baa0e807460cdc",
+        "levels": {
+          "L0": "Rule-Based Workflow / static format follower",
+          "L1": "Basic Responder / prompt-bound assistant",
+          "L2": "Tool User / approval-bound co-pilot requiring human approval",
+          "L3": "Bounded Operator / autonomous within explicit limits",
+          "L4": "Domain Actor / full-domain autonomous worker under boundaries",
+          "L5": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+          "L6": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory"
+        }
+      },
+      "uai-1-capability-ladder.json": {
+        "sha256": "f86312fea486df5ae4992b7b619c0fb59557804d90a42147a6a2df3703f96115",
+        "levels": {
+          "L0": "Rule-Based Workflow / static format follower",
+          "L1": "Basic Responder / prompt-bound assistant",
+          "L2": "Tool User / approval-bound co-pilot requiring human approval",
+          "L3": "Bounded Operator / autonomous within explicit limits",
+          "L4": "Domain Actor / full-domain autonomous worker under boundaries",
+          "L5": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+          "L6": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory"
+        }
+      },
+      "spec/agent-executability-matrix.json": {
+        "sha256": "25e7295eb371e95ea6b39b352c58a040268d581093f9e62f59f57a910dca9776",
+        "levels": {
+          "L0": "Read-only route discovery",
+          "L1": "Machine-readable manifest/schema discovery",
+          "L2": "Browser-open plus form submission",
+          "L3": "Structured HTTP JSON POST",
+          "L4": "Authenticated owned mutation",
+          "L5": "Restore/readback verification",
+          "L6": "Multi-agent handoff/reporting",
+          "L7": "Site-specific capability negotiation"
+        }
+      },
+      "uaix-agent-capability-catalog.json": {
+        "sha256": "83115720031e6b5dc96a4c51a883ddfdce3ac40003ecfab3af0b86afc70d6967",
+        "levels": {
+          "L0": "Rule-Based Workflow / static format follower",
+          "L1": "Basic Responder / prompt-bound assistant",
+          "L2": "Tool User / approval-bound co-pilot requiring human approval",
+          "L3": "Bounded Operator / autonomous within explicit limits",
+          "L4": "Domain Actor / full-domain autonomous worker under boundaries",
+          "L5": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+          "L6": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory"
+        }
+      },
+      "spec/capability-surface-matrix.json": {
+        "sha256": "e4128366090dfa43f56bb6d3dba185c1aeceeda6ec3c698c65f5cbfab958a36e",
+        "levels": {
+          "L0": "URL-only chatbot",
+          "L1": "URL synthesizer",
+          "L2": "Schema-capable agent",
+          "L3": "Tool agent",
+          "L4": "Workflow agent",
+          "L5": "Multi-agent runtime",
+          "L6": "Audited agent system"
+        }
+      }
+    },
+    "proposedProfiles": {
+      "L0": "Public text and URL reading",
+      "L1": "URL construction and compact response",
+      "L2": "Browser-assisted interaction",
+      "L3": "Structured HTTP and schema",
+      "L4": "Authenticated resource interaction",
+      "L5": "Outcome verification and restore",
+      "L6": "Multi-agent coordination",
+      "L7": "Dynamic capability negotiation"
+    },
+    "abilityStates": [
+      "supported",
+      "unsupported",
+      "unknown",
+      "prerequisites-required",
+      "unavailable",
+      "unauthorized"
+    ],
+    "authorityStates": [
+      "authorized",
+      "denied",
+      "unknown",
+      "consent-required"
+    ],
+    "independentAbilities": [
+      "supplied-text",
+      "attached-files",
+      "indexed-retrieval",
+      "cached-retrieval",
+      "live-get",
+      "head",
+      "url-construction",
+      "html",
+      "json",
+      "xml",
+      "pdf",
+      "exact-bytes",
+      "browser",
+      "javascript",
+      "forms",
+      "upload",
+      "download",
+      "custom-headers",
+      "http-post",
+      "http-put",
+      "http-patch",
+      "http-delete",
+      "http-query",
+      "authentication",
+      "oauth",
+      "mcp",
+      "a2a",
+      "webmcp",
+      "plugins",
+      "skills",
+      "local-code",
+      "persistent-memory",
+      "polling",
+      "events",
+      "background",
+      "multi-agent",
+      "outcome-verification",
+      "handoff-restore"
+    ],
+    "mappingRule": "Resolve exact source path plus SHA-256 plus legacy level; no automatic translation to a proposed profile. Unknown/ambiguous/stale inputs fail closed. Individual capabilities and authority are established separately.",
+    "compatibilityPolicy": {
+      "automaticProfileMapping": false,
+      "requiredLegacyIdentity": [
+        "source",
+        "sha256",
+        "level"
+      ],
+      "unresolvedResult": "unknown",
+      "sourceScopedDefinitionsOnly": true
+    }
+  }
+}

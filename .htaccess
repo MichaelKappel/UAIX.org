@@ -101,7 +101,10 @@ DirectoryIndex index.php
     RewriteRule ^wp\-content/uploads/2026/04/uaix\-shield\-master\.png$ /assets/press/uaix-shield-master.png [R=301,L,NE]
     # A public root JSON URL with a trailing slash must reach the existing
     # compatibility route; Apache otherwise treats it as static PATH_INFO.
-    RewriteRule ^(?:agent-capability-framework|uaix-agent-capability-catalog|uai-1-profiles|uai-1-field-registry|uai-1-evaluation-packets|uai-1-no-op-triggers|uai-1-authority-boundaries|uai-1-conformance-targets|memory-firewall|evaluation-packet-scaffolding|minimal-access-tier|get-action-pattern|agent-compatibility|uaix-release)\.json/$ index.php [L]
+    RewriteRule ^(?:agent-capability-ladder|uai-1-capability-ladder|agent-capability-framework|uaix-agent-capability-catalog|uai-1-profiles|uai-1-field-registry|uai-1-evaluation-packets|uai-1-no-op-triggers|uai-1-authority-boundaries|uai-1-conformance-targets|memory-firewall|evaluation-packet-scaffolding|minimal-access-tier|get-action-pattern|agent-compatibility|uaix-release)\.json/$ index.php [L]
+
+    # Current static draft and scoped matrix discovery: canonicalize only known public JSON aliases.
+    RewriteRule ^((?:capability-definition-draft|safe-url-interaction-draft|get-action-security|get-action-compatibility)\.json|spec/(?:agent-executability-matrix|capability-surface-matrix)\.json)/$ /$1 [R=301,L,NE]
 
     RewriteCond %{REQUEST_FILENAME} -f [OR]
     RewriteCond %{REQUEST_FILENAME} -d
@@ -135,8 +138,8 @@ AddType application/octet-stream .bin
     Header always set X-Frame-Options "SAMEORIGIN"
     Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
     Header always unset X-Powered-By
-    Header always set Cache-Control "private, no-store" "expr=%{REQUEST_URI} =~ m#(?:^|/)(?:\.uai(?:/|$)|[^/]*\.uai(?:/|$))|^/agent-file-handoff(?:/|$)|^/docs/project-history(?:/|$)|^/docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$))#i"
-    Header always set X-Robots-Tag "noindex, nofollow, noarchive" "expr=%{REQUEST_URI} =~ m#(?:^|/)(?:\.uai(?:/|$)|[^/]*\.uai(?:/|$))|^/agent-file-handoff(?:/|$)|^/docs/project-history(?:/|$)|^/docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$))#i"
+    Header always set Cache-Control "private, no-store" "expr=%{REQUEST_URI} =~ m#(?:^|/)(?:\.uai(?:/|$)|[^/]*\.uai(?:/|$))|^/(?:\.uaix-runtime|app|bootstrap|config|content|data|resources|var)(?:/|$)|^/agent-file-handoff(?:/|$)|^/docs/project-history(?:/|$)|^/docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$))#i"
+    Header always set X-Robots-Tag "noindex, nofollow, noarchive" "expr=%{REQUEST_URI} =~ m#(?:^|/)(?:\.uai(?:/|$)|[^/]*\.uai(?:/|$))|^/(?:\.uaix-runtime|app|bootstrap|config|content|data|resources|var)(?:/|$)|^/agent-file-handoff(?:/|$)|^/docs/project-history(?:/|$)|^/docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$))#i"
 
     <FilesMatch "(?i)\.(?:json|md|sha256|sql|txt)$">
         Header set Access-Control-Allow-Origin "*"
@@ -152,5 +155,19 @@ AddType application/octet-stream .bin
     <FilesMatch "(?i)\.(?:bin|css|gif|ico|jpe?g|js|png|svg|webp|woff2?|zip)$">
         Header set Access-Control-Allow-Origin "*"
         Header set Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+    </FilesMatch>
+</IfModule>
+
+# Preserve legacy JSON identity; machine-visible safety advisory, draft only.
+<FilesMatch "^get-action-(pattern|security|compatibility)\.json$">
+    Header set Link '<https://uaix.org/safe-url-interaction-draft.json>; rel="describedby"'
+    Header set X-UAIX-Safety-Advisory "Legacy record: do not execute GET or HEAD mutations; successor is a draft."
+</FilesMatch>
+
+# Legacy capability definitions: preserve source bytes and identify the draft scope for static clients.
+<IfModule mod_headers.c>
+    <FilesMatch "^(?:agent-capability-ladder|agent-capability-framework|uai-1-capability-ladder|uaix-agent-capability-catalog|agent-executability-matrix|capability-surface-matrix)\.json$">
+        Header set Link '<https://uaix.org/capability-definition-draft.json>; rel="describedby"'
+        Header set X-UAIX-Capability-Scope "Legacy source-specific levels; no automatic profile equivalence or authority. Successor is a draft."
     </FilesMatch>
 </IfModule>

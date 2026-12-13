@@ -30,7 +30,7 @@ if (
 $homepageValue = static function (string $key, string $fallback) use ($homepageMods): string {
     $value = $homepageMods[$key] ?? $fallback;
 
-    return is_scalar($value) ? (string) $value : $fallback;
+    return \Uaix\Support\InteroperabilityFoundation::currentCopy(is_scalar($value) ? (string) $value : $fallback, '');
 };
 $apiUrl = static function (string $key, string $fallback) use ($api, $url): string {
     $value = $api[$key] ?? null;

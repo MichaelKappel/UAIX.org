@@ -77,9 +77,9 @@ final class SeoService
     /** @var list<string> */
     private const BASE_TOPICS = [
         'UAIX',
-        'Universal Artificial Intelligence Exchange',
+        'Universal Advanced Intelligence Exchange',
         'UAI',
-        'Universal Artificial Intelligence',
+        'Universal Advanced Intelligence',
         'UAI-1',
         'AI-to-AI communication',
         'interoperability standards',
@@ -164,7 +164,7 @@ final class SeoService
         }
 
         $title = \Uaix\Support\InteroperabilityFoundation::brand($title);
-        $description = \Uaix\Support\InteroperabilityFoundation::brand($this->contentDescription($content));
+        $description = $record->type === 'post' ? $this->contentDescription($content) : \Uaix\Support\InteroperabilityFoundation::currentCopy($this->contentDescription($content), $record->path);
 
         $topics = $this->topicsForPath($record->path);
         $pageType = $this->structuredPageType($record->type, $record->path);

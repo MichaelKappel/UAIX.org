@@ -60,7 +60,7 @@ Stop and ask for human review when:
 
 - The user asks for certification, endorsement, compliance, official adapter support, SDK support, CLI support, hosted import, automatic repository writes, or automatic LLM Wiki sync.
 - The packet needs private data, secrets, privileged operations, or unredacted runtime traces.
-- The requested source is AUiX, MedAI-UAIX, User-AI Experience research, or another entity that is not UAIX.org / Universal Artificial Intelligence Exchange / UAI-1.
+- The requested source is AUiX, MedAI-UAIX, User-AI Experience research, or another entity that is not UAIX.org / Universal Advanced Intelligence Exchange / UAI-1.
 - The public UAIX routes and the user's remembered facts conflict.
 
 ## References

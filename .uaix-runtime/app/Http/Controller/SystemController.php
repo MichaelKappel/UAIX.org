@@ -111,7 +111,14 @@ final class SystemController
             return Response::problem(404, 'Not Found', 'The requested public artifact does not exist.');
         }
 
-        return new Response($body, 200, [
+        $transition = in_array($name, ['get-action-pattern','get-action-security','get-action-compatibility'], true)
+            ? ['Link'=>'<https://uaix.org/safe-url-interaction-draft.json>; rel="describedby"',
+               'X-UAIX-Safety-Advisory'=>'Legacy record: do not execute GET or HEAD mutations; successor is a draft.'] : [];
+        if (in_array($name, ['agent-capability-ladder','agent-capability-framework','uai-1-capability-ladder','uaix-agent-capability-catalog'], true)) {
+            $transition += ['Link'=>'<https://uaix.org/capability-definition-draft.json>; rel="describedby"',
+                'X-UAIX-Capability-Scope'=>'Legacy source-specific levels; no automatic profile equivalence or authority. Successor is a draft.'];
+        }
+        return new Response($body, 200, $transition + [
             'Content-Type' => 'application/json; charset=UTF-8',
             'Content-Length' => (string) strlen($body),
             'Cache-Control' => $name === 'uaix-release' ? 'no-store' : 'public, max-age=300, stale-while-revalidate=86400',
@@ -129,6 +136,9 @@ final class SystemController
         }
         $path = rtrim($this->siteString('api_data_directory'), '/') . '/prebuilt/discovery.json';
         $payload = Json::readObject($path);
+        $payload['current_terminology'] = ['AI'=>'Advanced Intelligence','UAIX'=>\Uaix\Support\InteroperabilityFoundation::NAME,'UAI'=>'Universal Advanced Intelligence'];
+        $payload['safe_url_interaction_draft'] = \Uaix\Support\InteroperabilityFoundation::transitionAdvisory();
+        $payload['capability_definition_draft'] = \Uaix\Support\InteroperabilityFoundation::capabilityAdvisory();
         $payload['discovery_document'] = $name;
         $payload['canonical_url'] = rtrim($this->siteString('origin'), '/')
             . '/.well-known/' . $name . '.json';

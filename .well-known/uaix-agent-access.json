@@ -10,7 +10,7 @@
   },
   "chatbot_url_only_support": true,
   "minimal_access_endpoint": "https://uaix.org/minimal-access-tier.json/",
-  "get_action_support_status": "required for documented bounded fallback configuration; no live UAIX runtime actions are implied",
+  "get_action_support_status": "legacy reference; no GET/HEAD domain mutations and no UAIX live mutation runtime implied",
   "advanced_agent_support_status": "documented POST-first and evidence-bearing guidance",
   "safe_read_order": [
     {
@@ -1690,7 +1690,8 @@
       "required_behavior": "Cite or open the public URL and stop; do not retry, guess, synthesize credentials, or infer write authority."
     },
     "safety_boundary": "UAIX records are evidence-bearing review artifacts. They do not authorize execution. Local policy and server-side authorization win.",
-    "support_boundary": "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+    "support_boundary": "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+    "legacy_get_action_response_status": "Historical response shape only. ok is not completion or persistence verification."
   },
   "low_capability_quick_start": [
     "Start here if you can only read text and open links.",
@@ -1975,5 +1976,36 @@
     "omittedCreate": "restricted-if-new-or-unclassified",
     "omittedUpdate": "recover-and-preserve",
     "targetIsPublicationAuthority": false
-  }
+  },
+  "current_terminology": {
+    "AI": "Advanced Intelligence",
+    "UAIX": "Universal Advanced Intelligence Exchange",
+    "UAI": "Universal Advanced Intelligence"
+  },
+  "safe_url_interaction_draft": {
+    "status": "proposed-not-normative",
+    "version": "0.1.0",
+    "url": "https://uaix.org/safe-url-interaction-draft.json",
+    "legacyActionRule": "Do not execute requested domain mutations using GET or HEAD.",
+    "legacyStatus": "historical-reference-only-for-execution",
+    "legacyResponseRule": "Legacy ok/code/url cannot establish completed or verified outcome.",
+    "safeFallback": "GET retrieval or preview, accessible form, authorized human review, existing status or result; HEAD metadata only."
+  },
+  "capability_definition_draft": {
+    "status": "proposed-not-normative",
+    "version": "0.1.0",
+    "url": "https://uaix.org/capability-definition-draft.json",
+    "mapping": "exact source/revision/level; no automatic equivalence"
+  },
+  "get_action_requirements_status": "Historical requirements for interpreting legacy records; do not use to authorize execution.",
+  "safe_url_interaction_requirements": [
+    "safe_get_head",
+    "explicit_operation_and_resource_identity",
+    "appropriate_authorized_mutation_method",
+    "actual_required_capabilities",
+    "applicable_consent",
+    "validated_input",
+    "secret_free_urls",
+    "verified_readback_or_truthful_stop"
+  ]
 }

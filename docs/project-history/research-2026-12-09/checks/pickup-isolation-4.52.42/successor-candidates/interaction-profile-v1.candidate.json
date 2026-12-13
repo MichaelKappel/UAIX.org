@@ -1,0 +1,356 @@
+{
+  "format": "uaix.interaction-profile.v1",
+  "version": "1.0.0",
+  "status": "candidate-not-adopted",
+  "adoptionPolicy": "Frozen private review artifact. Adoption must separately pin these exact bytes, pass the program gates and be authorized; no active registry, execution grant or release. Any content change requires a new digest review.",
+  "predecessorDraft": {
+    "path": "capability-definition-draft.json",
+    "version": "0.1.0",
+    "sha256": "2ba7f41ecf91b606c1d3840e90a3eb2005e25cb60461755abcd308ded93e119d"
+  },
+  "profiles": {
+    "L0": "Public text and URL reading",
+    "L1": "URL construction and compact response",
+    "L2": "Browser-assisted interaction",
+    "L3": "Structured HTTP and schema",
+    "L4": "Authenticated resource interaction",
+    "L5": "Outcome verification and restore",
+    "L6": "Multi-agent coordination",
+    "L7": "Dynamic capability negotiation"
+  },
+  "abilityStates": [
+    "supported",
+    "unsupported",
+    "unknown",
+    "prerequisites-required",
+    "unavailable",
+    "unauthorized"
+  ],
+  "authorityStates": [
+    "authorized",
+    "denied",
+    "unknown",
+    "consent-required"
+  ],
+  "independentAbilities": [
+    "supplied-text",
+    "attached-files",
+    "indexed-retrieval",
+    "cached-retrieval",
+    "live-get",
+    "head",
+    "url-construction",
+    "html",
+    "json",
+    "xml",
+    "pdf",
+    "exact-bytes",
+    "browser",
+    "javascript",
+    "forms",
+    "upload",
+    "download",
+    "custom-headers",
+    "http-post",
+    "http-put",
+    "http-patch",
+    "http-delete",
+    "http-query",
+    "authentication",
+    "oauth",
+    "mcp",
+    "a2a",
+    "webmcp",
+    "plugins",
+    "skills",
+    "local-code",
+    "persistent-memory",
+    "polling",
+    "events",
+    "background",
+    "multi-agent",
+    "outcome-verification",
+    "handoff-restore"
+  ],
+  "legacySources": {
+    "agent-capability-ladder.json": {
+      "sha256": "a0e8856a255704af34cf8f3971ad62ab89196a5bf569f81d8b95a921e486a827",
+      "levels": {
+        "L0": "URL-only chatbot",
+        "L1": "Single-step URL synthesizer",
+        "L2": "Schema-capable tool user",
+        "L3": "Scoped autonomous workflow agent",
+        "L4": "Multi-step workflow coordinator",
+        "L5": "Governed multi-agent or audited system"
+      }
+    },
+    "agent-capability-framework.json": {
+      "sha256": "f3c8ebb8cf138ae71da25f56731158f0ae3d383e912f25b7e3baa0e807460cdc",
+      "levels": {
+        "L0": "Rule-Based Workflow / static format follower",
+        "L1": "Basic Responder / prompt-bound assistant",
+        "L2": "Tool User / approval-bound co-pilot requiring human approval",
+        "L3": "Bounded Operator / autonomous within explicit limits",
+        "L4": "Domain Actor / full-domain autonomous worker under boundaries",
+        "L5": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+        "L6": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory"
+      }
+    },
+    "uai-1-capability-ladder.json": {
+      "sha256": "f86312fea486df5ae4992b7b619c0fb59557804d90a42147a6a2df3703f96115",
+      "levels": {
+        "L0": "Rule-Based Workflow / static format follower",
+        "L1": "Basic Responder / prompt-bound assistant",
+        "L2": "Tool User / approval-bound co-pilot requiring human approval",
+        "L3": "Bounded Operator / autonomous within explicit limits",
+        "L4": "Domain Actor / full-domain autonomous worker under boundaries",
+        "L5": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+        "L6": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory"
+      }
+    },
+    "spec/agent-executability-matrix.json": {
+      "sha256": "25e7295eb371e95ea6b39b352c58a040268d581093f9e62f59f57a910dca9776",
+      "levels": {
+        "L0": "Read-only route discovery",
+        "L1": "Machine-readable manifest/schema discovery",
+        "L2": "Browser-open plus form submission",
+        "L3": "Structured HTTP JSON POST",
+        "L4": "Authenticated owned mutation",
+        "L5": "Restore/readback verification",
+        "L6": "Multi-agent handoff/reporting",
+        "L7": "Site-specific capability negotiation"
+      }
+    },
+    "uaix-agent-capability-catalog.json": {
+      "sha256": "83115720031e6b5dc96a4c51a883ddfdce3ac40003ecfab3af0b86afc70d6967",
+      "levels": {
+        "L0": "Rule-Based Workflow / static format follower",
+        "L1": "Basic Responder / prompt-bound assistant",
+        "L2": "Tool User / approval-bound co-pilot requiring human approval",
+        "L3": "Bounded Operator / autonomous within explicit limits",
+        "L4": "Domain Actor / full-domain autonomous worker under boundaries",
+        "L5": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+        "L6": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory"
+      }
+    },
+    "spec/capability-surface-matrix.json": {
+      "sha256": "e4128366090dfa43f56bb6d3dba185c1aeceeda6ec3c698c65f5cbfab958a36e",
+      "levels": {
+        "L0": "URL-only chatbot",
+        "L1": "URL synthesizer",
+        "L2": "Schema-capable agent",
+        "L3": "Tool agent",
+        "L4": "Workflow agent",
+        "L5": "Multi-agent runtime",
+        "L6": "Audited agent system"
+      }
+    }
+  },
+  "compatibilityPolicy": {
+    "automaticProfileMapping": false,
+    "requiredLegacyIdentity": [
+      "source",
+      "sha256",
+      "level"
+    ],
+    "unresolvedResult": "unknown",
+    "sourceScopedDefinitionsOnly": true
+  },
+  "rules": [
+    "Profile labels are descriptive; null denotes no asserted nominal profile. No inheritance or rank-based eligibility.",
+    "Ability declarations are assertions, not observed capability. Omission means unknown. Only independently established supported abilities satisfy a requirement; unsupported, unknown, prerequisite-dependent, unavailable and unauthorized do not.",
+    "Evidence references identify claimed evidence, not permission or proof by themselves. Trusted runtime evaluation is separate; do not infer capabilities or resource authority from a profile, model name, label or digest.",
+    "Resolve legacy source, exact SHA-256 and level for historical interpretation only. No inferred mapping; preserve existing uai.client.*.v1 schema scopes."
+  ],
+  "profileSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "contractId": {
+        "const": "uaix.interaction-profile.v1"
+      },
+      "contractVersion": {
+        "const": "1.0.0"
+      },
+      "profileId": {
+        "enum": [
+          null,
+          "L0",
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6",
+          "L7"
+        ]
+      },
+      "abilities": {
+        "type": "object",
+        "propertyNames": {
+          "enum": [
+            "supplied-text",
+            "attached-files",
+            "indexed-retrieval",
+            "cached-retrieval",
+            "live-get",
+            "head",
+            "url-construction",
+            "html",
+            "json",
+            "xml",
+            "pdf",
+            "exact-bytes",
+            "browser",
+            "javascript",
+            "forms",
+            "upload",
+            "download",
+            "custom-headers",
+            "http-post",
+            "http-put",
+            "http-patch",
+            "http-delete",
+            "http-query",
+            "authentication",
+            "oauth",
+            "mcp",
+            "a2a",
+            "webmcp",
+            "plugins",
+            "skills",
+            "local-code",
+            "persistent-memory",
+            "polling",
+            "events",
+            "background",
+            "multi-agent",
+            "outcome-verification",
+            "handoff-restore"
+          ]
+        },
+        "additionalProperties": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "state": {
+              "enum": [
+                "supported",
+                "unsupported",
+                "unknown",
+                "prerequisites-required",
+                "unavailable",
+                "unauthorized"
+              ]
+            },
+            "evidenceRef": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            },
+            "limits": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            },
+            "prerequisites": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            }
+          },
+          "required": [
+            "state"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "supported"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "evidenceRef"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "prerequisites-required"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "prerequisites"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "required": [
+      "contractId",
+      "contractVersion",
+      "profileId",
+      "abilities"
+    ]
+  },
+  "legacyReferenceSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "source": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "sha256": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "level": {
+        "type": "string",
+        "pattern": "^L[0-7]$"
+      }
+    },
+    "required": [
+      "source",
+      "sha256",
+      "level"
+    ]
+  },
+  "examples": [
+    {
+      "contractId": "uaix.interaction-profile.v1",
+      "contractVersion": "1.0.0",
+      "profileId": null,
+      "abilities": {
+        "mcp": {
+          "state": "supported",
+          "evidenceRef": "synthetic:observed-tool-list"
+        },
+        "browser": {
+          "state": "unsupported"
+        },
+        "authentication": {
+          "state": "unknown"
+        }
+      }
+    },
+    {
+      "contractId": "uaix.interaction-profile.v1",
+      "contractVersion": "1.0.0",
+      "profileId": "L7",
+      "abilities": {}
+    }
+  ]
+}

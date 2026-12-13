@@ -1,19 +1,19 @@
 {
   "schema": "uaix.private-purpose-bound-package-retention.v1",
   "owner": ".uai/memory-maintenance.uai#whole-package-retention-gate",
-  "review_parent_sha256": "f368a4b03b8e120e8415c6cd12afd7f4c3c32140dffb29c3d4bab409e642904a",
-  "review_reason": "Owner-selected terminology preference; native presentation changes, proposed scoped capability inventory, interim HTTP safety advisory, local regression and current routing updates. No history retirement, archive ceiling change or normative version transition.",
+  "review_parent_sha256": "e46d14c7929ec5572e7983ab515c00f4c85eefc800a3a2a3fbdb296ea6ca2190",
+  "review_reason": "Owner-directed redeployment sweep: scoped asset versioning, canonical aliases, restricted cache headers and corresponding current memory/test changes; preserve frozen candidates, evidence and archive ceiling.",
   "approved_archive_max_bytes": 42500000,
   "approved_baseline": {
-    "file_count": 3107,
-    "payload_bytes": 116142378,
-    "historical_files": 924,
-    "historical_bytes": 48072212,
-    "historical_sha256": "6946baa25656e77290109c9f3eb1cd41a724f737e52cad484c67cec64174683f",
+    "file_count": 3119,
+    "payload_bytes": 115764785,
+    "historical_files": 931,
+    "historical_bytes": 48142767,
+    "historical_sha256": "597294f579bb1ea430d5f657ea212c8ced4ed596c22c2696908413424254ea1d",
     "historical_classes": {
       "current_dependency": {
-        "files": 157,
-        "bytes": 5250386
+        "files": 164,
+        "bytes": 5320941
       },
       "held_source": {
         "files": 34,
@@ -28,9 +28,9 @@
         "bytes": 15276638
       }
     },
-    "duplicate_groups": 182,
-    "duplicate_extra_copies": 218,
-    "duplicate_extra_bytes": 2988878,
+    "duplicate_groups": 181,
+    "duplicate_extra_copies": 217,
+    "duplicate_extra_bytes": 2864140,
     "historical_duplicate_extra_bytes": 121780
   },
   "metadata_limits_bytes": {

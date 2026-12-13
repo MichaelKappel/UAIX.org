@@ -164,10 +164,15 @@ final class PageController
             $localized = new LocalizedContent($record, $locale, $localized->title,
                 'RFC 9110 — GET / HEAD: safe retrieval; authorized mutation requires an appropriate method.',
                 \Uaix\Support\InteroperabilityFoundation::safeGetAdvisory($locale->tag), false, 'notice');
-        } elseif ($record->type !== 'post' && in_array($record->path, ['', 'about', 'press', 'uaix-disambiguation', 'uai-1-disambiguation'], true)) {
+        } elseif ($record->type !== 'post' && \Uaix\Support\InteroperabilityFoundation::consumerMigrationPage($record->path)) {
             $localized = new LocalizedContent($record, $locale,
-                \Uaix\Support\InteroperabilityFoundation::brand($localized->title), \Uaix\Support\InteroperabilityFoundation::brand($localized->excerpt),
-                \Uaix\Support\InteroperabilityFoundation::brand($localized->html), $localized->reviewed, $localized->translationState);
+                \Uaix\Support\InteroperabilityFoundation::currentCopy($localized->title,$record->path),
+                \Uaix\Support\InteroperabilityFoundation::currentCopy($localized->excerpt,$record->path),
+                \Uaix\Support\InteroperabilityFoundation::consumerMigrationCopy(\Uaix\Support\InteroperabilityFoundation::currentCopy($localized->html,$record->path),$record->path,$locale->tag), false, 'notice');
+        } elseif ($record->type !== 'post' && \Uaix\Support\InteroperabilityFoundation::isCurrentBrandPage($record->path)) {
+            $localized = new LocalizedContent($record, $locale,
+                \Uaix\Support\InteroperabilityFoundation::currentCopy($localized->title, $record->path), \Uaix\Support\InteroperabilityFoundation::currentCopy($localized->excerpt, $record->path),
+                \Uaix\Support\InteroperabilityFoundation::currentCopy($localized->html, $record->path), $localized->reviewed, $localized->translationState);
         }
         $metadata = $this->seo->forContent($localized, $unprefixed);
         $body = match (true) {

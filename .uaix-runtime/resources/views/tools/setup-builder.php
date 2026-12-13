@@ -444,23 +444,23 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
         foreach ($reportForm['forms'] as $reportMode=>$groups): $activeReport=$defaultPromptMode===$reportMode; ?>
         <fieldset class="uaix-project-selector uaix-report-form" data-report-only="<?= $attribute($reportMode) ?>" <?= $activeReport?'':'hidden inert' ?>>
             <legend><?= $text(array_column($promptModes,null,'id')[$reportMode]['label']) ?></legend>
-            <p><?= Escaper::html($reportUi('intro')) ?></p>
+            <p><?= Escaper::html($reportUi($reportMode==='create-report-request'?'intro-create':'intro')) ?></p>
             <p class="uaix-report-baseline"><?= Escaper::html($reportUi($reportMode==='create-report-request'?'baseline-create':'baseline-ingest')) ?></p>
             <?php foreach($groups as $group): ?>
             <section class="uaix-report-section"><h3><?= Escaper::html($reportLabel($group['label'])) ?></h3><div class="uaix-report-grid">
             <?php foreach($group['fields'] as $field): $conditional=isset($field['requiredWhen']); ?>
                 <label class="<?= $field['kind']==='textarea'?'uaix-report-wide':'' ?>">
                     <span><?= Escaper::html($reportLabel($field['label'])) ?><?php if($field['required']||$conditional): ?> <small data-report-required-marker <?= $conditional?'hidden':'' ?>><?= Escaper::html($reportUi($conditional?'conditional':'required')) ?></small><?php endif; ?></span>
-                    <?php $fieldAttrs='data-report-field="'.Escaper::attribute($field['id']).'" data-report-label="'.Escaper::attribute($field['label']['en-us']).'"'.($field['required']?' required':'').($conditional?' data-report-required-when="'.Escaper::attribute(Json::encode($field['requiredWhen'])).'"':'').($activeReport?'':' disabled'); ?>
+                    <?php $fieldAttrs='data-report-field="'.Escaper::attribute($field['id']).'" data-report-label="'.Escaper::attribute($field['label']['en-us']).'"'.($field['required']?' required':'').($conditional?' data-report-required-when="'.Escaper::attribute(Json::encode($field['requiredWhen'])).'"':'').($activeReport?'':' disabled').(isset($field['defaultText'])?' data-report-default-text="'.Escaper::attribute($reportLabel($field['defaultText'])).'"':''); ?>
                     <?php if($field['kind']==='select'): ?>
-                    <select <?= $fieldAttrs ?> autocomplete="off"><option value=""><?= Escaper::html($reportUi('select')) ?></option><?php foreach($field['options'] as $choice): ?><option value="<?= $attribute($choice['id']) ?>" data-report-instruction="<?= $attribute($choice['instruction']) ?>"><?= Escaper::html($reportLabel($choice['label'])) ?></option><?php endforeach; ?></select>
-                    <?php else: ?><textarea <?= $fieldAttrs ?> rows="3" maxlength="4000" autocomplete="off"></textarea><?php endif; ?>
+                    <select <?= $fieldAttrs ?> autocomplete="off"><?php if(!isset($field['default'])): ?><option value=""><?= Escaper::html($reportUi('select')) ?></option><?php endif; ?><?php foreach($field['options'] as $choice): ?><option value="<?= $attribute($choice['id']) ?>" data-report-instruction="<?= $attribute($choice['instruction']) ?>" <?= ($field['default']??null)===$choice['id']?'selected':'' ?>><?= Escaper::html($reportLabel($choice['label'])) ?></option><?php endforeach; ?></select>
+                    <?php else: ?><textarea <?= $fieldAttrs ?> rows="3" maxlength="4000" autocomplete="off"><?= isset($field['defaultText'])?Escaper::html($reportLabel($field['defaultText'])):'' ?></textarea><?php endif; ?>
                 </label>
             <?php endforeach; ?>
             </div></section>
             <?php endforeach; ?>
-            <?php if($reportMode==='create-report-request'): ?><p data-report-count-conflict role="alert" hidden><?= Escaper::html($reportUi('count-conflict')) ?></p><?php else: ?><p data-report-source-conflict role="alert" hidden><?= Escaper::html($reportUi('source-conflict')) ?></p><?php endif; ?>
-            <p data-report-incomplete role="status" aria-live="polite"><?= Escaper::html($reportUi('invalid')) ?></p>
+            <?php if($reportMode==='ingest-report-results'): ?><p data-report-source-conflict role="alert" hidden><?= Escaper::html($reportUi('source-conflict')) ?></p><?php endif; ?>
+            <p data-report-incomplete role="status" aria-live="polite" <?= $reportMode==='create-report-request'?'hidden':'' ?>><?= Escaper::html($reportUi('invalid')) ?></p>
         </fieldset>
         <?php endforeach; ?>
         <p data-handoff-only <?= ($operation['operationKind']??'')==='session-handoff'?'':'hidden' ?> class="uaix-memory-wizard__hint"><?= $text('Use the attached project handoff or authorized workspace. Recover its existing settings; no new project configuration is needed.') ?></p>
@@ -490,9 +490,9 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
 </section>
 <p class="uaix-project-type-documentation">deployment 2026.12.06.52</p>
 <script type="application/json" data-agent-url-only-entry><?= json_encode($public,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR) ?></script>
-<link rel="stylesheet" href="/assets/project-types/profile.css?v=4.52.54-report-01">
-<script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/catalog-picker.js?v=2026.12.12.47-update-01" defer></script>
-<script src="/assets/project-types/native-interface.js?v=2026.12.12.47-update-01" defer></script>
-<script src="/assets/js/ai-memory-setup-url-builder.js?v=4.52.54-report-01" defer></script>
+<link rel="stylesheet" href="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/profile.css')) ?>">
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/registry.js')) ?>" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/project-profile.js')) ?>" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/catalog-picker.js')) ?>" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/native-interface.js')) ?>" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/js/ai-memory-setup-url-builder.js')) ?>" defer></script>

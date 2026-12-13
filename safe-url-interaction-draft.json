@@ -1,0 +1,285 @@
+{
+  "format": "uaix.safe-url-interaction.draft",
+  "version": "0.1.0",
+  "status": "proposed-not-normative",
+  "scope": "Reference contract and synthetic fixtures only; no endpoint, grant, installation or normative adoption.",
+  "primarySources": [
+    "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1",
+    "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2"
+  ],
+  "legacyRecords": {
+    "get-action-pattern.json": "638319eb0d2d5004e2dd3d0c132306ec7e2006893ff265f8cda28a94ee4915e4",
+    "get-action-security.json": "d1dc60b77af901e21ad8e2c4355bfb51d803f1735223286426f9a9c59f9ffc4d",
+    "get-action-compatibility.json": "4434d3901bc709ffe09e91fa145d4a9e3cf7674d655b12ce0771c3138b09521e"
+  },
+  "migration": "Legacy bytes retained. No write-capable GET may be treated as safe. An old ok response is not proof of execution or readback. Version adoption, every consumer transition, hosted verification and independent acceptance remain separate.",
+  "safeMethods": [
+    "GET",
+    "HEAD"
+  ],
+  "mutationMethods": [
+    "POST",
+    "PUT",
+    "PATCH",
+    "DELETE"
+  ],
+  "operation": {
+    "id": "example.note.create",
+    "description": "Synthetic note creation. No public mutation endpoint exists. Example origin is reserved and must not be called.",
+    "bindings": [
+      {
+        "id": "discover",
+        "method": "GET",
+        "effect": "read",
+        "requiredAbilities": [
+          "live-get"
+        ],
+        "authority": "public-read",
+        "url": "https://example.invalid/notes/new"
+      },
+      {
+        "id": "preview",
+        "method": "GET",
+        "effect": "preview",
+        "requiredAbilities": [
+          "live-get"
+        ],
+        "authority": "public-read",
+        "url": "https://example.invalid/notes/preview"
+      },
+      {
+        "id": "browser-submit",
+        "method": "POST",
+        "effect": "mutation",
+        "requiredAbilities": [
+          "browser",
+          "forms"
+        ],
+        "authority": "authenticated-owned",
+        "consentRequired": true,
+        "url": "https://example.invalid/notes"
+      },
+      {
+        "id": "http-submit",
+        "method": "POST",
+        "effect": "mutation",
+        "requiredAbilities": [
+          "http-post",
+          "authentication"
+        ],
+        "authority": "authenticated-owned",
+        "consentRequired": true,
+        "url": "https://example.invalid/notes"
+      },
+      {
+        "id": "readback",
+        "method": "GET",
+        "effect": "existing-result",
+        "requiredAbilities": [
+          "live-get"
+        ],
+        "authority": "authenticated-owned",
+        "url": "https://example.invalid/notes/result"
+      },
+      {
+        "id": "readback-head",
+        "method": "HEAD",
+        "effect": "existing-result",
+        "requiredAbilities": [
+          "head"
+        ],
+        "authority": "authenticated-owned",
+        "url": "https://example.invalid/notes/result"
+      }
+    ],
+    "humanFallback": "Read instructions and pass the request to an authorized human for form submission. Do not report completion."
+  },
+  "rules": [
+    "GET and HEAD never execute requested domain mutations. HEAD has no response body. Incidental logging is not domain mutation.",
+    "Check actual independent capability, resource authority, consent and validated input at execution; unknown never grants access. Do not put credentials/private payloads in URLs.",
+    "Accepted is not completed; completed is not verified. Match operation, request and resource identity using authorized safe readback before verified.",
+    "This narrow draft only models the listed methods/effects. It does not prohibit all read-only POST applications or require unsafe GET fallback.",
+    "For the synthetic note operation, resultSha256 hashes the exact UTF-8 note text. Authorized readback must independently recompute the digest, not merely echo a claimed digest. Other operations need their own defined outcome evidence."
+  ],
+  "resultSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "operationId",
+      "requestId",
+      "state",
+      "verification"
+    ],
+    "properties": {
+      "operationId": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9.-]{0,63}$"
+      },
+      "requestId": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_-]{1,80}$"
+      },
+      "state": {
+        "enum": [
+          "preview",
+          "human-review-required",
+          "accepted",
+          "input-required",
+          "rejected",
+          "blocked",
+          "completed",
+          "verified"
+        ]
+      },
+      "verification": {
+        "enum": [
+          "not-performed",
+          "pending",
+          "matched",
+          "failed"
+        ]
+      },
+      "resultId": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "readbackUrl": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://[^/?#@]+/[^?#]*$"
+      },
+      "reason": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500
+      },
+      "resultSha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "state": {
+              "enum": [
+                "completed",
+                "verified"
+              ]
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "resultId",
+            "readbackUrl",
+            "resultSha256"
+          ]
+        },
+        "else": {
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "resultId"
+                ]
+              },
+              {
+                "required": [
+                  "readbackUrl"
+                ]
+              },
+              {
+                "required": [
+                  "resultSha256"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "state": {
+              "const": "verified"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "verification": {
+              "const": "matched"
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "verification": {
+              "enum": [
+                "not-performed",
+                "pending",
+                "failed"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "state": {
+              "enum": [
+                "blocked",
+                "rejected",
+                "human-review-required",
+                "input-required"
+              ]
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "reason"
+          ]
+        }
+      }
+    ]
+  },
+  "examples": [
+    {
+      "operationId": "example.note.create",
+      "requestId": "req_1",
+      "state": "human-review-required",
+      "verification": "not-performed",
+      "reason": "No authorized mutation path"
+    },
+    {
+      "operationId": "example.note.create",
+      "requestId": "req_1",
+      "state": "accepted",
+      "verification": "pending"
+    },
+    {
+      "operationId": "example.note.create",
+      "requestId": "req_1",
+      "state": "completed",
+      "verification": "pending",
+      "resultId": "note_1",
+      "readbackUrl": "https://example.invalid/notes/note_1",
+      "resultSha256": "aa258f8493b449af0a30c523c1cad6f923e49a8c2dd07744c8075b11ce425fbd"
+    },
+    {
+      "operationId": "example.note.create",
+      "requestId": "req_1",
+      "state": "verified",
+      "verification": "matched",
+      "resultId": "note_1",
+      "readbackUrl": "https://example.invalid/notes/note_1",
+      "resultSha256": "aa258f8493b449af0a30c523c1cad6f923e49a8c2dd07744c8075b11ce425fbd"
+    }
+  ]
+}

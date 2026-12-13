@@ -50,16 +50,10 @@
       "zh-cn": "仅通用操作网址——不包含本地报告选择"
     },
     "tailored": {
-      "en-us": "Tailored report prompt (requires completed selections)",
-      "es-es": "Prompt de informe personalizado (requiere selección)",
-      "fr-fr": "Prompt de rapport personnalisé (choix requis)",
-      "zh-cn": "定制报告提示词（须完成选择）"
-    },
-    "count-conflict": {
-      "en-us": "Enter distinct named workstreams, one per line, matching the selected report count.",
-      "es-es": "Indica áreas distintas, una por línea, que coincidan con la cantidad.",
-      "fr-fr": "Indiquez des axes distincts, un par ligne, correspondant au nombre choisi.",
-      "zh-cn": "每行输入一个不同的工作流，数量须与所选报告数量一致。"
+      "en-us": "Tailored report prompt",
+      "es-es": "Prompt de informe personalizado",
+      "fr-fr": "Prompt de rapport personnalisé",
+      "zh-cn": "定制报告提示词"
     },
     "source-conflict": {
       "en-us": "All enabled intake requires File Handoff or multiple authorized sources.",
@@ -72,6 +66,12 @@
       "es-es": "Prompt genérico; completa las selecciones para personalizarlo",
       "fr-fr": "Prompt générique — complétez les choix pour le personnaliser",
       "zh-cn": "通用操作提示词——完成选择后生成定制提示词"
+    },
+    "intro-create": {
+      "en-us": "Ready to generate immediately. Change the defaults only if needed. The objective can be left blank; the default will be used. Local choices stay in this browser and are not in the operation URL.",
+      "es-es": "Listo para generar inmediatamente. Cambia los valores solo si es necesario. Si el objetivo está vacío, se usa el valor predeterminado. Las opciones locales no se incluyen en la URL.",
+      "fr-fr": "Prêt à générer immédiatement. Modifiez les choix si nécessaire. Un objectif vide utilise la valeur par défaut. Les choix locaux ne figurent pas dans l’URL.",
+      "zh-cn": "可立即生成。仅在需要时更改默认选项。目标留空时使用默认值。本地选项不会进入操作网址。"
     }
   },
   "forms": {
@@ -93,7 +93,7 @@
               "zh-cn": "报告目的"
             },
             "kind": "select",
-            "required": true,
+            "required": false,
             "options": [
               {
                 "id": "research",
@@ -135,7 +135,8 @@
                 },
                 "instruction": "Specify reproducible verification and unresolved readiness gates; do not implement."
               }
-            ]
+            ],
+            "default": "research"
           },
           {
             "id": "objective",
@@ -146,18 +147,13 @@
               "zh-cn": "报告目标"
             },
             "kind": "textarea",
-            "required": true
-          },
-          {
-            "id": "questions",
-            "label": {
-              "en-us": "Research questions / scope",
-              "es-es": "Preguntas / alcance",
-              "fr-fr": "Questions / périmètre",
-              "zh-cn": "研究问题／范围"
-            },
-            "kind": "textarea",
-            "required": true
+            "required": false,
+            "defaultText": {
+              "en-us": "Investigate current project ideas.",
+              "es-es": "Investigar las ideas actuales del proyecto.",
+              "fr-fr": "Étudier les idées actuelles du projet.",
+              "zh-cn": "研究当前项目构想。"
+            }
           },
           {
             "id": "count",
@@ -168,7 +164,7 @@
               "zh-cn": "报告数量"
             },
             "kind": "select",
-            "required": true,
+            "required": false,
             "options": [
               {
                 "id": "1",
@@ -380,7 +376,8 @@
                 },
                 "instruction": "Determine and justify the count from verified scope and dependencies before producing assignments."
               }
-            ]
+            ],
+            "default": "1"
           },
           {
             "id": "decomposition",
@@ -391,7 +388,7 @@
               "zh-cn": "工作流策略"
             },
             "kind": "select",
-            "required": true,
+            "required": false,
             "options": [
               {
                 "id": "complementary",
@@ -412,34 +409,9 @@
                   "zh-cn": "独立评审相同问题"
                 },
                 "instruction": "Give each reviewer the same permitted baseline and questions; compare conclusions later, not by majority vote."
-              },
-              {
-                "id": "named",
-                "label": {
-                  "en-us": "Use named workstreams below",
-                  "es-es": "Usar áreas indicadas abajo",
-                  "fr-fr": "Utiliser les axes ci-dessous",
-                  "zh-cn": "使用下方指定的工作流"
-                },
-                "instruction": "Respect named workstreams, count and overlap boundaries; flag inconsistencies before generating assignments."
               }
-            ]
-          },
-          {
-            "id": "workstreams",
-            "label": {
-              "en-us": "Named workstreams (one per line)",
-              "es-es": "Áreas (una por línea)",
-              "fr-fr": "Axes (un par ligne)",
-              "zh-cn": "指定工作流（每行一个）"
-            },
-            "kind": "textarea",
-            "required": false,
-            "requiredWhen": {
-              "decomposition": [
-                "named"
-              ]
-            }
+            ],
+            "default": "complementary"
           }
         ]
       },
@@ -460,7 +432,7 @@
               "zh-cn": "目标读者"
             },
             "kind": "select",
-            "required": true,
+            "required": false,
             "options": [
               {
                 "id": "technical",
@@ -492,7 +464,8 @@
                 },
                 "instruction": "Provide executive assessment and detailed technical or domain evidence."
               }
-            ]
+            ],
+            "default": "technical"
           },
           {
             "id": "access",
@@ -503,66 +476,30 @@
               "zh-cn": "研究代理访问权限"
             },
             "kind": "select",
-            "required": true,
+            "required": false,
             "options": [
               {
                 "id": "prompt-only",
                 "label": {
-                  "en-us": "Standalone prompt only — no external inputs",
-                  "es-es": "Solo prompt autónomo; sin fuentes externas",
-                  "fr-fr": "Prompt autonome uniquement — aucune source externe",
-                  "zh-cn": "仅独立提示词——无外部输入"
+                  "en-us": "Standalone prompt — no required external inputs",
+                  "es-es": "Prompt autónomo — sin entradas externas necesarias",
+                  "fr-fr": "Prompt autonome — aucun apport externe requis",
+                  "zh-cn": "独立提示词——无需外部输入"
                 },
-                "instruction": "Assume a fresh recipient with only its exact prompt. Inline permitted facts and reframe all objectives to be achievable without source files, prior chats, private memory, tools or other reports; state unobservable facts as such."
-              },
-              {
-                "id": "provided-only",
-                "label": {
-                  "en-us": "Prompt + explicitly supplied material",
-                  "es-es": "Prompt y material proporcionado explícitamente",
-                  "fr-fr": "Prompt et documents explicitement fournis",
-                  "zh-cn": "提示词及明确提供的材料"
-                },
-                "instruction": "Use only explicitly provided and authorized material. Make every assignment achievable without inaccessible sources; inline permitted context or reframe the question."
+                "instruction": "Make each prompt independently usable from its own inline authorized context; no required project files, attachments, tools, other prompts or private access. Use public research only when independently available and authorized; otherwise identify evidence limitations."
               },
               {
                 "id": "public-read",
                 "label": {
-                  "en-us": "Provided material + public read-only research",
-                  "es-es": "Material y consulta pública de solo lectura",
-                  "fr-fr": "Documents et recherche publique en lecture seule",
-                  "zh-cn": "提供的材料及公开只读研究"
+                  "en-us": "Standalone prompt + public research",
+                  "es-es": "Prompt autónomo + investigación pública",
+                  "fr-fr": "Prompt autonome + recherche publique",
+                  "zh-cn": "独立提示词＋公开研究"
                 },
-                "instruction": "Public read-only research is allowed only where recipient permissions already permit it; no external writes or private retrieval."
-              },
-              {
-                "id": "authorized-project",
-                "label": {
-                  "en-us": "Existing authorized project sources",
-                  "es-es": "Fuentes autorizadas del proyecto",
-                  "fr-fr": "Sources autorisées du projet",
-                  "zh-cn": "已授权的项目来源"
-                },
-                "instruction": "Use only existing project sources explicitly confirmed accessible to the research recipient and permitted public sources. Never assume the author’s project access transfers, grant credentials or disclose restricted data."
+                "instruction": "Embed the complete authorized project context in each prompt. Allow public read-only research where the recipient has access and authority; never require private files or another assignment. State how to proceed if public retrieval is unavailable."
               }
-            ]
-          },
-          {
-            "id": "recipient-inputs",
-            "label": {
-              "en-us": "Confirmed recipient inputs / access details",
-              "es-es": "Fuentes confirmadas del destinatario",
-              "fr-fr": "Sources confirmées du destinataire",
-              "zh-cn": "已确认的接收者输入／访问详情"
-            },
-            "kind": "textarea",
-            "required": false,
-            "requiredWhen": {
-              "access": [
-                "provided-only",
-                "authorized-project"
-              ]
-            }
+            ],
+            "default": "prompt-only"
           },
           {
             "id": "depth",
@@ -573,7 +510,7 @@
               "zh-cn": "所需深度"
             },
             "kind": "select",
-            "required": true,
+            "required": false,
             "options": [
               {
                 "id": "focused",
@@ -605,7 +542,8 @@
                 },
                 "instruction": "Require reproducible evidence, negative cases, exact source identity, dates and limitations."
               }
-            ]
+            ],
+            "default": "comprehensive"
           },
           {
             "id": "evidence",
@@ -616,7 +554,7 @@
               "zh-cn": "证据与引用标准"
             },
             "kind": "select",
-            "required": true,
+            "required": false,
             "options": [
               {
                 "id": "primary",
@@ -648,71 +586,8 @@
                 },
                 "instruction": "Supply reproduction steps and observed results or explicitly distinguish unexecuted tests; never fabricate runs."
               }
-            ]
-          }
-        ]
-      },
-      {
-        "label": {
-          "en-us": "Return package",
-          "es-es": "Entrega",
-          "fr-fr": "Livrables",
-          "zh-cn": "交付内容"
-        },
-        "fields": [
-          {
-            "id": "format",
-            "label": {
-              "en-us": "Report format",
-              "es-es": "Formato del informe",
-              "fr-fr": "Format du rapport",
-              "zh-cn": "报告格式"
-            },
-            "kind": "select",
-            "required": true,
-            "options": [
-              {
-                "id": "markdown",
-                "label": {
-                  "en-us": "Markdown + finding-level map",
-                  "es-es": "Markdown y mapa de hallazgos",
-                  "fr-fr": "Markdown et carte des constats",
-                  "zh-cn": "Markdown 与逐项发现映射"
-                },
-                "instruction": "Return a complete Markdown report with stable headings and a finding-level map."
-              },
-              {
-                "id": "document",
-                "label": {
-                  "en-us": "Document (PDF or Word) + map",
-                  "es-es": "Documento (PDF o Word) y mapa",
-                  "fr-fr": "Document (PDF ou Word) et carte",
-                  "zh-cn": "文档（PDF 或 Word）与映射"
-                },
-                "instruction": "Return a complete document with precise page/section locators and a separately readable finding-level map."
-              },
-              {
-                "id": "agent-native",
-                "label": {
-                  "en-us": "Agent-native readable format + map",
-                  "es-es": "Formato legible del agente y mapa",
-                  "fr-fr": "Format lisible natif et carte",
-                  "zh-cn": "代理原生可读格式与映射"
-                },
-                "instruction": "Use an authorized readable format with stable sections and a finding-level map; state format and limitations."
-              }
-            ]
-          },
-          {
-            "id": "constraints",
-            "label": {
-              "en-us": "Additional project constraints (optional)",
-              "es-es": "Restricciones adicionales (opcional)",
-              "fr-fr": "Contraintes supplémentaires (facultatif)",
-              "zh-cn": "其他项目约束（可选）"
-            },
-            "kind": "textarea",
-            "required": false
+            ],
+            "default": "primary"
           }
         ]
       }

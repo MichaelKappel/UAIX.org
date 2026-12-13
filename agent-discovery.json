@@ -809,5 +809,25 @@
     "omittedCreate": "restricted-if-new-or-unclassified",
     "omittedUpdate": "recover-and-preserve",
     "targetIsPublicationAuthority": false
+  },
+  "current_terminology": {
+    "AI": "Advanced Intelligence",
+    "UAIX": "Universal Advanced Intelligence Exchange",
+    "UAI": "Universal Advanced Intelligence"
+  },
+  "safe_url_interaction_draft": {
+    "status": "proposed-not-normative",
+    "version": "0.1.0",
+    "url": "https://uaix.org/safe-url-interaction-draft.json",
+    "legacyActionRule": "Do not execute requested domain mutations using GET or HEAD.",
+    "legacyStatus": "historical-reference-only-for-execution",
+    "legacyResponseRule": "Legacy ok/code/url cannot establish completed or verified outcome.",
+    "safeFallback": "GET retrieval or preview, accessible form, authorized human review, existing status or result; HEAD metadata only."
+  },
+  "capability_definition_draft": {
+    "status": "proposed-not-normative",
+    "version": "0.1.0",
+    "url": "https://uaix.org/capability-definition-draft.json",
+    "mapping": "exact source/revision/level; no automatic equivalence"
   }
 }

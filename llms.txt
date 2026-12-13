@@ -1,11 +1,15 @@
 # UAIX
 
+Current UAIX terminology: Advanced Intelligence (AI), Universal Advanced Intelligence Exchange (UAIX), Universal Advanced Intelligence (UAI). Existing identifiers are unchanged.
+Capability definition draft 0.1.0 (not normative): https://uaix.org/capability-definition-draft.json . Resolve legacy L labels only by exact source and revision; no implied equivalence or authority.
+Safe URL interaction draft 0.1.0 (not normative): https://uaix.org/safe-url-interaction-draft.json . Do not execute requested domain mutations via GET or HEAD; older GET-Action records are legacy.
+
 Canonical site: https://uaix.org/
 
 # BEGIN UAIX-LOW-CAPABILITY-QUICK-START-3.59
 Low-Capability Agent Quick Start:
 - Start here if you can only read text and open links.
-- Use GET-Action URLs only when explicitly listed.
+- Use listed URLs for safe discovery, retrieval, preview, form opening or readback only. A listed URL is not a grant to mutate; see the safe URL interaction draft.
 - Do not invent writable URLs, POST bodies, credentials, headers, hidden browser steps, or JavaScript-only workarounds.
 - Do not put secrets in URLs.
 - Use no-op if unsure.
@@ -21,7 +25,7 @@ Current UAIX implementation package version: 3.198.0
 Current UAI-1 standards version: 1.0
 
 Low-Capability Agent Quick Start:
-- Use GET-Action URLs only when explicitly listed.
+- Use listed URLs for safe discovery, retrieval, preview, form opening or readback only. A listed URL is not a grant to mutate; see the safe URL interaction draft.
 - Do not invent writable URLs.
 - Do not put secrets in URLs.
 - Use no-op if unsure.
@@ -131,7 +135,7 @@ Agent Compatibility release 3.198.0:
 - https://uaix.org/spec/capability-surface-matrix.json
 - https://uaix.org/spec/agent-executability-matrix.json
 
-GET-Action: literal semantic keys, GET URL first, idempotency_key or nonce required, no query-string secrets, code/url response only, POST equivalent for capable clients.
+Safe URL-first interaction: stable semantic keys; GET safe retrieval or form opening; HEAD metadata only; appropriate authorized mutation method; no secrets in URLs. Legacy code/url responses do not prove completion or persistence.
 Agent Executability Matrix: route records must name highest supported path, lowest safe fallback, result URL, restore/readback URL, write credential path, browser-form equivalent, GET safety, fetch_execution_class, post_blocked_fallback, live_get_blocked_fallback, mcp_unavailable_fallback, auth_unavailable_fallback, tool_unavailable_fallback, human_review_url, and no_op_behavior.
 Dogfood prompt reports must include discovery path, action attempted, observed fetch execution class, result/status, machine result fields, human URL, PASS/FAIL, guidance gap, recommended site change, human review checklist, and a detailed suggested next prompt with context, objective, scope, hard boundaries, expected touchpoints, targeted checks, and done criteria. Source-only follow-up passes must patch source/spec, add a guard/test, or stop with no-drift evidence.
 No-Op Protocol: cite or open the public review URL and stop when capability, consent, or public-safe context is missing.
@@ -156,7 +160,7 @@ Agent Access release 3.198.0:
 - https://uaix.org/.well-known/uaix-agent-access.json
 
 Minimal Access: public read-only GET, no body, no auth, no custom headers, no JavaScript, no mutation, code/url response only.
-GET-Action: required for bounded L0/L1 fallback configuration, idempotent, consent-bound, rate-limited, audited, no query-string secrets, and not a POST replacement.
+Safe fallback: use read-only discovery and an accessible form or authorized human handoff if a mutation path is unavailable. Idempotency, consent, rate limits and audit do not make a requested GET mutation safe.
 # END UAIX-CHATBOT-ACCESS-3.58
 
 # BEGIN UAIX ARCHITECTURE PROPOSALS

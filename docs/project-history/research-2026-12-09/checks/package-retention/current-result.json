@@ -1,18 +1,18 @@
 {
   "schema": "uaix.private-retention-current-result.v1",
-  "candidate": "4.52.57",
-  "parent_sha256": "f368a4b03b8e120e8415c6cd12afd7f4c3c32140dffb29c3d4bab409e642904a",
-  "scope": "Scoped brand presentation, source-scoped proposed capabilities and interim HTTP guidance",
+  "candidate": "4.52.62",
+  "parent_sha256": "e46d14c7929ec5572e7983ab515c00f4c85eefc800a3a2a3fbdb296ea6ca2190",
+  "scope": "Redeployment rehearsal and bounded asset, alias, private cache refinements",
   "before": {
-    "file_count": 3105,
-    "payload_bytes": 116123734,
-    "historical_files": 923,
-    "historical_bytes": 48069401,
-    "historical_sha256": "c044ac3162d59509bc01c4a2b9f6e163a272105f72507e581079415e3f28484a",
+    "file_count": 3117,
+    "payload_bytes": 115753206,
+    "historical_files": 930,
+    "historical_bytes": 48135580,
+    "historical_sha256": "6eb85f2d14b9f237109019913b987d0023ff40b47db3cb5f033eecc9b653453c",
     "historical_classes": {
       "current_dependency": {
-        "files": 156,
-        "bytes": 5247575
+        "files": 163,
+        "bytes": 5313754
       },
       "held_source": {
         "files": 34,
@@ -27,21 +27,21 @@
         "bytes": 15276638
       }
     },
-    "duplicate_groups": 182,
-    "duplicate_extra_copies": 218,
-    "duplicate_extra_bytes": 2988878,
+    "duplicate_groups": 181,
+    "duplicate_extra_copies": 217,
+    "duplicate_extra_bytes": 2864140,
     "historical_duplicate_extra_bytes": 121780
   },
   "after": {
-    "file_count": 3107,
-    "payload_bytes": 116142378,
-    "historical_files": 924,
-    "historical_bytes": 48072212,
-    "historical_sha256": "6946baa25656e77290109c9f3eb1cd41a724f737e52cad484c67cec64174683f",
+    "file_count": 3119,
+    "payload_bytes": 115764785,
+    "historical_files": 931,
+    "historical_bytes": 48142767,
+    "historical_sha256": "597294f579bb1ea430d5f657ea212c8ced4ed596c22c2696908413424254ea1d",
     "historical_classes": {
       "current_dependency": {
-        "files": 157,
-        "bytes": 5250386
+        "files": 164,
+        "bytes": 5320941
       },
       "held_source": {
         "files": 34,
@@ -56,17 +56,26 @@
         "bytes": 15276638
       }
     },
-    "duplicate_groups": 182,
-    "duplicate_extra_copies": 218,
-    "duplicate_extra_bytes": 2988878,
+    "duplicate_groups": 181,
+    "duplicate_extra_copies": 217,
+    "duplicate_extra_bytes": 2864140,
     "historical_duplicate_extra_bytes": 121780
   },
   "startup_bytes": {
-    "after": 196389
+    "after": 201190
   },
   "actual_preseal_checks": {
-    "foundation": "6 legacy source identities; 8 profiles; 42 method/effect, 25 capability/authority, 20 local rendered page scenarios passed",
-    "intake": "8/8 passed"
+    "localized_routes": 872,
+    "report_operations": 349,
+    "MCP": 111,
+    "AG_UI": 101,
+    "restricted_GET_HEAD": 28,
+    "successor_candidates": 165,
+    "governance_transition": 174,
+    "draft_transition": 219,
+    "intake": 8,
+    "review_gate": 17,
+    "release_identity": "pass local"
   },
-  "limits": "Partial semantic reading; no independent receiver, hosted verification, full report review, complete terminology migration or normative replacement."
+  "limits": "Local rehearsal only; no live origin, hosted acceptance, independent client, full semantic review or adoption."
 }

@@ -42,3 +42,7 @@ Base: `https://uaix.org/wp-json/uaix/v1`
 ## Route Discipline
 
 Resolve current routes from the live catalog, discovery, and API Reference before automation. Do not scrape page copy to infer API shapes when a public machine route exists.
+
+## Safe URL interaction transition
+
+Draft 0.1.0: https://uaix.org/safe-url-interaction-draft.json . Do not execute unsafe GET/HEAD mutations from legacy GET-Action records. No normative adoption or execution grant.

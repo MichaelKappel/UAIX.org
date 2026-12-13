@@ -1,0 +1,556 @@
+{
+  "format": "uaix.safe-url-interaction.v1",
+  "version": "1.0.0",
+  "status": "candidate-not-adopted",
+  "adoptionPolicy": "Frozen private review artifact. Adoption must separately pin these exact bytes, pass the program gates and be authorized; no active registry, execution grant or release. Any content change requires a new digest review.",
+  "predecessorDraft": {
+    "path": "safe-url-interaction-draft.json",
+    "version": "0.1.0",
+    "sha256": "d27a989847044ba7b05b77b9ba5a1d44d541c91e782c8c3e24bcf450ab542ccf"
+  },
+  "capabilityContract": {
+    "format": "uaix.interaction-profile.v1",
+    "version": "1.0.0",
+    "sha256": "5d8093db8cc579c8213dab818fe01bf9a7297963ff0bcbbd55afadb6118c4e31"
+  },
+  "primarySources": [
+    "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1",
+    "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2"
+  ],
+  "legacyRecords": {
+    "get-action-pattern.json": "638319eb0d2d5004e2dd3d0c132306ec7e2006893ff265f8cda28a94ee4915e4",
+    "get-action-security.json": "d1dc60b77af901e21ad8e2c4355bfb51d803f1735223286426f9a9c59f9ffc4d",
+    "get-action-compatibility.json": "4434d3901bc709ffe09e91fa145d4a9e3cf7674d655b12ce0771c3138b09521e"
+  },
+  "migration": "Legacy bytes retained. No write-capable GET may be treated as safe. An old ok response is not proof of execution or readback. Version adoption, every consumer transition, hosted verification and independent acceptance remain separate.",
+  "safeMethods": [
+    "GET",
+    "HEAD"
+  ],
+  "mutationMethods": [
+    "POST",
+    "PUT",
+    "PATCH",
+    "DELETE"
+  ],
+  "rules": [
+    "GET and HEAD never execute requested domain mutations. HEAD has no response body. Incidental logging is not domain mutation.",
+    "Check actual independent capability, resource authority, consent and validated input at execution; unknown never grants access. Do not put credentials/private payloads in URLs.",
+    "Accepted is not completed; completed is not verified. Match operation, request and resource identity using authorized safe readback before verified.",
+    "This narrow draft only models the listed methods/effects. It does not prohibit all read-only POST applications or require unsafe GET fallback.",
+    "For the synthetic note operation, resultSha256 hashes the exact UTF-8 note text. Authorized readback must independently recompute the digest, not merely echo a claimed digest. Other operations need their own defined outcome evidence.",
+    "Resolve the actual trusted operation and unique binding; use observed method, never caller-provided effect or authority. Bind resource scope to independently resolved server context.",
+    "Validate input against the bound operation schema before mutation. Protected reads and writes require actual resource-specific authorization; mutation requires applicable consent. A capability assertion is not authorization.",
+    "Idempotency scope is authenticated principal + resource scope + operation ID + request ID. Same validated payload may repeat across equivalent bindings; different payload conflicts. Recheck authorization and consent on every attempt.",
+    "HEAD provides metadata only; use actual authorized GET result bytes for byte verification. Readback identity must bind the same contract/version, operation, request, resource scope and result ID. A claimed digest is insufficient; hash observed bytes.",
+    "All examples are local synthetic fixtures; example.invalid is not a deployed service. No protocol adapter, live fetch or mutation endpoint is supplied. Never transmit credentials or private payloads in URLs."
+  ],
+  "operationSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9.-]{0,63}$"
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1000
+      },
+      "bindings": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,79}$"
+            },
+            "method": {
+              "enum": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            },
+            "effect": {
+              "enum": [
+                "read",
+                "preview",
+                "existing-status",
+                "existing-result",
+                "mutation"
+              ]
+            },
+            "requiredAbilities": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "supplied-text",
+                  "attached-files",
+                  "indexed-retrieval",
+                  "cached-retrieval",
+                  "live-get",
+                  "head",
+                  "url-construction",
+                  "html",
+                  "json",
+                  "xml",
+                  "pdf",
+                  "exact-bytes",
+                  "browser",
+                  "javascript",
+                  "forms",
+                  "upload",
+                  "download",
+                  "custom-headers",
+                  "http-post",
+                  "http-put",
+                  "http-patch",
+                  "http-delete",
+                  "http-query",
+                  "authentication",
+                  "oauth",
+                  "mcp",
+                  "a2a",
+                  "webmcp",
+                  "plugins",
+                  "skills",
+                  "local-code",
+                  "persistent-memory",
+                  "polling",
+                  "events",
+                  "background",
+                  "multi-agent",
+                  "outcome-verification",
+                  "handoff-restore"
+                ]
+              }
+            },
+            "authority": {
+              "enum": [
+                "public-read",
+                "authenticated-owned"
+              ]
+            },
+            "consentRequired": {
+              "type": "boolean"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://[^/?#@]+/[^?#]*$"
+            }
+          },
+          "required": [
+            "id",
+            "method",
+            "effect",
+            "requiredAbilities",
+            "authority",
+            "url"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "method": {
+                    "enum": [
+                      "GET",
+                      "HEAD"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "effect": {
+                    "enum": [
+                      "read",
+                      "preview",
+                      "existing-status",
+                      "existing-result"
+                    ]
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "effect": {
+                    "const": "mutation"
+                  },
+                  "authority": {
+                    "const": "authenticated-owned"
+                  },
+                  "consentRequired": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "consentRequired"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "humanFallback": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1000
+      },
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    "required": [
+      "id",
+      "description",
+      "bindings",
+      "humanFallback",
+      "inputSchema"
+    ]
+  },
+  "requestSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "contractId": {
+        "const": "uaix.safe-url-interaction.v1"
+      },
+      "contractVersion": {
+        "const": "1.0.0"
+      },
+      "operationId": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9.-]{0,63}$"
+      },
+      "bindingId": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,79}$"
+      },
+      "requestId": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,79}$"
+      },
+      "resourceScope": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,79}$"
+      },
+      "input": {
+        "type": "object"
+      }
+    },
+    "required": [
+      "contractId",
+      "contractVersion",
+      "operationId",
+      "bindingId",
+      "requestId",
+      "resourceScope"
+    ]
+  },
+  "resultSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "operationId",
+      "requestId",
+      "state",
+      "verification",
+      "contractId",
+      "contractVersion",
+      "resourceScope"
+    ],
+    "properties": {
+      "operationId": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9.-]{0,63}$"
+      },
+      "requestId": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,79}$"
+      },
+      "state": {
+        "enum": [
+          "preview",
+          "human-review-required",
+          "accepted",
+          "input-required",
+          "rejected",
+          "blocked",
+          "completed",
+          "verified"
+        ]
+      },
+      "verification": {
+        "enum": [
+          "not-performed",
+          "pending",
+          "matched",
+          "failed"
+        ]
+      },
+      "resultId": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "readbackUrl": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://[^/?#@]+/[^?#]*$"
+      },
+      "reason": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500
+      },
+      "resultSha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "contractId": {
+        "const": "uaix.safe-url-interaction.v1"
+      },
+      "contractVersion": {
+        "const": "1.0.0"
+      },
+      "resourceScope": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,79}$"
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "state": {
+              "enum": [
+                "completed",
+                "verified"
+              ]
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "resultId",
+            "readbackUrl",
+            "resultSha256"
+          ]
+        },
+        "else": {
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "resultId"
+                ]
+              },
+              {
+                "required": [
+                  "readbackUrl"
+                ]
+              },
+              {
+                "required": [
+                  "resultSha256"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "state": {
+              "const": "verified"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "verification": {
+              "const": "matched"
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "verification": {
+              "enum": [
+                "not-performed",
+                "pending",
+                "failed"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "state": {
+              "enum": [
+                "blocked",
+                "rejected",
+                "human-review-required",
+                "input-required"
+              ]
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "reason"
+          ]
+        }
+      }
+    ]
+  },
+  "operation": {
+    "id": "example.note.create",
+    "description": "Synthetic note creation. No public mutation endpoint exists. Example origin is reserved and must not be called.",
+    "bindings": [
+      {
+        "id": "discover",
+        "method": "GET",
+        "effect": "read",
+        "requiredAbilities": [
+          "live-get"
+        ],
+        "authority": "public-read",
+        "url": "https://example.invalid/notes/new"
+      },
+      {
+        "id": "preview",
+        "method": "GET",
+        "effect": "preview",
+        "requiredAbilities": [
+          "live-get"
+        ],
+        "authority": "public-read",
+        "url": "https://example.invalid/notes/preview"
+      },
+      {
+        "id": "browser-submit",
+        "method": "POST",
+        "effect": "mutation",
+        "requiredAbilities": [
+          "browser",
+          "forms"
+        ],
+        "authority": "authenticated-owned",
+        "consentRequired": true,
+        "url": "https://example.invalid/notes"
+      },
+      {
+        "id": "http-submit",
+        "method": "POST",
+        "effect": "mutation",
+        "requiredAbilities": [
+          "http-post",
+          "authentication"
+        ],
+        "authority": "authenticated-owned",
+        "consentRequired": true,
+        "url": "https://example.invalid/notes"
+      },
+      {
+        "id": "readback",
+        "method": "GET",
+        "effect": "existing-result",
+        "requiredAbilities": [
+          "live-get"
+        ],
+        "authority": "authenticated-owned",
+        "url": "https://example.invalid/notes/result"
+      },
+      {
+        "id": "readback-head",
+        "method": "HEAD",
+        "effect": "existing-result",
+        "requiredAbilities": [
+          "head"
+        ],
+        "authority": "authenticated-owned",
+        "url": "https://example.invalid/notes/result"
+      }
+    ],
+    "humanFallback": "Read instructions and pass the request to an authorized human for form submission. Do not report completion.",
+    "inputSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "text"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "operationId": "example.note.create",
+      "requestId": "req_1",
+      "state": "human-review-required",
+      "verification": "not-performed",
+      "reason": "No authorized mutation path",
+      "contractId": "uaix.safe-url-interaction.v1",
+      "contractVersion": "1.0.0",
+      "resourceScope": "synthetic-notebook"
+    },
+    {
+      "operationId": "example.note.create",
+      "requestId": "req_1",
+      "state": "accepted",
+      "verification": "pending",
+      "contractId": "uaix.safe-url-interaction.v1",
+      "contractVersion": "1.0.0",
+      "resourceScope": "synthetic-notebook"
+    },
+    {
+      "operationId": "example.note.create",
+      "requestId": "req_1",
+      "state": "completed",
+      "verification": "pending",
+      "resultId": "note_1",
+      "readbackUrl": "https://example.invalid/notes/note_1",
+      "resultSha256": "aa258f8493b449af0a30c523c1cad6f923e49a8c2dd07744c8075b11ce425fbd",
+      "contractId": "uaix.safe-url-interaction.v1",
+      "contractVersion": "1.0.0",
+      "resourceScope": "synthetic-notebook"
+    },
+    {
+      "operationId": "example.note.create",
+      "requestId": "req_1",
+      "state": "verified",
+      "verification": "matched",
+      "resultId": "note_1",
+      "readbackUrl": "https://example.invalid/notes/note_1",
+      "resultSha256": "aa258f8493b449af0a30c523c1cad6f923e49a8c2dd07744c8075b11ce425fbd",
+      "contractId": "uaix.safe-url-interaction.v1",
+      "contractVersion": "1.0.0",
+      "resourceScope": "synthetic-notebook"
+    }
+  ]
+}

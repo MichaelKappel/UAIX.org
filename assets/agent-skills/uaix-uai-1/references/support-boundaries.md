@@ -30,7 +30,7 @@ Do not claim this bundle creates:
 
 ## Scope Correction
 
-Use this bundle only for UAIX.org / Universal Artificial Intelligence Exchange / UAI-1.
+Use this bundle only for UAIX.org / Universal Advanced Intelligence Exchange / UAI-1.
 
 Do not use it for AUiX, MedAI-UAIX, User-AI Experience research, Air University innovation programs, unrelated medical AI repositories, or other similarly named projects.
 

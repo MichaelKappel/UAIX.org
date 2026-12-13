@@ -96,15 +96,15 @@ $agentMarkup = preg_replace('~<a\b[^>]*\bdata-wizard-download-zip\b[^>]*>.*?</a>
 if (!is_string($agentMarkup)) { throw new RuntimeException('Unable to render agent-first Wizard.'); }
 echo $agentMarkup;
 ?>
-<script src="/assets/js/advanced-persona-validator.js" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/js/advanced-persona-validator.js')) ?>" defer></script>
 <p class="uaix-project-type-documentation"><a href="/docs/project-types/advanced-persona-readiness.html" lang="en">Advanced Persona readiness and corrected generic review scaffold (English)</a> — <?= $wizardText('structure is not activation.') ?></p>
 <p class="uaix-project-type-documentation"><a href="/uaix-project-types.html"><?= $wizardText('Universal project types') ?></a> · <a href="/assets/project-types/project-types.json"><?= $wizardText('Project type registry (JSON)') ?></a> · deployment 2026.12.06.52</p>
-<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.06.52-picker-03">
-<script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/book-workspace.js?v=2026.12.06.16" defer></script>
-<script src="/assets/project-types/book-ui.js?v=2026.12.06.39" defer></script>
-<script src="/assets/project-types/catalog-picker.js?v=2026.12.06.52-picker-03" defer></script>
-<script src="/assets/project-types/native-interface.js?v=2026.12.06.52-picker-03" defer></script>
-<link rel="stylesheet" href="/assets/project-types/wizard-draft.css?v=2026.12.06.45">
-<script src="/assets/js/ai-memory-wizard.js?v=2026.12.06.52-picker-03" defer></script>
+<link rel="stylesheet" href="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/profile.css')) ?>">
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/registry.js')) ?>" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/project-profile.js')) ?>" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/book-workspace.js')) ?>" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/book-ui.js')) ?>" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/catalog-picker.js')) ?>" defer></script>
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/native-interface.js')) ?>" defer></script>
+<link rel="stylesheet" href="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/project-types/wizard-draft.css')) ?>">
+<script src="<?= \Uaix\Support\Escaper::attribute(\Uaix\Support\PublicAssetVersion::url(dirname(__DIR__,4), '/assets/js/ai-memory-wizard.js')) ?>" defer></script>

@@ -387,7 +387,7 @@
       428
     ],
     "minimal_access_boundary": "Public read-only GET only; no body, no auth, no custom headers, no JavaScript dependency, and no state mutation.",
-    "get_action_boundary": "Required for bounded idempotent L0/L1 fallback configuration with consent, rate limits, auditability, crawler protection, no query-string secrets, live-GET fallback, and a matching POST endpoint for capable clients.",
+    "get_action_boundary": "Legacy GET-Action is historical for execution. Use GET for safe discovery/preview/form/readback and HEAD for metadata only. Requested domain changes require an appropriate authorized mutation path; no unsafe fallback. See safe_url_interaction_draft.",
     "safe_unknown_default": "Return the lowest public URL or a blocker; do not infer writes, auth, secrets, tools, memory, coordination, or audit authority."
   },
   "agent_compatibility_surface": {
@@ -607,7 +607,8 @@
       "no_op_behavior_required"
     ],
     "no_op_default": "Return a public review URL and stop when capability, consent, fallback, or public-safe context is missing.",
-    "support_boundary": "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary."
+    "support_boundary": "Agent runtimes execute. UAIX records the reviewed communication, memory, trust, evidence, and handoff boundary.",
+    "legacy_get_action_response_status": "Historical response shape only. ok is not completion or persistence verification."
   },
   "agent_executability_matrix": {
     "package_version": "3.198.0",
@@ -1689,5 +1690,25 @@
     "omittedCreate": "restricted-if-new-or-unclassified",
     "omittedUpdate": "recover-and-preserve",
     "targetIsPublicationAuthority": false
+  },
+  "current_terminology": {
+    "AI": "Advanced Intelligence",
+    "UAIX": "Universal Advanced Intelligence Exchange",
+    "UAI": "Universal Advanced Intelligence"
+  },
+  "safe_url_interaction_draft": {
+    "status": "proposed-not-normative",
+    "version": "0.1.0",
+    "url": "https://uaix.org/safe-url-interaction-draft.json",
+    "legacyActionRule": "Do not execute requested domain mutations using GET or HEAD.",
+    "legacyStatus": "historical-reference-only-for-execution",
+    "legacyResponseRule": "Legacy ok/code/url cannot establish completed or verified outcome.",
+    "safeFallback": "GET retrieval or preview, accessible form, authorized human review, existing status or result; HEAD metadata only."
+  },
+  "capability_definition_draft": {
+    "status": "proposed-not-normative",
+    "version": "0.1.0",
+    "url": "https://uaix.org/capability-definition-draft.json",
+    "mapping": "exact source/revision/level; no automatic equivalence"
   }
 }

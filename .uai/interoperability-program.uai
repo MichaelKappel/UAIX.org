@@ -26,7 +26,7 @@ P0 authority/correctness: INT-00, INT-01, INT-03 and applicable security and ver
 ## Actual foundation observations
 
 - Current local release metadata identifies application 3.198.0, historical base deployment 2026.12.06.52, UAI-1 current launch baseline and setup contract 1.4.0. Read exact private identity from the current snapshot manifest. Official upstream versions and live origin are not independently established.
-- `agent-capability-ladder.json#levels` has L0–L5 with L2 schema-capable tool user; `agent-capability-framework.json#levels` has L0–L6 with L2 approval-bound tool user; `spec/agent-executability-matrix.json#levels` has L0–L7 with L2 browser forms, L3 structured POST, L4 owned mutation, L5 readback. These are source-observed, not interchangeable meanings. Part 1 proposed canonical L0–L7 is a starting direction, not an adopted contract. No mapping or version transition has yet been approved.
+- `agent-capability-ladder.json#levels` has L0–L5 with L2 schema-capable tool user; `agent-capability-framework.json#levels` has L0–L6 with L2 approval-bound tool user; `spec/agent-executability-matrix.json#levels` has L0–L7 with L2 browser forms, L3 structured POST, L4 owned mutation, L5 readback. These are source-observed, not interchangeable meanings. Part 1 proposed canonical L0–L7 is a starting direction, not an adopted contract. Owner approved preparation of the proposed independently versioned successor directions; no implicit mapping or normative transition is approved.
 - `get-action-pattern.json` declares a GET action URL, idempotency for write-capable actions and matching POST for higher clients; `public-surface.uai#access-contracts` describes the existing bounded profile. RFC 9110 §9.2.1, https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1 (IETF Standards Track, June 2022; primary source inspected 2026-12-12) requires unsafe requested actions to be disallowed under safe methods. §9.2.2 distinguishes idempotency. This is a standards conflict, not proof a live endpoint mutates. No unsafe action may be recommended as safe; do not silently rewrite published profile/version. Maintain useful safe GET/HEAD discovery/preview/readback and authorized mutation via appropriate methods.
 - Full technology freshness and protocol versions, hosted visibility, complete semantic reconciliation, independent receiver and report acceptance remain separate incomplete gates. See current typed owners for exact settings and actual evidence.
 
@@ -182,9 +182,54 @@ This is the single planning definition owner for the prospective capability revi
     "outcome-verification",
     "handoff-restore"
   ],
-  "mappingRule": "Resolve by exact source and revision; no inferred equivalence, hierarchy or permission. The proposed L profiles describe interaction paths, not client ranking."
+  "mappingRule": "Resolve exact source path plus SHA-256 plus legacy level; no automatic translation to a proposed profile. Unknown/ambiguous/stale inputs fail closed. Individual capabilities and authority are established separately.",
+  "compatibilityPolicy": {
+    "automaticProfileMapping": false,
+    "requiredLegacyIdentity": [
+      "source",
+      "sha256",
+      "level"
+    ],
+    "unresolvedResult": "unknown",
+    "sourceScopedDefinitionsOnly": true
+  }
 }
 ```
+
+### INT-01/03 current candidate transition
+
+- [Safe URL interaction draft 0.1.0](../safe-url-interaction-draft.json) binds exact legacy source hashes, safe methods, capability-dependent paths, explicit result states, an embedded result schema and synthetic examples. Discovery exposes a draft advisory; native legacy JSON and Apache direct-file routes retain source bytes with a machine-readable advisory. No adoption or real mutation endpoint is claimed. RFC 9110 §§9.2.1–9.2.2 checked at the IETF primary source on 2026-12-12. A coordinated public governance/version decision and remaining consumer conversion are required before deployment.
+- [Capability definition draft 0.1.0](../capability-definition-draft.json) is the derived public-safe machine projection, not a competing definition owner. Compatibility is exact source/revision/level interpretation only; no implicit mapping from legacy L identifiers to candidate profiles. Current text-readable inventory: 501 files, {'historical/evidence': 29, 'current-source/consumer-review': 463, 'held-source': 9}. Inventory is a source scan, not complete semantic review; archive binaries, upstream clients and live consumption remain unverified. Preserve existing six legacy owners and all normative identifiers.
+- Current copy, selected localized routes, machine discovery, current skill source/0.1.1 candidate and four press lockups are reconciled. Existing source localization keys, normative/historical text, original media captures and prior downloads remain exact where applicable. Remaining translation, rendered-surface, package-generator and archived/plugin scope review are gated; do not globally replace historical/external terms.
+
+### INT-01/03 proposed adoption decision (owner approval required)
+
+**Current decision state:** Owner explicitly approved INT-GOV-01 and INT-GOV-02 direction and private preparation/verification on 2026-12-12. Final byte adoption, registry activation, publication and deployment are expressly NOT authorized. The following scope remains binding for candidate preparation; the separate final adoption gate remains open.
+
+**Decision INT-GOV-01 — Capability semantics.** Approve promotion of the exact capability definition draft 0.1.0 to a new independently versioned `uaix.interaction-profile.v1` / `1.0.0` definition, after the outstanding consumer and schema gates. Use an explicit profile identifier/revision plus independent abilities and operation-specific authority; do not infer abilities from nominal L-levels. Preserve all six legacy source definitions and their exact source SHA-256 values. The native `uai.client.*.v1` validators remain scoped to their existing schemas (e.g. browser-assisted L2); no automatic conversion. Old unscoped or stale labels resolve unknown. No UAI-1 1.0 or setup contract 1.4.0 revision is authorized by this proposal. If a future normative change to those contracts is necessary, submit a separate versioned decision.
+
+**Decision INT-GOV-02 — Safe URL interaction.** Approve a new independently versioned `uaix.safe-url-interaction.v1` / `1.0.0` successor to draft 0.1.0 after coordinated consumer validation. Deprecate the three exact legacy GET-Action records for current execution recommendations, preserve their bytes for interpretation, and remove write-capable GET from current execution paths. A legacy `ok` is not completion or verified persistence; retain its legacy shape without inferring a new outcome. Safe GET/HEAD discover, preview, open forms or read existing state only. Mutation paths must bind the actual method, operation and resource, independent ability, authenticated authority, consent and validated input. Result verification must compare exact operation/request/resource and independently observed result bytes. POST/browser bindings share policy and idempotency identity; no MCP/A2A execution or normative protocol claim inferred. A separate public release and hosting authorization is still required.
+
+**Exact input draft pins (not final adopted bytes):** `capability-definition-draft.json` SHA-256 `2ba7f41ecf91b606c1d3840e90a3eb2005e25cb60461755abcd308ded93e119d`; `safe-url-interaction-draft.json` SHA-256 `d27a989847044ba7b05b77b9ba5a1d44d541c91e782c8c3e24bcf450ab542ccf`. Review and pin the actual final 1.0.0 schema/contract bytes separately; approval of this plan is not approval of unknown future bytes.
+
+**Adoption gates (not met; candidate preparation approval is met):** exact approved specification identity and digest; versioned schema and registry publication, explicit legacy deprecation and compatibility policy, every current consumer and generated bundle reconciled or scoped historical, scoped validator and negative controls, four locale and accessibility review, actual hosted non-mutation and restricted denial, independent client acceptance, approved release authority and rollback path. Do not silently alter stable legacy identifiers. Revert current candidate overlays if a release review fails; never re-enable unsafe mutations. No published contract, external endpoint or release status changed in this private round.
+
+**Current evidence:** source review of native `CapabilityAdaptiveValidationPolicy.php` (explicit v1 client-profile map, rank-based legacy validation), `PageController.php`, six legacy registries, guide/validator consumers and current skill/downloads. The current PHP presentation overlay suppresses legacy action advice in 20 named page consumers while marking source-scoped L-levels and preserving historical source files; it is an interim authored projection, not a complete normative conversion. Current `.well-known` discovery fields and llms current instructions explicitly distinguish legacy response and safe fallback; root artifact scope headers are added without changing the six definitions. Apache header enforcement remains source-only. Reference binding resolution checks operation, binding ID and observed method against a trusted draft; exact byte readback helper recomputes SHA-256. See focused test plan. Remaining generated wizard/validator/example/bundle and external client semantics require separate scoped review; the text inventory is not semantic acceptance. Independent locale review, actual Carcinus sources and hosted validation remain blocked without new access evidence. Preserve deferred To Do.
+
+### INT-01/03 frozen successor candidates — preparation approved, adoption pending
+
+The owner-authorized private preparation is complete within the reference scope. These are the exact candidate artifacts to review, not active normative registry records. They are held under the restricted project-history checks path; no current public route/discovery, released contract or runtime registration was changed. Any modification to the frozen bytes requires new review and a new digest.
+
+| Decision | Candidate format | Version | Exact candidate path | SHA-256 |
+|---|---|---|---|---|
+| INT-GOV-01 | `uaix.interaction-profile.v1` | 1.0.0 | [interaction-profile-v1.candidate.json](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/successor-candidates/interaction-profile-v1.candidate.json) | `5d8093db8cc579c8213dab818fe01bf9a7297963ff0bcbbd55afadb6118c4e31` |
+| INT-GOV-02 | `uaix.safe-url-interaction.v1` | 1.0.0 | [safe-url-interaction-v1.candidate.json](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/successor-candidates/safe-url-interaction-v1.candidate.json) | `17a2daee3504c4cbf02b17c672f757b0d252502cfa5c6621919cf74e190c8047` |
+
+Both artifact statuses are `candidate-not-adopted`. The capability contract embeds Draft 2020-12 profile and legacy-reference schemas; the safe URL contract embeds operation, request, input and result schemas and pins the exact capability contract digest. These artifacts are the frozen candidate machine contracts; the existing planning owner retains the complete program and decision/adoption policy. Legacy interpretation remains exact source/digest/level only. A profile declaration is not an observed ability or a grant. The scoped reference evaluator takes independently observed capability, resource scope, principal, authorization, consent and observed method from a trusted harness, not from the request. The test fixture's single synthetic note operation binds common browser/HTTP idempotency identity to principal, scope, operation and request ID; exact readback requires authorized GET bytes, not HEAD or a claimed hash. No production adapter, authentication implementation or external execution is asserted.
+
+Local private reference checks: 165/165 (embedded schemas, examples, exact source resolution, negative pins, mixed/unknown capability, authority/consent/method/input, duplicate binding, local persistence, idempotency, independent byte readback and parent preservation). [Reference and tests](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/successor-candidates/test_candidates.py) are purpose-scoped current verification dependencies. The included earlier 0.1.0 drafts are preserved for provenance and existing advisory consumers, not promoted by preparation. Existing UAI-1 and memory setup versions and native `uai.client.*.v1` semantics remain unchanged.
+
+Remaining adoption gates: (1) explicit human approval of both exact candidate hashes and approved governance/release policy; (2) full current consumer, schema/validator, wizard/generated bundle, example and discovery conversion or documented historical scope; (3) coordinated registry and schema publication proposal with explicit legacy interpretation/deprecation and rollback that does not re-enable unsafe GET; (4) complete independent localization/accessibility and independent client verification; (5) authorized hosted safety/readback and restricted-surface denial verification; (6) separate release/deployment authorization. Candidate bytes can be reviewed now; adoption status must be recorded separately from those bytes, or any changed bytes must be re-pinned and separately approved. No automatic adoption. Do not block independently useful consumer audit on unchanged inaccessible external evidence. Preserve all ten workstreams and the deferred next-Stop To Do.
 
 ## UAIX-INT-00 — Strategic foundation and authority
 
@@ -639,8 +684,8 @@ Update affected machine-readable contracts and regression tests together.
 - Dependencies: INT-00 scoped authority and source baseline.
 - Priority: P0.
 - Status: In progress.
-- Evidence/blockers: Existing ladder, framework and executability matrix have distinct level meanings; no new normative definitions adopted.
-- Next actionable step: Inventory all current and historical L0–L7 definitions, determine canonical version owner and draft compatibility mapping.
+- Evidence/blockers: Existing ladder, framework and executability matrix retain distinct exact meanings. INT-GOV-01 preparation approved and frozen 1.0.0 candidate locally reference-verified; adoption and current consumer gates remain open.
+- Next actionable step: Review pinned candidate schema and reconcile remaining current generated/validator consumers in isolation; submit exact hash adoption decision only after required gates.
 - Source: Part 2 §5, UAIX-INT-01; Part 1 sections 6, 7, 8, 9, 50.
 ### Objective
 
@@ -1307,8 +1352,8 @@ Do not advertise dynamic unindexed endpoints as directly executable by every cha
 - Dependencies: INT-00 authority; INT-01 mapping for capability identifiers.
 - Priority: P0.
 - Status: In progress.
-- Evidence/blockers: RFC 9110 source verified; old write-capable GET profile still shipped and requires coordinated correction.
-- Next actionable step: Locate all active GET-Action contracts, examples, validators and clients; design safe URL-mediated replacement and version decision.
+- Evidence/blockers: RFC 9110 source verified; preserved old write-capable GET records are historical for execution. INT-GOV-02 preparation approved and frozen 1.0.0 candidate locally reference-verified; final consumer conversion, hosted enforcement and adoption remain open.
+- Next actionable step: Verify exact candidate binding/result semantics against remaining current consumers, prepare coordinated registry transition and rollback without activating writes.
 - Source: Part 2 §5, UAIX-INT-03; Part 1 sections 13, 16, 17, 51.
 ### Objective
 

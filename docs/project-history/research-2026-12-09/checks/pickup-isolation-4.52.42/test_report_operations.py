@@ -32,7 +32,11 @@ for loc in c['locales']:
   box=t.xpath('//*[@data-report-only="'+op+'"]')[0];fields=[f for g in form['forms'][op] for f in g['fields']];actual=box.xpath('.//*[@data-report-field]');ck(box.get('hidden') is None and len(actual)==len(fields) and not box.xpath('.//details|.//*[@name]'),'visible local fields')
   for f,el in zip(fields,actual):
    ck(el.get('data-report-field')==f['id'] and el.tag==f['kind'] and ('required' in el.attrib)==f['required'],'typed required controls')
-   if f['kind']=='select':ck(el.xpath('./option/@value')==['']+[v['id'] for v in f['options']] and len(el.xpath('./option[@data-report-instruction]'))==len(f['options']),'closed choices')
+   if f['kind']=='select':ck(el.xpath('./option/@value')==([] if 'default' in f else [''])+[v['id'] for v in f['options']] and len(el.xpath('./option[@data-report-instruction]'))==len(f['options']),'closed choices')
+  if op==ops[0]:
+   ck(all(el.get('required') is None for el in actual),'creation has no required blanks')
+   ck(all(el.xpath('./option[@selected]/@value')==[f['default']] for f,el in zip(fields,actual) if f['kind']=='select'),'server-selected defaults')
+   ck(all(el.text_content()==f['defaultText'][loc] for f,el in zip(fields,actual) if f['kind']=='textarea'),'localized default objective')
   other=t.xpath('//*[@data-report-only and @data-report-only!="'+op+'"]')[0];ck(other.get('hidden') is not None and not other.xpath('.//*[@data-report-field and not(@disabled)]'),'inactive local fields')
   a={'mode':op,'locale':loc};names=['uaix_get_setup_guidance','uaix_resolve_memory_setup'];out=native(R,[[m,a] for m in names]);
   for m,r in zip(names,out):
