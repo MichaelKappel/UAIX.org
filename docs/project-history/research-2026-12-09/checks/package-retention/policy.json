@@ -1,19 +1,19 @@
 {
   "schema": "uaix.private-purpose-bound-package-retention.v1",
   "owner": ".uai/memory-maintenance.uai#whole-package-retention-gate",
-  "review_parent_sha256": "aa31c508fd74707c5e32c64f7bca5b0bbecbeb7a44deea8b33eeb7de17229dd0",
-  "review_reason": "Owner-authorized report lifecycle, lossless fallback, separate schemas and staged memory patch; preserve previous downloads, held originals and archive ceiling.",
+  "review_parent_sha256": "32c3f34c978636c8227198afd6e35bd793bddb776117d9adabcbea0a20cb5a91",
+  "review_reason": "Owner-authorized default-ready ingestion composer simplification; preserve originals, current evidence, historical downloads and archive ceiling.",
   "approved_archive_max_bytes": 42500000,
   "approved_baseline": {
     "file_count": 3129,
-    "payload_bytes": 116476742,
+    "payload_bytes": 116461926,
     "historical_files": 935,
-    "historical_bytes": 48177924,
-    "historical_sha256": "16c44faba72eb55b9542c788813a4136784e4ffe662fdf6b4e2dce150a6def49",
+    "historical_bytes": 48178427,
+    "historical_sha256": "99dc8002e4fc5d2cd517a7dc9bfd94b67cb1cdc7b517f949063755440e818d9a",
     "historical_classes": {
       "current_dependency": {
         "files": 168,
-        "bytes": 5356098
+        "bytes": 5356601
       },
       "held_source": {
         "files": 34,

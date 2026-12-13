@@ -1,14 +1,10 @@
 {
   "schema": "uaix.private-owner-review.v1",
-  "basis": "Owner-authorized focused report lifecycle and lossless fallback review; exact local scope only, not complete semantic or independent acceptance.",
+  "basis": "Owner-authorized focused default-ready ingestion composer review; exact local changed scope only, not complete semantic or independent acceptance.",
   "locally_reviewed_changed_owners": [
-    ".uai/file-handoff.uai",
-    ".uai/interoperability-program.uai",
-    ".uai/memory-maintenance.uai",
-    ".uai/next-recursive-prompt.uai",
-    ".uai/operations.uai",
-    ".uai/progress.uai",
-    ".uai/test-plan.uai"
+    ".uai/architecture.uai",
+    ".uai/test-plan.uai",
+    ".uai/progress.uai"
   ],
   "owners": {
     "AGENTS.md": "37157e86361d9a3a6dca5ac83963313ddbc0c77d6697fc032557c5076f89b113",
@@ -20,16 +16,16 @@
     ".uai/totem.uai": "f19cdd919e652f9aa6ac2e5ee8febe67e742899c28f3e283d97aa849dd915cef",
     ".uai/taboo.uai": "dea38cd58ad589249b735dd5ff72fda2a691734d5b35c926dbcfb3bc8fd15d4f",
     ".uai/talisman.uai": "6d186c3ba75d210545bea24e0e9fcf29b88926766a86bb18dc26ff0f08d222cc",
-    ".uai/progress.uai": "fa2ad0cf17456823f5d945886465275a54b532e75f897b4f390667a945649163",
+    ".uai/progress.uai": "5eed852783aa25af0e3c6a5c3e346fc694269f5740d59966cf0d634e4cf87bcd",
     ".uai/constraints.uai": "c0db0f06d46cb241be7953362887912d467e32ca865f2b700bddb703c85bb70c",
     ".uai/coding-standards.uai": "002f8e958dd44863bccaf7bb2f1ba87e87f88d26310c908922aa7b2b560036b1",
     ".uai/file-handoff.uai": "a21836ba079315d8df029d749302edc741eb7e1ef3b839f42121accd2c8821f1",
     ".uai/intake-outcome-ledger.uai": "9c000c9e831a8b2c6ced4543f248cec0ebdc5e7926305a184b8d0a65ffc09d69",
-    ".uai/test-plan.uai": "e1c6aa9a59814a60014b5a608ac1e4287c8c205f3f5fe36b5c6deb7717979af0",
+    ".uai/test-plan.uai": "be4604c201dac8a984a57445aed12611debcfa6e190fdab7f90a30c399cd4598",
     ".uai/next-recursive-prompt.uai": "62010a4e963f0f16399dc44c6b05a8dd07e865137a452662bf38b926325a69f0",
     ".uai/index.uai": "a99c5824e58c057866c9d7d519c1523fe1d5f53ec01a6dc8af1cbbb50f9872c2",
     ".uai/system-profile.uai": "b182243eb91a57454ee549f0aaa955c36f49b68336c50d8bad24233cc6f5d9ce",
-    ".uai/architecture.uai": "bc74eefd4b5a2f83958d1ba2f728d8572abe5b51dee7a95169bd223c829652ba",
+    ".uai/architecture.uai": "dd88b95e9522fa6094cef2a027d136969e750822e903af5150fd07e9b8add6df",
     ".uai/context.uai": "d661398b72784c8fd53a98f80d50417c8f1581fb62072bc719e4f8ab12a490f0",
     ".uai/decisions.uai": "dbf14d2faed96d9cf97e54e51facb195976e49c02e2ba53d1644f804597214e3",
     ".uai/deployment-memory-and-test-report.uai": "4b862ead48c77de25940399d796bf54f0b77bfd885f3b73bfa82ef7a26fb609d",
@@ -59,7 +55,7 @@
   "derivatives": {
     ".uai/exports/aiwikis/manifest.json": "5097515c38a054703d8651f6b816f9c50bf8e0590ab8c6ac33a9c55dd08341de",
     ".uai/exports/aiwikis/uaix-launch-baseline-required-files-export.uai": "8198e7cb80b3f167b6f4cd2ed188c1bee44e8d9a0168d01a704a3dfb62905ee4",
-    ".uai/exports/knowledge-graph.json": "ea8ace6bb5bbe9dd084696515d88b83043db26feb180079704ac8c9f6763f647",
+    ".uai/exports/knowledge-graph.json": "afd3c41df71730db3fa44766743504d35042c6da516594dcb7d235bd9bed7ce4",
     ".uai/exports/llms-full.uai": "cf718b45052b90b9bf938da60614b0f29ff862d25ec80fa2b19298990d05e87a",
     ".uai/exports/llms.uai": "cf718b45052b90b9bf938da60614b0f29ff862d25ec80fa2b19298990d05e87a",
     ".uai/exports/manifest-overlay.json": "6a1020dacf3c18e40b6fb16703bea1cfeb9e29859346f5d7b0ae30d5f6322eb0",

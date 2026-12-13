@@ -1,18 +1,18 @@
 {
   "schema": "uaix.private-retention-current-result.v1",
-  "candidate": "4.52.64",
-  "parent_sha256": "aa31c508fd74707c5e32c64f7bca5b0bbecbeb7a44deea8b33eeb7de17229dd0",
-  "scope": "Lossless guidance and report workflow reference, memory-only staging; no release adoption",
+  "candidate": "4.52.65",
+  "parent_sha256": "32c3f34c978636c8227198afd6e35bd793bddb776117d9adabcbea0a20cb5a91",
+  "scope": "Default-ready ingestion composer; local review and attachment identity reconciliation only",
   "before": {
-    "file_count": 3121,
-    "payload_bytes": 115949681,
-    "historical_files": 931,
-    "historical_bytes": 48143690,
-    "historical_sha256": "2547db18fd43a30322338b3121fbe2a3da5d94a4634d998e5f8b22f00259afa8",
+    "file_count": 3129,
+    "payload_bytes": 116476742,
+    "historical_files": 935,
+    "historical_bytes": 48177924,
+    "historical_sha256": "16c44faba72eb55b9542c788813a4136784e4ffe662fdf6b4e2dce150a6def49",
     "historical_classes": {
       "current_dependency": {
-        "files": 164,
-        "bytes": 5321864
+        "files": 168,
+        "bytes": 5356098
       },
       "held_source": {
         "files": 34,
@@ -34,14 +34,14 @@
   },
   "after": {
     "file_count": 3129,
-    "payload_bytes": 116476742,
+    "payload_bytes": 116461926,
     "historical_files": 935,
-    "historical_bytes": 48177924,
-    "historical_sha256": "16c44faba72eb55b9542c788813a4136784e4ffe662fdf6b4e2dce150a6def49",
+    "historical_bytes": 48178427,
+    "historical_sha256": "99dc8002e4fc5d2cd517a7dc9bfd94b67cb1cdc7b517f949063755440e818d9a",
     "historical_classes": {
       "current_dependency": {
         "files": 168,
-        "bytes": 5356098
+        "bytes": 5356601
       },
       "held_source": {
         "files": 34,

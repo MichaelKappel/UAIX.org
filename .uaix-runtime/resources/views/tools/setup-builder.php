@@ -446,7 +446,7 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
         foreach ($reportForm['forms'] as $reportMode=>$groups): $activeReport=$defaultPromptMode===$reportMode; ?>
         <fieldset class="uaix-project-selector uaix-report-form" data-report-only="<?= $attribute($reportMode) ?>" <?= $activeReport?'':'hidden inert' ?>>
             <legend><?= $text(array_column($promptModes,null,'id')[$reportMode]['label']) ?></legend>
-            <p><?= Escaper::html($reportUi($reportMode==='create-report-request'?'intro-create':'intro')) ?></p>
+            <p><?= Escaper::html($reportUi($reportMode==='create-report-request'?'intro-create':'intro-ingest')) ?></p>
             <p class="uaix-report-baseline"><?= Escaper::html($reportUi($reportMode==='create-report-request'?'baseline-create':'baseline-ingest')) ?></p>
             <?php foreach($groups as $group): ?>
             <section class="uaix-report-section"><h3><?= Escaper::html($reportLabel($group['label'])) ?></h3><div class="uaix-report-grid">
@@ -461,8 +461,7 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
             <?php endforeach; ?>
             </div></section>
             <?php endforeach; ?>
-            <?php if($reportMode==='ingest-report-results'): ?><p data-report-source-conflict role="alert" hidden><?= Escaper::html($reportUi('source-conflict')) ?></p><?php endif; ?>
-            <p data-report-incomplete role="status" aria-live="polite" <?= $reportMode==='create-report-request'?'hidden':'' ?>><?= Escaper::html($reportUi('invalid')) ?></p>
+            <p data-report-incomplete role="status" aria-live="polite" hidden><?= Escaper::html($reportUi('invalid')) ?></p>
         </fieldset>
         <?php endforeach; ?>
         <p data-handoff-only <?= ($operation['operationKind']??'')==='session-handoff'?'':'hidden' ?> class="uaix-memory-wizard__hint"><?= $text('Use the attached project handoff or authorized workspace. Recover its existing settings; no new project configuration is needed.') ?></p>

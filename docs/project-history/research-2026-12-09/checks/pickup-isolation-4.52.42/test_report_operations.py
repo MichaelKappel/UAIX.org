@@ -37,6 +37,9 @@ for loc in c['locales']:
    ck(all(el.get('required') is None for el in actual),'creation has no required blanks')
    ck(all(el.xpath('./option[@selected]/@value')==[f['default']] for f,el in zip(fields,actual) if f['kind']=='select'),'server-selected defaults')
    ck(all(el.text_content()==f['defaultText'][loc] for f,el in zip(fields,actual) if f['kind']=='textarea'),'localized default objective')
+  if op==ops[1]:
+   ck(len(actual)==2 and all(el.get('required') is None for el in actual),'ingestion has two optional/default-ready controls')
+   ck(actual[0].xpath('./option[@selected]/@value')==['prepare-patch'] and actual[1].text_content()=='','ingestion safe default')
   if op==ops[0]:
    ck(all(term in p for term in ['Export-safe report formatting (default)','every standalone assignment','fenced text/code blocks','finding-level integration map','explicitly overrides this default','do not rewrite received original reports']),'export-safe report default in actual prompt')
   other=t.xpath('//*[@data-report-only and @data-report-only!="'+op+'"]')[0];ck(other.get('hidden') is not None and not other.xpath('.//*[@data-report-field and not(@disabled)]'),'inactive local fields')
