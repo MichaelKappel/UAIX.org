@@ -1,0 +1,1247 @@
+{
+  "schema": "uaix.local-report-prompt-form.v1",
+  "ui": {
+    "intro": {
+      "en-us": "Required for a tailored report prompt. The generic operation URL remains usable with existing project context; it does not carry these selections. All entries stay in this browser until you copy the prompt.",
+      "es-es": "Requerido para un prompt de informe personalizado. La URL genérica usa el contexto del proyecto y no incluye estos valores. Los datos permanecen en el navegador hasta copiar el prompt.",
+      "fr-fr": "Requis pour un prompt de rapport personnalisé. L’URL générique utilise le contexte du projet sans ces choix. Les données restent dans le navigateur jusqu’à la copie du prompt.",
+      "zh-cn": "生成定制报告提示词所必需。通用操作网址仍可使用现有项目上下文，不包含这些选择。输入仅留在浏览器中，直至复制提示词。"
+    },
+    "select": {
+      "en-us": "Choose…",
+      "es-es": "Elegir…",
+      "fr-fr": "Choisir…",
+      "zh-cn": "请选择…"
+    },
+    "required": {
+      "en-us": "Required",
+      "es-es": "Requerido",
+      "fr-fr": "Requis",
+      "zh-cn": "必填"
+    },
+    "conditional": {
+      "en-us": "Required for selected scope",
+      "es-es": "Requerido según el alcance",
+      "fr-fr": "Requis selon le périmètre",
+      "zh-cn": "所选范围必填"
+    },
+    "invalid": {
+      "en-us": "Complete the required report fields to generate and copy a tailored prompt. The generic URL does not contain them.",
+      "es-es": "Completa los campos requeridos para generar y copiar el prompt. La URL genérica no los contiene.",
+      "fr-fr": "Complétez les champs requis pour générer et copier le prompt. L’URL générique ne les contient pas.",
+      "zh-cn": "填写必填报告字段后才能生成和复制定制提示词。通用网址不包含这些字段。"
+    },
+    "baseline-create": {
+      "en-us": "Every assignment must be standalone and return a full report, exact citations, findings, alternatives, risks, verification criteria and a finding-level knowledge integration map. This prepares prompts, not research execution.",
+      "es-es": "Cada encargo debe ser autónomo y devolver informe completo, citas exactas, hallazgos, alternativas, riesgos, criterios de verificación y mapa de integración. No ejecuta investigación.",
+      "fr-fr": "Chaque mission est autonome et rend un rapport complet, des citations exactes, constats, alternatives, risques, critères de vérification et carte d’intégration. Aucune recherche exécutée.",
+      "zh-cn": "每项任务必须独立可用，并交付完整报告、精确引用、发现、备选方案、风险、验证标准与逐项知识整合映射。仅准备提示词，不执行研究。"
+    },
+    "baseline-ingest": {
+      "en-us": "Every ingestion checks full sources, revisions, finding dispositions, exact evidence links, existing owners, conflicts and rights. No automatic implementation, publication, deletion or migration.",
+      "es-es": "Cada integración verifica fuentes completas, revisiones, disposiciones, enlaces, responsables existentes, conflictos y derechos. Sin implementación, publicación, borrado o migración automáticos.",
+      "fr-fr": "Chaque intégration vérifie sources complètes, versions, dispositions, liens, responsables existants, conflits et droits. Aucune implémentation, publication, suppression ou migration automatique.",
+      "zh-cn": "每次整合均核验完整来源、版本、发现处置、精确证据链接、现有责任记录、冲突及权利。不得自动实施、发布、删除或迁移。"
+    },
+    "generic": {
+      "en-us": "Generic operation URL only — local report choices are not included",
+      "es-es": "Solo URL genérica; no incluye opciones locales",
+      "fr-fr": "URL générique seule — sans les choix locaux",
+      "zh-cn": "仅通用操作网址——不包含本地报告选择"
+    },
+    "tailored": {
+      "en-us": "Tailored report prompt (requires completed selections)",
+      "es-es": "Prompt de informe personalizado (requiere selección)",
+      "fr-fr": "Prompt de rapport personnalisé (choix requis)",
+      "zh-cn": "定制报告提示词（须完成选择）"
+    },
+    "count-conflict": {
+      "en-us": "Enter distinct named workstreams, one per line, matching the selected report count.",
+      "es-es": "Indica áreas distintas, una por línea, que coincidan con la cantidad.",
+      "fr-fr": "Indiquez des axes distincts, un par ligne, correspondant au nombre choisi.",
+      "zh-cn": "每行输入一个不同的工作流，数量须与所选报告数量一致。"
+    },
+    "source-conflict": {
+      "en-us": "All enabled intake requires File Handoff or multiple authorized sources.",
+      "es-es": "Toda la entrada requiere File Handoff o varias fuentes autorizadas.",
+      "fr-fr": "Toutes les entrées nécessitent File Handoff ou plusieurs sources autorisées.",
+      "zh-cn": "所有已启用输入需要 File Handoff 或多个授权来源。"
+    },
+    "generic-preview": {
+      "en-us": "Generic operation prompt — complete selections to generate the tailored prompt",
+      "es-es": "Prompt genérico; completa las selecciones para personalizarlo",
+      "fr-fr": "Prompt générique — complétez les choix pour le personnaliser",
+      "zh-cn": "通用操作提示词——完成选择后生成定制提示词"
+    }
+  },
+  "forms": {
+    "create-report-request": [
+      {
+        "label": {
+          "en-us": "Assignment definition",
+          "es-es": "Definición del encargo",
+          "fr-fr": "Définition de la mission",
+          "zh-cn": "任务定义"
+        },
+        "fields": [
+          {
+            "id": "purpose",
+            "label": {
+              "en-us": "Report purpose",
+              "es-es": "Propósito del informe",
+              "fr-fr": "Finalité du rapport",
+              "zh-cn": "报告目的"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "research",
+                "label": {
+                  "en-us": "Research / discovery",
+                  "es-es": "Investigación",
+                  "fr-fr": "Recherche",
+                  "zh-cn": "研究／探索"
+                },
+                "instruction": "Identify unanswered questions, credible evidence and alternatives."
+              },
+              {
+                "id": "audit",
+                "label": {
+                  "en-us": "Audit / independent review",
+                  "es-es": "Auditoría / revisión independiente",
+                  "fr-fr": "Audit / revue indépendante",
+                  "zh-cn": "审计／独立审查"
+                },
+                "instruction": "Assess stated criteria against evidence; distinguish verified gaps from assumptions."
+              },
+              {
+                "id": "design",
+                "label": {
+                  "en-us": "Architecture / design evaluation",
+                  "es-es": "Evaluación de diseño",
+                  "fr-fr": "Évaluation de conception",
+                  "zh-cn": "架构／设计评估"
+                },
+                "instruction": "Compare design alternatives, constraints, dependencies and acceptance criteria."
+              },
+              {
+                "id": "validation",
+                "label": {
+                  "en-us": "Validation / implementation readiness",
+                  "es-es": "Validación / preparación",
+                  "fr-fr": "Validation / préparation",
+                  "zh-cn": "验证／实施准备"
+                },
+                "instruction": "Specify reproducible verification and unresolved readiness gates; do not implement."
+              }
+            ]
+          },
+          {
+            "id": "objective",
+            "label": {
+              "en-us": "Report objective",
+              "es-es": "Objetivo del informe",
+              "fr-fr": "Objectif du rapport",
+              "zh-cn": "报告目标"
+            },
+            "kind": "textarea",
+            "required": true
+          },
+          {
+            "id": "questions",
+            "label": {
+              "en-us": "Research questions / scope",
+              "es-es": "Preguntas / alcance",
+              "fr-fr": "Questions / périmètre",
+              "zh-cn": "研究问题／范围"
+            },
+            "kind": "textarea",
+            "required": true
+          },
+          {
+            "id": "count",
+            "label": {
+              "en-us": "Number of reports",
+              "es-es": "Número de informes",
+              "fr-fr": "Nombre de rapports",
+              "zh-cn": "报告数量"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "1",
+                "label": {
+                  "en-us": "1",
+                  "es-es": "1",
+                  "fr-fr": "1",
+                  "zh-cn": "1"
+                },
+                "instruction": "Prepare exactly 1 individually usable assignment(s)."
+              },
+              {
+                "id": "2",
+                "label": {
+                  "en-us": "2",
+                  "es-es": "2",
+                  "fr-fr": "2",
+                  "zh-cn": "2"
+                },
+                "instruction": "Prepare exactly 2 individually usable assignment(s)."
+              },
+              {
+                "id": "3",
+                "label": {
+                  "en-us": "3",
+                  "es-es": "3",
+                  "fr-fr": "3",
+                  "zh-cn": "3"
+                },
+                "instruction": "Prepare exactly 3 individually usable assignment(s)."
+              },
+              {
+                "id": "4",
+                "label": {
+                  "en-us": "4",
+                  "es-es": "4",
+                  "fr-fr": "4",
+                  "zh-cn": "4"
+                },
+                "instruction": "Prepare exactly 4 individually usable assignment(s)."
+              },
+              {
+                "id": "5",
+                "label": {
+                  "en-us": "5",
+                  "es-es": "5",
+                  "fr-fr": "5",
+                  "zh-cn": "5"
+                },
+                "instruction": "Prepare exactly 5 individually usable assignment(s)."
+              },
+              {
+                "id": "6",
+                "label": {
+                  "en-us": "6",
+                  "es-es": "6",
+                  "fr-fr": "6",
+                  "zh-cn": "6"
+                },
+                "instruction": "Prepare exactly 6 individually usable assignment(s)."
+              },
+              {
+                "id": "7",
+                "label": {
+                  "en-us": "7",
+                  "es-es": "7",
+                  "fr-fr": "7",
+                  "zh-cn": "7"
+                },
+                "instruction": "Prepare exactly 7 individually usable assignment(s)."
+              },
+              {
+                "id": "8",
+                "label": {
+                  "en-us": "8",
+                  "es-es": "8",
+                  "fr-fr": "8",
+                  "zh-cn": "8"
+                },
+                "instruction": "Prepare exactly 8 individually usable assignment(s)."
+              },
+              {
+                "id": "9",
+                "label": {
+                  "en-us": "9",
+                  "es-es": "9",
+                  "fr-fr": "9",
+                  "zh-cn": "9"
+                },
+                "instruction": "Prepare exactly 9 individually usable assignment(s)."
+              },
+              {
+                "id": "10",
+                "label": {
+                  "en-us": "10",
+                  "es-es": "10",
+                  "fr-fr": "10",
+                  "zh-cn": "10"
+                },
+                "instruction": "Prepare exactly 10 individually usable assignment(s)."
+              },
+              {
+                "id": "11",
+                "label": {
+                  "en-us": "11",
+                  "es-es": "11",
+                  "fr-fr": "11",
+                  "zh-cn": "11"
+                },
+                "instruction": "Prepare exactly 11 individually usable assignment(s)."
+              },
+              {
+                "id": "12",
+                "label": {
+                  "en-us": "12",
+                  "es-es": "12",
+                  "fr-fr": "12",
+                  "zh-cn": "12"
+                },
+                "instruction": "Prepare exactly 12 individually usable assignment(s)."
+              },
+              {
+                "id": "13",
+                "label": {
+                  "en-us": "13",
+                  "es-es": "13",
+                  "fr-fr": "13",
+                  "zh-cn": "13"
+                },
+                "instruction": "Prepare exactly 13 individually usable assignment(s)."
+              },
+              {
+                "id": "14",
+                "label": {
+                  "en-us": "14",
+                  "es-es": "14",
+                  "fr-fr": "14",
+                  "zh-cn": "14"
+                },
+                "instruction": "Prepare exactly 14 individually usable assignment(s)."
+              },
+              {
+                "id": "15",
+                "label": {
+                  "en-us": "15",
+                  "es-es": "15",
+                  "fr-fr": "15",
+                  "zh-cn": "15"
+                },
+                "instruction": "Prepare exactly 15 individually usable assignment(s)."
+              },
+              {
+                "id": "16",
+                "label": {
+                  "en-us": "16",
+                  "es-es": "16",
+                  "fr-fr": "16",
+                  "zh-cn": "16"
+                },
+                "instruction": "Prepare exactly 16 individually usable assignment(s)."
+              },
+              {
+                "id": "17",
+                "label": {
+                  "en-us": "17",
+                  "es-es": "17",
+                  "fr-fr": "17",
+                  "zh-cn": "17"
+                },
+                "instruction": "Prepare exactly 17 individually usable assignment(s)."
+              },
+              {
+                "id": "18",
+                "label": {
+                  "en-us": "18",
+                  "es-es": "18",
+                  "fr-fr": "18",
+                  "zh-cn": "18"
+                },
+                "instruction": "Prepare exactly 18 individually usable assignment(s)."
+              },
+              {
+                "id": "19",
+                "label": {
+                  "en-us": "19",
+                  "es-es": "19",
+                  "fr-fr": "19",
+                  "zh-cn": "19"
+                },
+                "instruction": "Prepare exactly 19 individually usable assignment(s)."
+              },
+              {
+                "id": "20",
+                "label": {
+                  "en-us": "20",
+                  "es-es": "20",
+                  "fr-fr": "20",
+                  "zh-cn": "20"
+                },
+                "instruction": "Prepare exactly 20 individually usable assignment(s)."
+              },
+              {
+                "id": "agent-plan",
+                "label": {
+                  "en-us": "Determine from verified project context",
+                  "es-es": "Determinar según el proyecto verificado",
+                  "fr-fr": "Déterminer selon le projet vérifié",
+                  "zh-cn": "根据已验证的项目确定"
+                },
+                "instruction": "Determine and justify the count from verified scope and dependencies before producing assignments."
+              }
+            ]
+          },
+          {
+            "id": "decomposition",
+            "label": {
+              "en-us": "Workstream strategy",
+              "es-es": "Estrategia de trabajo",
+              "fr-fr": "Stratégie des axes",
+              "zh-cn": "工作流策略"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "complementary",
+                "label": {
+                  "en-us": "Complementary, non-overlapping assignments",
+                  "es-es": "Encargos complementarios",
+                  "fr-fr": "Missions complémentaires",
+                  "zh-cn": "互补且不重叠的任务"
+                },
+                "instruction": "Partition questions by workstream; give shared context, boundaries and later reconciliation."
+              },
+              {
+                "id": "independent",
+                "label": {
+                  "en-us": "Independent review of shared questions",
+                  "es-es": "Revisión independiente de preguntas comunes",
+                  "fr-fr": "Revue indépendante de questions communes",
+                  "zh-cn": "独立评审相同问题"
+                },
+                "instruction": "Give each reviewer the same permitted baseline and questions; compare conclusions later, not by majority vote."
+              },
+              {
+                "id": "named",
+                "label": {
+                  "en-us": "Use named workstreams below",
+                  "es-es": "Usar áreas indicadas abajo",
+                  "fr-fr": "Utiliser les axes ci-dessous",
+                  "zh-cn": "使用下方指定的工作流"
+                },
+                "instruction": "Respect named workstreams, count and overlap boundaries; flag inconsistencies before generating assignments."
+              }
+            ]
+          },
+          {
+            "id": "workstreams",
+            "label": {
+              "en-us": "Named workstreams (one per line)",
+              "es-es": "Áreas (una por línea)",
+              "fr-fr": "Axes (un par ligne)",
+              "zh-cn": "指定工作流（每行一个）"
+            },
+            "kind": "textarea",
+            "required": false,
+            "requiredWhen": {
+              "decomposition": [
+                "named"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "label": {
+          "en-us": "Research and evidence",
+          "es-es": "Investigación y pruebas",
+          "fr-fr": "Recherche et preuves",
+          "zh-cn": "研究与证据"
+        },
+        "fields": [
+          {
+            "id": "audience",
+            "label": {
+              "en-us": "Intended audience",
+              "es-es": "Público destinatario",
+              "fr-fr": "Public visé",
+              "zh-cn": "目标读者"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "technical",
+                "label": {
+                  "en-us": "Technical / implementation team",
+                  "es-es": "Equipo técnico",
+                  "fr-fr": "Équipe technique",
+                  "zh-cn": "技术／实施团队"
+                },
+                "instruction": "Use exact versions, interfaces and testable requirements where applicable."
+              },
+              {
+                "id": "decision",
+                "label": {
+                  "en-us": "Decision makers",
+                  "es-es": "Responsables de decisiones",
+                  "fr-fr": "Décideurs",
+                  "zh-cn": "决策者"
+                },
+                "instruction": "Emphasize decisions, alternatives, costs, risks and evidence; include technical appendix as needed."
+              },
+              {
+                "id": "mixed",
+                "label": {
+                  "en-us": "Mixed technical and decision audience",
+                  "es-es": "Público mixto",
+                  "fr-fr": "Public mixte",
+                  "zh-cn": "混合技术与决策读者"
+                },
+                "instruction": "Provide executive assessment and detailed technical or domain evidence."
+              }
+            ]
+          },
+          {
+            "id": "access",
+            "label": {
+              "en-us": "Research agent access",
+              "es-es": "Acceso del investigador",
+              "fr-fr": "Accès du chercheur",
+              "zh-cn": "研究代理访问权限"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "prompt-only",
+                "label": {
+                  "en-us": "Standalone prompt only — no external inputs",
+                  "es-es": "Solo prompt autónomo; sin fuentes externas",
+                  "fr-fr": "Prompt autonome uniquement — aucune source externe",
+                  "zh-cn": "仅独立提示词——无外部输入"
+                },
+                "instruction": "Assume a fresh recipient with only its exact prompt. Inline permitted facts and reframe all objectives to be achievable without source files, prior chats, private memory, tools or other reports; state unobservable facts as such."
+              },
+              {
+                "id": "provided-only",
+                "label": {
+                  "en-us": "Prompt + explicitly supplied material",
+                  "es-es": "Prompt y material proporcionado explícitamente",
+                  "fr-fr": "Prompt et documents explicitement fournis",
+                  "zh-cn": "提示词及明确提供的材料"
+                },
+                "instruction": "Use only explicitly provided and authorized material. Make every assignment achievable without inaccessible sources; inline permitted context or reframe the question."
+              },
+              {
+                "id": "public-read",
+                "label": {
+                  "en-us": "Provided material + public read-only research",
+                  "es-es": "Material y consulta pública de solo lectura",
+                  "fr-fr": "Documents et recherche publique en lecture seule",
+                  "zh-cn": "提供的材料及公开只读研究"
+                },
+                "instruction": "Public read-only research is allowed only where recipient permissions already permit it; no external writes or private retrieval."
+              },
+              {
+                "id": "authorized-project",
+                "label": {
+                  "en-us": "Existing authorized project sources",
+                  "es-es": "Fuentes autorizadas del proyecto",
+                  "fr-fr": "Sources autorisées du projet",
+                  "zh-cn": "已授权的项目来源"
+                },
+                "instruction": "Use only existing project sources explicitly confirmed accessible to the research recipient and permitted public sources. Never assume the author’s project access transfers, grant credentials or disclose restricted data."
+              }
+            ]
+          },
+          {
+            "id": "recipient-inputs",
+            "label": {
+              "en-us": "Confirmed recipient inputs / access details",
+              "es-es": "Fuentes confirmadas del destinatario",
+              "fr-fr": "Sources confirmées du destinataire",
+              "zh-cn": "已确认的接收者输入／访问详情"
+            },
+            "kind": "textarea",
+            "required": false,
+            "requiredWhen": {
+              "access": [
+                "provided-only",
+                "authorized-project"
+              ]
+            }
+          },
+          {
+            "id": "depth",
+            "label": {
+              "en-us": "Required depth",
+              "es-es": "Profundidad requerida",
+              "fr-fr": "Profondeur requise",
+              "zh-cn": "所需深度"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "focused",
+                "label": {
+                  "en-us": "Focused, bounded investigation",
+                  "es-es": "Investigación acotada",
+                  "fr-fr": "Recherche ciblée",
+                  "zh-cn": "聚焦研究"
+                },
+                "instruction": "Answer bounded questions with complete citations and acceptance criteria."
+              },
+              {
+                "id": "comprehensive",
+                "label": {
+                  "en-us": "Comprehensive analysis",
+                  "es-es": "Análisis integral",
+                  "fr-fr": "Analyse complète",
+                  "zh-cn": "全面分析"
+                },
+                "instruction": "Cover alternatives, dependencies, trade-offs, risks and relevant examples."
+              },
+              {
+                "id": "audit-grade",
+                "label": {
+                  "en-us": "Audit-grade / reproducible",
+                  "es-es": "Auditoría reproducible",
+                  "fr-fr": "Audit reproductible",
+                  "zh-cn": "审计级／可复现"
+                },
+                "instruction": "Require reproducible evidence, negative cases, exact source identity, dates and limitations."
+              }
+            ]
+          },
+          {
+            "id": "evidence",
+            "label": {
+              "en-us": "Evidence and citation standard",
+              "es-es": "Estándar de pruebas y citas",
+              "fr-fr": "Norme de preuves et citations",
+              "zh-cn": "证据与引用标准"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "primary",
+                "label": {
+                  "en-us": "Primary sources and exact citations",
+                  "es-es": "Fuentes primarias y citas exactas",
+                  "fr-fr": "Sources primaires et citations exactes",
+                  "zh-cn": "一手来源及准确引用"
+                },
+                "instruction": "Use authoritative primary evidence where available, exact section links, dates and uncertainty."
+              },
+              {
+                "id": "crosscheck",
+                "label": {
+                  "en-us": "Cross-source corroboration",
+                  "es-es": "Corroboración entre fuentes",
+                  "fr-fr": "Corroboration croisée",
+                  "zh-cn": "交叉来源佐证"
+                },
+                "instruction": "Corroborate material claims with independent sources where possible; disclose disagreements and inaccessible evidence."
+              },
+              {
+                "id": "reproduce",
+                "label": {
+                  "en-us": "Reproducible evidence and tests",
+                  "es-es": "Pruebas reproducibles",
+                  "fr-fr": "Preuves reproductibles",
+                  "zh-cn": "可复现证据与测试"
+                },
+                "instruction": "Supply reproduction steps and observed results or explicitly distinguish unexecuted tests; never fabricate runs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": {
+          "en-us": "Return package",
+          "es-es": "Entrega",
+          "fr-fr": "Livrables",
+          "zh-cn": "交付内容"
+        },
+        "fields": [
+          {
+            "id": "format",
+            "label": {
+              "en-us": "Report format",
+              "es-es": "Formato del informe",
+              "fr-fr": "Format du rapport",
+              "zh-cn": "报告格式"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "markdown",
+                "label": {
+                  "en-us": "Markdown + finding-level map",
+                  "es-es": "Markdown y mapa de hallazgos",
+                  "fr-fr": "Markdown et carte des constats",
+                  "zh-cn": "Markdown 与逐项发现映射"
+                },
+                "instruction": "Return a complete Markdown report with stable headings and a finding-level map."
+              },
+              {
+                "id": "document",
+                "label": {
+                  "en-us": "Document (PDF or Word) + map",
+                  "es-es": "Documento (PDF o Word) y mapa",
+                  "fr-fr": "Document (PDF ou Word) et carte",
+                  "zh-cn": "文档（PDF 或 Word）与映射"
+                },
+                "instruction": "Return a complete document with precise page/section locators and a separately readable finding-level map."
+              },
+              {
+                "id": "agent-native",
+                "label": {
+                  "en-us": "Agent-native readable format + map",
+                  "es-es": "Formato legible del agente y mapa",
+                  "fr-fr": "Format lisible natif et carte",
+                  "zh-cn": "代理原生可读格式与映射"
+                },
+                "instruction": "Use an authorized readable format with stable sections and a finding-level map; state format and limitations."
+              }
+            ]
+          },
+          {
+            "id": "constraints",
+            "label": {
+              "en-us": "Additional project constraints (optional)",
+              "es-es": "Restricciones adicionales (opcional)",
+              "fr-fr": "Contraintes supplémentaires (facultatif)",
+              "zh-cn": "其他项目约束（可选）"
+            },
+            "kind": "textarea",
+            "required": false
+          }
+        ]
+      }
+    ],
+    "ingest-report-results": [
+      {
+        "label": {
+          "en-us": "Report collection",
+          "es-es": "Colección de informes",
+          "fr-fr": "Collection de rapports",
+          "zh-cn": "报告集合"
+        },
+        "fields": [
+          {
+            "id": "scope",
+            "label": {
+              "en-us": "Collection scope",
+              "es-es": "Alcance de la colección",
+              "fr-fr": "Périmètre de la collection",
+              "zh-cn": "集合范围"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "all-intake",
+                "label": {
+                  "en-us": "All applicable enabled intake",
+                  "es-es": "Toda la entrada aplicable",
+                  "fr-fr": "Toutes les entrées applicables",
+                  "zh-cn": "所有适用且已启用的输入"
+                },
+                "instruction": "Enumerate enabled Content, Improvement and misplaced files; preserve out-of-scope inputs."
+              },
+              {
+                "id": "selected",
+                "label": {
+                  "en-us": "Explicit reports / workstreams",
+                  "es-es": "Informes o áreas explícitos",
+                  "fr-fr": "Rapports ou axes explicites",
+                  "zh-cn": "指定报告／工作流"
+                },
+                "instruction": "Review identified inputs and necessary dependencies; report other discovered items without adopting them."
+              },
+              {
+                "id": "changed",
+                "label": {
+                  "en-us": "New or changed since verified review",
+                  "es-es": "Nuevos o modificados",
+                  "fr-fr": "Nouveaux ou modifiés",
+                  "zh-cn": "自已验证审查以来新增或变更"
+                },
+                "instruction": "Compare exact revisions and owner proof; reread changed or unproved sources; unchanged verified inputs are no-op."
+              }
+            ]
+          },
+          {
+            "id": "source",
+            "label": {
+              "en-us": "Report source",
+              "es-es": "Origen de informes",
+              "fr-fr": "Source des rapports",
+              "zh-cn": "报告来源"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "intake",
+                "label": {
+                  "en-us": "Existing enabled File Handoff",
+                  "es-es": "Entrada File Handoff existente",
+                  "fr-fr": "File Handoff existant",
+                  "zh-cn": "现有 File Handoff"
+                },
+                "instruction": "Use actual enabled intake in the authorized project; if disabled or unavailable report blocked."
+              },
+              {
+                "id": "attachments",
+                "label": {
+                  "en-us": "Supplied files / conversation",
+                  "es-es": "Archivos o conversación proporcionados",
+                  "fr-fr": "Fichiers ou conversation fournis",
+                  "zh-cn": "提供的文件／对话"
+                },
+                "instruction": "Read actual supplied material; report missing documents and inaccessible attachments."
+              },
+              {
+                "id": "repository",
+                "label": {
+                  "en-us": "Authorized repository / wiki / provider",
+                  "es-es": "Repositorio, wiki o proveedor autorizado",
+                  "fr-fr": "Dépôt, wiki ou fournisseur autorisé",
+                  "zh-cn": "授权代码库／Wiki／提供方"
+                },
+                "instruction": "Use existing authorized sources only; verify source identity and rights, never grant access."
+              },
+              {
+                "id": "mixed",
+                "label": {
+                  "en-us": "Multiple authorized sources",
+                  "es-es": "Varias fuentes autorizadas",
+                  "fr-fr": "Plusieurs sources autorisées",
+                  "zh-cn": "多个授权来源"
+                },
+                "instruction": "Enumerate each source independently; deduplicate by content identity and disposition."
+              }
+            ]
+          },
+          {
+            "id": "expected-count",
+            "label": {
+              "en-us": "Expected report count",
+              "es-es": "Cantidad esperada",
+              "fr-fr": "Nombre attendu",
+              "zh-cn": "预期报告数量"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "1",
+                "label": {
+                  "en-us": "1",
+                  "es-es": "1",
+                  "fr-fr": "1",
+                  "zh-cn": "1"
+                },
+                "instruction": "Reconcile exactly 1 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "2",
+                "label": {
+                  "en-us": "2",
+                  "es-es": "2",
+                  "fr-fr": "2",
+                  "zh-cn": "2"
+                },
+                "instruction": "Reconcile exactly 2 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "3",
+                "label": {
+                  "en-us": "3",
+                  "es-es": "3",
+                  "fr-fr": "3",
+                  "zh-cn": "3"
+                },
+                "instruction": "Reconcile exactly 3 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "4",
+                "label": {
+                  "en-us": "4",
+                  "es-es": "4",
+                  "fr-fr": "4",
+                  "zh-cn": "4"
+                },
+                "instruction": "Reconcile exactly 4 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "5",
+                "label": {
+                  "en-us": "5",
+                  "es-es": "5",
+                  "fr-fr": "5",
+                  "zh-cn": "5"
+                },
+                "instruction": "Reconcile exactly 5 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "6",
+                "label": {
+                  "en-us": "6",
+                  "es-es": "6",
+                  "fr-fr": "6",
+                  "zh-cn": "6"
+                },
+                "instruction": "Reconcile exactly 6 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "7",
+                "label": {
+                  "en-us": "7",
+                  "es-es": "7",
+                  "fr-fr": "7",
+                  "zh-cn": "7"
+                },
+                "instruction": "Reconcile exactly 7 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "8",
+                "label": {
+                  "en-us": "8",
+                  "es-es": "8",
+                  "fr-fr": "8",
+                  "zh-cn": "8"
+                },
+                "instruction": "Reconcile exactly 8 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "9",
+                "label": {
+                  "en-us": "9",
+                  "es-es": "9",
+                  "fr-fr": "9",
+                  "zh-cn": "9"
+                },
+                "instruction": "Reconcile exactly 9 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "10",
+                "label": {
+                  "en-us": "10",
+                  "es-es": "10",
+                  "fr-fr": "10",
+                  "zh-cn": "10"
+                },
+                "instruction": "Reconcile exactly 10 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "11",
+                "label": {
+                  "en-us": "11",
+                  "es-es": "11",
+                  "fr-fr": "11",
+                  "zh-cn": "11"
+                },
+                "instruction": "Reconcile exactly 11 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "12",
+                "label": {
+                  "en-us": "12",
+                  "es-es": "12",
+                  "fr-fr": "12",
+                  "zh-cn": "12"
+                },
+                "instruction": "Reconcile exactly 12 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "13",
+                "label": {
+                  "en-us": "13",
+                  "es-es": "13",
+                  "fr-fr": "13",
+                  "zh-cn": "13"
+                },
+                "instruction": "Reconcile exactly 13 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "14",
+                "label": {
+                  "en-us": "14",
+                  "es-es": "14",
+                  "fr-fr": "14",
+                  "zh-cn": "14"
+                },
+                "instruction": "Reconcile exactly 14 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "15",
+                "label": {
+                  "en-us": "15",
+                  "es-es": "15",
+                  "fr-fr": "15",
+                  "zh-cn": "15"
+                },
+                "instruction": "Reconcile exactly 15 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "16",
+                "label": {
+                  "en-us": "16",
+                  "es-es": "16",
+                  "fr-fr": "16",
+                  "zh-cn": "16"
+                },
+                "instruction": "Reconcile exactly 16 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "17",
+                "label": {
+                  "en-us": "17",
+                  "es-es": "17",
+                  "fr-fr": "17",
+                  "zh-cn": "17"
+                },
+                "instruction": "Reconcile exactly 17 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "18",
+                "label": {
+                  "en-us": "18",
+                  "es-es": "18",
+                  "fr-fr": "18",
+                  "zh-cn": "18"
+                },
+                "instruction": "Reconcile exactly 18 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "19",
+                "label": {
+                  "en-us": "19",
+                  "es-es": "19",
+                  "fr-fr": "19",
+                  "zh-cn": "19"
+                },
+                "instruction": "Reconcile exactly 19 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "20",
+                "label": {
+                  "en-us": "20",
+                  "es-es": "20",
+                  "fr-fr": "20",
+                  "zh-cn": "20"
+                },
+                "instruction": "Reconcile exactly 20 expected reports against actual sources; report missing, extra and duplicate items."
+              },
+              {
+                "id": "agent-plan",
+                "label": {
+                  "en-us": "Determine from verified project context",
+                  "es-es": "Determinar según el proyecto verificado",
+                  "fr-fr": "Déterminer selon le projet vérifié",
+                  "zh-cn": "根据已验证的项目确定"
+                },
+                "instruction": "Recover expected assignments from actual authorized project evidence; mark unknown counts explicitly."
+              }
+            ]
+          },
+          {
+            "id": "locations",
+            "label": {
+              "en-us": "Report identifiers / locations (local only)",
+              "es-es": "Identificadores o ubicaciones (solo local)",
+              "fr-fr": "Identifiants ou emplacements (local uniquement)",
+              "zh-cn": "报告标识／位置（仅本地）"
+            },
+            "kind": "textarea",
+            "required": false,
+            "requiredWhen": {
+              "scope": [
+                "selected"
+              ],
+              "source": [
+                "repository",
+                "mixed"
+              ]
+            }
+          },
+          {
+            "id": "expected-workstreams",
+            "label": {
+              "en-us": "Expected workstreams / assignments (optional)",
+              "es-es": "Áreas o encargos esperados (opcional)",
+              "fr-fr": "Axes ou missions attendus (facultatif)",
+              "zh-cn": "预期工作流／任务（可选）"
+            },
+            "kind": "textarea",
+            "required": false
+          }
+        ]
+      },
+      {
+        "label": {
+          "en-us": "Review and integration",
+          "es-es": "Revisión e integración",
+          "fr-fr": "Revue et intégration",
+          "zh-cn": "审查与整合"
+        },
+        "fields": [
+          {
+            "id": "action",
+            "label": {
+              "en-us": "Authorized integration boundary",
+              "es-es": "Límite de integración autorizado",
+              "fr-fr": "Limite d’intégration autorisée",
+              "zh-cn": "授权整合边界"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "review-only",
+                "label": {
+                  "en-us": "Review only — no memory writes",
+                  "es-es": "Solo revisión; sin escritura",
+                  "fr-fr": "Revue seule ; aucune écriture",
+                  "zh-cn": "仅审查——不写入记忆"
+                },
+                "instruction": "Return a provisional finding-level reconciliation, proposed current owners and blockers. Do not modify files, memory or settings."
+              },
+              {
+                "id": "integrate-accepted",
+                "label": {
+                  "en-us": "Integrate verified accepted knowledge",
+                  "es-es": "Integrar conocimiento aceptado y verificado",
+                  "fr-fr": "Intégrer les connaissances acceptées et vérifiées",
+                  "zh-cn": "整合已验证且获准的知识"
+                },
+                "instruction": "Within actual owner authorization only, update existing authoritative owners with accepted facts and exact source links; proposals and unverified evidence remain non-authoritative."
+              }
+            ]
+          },
+          {
+            "id": "partial",
+            "label": {
+              "en-us": "Incomplete or conflicting collection",
+              "es-es": "Colección incompleta o conflictiva",
+              "fr-fr": "Collection incomplète ou conflictuelle",
+              "zh-cn": "集合不完整或冲突"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "hold",
+                "label": {
+                  "en-us": "Hold integration until dependencies resolve",
+                  "es-es": "Retener hasta resolver dependencias",
+                  "fr-fr": "Suspendre jusqu’à résolution",
+                  "zh-cn": "依赖解决前暂停整合"
+                },
+                "instruction": "Review available reports but block all writes until selected collection, material conflicts and required dependencies are reconciled."
+              },
+              {
+                "id": "independent",
+                "label": {
+                  "en-us": "Integrate only independent verified findings",
+                  "es-es": "Integrar solo hallazgos independientes verificados",
+                  "fr-fr": "Intégrer seulement les constats indépendants vérifiés",
+                  "zh-cn": "仅整合独立且已验证的发现"
+                },
+                "instruction": "If integration is authorized, integrate independent verified accepted findings only; explicitly block dependent or conflicting findings. Review-only always wins."
+              }
+            ]
+          },
+          {
+            "id": "verification",
+            "label": {
+              "en-us": "Evidence verification scope",
+              "es-es": "Alcance de verificación",
+              "fr-fr": "Périmètre de vérification",
+              "zh-cn": "证据验证范围"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "local",
+                "label": {
+                  "en-us": "Authorized supplied/local evidence only",
+                  "es-es": "Solo pruebas locales autorizadas",
+                  "fr-fr": "Preuves locales autorisées uniquement",
+                  "zh-cn": "仅授权本地证据"
+                },
+                "instruction": "Verify actual source sections and owner readback; mark external checks unresolved where required."
+              },
+              {
+                "id": "external",
+                "label": {
+                  "en-us": "Local + permitted external cross-checks",
+                  "es-es": "Local y comprobaciones externas permitidas",
+                  "fr-fr": "Local et vérifications externes permises",
+                  "zh-cn": "本地及允许的外部交叉核验"
+                },
+                "instruction": "Cross-check material claims against accessible authoritative external evidence where permission permits; record unavailable checks."
+              }
+            ]
+          },
+          {
+            "id": "custody",
+            "label": {
+              "en-us": "Evidence custody",
+              "es-es": "Custodia de pruebas",
+              "fr-fr": "Conservation des preuves",
+              "zh-cn": "证据保管"
+            },
+            "kind": "select",
+            "required": true,
+            "options": [
+              {
+                "id": "preserve",
+                "label": {
+                  "en-us": "Preserve originals; assess rights and custody",
+                  "es-es": "Conservar originales; evaluar derechos",
+                  "fr-fr": "Conserver les originaux ; examiner les droits",
+                  "zh-cn": "保留原件；审查权利与保管"
+                },
+                "instruction": "Preserve originals and existing custody; record rights, sensitivity and retention purpose. No retirement or migration."
+              },
+              {
+                "id": "propose",
+                "label": {
+                  "en-us": "Preserve originals; propose cleanup for approval",
+                  "es-es": "Conservar y proponer limpieza",
+                  "fr-fr": "Conserver et proposer un nettoyage",
+                  "zh-cn": "保留原件；提出清理建议"
+                },
+                "instruction": "Preserve all originals; identify redundant or obsolete material and required authorization/rights/dependency proof. No deletion, migration or publication."
+              }
+            ]
+          },
+          {
+            "id": "decisions",
+            "label": {
+              "en-us": "Known owner decisions / applicability constraints (optional)",
+              "es-es": "Decisiones o restricciones conocidas (opcional)",
+              "fr-fr": "Décisions ou contraintes connues (facultatif)",
+              "zh-cn": "已知所有者决定／适用约束（可选）"
+            },
+            "kind": "textarea",
+            "required": false
+          },
+          {
+            "id": "notes",
+            "label": {
+              "en-us": "Additional review instructions (optional)",
+              "es-es": "Instrucciones adicionales (opcional)",
+              "fr-fr": "Instructions supplémentaires (facultatif)",
+              "zh-cn": "其他审查说明（可选）"
+            },
+            "kind": "textarea",
+            "required": false
+          }
+        ]
+      }
+    ]
+  }
+}

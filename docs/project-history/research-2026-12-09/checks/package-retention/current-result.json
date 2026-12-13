@@ -1,38 +1,9 @@
 {
   "schema": "uaix.private-retention-current-result.v1",
-  "candidate": "4.52.53",
-  "parent_sha256": "fd65f69c553ea47b23bf3e2a57b51976f6e503c1316fef25a6ba08864776fd77",
-  "scope": "Exact owner-authorized protected authority reconciliation; current dependent projections and continuation. No deployment.",
+  "candidate": "4.52.54",
+  "parent_sha256": "70b0ebf1c9ba8d99b24a4968b640b5ff4db9ecd06d6efd1c077ac09a1028b4a1",
+  "scope": "Visible structured report-request and ingestion composer, localized controls, local task contract and regression; current undeployed skill snapshot reconciliation. No deployment.",
   "before": {
-    "file_count": 3102,
-    "payload_bytes": 115942957,
-    "historical_files": 922,
-    "historical_bytes": 48060431,
-    "historical_sha256": "98574c33e7e0e29e504484d2223faf27da4523af54a01cd12a83d0361a6e419f",
-    "historical_classes": {
-      "current_dependency": {
-        "files": 155,
-        "bytes": 5238607
-      },
-      "held_source": {
-        "files": 34,
-        "bytes": 6580902
-      },
-      "historical_manifest": {
-        "files": 50,
-        "bytes": 20964284
-      },
-      "historical_unique_or_dependency_review_pending": {
-        "files": 683,
-        "bytes": 15276638
-      }
-    },
-    "duplicate_groups": 182,
-    "duplicate_extra_copies": 218,
-    "duplicate_extra_bytes": 2988776,
-    "historical_duplicate_extra_bytes": 121780
-  },
-  "after": {
     "file_count": 3102,
     "payload_bytes": 115947268,
     "historical_files": 922,
@@ -61,24 +32,52 @@
     "duplicate_extra_bytes": 2988776,
     "historical_duplicate_extra_bytes": 121780
   },
+  "after": {
+    "file_count": 3104,
+    "payload_bytes": 116011835,
+    "historical_files": 923,
+    "historical_bytes": 48068700,
+    "historical_sha256": "f6e8345da1d2b2bbff32f9139656dbc68d838b7bca3f354b4e13fbda5c3dffda",
+    "historical_classes": {
+      "current_dependency": {
+        "files": 156,
+        "bytes": 5246874
+      },
+      "held_source": {
+        "files": 34,
+        "bytes": 6580904
+      },
+      "historical_manifest": {
+        "files": 50,
+        "bytes": 20964284
+      },
+      "historical_unique_or_dependency_review_pending": {
+        "files": 683,
+        "bytes": 15276638
+      }
+    },
+    "duplicate_groups": 182,
+    "duplicate_extra_copies": 218,
+    "duplicate_extra_bytes": 2988776,
+    "historical_duplicate_extra_bytes": 121780
+  },
   "startup_bytes": {
-    "before": 187977,
-    "after": 188774,
+    "before": 188774,
+    "after": 190997,
     "records": 18
   },
   "actual_preseal_checks": {
-    "owner_proofs": 197,
-    "dispositions": 236,
-    "held_sources": 10,
-    "updated_owner_readbacks": 4,
+    "report_ssr_native_skill": 353,
+    "offline_chromium_scenarios": 16,
     "pickup": 192,
-    "retention": 14,
     "archive_preflight": 21,
     "intake": 8,
-    "review_gate": 17,
     "restore_adapter": 2,
-    "exact_authorized_anchor_and_registry": "pass",
+    "actual_intake_sources": 10,
+    "stale_owner_proofs": 0,
+    "retirement_candidates": 0,
+    "retention_resolved": 166,
     "runtime_identity": "pass"
   },
-  "limits": "Same-session scoped local work; full contextual and rights review, upstream, live origin and independent receiver acceptance remain open. Historical retention locators verified by local gate; original historical source parent unavailable."
+  "limits": "Offline rendered-page browser fixture, not actual navigation or clipboard acceptance; no independent report execution/ingestion, live-origin, accessibility or complete research semantic/rights review; upstream unavailable."
 }

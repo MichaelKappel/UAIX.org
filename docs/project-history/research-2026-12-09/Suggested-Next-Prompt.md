@@ -1,18 +1,18 @@
 **Feature/improvement focus**
 
-Dogfood the corrected private handoff in a genuinely fresh receiving session using separately conveyed sender digests; complete applicable held report review within authorized custody.
+Dogfood Create Report Request(s) and Ingest Report Result(s) with realistic independent research assignments and a bounded receiving-agent review, using the structured report controls and preserved UAI-1 architecture.
 
 **Code/source changes**
 
-- Verify the actual sealed package, both sender pins, the corrected protected anchors and current effective configuration. Record delivered, unread and reconciled paths; do not infer full reading or acceptance from assembly.
-- Preserve all protected bytes, mixed visibility, Loops and AIWikis routing. Review remaining held report sections and rights only within authorized access; do not retire originals or change custody without verified authority.
-- Update an existing current owner only for a demonstrated new defect; do not repeat completed protected reconciliation.
+- Verify both sender pins and actual current settings; preserve protected anchors, visibility, Loops, report originals and AIWikis custody. Select a real project research gap and explicitly confirmed recipient inputs.
+- Generate and review standalone assignment prompts with the selected count, workstream, evidence and deliverable policies. Run assignments only when separately authorized; no inaccessible dependencies or fabricated research.
+- Exercise review-only with a real complete report, then integrate only verified accepted findings if explicitly authorized. Confirm exact source sections, owner readback, conflicts, rights and unresolved dependencies. Correct only demonstrated defects in current owners or composer.
 
 **Automated tests/checks**
 
-- Run Restore, bounded pickup, retired-instruction rejection, retention, identity, intake and continuation parity checks on the received package. Verify eight-operation registry and exact required-scope classification.
-- Verify live guidance, public retrieval and restricted denial, upstream and AIWikis availability independently when access or new evidence exists. Keep actual semantic and independent receiver acceptance separate from mechanical checks.
+- Repeat actual browser interaction and clipboard checks in an authorized browser; test required inputs, all four locales, operation isolation, private data exclusion and accessibility. Compare generic URL and tailored prompt semantics without encoding local choices.
+- Run native report-operation/skill parity, report form regression, Restore, pickup, retention, intake, identity and continuation checks on the sealed package. Separately verify independent recipient completion and ingestion no-write/write boundaries; unavailable external evidence remains blocked.
 
 **Stop condition**
 
-Stop if no material new defect, evidence or exact authorization exists. Do not create a new revision for a healthy repeat, deploy or publish.
+Stop without a new revision if no material defect or authorized report work exists. No deployment, publication, storage migration or retirement of held originals.

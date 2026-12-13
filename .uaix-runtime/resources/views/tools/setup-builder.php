@@ -74,7 +74,7 @@ $updateUiCopy=[
     ],
 ];
 $reportUiCopy=json_decode(<<<'REPORT_UI'
-{"fr-fr":{"Create Report Request(s)":"Créer une ou plusieurs demandes de rapport","Ingest Report Result(s)":"Intégrer un ou plusieurs résultats de rapport","Prepare self-contained independent research or review assignments with finding-level knowledge handoffs.":"Préparer des missions de recherche ou de revue autonomes avec une carte de transfert des connaissances par constat.","Review completed reports and distribute accepted knowledge into existing authoritative memory with verified source links.":"Examiner les rapports achevés et répartir les connaissances acceptées dans les responsables mémoire existants avec des liens sources vérifiés.","Optional local notes — never in the URL":"Notes locales facultatives — jamais dans l’URL","Provide completed reports in your agent’s authorized environment (files, conversation, repository or wiki). No upload to UAIX.":"Fournissez les rapports terminés dans l’environnement autorisé de votre agent (fichiers, conversation, dépôt ou wiki). Aucun téléversement vers UAIX.","Report objective":"Objectif du rapport","Research questions / scope":"Questions / périmètre de recherche","Number of reports":"Nombre de rapports","Known workstreams":"Axes de travail connus","Intended audience":"Public visé","Research agent access limitations":"Limites d’accès du chercheur","Required deliverables":"Livrables requis","Evidence / citation expectations":"Exigences de preuves / citations","Required depth":"Niveau de détail","Additional project constraints":"Contraintes supplémentaires du projet","Expected reports / workstreams":"Rapports / axes attendus","Report collection scope":"Périmètre des rapports","Existing report locations":"Emplacements existants","Known owner decisions":"Décisions connues du propriétaire","Applicability constraints":"Contraintes d’applicabilité","Partial integration preferences":"Préférences d’intégration partielle","Additional review instructions":"Instructions de revue supplémentaires"},"es-es":{"Create Report Request(s)":"Crear solicitudes de informe","Ingest Report Result(s)":"Integrar resultados de informes","Prepare self-contained independent research or review assignments with finding-level knowledge handoffs.":"Preparar encargos autónomos de investigación o revisión con un mapa de transferencia por hallazgo.","Review completed reports and distribute accepted knowledge into existing authoritative memory with verified source links.":"Revisar informes completos y distribuir el conocimiento aceptado entre los responsables de memoria existentes con enlaces verificados.","Optional local notes — never in the URL":"Notas locales opcionales — nunca en la URL","Provide completed reports in your agent’s authorized environment (files, conversation, repository or wiki). No upload to UAIX.":"Proporciona los informes completos en el entorno autorizado de tu agente (archivos, conversación, repositorio o wiki). No se suben a UAIX.","Report objective":"Objetivo del informe","Research questions / scope":"Preguntas / alcance de investigación","Number of reports":"Número de informes","Known workstreams":"Áreas de trabajo conocidas","Intended audience":"Público destinatario","Research agent access limitations":"Límites de acceso del investigador","Required deliverables":"Entregables requeridos","Evidence / citation expectations":"Requisitos de pruebas / citas","Required depth":"Profundidad requerida","Additional project constraints":"Restricciones adicionales del proyecto","Expected reports / workstreams":"Informes / áreas esperados","Report collection scope":"Alcance de los informes","Existing report locations":"Ubicaciones existentes","Known owner decisions":"Decisiones conocidas del propietario","Applicability constraints":"Restricciones de aplicabilidad","Partial integration preferences":"Preferencias de integración parcial","Additional review instructions":"Instrucciones adicionales de revisión"},"zh-cn":{"Create Report Request(s)":"创建报告请求","Ingest Report Result(s)":"接收并整合报告结果","Prepare self-contained independent research or review assignments with finding-level knowledge handoffs.":"准备独立可用的研究或审查任务，并要求逐项知识交接映射。","Review completed reports and distribute accepted knowledge into existing authoritative memory with verified source links.":"审查已完成的报告，将获准知识分配至现有权威记忆记录，并验证来源链接。","Optional local notes — never in the URL":"可选本地备注——绝不进入网址","Provide completed reports in your agent’s authorized environment (files, conversation, repository or wiki). No upload to UAIX.":"请在代理获授权的环境中提供完整报告（文件、对话、代码库或 Wiki）。不要上传至 UAIX。","Report objective":"报告目标","Research questions / scope":"研究问题／范围","Number of reports":"报告数量","Known workstreams":"已知工作流","Intended audience":"目标读者","Research agent access limitations":"研究代理访问限制","Required deliverables":"所需交付物","Evidence / citation expectations":"证据／引用要求","Required depth":"所需深度","Additional project constraints":"其他项目约束","Expected reports / workstreams":"预期报告／工作流","Report collection scope":"报告集合范围","Existing report locations":"现有报告位置","Known owner decisions":"已知所有者决定","Applicability constraints":"适用性约束","Partial integration preferences":"部分整合偏好","Additional review instructions":"其他审查说明"}}
+{"fr-fr":{"Create Report Request(s)":"Créer une ou plusieurs demandes de rapport","Ingest Report Result(s)":"Intégrer un ou plusieurs résultats de rapport","Prepare self-contained independent research or review assignments with finding-level knowledge handoffs.":"Préparer des missions de recherche ou de revue autonomes avec une carte de transfert des connaissances par constat.","Review completed reports and distribute accepted knowledge into existing authoritative memory with verified source links.":"Examiner les rapports achevés et répartir les connaissances acceptées dans les responsables mémoire existants avec des liens sources vérifiés."},"es-es":{"Create Report Request(s)":"Crear solicitudes de informe","Ingest Report Result(s)":"Integrar resultados de informes","Prepare self-contained independent research or review assignments with finding-level knowledge handoffs.":"Preparar encargos autónomos de investigación o revisión con un mapa de transferencia por hallazgo.","Review completed reports and distribute accepted knowledge into existing authoritative memory with verified source links.":"Revisar informes completos y distribuir el conocimiento aceptado entre los responsables de memoria existentes con enlaces verificados."},"zh-cn":{"Create Report Request(s)":"创建报告请求","Ingest Report Result(s)":"接收并整合报告结果","Prepare self-contained independent research or review assignments with finding-level knowledge handoffs.":"准备独立可用的研究或审查任务，并要求逐项知识交接映射。","Review completed reports and distribute accepted knowledge into existing authoritative memory with verified source links.":"审查已完成的报告，将获准知识分配至现有权威记忆记录，并验证来源链接。"}}
 REPORT_UI
 ,true,32,JSON_THROW_ON_ERROR);
 $baseTranslate=$translate;
@@ -436,14 +436,31 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
             <label data-add-project-custom-row hidden><?= $slabel(8) ?><input data-add-project-custom maxlength="240" autocomplete="off" disabled></label>
             <small><?= $text('Your existing project type and settings are preserved.') ?></small>
         </fieldset>
-        <?php foreach (['create-report-request'=>['Report objective','Research questions / scope','Number of reports','Known workstreams','Intended audience','Research agent access limitations','Required deliverables','Evidence / citation expectations','Required depth','Additional project constraints'],'ingest-report-results'=>['Expected reports / workstreams','Report collection scope','Existing report locations','Known owner decisions','Applicability constraints','Partial integration preferences','Additional review instructions']] as $reportMode=>$fields): ?>
-        <fieldset class="uaix-project-selector" data-report-only="<?= $attribute($reportMode) ?>" <?= $defaultPromptMode===$reportMode?'':'hidden inert' ?>>
+        <?php
+        // Local report form choices never enter the public selection or URL.
+        $reportForm = json_decode(file_get_contents(dirname(__DIR__,3).'/config/report-prompt-form.json'), true, 512, JSON_THROW_ON_ERROR);
+        $reportLabel = static fn(array $v): string => $v[$updateUiLocale] ?? $v['en-us'];
+        $reportUi = static fn(string $k): string => $reportLabel($reportForm['ui'][$k]);
+        foreach ($reportForm['forms'] as $reportMode=>$groups): $activeReport=$defaultPromptMode===$reportMode; ?>
+        <fieldset class="uaix-project-selector uaix-report-form" data-report-only="<?= $attribute($reportMode) ?>" <?= $activeReport?'':'hidden inert' ?>>
             <legend><?= $text(array_column($promptModes,null,'id')[$reportMode]['label']) ?></legend>
-            <?php if($reportMode==='ingest-report-results'): ?><p><?= $text('Provide completed reports in your agent’s authorized environment (files, conversation, repository or wiki). No upload to UAIX.') ?></p><?php endif; ?>
-            <details><summary><?= $text('Optional local notes — never in the URL') ?></summary>
-            <?php foreach($fields as $field): ?>
-            <label><?= $text($field) ?><textarea data-report-note="<?= $attribute($field) ?>" rows="2" maxlength="4000" autocomplete="off" <?= $defaultPromptMode===$reportMode?'':'disabled' ?>></textarea></label>
-            <?php endforeach; ?></details>
+            <p><?= Escaper::html($reportUi('intro')) ?></p>
+            <p class="uaix-report-baseline"><?= Escaper::html($reportUi($reportMode==='create-report-request'?'baseline-create':'baseline-ingest')) ?></p>
+            <?php foreach($groups as $group): ?>
+            <section class="uaix-report-section"><h3><?= Escaper::html($reportLabel($group['label'])) ?></h3><div class="uaix-report-grid">
+            <?php foreach($group['fields'] as $field): $conditional=isset($field['requiredWhen']); ?>
+                <label class="<?= $field['kind']==='textarea'?'uaix-report-wide':'' ?>">
+                    <span><?= Escaper::html($reportLabel($field['label'])) ?><?php if($field['required']||$conditional): ?> <small data-report-required-marker <?= $conditional?'hidden':'' ?>><?= Escaper::html($reportUi($conditional?'conditional':'required')) ?></small><?php endif; ?></span>
+                    <?php $fieldAttrs='data-report-field="'.Escaper::attribute($field['id']).'" data-report-label="'.Escaper::attribute($field['label']['en-us']).'"'.($field['required']?' required':'').($conditional?' data-report-required-when="'.Escaper::attribute(Json::encode($field['requiredWhen'])).'"':'').($activeReport?'':' disabled'); ?>
+                    <?php if($field['kind']==='select'): ?>
+                    <select <?= $fieldAttrs ?> autocomplete="off"><option value=""><?= Escaper::html($reportUi('select')) ?></option><?php foreach($field['options'] as $choice): ?><option value="<?= $attribute($choice['id']) ?>" data-report-instruction="<?= $attribute($choice['instruction']) ?>"><?= Escaper::html($reportLabel($choice['label'])) ?></option><?php endforeach; ?></select>
+                    <?php else: ?><textarea <?= $fieldAttrs ?> rows="3" maxlength="4000" autocomplete="off"></textarea><?php endif; ?>
+                </label>
+            <?php endforeach; ?>
+            </div></section>
+            <?php endforeach; ?>
+            <?php if($reportMode==='create-report-request'): ?><p data-report-count-conflict role="alert" hidden><?= Escaper::html($reportUi('count-conflict')) ?></p><?php else: ?><p data-report-source-conflict role="alert" hidden><?= Escaper::html($reportUi('source-conflict')) ?></p><?php endif; ?>
+            <p data-report-incomplete role="status" aria-live="polite"><?= Escaper::html($reportUi('invalid')) ?></p>
         </fieldset>
         <?php endforeach; ?>
         <p data-handoff-only <?= ($operation['operationKind']??'')==='session-handoff'?'':'hidden' ?> class="uaix-memory-wizard__hint"><?= $text('Use the attached project handoff or authorized workspace. Recover its existing settings; no new project configuration is needed.') ?></p>
@@ -453,14 +470,14 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
         <label class="uaix-memory-wizard__setup-url-output">
             <span><?= $text('Agent setup URL') ?></span>
             <input type="url" readonly data-memory-setup-url value="<?= $attribute($public['url']) ?>">
-            <small><?= Escaper::html($flow[2]) ?></small>
+            <small data-nonreport-output <?= ($operation['operationKind']??'')==='report-workflow'?'hidden':'' ?>><?= Escaper::html($flow[2]) ?></small><small data-report-output <?= ($operation['operationKind']??'')==='report-workflow'?'':'hidden' ?>><?= Escaper::html($reportUi('generic')) ?></small>
         </label>
         <div class="uaix-memory-setup-url-builder__actions">
             <button type="button" class="uaix-memory-setup-url-builder__copy" data-memory-copy-setup-url disabled><?= $slabel(31) ?></button>
             <span aria-live="polite" data-memory-setup-url-status></span>
         </div>
         <label class="uaix-memory-setup-url-builder__prompt-output">
-            <span><?= $text('Tailored agent prompt') ?> (<?= $text('optional') ?>)</span>
+            <span data-nonreport-output <?= ($operation['operationKind']??'')==='report-workflow'?'hidden':'' ?>><?= $text('Tailored agent prompt') ?> (<?= $text('optional') ?>)</span><span data-report-tailored-label hidden><?= Escaper::html($reportUi('tailored')) ?></span><span data-report-generic-label <?= ($operation['operationKind']??'')==='report-workflow'?'':'hidden' ?>><?= Escaper::html($reportUi('generic-preview')) ?></span>
             <textarea readonly rows="24" wrap="soft" spellcheck="false" lang="en" data-memory-setup-prompt><?= Escaper::html($serverPrompt) ?></textarea>
         </label>
         <div class="uaix-memory-setup-url-builder__actions">
@@ -473,9 +490,9 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
 </section>
 <p class="uaix-project-type-documentation">deployment 2026.12.06.52</p>
 <script type="application/json" data-agent-url-only-entry><?= json_encode($public,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR) ?></script>
-<link rel="stylesheet" href="/assets/project-types/profile.css?v=2026.12.12.47-update-01">
+<link rel="stylesheet" href="/assets/project-types/profile.css?v=4.52.54-report-01">
 <script src="/assets/project-types/registry.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/catalog-picker.js?v=2026.12.12.47-update-01" defer></script>
 <script src="/assets/project-types/native-interface.js?v=2026.12.12.47-update-01" defer></script>
-<script src="/assets/js/ai-memory-setup-url-builder.js?v=4.52.51-report-01" defer></script>
+<script src="/assets/js/ai-memory-setup-url-builder.js?v=4.52.54-report-01" defer></script>

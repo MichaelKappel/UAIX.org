@@ -1,14 +1,11 @@
 {
   "schema": "uaix.private-owner-review.v1",
-  "basis": "Scoped owner-authorized exact anchor edits, dependent current architecture, operation guidance and proof readback review; unchanged bindings carried forward. No independent semantic acceptance or full intake review.",
+  "basis": "Scoped owner-directed report composer, tests and continuation review; unchanged current owners and guidance bindings carried forward. No independent semantic or full intake acceptance.",
   "locally_reviewed_changed_owners": [
-    ".uai/taboo.uai",
-    ".uai/talisman.uai",
-    ".uai/startup-packet.uai",
-    ".uai/test-plan.uai",
+    ".uai/architecture.uai",
     ".uai/progress.uai",
-    ".uai/next-recursive-prompt.uai",
-    ".uai/architecture.uai"
+    ".uai/test-plan.uai",
+    ".uai/next-recursive-prompt.uai"
   ],
   "owners": {
     "AGENTS.md": "37157e86361d9a3a6dca5ac83963313ddbc0c77d6697fc032557c5076f89b113",
@@ -20,16 +17,16 @@
     ".uai/totem.uai": "34b0fbc3267ece1d3148d39dd5ab1c460e11838997686941c572e557142be0cb",
     ".uai/taboo.uai": "dea38cd58ad589249b735dd5ff72fda2a691734d5b35c926dbcfb3bc8fd15d4f",
     ".uai/talisman.uai": "6d186c3ba75d210545bea24e0e9fcf29b88926766a86bb18dc26ff0f08d222cc",
-    ".uai/progress.uai": "998ab6a934cd01369d209a319ed6857575c7388b63f1d1799f289998c82c25a1",
+    ".uai/progress.uai": "3101a9bdbe219750ac75e18c668f8e948937d02518e900d1e0919b3a48c29122",
     ".uai/constraints.uai": "c0db0f06d46cb241be7953362887912d467e32ca865f2b700bddb703c85bb70c",
     ".uai/coding-standards.uai": "002f8e958dd44863bccaf7bb2f1ba87e87f88d26310c908922aa7b2b560036b1",
     ".uai/file-handoff.uai": "bd50079413f0362504e3c7ed9683fff2e934cfd1a488b866c37c447030e3ffb4",
     ".uai/intake-outcome-ledger.uai": "9c000c9e831a8b2c6ced4543f248cec0ebdc5e7926305a184b8d0a65ffc09d69",
-    ".uai/test-plan.uai": "ac81ce0e9622694247fbec900b86be8cfbbf017927f90359168595deb6ed32be",
-    ".uai/next-recursive-prompt.uai": "1047d3d9d23e3f800560ed955ff9d7f3422b6dd787c4c0d39be10ba683b81d32",
+    ".uai/test-plan.uai": "9c44f95f1a75eeedb4272835037c48a9d80b0fc31c0230efae3029c9d4a0001d",
+    ".uai/next-recursive-prompt.uai": "d511e38dc5b7c9878ee38c86724302cd9345c1148970b46f56e52e26926af8e7",
     ".uai/index.uai": "8f83b6903f96e573fb56745ca05388816e94d2410451eacb98e7ca6f7a6e1b45",
     ".uai/system-profile.uai": "b182243eb91a57454ee549f0aaa955c36f49b68336c50d8bad24233cc6f5d9ce",
-    ".uai/architecture.uai": "dd29596e1953545f404ba363efe6712919cb24b75387ae570ec2e2b5259e66f5",
+    ".uai/architecture.uai": "d62dbb06ef3a18459083dfa2ffe3c1cb6c15692092e5f1bb32362e726711bbcf",
     ".uai/context.uai": "d661398b72784c8fd53a98f80d50417c8f1581fb62072bc719e4f8ab12a490f0",
     ".uai/decisions.uai": "dbf14d2faed96d9cf97e54e51facb195976e49c02e2ba53d1644f804597214e3",
     ".uai/deployment-memory-and-test-report.uai": "4b862ead48c77de25940399d796bf54f0b77bfd885f3b73bfa82ef7a26fb609d",
@@ -58,12 +55,12 @@
   "derivatives": {
     ".uai/exports/aiwikis/manifest.json": "5097515c38a054703d8651f6b816f9c50bf8e0590ab8c6ac33a9c55dd08341de",
     ".uai/exports/aiwikis/uaix-launch-baseline-required-files-export.uai": "8198e7cb80b3f167b6f4cd2ed188c1bee44e8d9a0168d01a704a3dfb62905ee4",
-    ".uai/exports/knowledge-graph.json": "694e3aabc4dd500125dca4b906842481bb93a289ba5e0bb87241dd94e23c3ab8",
+    ".uai/exports/knowledge-graph.json": "a972bdb872a555a7e3f91ad847ace27c539be573e7206f580a4368220880cd4c",
     ".uai/exports/llms-full.uai": "ccf7984e774417d304f4d5b389cb8e24523eb19146ccaf96ff147e23afff6fdf",
     ".uai/exports/llms.uai": "ccf7984e774417d304f4d5b389cb8e24523eb19146ccaf96ff147e23afff6fdf",
     ".uai/exports/manifest-overlay.json": "68fe8c87960243ff4c1f1b2ba64bdd5e8361a20023c6555173fb92d77765339d",
     ".uai/exports/package-model.json": "d1b83b9a376f4824477f22a1adff7b5514a9abac2d19477ef8c91b72f8d90f2c",
-    "docs/project-history/research-2026-12-09/Suggested-Next-Prompt.md": "791a3087482f7e41c9f354d9ceb5b5eefa230531250f5a34a7e0bc6771a8d7f4"
+    "docs/project-history/research-2026-12-09/Suggested-Next-Prompt.md": "865bbc1e4e66a521fcf1810a15cee01a8a339be82977eee7477c668a49d3abbd"
   },
   "operational_guidance": {
     "agent-setup.txt": "39c6dffac297887f9d63c43eacb60345e1f5b654d08cb20268f3a2bbcb649e5e",

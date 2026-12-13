@@ -20,6 +20,7 @@ def render(root,loc,q):
 def values(t):return json.loads(t.xpath('//*[@data-agent-url-only-entry]/text()')[0]),t.xpath('//*[@data-memory-setup-prompt]')[0].text_content()
 php='require $argv[1]."/.uaix-runtime/bootstrap/autoload.php"; $x=new \\Uaix\\Http\\PublicSetup($argv[1]); foreach(json_decode(stream_get_contents(STDIN),true) as $a){try {echo json_encode($x->call($a[0],(object)$a[1])),"\\n";}catch(Throwable $e){echo json_encode(["blocked"=>true]),"\\n";}}'
 def native(root,args):return [json.loads(x) for x in subprocess.check_output(['php','-r',php,str(root)],input=json.dumps(args).encode()).splitlines()]
+form=J(R/'.uaix-runtime/config/report-prompt-form.json')
 fixtures=[]
 for loc in c['locales']:
  for op in ops:
@@ -28,8 +29,11 @@ for loc in c['locales']:
   ck(not set(x)&{'memory','features','projectTypes','requestedChanges','visibility'},'no configuration defaults')
   ck(len(t.xpath('//*[@data-memory-prompt-mode]'))==8 and t.xpath('//*[@data-memory-prompt-mode and @checked]/@data-memory-prompt-mode')==[op],'eight radios and selected')
   ck(p.count(raw.decode().strip())==1 and json.JSONDecoder().raw_decode(p[p.index('{'):])[0]==x,'exact prompt and selection')
-  box=t.xpath('//*[@data-report-only="'+op+'"]')[0];ck(box.get('hidden') is None and len(box.xpath('.//textarea'))==(10 if op==ops[0] else 7) and not box.xpath('.//textarea[@name]'),'local fields')
-  other=t.xpath('//*[@data-report-only and @data-report-only!="'+op+'"]')[0];ck(other.get('hidden') is not None and len(other.xpath('.//textarea[@disabled]'))==(7 if op==ops[0] else 10),'inactive fields')
+  box=t.xpath('//*[@data-report-only="'+op+'"]')[0];fields=[f for g in form['forms'][op] for f in g['fields']];actual=box.xpath('.//*[@data-report-field]');ck(box.get('hidden') is None and len(actual)==len(fields) and not box.xpath('.//details|.//*[@name]'),'visible local fields')
+  for f,el in zip(fields,actual):
+   ck(el.get('data-report-field')==f['id'] and el.tag==f['kind'] and ('required' in el.attrib)==f['required'],'typed required controls')
+   if f['kind']=='select':ck(el.xpath('./option/@value')==['']+[v['id'] for v in f['options']] and len(el.xpath('./option[@data-report-instruction]'))==len(f['options']),'closed choices')
+  other=t.xpath('//*[@data-report-only and @data-report-only!="'+op+'"]')[0];ck(other.get('hidden') is not None and not other.xpath('.//*[@data-report-field and not(@disabled)]'),'inactive local fields')
   a={'mode':op,'locale':loc};names=['uaix_get_setup_guidance','uaix_resolve_memory_setup'];out=native(R,[[m,a] for m in names]);
   for m,r in zip(names,out):
    jsonschema.validate(a,tools[m]['inputSchema']);jsonschema.validate(r,tools[m]['outputSchema']);ck(r['selection']==x and r['steps']==[raw.decode().strip()] and r['executionPerformedByUAIX'] is False and r['acceptsPrivateFiles'] is False,(loc,m,'native parity'))
@@ -38,10 +42,7 @@ for loc in c['locales']:
    y,pr=values(render(R,loc,q+extra));ck(not y['selectionValid'] and y['url'] is None and pr.startswith('STOP:'),(loc,extra))
   ck(native(R,[[m,{**a,'private-note':'synthetic'}] for m in names])==[{'blocked':True}]*2,'private native field rejected')
   if O:ck(s.get(O+'/assets/agent-setup-guidance/'+op+'.txt',timeout=15).content==raw,'actual guide HTTP bytes')
-# Actual generated JS report prompt: selected notes only, identical public object and exact verified guidance.
-source=(R/'assets/js/ai-memory-setup-url-builder.js').read_text();f=source[source.index('    function reportPrompt(url)'):source.index('    function currentUrl()',source.index('    function reportPrompt(url)'))]
-js='''const vm=require('vm'),fs=require('fs'),assert=require('assert');let n=0;let a=JSON.parse(fs.readFileSync(0,'utf8'));for(const v of a.fixtures){const ctx={URL,options:v.options,mode:()=>v.op,operation:()=>v.options.agent_operations.entries.find(e=>e.id===v.op),root:{querySelector:(s)=>{assert(s.includes(v.op));return {querySelectorAll:()=>[{value:'SYNTHETIC_LOCAL_ONLY',dataset:{reportNote:'Local notes'}},{value:'',dataset:{reportNote:'Empty'}}]}}}};vm.createContext(ctx);vm.runInContext(a.f+'\\nresult=reportPrompt('+JSON.stringify(v.selection.url)+')',ctx);const p=ctx.result;assert(p.includes('SYNTHETIC_LOCAL_ONLY'));const j=JSON.parse(p.slice(p.indexOf('{'),p.indexOf('\\n}\\n')+2));assert.deepStrictEqual(j,v.selection);assert(p.includes(v.options.agent_operations.workflows[v.op][0]));assert(!j.url.includes('SYNTHETIC_LOCAL_ONLY'));n+=4;}console.log(n);'''
-count=int(subprocess.check_output(['node','-e',js],input=json.dumps({'fixtures':fixtures,'f':f}).encode()));ck(count==32,'32 JS scope assertions')
+# Hydrated form and generated prompt behavior is exercised separately in test_report_form_browser.py.
 # Tampered/missing report and shared ingestion dependency. No changes to actual root.
 with tempfile.TemporaryDirectory() as td:
  t=Path(td)/'root';shutil.copytree(R,t,copy_function=os.link)
@@ -63,4 +64,4 @@ with tempfile.TemporaryDirectory() as td,zipfile.ZipFile(zpath) as z:
   for op in ops:
    url='https://uaix.org/'+loc+'/tools/ai-memory-setup-url-builder/?operation='+op
    a=json.loads(subprocess.check_output([sys.executable,'-B',str(v),'report-operation',url]));ck(a['operation']==op and not a['configurationChanged'] and a['canonicalSemanticValidation']=='not_run','skill task URL');ck(subprocess.run([sys.executable,'-B',str(v),'report-operation',url+'&loops=1'],capture_output=True).returncode!=0,'skill rejects extra')
-print('PASS',n,'report-operation checks plus',count,'JS function assertions; no independent agent or browser claim')
+print('PASS',n,'report-operation SSR/native/skill checks; no independent agent claim')
