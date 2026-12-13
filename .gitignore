@@ -1,6 +1,8 @@
-# Public-safe typed memory is tracked; these operator/private categories are not new public contributions.
+# Public repository .uai memory and approved reports are tracked; website access is separate (.htaccess).
+# Exclude only designated restricted content and operator/private evidence, not the report collection.
 .uai/private/
-.uai/reports/
+.uai/reports/private/
+.uai/reports/restricted/
 .uai/deployment/
 .uaix-runtime/var/cache/*
 !.uaix-runtime/var/cache/.keep

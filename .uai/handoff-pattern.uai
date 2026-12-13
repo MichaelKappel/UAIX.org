@@ -40,7 +40,7 @@ Generated book work prompts now require root startup and shared context before s
 
 ## Private memory and report access
 
-All setup/Update/Resume/Handoff instructions include default-deny memory and report access, even with no project type selected. Independent report prompts discuss security only as proposed acceptance criteria; never request inaccessible configuration or private files. [Access guide](../docs/project-types/private-memory-access.html).
+All setup/Update/Restore/Handoff instructions preserve owner-approved repository memory and report visibility; default-deny applies to restricted surfaces and unclassified sensitive material, not the entire public memory architecture. UAIX website denies direct memory and report source access while public GitHub pickup remains available. Independent report prompts discuss security only as proposed acceptance criteria; never request inaccessible configuration or private files. [Access guide](../docs/project-types/private-memory-access.html).
 
 ## Role-aware work prompt composition — advisory pilot and proposed extensions
 

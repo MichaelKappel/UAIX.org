@@ -15,13 +15,14 @@ DirectoryIndex index.php
     RewriteEngine On
     RewriteRule ^docs/project-types/project-member-setup\.html$ /en-us/tools/ai-memory-setup-url-builder/?operation=add-agent-type [R=302,L,NE]
     RewriteRule ^docs/project-types/session-handoff-prompts\.html$ /en-us/tools/ai-memory-setup-url-builder/ [R=302,L,NE]
-    # Private project memory: deny before redirects and public-file shortcuts.
+    # Website-only access boundary: public GitHub memory is not served directly by Apache.
+    # Deny .uai directories and standalone .uai files before redirects and public-file shortcuts.
     RewriteRule (^|/)\.uai(?:/|$) - [F,L,NC]
     RewriteRule (^|/)[^/]*\.uai(?:/|$) - [F,L,NC]
     RewriteRule ^agent-file-handoff(?:/|$) - [F,L,NC]
     RewriteRule ^docs/project-history(?:/|$) - [F,L,NC]
 
-    # Private research reports and source index: deny before redirects and public-file shortcuts.
+    # Website-only report and source-index denial; approved GitHub reports remain public.
     RewriteRule ^docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$)) - [F,L,NC]
 
     # These rules must precede the existing-file shortcut. The root-deployable
@@ -138,6 +139,10 @@ AddType application/octet-stream .bin
     Header always set X-Frame-Options "SAMEORIGIN"
     Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
     Header always unset X-Powered-By
+    # Denied responses must never be cached as public, including encoded path variants.
+    Header onsuccess unset Cache-Control "expr=%{REQUEST_STATUS} >= 400"
+    Header always set Cache-Control "private, no-store" "expr=%{REQUEST_STATUS} >= 400"
+    Header always set X-Robots-Tag "noindex, nofollow, noarchive" "expr=%{REQUEST_STATUS} >= 400"
     Header always set Cache-Control "private, no-store" "expr=%{REQUEST_URI} =~ m#(?:^|/)(?:\.uai(?:/|$)|[^/]*\.uai(?:/|$))|^/(?:\.uaix-runtime|app|bootstrap|config|content|data|resources|var)(?:/|$)|^/agent-file-handoff(?:/|$)|^/docs/project-history(?:/|$)|^/docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$))#i"
     Header always set X-Robots-Tag "noindex, nofollow, noarchive" "expr=%{REQUEST_URI} =~ m#(?:^|/)(?:\.uai(?:/|$)|[^/]*\.uai(?:/|$))|^/(?:\.uaix-runtime|app|bootstrap|config|content|data|resources|var)(?:/|$)|^/agent-file-handoff(?:/|$)|^/docs/project-history(?:/|$)|^/docs/project-types/(?:reports(?:/|$)|report-index\.json(?:/|$))#i"
 

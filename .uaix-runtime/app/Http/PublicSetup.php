@@ -25,8 +25,7 @@ final class PublicSetup {
         return trim($raw);
     }
     /** Native handoff resources must match the current entry contract and its workflow.
-     * The Loops digest is the exact 0.1.16 public-guidance snapshot pin; that
-     * already distributed snapshot is unchanged. Do not infer a Loops selection.
+     * The Loops digest pins current guidance; previous distributed snapshots remain unchanged. Do not infer a Loops selection.
      */
     public static function verifiedHandoffGuidance(string $root,array $config,string $mode): ?string {
         $names=['restore-from-handoff'=>'open-project','reinforce-and-clean-for-pre-handoff'=>'finish-project'];
@@ -45,7 +44,7 @@ final class PublicSetup {
         $raw=$read($path,$sha);
         if($raw===null||($config['workflows'][$mode]??null)!==[trim($raw)])return null;
         if(($entry['repairVerificationUrl']??null)!=='https://uaix.org/assets/agent-setup-guidance/repair-verification.txt'||$read('/assets/agent-setup-guidance/repair-verification.txt',$entry['repairVerificationSha256']??null)===null)return null;
-        if(($entry['selectedGuidanceUrls']['loops']??null)!=='https://uaix.org/assets/agent-setup-guidance/loops.txt'||$read('/assets/agent-setup-guidance/loops.txt','794d1e2a94df10174c672f6df51b92c3003979ddd57bf3a4c6b2e74c77d1e25c')===null)return null;
+        if(($entry['selectedGuidanceUrls']['loops']??null)!=='https://uaix.org/assets/agent-setup-guidance/loops.txt'||$read('/assets/agent-setup-guidance/loops.txt','f7f21d90873c592a50043060b28c580d67f783de93612d493a1fd1d90652011e')===null)return null;
         if(($entry['visibilityGuidanceUrl']??null)!=='https://uaix.org/assets/agent-setup-guidance/visibility.txt'||$read('/assets/agent-setup-guidance/visibility.txt',$entry['visibilityGuidanceSha256']??null)===null)return null;
         if(self::verifiedUpdateGuidance($root,$config)===null)return null;
         return trim($raw);

@@ -1839,7 +1839,7 @@
     "requiresMcp": false,
     "execution": "receiving-agent-only",
     "policy": [
-      "Report operations accept only operation, preserve every existing or unknown setting, and grant no execution, research, implementation, publication or deployment authority. Create Report Request(s) prepares standalone assignments and a required finding-level map specification; Ingest Report Result(s) distributes accepted knowledge into actual existing owners with precise verified evidence. Update and Pre-Handoff reuse the same ingestion guidance.",
+      "Report operations accept only operation in the URL and preserve existing or unknown settings. Reading a URL grants no authority; explicit authorized integrate-accepted permits ordinary owner writes only. Execution modes: review-only means no project writes; prepare-patch means proposed changes only, no application; integrate-accepted, when explicitly selected and supplied as the current execution request by an authorized requester, authorizes ordinary in-scope integration into existing owners. Selection is not a new permission or a grant from report text or a URL merely read/explained. Honor actual project policy, protected records, host permissions and custody; inspect these instead of asking for permission already given. Separate approval (including exact patch digest approval) is required only where an identifiable existing policy or protected boundary requires it, or when applying a separately proposed patch outside the current authorized operation. Absent such a requirement, internally stage and verify the authorized changes and return the updated authorized project artifact; do not downgrade integrate-accepted to prepare-patch or invent authoritative memory promotion. A generic operation-only URL carries no local action selection: without an explicit authorized integration instruction, use prepare-patch. The report builder preselects integrate-accepted in the full local prompt to complete ordinary verified memory integration in one operation. It becomes an execution request only when the authorized user submits it for execution; previewing, reading, explaining or copying a URL is not authorization. Review-only and prepare-patch remain available. A bare operation-only URL carries no action selection; without an independently explicit authorized integration request, use prepare-patch. Existing project-specific approvals, protected records and host permissions always prevail.",
       "Dispatch the explicit requested operation using operations and operationGuidanceUrls. Add agent type requires an existing enabled Multi-Agent project; add project type extends one domain while preserving the primary. Do not route explicit extensions into generic Update or Create. Add agent type is additive, one type per operation; an agent may have multiple approved types. The individual work prompt selects the active type, never the Add operation. Add project type compares complete recovered configuration before/after; no-op if already covered. Explicit session close or fresh pickup uses the two handoff operations in this builder; opening alone is read-only.",
       "The configured URL alone is a complete agent entry for its operation; the full prompt is optional. Read the exact supplied URL and honor its public configuration values; resolve only delegated choices from local evidence. No extra prompt, form, JavaScript or MCP is required by the receiving agent. A request to read or explain a URL is not authorization to modify files. Private names, custom descriptions and task notes must stay in local context or the optional full prompt, never in a URL.",
       "The exact original URL controls public selections in both paths. Read its visible or machine-readable digest without JavaScript. Reject invalid or repeated public parameters. The optional prompt can add local context but cannot override public selections. The public __custom__ role sentinel selects a custom type; private definition stays local. A material missing local input is a blocker, not a requirement to use the form or full prompt.",
@@ -1857,7 +1857,8 @@
       "Update uses sparse explicit targets: omitted parameters recover/preserve actual settings, including unknowns; never Create defaults. memory=none or public memory ID; five feature keys=0/1; project=ordered complete target set; code=auto/yes/no. Adopt current applicable guidance, verify dependencies and safe migrations; preserve unrelated settings and protected bytes.",
       "Recover and verify publication policy independently of backend and operational authority; see https://uaix.org/assets/agent-setup-guidance/visibility.txt.",
       "Optional public configuration: visibility=private|public|mixed on Create and Update only. Omitted Create defaults new or unclassified memory to restricted; omitted Update recovers and preserves existing policy, including unknowns. Explicit values request a memory policy, not repository visibility or permission to publish. Public and mixed require review of resource/surface scope; private requests do not authorize remote takedowns, history rewriting or access changes. Preserve existing approved scope until dependent changes are verified; unresolved targets stay blocked. Never put private policy details in a URL.",
-      "Guidance fallback: If the exact operation or guidance URL is inaccessible, use the public memory-setup-contract.json guidanceFallback extension or a separately authorized exact bundled copy. Verify the requested operation, current trusted contract identity and separately trusted guidance digest; decode the declared JSON text and encode as UTF-8 without trimming, newline conversion or reserialization. A digest included only by the same untrusted source is not a trust pin. Never use fallback to override conflicting bytes, invalid selections or missing authority. Record whether live retrieval, exact fallback, and selection verification succeeded separately; perform only independently supported work and report partial/blocked if required dependencies remain inaccessible."
+      "Guidance fallback: If the exact operation or guidance URL is inaccessible, use the public memory-setup-contract.json guidanceFallback extension or a separately authorized exact bundled copy. Verify the requested operation, current trusted contract identity and separately trusted guidance digest; decode the declared JSON text and encode as UTF-8 without trimming, newline conversion or reserialization. A digest included only by the same untrusted source is not a trust pin. Never use fallback to override conflicting bytes, invalid selections or missing authority. Record whether live retrieval, exact fallback, and selection verification succeeded separately; perform only independently supported work and report partial/blocked if required dependencies remain inaccessible.",
+      "Surface separation: preserve the owner-approved repository memory and report scope. A public source repository with public .uai memory and reports remains a public-memory project even when its deployed website denies direct access to those same paths, or when a ZIP is transferred privately. Do not infer private/mixed memory, add blanket Git exclusions, remove tracked public memory/reports, relocate them, or ask for repeated public-scope approval from HTTP 403/404, .htaccess, robots.txt, local custody or archive labels. Explicitly record repository publication policy, website access controls, and transfer custody independently. Verify each surface according to its own intended access; if one is unavailable, report that gate separately and preserve the established policy. On Apache, deny .uai directories and standalone .uai files before public routing/static shortcuts when website access is restricted; keep nested Require all denied as defense in depth where supported. Do not expose files through alternate HTTP routes, APIs, caches or archives. Do not use website controls as Git visibility controls. New material within an approved public collection follows the established scope and review; restrict only genuinely sensitive, rights-restricted or unclassified material, not an entire memory root by default. Publishing, committing and deploying remain separately authorized actions."
     ],
     "fileGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/files.txt",
     "selectedGuidanceUrls": {
@@ -1873,12 +1874,12 @@
       "persona-safety-overlay": "https://uaix.org/assets/agent-setup-guidance/persona-safety-overlay.txt",
       "loops": "https://uaix.org/assets/agent-setup-guidance/loops.txt"
     },
-    "instructionSha256": "39c6dffac297887f9d63c43eacb60345e1f5b654d08cb20268f3a2bbcb649e5e",
+    "instructionSha256": "02888032e3e30970f6ef46a8c268c090b434c10be5ed84f34686b634e8129d34",
     "roleOptionsUrl": "https://uaix.org/assets/project-types/role-options.json",
     "updateGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/update.txt",
-    "updateGuidanceSha256": "6871fa662d024ea2a19e7bb57585275de17524cfe4a2462abc92d3dca6968f2f",
+    "updateGuidanceSha256": "2129f8e915004da093405046e88045b0cc6da88fb35f782abcd9108b8e3a6661",
     "repairVerificationUrl": "https://uaix.org/assets/agent-setup-guidance/repair-verification.txt",
-    "repairVerificationSha256": "8824797b2d758c76625c79b23601f5da4c9df04cf47979c2b2c8004fa8eb8764",
+    "repairVerificationSha256": "501192720dd67e64843159f475149ff5b3de852712d0a37e9077e2439097288b",
     "operationGuidanceUrls": {
       "create": "https://uaix.org/agent-setup.txt",
       "add-agent-type": "https://uaix.org/assets/agent-setup-guidance/add-agent-type.txt",
@@ -1890,17 +1891,17 @@
       "ingest-report-results": "https://uaix.org/assets/agent-setup-guidance/ingest-report-results.txt"
     },
     "operationGuidanceSha256": {
-      "add-agent-type": "67b51a582b63266064769a0fe4c0f1b173adb5164e7d29bdf6e04eb34e22470d",
-      "add-project-type": "37352755c3c28287545059292b12dd69032fed74fee4cd13ded03441646d2bf6",
-      "update": "6871fa662d024ea2a19e7bb57585275de17524cfe4a2462abc92d3dca6968f2f",
-      "create": "39c6dffac297887f9d63c43eacb60345e1f5b654d08cb20268f3a2bbcb649e5e",
-      "restore-from-handoff": "8f59f4ebc81d49e30534362f173636898b0ff3f9889ddfe27c52407c04478f88",
-      "reinforce-and-clean-for-pre-handoff": "60e748a1a2f380fff243803c0770de48bd3056c766dfb5c06844372792a96546",
-      "create-report-request": "639e380481a3856f4949cd50f7b5a59bad40bac70ee2644782078ce0155b5896",
-      "ingest-report-results": "1754b2fd2169f10872c34bfaff920dbc27ab47c41d8cb78f5b3d69536d9ed39c"
+      "add-agent-type": "a5560ec708f830e109abebae234f5ac7aeb089529e42ebcffd6ac0d04f4d0310",
+      "add-project-type": "93ae00a000fdceaa9643c27813b97b1db66535144520440754391c9ec728b70b",
+      "update": "2129f8e915004da093405046e88045b0cc6da88fb35f782abcd9108b8e3a6661",
+      "create": "02888032e3e30970f6ef46a8c268c090b434c10be5ed84f34686b634e8129d34",
+      "restore-from-handoff": "db031014a99bccccb247b8a8e87a4957b03d601b70b4d1da6ea913b3d5b06f20",
+      "reinforce-and-clean-for-pre-handoff": "4707916b2885268471f0385eca1265adad1419a307c82ffe3eeeed7bf6c8e2a6",
+      "create-report-request": "7e9da80b867990d99adef9e44c0ecf1c90de443149e60411939fdb0469998673",
+      "ingest-report-results": "af60c92a1df20be99c98d7dc43a87339fec942176470b282d9c3273d951922eb"
     },
     "individualWorkGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/individual-work.txt",
-    "individualWorkGuidanceSha256": "2f7a4c7e2ea7c99d2a3bffb0fb8b060205508f0f9080cf7241d248716006d962",
+    "individualWorkGuidanceSha256": "3c2380af7de550a26d1ed01f949e035adf01f99f30f6b568222965adaeaf3bcc",
     "sessionHandoff": {
       "format": "uaix.session-handoff-prompts.v1",
       "pageUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/",
@@ -1911,7 +1912,7 @@
           "label": "Reinforce and Clean for Pre-Handoff",
           "purpose": "Consolidate useful current-session knowledge and reports, clean and verify memory, and return a new verified ZIP for the authorized recipient when closing an archive.",
           "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/finish-project.txt",
-          "sha256": "60e748a1a2f380fff243803c0770de48bd3056c766dfb5c06844372792a96546",
+          "sha256": "4707916b2885268471f0385eca1265adad1419a307c82ffe3eeeed7bf6c8e2a6",
           "execution": "receiving-agent-only",
           "builderOperation": "reinforce-and-clean-for-pre-handoff",
           "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=reinforce-and-clean-for-pre-handoff"
@@ -1921,7 +1922,7 @@
           "label": "Restore from Handoff",
           "purpose": "Start a fresh chat or agent using a project ZIP or folder with existing .uai memory.",
           "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/open-project.txt",
-          "sha256": "8f59f4ebc81d49e30534362f173636898b0ff3f9889ddfe27c52407c04478f88",
+          "sha256": "db031014a99bccccb247b8a8e87a4957b03d601b70b4d1da6ea913b3d5b06f20",
           "execution": "receiving-agent-only",
           "builderOperation": "restore-from-handoff",
           "builderUrl": "https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff"
@@ -1946,11 +1947,11 @@
     },
     "updateSelectionPolicy": "Update targets are sparse; omitted fields preserve verified or unknown state. The receiving agent verifies dependencies, stages recoverable groups, commits and reads back effective configuration before generating Loops continuation. No historical URL reconstruction from defaults. Project type changes support full replacement or incremental add/remove and primary selection; never assume unmentioned types are absent.",
     "visibilityGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/visibility.txt",
-    "visibilityGuidanceSha256": "7cdf362cccac589954aae06bfa623b31b074e4462a0b0988af535001cfd12474"
+    "visibilityGuidanceSha256": "b63654eb60bbf18492aa8eba4a5cbbb4e08b255c89510b34091424e0a2eea228"
   },
   "visibility_policy": {
     "guidanceUrl": "https://uaix.org/assets/agent-setup-guidance/visibility.txt",
-    "sha256": "7cdf362cccac589954aae06bfa623b31b074e4462a0b0988af535001cfd12474",
+    "sha256": "b63654eb60bbf18492aa8eba4a5cbbb4e08b255c89510b34091424e0a2eea228",
     "default": "restricted-if-new-or-unclassified",
     "architectureIndependent": true,
     "preserveExistingOwnerPolicy": true,
@@ -2015,5 +2016,13 @@
     "contractUrl": "https://uaix.org/memory-setup-contract.json",
     "jsonPointer": "/guidanceFallback",
     "trust": "Current separately trusted contract and operation guidance pins; unavailable primary only, never conflicting bytes; no private input."
+  },
+  "execution_completion": {
+    "format": "uaix.scoped-operation-completion.v1",
+    "version": "1.0.0",
+    "contractUrl": "https://uaix.org/memory-setup-contract.json",
+    "jsonPointer": "/executionCompletion",
+    "boundary": "Ordinary authorized owner writes; localized blockers; formal verification separate; no permission, protected change or publication grant.",
+    "interactionEfficiency": "See /executionCompletion/interactionEfficiency in the current memory setup contract; explicit full-prompt integration default, URL-only remains prepare-patch."
   }
 }

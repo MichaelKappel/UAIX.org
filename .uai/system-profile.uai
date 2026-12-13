@@ -79,17 +79,17 @@ This section is the authoritative current local configuration owner; historical 
   "canonicalCreateUrl": null,
   "visibility": {
     "project": "public",
-    "memory": "mixed",
-    "authority": "current owner direction; protected Totem public-safe project memory; existing public GitHub repository evidence in docs/project-history",
-    "publicScope": "reviewed project .uai including anchors, startup, reports, decisions, progress and handoff instructions within approved repository scope",
-    "restrictedScope": "credentials, sensitive personal/hosting data, third-party restricted material, unreviewed sensitive evidence, private intake and operator evidence",
+    "memory": "public",
+    "authority": "Explicit owner correction: UAIX is a public project; .uai memory and reports are available on public GitHub for receiving-agent pickup. Direct website access to .uai folders/files must be denied by .htaccess. GitHub repository, sample public memory and report observed in current session.",
+    "publicScope": "Public source repository: ordinary .uai memory, protected anchors, startup, decisions, progress, continuation and approved reports; preserve and extend within owner-approved scope. Do not classify the project as private/mixed solely because of website denial or private transfer.",
+    "restrictedScope": "Actual secrets, credentials, sensitive personal/hosting data, third-party rights-restricted material, unclassified sensitive evidence and specifically designated restricted intake/operator artifacts; not a blanket restriction on .uai or reports.",
     "surfaces": {
-      "github": "existing reviewed public repository scope; review new or changed content before publication",
-      "uaix.org": "existing native website restrictions preserved; no new exposure authorized",
-      "local-handoff": "authorized recipient; transfer scope does not reclassify public files"
+      "github": "public project memory and reports; preserve normal tracked public scope; verified repository metadata and representative reads, not a complete rights audit",
+      "uaix.org": "deny direct .uai directories and standalone .uai files, report source paths and operator paths using root .htaccess and nested denial; public guidance remains accessible",
+      "local-handoff": "complete root-layout ZIP; transfer custody independent of repository visibility"
     },
     "externalPublicationAuthority": false,
-    "status": "owner policy recovered; full per-file review and remote visibility checks outstanding",
+    "status": "owner-confirmed public repository memory; representative GitHub pickup verified; hosted denial and complete per-file rights review remain separate gates",
     "guidance": "https://uaix.org/assets/agent-setup-guidance/visibility.txt"
   }
 }

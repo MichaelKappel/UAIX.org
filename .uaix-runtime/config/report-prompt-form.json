@@ -663,14 +663,14 @@
             "required": false,
             "options": [
               {
-                "id": "prepare-patch",
+                "id": "integrate-accepted",
                 "label": {
-                  "en-us": "Review and prepare verified memory updates",
-                  "es-es": "Revisar y preparar actualizaciones de memoria verificadas",
-                  "fr-fr": "Examiner et préparer les mises à jour de mémoire vérifiées",
-                  "zh-cn": "审查并准备已验证的记忆更新"
+                  "en-us": "Integrate verified knowledge now (update memory)",
+                  "es-es": "Integrar conocimiento verificado ahora (actualizar memoria)",
+                  "fr-fr": "Intégrer les connaissances vérifiées maintenant (mettre à jour la mémoire)",
+                  "zh-cn": "立即整合已验证知识（更新记忆）"
                 },
-                "instruction": "Review the reports and prepare proposed exact-baseline memory-only updates when justified and possible. Do not write active memory, apply a patch or change project files without separate exact authorization. If a patch cannot be prepared, return a provisional finding-level map and blockers."
+                "instruction": "Execute the selected integrate-accepted action as the current authorized task: complete ordinary in-scope integration into existing owners, read back changes and return the updated artifact. No further approval unless actual project policy requires it; no additional permission, protected edit, implementation or publication."
               },
               {
                 "id": "review-only",
@@ -680,20 +680,20 @@
                   "fr-fr": "Revue seule ; aucune écriture",
                   "zh-cn": "仅审查——不写入记忆"
                 },
-                "instruction": "Return a provisional finding-level reconciliation, proposed current owners and blockers. Do not modify files, memory or settings."
+                "instruction": "Review and reconcile findings only; do not modify files, memory or settings."
               },
               {
-                "id": "integrate-accepted",
+                "id": "prepare-patch",
                 "label": {
-                  "en-us": "Integrate verified accepted knowledge",
-                  "es-es": "Integrar conocimiento aceptado y verificado",
-                  "fr-fr": "Intégrer les connaissances acceptées et vérifiées",
-                  "zh-cn": "整合已验证且获准的知识"
+                  "en-us": "Review and prepare verified memory updates",
+                  "es-es": "Revisar y preparar actualizaciones de memoria verificadas",
+                  "fr-fr": "Examiner et préparer les mises à jour de mémoire vérifiées",
+                  "zh-cn": "审查并准备已验证的记忆更新"
                 },
-                "instruction": "Within actual owner authorization only, update existing authoritative owners with accepted facts and exact source links; proposals and unverified evidence remain non-authoritative."
+                "instruction": "Review and prepare a proposed exact-baseline memory-only patch; do not write active memory or apply it. Return the proposed patch or a provisional map with genuine blockers."
               }
             ],
-            "default": "prepare-patch"
+            "default": "integrate-accepted"
           },
           {
             "id": "notes",
