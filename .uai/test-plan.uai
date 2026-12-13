@@ -105,7 +105,7 @@ Verify actual public operation contracts and affected MCP, AG-UI, discovery, ans
 
 ## Portable AI Memory Setup — current integration
 
-Verify actual current six-operation URL, native resolver and guidance parity, local persistence, privacy, protocol and catalog behavior. Real ChatGPT/Codex/independent SDK, semantic package and upstream/production checks are separate. [Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#verification).
+Verify actual current eight-operation URL, native resolver and guidance parity, local persistence, privacy, protocol and catalog behavior. Real ChatGPT/Codex/independent SDK, semantic package and upstream/production checks are separate. [Focused implementation report](../docs/project-types/reports/agent-memory-setup-implementation.html#verification).
 
 ## Setup integration follow-up — 2026.12.06.21
 
@@ -137,7 +137,7 @@ Apply the exact current [constraint owner](constraints.uai#agent-first-setup-ent
 
 ## Intent-specific single-project Setup Builder (2026.12.06.32)
 
-Owner correction: Create uses a single project-type dropdown, no additional type selection. Update never asks for project type or reselects existing memory/behavior/role configuration. Expose optional local change request only; agent recovers exact approved profile, URL, features, roles and code scope, preserves all unrequested choices, validates actual state and applies only authorized changes. Update link is a generic agent entry, not a replacement canonical update URL. Create controls hidden/inert/disabled in Update; hidden values cannot affect the generated Update prompt or link. Role configuration conditional on actual enabled Multi-Agent; Create stays role-neutral until verified. Existing canonical multi-type URLs and resolver remain compatible; cross-domain scope still investigated by the agent. Direct agent entry remains primary. Evidence: .uai/deployment/2026.12.06.32/.
+Verify the [constraint owner](constraints.uai#intent-specific-single-project-setup-builder-2026120632) in native HTTP and actual browser checks; do not duplicate the rule.
 
 ## Repair-first Update
 
@@ -167,7 +167,7 @@ The current private retrieval gate also verifies the entire decoded client and f
 
 ## Current memory operations
 
-Exercise all six operations from the current registry, including invalid/repeated input and exact resolver/URL parity. Test Restore read-only and Reinforce closure without executing continuation; verify no hidden Create defaults or changes to unrequested settings.
+Exercise all eight operations from the current registry, including invalid/repeated input and exact resolver/URL parity. Test Restore read-only and Reinforce closure without executing continuation; verify no hidden Create defaults or changes to unrequested settings.
 
 ## Additive agent-type lifecycle (2026.12.06.39)
 
@@ -199,8 +199,7 @@ Apply the exact current [constraint owner](constraints.uai#wizard-live-preview-a
 
 ## Setup form authority
 
-The setup form is the single human prompt generator for six intents. Each always exposes an independently copyable configured URL (sufficient by itself) and an optional full prompt containing the same URL. No competing generic prompts. New Create defaults to project discovery, active memory only, Loops on; existing operations preserve reviewed configuration. Handoff uses existing project evidence, not Create settings. Private free text stays local or in the optional prompt, never in URLs. [Setup form authority](../docs/project-types/reports/setup-form-authority.html#implementation).
-
+Verify the [constraint owner](constraints.uai#setup-form-authority) in native HTTP and actual browser checks; do not duplicate the rule.
 - URL-only acceptance: compare exact original URL public selections and optional prompt, verify visible/JSON parity, reject ambiguous selectors, test local report/Loops/restore fixtures, and require independent receiving-agent runs before claiming end-to-end execution.
 
 ## License acceptance
@@ -213,7 +212,7 @@ Check all four localized source pages, policy/footer links, exact already-public
 
 ## Unified builder acceptance
 
-Test all six generated URLs in a fresh browser and without JavaScript. Check operation, public fields, prompt URL, private input exclusion, Loops defaults, existing configuration preservation, and all locales. Independent receiving agents remain a separate acceptance gate.
+Test all eight generated URLs in a fresh browser and without JavaScript. Check operation, public fields, prompt URL, private input exclusion, Loops defaults, existing configuration preservation, and all locales. Independent receiving agents remain a separate acceptance gate.
 
 ## Session consolidation acceptance
 
@@ -221,7 +220,7 @@ Review a synthetic conversation containing an accepted correction, preference, v
 
 ### Actual pickup regression cases
 
-The actual .52 archive had a byte-valid stale pickup referencing four operations and .47, an exported read-order mismatch, and missing upstream corpus/intake paths. Verify the local pickup owner against the six-operation registry and actual base revision, align exported mandatory order with the startup packet, distinguish current snapshot versus historical manifest, and verify absent dependencies are reported BLOCKED. Test the human withdrawal boundary: an explicitly excluded attachment never appears in the handoff or becomes authority. Require a literal authoritative setting for Loops before continuation, not a Create default or mere next-prompt file. Compare raw guidance and the single embedded workflow exactly so server rendering does not duplicate changed guidance. Reopen the actual resulting ZIP and compare every payload digest, protected bytes, typed owner links and current manifest. Repeat the same deterministic reconciliation on unchanged input; this is not an autonomous independent-agent no-op test.
+The actual .52 archive had a byte-valid stale pickup referencing four operations and .47, an exported read-order mismatch, and missing upstream corpus/intake paths. Verify the local pickup owner against the eight-operation registry and actual base revision, align exported mandatory order with the startup packet, distinguish current snapshot versus historical manifest, and verify absent dependencies are reported BLOCKED. Test the human withdrawal boundary: an explicitly excluded attachment never appears in the handoff or becomes authority. Require a literal authoritative setting for Loops before continuation, not a Create default or mere next-prompt file. Compare raw guidance and the single embedded workflow exactly so server rendering does not duplicate changed guidance. Reopen the actual resulting ZIP and compare every payload digest, protected bytes, typed owner links and current manifest. Repeat the same deterministic reconciliation on unchanged input; this is not an autonomous independent-agent no-op test.
 
 ## Update configuration regression
 
@@ -303,8 +302,16 @@ Run [local pickup gate](../docs/project-history/research-2026-12-09/checks/purpo
 
 ## Isolated pickup authority and budget gate
 
-Use the [bounded pickup](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/pickup.py) with the trusted projection SHA-256 and capacity. Verify strict JSON, safe paths, exact startup order, all current owner identities, routing and explicit focused selections; separate evidence-only retrieval, no link expansion or partial emission. The current source-bound review must match selected owners and derivatives; rehashing is not review. Test current typed assertions across owners, actual effective configuration and recursive task identity, unresolved/duplicate authority, retired states and matching references, typed/human continuation parity, known retired fragments and the all-or-nothing budget. Run [adversarial tests](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/test_pickup_isolation.py). Contextual prose review and independent receiving-agent tests remain separate. No digest, marker or schema grants execution or proves full semantics.
+Use the [bounded pickup](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/pickup.py) with the trusted projection SHA-256 and capacity. Verify strict JSON, safe paths, exact startup order, all current owner identities, routing and explicit focused selections; separate evidence-only retrieval, no link expansion or partial emission. The current source-bound review must match selected owners and derivatives; rehashing is not review. Test current typed assertions across owners, actual effective configuration and recursive task identity, unresolved/duplicate authority, retired states and matching references, closed continuation inventory and exact typed/human parity (including stale extra copies and root-relative reference checks), known retired fragments and the all-or-nothing budget. Verify the closed operational guidance inventory against the contract and separate review identities, including explicit `--instruction` selection, stale/missing linked guidance, swapped routes, typed conflicts and no implicit expansion. Run [adversarial tests](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/test_pickup_isolation.py). Contextual prose review and independent receiving-agent tests remain separate. No digest, marker or schema grants execution or proves full semantics.
 
 ## Package-wide retention acceptance
 
 Run the [retention gate](../docs/project-history/research-2026-12-09/checks/package-retention/retention.py) and [negative controls](../docs/project-history/research-2026-12-09/checks/package-retention/test_retention.py) before sealing and after extraction. Measure complete handoff bytes, duplicates, historical inventory and pickup capacity; document only the current minimal result. Use the current owner rule in [memory maintenance](memory-maintenance.uai#whole-package-retention-gate). Do not increase the approved baseline without explaining and authorizing the material change.
+
+## Private Restore evidence regression
+
+Run [Restore controls](../docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/test_restore_check.py) before seal (adapter fixtures) and after fresh extraction (actual ZIP and both pins). Test missing, wrong and stale digests, bounded extraction, full and truncated delivery, duplicate or unselected records, missing context capacity and exclusion of evidence-only sources. Compare actual received bodies, not just intended hashes. Verify no automatic semantic or independent acceptance even for byte-complete delivery. Test matching, mismatching and unavailable guidance fetch adapters; mark live origin unverified unless fetched independently. Preserve all intake, protected bytes, settings and prompt parity. No complete semantic, rights or external acceptance claim from these mechanical controls.
+
+## Protected authority reconciliation regression
+
+For the owner-authorized anchor correction, compare exact parent bytes and the two authorized line replacements; verify all other anchor bytes, effective configuration and held originals unchanged. Check eight registry operation IDs and builder URLs, current required-scope vocabulary and normalized retired-instruction rejection. Validate protected digest parity in the current projection, derivative review and private snapshot; preserve historical deployment receipts. Run the existing Restore, pickup, retention, intake and identity gates, with independent semantic and production acceptance separate.

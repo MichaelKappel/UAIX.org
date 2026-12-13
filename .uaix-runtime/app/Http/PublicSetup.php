@@ -21,7 +21,47 @@ final class PublicSetup {
         $raw=@file_get_contents($root.'/assets/agent-setup-guidance/update.txt');
         $entry=$config['agentEntry']??[];$sha=$entry['updateGuidanceSha256']??null;
         if(!is_string($raw)||!is_string($sha)||!preg_match('/^[a-f0-9]{64}$/D',$sha)||!hash_equals($sha,hash('sha256',$raw))||($entry['operationGuidanceSha256']['update']??null)!==$sha||($config['workflows']['update']??null)!==[trim($raw)]||!str_contains($raw,"Contract: uaix.agent-setup-entry.v1 / ".($entry['version']??'')))return null;
+        if(self::verifiedReportGuidance($root,$config,'ingest-report-results')===null)return null;
         return trim($raw);
+    }
+    /** Native handoff resources must match the current entry contract and its workflow.
+     * The Loops digest is the exact 0.1.16 public-guidance snapshot pin; that
+     * already distributed snapshot is unchanged. Do not infer a Loops selection.
+     */
+    public static function verifiedHandoffGuidance(string $root,array $config,string $mode): ?string {
+        $names=['restore-from-handoff'=>'open-project','reinforce-and-clean-for-pre-handoff'=>'finish-project'];
+        if(!isset($names[$mode]))return null;
+        $entry=$config['agentEntry']??[];$name=$names[$mode];$path='/assets/agent-setup-guidance/'.$name.'.txt';$url='https://uaix.org'.$path;
+        if(($entry['format']??null)!=='uaix.agent-setup-entry.v1'||!is_string($entry['version']??null)||($entry['operationGuidanceUrls'][$mode]??null)!==$url)return null;
+        $rows=array_values(array_filter($entry['sessionHandoff']['prompts']??[],static fn($r)=>($r['builderOperation']??null)===$mode));
+        $sha=$entry['operationGuidanceSha256'][$mode]??null;
+        if(count($rows)!==1||($rows[0]['id']??null)!==$name||($rows[0]['guidanceUrl']??null)!==$url||($rows[0]['sha256']??null)!==$sha)return null;
+        $ops=array_values(array_filter($config['operations']??[],static fn($r)=>($r['id']??null)===$mode));
+        if(count($ops)!==1||($ops[0]['guidanceUrl']??null)!==$url||($ops[0]['operationKind']??null)!=='session-handoff')return null;
+        $read=static function(string $path,mixed $sha) use($root): ?string {
+            $raw=@file_get_contents($root.$path);
+            return is_string($raw)&&is_string($sha)&&preg_match('/^[a-f0-9]{64}$/D',$sha)&&hash_equals($sha,hash('sha256',$raw))?$raw:null;
+        };
+        $raw=$read($path,$sha);
+        if($raw===null||($config['workflows'][$mode]??null)!==[trim($raw)])return null;
+        if(($entry['repairVerificationUrl']??null)!=='https://uaix.org/assets/agent-setup-guidance/repair-verification.txt'||$read('/assets/agent-setup-guidance/repair-verification.txt',$entry['repairVerificationSha256']??null)===null)return null;
+        if(($entry['selectedGuidanceUrls']['loops']??null)!=='https://uaix.org/assets/agent-setup-guidance/loops.txt'||$read('/assets/agent-setup-guidance/loops.txt','794d1e2a94df10174c672f6df51b92c3003979ddd57bf3a4c6b2e74c77d1e25c')===null)return null;
+        if(($entry['visibilityGuidanceUrl']??null)!=='https://uaix.org/assets/agent-setup-guidance/visibility.txt'||$read('/assets/agent-setup-guidance/visibility.txt',$entry['visibilityGuidanceSha256']??null)===null)return null;
+        if(self::verifiedUpdateGuidance($root,$config)===null)return null;
+        return trim($raw);
+    }
+    public static function verifiedReportGuidance(string $root,array $config,string $mode): ?string {
+        if(!in_array($mode,['create-report-request','ingest-report-results'],true))return null;
+        $entry=$config['agentEntry']??[];$path='/assets/agent-setup-guidance/'.$mode.'.txt';$url='https://uaix.org'.$path;
+        $rows=array_values(array_filter($config['operations']??[],static fn($r)=>($r['id']??null)===$mode));
+        $raw=@file_get_contents($root.$path);$sha=$entry['operationGuidanceSha256'][$mode]??null;
+        if(count($rows)!==1||($rows[0]['operationKind']??null)!=='report-workflow'||($rows[0]['guidanceUrl']??null)!==$url||($entry['operationGuidanceUrls'][$mode]??null)!==$url||($entry['format']??null)!=='uaix.agent-setup-entry.v1'||!is_string($raw)||!is_string($sha)||!hash_equals($sha,hash('sha256',$raw))||($config['workflows'][$mode]??null)!==[trim($raw)]||!str_contains($raw,'Contract: uaix.agent-setup-entry.v1 / '.($entry['version']??'')))return null;
+        foreach(['repairVerification','visibility'] as $key){$name=$key==='visibility'?'visibility':'repair-verification';$p='/assets/agent-setup-guidance/'.$name.'.txt';if(($entry[$key.'GuidanceUrl']??$entry[$key.'Url']??null)!=='https://uaix.org'.$p)return null;$b=@file_get_contents($root.$p);if(!is_string($b)||hash('sha256',$b)!==($entry[$key.'GuidanceSha256']??$entry[$key.'Sha256']??null))return null;}
+        return trim($raw);
+    }
+    public static function reportSelection(array $config,string $mode,string $locale,bool $available):array {
+        $e=$config['agentEntry'];$url='https://uaix.org/'.$locale.'/tools/ai-memory-setup-url-builder/?operation='.$mode;
+        return ['operation'=>$mode,'locale'=>$locale,'urlOnlySupported'=>$available,'fullPromptOptional'=>true,'guidanceUrl'=>$e['operationGuidanceUrls'][$mode],'invalidParameters'=>[],'selectionValid'=>true,'url'=>$available?$url:null,'privateInputs'=>'Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed.','guidanceStatus'=>$available?'verified':'blocked','guidanceSha256'=>$e['operationGuidanceSha256'][$mode],'contractVersion'=>$e['version'],'guidanceLanguage'=>'en'];
     }
     private function check(array $fields,array $allowed,array $required=[]):void{if(array_diff(array_keys($fields),$allowed)||array_diff($required,array_keys($fields)))throw new \InvalidArgumentException('Only declared public configuration fields are accepted.');}
     private function enum(mixed $value,array $values): string {if(!is_string($value)||!in_array($value,$values,true))throw new \InvalidArgumentException('Invalid public selection.');return $value;}
@@ -36,9 +76,9 @@ final class PublicSetup {
             $manifest=[];foreach($s['files'] as $f){if(strlen($f['content'])!==$f['bytes']||hash('sha256',$f['content'])!==$f['sha256'])throw new \RuntimeException('Bundle file mismatch');$manifest[]=['path'=>$f['path'],'bytes'=>$f['bytes'],'sha256'=>$f['sha256']];}
             return $base+['bundle'=>$b,'shardUrl'=>self::API.'/bundles/'.$id,'shardSha256'=>hash('sha256',$raw),'httpResponseSha256'=>$source['response_sha256'],'files'=>$manifest,'boundary'=>'Optional public reference only; the receiving agent authors project-specific files from selected rules and inspected local evidence. No UAIX-generated project ZIP required. Validate actual local files.'];
         }
-        if($name===self::NAMES[3]){$this->check($a,['mode'],['mode']);$mode=$this->enum($a['mode'],array_keys($this->config['workflows']));if($mode==='update'&&self::verifiedUpdateGuidance($this->root,$this->config)===null)throw new \RuntimeException('Update guidance integrity unavailable');return $base+['mode'=>$mode,'guidanceUrl'=>$this->config['agentEntry']['operationGuidanceUrls'][$mode],'steps'=>$this->config['workflows'][$mode],'validation'=>$this->config['validation'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities']];}
+        if($name===self::NAMES[3]){$this->check($a,['mode','locale'],['mode']);$mode=$this->enum($a['mode'],array_keys($this->config['workflows']));if($mode==='update'&&self::verifiedUpdateGuidance($this->root,$this->config)===null)throw new \RuntimeException('Update guidance integrity unavailable');if(in_array($mode,['restore-from-handoff','reinforce-and-clean-for-pre-handoff'],true)&&self::verifiedHandoffGuidance($this->root,$this->config,$mode)===null)throw new \RuntimeException('Handoff guidance integrity unavailable');if(in_array($mode,['create-report-request','ingest-report-results'],true)){if(self::verifiedReportGuidance($this->root,$this->config,$mode)===null)throw new \RuntimeException('Report guidance integrity unavailable');$locale=$this->enum($a['locale']??'en-us',$this->config['locales']);return $base+['mode'=>$mode,'selection'=>self::reportSelection($this->config,$mode,$locale,true),'steps'=>$this->config['workflows'][$mode],'guidanceUrl'=>$this->config['agentEntry']['operationGuidanceUrls'][$mode],'validation'=>$this->config['validation'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities']];}if(isset($a['locale']))throw new \InvalidArgumentException('Locale only supported for report guidance');return $base+['mode'=>$mode,'guidanceUrl'=>$this->config['agentEntry']['operationGuidanceUrls'][$mode],'steps'=>$this->config['workflows'][$mode],'validation'=>$this->config['validation'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities']];}
         if($name!==self::NAMES[1])throw new \OutOfBoundsException('Unknown setup tool');
-        $mode=$this->enum($a['mode']??null,['create','update']);$this->check($a,array_merge(['mode','memory','visibility','features','projectTypes','codeScope','locale'],$mode==='update'?['projectTypesAdd','projectTypesRemove','primaryProjectType']:[]),['mode']);
+        $mode=$this->enum($a['mode']??null,['create','update','create-report-request','ingest-report-results']);if(in_array($mode,['create-report-request','ingest-report-results'],true)){$this->check($a,['mode','locale'],['mode']);if(self::verifiedReportGuidance($this->root,$this->config,$mode)===null)throw new \RuntimeException('Report guidance integrity unavailable');$locale=$this->enum($a['locale']??'en-us',$this->config['locales']);return $base+['mode'=>$mode,'selection'=>self::reportSelection($this->config,$mode,$locale,true),'steps'=>$this->config['workflows'][$mode],'guidanceUrl'=>$this->config['agentEntry']['operationGuidanceUrls'][$mode],'validation'=>$this->config['validation'],'requiredAgentCapabilities'=>$this->config['requiredAgentCapabilities']];}$this->check($a,array_merge(['mode','memory','visibility','features','projectTypes','codeScope','locale'],$mode==='update'?['projectTypesAdd','projectTypesRemove','primaryProjectType']:[]),['mode']);
         if($mode==='update') return $base+$this->resolveUpdate($a);
         $mems=array_column($this->config['memoryOptions'],null,'id');$memory=$this->enum(array_key_exists('memory',$a)?$a['memory']:'none',array_keys($mems));$m=$mems[$memory];
         $fs=array_column($this->config['features'],null,'id');if(array_key_exists('features',$a)&&!$a['features'] instanceof \stdClass)throw new \InvalidArgumentException('Features must be an object.');$f=get_object_vars($a['features']??(object)[]);$this->check($f,array_keys($fs),[]);

@@ -32,7 +32,7 @@ Talisman governs how a receiving agent handles conflict, no-op, talk-back, and h
 ## No-Optional Rule
 
 - Do not describe UAIX files, startup instructions, package surfaces, or active instruction anchors as optional.
-- Use "Required for ..." or "Not required for ..." and name the exact profile, mode, package type, capability, or boundary.
+- Use "Required for ..." and name the exact profile, mode, package type, capability, or boundary.
 - If a package file does not fit a declared required scope, mark it out of scope for that package.
 
 ## Receiver Rule

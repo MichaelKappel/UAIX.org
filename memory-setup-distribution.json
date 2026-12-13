@@ -1,10 +1,10 @@
 {
   "format": "uaix.memory-setup-distribution.v1",
   "skill": {
-    "url": "https://uaix.org/downloads/uaix-memory-setup-skill-v0.1.16.zip",
-    "sha256": "9707d70f726e8a1525379d3db61bf6e6238d22379619f1123add50cc30a65850",
-    "bytes": 165516,
-    "version": "0.1.16"
+    "url": "https://uaix.org/downloads/uaix-memory-setup-skill-v0.1.17.zip",
+    "sha256": "838ff847d165532afdd8fc0806cb52616f06c87286f8fddfb917ee2c28cb89a8",
+    "bytes": 174955,
+    "version": "0.1.17"
   },
   "plugin": {
     "status": "prepared local review candidate; platform registration and review pending",
@@ -30,7 +30,7 @@
   },
   "agentOwnedSetup": {
     "guide": "https://uaix.org/docs/project-types/agent-memory-setup.html",
-    "skillVersion": "0.1.16",
+    "skillVersion": "0.1.17",
     "projectFileAuthor": "receiving agent",
     "projectZip": "optional; authored by receiving agent from reviewed project files",
     "uaixPrivateFileProcessing": false,
@@ -48,11 +48,11 @@
   },
   "publicGuidanceSnapshot": {
     "release": "2026.12.06.43",
-    "files": 25,
+    "files": 27,
     "includesRepairVerification": true,
-    "snapshotSha256": "5e0afe24cddc6f4ae43ab6627223d8e9db7a73b9a0c64ac7e1cc0c28afb6f8d8",
+    "snapshotSha256": "a96d6cb995014df16ee4579d239c3b7269bc6f233e4406c434f039d39e3d9529",
     "currentProfileVerificationRequired": true,
     "independentAgentExecuted": false,
-    "privateCandidate": "4.52.47"
+    "privateCandidate": "4.52.51"
   }
 }

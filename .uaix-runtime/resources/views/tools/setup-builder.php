@@ -73,8 +73,12 @@ $updateUiCopy=[
         'Private notes are not in the URL. Send them in the agent conversation or copy the optional full prompt.'=>'私密备注不包含在 URL 中。请在代理对话中提供，或复制可选的完整提示。',
     ],
 ];
+$reportUiCopy=json_decode(<<<'REPORT_UI'
+{"fr-fr":{"Create Report Request(s)":"Créer une ou plusieurs demandes de rapport","Ingest Report Result(s)":"Intégrer un ou plusieurs résultats de rapport","Prepare self-contained independent research or review assignments with finding-level knowledge handoffs.":"Préparer des missions de recherche ou de revue autonomes avec une carte de transfert des connaissances par constat.","Review completed reports and distribute accepted knowledge into existing authoritative memory with verified source links.":"Examiner les rapports achevés et répartir les connaissances acceptées dans les responsables mémoire existants avec des liens sources vérifiés.","Optional local notes — never in the URL":"Notes locales facultatives — jamais dans l’URL","Provide completed reports in your agent’s authorized environment (files, conversation, repository or wiki). No upload to UAIX.":"Fournissez les rapports terminés dans l’environnement autorisé de votre agent (fichiers, conversation, dépôt ou wiki). Aucun téléversement vers UAIX.","Report objective":"Objectif du rapport","Research questions / scope":"Questions / périmètre de recherche","Number of reports":"Nombre de rapports","Known workstreams":"Axes de travail connus","Intended audience":"Public visé","Research agent access limitations":"Limites d’accès du chercheur","Required deliverables":"Livrables requis","Evidence / citation expectations":"Exigences de preuves / citations","Required depth":"Niveau de détail","Additional project constraints":"Contraintes supplémentaires du projet","Expected reports / workstreams":"Rapports / axes attendus","Report collection scope":"Périmètre des rapports","Existing report locations":"Emplacements existants","Known owner decisions":"Décisions connues du propriétaire","Applicability constraints":"Contraintes d’applicabilité","Partial integration preferences":"Préférences d’intégration partielle","Additional review instructions":"Instructions de revue supplémentaires"},"es-es":{"Create Report Request(s)":"Crear solicitudes de informe","Ingest Report Result(s)":"Integrar resultados de informes","Prepare self-contained independent research or review assignments with finding-level knowledge handoffs.":"Preparar encargos autónomos de investigación o revisión con un mapa de transferencia por hallazgo.","Review completed reports and distribute accepted knowledge into existing authoritative memory with verified source links.":"Revisar informes completos y distribuir el conocimiento aceptado entre los responsables de memoria existentes con enlaces verificados.","Optional local notes — never in the URL":"Notas locales opcionales — nunca en la URL","Provide completed reports in your agent’s authorized environment (files, conversation, repository or wiki). No upload to UAIX.":"Proporciona los informes completos en el entorno autorizado de tu agente (archivos, conversación, repositorio o wiki). No se suben a UAIX.","Report objective":"Objetivo del informe","Research questions / scope":"Preguntas / alcance de investigación","Number of reports":"Número de informes","Known workstreams":"Áreas de trabajo conocidas","Intended audience":"Público destinatario","Research agent access limitations":"Límites de acceso del investigador","Required deliverables":"Entregables requeridos","Evidence / citation expectations":"Requisitos de pruebas / citas","Required depth":"Profundidad requerida","Additional project constraints":"Restricciones adicionales del proyecto","Expected reports / workstreams":"Informes / áreas esperados","Report collection scope":"Alcance de los informes","Existing report locations":"Ubicaciones existentes","Known owner decisions":"Decisiones conocidas del propietario","Applicability constraints":"Restricciones de aplicabilidad","Partial integration preferences":"Preferencias de integración parcial","Additional review instructions":"Instrucciones adicionales de revisión"},"zh-cn":{"Create Report Request(s)":"创建报告请求","Ingest Report Result(s)":"接收并整合报告结果","Prepare self-contained independent research or review assignments with finding-level knowledge handoffs.":"准备独立可用的研究或审查任务，并要求逐项知识交接映射。","Review completed reports and distribute accepted knowledge into existing authoritative memory with verified source links.":"审查已完成的报告，将获准知识分配至现有权威记忆记录，并验证来源链接。","Optional local notes — never in the URL":"可选本地备注——绝不进入网址","Provide completed reports in your agent’s authorized environment (files, conversation, repository or wiki). No upload to UAIX.":"请在代理获授权的环境中提供完整报告（文件、对话、代码库或 Wiki）。不要上传至 UAIX。","Report objective":"报告目标","Research questions / scope":"研究问题／范围","Number of reports":"报告数量","Known workstreams":"已知工作流","Intended audience":"目标读者","Research agent access limitations":"研究代理访问限制","Required deliverables":"所需交付物","Evidence / citation expectations":"证据／引用要求","Required depth":"所需深度","Additional project constraints":"其他项目约束","Expected reports / workstreams":"预期报告／工作流","Report collection scope":"报告集合范围","Existing report locations":"现有报告位置","Known owner decisions":"已知所有者决定","Applicability constraints":"适用性约束","Partial integration preferences":"部分整合偏好","Additional review instructions":"其他审查说明"}}
+REPORT_UI
+,true,32,JSON_THROW_ON_ERROR);
 $baseTranslate=$translate;
-$translate=static fn(string $source):string => $updateUiCopy[$updateUiLocale][$source]??(string)$baseTranslate($source);
+$translate=static fn(string $source):string => $reportUiCopy[$updateUiLocale][$source]??$updateUiCopy[$updateUiLocale][$source]??(string)$baseTranslate($source);
 $text = static fn (string $source): string => Escaper::html((string) $translate($source));
 $attribute = static fn (mixed $value): string => Escaper::attribute(
     is_scalar($value) ? (string) $value : ''
@@ -91,6 +95,12 @@ $setupOptions['agent_operations'] = ['entries'=>$agentContract['operations'], 'w
 $verifiedUpdate=\Uaix\Http\PublicSetup::verifiedUpdateGuidance(dirname(__DIR__,4),$agentContract);
 $setupOptions['agent_update'] = ['url'=>$agentContract['agentEntry']['updateGuidanceUrl'], 'steps'=>$verifiedUpdate===null?[]:[$verifiedUpdate], 'available'=>$verifiedUpdate!==null, 'sha256'=>$agentContract['agentEntry']['updateGuidanceSha256'], 'contractVersion'=>$agentContract['agentEntry']['version'], 'language'=>'en'];
 if($verifiedUpdate===null)$setupOptions['agent_operations']['workflows']['update']=[];
+$verifiedHandoff=[];
+foreach(['restore-from-handoff','reinforce-and-clean-for-pre-handoff','create-report-request','ingest-report-results'] as $handoffMode){
+    $verifiedHandoff[$handoffMode]=in_array($handoffMode,['create-report-request','ingest-report-results'],true)?\Uaix\Http\PublicSetup::verifiedReportGuidance(dirname(__DIR__,4),$agentContract,$handoffMode):\Uaix\Http\PublicSetup::verifiedHandoffGuidance(dirname(__DIR__,4),$agentContract,$handoffMode);
+    if($verifiedHandoff[$handoffMode]===null)$setupOptions['agent_operations']['workflows'][$handoffMode]=[];
+    $setupOptions['agent_operations']['verification'][$handoffMode]=['available'=>$verifiedHandoff[$handoffMode]!==null,'sha256'=>$agentContract['agentEntry']['operationGuidanceSha256'][$handoffMode]??null,'contractVersion'=>$agentContract['agentEntry']['version'],'language'=>'en'];
+}
 // Add current execution guidance to the Create prompt, not to the visible form.
 foreach ($agentContract['workflows']['create'] as $step) { if (str_starts_with($step, 'Visibility is independent of memory architecture.') || str_starts_with($step, 'Optional public configuration: visibility=')) $setupOptions['prompt_builder']['completion'][] = $step; }
 $promptContract = is_array($setupOptions['prompt_builder'] ?? null)
@@ -166,7 +176,7 @@ if ($defaultPromptMode === 'create') {
 }
 $allKeys=array_merge(['operation','role','project','project-add','project-remove','primary','code','memory','visibility'],array_column($agentContract['features'],'queryParameter'));
 $seen=[]; foreach(explode('&',(string)($_SERVER['QUERY_STRING']??'')) as $pair) { if($pair==='')continue; $key=urldecode(explode('=',$pair,2)[0]); if(in_array($key,$allKeys,true)){if(isset($seen[$key])||!in_array($key,$allowed,true))$public['invalidParameters'][]=$key;$seen[$key]=true;} elseif(in_array(explode('[',$key,2)[0],$allKeys,true))$public['invalidParameters'][]='ambiguous-public-key'; }
-// All six operations use a closed public target vocabulary. Reject aliases, malformed
+// All eight operations use a closed public target vocabulary. Reject aliases, malformed
 // escapes, unknown keys and dropped parameters before they can change operation intent.
 {
     foreach(explode('&',(string)($_SERVER['QUERY_STRING']??'')) as $pair) {
@@ -181,23 +191,25 @@ $candidateUrl=$builderUrl.'?'.http_build_query($query,'','&',PHP_QUERY_RFC3986);
 $public['url']=$public['selectionValid']?$candidateUrl:null;
 if(!$public['selectionValid'])$public['candidateUrl']=$candidateUrl; // review only, never an executable entry
 $public['privateInputs']='Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed.';
-$guidanceBlocked=$defaultPromptMode==='update'&&$verifiedUpdate===null;
-if($defaultPromptMode==='update'){
+$isHandoffGuidance=array_key_exists($defaultPromptMode,$verifiedHandoff);
+$guidanceBlocked=($defaultPromptMode==='update'&&$verifiedUpdate===null)||($isHandoffGuidance&&$verifiedHandoff[$defaultPromptMode]===null);
+if($defaultPromptMode==='update'||$isHandoffGuidance){
     $public['guidanceStatus']=$guidanceBlocked?'blocked':'verified';
-    $public['guidanceSha256']=$agentContract['agentEntry']['updateGuidanceSha256'];
+    $public['guidanceSha256']=$agentContract['agentEntry']['operationGuidanceSha256'][$defaultPromptMode]??null;
     $public['contractVersion']=$agentContract['agentEntry']['version'];
     $public['guidanceLanguage']='en';
     if($guidanceBlocked){$public['urlOnlySupported']=false;$public['url']=null;$public['candidateUrl']=$candidateUrl;}
 }
+if(($operation['operationKind']??'')==='report-workflow'&&$public['selectionValid']&&!$guidanceBlocked)$public=\Uaix\Http\PublicSetup::reportSelection($agentContract,$defaultPromptMode,$tag,true);
 $guidancePath=parse_url($operation['guidanceUrl'],PHP_URL_PATH);
-$guidance=$defaultPromptMode==='update'?($verifiedUpdate??''):file_get_contents(dirname(__DIR__,4).$guidancePath);
+$guidance=$defaultPromptMode==='update'?($verifiedUpdate??''):($isHandoffGuidance?($verifiedHandoff[$defaultPromptMode]??''):file_get_contents(dirname(__DIR__,4).$guidancePath));
 $workflow = $setupOptions['agent_operations']['workflows'][$defaultPromptMode];
 $guidanceParts = array_map('trim', $workflow);
-if (!in_array(trim($guidance), $guidanceParts, true)) {
+if (!$guidanceBlocked&&!in_array(trim($guidance), $guidanceParts, true)) {
     $guidanceParts = array_values(array_filter($guidanceParts, static fn(string $step): bool => !str_contains($guidance, $step)));
     array_unshift($guidanceParts, trim($guidance));
 }
-$serverPrompt=$guidanceBlocked?'STOP: Update guidance integrity or availability blocked. No executable URL or prompt; verify the current revision or use a verified local snapshot for explicitly bounded work. Never substitute Create defaults.':($public['selectionValid']?$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve unspecified settings; apply explicitly requested Update targets only after evidence and migration checks.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".implode("\n\n",$guidanceParts):"STOP: invalid or conflicting public selections. No authorized executable URL or prompt. Review the requested changes and submit a corrected URL.");
+$serverPrompt=$guidanceBlocked?('STOP: '.($isHandoffGuidance?'Operation':'Update').' guidance integrity or availability blocked. No executable URL or prompt; verify the current revision or use a verified local snapshot for explicitly bounded work. Never substitute Create defaults.'):($public['selectionValid']?$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve unspecified settings; apply explicitly requested Update targets only after evidence and migration checks.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".implode("\n\n",$guidanceParts):"STOP: invalid or conflicting public selections. No authorized executable URL or prompt. Review the requested changes and submit a corrected URL.");
 ?>
 <section
     class="uaix-memory-setup-url-builder"
@@ -222,6 +234,7 @@ $serverPrompt=$guidanceBlocked?'STOP: Update guidance integrity or availability 
     ?>
     <p class="uaix-memory-wizard__hint" data-setup-form-flow><?= Escaper::html($flow[0]) ?></p>
     <p class="uaix-memory-wizard__hint" data-execution-language><?= Escaper::html(['en-us'=>'Execution prompts use the shared English technical guidance in every locale.','fr-fr'=>'Les prompts d’exécution utilisent les mêmes directives techniques en anglais dans toutes les langues.','es-es'=>'Los prompts de ejecución utilizan las mismas directrices técnicas en inglés en todos los idiomas.','zh-cn'=>'所有语言版本的执行提示词均使用统一的英文技术指南。'][$updateUiLocale]??'Execution prompts use the shared English technical guidance in every locale.') ?></p>
+    <p role="alert" data-handoff-guidance-blocked <?= $isHandoffGuidance&&$guidanceBlocked?'':'hidden' ?>><?= Escaper::html(['en-us'=>'Operation guidance unavailable or inconsistent; execution blocked.','fr-fr'=>'Directives de l’opération indisponibles ou incohérentes ; exécution bloquée.','es-es'=>'Directrices de operación no disponibles o incoherentes; ejecución bloqueada.','zh-cn'=>'操作指南不可用或不一致；执行已阻止。'][$updateUiLocale]??'Operation guidance unavailable or inconsistent; execution blocked.') ?></p>
     <?php if($verifiedUpdate===null): ?><p role="alert"><?= Escaper::html(['en-us'=>'Update guidance unavailable or inconsistent; Update execution is blocked.','fr-fr'=>'Directives de mise à jour indisponibles ou incohérentes ; exécution bloquée.','es-es'=>'Directrices de actualización no disponibles o incoherentes; ejecución bloqueada.','zh-cn'=>'更新指南不可用或不一致；更新执行已阻止。'][$updateUiLocale]??'Update guidance unavailable or inconsistent; Update execution is blocked.') ?></p><?php endif; ?>
     <div class="uaix-memory-wizard__setup-url-composer" data-memory-setup-url-controls>
         <?php
@@ -423,6 +436,16 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
             <label data-add-project-custom-row hidden><?= $slabel(8) ?><input data-add-project-custom maxlength="240" autocomplete="off" disabled></label>
             <small><?= $text('Your existing project type and settings are preserved.') ?></small>
         </fieldset>
+        <?php foreach (['create-report-request'=>['Report objective','Research questions / scope','Number of reports','Known workstreams','Intended audience','Research agent access limitations','Required deliverables','Evidence / citation expectations','Required depth','Additional project constraints'],'ingest-report-results'=>['Expected reports / workstreams','Report collection scope','Existing report locations','Known owner decisions','Applicability constraints','Partial integration preferences','Additional review instructions']] as $reportMode=>$fields): ?>
+        <fieldset class="uaix-project-selector" data-report-only="<?= $attribute($reportMode) ?>" <?= $defaultPromptMode===$reportMode?'':'hidden inert' ?>>
+            <legend><?= $text(array_column($promptModes,null,'id')[$reportMode]['label']) ?></legend>
+            <?php if($reportMode==='ingest-report-results'): ?><p><?= $text('Provide completed reports in your agent’s authorized environment (files, conversation, repository or wiki). No upload to UAIX.') ?></p><?php endif; ?>
+            <details><summary><?= $text('Optional local notes — never in the URL') ?></summary>
+            <?php foreach($fields as $field): ?>
+            <label><?= $text($field) ?><textarea data-report-note="<?= $attribute($field) ?>" rows="2" maxlength="4000" autocomplete="off" <?= $defaultPromptMode===$reportMode?'':'disabled' ?>></textarea></label>
+            <?php endforeach; ?></details>
+        </fieldset>
+        <?php endforeach; ?>
         <p data-handoff-only <?= ($operation['operationKind']??'')==='session-handoff'?'':'hidden' ?> class="uaix-memory-wizard__hint"><?= $text('Use the attached project handoff or authorized workspace. Recover its existing settings; no new project configuration is needed.') ?></p>
         <p role="alert" data-invalid-selection <?= $public['selectionValid'] ? 'hidden' : '' ?>><?= $text('Invalid or conflicting URL selections. Review the retained selections and explicitly discard invalid URL input before copying.') ?></p>
         <button type="button" data-reset-invalid-url <?= $public['selectionValid'] ? 'hidden' : '' ?>><?= $text('Discard invalid URL input and use reviewed form selections') ?></button>
@@ -455,4 +478,4 @@ $vl=$visCopy[$tag]??$visCopy['en-us'];
 <script src="/assets/project-types/project-profile.js?v=2026.12.06.39" defer></script>
 <script src="/assets/project-types/catalog-picker.js?v=2026.12.12.47-update-01" defer></script>
 <script src="/assets/project-types/native-interface.js?v=2026.12.12.47-update-01" defer></script>
-<script src="/assets/js/ai-memory-setup-url-builder.js?v=2026.12.12.47-update-01" defer></script>
+<script src="/assets/js/ai-memory-setup-url-builder.js?v=4.52.51-report-01" defer></script>

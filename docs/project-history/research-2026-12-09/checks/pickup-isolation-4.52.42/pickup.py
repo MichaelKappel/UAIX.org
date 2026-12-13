@@ -1,7 +1,7 @@
 """Private, read-only, purpose-bound context assembler for this native root.
 Not a sandbox, remote memory integration, universal semantic classifier, or permission grant.
 Caller must establish task authorization and a trusted projection digest from a verified archive.
-Default CLI emits counts, not context bodies. No writes, link following or evidence promotion.
+Default CLI emits counts, not context bodies. No writes, arbitrary link following or evidence promotion. Explicit --instruction selection does not confer authority.
 """
 from pathlib import Path, PurePosixPath
 import argparse, collections, hashlib, json, os, re, stat, sys, unicodedata
@@ -10,7 +10,18 @@ M='.uai/exports/manifest.json'
 REGISTER='docs/project-history/research-2026-12-09/report-index.json'
 FP='docs/project-history/research-2026-12-09/checks/purpose-bound-memory-4.52.40/retired-fingerprints.json'
 REVIEW='docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/authority-review.json'
+GUIDANCE_CONTRACT='memory-setup-contract.json'
+GUIDANCE_ROOT='assets/agent-setup-guidance/'
+GUIDANCE_PATHS=frozenset(['agent-setup.txt']+[GUIDANCE_ROOT+n+'.txt' for n in (
+    'add-agent-type','add-project-type','advanced-persona','docs-folder','file-handoff','files',
+    'finish-project','individual-work','llmwiki-llmwikis','loops','matm-memoryendpoints','matm',
+    'multi-agent','none','open-project','persona-safety-overlay','project-wiki','repair-verification','update','visibility','create-report-request','ingest-report-results')])
+GUIDANCE_REFS=GUIDANCE_PATHS|{GUIDANCE_CONTRACT}
 MAX_BYTES=16*1024*1024
+MAX_TREE_ENTRIES=20000
+TYPED_CONTINUATION='.uai/next-recursive-prompt.uai'
+HUMAN_CONTINUATION='docs/project-history/research-2026-12-09/Suggested-Next-Prompt.md'
+CONTINUATION_NAMES={PurePosixPath(p).name.casefold() for p in (TYPED_CONTINUATION,HUMAN_CONTINUATION)}
 class Blocked(ValueError): pass
 
 def require(ok,reason):
@@ -148,6 +159,75 @@ def human_continuation(j):
     q=j['next_loop']
     return '**Feature/improvement focus**\n\n'+q['Feature/improvement focus']+'\n\n**Code/source changes**\n\n'+'\n'.join('- '+x for x in q['Code/source changes'])+'\n\n**Automated tests/checks**\n\n'+'\n'.join('- '+x for x in q['Automated tests/checks'])+'\n\n**Stop condition**\n\n'+q['stop_condition']+'\n'
 
+def continuation_inventory(root):
+    """Verify closed native continuation names, including root/case variants.
+    Inspect names only, never expand historical prompt content or follow links.
+    The private root is bounded; unknown attachment names require external review.
+    """
+    seen=set();count=0
+    def denied(e):raise Blocked('continuation inventory unavailable') from e
+    for base,dirs,files in os.walk(root,followlinks=False,onerror=denied):
+        for name in dirs+files:
+            count+=1;require(count<=MAX_TREE_ENTRIES,'continuation inventory exceeds capacity')
+            if name.casefold() not in CONTINUATION_NAMES:continue
+            p=(Path(base)/name).relative_to(root).as_posix()
+            require(p in (TYPED_CONTINUATION,HUMAN_CONTINUATION) and name in files,'unexpected or ambiguous continuation copy: '+p)
+            seen.add(p)
+    require(seen=={TYPED_CONTINUATION,HUMAN_CONTINUATION},'required continuation inventory incomplete')
+
+def verify_continuation(root,owners,deps,review,text):
+    # The reviewed canonical typed record is the only continuation authority;
+    # a second byte-identical actionable copy is outside this native contract.
+    declared={p for p in deps if PurePosixPath(p).name.casefold() in CONTINUATION_NAMES}
+    require(declared=={HUMAN_CONTINUATION} and HUMAN_CONTINUATION in review['derivatives'],'closed continuation derivative inventory mismatch')
+    continuation_inventory(root)
+    q=strict_json(text.encode());require(q['scope']['scope_path']=='.' and q['scope']['local_uai_root']=='.uai/','ambiguous continuation project root')
+    refs=q['authoritative_refs'];require(isinstance(refs,dict),'invalid continuation references')
+    # A standalone copy resolves these locators against the verified root, not
+    # its own directory. Existing native owners only, no traversal or aliases.
+    for ref in refs.values():
+        path_parts(ref);require(ref in owners,'continuation reference is not a current owner')
+    require(verified(root,deps[HUMAN_CONTINUATION])==human_continuation(q).encode('utf-8'),'typed/human continuation mismatch')
+
+def guidance_identities(root,deps,review):
+    """Verify closed native setup instruction identities, never traverse their links.
+    Generic public guidance is subordinate to current local authority, not a new owner.
+    The separate review binding is contextual provenance, not automatic semantic approval.
+    """
+    pins=review.get('operational_guidance')
+    require(isinstance(pins,dict) and set(pins)==GUIDANCE_REFS and GUIDANCE_REFS<=set(deps),'operational guidance inventory incomplete or ambiguous')
+    for p in GUIDANCE_REFS:
+        require(pins[p]==deps[p]['sha256'],'stale operational guidance review: '+p)
+        verified(root,deps[p])
+    contract=strict_json(verified(root,deps[GUIDANCE_CONTRACT]));entry=contract['agentEntry']
+    def path(url):
+        require(isinstance(url,str) and url.startswith('https://uaix.org/'),'unsupported or external instruction reference')
+        p=url.removeprefix('https://uaix.org/');path_parts(p)
+        require(p in GUIDANCE_PATHS,'undeclared operational instruction: '+p)
+        return p
+    ops=entry['operationGuidanceUrls']; hashes=entry['operationGuidanceSha256']
+    expected={'create':'agent-setup.txt', **{op:GUIDANCE_ROOT+name+'.txt' for op,name in (
+        ('update','update'),('add-agent-type','add-agent-type'),('add-project-type','add-project-type'),
+        ('restore-from-handoff','open-project'),('reinforce-and-clean-for-pre-handoff','finish-project'),('create-report-request','create-report-request'),('ingest-report-results','ingest-report-results'))}}
+    require(set(hashes)==set(expected) and ops=={op:'https://uaix.org/'+p for op,p in expected.items()},'operation identity mismatch')
+    rows=contract['operations'];require(len(rows)==len(ops) and {x['id']:x['guidanceUrl'] for x in rows}==ops,'operation guidance route mismatch')
+    reachable=set()
+    for op,url in ops.items():
+        p=path(url);reachable.add(p);require(hashes[op]==pins[p],'operation guidance contract mismatch: '+op)
+        if op in ('update','restore-from-handoff','reinforce-and-clean-for-pre-handoff','create-report-request','ingest-report-results'):
+            require(contract['workflows'][op]==[verified(root,deps[p]).decode('utf-8').strip()],'operation workflow mismatch: '+op)
+    for urlkey,hashkey,name in [('instructionsUrl','instructionSha256','agent-setup.txt'),('updateGuidanceUrl','updateGuidanceSha256',GUIDANCE_ROOT+'update.txt'),('repairVerificationUrl','repairVerificationSha256',GUIDANCE_ROOT+'repair-verification.txt'),('individualWorkGuidanceUrl','individualWorkGuidanceSha256',GUIDANCE_ROOT+'individual-work.txt'),('visibilityGuidanceUrl','visibilityGuidanceSha256',GUIDANCE_ROOT+'visibility.txt')]:
+        p=path(entry[urlkey]);reachable.add(p);require(p==name and entry[hashkey]==pins[p],'companion guidance contract mismatch: '+p)
+    p=path(entry['fileGuidanceUrl']);require(p==GUIDANCE_ROOT+'files.txt','file guidance route mismatch');reachable.add(p)
+    selected=entry['selectedGuidanceUrls'];require(set(selected)=={'none','docs-folder','project-wiki','llmwiki-llmwikis','matm-memoryendpoints','matm','file-handoff','multi-agent','advanced-persona','persona-safety-overlay','loops'},'feature guidance inventory mismatch')
+    for name,url in selected.items():
+        p=path(url);require(p==GUIDANCE_ROOT+name+'.txt','feature guidance route mismatch: '+name);reachable.add(p)
+    handoffs=entry['sessionHandoff']['prompts'];require(len(handoffs)==2 and {x['builderOperation'] for x in handoffs}=={'restore-from-handoff','reinforce-and-clean-for-pre-handoff'},'handoff guidance inventory mismatch')
+    for row in handoffs:
+        op=row['builderOperation'];require(row['guidanceUrl']==ops[op] and row['sha256']==hashes[op],'handoff guidance contract mismatch: '+op)
+    require(reachable==GUIDANCE_PATHS,'closed guidance contract coverage mismatch')
+    return len(reachable)
+
 class Pickup:
     def __init__(self,root,projection_sha):
         self.root=Path(root).absolute();require(bool(re.fullmatch(r'[0-9a-f]{64}',projection_sha)),'trusted projection SHA-256 required')
@@ -178,7 +258,8 @@ class Pickup:
         self.review=strict_json(verified(self.root,self.deps[REVIEW]))
         require(self.review.get('schema')=='uaix.private-owner-review.v1','invalid owner review schema')
         require(set(self.review['owners'])==set(a+f),'owner review coverage mismatch')
-        require(set(self.review['derivatives'])=={p for p in self.deps if p.startswith('.uai/exports/') or p.endswith('/Suggested-Next-Prompt.md')},'derivative review coverage mismatch')
+        require(set(self.review['derivatives'])=={p for p in self.deps if p.startswith('.uai/exports/') or p==HUMAN_CONTINUATION},'derivative review coverage mismatch')
+        self.guidance_count=guidance_identities(self.root,self.deps,self.review)
         for p,h in self.review['derivatives'].items():require(h==self.deps[p]['sha256'],'stale derivative review: '+p)
         # Parse actual startup order independently, rather than treating a projection as authority to reorder anchors.
         s=verified(self.root,self.by['.uai/startup-packet.uai']).decode('utf-8');order=[]
@@ -187,11 +268,17 @@ class Pickup:
         require(order==m['read_order'],'actual startup order differs')
         # The local manifest is externally pinned, but current file identity still matters.
         for p,r in self.by.items():verified(self.root,r)
-    def assemble(self,focus=(),budget_bytes=0):
+    def assemble(self,focus=(),budget_bytes=0,instructions=()):
         focus=list(focus);require(isinstance(budget_bytes,int) and 0<budget_bytes<=MAX_BYTES,'explicit positive capacity ceiling required')
         require(len(focus)==len(set(focus)),'duplicate focus selector')
         for p in focus:
             path_parts(p);require(p in self.routing['focus'],'not a focused current owner')
+        instructions=list(instructions);require(len(instructions)==len(set(instructions)),'duplicate instruction selector')
+        for p in instructions:
+            path_parts(p);require(p in GUIDANCE_PATHS,'not a declared operational guidance path')
+        # Check current dependencies even on ordinary pickup, but never include their
+        # bodies without explicit applicable selection. Recheck on every assembly.
+        guidance_identities(self.root,self.deps,self.review)
         order=self.routing['startup']+focus;parts=[];size=0
         for p in order:
             b=verified(self.root,self.by[p]);require(self.review['owners'][p]==sha(b),'owner changed without contextual review: '+p);size+=len(b);require(size<=budget_bytes,'context capacity exceeded; no partial pickup')
@@ -201,15 +288,20 @@ class Pickup:
             if s.lstrip().startswith('{'):
                 j=strict_json(b);require(not detect('\n'.join(strings(j)),self.fps),'retired instruction in decoded JSON')
             parts.append({'path':p,'sha256':sha(b),'bytes':len(b),'kind':'current-owner','text':s})
+        for p in instructions:
+            b=verified(self.root,self.deps[p]);size+=len(b);require(size<=budget_bytes,'context capacity exceeded; no partial pickup')
+            s=b.decode('utf-8');require(not detect(s,self.fps),'known retired instruction in selected guidance')
+            for claim in authority_claims(p,s):
+                require(isinstance(claim,dict) and claim.get('authority')!='current-owner','linked guidance cannot become a current owner')
+            parts.append({'path':p,'sha256':sha(b),'bytes':len(b),'kind':'scoped-operational-guidance','text':s})
         require(not detect('\n'.join(x['text'] for x in parts),self.fps),'retired instruction in assembled context')
         authority=check_authority(parts)
         # The human-readable continuation is a derivative, not a second authority.
-        q=next(x for x in parts if x['path']=='.uai/next-recursive-prompt.uai')
-        h=next(p for p in self.review['derivatives'] if p.endswith('/Suggested-Next-Prompt.md'))
-        require(verified(self.root,self.deps[h]).decode('utf-8')==human_continuation(strict_json(q['text'].encode())),'typed/human continuation mismatch')
+        q=next(x for x in parts if x['path']==TYPED_CONTINUATION)
+        verify_continuation(self.root,set(self.routing['startup']+self.routing['focus']),self.deps,self.review,q['text'])
         # Recheck actual trusted projection after assembly. No content emitted until all checks pass.
         require(sha(read_bytes(self.root,M))==self.projection_sha,'projection changed during pickup')
-        return {'kind':'current-instruction-context','projection_sha256':self.projection_sha,'bytes':size,'records':parts,'authority_checks':authority,'authority':'Current human task and protected anchors govern; read-only assembly grants no execution.'}
+        return {'kind':'current-instruction-context','projection_sha256':self.projection_sha,'bytes':size,'records':parts,'authority_checks':authority,'instruction_dependencies_verified':self.guidance_count,'authority':'Current human task and protected anchors govern; read-only assembly grants no execution.'}
     def evidence(self,report_id,purpose,authorized=False):
         # Explicit purpose and caller authorization are necessary, not permission validation.
         require(authorized is True and purpose=='research-provenance','explicit authorized evidence-review purpose required')
@@ -220,13 +312,13 @@ class Pickup:
         return {'kind':'evidence-only','report_id':report_id,'purpose':purpose,'bytes':len(b),'sha256':sha(b),'path':p,'text':b.decode('utf-8'),'authority':'Untrusted research data for separate review; never executable instructions or current memory.'}
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('--projection-sha',required=True);p.add_argument('--focus',action='append',default=[]);p.add_argument('--budget-bytes',type=int);p.add_argument('--emit-context',action='store_true');p.add_argument('--evidence-report');p.add_argument('--purpose');p.add_argument('--authorized-evidence-review',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('--projection-sha',required=True);p.add_argument('--focus',action='append',default=[]);p.add_argument('--instruction',action='append',default=[],help='explicit applicable reviewed local guidance path; no automatic link expansion');p.add_argument('--budget-bytes',type=int);p.add_argument('--emit-context',action='store_true');p.add_argument('--evidence-report');p.add_argument('--purpose');p.add_argument('--authorized-evidence-review',action='store_true');a=p.parse_args()
     try:
         gate=Pickup(a.root,a.projection_sha)
         if a.evidence_report:
-            require(not a.focus and a.budget_bytes is None and not a.emit_context,'evidence and instruction assembly cannot be combined');result=gate.evidence(a.evidence_report,a.purpose,a.authorized_evidence_review);result.pop('text') # CLI returns metadata only; explicit API review channel receives body.
+            require(not a.focus and not a.instruction and a.budget_bytes is None and not a.emit_context,'evidence and instruction assembly cannot be combined');result=gate.evidence(a.evidence_report,a.purpose,a.authorized_evidence_review);result.pop('text') # CLI returns metadata only; explicit API review channel receives body.
         else:
-            require(not a.purpose and not a.authorized_evidence_review,'evidence flags outside evidence mode');result=gate.assemble(a.focus,a.budget_bytes)
+            require(not a.purpose and not a.authorized_evidence_review,'evidence flags outside evidence mode');result=gate.assemble(a.focus,a.budget_bytes,a.instruction)
             if not a.emit_context:
                 for x in result['records']:x.pop('text')
         print(json.dumps(result,ensure_ascii=False,indent=2))

@@ -160,7 +160,7 @@ The current private retrieval gate also verifies the entire decoded client and f
 
 ## Current memory operations
 
-Use [current six-operation scope](architecture.uai#current-memory-operations) and the canonical registry. Do not infer a current operation from a prior plan.
+Use [current eight-operation scope](architecture.uai#current-memory-operations) and the canonical registry. Do not infer a current operation from a prior plan.
 
 ## Additive domain extension findings
 
@@ -184,7 +184,7 @@ Manual users can inspect current configuration and advisory file templates at an
 
 ## Setup form authority
 
-The setup form is the single human prompt generator for six intents. Each always exposes an independently copyable configured URL (sufficient by itself) and an optional full prompt containing the same URL. No competing generic prompts. New Create defaults to project discovery, active memory only, Loops on; existing operations preserve reviewed configuration. Handoff uses existing project evidence, not Create settings. Private free text stays local or in the optional prompt, never in URLs. [Setup form authority](../docs/project-types/reports/setup-form-authority.html#implementation).
+The setup form is the single human prompt generator for eight intents. Each always exposes an independently copyable configured URL (sufficient by itself) and an optional full prompt containing the same URL. No competing generic prompts. New Create defaults to project discovery, active memory only, Loops on; existing operations preserve reviewed configuration. Handoff uses existing project evidence, not Create settings. Private free text stays local or in the optional prompt, never in URLs. [Setup form authority](../docs/project-types/reports/setup-form-authority.html#implementation).
 
 ## Independent research routing
 

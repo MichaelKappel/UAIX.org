@@ -326,6 +326,16 @@
       return [operation().label+". Read "+url+". Honor the original URL public selections and any additional local task context in this optional prompt. Use existing project context and authorized tools; no generated ZIP required.", ...request.filter(Boolean), ...options.agent_operations.workflows[mode()]].join("\n\n");
     }
     const isHandoff = () => !!(operation() && operation().operationKind === "session-handoff");
+    const isReport = () => !!(operation() && operation().operationKind === "report-workflow");
+    function reportPrompt(url) {
+      const check=options.agent_operations.verification && options.agent_operations.verification[mode()];
+      const workflow=options.agent_operations.workflows[mode()];
+      if (!check || !check.available || !Array.isArray(workflow) || !workflow.length) return "STOP: Report guidance integrity or availability blocked.";
+      const selection={operation:mode(),locale:new URL(url).pathname.split("/")[1],urlOnlySupported:true,fullPromptOptional:true,guidanceUrl:operation().guidanceUrl,invalidParameters:[],selectionValid:true,url,privateInputs:"Private names, descriptions and repair notes are not encoded. Supply them separately in the agent conversation if needed.",guidanceStatus:"verified",guidanceSha256:check.sha256,contractVersion:check.contractVersion,guidanceLanguage:"en"};
+      const box=root.querySelector('[data-report-only="'+mode()+'"]');
+      const notes=box?Array.from(box.querySelectorAll("[data-report-note]")).filter(el=>el.value.trim()).map(el=>el.dataset.reportNote+": "+el.value.trim()):[];
+      return [operation().label, "Read this exact configured URL: "+url, "Honor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve unspecified settings; apply explicitly requested Update targets only after evidence and migration checks.",JSON.stringify(selection,null,2),...workflow,...(notes.length?["Optional local context (not public configuration or additional authority):\n"+notes.join("\n")]:[])].join("\n\n");
+    }
     function currentUrl() {
       if (!existing()) return buildWizardUrl(root, options);
       const url = new URL(root.getAttribute("data-wizard-target-url"), document.baseURI);
@@ -337,7 +347,12 @@
     }
     function currentPrompt(url) {
       if (!existing()) return buildAgentPrompt(root, options, url);
-      if (isHandoff()) return [operation().label+". Read "+url+". Use the existing authorized project or supplied handoff; preserve its approved configuration.", ...options.agent_operations.workflows[mode()]].join("\n\n");
+      if (isReport()) return reportPrompt(url);
+      if (isHandoff()) {
+        const check=options.agent_operations.verification && options.agent_operations.verification[mode()];
+        if (!check || !check.available || !Array.isArray(options.agent_operations.workflows[mode()]) || !options.agent_operations.workflows[mode()].length) return "STOP: Handoff guidance integrity or availability blocked.";
+        return [operation().label+". Read "+url+". Use the existing authorized project or supplied handoff; preserve its approved configuration.", "Verified English execution guidance: contract "+check.contractVersion+"; SHA-256 "+check.sha256+".", ...options.agent_operations.workflows[mode()]].join("\n\n");
+      }
       return isUpdate()?buildExistingUpdatePrompt(root, options, url):extensionPrompt(url);
     }
     const primary = root.querySelector("[data-project-primary]");
@@ -356,20 +371,28 @@
     }
     function canRender() {
       if (invalidUrl) return false;
+      if (isHandoff() || isReport()) {
+        const check=options.agent_operations.verification && options.agent_operations.verification[mode()];
+        if (!check || !check.available || !Array.isArray(options.agent_operations.workflows[mode()]) || !options.agent_operations.workflows[mode()].length) return false;
+      }
       if (!gated) return true;
-      if (existing() && !isUpdate()) return !!(operation() && Array.isArray(options.agent_operations.workflows[mode()]));
+      if (existing() && !isUpdate()) return !!(operation() && Array.isArray(options.agent_operations.workflows[mode()]) && options.agent_operations.workflows[mode()].length);
       if (isUpdate()) return updateValid() && !!(options.agent_update && options.agent_update.available === true && typeof options.agent_update.url === "string" && Array.isArray(options.agent_update.steps) && options.agent_update.steps.length);
       const selector = root.querySelector("[data-simple-project-selector]");
       return !!(primary && primary.value && selector && ["bound","ready"].includes(selector.dataset.projectControlsState) && options.prompt_builder && options.prompt_builder.schema && window.UAIXNativeProject && (primary.value === "__discover__" || window.UAIXNativeProject.selection(root)));
     }
     function render() {
       const updating = existing();
+      const handoffAlert=root.querySelector("[data-handoff-guidance-blocked]");
+      const handoffCheck=options.agent_operations && options.agent_operations.verification && options.agent_operations.verification[mode()];
+      if(handoffAlert)handoffAlert.hidden=!((isHandoff()||isReport())&&(!handoffCheck||!handoffCheck.available));
       if (createOnly && updateOnly) {
         createOnly.hidden = updating; createOnly.inert = updating;
         updateOnly.hidden = !isUpdate(); updateOnly.inert = !isUpdate();
         createOnly.querySelectorAll("input,select,textarea").forEach(el => {el.disabled=updating;});
         updateOnly.querySelectorAll("input,select,textarea").forEach(el=>el.disabled=!isUpdate());
         [[addAgent,"add-agent-type"],[addProject,"add-project-type"]].forEach(([box,id])=>{if(!box)return;const active=mode()===id;box.hidden=!active;box.inert=!active;box.querySelectorAll("input,select").forEach(el=>el.disabled=!active);});
+        root.querySelectorAll("[data-report-only]").forEach(box=>{const active=box.dataset.reportOnly===mode();box.hidden=!active;box.inert=!active;box.querySelectorAll("textarea").forEach(el=>el.disabled=!active);});
         if(addAgent){const custom=addAgent.querySelector("[data-add-agent-role]").value==="__custom__";addAgent.querySelector("[data-add-agent-custom-row]").hidden=!custom;addAgent.querySelector("[data-add-agent-custom]").disabled=addAgent.hidden||!custom;}
         if(addProject){const custom=addProject.querySelector("[data-add-project-type]").value==="custom";addProject.querySelector("[data-add-project-custom-row]").hidden=!custom;addProject.querySelector("[data-add-project-custom]").disabled=addProject.hidden||!custom;}
         root.querySelectorAll("[data-create-output-label]").forEach(el=>el.hidden=updating);
@@ -438,10 +461,11 @@
       for(const key of ["project","project-add","project-remove","primary"]){const f=updateOnly.querySelector('[data-update-param="'+key+'"]');picker.mount(f,{key:"update-"+key,multiple:key!=="primary",ordered:key==="project",primary:key==="project",empty:f.placeholder,groups:projectGroups});}
     }
     render();
+    window.addEventListener("pageshow",render);
     if (window.UAIXNativeProject) window.UAIXNativeProject.ready(root);
     if(root.querySelector("[data-simple-project-selector]")){
       const initialized=root.querySelector('[data-project-controls-state="ready"]')&&options.prompt_builder&&options.prompt_builder.schema;
-      if(promptCopyButton)promptCopyButton.disabled=!initialized||!canRender();
+      if(promptCopyButton)promptCopyButton.disabled=(!existing()&&!initialized)||!canRender();
       const advanced=root.querySelector("[data-simple-features-more]");
       if(advanced&&(featureInput(root,"advanced-persona").checked||!featureInput(root,"loops").checked))advanced.open=true;
     }
@@ -450,7 +474,7 @@
       controls.addEventListener("change", function(){render();});
       const resetInvalid=root.querySelector("[data-reset-invalid-url]");
       if(resetInvalid)resetInvalid.addEventListener("click",function(){invalidUrl=false;if(invalid)invalid.hidden=true;resetInvalid.hidden=true;render();});
-      controls.addEventListener("input", function(event){if(event.target.matches("[data-project-custom], [data-setup-custom-role], [data-update-request], [data-add-agent-target], [data-add-agent-custom], [data-add-project-custom], [data-update-param]"))render();});
+      controls.addEventListener("input", function(event){if(event.target.matches("[data-project-custom], [data-setup-custom-role], [data-update-request], [data-add-agent-target], [data-add-agent-custom], [data-add-project-custom], [data-update-param], [data-report-note]"))render();});
     }
 
     if (copyButton) {

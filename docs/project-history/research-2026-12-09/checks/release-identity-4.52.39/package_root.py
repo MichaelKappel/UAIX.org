@@ -55,9 +55,25 @@ def seal(root,parent,version,trust,output):
             b=p.read_bytes();entries.append({'path':rel,'bytes':len(b),'sha256':digest(b)})
     assert any(x['path'] not in old or old[x['path']]['sha256']!=x['sha256'] for x in entries if x['path'] not in {'uaix-release.json',B}), 'metadata-only change cannot justify churn'
     m['entries']=entries;write(root/M,m)
-    with zipfile.ZipFile(output,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+    with zipfile.ZipFile(output,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for p in sorted(root.rglob('*')):
-            if p.is_file():z.write(p,p.relative_to(root).as_posix())
+            if not p.is_file():continue
+            rel=p.relative_to(root).as_posix()
+            # Optional stronger lossless DEFLATE for large existing locale mirrors.
+            # No source/evidence bytes change; standard ZIP readers remain compatible.
+            if rel in {'.uaix-runtime/content/locales/fr-FR.json','.uaix-runtime/content/locales/es-ES.json','.uaix-runtime/content/locales/zh-CN.json'}:
+                try:import zopfli.zlib
+                except ImportError:z.write(p,rel);continue
+                class DenseDeflate:
+                    def __init__(self):self.parts=[]
+                    def compress(self,b):self.parts.append(b);return b''
+                    def flush(self):return zopfli.zlib.compress(b''.join(self.parts),numiterations=1)[2:-4]
+                original=zipfile._get_compressor
+                try:
+                    zipfile._get_compressor=lambda *a,**kw:DenseDeflate()
+                    z.write(p,rel)
+                finally:zipfile._get_compressor=original
+            else:z.write(p,rel)
     if policy.is_file() and output.stat().st_size>read(policy)["approved_archive_max_bytes"]:
         output.unlink();raise ValueError("unapproved compressed archive growth")
     identity(root,archive=output,parent=parent);print('Sealed',output.name,'SHA-256',inspect(output)['archive_sha256'])

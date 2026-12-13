@@ -1,16 +1,18 @@
 **Feature/improvement focus**
 
-Resume only on concrete new authority, Update discovery, context-efficiency or retention defects. The local pickup uses exact review bindings and closed typed conflicts; unmarked prose needs contextual review. Independent receiving-agent, origin, browser and upstream plugin acceptance remain blocked.
+Dogfood the corrected private handoff in a genuinely fresh receiving session using separately conveyed sender digests; complete applicable held report review within authorized custody.
 
 **Code/source changes**
 
-- Preflight and use current bounded pickup. Preserve protected anchors, effective settings, held originals, required paths, public downloads and rights. Review actual owners before repinning; no automatic archives or duplicate authority. No compatibility shim or migration without exact authority.
-- Correct only demonstrated current defects across actual affected guidance and derivatives; preserve the retention ceiling and unchanged-repeat behavior.
+- Verify the actual sealed package, both sender pins, the corrected protected anchors and current effective configuration. Record delivered, unread and reconciled paths; do not infer full reading or acceptance from assembly.
+- Preserve all protected bytes, mixed visibility, Loops and AIWikis routing. Review remaining held report sections and rights only within authorized access; do not retire originals or change custody without verified authority.
+- Update an existing current owner only for a demonstrated new defect; do not repeat completed protected reconciliation.
 
 **Automated tests/checks**
 
-- Run current authority/pickup, retention, locale, URL-only setup and applicable HTTP/artifact/identity/intake/preservation gates before seal and on fresh extraction. Measure actual context. Distinguish typed conflict checks from contextual and independent semantic acceptance.
+- Run Restore, bounded pickup, retired-instruction rejection, retention, identity, intake and continuation parity checks on the received package. Verify eight-operation registry and exact required-scope classification.
+- Verify live guidance, public retrieval and restricted denial, upstream and AIWikis availability independently when access or new evidence exists. Keep actual semantic and independent receiver acceptance separate from mechanical checks.
 
 **Stop condition**
 
-Stop if no actionable new defect or authorized reduction remains. No churn, publication, deployment, invented upstream build or execution during handoff.
+Stop if no material new defect, evidence or exact authorization exists. Do not create a new revision for a healthy repeat, deploy or publish.

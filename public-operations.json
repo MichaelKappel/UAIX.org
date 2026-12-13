@@ -1,6 +1,6 @@
 {
   "format": "uaix.public-operations.v1",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "scope": "public advisory; no private context, permission grants, project writes or execution of agents",
   "tools": [
     {
@@ -851,7 +851,7 @@
     {
       "name": "uaix_resolve_memory_setup",
       "title": "Resolve memory setup URL",
-      "description": "Resolve public Create configuration or sparse Update targets, including complete or incremental project type changes. Update never infers original settings or returns canonical configuration. No private inputs.",
+      "description": "Resolve public Create configuration or sparse Update targets, including complete or incremental project type changes. Update never infers original settings or returns canonical configuration. No private inputs. Report modes accept only mode and optional locale, preserve all settings and return the verified public entry, never project data.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -859,7 +859,9 @@
             "type": "string",
             "enum": [
               "create",
-              "update"
+              "update",
+              "create-report-request",
+              "ingest-report-results"
             ]
           },
           "memory": {
@@ -1293,6 +1295,67 @@
                   {
                     "required": [
                       "primaryProjectType"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "mode"
+              ],
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "create-report-request",
+                    "ingest-report-results"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "memory"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "features"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "projectTypes"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "codeScope"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "projectTypesAdd"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "projectTypesRemove"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "primaryProjectType"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "visibility"
                     ]
                   }
                 ]
@@ -1810,6 +1873,125 @@
               "configurationPolicy",
               "requestedChanges"
             ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "executionPerformedByUAIX": {
+                "const": false
+              },
+              "acceptsPrivateFiles": {
+                "const": false
+              },
+              "mode": {
+                "enum": [
+                  "create-report-request",
+                  "ingest-report-results"
+                ]
+              },
+              "selection": {
+                "type": "object",
+                "properties": {
+                  "operation": {
+                    "enum": [
+                      "create-report-request",
+                      "ingest-report-results"
+                    ]
+                  },
+                  "locale": {
+                    "enum": [
+                      "en-us",
+                      "zh-cn",
+                      "fr-fr",
+                      "es-es"
+                    ]
+                  },
+                  "urlOnlySupported": {
+                    "const": true
+                  },
+                  "fullPromptOptional": {
+                    "const": true
+                  },
+                  "guidanceUrl": {
+                    "type": "string"
+                  },
+                  "invalidParameters": {
+                    "type": "array",
+                    "maxItems": 0
+                  },
+                  "selectionValid": {
+                    "const": true
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "privateInputs": {
+                    "type": "string"
+                  },
+                  "guidanceStatus": {
+                    "const": "verified"
+                  },
+                  "guidanceSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  },
+                  "contractVersion": {
+                    "type": "string"
+                  },
+                  "guidanceLanguage": {
+                    "const": "en"
+                  }
+                },
+                "required": [
+                  "operation",
+                  "locale",
+                  "urlOnlySupported",
+                  "fullPromptOptional",
+                  "guidanceUrl",
+                  "invalidParameters",
+                  "selectionValid",
+                  "url",
+                  "privateInputs",
+                  "guidanceStatus",
+                  "guidanceSha256",
+                  "contractVersion",
+                  "guidanceLanguage"
+                ],
+                "additionalProperties": false
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "guidanceUrl": {
+                "type": "string"
+              },
+              "validation": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "requiredAgentCapabilities": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "executionPerformedByUAIX",
+              "acceptsPrivateFiles",
+              "mode",
+              "selection",
+              "steps",
+              "guidanceUrl",
+              "validation",
+              "requiredAgentCapabilities"
+            ],
+            "additionalProperties": false
           }
         ]
       },
@@ -1928,7 +2110,7 @@
     {
       "name": "uaix_get_setup_guidance",
       "title": "Get local setup and validation guidance",
-      "description": "Get instructions for Create, add agent type, add project type, or Update / Maintenance. Public operation ID only; all project and agent identities stay local.",
+      "description": "Get instructions for Create, add agent type, add project type, or Update / Maintenance. Public operation ID only; all project and agent identities stay local. Report guidance accepts optional locale and returns a verified operation-only selection.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1938,65 +2120,221 @@
               "create",
               "add-agent-type",
               "add-project-type",
-              "update"
+              "update",
+              "restore-from-handoff",
+              "reinforce-and-clean-for-pre-handoff",
+              "create-report-request",
+              "ingest-report-results"
+            ]
+          },
+          "locale": {
+            "enum": [
+              "en-us",
+              "zh-cn",
+              "fr-fr",
+              "es-es"
             ]
           }
         },
         "required": [
           "mode"
         ],
-        "additionalProperties": false
-      },
-      "outputSchema": {
-        "type": "object",
-        "properties": {
-          "executionPerformedByUAIX": {
-            "const": false
-          },
-          "acceptsPrivateFiles": {
-            "const": false
-          },
-          "mode": {
-            "type": "string",
-            "enum": [
-              "create",
-              "add-agent-type",
-              "add-project-type",
-              "update"
-            ]
-          },
-          "guidanceUrl": {
-            "type": "string"
-          },
-          "steps": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          },
-          "validation": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          },
-          "requiredAgentCapabilities": {
-            "type": "array",
-            "items": {
-              "type": "string"
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "required": [
+                "locale"
+              ]
+            },
+            "then": {
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "create-report-request",
+                    "ingest-report-results"
+                  ]
+                }
+              }
             }
           }
-        },
-        "required": [
-          "executionPerformedByUAIX",
-          "acceptsPrivateFiles",
-          "mode",
-          "guidanceUrl",
-          "steps",
-          "validation",
-          "requiredAgentCapabilities"
-        ],
-        "additionalProperties": false
+        ]
+      },
+      "outputSchema": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "executionPerformedByUAIX": {
+                "const": false
+              },
+              "acceptsPrivateFiles": {
+                "const": false
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "create",
+                  "add-agent-type",
+                  "add-project-type",
+                  "update",
+                  "restore-from-handoff",
+                  "reinforce-and-clean-for-pre-handoff"
+                ]
+              },
+              "guidanceUrl": {
+                "type": "string"
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "validation": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "requiredAgentCapabilities": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "executionPerformedByUAIX",
+              "acceptsPrivateFiles",
+              "mode",
+              "guidanceUrl",
+              "steps",
+              "validation",
+              "requiredAgentCapabilities"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "executionPerformedByUAIX": {
+                "const": false
+              },
+              "acceptsPrivateFiles": {
+                "const": false
+              },
+              "mode": {
+                "enum": [
+                  "create-report-request",
+                  "ingest-report-results"
+                ]
+              },
+              "selection": {
+                "type": "object",
+                "properties": {
+                  "operation": {
+                    "enum": [
+                      "create-report-request",
+                      "ingest-report-results"
+                    ]
+                  },
+                  "locale": {
+                    "enum": [
+                      "en-us",
+                      "zh-cn",
+                      "fr-fr",
+                      "es-es"
+                    ]
+                  },
+                  "urlOnlySupported": {
+                    "const": true
+                  },
+                  "fullPromptOptional": {
+                    "const": true
+                  },
+                  "guidanceUrl": {
+                    "type": "string"
+                  },
+                  "invalidParameters": {
+                    "type": "array",
+                    "maxItems": 0
+                  },
+                  "selectionValid": {
+                    "const": true
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "privateInputs": {
+                    "type": "string"
+                  },
+                  "guidanceStatus": {
+                    "const": "verified"
+                  },
+                  "guidanceSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  },
+                  "contractVersion": {
+                    "type": "string"
+                  },
+                  "guidanceLanguage": {
+                    "const": "en"
+                  }
+                },
+                "required": [
+                  "operation",
+                  "locale",
+                  "urlOnlySupported",
+                  "fullPromptOptional",
+                  "guidanceUrl",
+                  "invalidParameters",
+                  "selectionValid",
+                  "url",
+                  "privateInputs",
+                  "guidanceStatus",
+                  "guidanceSha256",
+                  "contractVersion",
+                  "guidanceLanguage"
+                ],
+                "additionalProperties": false
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "guidanceUrl": {
+                "type": "string"
+              },
+              "validation": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "requiredAgentCapabilities": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "executionPerformedByUAIX",
+              "acceptsPrivateFiles",
+              "mode",
+              "selection",
+              "steps",
+              "guidanceUrl",
+              "validation",
+              "requiredAgentCapabilities"
+            ],
+            "additionalProperties": false
+          }
+        ]
       },
       "annotations": {
         "readOnlyHint": true,
