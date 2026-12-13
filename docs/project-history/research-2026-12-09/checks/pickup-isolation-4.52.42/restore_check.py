@@ -80,7 +80,7 @@ def outer_handoff(archive):
     # Sender-only calculation, after sealing. Never use this to establish trust on receipt.
     result=inspect(archive)
     with zipfile.ZipFile(archive) as z:
-        m=strict_json(z.read(SNAP));verify_manifest(result,m);projection=sha(z.read(M))
+        m=strict_json(z.read(SNAP));verify_manifest(result,m);projection=sha(z.read(M));snapshot=sha(z.read(SNAP));contract=sha(z.read('memory-setup-contract.json'))
     require(Path(archive).name==m['archive_filename'],'sealed filename mismatch')
     return f"""Restore from Handoff — {m['archive_filename']}
 
@@ -91,6 +91,9 @@ from the ZIP via an authenticated owner channel. A digest alone is not authoriza
 Archive SHA-256: {result['archive_sha256']}
 Pickup projection SHA-256: {projection}
 Projection path: {M}
+Snapshot manifest SHA-256: {snapshot}
+Public operation contract SHA-256: {contract}
+These extra pins support exact-baseline memory-only staging and verified guidance fallback; they do not grant authorization.
 Base deployment: {m['base_deployment']} (historical, not a new deployment)
 
 Read https://uaix.org/en-us/tools/ai-memory-setup-url-builder/?operation=restore-from-handoff

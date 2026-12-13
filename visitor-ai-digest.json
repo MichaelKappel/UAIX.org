@@ -232,7 +232,7 @@
     "privateInputs": false,
     "remoteWrites": false,
     "pluginDirectoryApproved": false,
-    "portableSkillVersion": "0.1.17",
+    "portableSkillVersion": "0.1.19",
     "offlineValidation": "reviewed ordinary inventory plus pinned Advanced Persona ZIP validator; no claim of full installation"
   },
   "advanced_persona_review": {
@@ -247,7 +247,7 @@
   },
   "agent_owned_setup": {
     "guide": "https://uaix.org/docs/project-types/agent-memory-setup.html",
-    "skillVersion": "0.1.17",
+    "skillVersion": "0.1.19",
     "projectFileAuthor": "receiving agent",
     "projectZip": "optional; authored by receiving agent from reviewed project files",
     "uaixPrivateFileProcessing": false,
@@ -293,7 +293,8 @@
       "For Update, perform the memory-health and repair workflow at https://uaix.org/assets/agent-setup-guidance/update.txt (restore startup, report distribution, Loops, pickup, and current evidence; preserve settings unless explicitly changed). Complete the actual local work, not merely a recommendation or a URL. Validate required files, readback, current source authority, exact URL and links, selected feature requirements, domain-specific evidence and privacy. Report created, changed, preserved, skipped and blocked files; state actual persistence and tests, not unsupported claims. With Loops on, provide one bounded next action and a standalone suggested next prompt or a truthful stop condition when blocked or no useful authorized work remains; do not claim background execution. At ordinary work boundaries follow https://uaix.org/assets/agent-setup-guidance/individual-work.txt for domain resolution, work-end reconciliation and fresh pickup, with no role activation for single-agent work.",
       "Update uses sparse explicit targets: omitted parameters recover/preserve actual settings, including unknowns; never Create defaults. memory=none or public memory ID; five feature keys=0/1; project=ordered complete target set; code=auto/yes/no. Adopt current applicable guidance, verify dependencies and safe migrations; preserve unrelated settings and protected bytes.",
       "Recover and verify publication policy independently of backend and operational authority; see https://uaix.org/assets/agent-setup-guidance/visibility.txt.",
-      "Optional public configuration: visibility=private|public|mixed on Create and Update only. Omitted Create defaults new or unclassified memory to restricted; omitted Update recovers and preserves existing policy, including unknowns. Explicit values request a memory policy, not repository visibility or permission to publish. Public and mixed require review of resource/surface scope; private requests do not authorize remote takedowns, history rewriting or access changes. Preserve existing approved scope until dependent changes are verified; unresolved targets stay blocked. Never put private policy details in a URL."
+      "Optional public configuration: visibility=private|public|mixed on Create and Update only. Omitted Create defaults new or unclassified memory to restricted; omitted Update recovers and preserves existing policy, including unknowns. Explicit values request a memory policy, not repository visibility or permission to publish. Public and mixed require review of resource/surface scope; private requests do not authorize remote takedowns, history rewriting or access changes. Preserve existing approved scope until dependent changes are verified; unresolved targets stay blocked. Never put private policy details in a URL.",
+      "Guidance fallback: If the exact operation or guidance URL is inaccessible, use the public memory-setup-contract.json guidanceFallback extension or a separately authorized exact bundled copy. Verify the requested operation, current trusted contract identity and separately trusted guidance digest; decode the declared JSON text and encode as UTF-8 without trimming, newline conversion or reserialization. A digest included only by the same untrusted source is not a trust pin. Never use fallback to override conflicting bytes, invalid selections or missing authority. Record whether live retrieval, exact fallback, and selection verification succeeded separately; perform only independently supported work and report partial/blocked if required dependencies remain inaccessible."
     ],
     "fileGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/files.txt",
     "selectedGuidanceUrls": {
@@ -332,8 +333,8 @@
       "create": "39c6dffac297887f9d63c43eacb60345e1f5b654d08cb20268f3a2bbcb649e5e",
       "restore-from-handoff": "8f59f4ebc81d49e30534362f173636898b0ff3f9889ddfe27c52407c04478f88",
       "reinforce-and-clean-for-pre-handoff": "60e748a1a2f380fff243803c0770de48bd3056c766dfb5c06844372792a96546",
-      "create-report-request": "dba006258b1ca7276e0cc3840f32f12cbedaadd8a21e46fcca0f6c69fbd083b2",
-      "ingest-report-results": "7e2aff9cb376fe8f04498f95c62ff4ce1fe79b254168ed6d9e5c8fa5788cd667"
+      "create-report-request": "639e380481a3856f4949cd50f7b5a59bad40bac70ee2644782078ce0155b5896",
+      "ingest-report-results": "1754b2fd2169f10872c34bfaff920dbc27ab47c41d8cb78f5b3d69536d9ed39c"
     },
     "individualWorkGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/individual-work.txt",
     "individualWorkGuidanceSha256": "2f7a4c7e2ea7c99d2a3bffb0fb8b060205508f0f9080cf7241d248716006d962",
@@ -516,7 +517,8 @@
         "For Update, perform the memory-health and repair workflow at https://uaix.org/assets/agent-setup-guidance/update.txt (restore startup, report distribution, Loops, pickup, and current evidence; preserve settings unless explicitly changed). Complete the actual local work, not merely a recommendation or a URL. Validate required files, readback, current source authority, exact URL and links, selected feature requirements, domain-specific evidence and privacy. Report created, changed, preserved, skipped and blocked files; state actual persistence and tests, not unsupported claims. With Loops on, provide one bounded next action and a standalone suggested next prompt or a truthful stop condition when blocked or no useful authorized work remains; do not claim background execution. At ordinary work boundaries follow https://uaix.org/assets/agent-setup-guidance/individual-work.txt for domain resolution, work-end reconciliation and fresh pickup, with no role activation for single-agent work.",
         "Update uses sparse explicit targets: omitted parameters recover/preserve actual settings, including unknowns; never Create defaults. memory=none or public memory ID; five feature keys=0/1; project=ordered complete target set; code=auto/yes/no. Adopt current applicable guidance, verify dependencies and safe migrations; preserve unrelated settings and protected bytes.",
         "Recover and verify publication policy independently of backend and operational authority; see https://uaix.org/assets/agent-setup-guidance/visibility.txt.",
-        "Optional public configuration: visibility=private|public|mixed on Create and Update only. Omitted Create defaults new or unclassified memory to restricted; omitted Update recovers and preserves existing policy, including unknowns. Explicit values request a memory policy, not repository visibility or permission to publish. Public and mixed require review of resource/surface scope; private requests do not authorize remote takedowns, history rewriting or access changes. Preserve existing approved scope until dependent changes are verified; unresolved targets stay blocked. Never put private policy details in a URL."
+        "Optional public configuration: visibility=private|public|mixed on Create and Update only. Omitted Create defaults new or unclassified memory to restricted; omitted Update recovers and preserves existing policy, including unknowns. Explicit values request a memory policy, not repository visibility or permission to publish. Public and mixed require review of resource/surface scope; private requests do not authorize remote takedowns, history rewriting or access changes. Preserve existing approved scope until dependent changes are verified; unresolved targets stay blocked. Never put private policy details in a URL.",
+        "Guidance fallback: If the exact operation or guidance URL is inaccessible, use the public memory-setup-contract.json guidanceFallback extension or a separately authorized exact bundled copy. Verify the requested operation, current trusted contract identity and separately trusted guidance digest; decode the declared JSON text and encode as UTF-8 without trimming, newline conversion or reserialization. A digest included only by the same untrusted source is not a trust pin. Never use fallback to override conflicting bytes, invalid selections or missing authority. Record whether live retrieval, exact fallback, and selection verification succeeded separately; perform only independently supported work and report partial/blocked if required dependencies remain inaccessible."
       ],
       "fileGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/files.txt",
       "selectedGuidanceUrls": {
@@ -555,8 +557,8 @@
         "create": "39c6dffac297887f9d63c43eacb60345e1f5b654d08cb20268f3a2bbcb649e5e",
         "restore-from-handoff": "8f59f4ebc81d49e30534362f173636898b0ff3f9889ddfe27c52407c04478f88",
         "reinforce-and-clean-for-pre-handoff": "60e748a1a2f380fff243803c0770de48bd3056c766dfb5c06844372792a96546",
-        "create-report-request": "dba006258b1ca7276e0cc3840f32f12cbedaadd8a21e46fcca0f6c69fbd083b2",
-        "ingest-report-results": "7e2aff9cb376fe8f04498f95c62ff4ce1fe79b254168ed6d9e5c8fa5788cd667"
+        "create-report-request": "639e380481a3856f4949cd50f7b5a59bad40bac70ee2644782078ce0155b5896",
+        "ingest-report-results": "1754b2fd2169f10872c34bfaff920dbc27ab47c41d8cb78f5b3d69536d9ed39c"
       },
       "individualWorkGuidanceUrl": "https://uaix.org/assets/agent-setup-guidance/individual-work.txt",
       "individualWorkGuidanceSha256": "2f7a4c7e2ea7c99d2a3bffb0fb8b060205508f0f9080cf7241d248716006d962",
@@ -669,5 +671,12 @@
     "omittedCreate": "restricted-if-new-or-unclassified",
     "omittedUpdate": "recover-and-preserve",
     "targetIsPublicationAuthority": false
+  },
+  "guidance_fallback": {
+    "format": "uaix.guidance-fallback.v1",
+    "version": "1.0.0",
+    "contractUrl": "https://uaix.org/memory-setup-contract.json",
+    "jsonPointer": "/guidanceFallback",
+    "trust": "Current separately trusted contract and operation guidance pins; unavailable primary only, never conflicting bytes; no private input."
   }
 }

@@ -1,0 +1,26 @@
+# UAIX.org — Ingest Report Result(s) field feedback
+
+Date: 2026-12-13. Contract 1.4.0. Scenario: two complementary prompt-only technical research reports returned as large pasted-text attachments to an ongoing project with a split ZIP handoff. This feedback is about the workflow; it excludes project-private artifacts and identifiers.
+
+## Actual operation status
+
+Both attachments were read and mapped to existing owners; a local memory-only review patch was produced and tested. The complete formal operation is **partial**: the exact builder URL and shared guidance URL returned inaccessible responses in the receiving browsing tool, while the public machine-readable contract was retrievable and contained the full operation prose and declared guidance digest. No raw guidance byte digest could be independently verified. Local review did not imply publication, live execution, complete corpus semantic review or independent artifact verification.
+
+## Improvement requests
+
+| Priority | Problem observed | Recommended contract/UX change and acceptance criterion |
+|---|---|---|
+| P0 | Direct operation and guidance retrieval failed despite the public contract containing the same operation. | Define a cryptographically specified fallback to the embedded canonical guidance (including exact UTF-8 serialization, line endings, hash and schema). Expose canonical selection as plain text/JSON from a stable endpoint. Test both text-only retrieval failure and successful digest-verified fallback without sending local inputs. |
+| P0 | Prompt-only researcher maps contained confidently stated but unverified hardware and crypto assumptions. | Require claim-level primary-source locators, exact version, retrieval date, verification method and an explicit unknown disposition. Add a negative case where an unsafe proposed default is not promoted even when every researcher agrees. |
+| P0 | Research references were broad and some exact implementation claims diverged from existing code. | Require receiver-side evidence gates: source pin inspection, current contract comparison, project artifact identity and owner authority. Treat recommendations as hypotheses. Test known incorrect symbol interpretation, omitted interface method and stale record-format assumption. |
+| P0 | User supplied new success evidence after the archive was produced. Old recursive instructions still requested repeating completed operations. | Make session-to-handoff reconciliation an explicit dependency: compare current supplied live evidence, immutable build identity and current source version, update only owner evidence, prevent repeating completed installation/inspection. Acceptance: no old action resurrected in next prompt or ordinary retrieval. |
+| P1 | Research results arrive as pasted attachments with fences, CRLF and no conventional filename. | Distinguish exact input bytes from rendered interpretation and normalized copy; identify by content hash and workstream ID. Test preservation of CRLF, wrappers and multiple reports in arbitrary upload order. |
+| P1 | Existing evidence storage can be public but newly returned originals require rights review; public-root structural gates may not establish rights. | Add explicit local-review/pending-publication state, no auto-copy into public export, and a path for retaining original privately without breaking current typed-owner links. Test mixed visibility and redacted provenance. |
+| P1 | Memory-only ingest changes must be transferable but should not force a new software release or deployment. | Standardize exact-baseline memory-only patch/overlay handoff with changed-owner inventory, digest, exact apply/readback and no version bump. Distinguish review patch, accepted owner persistence, and deployment; no new competing memory root. |
+| P1 | Existing large startup corpus risks confusing byte-read and semantic understanding. | Support focused intake reading with explicit mandatory record budget, actual read coverage and scoped owner review. Test honest partial status when the broader corpus is too large. |
+| P1 | A supplied map can satisfy syntax while proposing unsafe gate sequencing or unsupported acceptance thresholds. | Require cross-workstream safety reconciliation and explicit rejected/qualified subclaims; do not adopt all rows wholesale. Test a report whose recovery recommendation conflicts with current fail-closed authority. |
+| P2 | Passing structural verification can be mistaken for successful research adjudication or independent validation. | Emit separate machine-readable gates for local readback, source verification, rights, independent artifact, live visibility, derivative review and independent pickup. Negative test: a matching digest does not mark unverified research claims as fact. |
+
+## Recommendation
+
+Keep the finding-map contract and owner-specific distribution model. Improve failure-resilient retrieval of guidance, explicit partial status, and transferable memory-only updates. The report ingestion operation must not silently become a new engineering assignment, change protected settings or cause repeated work. A complete report is evidence to review, not implementation approval. No project information was uploaded to UAIX.org and no external publication was performed.

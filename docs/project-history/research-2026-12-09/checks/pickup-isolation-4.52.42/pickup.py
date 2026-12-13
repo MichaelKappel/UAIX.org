@@ -226,6 +226,9 @@ def guidance_identities(root,deps,review):
     for row in handoffs:
         op=row['builderOperation'];require(row['guidanceUrl']==ops[op] and row['sha256']==hashes[op],'handoff guidance contract mismatch: '+op)
     require(reachable==GUIDANCE_PATHS,'closed guidance contract coverage mismatch')
+    fallback=contract.get('guidanceFallback',{}); require(fallback.get('format')=='uaix.guidance-fallback.v1' and fallback.get('version')=='1.0.0' and fallback.get('operationPaths')==expected and set(fallback.get('records',{}))==GUIDANCE_PATHS,'lossless fallback inventory mismatch')
+    for p,row in fallback['records'].items():
+        b=verified(root,deps[p]); require(row.get('url')=='https://uaix.org/'+p and row.get('encoding')=='json-string' and row.get('textEncoding')=='UTF-8' and row.get('bytes')==len(b) and row.get('sha256')==sha(b) and isinstance(row.get('text'),str) and row['text'].encode('utf-8')==b,'lossless fallback bytes mismatch: '+p)
     return len(reachable)
 
 class Pickup:

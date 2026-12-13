@@ -387,7 +387,7 @@
       if (mode()==="add-project-type") {const id=addProject.querySelector("[data-add-project-type]").value;if(id)url.searchParams.set("project",id);}
       return url.toString();
     }
-    function currentPrompt(url) {
+    function baseCurrentPrompt(url) {
       if (!existing()) return buildAgentPrompt(root, options, url);
       if (isReport()) return reportPrompt(url);
       if (isHandoff()) {
@@ -396,6 +396,11 @@
         return [operation().label+". Read "+url+". Use the existing authorized project or supplied handoff; preserve its approved configuration.", "Verified English execution guidance: contract "+check.contractVersion+"; SHA-256 "+check.sha256+".", ...options.agent_operations.workflows[mode()]].join("\n\n");
       }
       return isUpdate()?buildExistingUpdatePrompt(root, options, url):extensionPrompt(url);
+    }
+    function currentPrompt(url) {
+      const prompt=baseCurrentPrompt(url), f=options.agent_operations.fallback;
+      if(!f || prompt.startsWith("STOP:"))return prompt;
+      return prompt+"\n\nVerified candidate fallback locator: "+f.url+"#guidanceFallback; contract SHA-256: "+f.contractSha256+"; operation guidance SHA-256: "+f.guidancePins[mode()]+". Use exact UTF-8 JSON string bytes only if primary retrieval is unavailable and the current pins/source are separately trusted. Conflicting bytes block. Fallback is not live selection verification or authority.";
     }
     const primary = root.querySelector("[data-project-primary]");
     const invalid = root.querySelector("[data-invalid-selection]");

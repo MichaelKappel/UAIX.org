@@ -1,17 +1,17 @@
 **Feature/improvement focus**
 
-Review the frozen 1.0.0 successor candidates against remaining schema, validator, wizard, example and bundle consumers; preserve the complete interoperability program and current normative contracts.
+Advance INT-01/03/06/07 using the refined report lifecycle and actual returned evidence. Preserve the full interoperability program and frozen candidates.
 
 **Code/source changes**
 
-- Verify separately conveyed sender and candidate pins; read the exact contract schemas and program adoption gates. Direction/preparation is approved, final byte adoption is not. Do not mutate frozen candidate bytes without new digest review.
-- Map each remaining current consumer to its exact contract scope; prepare isolated candidate conversions or document historical scope. Preserve native v1 client semantics, legacy bytes, protected anchors and held reports. No public registry activation, real mutation adapter or external write.
-- Prepare the exact coordinated registry/schema migration and safe rollback decision. Review independently available translation, accessibility, client and hosted evidence only under actual authorization; keep the deferred To Do intact.
+- Verify actual sender pins and current contract fallback identities; recover required startup and focused owners. Review new/changed returned reports only when actually available, using stable assignment IDs, exact raw/derivative identity, claim-level source and current-owner verification. Do not regenerate the six prepared research assignments or repeat completed local implementation merely because an older handoff requests it.
+- Reconcile unsafe or contradictory subclaims, rights, current session evidence and scope before accepting knowledge. Use an exact-baseline staged memory-only patch only if authorized and useful; obtain explicit exact approval, verify readback and distinguish active persistence from staging.
+- Continue the existing exact successor schema/validator/wizard/example/bundle consumer review and known note-text versus serialized-JSON hash discrepancy when applicable evidence or authority changes. Preserve candidate bytes until a new digest review. No final-byte adoption, public registry activation or external mutation.
 
 **Automated tests/checks**
 
-- Run pinned candidate schema, binding, authority, non-mutation, idempotency and byte-readback tests plus applicable Restore, intake, report, retention and release checks. Test current/generated consumer parity and preserve historical evidence.
-- Record remaining adoption gates separately from local reference results. Obtain explicit final digest approval and separate release authorization before any normative activation; do not repeat unchanged external blockers.
+- Run focused report lifecycle fallback, claim, rights, patch, no-replay and verification dimension tests for demonstrated changes; verify applicable Restore, retention, intake, report and release identity gates.
+- Keep source verification, local semantic reconciliation, hosted behavior, independent acceptance and final contract governance separate; do not repeat unchanged blockers.
 
 **Stop condition**
 

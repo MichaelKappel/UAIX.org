@@ -92,6 +92,7 @@ foreach ($setupOptions['prompt_builder']['modes'] ?? [] as $i => $mode) {
 }
 $agentContract = json_decode(file_get_contents(dirname(__DIR__,4).'/memory-setup-contract.json'), true, 64, JSON_THROW_ON_ERROR);
 $setupOptions['agent_operations'] = ['entries'=>$agentContract['operations'], 'workflows'=>$agentContract['workflows']];
+$setupOptions['agent_operations']['fallback']=['url'=>'https://uaix.org/memory-setup-contract.json','contractSha256'=>hash_file('sha256',dirname(__DIR__,4).'/memory-setup-contract.json'),'guidancePins'=>$agentContract['agentEntry']['operationGuidanceSha256']];
 $verifiedUpdate=\Uaix\Http\PublicSetup::verifiedUpdateGuidance(dirname(__DIR__,4),$agentContract);
 $setupOptions['agent_update'] = ['url'=>$agentContract['agentEntry']['updateGuidanceUrl'], 'steps'=>$verifiedUpdate===null?[]:[$verifiedUpdate], 'available'=>$verifiedUpdate!==null, 'sha256'=>$agentContract['agentEntry']['updateGuidanceSha256'], 'contractVersion'=>$agentContract['agentEntry']['version'], 'language'=>'en'];
 if($verifiedUpdate===null)$setupOptions['agent_operations']['workflows']['update']=[];
@@ -210,6 +211,7 @@ if (!$guidanceBlocked&&!in_array(trim($guidance), $guidanceParts, true)) {
     array_unshift($guidanceParts, trim($guidance));
 }
 $serverPrompt=$guidanceBlocked?('STOP: '.($isHandoffGuidance?'Operation':'Update').' guidance integrity or availability blocked. No executable URL or prompt; verify the current revision or use a verified local snapshot for explicitly bounded work. Never substitute Create defaults.'):($public['selectionValid']?$operation['label']."\n\nRead this exact configured URL: ".$public['url']."\n\nHonor the public selections below; no additional form, JavaScript, full prompt, MCP, upload or UAIX-generated project ZIP is required. Use only authorized project tools. Preserve unspecified settings; apply explicitly requested Update targets only after evidence and migration checks.\n\n".json_encode($public,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)."\n\n".implode("\n\n",$guidanceParts):"STOP: invalid or conflicting public selections. No authorized executable URL or prompt. Review the requested changes and submit a corrected URL.");
+if(!$guidanceBlocked&&$public['selectionValid'])$serverPrompt.="\n\nVerified candidate fallback locator: https://uaix.org/memory-setup-contract.json#guidanceFallback; contract SHA-256: ".$setupOptions['agent_operations']['fallback']['contractSha256']."; operation guidance SHA-256: ".($agentContract['agentEntry']['operationGuidanceSha256'][$defaultPromptMode]??'unknown').". Use exact UTF-8 JSON string bytes only if primary retrieval is unavailable and the current pins/source are separately trusted. Conflicting bytes block. Fallback is not live selection verification or authority.";
 ?>
 <section
     class="uaix-memory-setup-url-builder"

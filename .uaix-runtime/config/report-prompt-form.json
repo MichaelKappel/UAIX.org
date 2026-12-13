@@ -588,6 +588,50 @@
               }
             ],
             "default": "primary"
+          },
+          {
+            "id": "output-level",
+            "label": {
+              "en-us": "Allowed report output",
+              "es-es": "Formato permitido del informe",
+              "fr-fr": "Formats autorisés du rapport",
+              "zh-cn": "允许的报告输出"
+            },
+            "kind": "select",
+            "required": false,
+            "default": "except-rendered-math",
+            "options": [
+              {
+                "id": "except-rendered-math",
+                "label": {
+                  "en-us": "Anything except rendered equations",
+                  "es-es": "Todo excepto ecuaciones renderizadas",
+                  "fr-fr": "Tout sauf les équations rendues",
+                  "zh-cn": "除渲染数学公式外均可"
+                },
+                "instruction": "Use the default output level: allow all useful content except rendered mathematical equations. Use plain-text/code formulas; keep images, charts, diagrams, tables, and other formats available."
+              },
+              {
+                "id": "text-first",
+                "label": {
+                  "en-us": "Text-first portable output",
+                  "es-es": "Salida portátil centrada en texto",
+                  "fr-fr": "Sortie portable axée sur le texte",
+                  "zh-cn": "文本优先的可移植输出"
+                },
+                "instruction": "Explicitly select text-first portable output: use headings, lists, tables, links and code; avoid embedded visual media and rendered equations; preserve formulas as plain text/code."
+              },
+              {
+                "id": "unrestricted",
+                "label": {
+                  "en-us": "Unrestricted (including rendered equations)",
+                  "es-es": "Sin restricciones (incluye ecuaciones renderizadas)",
+                  "fr-fr": "Sans restriction (équations rendues incluses)",
+                  "zh-cn": "不限制（包括渲染数学公式）"
+                },
+                "instruction": "Explicitly override the default: unrestricted relevant report formatting, including rendered equations, is permitted. Check export limitations and provide copyable textual equivalents for essential formulas when practical."
+              }
+            ]
           }
         ]
       }

@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uaix.org/schemas/uaix-report-verification-v1.json",
+  "title": "UAIX report verification candidate",
+  "type": "object",
+  "required": [
+    "format",
+    "gates",
+    "overall"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "const": "uaix.report-verification.v1"
+    },
+    "gates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "identity",
+        "structure",
+        "reading",
+        "claim-evidence",
+        "applicability",
+        "authority",
+        "rights",
+        "persistence",
+        "derivatives",
+        "independent-artifact",
+        "live-public",
+        "live-restricted",
+        "independent-pickup"
+      ],
+      "properties": {
+        "identity": {
+          "$ref": "#/$defs/observation"
+        },
+        "structure": {
+          "$ref": "#/$defs/observation"
+        },
+        "reading": {
+          "$ref": "#/$defs/observation"
+        },
+        "claim-evidence": {
+          "$ref": "#/$defs/observation"
+        },
+        "applicability": {
+          "$ref": "#/$defs/observation"
+        },
+        "authority": {
+          "$ref": "#/$defs/observation"
+        },
+        "rights": {
+          "$ref": "#/$defs/observation"
+        },
+        "persistence": {
+          "$ref": "#/$defs/observation"
+        },
+        "derivatives": {
+          "$ref": "#/$defs/observation"
+        },
+        "independent-artifact": {
+          "$ref": "#/$defs/observation"
+        },
+        "live-public": {
+          "$ref": "#/$defs/observation"
+        },
+        "live-restricted": {
+          "$ref": "#/$defs/observation"
+        },
+        "independent-pickup": {
+          "$ref": "#/$defs/observation"
+        }
+      }
+    },
+    "overall": {
+      "enum": [
+        "partial",
+        "verified-within-declared-gates"
+      ]
+    }
+  },
+  "$defs": {
+    "observation": {
+      "type": "object",
+      "required": [
+        "status",
+        "reason",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "verified",
+            "partial",
+            "blocked",
+            "failed",
+            "not-run",
+            "unknown",
+            "not-applicable"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "scope": {
+          "type": "string"
+        }
+      },
+      "if": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "overall": {
+            "const": "verified-within-declared-gates"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gates": {
+            "properties": {
+              "identity": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "structure": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "reading": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "claim-evidence": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "applicability": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "authority": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "rights": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "persistence": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "derivatives": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "independent-artifact": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "live-public": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "live-restricted": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              },
+              "independent-pickup": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "verified",
+                      "not-applicable"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
