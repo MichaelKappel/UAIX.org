@@ -159,6 +159,16 @@ final class PageController
                 $localized->translationState
             );
         }
+        // Interim safety advisory: do not present superseded unsafe examples as current guidance.
+        if (\Uaix\Support\InteroperabilityFoundation::isLegacyGetPage($record->path)) {
+            $localized = new LocalizedContent($record, $locale, $localized->title,
+                'RFC 9110 — GET / HEAD: safe retrieval; authorized mutation requires an appropriate method.',
+                \Uaix\Support\InteroperabilityFoundation::safeGetAdvisory($locale->tag), false, 'notice');
+        } elseif ($record->type !== 'post' && in_array($record->path, ['', 'about', 'press', 'uaix-disambiguation', 'uai-1-disambiguation'], true)) {
+            $localized = new LocalizedContent($record, $locale,
+                \Uaix\Support\InteroperabilityFoundation::brand($localized->title), \Uaix\Support\InteroperabilityFoundation::brand($localized->excerpt),
+                \Uaix\Support\InteroperabilityFoundation::brand($localized->html), $localized->reviewed, $localized->translationState);
+        }
         $metadata = $this->seo->forContent($localized, $unprefixed);
         $body = match (true) {
             $record->path === '' => $this->renderHome($locale),

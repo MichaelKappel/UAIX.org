@@ -163,7 +163,8 @@ final class SeoService
             $title = sprintf($titleTemplate, $content->title);
         }
 
-        $description = $this->contentDescription($content);
+        $title = \Uaix\Support\InteroperabilityFoundation::brand($title);
+        $description = \Uaix\Support\InteroperabilityFoundation::brand($this->contentDescription($content));
 
         $topics = $this->topicsForPath($record->path);
         $pageType = $this->structuredPageType($record->type, $record->path);
@@ -288,7 +289,7 @@ final class SeoService
     {
         $pack = $this->localizer->pack($locale);
 
-        return $this->localizer->literal($pack, self::FULL_SITE_NAME) . ' (UAIX)';
+        return \Uaix\Support\InteroperabilityFoundation::name($locale->tag) . ' (UAIX)';
     }
 
     private function localizedUrl(Locale $locale, string $path): string
@@ -407,7 +408,7 @@ final class SeoService
             [
                 '@type' => 'Organization',
                 '@id' => $organizationId,
-                'name' => $this->translated($locale, self::FULL_SITE_NAME),
+                'name' => \Uaix\Support\InteroperabilityFoundation::name($locale->tag),
                 'alternateName' => 'UAIX',
                 'url' => $root,
                 'description' => $this->translated(

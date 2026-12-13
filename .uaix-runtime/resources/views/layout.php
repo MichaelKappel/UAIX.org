@@ -205,7 +205,7 @@ $renderItems = static function (
                     <span class="site-branding__mark site-branding__mark--image"><img class="site-branding__mark-image" src="/assets/press/transparent/uaix-shield-thumbnail-192.png" width="192" height="192" alt="<?= $escape($t('UAIX shield mark')) ?>" decoding="async"></span>
                     <span class="site-branding__copy">
                         <span class="site-branding__record"><?= $escape($t('Public interoperability charter')) ?></span>
-                        <span class="site-branding__textual"><span class="site-branding__eyebrow">UAIX</span><span class="site-branding__title">Universal Artificial Intelligence Exchange</span><span class="site-branding__subline"><?= $escape($t('Public standards publication')) ?></span></span>
+                        <span class="site-branding__textual"><span class="site-branding__eyebrow">UAIX</span><span class="site-branding__title"><?= $escape(\Uaix\Support\InteroperabilityFoundation::name(is_string($locale) ? $locale : $locale->tag)) ?></span><span class="site-branding__subline"><?= $escape($t('Public standards publication')) ?></span></span>
                     </span>
                 </a>
             </div>

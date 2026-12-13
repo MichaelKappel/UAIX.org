@@ -18,7 +18,7 @@ Canonical source owns route inventory, locale support, sitemap/hreflang, search 
 
 ## Access Contracts
 
-Minimal Access is URL-only, read-only GET without body, authentication, custom headers, JavaScript dependency or mutation; its response keys are code and url. GET-Action is a separate bounded L0/L1 fallback profile with consent, idempotency/nonce, quotas, auditing, crawler safeguards, no query-string secrets, and POST JSON equivalents for capable clients. Do not extend its exceptional write semantics to ordinary HTTP discovery.
+Minimal Access is URL-only, read-only GET without body, authentication, custom headers, JavaScript dependency or mutation; its response keys are code and url. The existing GET-Action profile describes a bounded L0/L1 fallback with write-capable GET and mitigation controls. This is source-observed legacy/current shipped semantics, not recommended safe HTTP behavior: RFC 9110 §9.2.1 requires disallowing unsafe actions under safe methods (see https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1). Consent, nonce, idempotency and crawler controls do not change method semantics. Do not recommend or execute unsafe GET domain mutations; retain safe discovery, preview, form, status and readback. Coordinate the public contract, examples, validators, clients and version decision in [UAIX-INT-03](interoperability-program.uai#uaix-int-03--url-first-and-universal-web-interaction); no normative public profile changed by this memory update.
 
 Keep Setup URL Builder and Package Wizard navigation/prompt parity as described in [context](context.uai#current-product-decisions). Advanced Persona source preservation and all readiness distinctions follow [architecture](architecture.uai#advanced-persona).
 

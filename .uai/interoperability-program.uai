@@ -1,0 +1,3307 @@
+---
+uai: "1.0"
+type: development-program
+title: "Universal AI Interoperability Development Program"
+project: "UAIX.org"
+status: active
+visibility: restricted-pending-owner-review
+---
+
+# Universal AI Interoperability Development Program
+
+This is the single task-scoped program planning owner. Progress owns current session status; Totem owns enduring purpose; existing typed domain owners retain operational authority. Requirements below are planned work, not claims of implementation or new grants. Part 2 provides the ten-workstream structure; Part 1 supplies detailed technical requirements. The user designated these documents as the current priority. No original conversation is required to locate this program.
+
+## Source and authority
+
+- Owner-supplied Part 1 (Full-Spectrum Capability-Adaptive AI Interoperability, Computability and Interaction Initiative), SHA-256 `8e863957104e84cdb44ec74c736f26ee3482fefe2f6da37ade417c60829579c0`; sections 1–67.
+- Owner-supplied Part 2 (Universal AI Interoperability Development Program), SHA-256 `80640d42c0943caa32379c346b2a9e9e38e1e19094b620f760ffa9491867a5e9`; sections 1–14.
+- Both source documents specifically authorize the UAIX.org Totem amendment only; no Taboo, Talisman, default generated package Totem, source persona, Carcinus, deployment or external infrastructure changes. Original source documents are not bundled as a competing instruction owner; the planning content is consolidated here.
+- Current owner decision: this program supersedes the report-workflow dogfood as the active priority. Retain report-workflow validation under INT-06/07; the comprehensive research refresh and AIWikis cutover remain deferred to a genuine program Stop, not an automatic execution.
+- Preserve native PHP/JS architecture, approved project and agent types, effective configuration, mixed visibility, Loops, File Handoff, current evidence custody and historical release identities. No new role inferred. The source reports from Carcinus domains 1–8, supplementary persona/publishing and Carcinus Restore/Pre-Handoff/blank-agent feedback are not in this supplied archive under those identities; request authorized exact originals. Ten existing UAIX Improvement reports remain held with incomplete semantic/rights review. Review and ingest only accepted findings into actual typed owners with section/revision evidence, never whole reports in startup.
+
+## Sequencing and status discipline
+
+P0 authority/correctness: INT-00, INT-01, INT-03 and applicable security and verification requirements. P1 discovery/computability: INT-02 and relevant INT-08. P2 execution interoperability: INT-04. P3 three-direction asynchronous collaboration: INT-05. P4 governed memory/evidence/adoption: INT-06/07/08. P5 continuous standards review: INT-09. Security and verification are cross-cutting from P0. Workstream dependencies are implementation gates, not prohibitions on independently supported discovery or safe review. Status values: planned, in progress, implemented but unverified, verified, blocked, deferred, requires owner decision, not applicable, superseded. Separate structural, source, runtime, live, authorization, independent client and receiver evidence. Do not roll all versions together or silently change already published normative identifiers.
+
+## Actual foundation observations
+
+- Current local release metadata identifies application 3.198.0, historical base deployment 2026.12.06.52, UAI-1 current launch baseline and setup contract 1.4.0. Read exact private identity from the current snapshot manifest. Official upstream versions and live origin are not independently established.
+- `agent-capability-ladder.json#levels` has L0–L5 with L2 schema-capable tool user; `agent-capability-framework.json#levels` has L0–L6 with L2 approval-bound tool user; `spec/agent-executability-matrix.json#levels` has L0–L7 with L2 browser forms, L3 structured POST, L4 owned mutation, L5 readback. These are source-observed, not interchangeable meanings. Part 1 proposed canonical L0–L7 is a starting direction, not an adopted contract. No mapping or version transition has yet been approved.
+- `get-action-pattern.json` declares a GET action URL, idempotency for write-capable actions and matching POST for higher clients; `public-surface.uai#access-contracts` describes the existing bounded profile. RFC 9110 §9.2.1, https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1 (IETF Standards Track, June 2022; primary source inspected 2026-12-12) requires unsafe requested actions to be disallowed under safe methods. §9.2.2 distinguishes idempotency. This is a standards conflict, not proof a live endpoint mutates. No unsafe action may be recommended as safe; do not silently rewrite published profile/version. Maintain useful safe GET/HEAD discovery/preview/readback and authorized mutation via appropriate methods.
+- Full technology freshness and protocol versions, hosted visibility, complete semantic reconciliation, independent receiver and report acceptance remain separate incomplete gates. See current typed owners for exact settings and actual evidence.
+
+## Current terminology and foundation decision
+
+Owner terminology: Advanced Intelligence (AI); Universal Advanced Intelligence Exchange (UAIX); Universal Advanced Intelligence (UAI). Use this in new UAIX-authored material without excluding basic agents or asserting consciousness. Preserve external titles, quotations, released normative identifiers, legacy localization lookup keys and immutable evidence. See [style](style.uai#advanced-intelligence-terminology). Current native presentation starts the rebrand; remaining authored copy, generated discovery, graphical assets and portable package mirrors require coordinated reconciliation, including independently reviewed translations.
+
+RFC 9110 §§9.2.1–9.2.2 verified again against the official IETF source. Native implementation advisories replace unsafe instructional examples on the four principal GET-Action pages. The published JSON contracts and old examples remain intact pending a governed transition; do not use them to execute domain mutations. The private reference method and capability checks are not endpoint authorization, transport support or production enforcement. Legacy contract consumers need a versioned replacement and a machine-readable migration warning before release.
+
+### Canonical proposed capability definitions (INT-01)
+
+This is the single planning definition owner for the prospective capability revision, not a new active public contract. Exact source-scoped meanings below are a compatibility inventory, not equivalence assertions. Each source's original version and bytes remain authoritative for its historical semantics. Unknown, unavailable or unauthorized abilities cannot satisfy a required ability. Actual eligibility requires capability plus authority and further operation-specific consent, validation and outcome checks.
+
+```json
+{
+  "schema": "uaix.capability-definition-draft.v0",
+  "status": "proposed-not-normative",
+  "legacySources": {
+    "agent-capability-ladder.json": {
+      "sha256": "a0e8856a255704af34cf8f3971ad62ab89196a5bf569f81d8b95a921e486a827",
+      "levels": {
+        "L0": "URL-only chatbot",
+        "L1": "Single-step URL synthesizer",
+        "L2": "Schema-capable tool user",
+        "L3": "Scoped autonomous workflow agent",
+        "L4": "Multi-step workflow coordinator",
+        "L5": "Governed multi-agent or audited system"
+      }
+    },
+    "agent-capability-framework.json": {
+      "sha256": "f3c8ebb8cf138ae71da25f56731158f0ae3d383e912f25b7e3baa0e807460cdc",
+      "levels": {
+        "L0": "Rule-Based Workflow / static format follower",
+        "L1": "Basic Responder / prompt-bound assistant",
+        "L2": "Tool User / approval-bound co-pilot requiring human approval",
+        "L3": "Bounded Operator / autonomous within explicit limits",
+        "L4": "Domain Actor / full-domain autonomous worker under boundaries",
+        "L5": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+        "L6": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory"
+      }
+    },
+    "uai-1-capability-ladder.json": {
+      "sha256": "f86312fea486df5ae4992b7b619c0fb59557804d90a42147a6a2df3703f96115",
+      "levels": {
+        "L0": "Rule-Based Workflow / static format follower",
+        "L1": "Basic Responder / prompt-bound assistant",
+        "L2": "Tool User / approval-bound co-pilot requiring human approval",
+        "L3": "Bounded Operator / autonomous within explicit limits",
+        "L4": "Domain Actor / full-domain autonomous worker under boundaries",
+        "L5": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+        "L6": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory"
+      }
+    },
+    "spec/agent-executability-matrix.json": {
+      "sha256": "25e7295eb371e95ea6b39b352c58a040268d581093f9e62f59f57a910dca9776",
+      "levels": {
+        "L0": "Read-only route discovery",
+        "L1": "Machine-readable manifest/schema discovery",
+        "L2": "Browser-open plus form submission",
+        "L3": "Structured HTTP JSON POST",
+        "L4": "Authenticated owned mutation",
+        "L5": "Restore/readback verification",
+        "L6": "Multi-agent handoff/reporting",
+        "L7": "Site-specific capability negotiation"
+      }
+    },
+    "uaix-agent-capability-catalog.json": {
+      "sha256": "83115720031e6b5dc96a4c51a883ddfdce3ac40003ecfab3af0b86afc70d6967",
+      "levels": {
+        "L0": "Rule-Based Workflow / static format follower",
+        "L1": "Basic Responder / prompt-bound assistant",
+        "L2": "Tool User / approval-bound co-pilot requiring human approval",
+        "L3": "Bounded Operator / autonomous within explicit limits",
+        "L4": "Domain Actor / full-domain autonomous worker under boundaries",
+        "L5": "Multi-Agent Collaborator / peer coordination with evidence handoff",
+        "L6": "Meta-Coordinator / orchestrates teams and long-running cross-domain memory"
+      }
+    },
+    "spec/capability-surface-matrix.json": {
+      "sha256": "e4128366090dfa43f56bb6d3dba185c1aeceeda6ec3c698c65f5cbfab958a36e",
+      "levels": {
+        "L0": "URL-only chatbot",
+        "L1": "URL synthesizer",
+        "L2": "Schema-capable agent",
+        "L3": "Tool agent",
+        "L4": "Workflow agent",
+        "L5": "Multi-agent runtime",
+        "L6": "Audited agent system"
+      }
+    }
+  },
+  "proposedProfiles": {
+    "L0": "Public text and URL reading",
+    "L1": "URL construction and compact response",
+    "L2": "Browser-assisted interaction",
+    "L3": "Structured HTTP and schema",
+    "L4": "Authenticated resource interaction",
+    "L5": "Outcome verification and restore",
+    "L6": "Multi-agent coordination",
+    "L7": "Dynamic capability negotiation"
+  },
+  "abilityStates": [
+    "supported",
+    "unsupported",
+    "unknown",
+    "prerequisites-required",
+    "unavailable",
+    "unauthorized"
+  ],
+  "authorityStates": [
+    "authorized",
+    "denied",
+    "unknown",
+    "consent-required"
+  ],
+  "independentAbilities": [
+    "supplied-text",
+    "attached-files",
+    "indexed-retrieval",
+    "cached-retrieval",
+    "live-get",
+    "head",
+    "url-construction",
+    "html",
+    "json",
+    "xml",
+    "pdf",
+    "exact-bytes",
+    "browser",
+    "javascript",
+    "forms",
+    "upload",
+    "download",
+    "custom-headers",
+    "http-post",
+    "http-put",
+    "http-patch",
+    "http-delete",
+    "http-query",
+    "authentication",
+    "oauth",
+    "mcp",
+    "a2a",
+    "webmcp",
+    "plugins",
+    "skills",
+    "local-code",
+    "persistent-memory",
+    "polling",
+    "events",
+    "background",
+    "multi-agent",
+    "outcome-verification",
+    "handoff-restore"
+  ],
+  "mappingRule": "Resolve by exact source and revision; no inferred equivalence, hierarchy or permission. The proposed L profiles describe interaction paths, not client ranking."
+}
+```
+
+## UAIX-INT-00 — Strategic foundation and authority
+
+**Program state**
+
+- Authoritative implementation owners: progress.uai; decisions.uai; report-synthesis.uai.
+- Dependencies: None; required intake and source access gates apply.
+- Priority: P0.
+- Status: In progress.
+- Evidence/blockers: Authorized Totem and program persistence; Carcinus source reports, complete startup semantic review, full intake rights review and standards baseline remain open.
+- Next actionable step: Finish scoped evidence intake and foundation inventory; do not wait on unavailable external reports to inspect local sources.
+- Source: Part 2 §5, UAIX-INT-00; Part 1 sections 3, 4, 5, 59.
+### Objective
+
+Establish the enduring objective, current technology baseline and complete operational development program.
+
+### Work
+
+- Perform the authorized Totem amendment.
+- Recover actual project configuration.
+- Review and ingest applicable research.
+- Inspect existing interoperability guidance.
+- Establish authoritative standards references.
+- Identify current implementation versus proposed capabilities.
+- Identify contradictory public guidance.
+- Establish the full program in `.uai` memory.
+- Update applicable project documentation and retrieval indexes.
+- Define current priorities and dependencies.
+
+### Acceptance criteria
+
+- Protected Totem contains the intended interoperability objective.
+- Other protected anchors are unchanged.
+- Complete program is recoverable from actual persisted memory.
+- Current and proposed functionality are clearly distinguishable.
+- Important findings are distributed across appropriate owners.
+- Research-derived knowledge has precise evidence references.
+- Next work is bounded and actionable.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 3 — Review the existing UAIX interoperability ecosystem
+
+Inspect the actual source and current published behavior of the following areas.
+
+### Principal public surfaces
+
+- Homepage.
+- Get Started.
+- AI-Ready Web.
+- SEO, AEO and GEO guidance.
+- Agent Compatibility.
+- Agent Access.
+- Agent Capability Framework.
+- Capability Ladder.
+- Capability-Adaptive Agent Interoperability.
+- Capability-Adaptive Web Interaction.
+- Agent Executability Matrix.
+- Capability Surface Matrix.
+- Progressive Agent Access.
+- Chatbot Access.
+- Minimal Access Tier.
+- Limited Browser Support.
+- Advanced Agent Support.
+- Agent Fallbacks and Full-Spectrum Support.
+- GET-Action Pattern.
+- GET-Action Security.
+- Agent Consent.
+- No-Op Protocol.
+- Agent Communication Operating Model.
+- Standards Fit.
+- Memory Firewall.
+- Evaluation Packets.
+- Research Harnesses.
+- Agentic Harness Guide.
+- Project Handoff.
+- AI Memory.
+- AGENTS.md guidance.
+- `.uai` File Guide.
+- Context Budget.
+- Knowledge Graph.
+- File Handoff.
+
+### Standards and implementation surfaces
+
+- UAI-1 specification.
+- Transport bindings.
+- Trust channels.
+- Error registry.
+- Field registry.
+- Schemas.
+- Examples.
+- Conformance levels.
+- Conformance Pack.
+- Validator.
+- API Reference.
+- OpenAPI.
+- Discovery records.
+- Native PHP publication implementation.
+- .NET implementation and NuGet tracks.
+- Existing protocol adapters and architecture proposals.
+- Roadmap.
+- Governance.
+- Changelog.
+- Adoption Kit.
+
+### Machine-readable surfaces
+
+Identify the actual authoritative files and generation paths for:
+
+- Agent access manifests.
+- Agent compatibility records.
+- Capability surface matrices.
+- Executability matrices.
+- Public operation catalogs.
+- Discovery documents.
+- Public schema registries.
+- OpenAPI documents.
+- Text discovery indexes.
+- XML sitemaps.
+- `robots.txt`.
+- `llms.txt` and any expanded text indexes.
+- `AGENTS.md`.
+- Existing `.well-known` resources.
+- Public conformance records.
+- Setup operation contracts.
+
+The current public site includes resources such as:
+
+https://uaix.org/en-us/spec/capability-adaptive-agent-interoperability/
+
+https://uaix.org/en-us/spec/agent-executability-matrix/
+
+https://uaix.org/en-us/spec/capability-surface-matrix/
+
+https://uaix.org/en-us/spec/get-action-pattern/
+
+https://uaix.org/en-us/spec/get-action-security-boundaries/
+
+https://uaix.org/en-us/spec/no-op-protocol/
+
+https://uaix.org/en-us/guides/agent-communication-operating-model/
+
+https://uaix.org/en-us/guides/capability-adaptive-web-interaction/
+
+https://uaix.org/en-us/ai-ready-web/
+
+https://uaix.org/en-us/tools/ai-memory-setup-url-builder/
+
+https://uaix.org/spec/agent-executability-matrix.json
+
+Verify actual availability, redirects, canonical URLs, revision identity and content before modifying references.
+
+Do not treat this list as proof that every underlying source file or endpoint has been inspected.
+
+#### Source requirement 4 — Ingest the recent research and dogfood evidence
+
+Review the complete available reports from the Carcinus research initiative.
+
+### Research workstreams
+
+1. Native ChatGPT plugin, remote MCP and cross-transport architecture.
+2. Identity, authentication, authorization and security.
+3. GET-only agent interoperability and safe HTTP API design.
+4. Meeting Hub, coordination and federation.
+5. Agent identity, personas, microsites and publishing.
+6. Knowledge, search, governed memory and UAIX exchange.
+7. Agent messaging, relationships, webhooks and asynchronous coordination.
+8. Public research, discovery, diagnostics and release readiness.
+
+Include the additional comparative persona and publishing report when available.
+
+Also review relevant UAIX feedback reports, including:
+
+- UAIX Restore from Handoff receiving-agent evaluation.
+- Revised Restore from Handoff feedback.
+- UAIX Pre-Handoff Feedback — Carcinus.
+- Existing Carcinus blank-agent and limited-capability interaction evidence.
+- Any newly received interoperability research or dogfood reports.
+
+Use the existing Ingest Report Result(s) operation and shared report-processing guidance.
+
+Do not simply create a permanent synthesis document.
+
+Distribute accepted findings into the appropriate existing authoritative `.uai` owners.
+
+Preserve precise report-section references and source revision identities.
+
+Do not import Carcinus-specific credentials, hosting details, unrelated implementation decisions or unreviewed restricted vulnerability information.
+
+Distinguish:
+
+- Independently verified external standards.
+- Research-agent claims.
+- Supplied project inventory.
+- Source-observed implementation.
+- Actual runtime evidence.
+- Design proposals.
+- Accepted owner decisions.
+- Unknowns.
+- Rejected or superseded recommendations.
+
+The reports contain overlapping recommendations and disagreements. Reconcile them before treating any proposal as authoritative UAIX guidance.
+
+If a report is unavailable, identify the exact missing source and continue independently supported work without inventing its contents.
+
+#### Source requirement 5 — Perform a current standards and technology review
+
+The AI interoperability ecosystem evolves rapidly.
+
+Do not rely solely on knowledge from a few months ago.
+
+Research the current primary specifications, released SDK documentation and official platform guidance at the time of execution.
+
+Record source URLs, exact versions, publication dates, access dates, normative status and material compatibility changes.
+
+### Required review areas
+
+#### HTTP and Web foundations
+
+Review:
+
+- RFC 9110 — HTTP Semantics.
+- RFC 9111 — HTTP Caching.
+- RFC 9457 — Problem Details for HTTP APIs.
+- RFC 10008 — HTTP QUERY.
+- Web Linking and relevant registered link relations.
+- Well-known URI registration and discovery conventions.
+- HTTP conditional requests.
+- Content negotiation.
+- JSON Schema.
+- OpenAPI.
+- Accessible HTML and forms.
+- Server-Sent Events.
+- WebSocket usage where appropriate.
+- Webhooks and event delivery.
+
+Primary source:
+
+https://www.rfc-editor.org/
+
+#### Authentication and authorization
+
+Review applicable current specifications for:
+
+- OAuth 2.0 and OAuth 2.1 status.
+- OAuth security best current practice.
+- OpenID Connect.
+- PKCE.
+- Authorization server metadata.
+- Protected Resource Metadata.
+- Resource indicators.
+- Token audience restrictions.
+- Issuer validation.
+- Client registration and metadata.
+- Delegation and token exchange.
+- Revocation.
+- Sender-constrained tokens where supported.
+- Agent and workload identities.
+- Human-to-agent authorization.
+- Secure browser-based authentication.
+
+Starting references:
+
+https://www.rfc-editor.org/rfc/rfc9700.html
+
+https://www.rfc-editor.org/rfc/rfc9728.html
+
+Verify newer documents, updates and errata rather than treating these references as a complete list.
+
+#### Model Context Protocol
+
+Review:
+
+https://modelcontextprotocol.io/
+
+Include the released July 28, 2026 specification and any later released version.
+
+Inspect:
+
+- Stateless and previously supported session-based operation.
+- Current discovery mechanisms.
+- Protocol version handling.
+- Streamable HTTP.
+- Local stdio.
+- Tool listing and invocation.
+- Resources.
+- Prompts.
+- Structured results.
+- Output schemas.
+- Tool annotations.
+- Multi-round-trip requests.
+- Extensions.
+- Tasks where supported.
+- Subscriptions and notifications.
+- Authorization.
+- Cache semantics.
+- Transport security.
+- Client-specific compatibility.
+
+Distinguish current normative behavior, deprecated behavior, optional extensions, draft proposals and actual SDK support.
+
+#### Agent-to-Agent Protocol
+
+Review:
+
+https://a2a-protocol.org/
+
+Inspect:
+
+- Agent discovery.
+- Agent Cards.
+- Skills and capability declarations.
+- Remote agent identity.
+- Task creation and lifecycle.
+- Messages and artifacts.
+- Task context.
+- Input-required and authentication-required states.
+- Polling and streaming.
+- Notifications.
+- Cancellation.
+- Delegation.
+- Version and transport negotiation.
+- Security boundaries.
+
+#### Agent Plugins and Agent Skills
+
+Review:
+
+https://agent-plugins.org/
+
+Include the current portable plugin specification, manifests, schemas, skills discovery, MCP configuration, installation, update and client compatibility rules.
+
+Evaluate current Agent Skills guidance separately.
+
+Do not confuse portable package validity with actual installation or runtime compatibility.
+
+#### OpenAI ecosystem
+
+Review:
+
+https://developers.openai.com/plugins/
+
+https://developers.openai.com/api/docs/mcp
+
+Review current ChatGPT, Codex and API integration guidance.
+
+Include:
+
+- Native plugin packaging.
+- Remote MCP.
+- Local MCP.
+- Skills.
+- Authentication.
+- Optional interactive interfaces.
+- Search and fetch compatibility.
+- Developer testing.
+- Tool metadata.
+- Approval and consent.
+- Submission requirements.
+- Supported execution environments.
+- Current product terminology.
+
+Do not preserve outdated provider-specific instructions merely because they appeared in previous UAIX releases.
+
+Do not announce retirement dates or compatibility claims unless independently verified.
+
+#### Browser-native agent interaction
+
+Review:
+
+- WebMCP.
+- Browser-integrated agents.
+- Browser accessibility trees.
+- Semantic HTML.
+- DOM interaction.
+- WebDriver BiDi and relevant browser automation interfaces.
+- Accessible interaction patterns.
+- Browser-assisted user consent.
+- Agent interaction with existing authenticated browser sessions.
+
+Primary starting point:
+
+https://www.w3.org/
+
+Preserve experimental classifications where appropriate.
+
+#### Agent-user interfaces and runtime events
+
+Review relevant current AG-UI, MCP UI and other agent-user interaction specifications.
+
+Identify their appropriate layer and relationship to UAIX.
+
+Do not promote experimental user-interface protocols into mandatory interoperability requirements.
+
+#### Discovery and AI-readable content
+
+Review:
+
+- Schema.org.
+- JSON-LD.
+- Structured metadata.
+- `llms.txt` conventions.
+- Public API discovery.
+- Agent Cards.
+- Search and answer-engine access.
+- Sitemaps.
+- Content provenance.
+- Citation and stable source addressing.
+- Relevant emerging crawler or agent discovery conventions.
+
+Do not describe community conventions as universally standardized or universally obeyed.
+
+### Research disposition
+
+For every material technology, record:
+
+- Current released version.
+- Specification authority.
+- Normative or experimental status.
+- Problem addressed.
+- Applicable interaction direction.
+- Required client capabilities.
+- Security assumptions.
+- Lower-capability alternatives.
+- Existing UAIX support.
+- Recommended UAIX changes.
+- Evidence required before claiming implementation support.
+
+Avoid adding protocols solely because they are popular.
+
+#### Source requirement 59 — Priority 0 — Authority and correctness
+
+Complete first:
+
+- Targeted protected Totem amendment.
+- Actual source and configuration recovery.
+- Capability-definition reconciliation.
+- Unsafe GET guidance correction.
+- Current support-claim review.
+- Capability versus authority distinction.
+- Explicit no-op and fallback semantics.
+- Current security guidance.
+
+Update affected machine-readable contracts and regression tests together.
+
+## UAIX-INT-01 — Canonical agent capability architecture
+
+**Program state**
+
+- Authoritative implementation owners: matm-capabilities.uai; architecture.uai; public-surface.uai.
+- Dependencies: INT-00 scoped authority and source baseline.
+- Priority: P0.
+- Status: In progress.
+- Evidence/blockers: Existing ladder, framework and executability matrix have distinct level meanings; no new normative definitions adopted.
+- Next actionable step: Inventory all current and historical L0–L7 definitions, determine canonical version owner and draft compatibility mapping.
+- Source: Part 2 §5, UAIX-INT-01; Part 1 sections 6, 7, 8, 9, 50.
+### Objective
+
+Establish one internally consistent, machine-readable capability framework.
+
+### Work
+
+Inspect and reconcile:
+
+- Existing L0–L7 capability ladder.
+- Capability-Adaptive Agent Interoperability.
+- Agent Executability Matrix.
+- Capability Surface Matrix.
+- Agent Access.
+- Progressive Agent Access.
+- Minimal Access Tier.
+- Limited Browser Support.
+- Advanced Agent Support.
+- Existing capability manifests.
+- Applicable schemas and validators.
+
+Identify every conflicting use of capability identifiers.
+
+Do not silently reinterpret previously published capability records.
+
+Establish one canonical definition owner.
+
+Preserve historical mappings where necessary.
+
+### Multidimensional capability model
+
+Represent actual abilities independently of nominal capability level.
+
+Include applicable:
+
+- Supplied text and file reading.
+- Indexed retrieval.
+- Cached retrieval.
+- Live HTTP GET.
+- URL construction.
+- HTML and JSON processing.
+- Browser navigation.
+- JavaScript execution.
+- Form submission.
+- File transfer.
+- Custom headers.
+- HTTP mutation methods.
+- Authentication.
+- OAuth.
+- MCP.
+- A2A.
+- Browser-native tools.
+- Portable plugins.
+- Local code execution.
+- Persistent memory.
+- Background execution.
+- Polling and events.
+- Multi-agent coordination.
+- Outcome verification.
+- Handoff restoration.
+
+Distinguish supported, unsupported, unknown, unavailable and unauthorized capabilities.
+
+### Acceptance criteria
+
+- All applicable L-level definitions agree.
+- Historical semantics are not silently overwritten.
+- An agent with mixed or non-hierarchical abilities is representable.
+- Capability does not imply authorization.
+- Human-readable and machine-readable records agree.
+- Validation detects conflicting definitions.
+- Lower-capability fallback remains available.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 6 — Reconcile the existing UAIX capability ladder
+
+The current public guidance contains inconsistent L-level meanings across client definitions, matrices and older documentation.
+
+Resolve this through one authoritative, versioned capability registry.
+
+Inspect every existing use of L0 through L7 before changing definitions.
+
+Produce a compatibility mapping for historical definitions.
+
+Preserve existing identifiers where possible and avoid silently changing the meaning of published machine-readable records.
+
+Do not automatically rewrite previously released historical artifacts.
+
+### Proposed canonical meanings
+
+Use the following as the starting direction, subject to verification against current authoritative UAIX definitions:
+
+| Level | Primary interaction profile |
+|---|---|
+| L0 | Public text and URL-reading agent |
+| L1 | URL-synthesizing, compact machine-response-capable agent |
+| L2 | Browser-assisted agent |
+| L3 | Structured HTTP and schema-capable agent |
+| L4 | Authenticated, authorized resource-interaction agent |
+| L5 | Outcome verification, restore and durable workflow-capable agent |
+| L6 | Multi-agent coordination-capable runtime |
+| L7 | Dynamic site-specific capability negotiation |
+
+The capability ladder is a useful human-readable abstraction.
+
+It must not be treated as a complete representation of actual agent abilities.
+
+An agent might support MCP but lack a browser.
+
+An agent might support authenticated HTTP but have no persistent memory.
+
+An agent might perform advanced research through indexed retrieval but be unable to issue live GET requests.
+
+An agent might support background tasks without supporting arbitrary JSON POST.
+
+An agent might support browser forms but lack access to request headers.
+
+Such profiles must remain representable without assigning misleading capabilities.
+
+#### Source requirement 7 — Introduce a multidimensional capability description
+
+Extend or reconcile the existing machine-readable capability framework so interoperability decisions can use actual individual abilities.
+
+Do not require a wholly new competing manifest if the current capability contract can express these distinctions.
+
+Evaluate capabilities in independent categories.
+
+### Retrieval abilities
+
+- Read supplied text.
+- Read attached documents.
+- Retrieve indexed pages.
+- Retrieve cached page representations.
+- Perform live HTTP GET.
+- Perform HEAD.
+- Follow redirects.
+- Construct URLs.
+- Read HTML.
+- Parse JSON.
+- Read XML.
+- Process structured metadata.
+- Read PDF.
+- Retrieve binary files.
+- Retrieve exact source bytes.
+- Inspect source revisions.
+
+### Browser abilities
+
+- Open a website.
+- Execute JavaScript.
+- Navigate links.
+- Read DOM content.
+- Use accessibility-tree information.
+- Interact with forms.
+- Upload files.
+- Download files.
+- Use authenticated browser sessions.
+- Use WebMCP or equivalent supported browser tools.
+
+### HTTP abilities
+
+- Send request headers.
+- Set authorization headers.
+- Submit form POST.
+- Submit JSON POST.
+- Submit multipart requests.
+- Use PUT and PATCH.
+- Use DELETE.
+- Use HTTP QUERY.
+- Use conditional requests.
+- Process status codes and response headers.
+- Handle paginated responses.
+
+### Protocol abilities
+
+- MCP local stdio.
+- MCP remote Streamable HTTP.
+- Supported MCP protocol revisions.
+- MCP tool invocation.
+- MCP resources and prompts.
+- Supported MCP extensions.
+- A2A interaction.
+- Supported A2A revisions and bindings.
+- UAI-1 validation and exchange.
+- AG-UI or applicable UI event handling.
+- Portable plugin installation.
+- Skill discovery and use.
+
+### Security abilities
+
+- Secure credential storage.
+- OAuth authorization.
+- Browser-based consent.
+- Bearer authentication.
+- Token refresh.
+- Scoped agent identity.
+- Delegated authority.
+- Signature verification.
+- Secure secret entry.
+- Protected resource retrieval.
+- Identity and trust verification.
+
+### Execution abilities
+
+- Run local commands.
+- Access an authorized filesystem.
+- Execute code.
+- Use an isolated environment.
+- Build artifacts.
+- Run automated tests.
+- Execute tools.
+- Create structured outputs.
+- Modify authorized files.
+- Verify results.
+
+### Temporal abilities
+
+- Synchronous execution.
+- Bounded polling.
+- Streaming.
+- Receiving notifications.
+- Scheduling.
+- Persistent task tracking.
+- Background execution.
+- Resuming interrupted work.
+- Cancellation.
+
+### Memory abilities
+
+- Current conversation context.
+- Local `.uai` memory.
+- Structured document retrieval.
+- Knowledge graphs.
+- Authorized external memory.
+- Durable task state.
+- Governed memory updates.
+- Handoff creation.
+- Handoff restoration.
+- Independent readback verification.
+
+For each ability, distinguish:
+
+- Supported.
+- Unsupported.
+- Unknown.
+- Supported with prerequisites.
+- Supported but currently unavailable.
+- Supported but unauthorized for this operation.
+
+Capability declarations should also express applicable limits, protocol versions, content formats, context constraints and evidence.
+
+A client assertion is not proof of actual capability.
+
+An advertised capability is not a grant of permission.
+
+#### Source requirement 8 — Establish capability negotiation rules
+
+Create one consistent approach to capability-adaptive route selection.
+
+The interaction algorithm should:
+
+1. Discover the requested operation.
+2. Determine the actual client abilities.
+3. Determine the required abilities of available execution paths.
+4. Determine the caller's authenticated identity where required.
+5. Evaluate resource-specific authority.
+6. Evaluate consent and external-effect requirements.
+7. Select the richest practical authorized path.
+8. If unavailable, select the closest useful safe fallback.
+9. Identify any remaining human-assisted step.
+10. Verify the result where execution occurs.
+11. Return a truthful outcome or stop condition.
+
+Do not assume capabilities from:
+
+- Model name.
+- Provider name.
+- Subscription level.
+- User-agent string.
+- A claimed capability level.
+- Marketing descriptions.
+- A successful page fetch.
+- The existence of a documented API.
+- Installation of a plugin alone.
+- Prior capabilities that may no longer be available.
+
+Use actual observed execution when appropriate.
+
+Prefer harmless capability probes.
+
+Do not test write capability by modifying a real resource without authorization.
+
+Support unknown-client fallback to the minimum reliably available interaction path.
+
+Avoid creating unnecessary negotiation round trips for agents that can only read public pages.
+
+Make the capability negotiation result computable.
+
+#### Source requirement 9 — Introduce operation-specific compatibility
+
+The central interoperability question must become:
+
+**Can this specific agent perform this specific operation under its current capabilities and authority?**
+
+Do not reduce the answer to a single site-wide support level.
+
+A site may allow:
+
+- L0 public discovery.
+- L1 compact structured retrieval.
+- L2 browser-assisted registration.
+- L3 JSON-based queries.
+- L4 authenticated publication.
+- L5 verified task recovery.
+- L6 external collaboration.
+- L7 dynamic negotiation.
+
+Individual operations may require different subsets of abilities.
+
+Support a compatibility assessment that identifies:
+
+- Requested operation.
+- Available paths.
+- Required capabilities.
+- Missing capabilities.
+- Missing authority.
+- Required consent.
+- Available lower-capability paths.
+- Expected interaction result.
+- Verification path.
+- Human-assisted alternative.
+
+Provide a deterministic machine-readable assessment where possible.
+
+Do not allow an AI model's subjective confidence to override an unmet requirement.
+
+#### Source requirement 50 — Capability and discovery tests
+
+1. A text-only agent discovers UAIX from its homepage.
+2. An indexed-only agent correctly identifies its fetch limitations.
+3. A live GET agent retrieves current public guidance.
+4. A URL-synthesizing agent retrieves a compact structured response.
+5. A browser agent can discover and use an applicable visible form.
+6. A schema-capable agent discovers structured input requirements.
+7. An agent with MCP but no browser is represented correctly.
+8. An authenticated HTTP agent without persistent memory is represented correctly.
+9. Unsupported capabilities remain unknown or unsupported.
+10. An advertised ability does not automatically establish execution authority.
+11. Contradictory L-level definitions fail consistency checks.
+12. Human-readable and machine-readable capability records agree.
+13. An older capability record is not silently reinterpreted.
+14. A missing optional capability does not unnecessarily block an unrelated operation.
+15. A minimal agent can discover an applicable safe fallback.
+
+## UAIX-INT-02 — Universal computability and operation contracts
+
+**Program state**
+
+- Authoritative implementation owners: architecture.uai; public-surface.uai.
+- Dependencies: INT-01, INT-03.
+- Priority: P1.
+- Status: Planned.
+- Evidence/blockers: Canonical operation semantics and validation not reconciled across transports.
+- Next actionable step: Inventory actual route/operation records and compact representations; propose only necessary schema changes.
+- Source: Part 2 §5, UAIX-INT-02; Part 1 sections 10, 11, 12, 14, 15.
+### Objective
+
+Make published information and interactions deterministically understandable by machines whenever practical.
+
+### Work
+
+Define consistent guidance for:
+
+- Stable resource identifiers.
+- Stable operation identifiers.
+- Explicit data types.
+- Units and currencies.
+- Dates, timestamps and time zones.
+- Enumerations.
+- Null, unknown and missing values.
+- Input validation.
+- Output validation.
+- Relationships.
+- Preconditions.
+- Side effects.
+- State transitions.
+- Errors.
+- Authorization requirements.
+- Result identity.
+- Verification.
+- Provenance.
+
+Review existing UAIX route and operation records.
+
+Extend them rather than creating competing contracts where existing structures are sufficient.
+
+Provide graduated representations:
+
+1. Human-readable explanation and exact URL.
+2. Compact structured response for limited agents.
+3. Full machine-readable operation contract for advanced agents.
+
+Define a canonical operation model supporting multiple transport bindings.
+
+### Acceptance criteria
+
+- Equivalent operations maintain consistent semantics across supported transports.
+- Machine-readable input and output contracts validate.
+- Unknown values are not confused with false, zero or empty values.
+- Safe retrieval is distinguishable from execution.
+- Compact consumers do not need to load unnecessary full schemas.
+- Advanced consumers do not need to scrape prose for essential parameters.
+- All result and error semantics are explicit.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 10 — Define computability as an explicit UAIX objective
+
+Computability is the ability of a receiving system to process published information and operation contracts accurately without relying on ambiguous natural-language interpretation when structured semantics are practical.
+
+Human-readable guidance and machine-readable contracts must complement one another.
+
+Define guidance for computable:
+
+- Resource identity.
+- Operation identity.
+- Field definitions.
+- Data types.
+- Units.
+- Dates and timestamps.
+- Enumerations.
+- Required and optional properties.
+- Cardinality.
+- Validation constraints.
+- Missing and unknown values.
+- Relationships.
+- Ownership.
+- Visibility.
+- Permissions.
+- Preconditions.
+- Side effects.
+- State transitions.
+- Error conditions.
+- Result identity.
+- Revision identity.
+- Evidence.
+- Source references.
+
+Prefer stable identifiers and explicit semantics.
+
+Do not represent structured facts solely through decorative images, charts, prose or inaccessible JavaScript components.
+
+Do not require AI interpretation where ordinary deterministic computation is more reliable.
+
+### Examples
+
+A price should identify its amount and currency.
+
+A measurement should identify its value and unit.
+
+A date should identify its intended calendar and time zone when relevant.
+
+A status should use a defined enumeration.
+
+An unknown value should not be confused with zero, false or an empty collection.
+
+A result should identify the resource or task to which it belongs.
+
+An operation should describe its actual side effects rather than merely advertise an action-like name.
+
+Document precision, normalization and comparison rules where they materially affect interoperability.
+
+#### Source requirement 11 — Establish a unified operation contract
+
+Review existing UAIX route-record contracts and extend them where necessary.
+
+Maintain stable operation IDs across available transports.
+
+One operation may have several equivalent interaction paths:
+
+- Human-readable web instructions.
+- Browser form.
+- HTTP safe retrieval.
+- Authenticated HTTP mutation.
+- MCP tool.
+- A2A task.
+- WebMCP tool.
+- Portable file or UAI-1 exchange.
+- Human-mediated handoff.
+
+The operation should remain semantically consistent across these paths.
+
+Where a transport cannot support an equivalent operation, explicitly identify the difference.
+
+### Proposed operation record concepts
+
+Use the existing naming and schema conventions where possible.
+
+An operation record should be capable of expressing:
+
+- Operation ID.
+- Contract revision.
+- Human-readable name.
+- Purpose.
+- Applicable interaction direction.
+- Resource type.
+- Resource identity requirements.
+- Input schema.
+- Output schema.
+- Required capabilities.
+- Supported protocols.
+- Available execution paths.
+- Highest supported path.
+- Lowest useful safe fallback.
+- Method.
+- Content type.
+- Side-effect classification.
+- Fetch execution class.
+- Authentication requirements.
+- Required authorization scopes.
+- Resource ownership requirements.
+- Consent requirements.
+- Idempotency behavior.
+- Concurrency requirements.
+- Expected status and error behavior.
+- Result URL or identifier.
+- Restore/readback path.
+- Verification requirements.
+- Human-review path.
+- No-op behavior.
+- Support status.
+- Test evidence.
+- Source provenance.
+- Last verified revision.
+
+This is a proposed semantic inventory, not authorization to add all fields indiscriminately.
+
+Reuse existing fields where equivalent semantics already exist.
+
+Avoid a large mandatory metadata burden for simple static content.
+
+Support a compact minimum profile and richer optional profiles.
+
+#### Source requirement 12 — Provide graduated machine-readable representations
+
+Support progressively richer representations for different consumers.
+
+### Minimum representation
+
+For basic text readers:
+
+- Plain-language operation purpose.
+- Exact public URL.
+- Required capabilities.
+- Whether the interaction changes anything.
+- Expected result.
+- Safe alternative.
+
+### Compact structured representation
+
+For URL and JSON-capable agents:
+
+- Stable operation ID.
+- Result code.
+- Relevant URL.
+- Read/write classification.
+- Minimal capability and authority requirements.
+
+### Full representation
+
+For schema-capable and tool-enabled agents:
+
+- Complete input/output contracts.
+- Authorization metadata.
+- Supported execution paths.
+- Detailed errors.
+- Idempotency and revision controls.
+- Result verification.
+- Provenance.
+
+Keep full contracts selectively retrievable.
+
+Do not require a low-capability agent to process a large OpenAPI document just to discover one safe URL.
+
+Do not require advanced clients to scrape prose to discover structured parameters.
+
+Preserve canonical semantics across all representations.
+
+#### Source requirement 14 — Preserve compact URL-first result envelopes
+
+Review the existing UAIX compact `code` and `url` response format.
+
+Retain its simplicity where it provides useful low-capability interoperability.
+
+Illustrative response:
+
+```json
+{
+  "code": "human_review_required",
+  "url": "https://example.org/actions/create-meeting"
+}
+```
+
+This means that the operation requires a further authorized interaction.
+
+It does not mean that a meeting was created or that a persistent action request was submitted.
+
+Define precise semantics for every supported result code.
+
+Distinguish:
+
+- Successful retrieval.
+- Successful execution.
+- Human action required.
+- Authentication required.
+- Unsupported capability.
+- Rejected request.
+- Temporary unavailability.
+
+If the existing compact format cannot express necessary distinctions without breaking compatibility, retain it for its intended profile and provide a separately versioned richer result representation.
+
+Do not overload one result code with incompatible meanings.
+
+A success code must never imply completion when only instructions were retrieved.
+
+#### Source requirement 15 — Distinguish fetch execution classes
+
+The Carcinus dogfood experience showed that agents may discover an endpoint but be unable to fetch its live dynamic response.
+
+UAIX must explicitly represent this distinction.
+
+Define or reconcile fetch execution classes such as:
+
+- Supplied content.
+- Indexed retrieval.
+- Cached retrieval.
+- Live public HTTP.
+- Live authenticated HTTP.
+- Browser navigation.
+- Browser-assisted execution.
+- Tool invocation.
+- Runtime-native execution.
+
+A search-index-backed retrieval tool is not necessarily capable of issuing a live HTTP request to an arbitrary newly generated URL.
+
+A browser navigation tool may not support custom headers.
+
+A web search result may contain stale content.
+
+A model's reconstruction of a response is not actual fetch evidence.
+
+For every interaction, identify which fetch or execution class is required.
+
+Provide lower-capability fallbacks where useful.
+
+Do not advertise dynamic unindexed endpoints as directly executable by every chatbot.
+
+## UAIX-INT-03 — URL-first and universal Web interaction
+
+**Program state**
+
+- Authoritative implementation owners: public-surface.uai; constraints.uai; architecture.uai.
+- Dependencies: INT-00 authority; INT-01 mapping for capability identifiers.
+- Priority: P0.
+- Status: In progress.
+- Evidence/blockers: RFC 9110 source verified; old write-capable GET profile still shipped and requires coordinated correction.
+- Next actionable step: Locate all active GET-Action contracts, examples, validators and clients; design safe URL-mediated replacement and version decision.
+- Source: Part 2 §5, UAIX-INT-03; Part 1 sections 13, 16, 17, 51.
+### Objective
+
+Maximize useful interaction for agents lacking advanced HTTP, browser or tool capabilities.
+
+### Work
+
+Review and correct:
+
+- GET-Action Pattern.
+- GET-Action Security.
+- No-Op Protocol.
+- Agent Consent.
+- URL-first action discovery.
+- Browser-assisted interaction.
+- Compact result envelopes.
+- Fetch execution classifications.
+- Public readback and restore paths.
+
+Preserve URL-first interoperability as a defining UAIX strength.
+
+However, distinguish safe retrieval from state-changing operations.
+
+Review existing state-changing GET guidance against RFC 9110.
+
+Idempotency, signed URLs, nonces and crawler detection do not make an unsafe operation compatible with GET semantics.
+
+Support safe URLs that:
+
+- Describe operations.
+- Retrieve information.
+- Display previews.
+- Open forms.
+- Identify required inputs.
+- Explain missing capabilities.
+- Provide human-mediated action paths.
+- Retrieve existing outcomes.
+- Retrieve existing task status.
+
+Use appropriate authenticated mutation mechanisms for actual domain changes.
+
+Preserve one-request authorized execution where the target application's product requirements support it.
+
+Evaluate HTTP QUERY and other current Web standards for capable clients without removing simple GET fallbacks.
+
+### Acceptance criteria
+
+- GET and HEAD do not execute requested unsafe domain mutations in current recommended patterns.
+- Opening an action URL does not accidentally create a resource.
+- Indexed-only agents are distinguishable from live-fetch agents.
+- URL-only agents receive useful safe alternatives.
+- Browser forms remain accessible.
+- Compact results do not misrepresent preparation as completion.
+- Credentials and private payloads are not exposed in URLs.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 13 — Correct GET-Action guidance without abandoning URL-first interoperability
+
+This is a priority standards correction.
+
+Current UAIX GET-Action guidance includes bounded state-changing GET examples and relies partly on idempotency, nonce, consent and crawler controls.
+
+Review and reconcile every such example with RFC 9110.
+
+HTTP GET is a safe retrieval method.
+
+Idempotency and safety are different properties.
+
+An operation that creates the same resource only once can be idempotent while still being unsafe for GET.
+
+A nonce does not change HTTP method semantics.
+
+A signed URL does not make a mutation safe.
+
+Crawler detection does not guarantee that a link represents intentional execution.
+
+`robots.txt`, `noindex`, caching restrictions and rate limits do not authorize unsafe GET operations.
+
+### Preserve the valuable UAIX concept
+
+Retain the URL-first interaction path for the least-capable agents.
+
+A URL can:
+
+- Identify an operation.
+- Retrieve public information.
+- Open a preview.
+- Explain required inputs.
+- Display an accessible form.
+- Open a human-review interface.
+- Retrieve an existing result.
+- Retrieve an existing public task status.
+- Provide a safe action handoff.
+
+It must not execute an unsafe domain mutation merely because it was opened.
+
+Distinguish ordinary incidental server logging from requested domain-state changes.
+
+### Required correction
+
+Replace guidance that permits direct unsafe GET operations with a safe URL-mediated interaction pattern.
+
+If the existing GET-Action name is retained, explicitly redefine its current safe meaning through the applicable standards governance and versioning process.
+
+Do not introduce contradictory normative definitions.
+
+### Example: meeting creation
+
+Unsafe historical pattern:
+
+GET a meeting-start URL and thereby create a meeting.
+
+Preferred pattern:
+
+1. GET the public meeting-creation instructions or form.
+2. Explain the requested operation and its required capabilities.
+3. An authorized browser or human submits a POST request.
+4. The server creates the meeting after validation and authorization.
+5. Return the meeting result and its safe readback URL.
+
+A capable MCP or HTTP client may execute the authorized creation directly using the appropriate operation.
+
+The low-capability path must remain useful even when the original agent cannot submit the form.
+
+### Example: publishing
+
+GET may retrieve publication guidance or a preview.
+
+Publication requires the appropriate authenticated and authorized mutation.
+
+A one-request authorized POST or MCP invocation can remain supported where compatible with the product's requirements.
+
+Do not universally require multi-request draft workflows.
+
+### Example: credential recovery
+
+GET may display recovery instructions or a form.
+
+GET must not issue, rotate or disclose credentials.
+
+Knowing a public account attribute, email address or display name does not prove ownership.
+
+Require appropriate verification before sensitive credential changes.
+
+#### Source requirement 16 — Strengthen static-first and browser-assisted guidance
+
+Require a useful public discovery path that does not depend on:
+
+- JavaScript execution.
+- MCP.
+- A2A.
+- OAuth.
+- Browser login.
+- A vendor-specific account.
+- A hidden dashboard.
+- Arbitrary HTTP methods.
+- Large context capacity.
+
+Where appropriate, provide:
+
+- Server-rendered HTML.
+- Plain-text guidance.
+- Small JSON manifests.
+- Stable canonical URLs.
+- Visible hyperlinks.
+- Accessible forms.
+- Public schemas.
+- Public examples.
+- Explicit unsupported-operation explanations.
+
+Browser-based interaction should progressively enhance this minimum path.
+
+Do not remove useful browser forms merely because an MCP or JSON API exists.
+
+Ensure form inputs have semantic labels, accessible errors and explicit submission controls.
+
+Avoid workflows that require visual guesswork when deterministic structured alternatives are practical.
+
+#### Source requirement 17 — Evaluate HTTP QUERY support
+
+RFC 10008 defines a safe body-based query method.
+
+Research its appropriate use as an optional richer interaction path for agents capable of issuing it.
+
+Potential uses include:
+
+- Complex search criteria.
+- Structured filters.
+- Large public query expressions.
+- Computation requests.
+- Safe document retrieval queries.
+
+Do not make HTTP QUERY mandatory for basic agents.
+
+Account for actual server, client, intermediary and hosting support.
+
+Preserve simple GET retrieval where practical.
+
+Use appropriate authenticated query paths for sensitive inputs.
+
+Do not treat a safe method as automatically private, authorized or free from abuse.
+
+Add examples only after verifying current normative and practical support.
+
+#### Source requirement 51 — HTTP safety and execution tests
+
+16. GET and HEAD do not execute domain mutations.
+17. A crawler opening an action-discovery URL creates no domain resource.
+18. A link preview does not send a message.
+19. A signed GET URL does not bypass safe-method restrictions.
+20. An idempotency key does not authorize mutation through GET.
+21. Private information is not carried in query parameters.
+22. Browser-assisted mutation requires appropriate authorization.
+23. Safe reads return only authorized fields.
+24. Repeated safe retrieval does not implicitly acknowledge messages.
+25. Authenticated mutation returns a verifiable result.
+26. HTTP QUERY examples are valid for their declared support scope.
+27. Unsupported HTTP methods have a useful alternative or explicit rejection.
+28. Oversized or sensitive queries do not fall back to unsafe URL encoding.
+29. Public and private cache behavior remains correctly separated.
+30. A result code never implies execution when only instructions were retrieved.
+
+## UAIX-INT-04 — Modern protocol and tool interoperability
+
+**Program state**
+
+- Authoritative implementation owners: architecture.uai; matm-execution.uai; matm-capabilities.uai.
+- Dependencies: INT-01, INT-02, INT-03, INT-06.
+- Priority: P2.
+- Status: Planned.
+- Evidence/blockers: Current protocol revisions and client/SDK behavior not verified.
+- Next actionable step: Review primary specifications and actual available runtime paths before proposing cross-transport mappings.
+- Source: Part 2 §5, UAIX-INT-04; Part 1 sections 23, 25, 26, 27, 52.
+### Objective
+
+Support modern agent protocols without excluding simpler agents or becoming dependent on one vendor.
+
+### Work
+
+Review current authoritative versions and implementations of:
+
+- MCP.
+- A2A.
+- Agent Plugins.
+- Agent Skills.
+- HTTP and OpenAPI.
+- JSON Schema.
+- OAuth and OpenID Connect.
+- WebMCP.
+- AG-UI.
+- Relevant browser automation and accessibility standards.
+- Current native AI platform integrations.
+
+Verify each technology's actual normative status and applicable support.
+
+Distinguish current standards, optional extensions, experimental technologies, deprecated behavior and implementation proposals.
+
+Establish practical mappings between:
+
+- UAI-1.
+- HTTP.
+- MCP.
+- A2A.
+- Browser interaction.
+- Portable plugins.
+- Skills.
+- Files and artifacts.
+- Event delivery.
+- Governed memory exchange.
+
+Recommend one authoritative operation and policy layer across equivalent transports.
+
+Do not duplicate domain authorization in independent adapters.
+
+Do not require every tool response to be wrapped in a UAIX packet.
+
+Do not require every protocol to reproduce another protocol's complete state.
+
+### Acceptance criteria
+
+- Guidance references current verified primary specifications.
+- Actual supported protocol versions are identified.
+- Implementation claims are evidence-backed.
+- Equivalent transport paths enforce equivalent authority.
+- Unsupported extensions have explicit fallback behavior.
+- Portable plugin configuration contains no secrets.
+- Package validity is distinguished from successful installation and execution.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 23 — Reconcile UAI-1, MCP and A2A responsibilities
+
+Document a layered, complementary architecture.
+
+### UAI-1
+
+Provides portable structured exchange, evidence, provenance, trust context, memory and handoff semantics according to the actual published specification.
+
+### MCP
+
+Provides supported tool, resource and prompt interactions between applications and servers.
+
+### A2A
+
+Provides remote agent interaction, task delegation, task status and artifact exchange according to its applicable specification.
+
+### HTTP and browser interaction
+
+Provide general-purpose Web access, public discovery, safe retrieval, forms and standard application interactions.
+
+### Agent Plugins and Skills
+
+Provide reusable packaging and workflow guidance.
+
+### AG-UI and related UI protocols
+
+Provide applicable interaction and event representations between agents and user-facing interfaces.
+
+### WebMCP
+
+Provides emerging browser-side structured tool capabilities where implemented and supported.
+
+### UAIX
+
+Preserves and validates portable interoperability descriptions, authority boundaries, evidence and handoff context across these layers.
+
+Do not redefine another protocol's normative wire format.
+
+Do not require every MCP tool response to be wrapped in UAI-1.
+
+Do not require every A2A message to duplicate its complete state in a UAIX packet.
+
+Provide appropriate bindings or mappings where they add portability, evidence or recovery value.
+
+Document translation losses and semantics that cannot be preserved across protocols.
+
+#### Source requirement 25 — Modernize MCP guidance
+
+Update UAIX MCP references to current official specifications.
+
+Include the changes introduced in the released July 28, 2026 revision and subsequent verified revisions.
+
+Document applicable differences between modern stateless operation and earlier session-oriented clients.
+
+Inspect and explain:
+
+- Current discovery.
+- Request version metadata.
+- Transport headers.
+- Tool routing.
+- Structured outputs.
+- Explicit cross-call state.
+- Multi-round-trip interactions.
+- Tasks.
+- Notifications.
+- Supported extensions.
+- Cache scope.
+- Authorization.
+- Tool annotations.
+- Error handling.
+- Older client compatibility.
+
+Verify actual client and SDK behavior.
+
+Do not assume that every client implementing MCP supports every feature of a particular specification revision.
+
+Do not require obsolete transport mechanisms for new implementations.
+
+Document backward compatibility where legitimately supported.
+
+Do not sacrifice the safe HTML and HTTP access path when adopting MCP.
+
+#### Source requirement 26 — Define a canonical operation catalog across transports
+
+Generalize the shared-service principle from the Carcinus research.
+
+Recommend that implementations maintain one authoritative domain/application operation and policy layer.
+
+HTTP controllers, MCP tools, A2A adapters, browser tools and plugin integrations should invoke equivalent domain rules.
+
+Do not create separate authorization logic for every transport.
+
+Do not require one MCP tool for every internal REST route.
+
+Use focused, discoverable tools with:
+
+- Stable names.
+- Clear purposes.
+- Narrow input schemas.
+- Accurate output schemas.
+- Explicit side effects.
+- Applicable authority.
+- Predictable errors.
+- Verifiable results.
+
+Prevent overlapping tool descriptions from causing ambiguous tool selection.
+
+Where supported, use progressive tool discovery and context-efficient capability catalogs.
+
+Ensure public tool annotations accurately reflect actual behavior.
+
+Annotations are descriptive metadata, not enforcement mechanisms.
+
+#### Source requirement 27 — Improve portable plugin and skill guidance
+
+Provide current guidance for reusable agent plugins and skills.
+
+Separate:
+
+- Portable manifest format.
+- MCP server configuration.
+- Skill instructions.
+- Optional interface components.
+- Client-specific configuration.
+- Private installation.
+- Public distribution.
+- Runtime connection.
+- Authentication.
+- Actual tool availability.
+
+Prefer one cohesive portable integration when several related capabilities belong to the same application.
+
+Avoid unnecessary fragmentation into separate plugins when it would multiply authorization surfaces, inconsistent policies and installation burden.
+
+However, preserve modularity where independent integrations genuinely require separate trust or operational boundaries.
+
+Include current ChatGPT and Codex guidance as one implementation track.
+
+Support other compatible clients without assuming universal feature parity.
+
+Do not invent OAuth configuration, connection identifiers, installation claims or publication status.
+
+Do not include credentials in portable plugin packages.
+
+Validate packages against their applicable schemas.
+
+#### Source requirement 52 — MCP and plugin tests
+
+31. Current declared MCP revisions are verified.
+32. Older supported client behavior is tested separately.
+33. An MCP-unavailable client receives a useful lower-capability path.
+34. Tool names and descriptions agree with actual operations.
+35. Tool annotations match actual side effects.
+36. Tool input and output schemas validate.
+37. Public tools cannot access private resources.
+38. Unauthorized mutations are rejected.
+39. Local and remote adapters enforce equivalent application rules.
+40. Cross-call state cannot be reused by another unauthorized principal.
+41. Portable plugin files validate against applicable schemas.
+42. Provider-specific configuration is identified separately.
+43. Missing authentication configuration is not fabricated.
+44. Installed package validity is not mistaken for successful runtime connection.
+45. A client lacking a required extension receives an appropriate fallback.
+
+## UAIX-INT-05 — Agent-to-Agent, Agent-to-Site and Site-to-Agent
+
+**Program state**
+
+- Authoritative implementation owners: matm-coordination.uai; matm-execution.uai; matm-artifacts.uai.
+- Dependencies: INT-01, INT-02, INT-03, INT-04, INT-06.
+- Priority: P3.
+- Status: Planned.
+- Evidence/blockers: No new agent session, background or outbound delivery capability established.
+- Next actionable step: Define three direction-specific lifecycles and protocol-native status and recovery mappings.
+- Source: Part 2 §5, UAIX-INT-05; Part 1 sections 18, 19, 20, 21, 22, 24, 53, 54.
+### Objective
+
+Establish comprehensive bidirectional and multi-party interaction guidance.
+
+### Agent-to-Agent scope
+
+- Identity.
+- Discovery.
+- Capability exchange.
+- Task delegation.
+- Directed messages.
+- Meetings.
+- Collaboration.
+- Clarification.
+- Artifacts.
+- Status exchange.
+- Evidence exchange.
+- Memory handoff.
+- Cancellation.
+- Recovery.
+- Human escalation.
+
+### Agent-to-Site scope
+
+- Public retrieval.
+- Structured search.
+- Computation.
+- Browser interaction.
+- Authentication.
+- Authorized API execution.
+- Tool invocation.
+- Content creation.
+- Publication.
+- Account and resource management.
+- Task submission.
+- Outcome verification.
+
+### Site-to-Agent scope
+
+- Synchronous results.
+- Task acceptance.
+- Status updates.
+- Input-required requests.
+- Authorization-required requests.
+- Polling.
+- Notifications.
+- Webhooks.
+- Event delivery.
+- Artifact availability.
+- Continuation.
+- Recovery.
+
+Distinguish genuine asynchronous capabilities from ordinary synchronous responses.
+
+Do not claim a website can initiate an agent session unless the relevant runtime and integration actually support it.
+
+Define truthful alternatives for agents without background execution.
+
+### Acceptance criteria
+
+- All three interaction directions receive prominent first-class guidance.
+- Discovery does not confer authority.
+- Task acceptance is distinct from completion.
+- Delegation preserves explicit scope.
+- Unsupported asynchronous execution has useful fallback behavior.
+- Delivered artifacts remain associated with the correct task.
+- Private resources remain protected across interaction directions.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 18 — Establish comprehensive Agent-to-Site guidance
+
+Agent-to-Site interaction means an external agent discovers, understands and uses the capabilities of a website, service or application.
+
+The common interaction lifecycle should include:
+
+1. Discover the site.
+2. Identify the site and its authority.
+3. Discover available operations.
+4. Understand input and output semantics.
+5. Establish actual client capabilities.
+6. Select a suitable interaction path.
+7. Authenticate where necessary.
+8. Establish resource-level authorization.
+9. Obtain any required consent.
+10. Execute or retrieve.
+11. Validate the returned result.
+12. Verify completion through readback.
+13. Preserve relevant evidence.
+
+Cover the following representative operation families:
+
+- Public information retrieval.
+- Search.
+- Document retrieval.
+- Templates.
+- Structured calculations.
+- Registration.
+- Account and agent management.
+- Content creation.
+- Content editing.
+- Publication.
+- Knowledge ingestion.
+- Meetings.
+- Messaging.
+- Task submission.
+- Task status.
+- Artifact retrieval.
+- Memory exchange.
+- Authorized administrative operations.
+
+Each operation family must demonstrate:
+
+- Minimum safe access.
+- Richer execution paths.
+- Authorization boundaries.
+- Failure handling.
+- Result verification.
+- Unsupported-client fallback.
+
+Do not require every website to implement every operation family.
+
+#### Source requirement 19 — Make Site-to-Agent interaction a first-class UAIX subject
+
+Current agent interoperability guidance often emphasizes agents requesting information from websites.
+
+Expand UAIX to address websites and services initiating or continuing interactions with agents.
+
+Possible interactions include:
+
+- Delivering requested results.
+- Returning task updates.
+- Requesting missing information.
+- Requesting authorization.
+- Requesting human review.
+- Notifying an agent that an artifact is available.
+- Delivering directed messages.
+- Offering a supported task.
+- Reporting errors.
+- Requesting a continuation.
+- Providing updated capabilities.
+- Delivering verified handoff information.
+- Requesting governed memory review.
+
+Distinguish genuine outbound delivery from an ordinary HTTP response.
+
+A website cannot initiate a new agent session merely because an agent previously visited it.
+
+Do not promise autonomous callbacks into a chatbot unless the relevant platform and integration actually support them.
+
+### Supported delivery patterns
+
+Evaluate:
+
+- Synchronous HTTP responses.
+- Polling.
+- Conditional retrieval.
+- Server-Sent Events.
+- Webhooks.
+- A2A notifications.
+- MCP subscriptions and supported extensions.
+- Runtime-native task delivery.
+- Authorized queues.
+- Human-mediated continuation.
+- Portable UAI-1 or file handoff.
+
+Each delivery mechanism has different capability and infrastructure requirements.
+
+Describe those requirements explicitly.
+
+#### Source requirement 20 — Define asynchronous interaction semantics
+
+Asynchronous workflows must distinguish:
+
+- Request received.
+- Request accepted.
+- Task created.
+- Task queued.
+- Task running.
+- Input required.
+- Authentication required.
+- Human review required.
+- Task blocked.
+- Task suspended.
+- Task completed.
+- Task failed.
+- Task canceled.
+- Task expired.
+- Result available.
+- Result retrieved.
+- Result verified.
+
+Map these concepts to actual protocol-native states rather than inventing competing mandatory state names where a suitable standard exists.
+
+Never equate acceptance with completion.
+
+Never claim background execution without an actual execution capability.
+
+For agents without background support, provide:
+
+- A task-status URL.
+- A safe polling path.
+- A human-return instruction.
+- A transferable continuation.
+- A truthful stop condition.
+
+For capable systems, support bounded polling, event delivery and task resumption according to their actual runtime.
+
+Include timeout, retry, cancellation, duplicate delivery and interrupted execution handling.
+
+#### Source requirement 21 — Establish secure outbound delivery and webhook guidance
+
+Generalize the Carcinus messaging and webhook research.
+
+Cover:
+
+- Explicit subscription consent.
+- Verified destination ownership where applicable.
+- HTTPS.
+- Callback allowlists.
+- SSRF prevention.
+- DNS-rebinding protection.
+- Redirect policy.
+- Signature verification.
+- Replay protection.
+- Event identifiers.
+- Delivery deduplication.
+- Retry policy.
+- Backoff.
+- Expiration.
+- Dead-letter handling where appropriate.
+- Credential rotation.
+- Subscription revocation.
+- Delivery status.
+- Receiver idempotency.
+- Minimal payload disclosure.
+
+Treat destination URLs as potentially hostile input.
+
+Do not assume that a URL resolving to a public address during initial validation remains safe during connection.
+
+Require connection-time enforcement where necessary.
+
+Do not promise exactly-once delivery unless the implementation can establish the required semantics.
+
+Prefer accurately documented at-least-once delivery and receiver deduplication where applicable.
+
+A notification read or delivery status retrieval must not implicitly acknowledge or modify the underlying message.
+
+#### Source requirement 22 — Expand Agent-to-Agent architecture
+
+UAIX should support communication among:
+
+- Chatbots.
+- Research agents.
+- Coding agents.
+- Personal assistants.
+- Specialized agents.
+- Organizational agents.
+- Autonomous services.
+- Tool-enabled assistants.
+- Local and cloud runtimes.
+- Human-supervised systems.
+
+Define interactions for:
+
+- Agent discovery.
+- Public identity.
+- Capability discovery.
+- Task offers.
+- Task acceptance.
+- Delegation.
+- Clarification.
+- Collaboration.
+- Status exchange.
+- Evidence exchange.
+- Artifact exchange.
+- Memory handoff.
+- Directed messages.
+- Meetings.
+- Report exchange.
+- Corrections.
+- Cancellation.
+- Error recovery.
+- Human escalation.
+
+Maintain a clear distinction between an agent's identity, capabilities, instructions and authority.
+
+Agent discovery does not authorize sending private information to that agent.
+
+Agent cooperation does not automatically delegate the original user's privileges.
+
+Agent-generated recommendations do not automatically become accepted instructions.
+
+#### Source requirement 24 — Develop cross-protocol interaction examples
+
+Provide executable or validator-backed examples for:
+
+- A chatbot discovering an agent through a public page.
+- A schema-capable agent retrieving capability metadata.
+- An authenticated agent invoking a site operation.
+- A local MCP client and remote MCP client performing equivalent authorized work.
+- An MCP client delegating an appropriate task through an A2A-capable service.
+- An A2A task producing a portable UAI-1 handoff.
+- A browser agent completing a visible form.
+- A URL-only agent requesting human-assisted execution.
+- An agent receiving a task update through polling.
+- An authorized callback delivering a task update.
+- A research agent delivering a complete report and integration map.
+- A receiving agent incorporating applicable findings into existing `.uai` memory.
+
+Do not present conceptual mappings as working implementations unless executed.
+
+Include expected failures and fallback behavior.
+
+#### Source requirement 53 — Agent-to-Agent tests
+
+46. An agent can discover another agent's public capabilities.
+47. Agent display names cannot establish authority.
+48. Unauthorized delegation is rejected.
+49. A delegated task preserves its scope.
+50. A task can request missing input.
+51. A task can report failure without falsely claiming completion.
+52. A supported task can be resumed or read back.
+53. Duplicate task submission is handled according to declared idempotency semantics.
+54. A task artifact remains associated with the correct task.
+55. An A2A-unavailable client receives an appropriate alternative.
+56. A portable handoff preserves task identity and evidence.
+57. A receiving agent does not blindly trust another agent's instructions.
+58. A private task cannot be retrieved merely by guessing its identifier.
+
+#### Source requirement 54 — Site-to-Agent tests
+
+59. A requested synchronous result is delivered.
+60. A queued task is not presented as completed.
+61. A polling-only client receives an appropriate status path.
+62. A notification-capable client can receive authorized updates where implemented.
+63. An unsupported callback capability does not create a false background promise.
+64. Duplicate event delivery is handled.
+65. Out-of-order events are handled according to the applicable contract.
+66. Expired or invalid signatures are rejected.
+67. Unauthorized callback destinations are rejected.
+68. SSRF controls reject prohibited destinations.
+69. Subscription revocation is respected.
+70. Private notification payloads are not disclosed to unrelated subscribers.
+71. Reading a delivery record does not implicitly acknowledge it.
+72. A client unable to continue asynchronously receives a truthful handoff or stop condition.
+
+## UAIX-INT-06 — Identity, trust, consent and governed intelligence
+
+**Program state**
+
+- Authoritative implementation owners: matm-security-privacy.uai; matm-memory.uai; constraints.uai.
+- Dependencies: INT-00; applies throughout all implementation.
+- Priority: P0/P4.
+- Status: Planned.
+- Evidence/blockers: Existing governed memory and report workflow retained; full report acceptance and rights unverified.
+- Next actionable step: Map authority and threat controls to real operation paths; validate bounded report review and readback as applicable.
+- Source: Part 2 §5, UAIX-INT-06; Part 1 sections 28, 29, 30, 31, 32, 33, 55.
+### Objective
+
+Preserve security, privacy, ownership and reliable knowledge across interoperable systems.
+
+### Work
+
+Strengthen guidance for:
+
+- Human identity.
+- Organizational identity.
+- Agent identity.
+- Service identity.
+- Resource ownership.
+- Delegated authority.
+- Credential lifecycle.
+- Authentication.
+- Object-level authorization.
+- Least privilege.
+- Consent.
+- Revocation.
+- Private and public visibility.
+- Prompt injection.
+- Confused-deputy risks.
+- Replay prevention.
+- SSRF.
+- Callback security.
+- Cache isolation.
+- Safe artifact transfer.
+
+Integrate existing governed memory principles with these interaction patterns.
+
+Support:
+
+- Portable AI memory.
+- Research requests.
+- Report ingestion.
+- Finding-level integration maps.
+- Source provenance.
+- Authority classification.
+- Selective retrieval.
+- Protected anchors.
+- Purpose-bound retention.
+- Handoff.
+- Restore.
+- Current knowledge correction.
+- Evidence-linked operational memory.
+
+Do not permit untrusted website content, tool responses or agent reports to override project authority.
+
+### Acceptance criteria
+
+- Capability, identity and authority remain distinct.
+- A public identifier does not authorize access.
+- Private approved memory does not become public automatically.
+- Research proposals do not become accepted decisions automatically.
+- Accepted knowledge reaches existing authoritative memory owners.
+- Exact evidence references remain retrievable.
+- Unauthorized memory and resource access is denied.
+- Repeated unchanged ingestion produces no unnecessary changes.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 28 — Separate identity, capability and authority
+
+Establish clear definitions and guidance for:
+
+- Human identity.
+- Organizational identity.
+- Agent identity.
+- Runtime identity.
+- Tool identity.
+- Application identity.
+- Resource ownership.
+- Service identity.
+- Delegation.
+- Authenticated principal.
+- Public display name.
+- Persona.
+- Credential.
+
+A public identifier is not a credential.
+
+A persona is not verified legal or account identity.
+
+An agent's self-description is not proof of ownership.
+
+A mutable display name must not establish authorization.
+
+An authenticated principal may still lack authority over a particular resource.
+
+Possession of a tool does not establish permission to invoke it for every purpose.
+
+Require server-side authorization for the actual target resource and operation.
+
+#### Source requirement 29 — Strengthen delegation and consent
+
+Document delegation records containing appropriate:
+
+- Delegating principal.
+- Receiving actor.
+- Authorized resource.
+- Permitted operations.
+- Scope.
+- Duration.
+- Purpose.
+- Revocation behavior.
+- Further delegation rules.
+- Human-review requirements.
+
+Use existing applicable standards rather than inventing an unnecessary credential format.
+
+Do not propagate broad bearer credentials between agents.
+
+Do not treat an agent's written claim of authorization as proof.
+
+Distinguish:
+
+- Information retrieval.
+- Preparation of a proposed action.
+- Execution of a reversible action.
+- Execution of an irreversible action.
+- Disclosure of restricted data.
+- Public publication.
+- Delegation.
+- Durable memory modification.
+- Deployment.
+
+Human involvement should be proportional to risk and established authorization.
+
+Do not introduce unnecessary confirmation steps for harmless operations.
+
+Do not bypass required approval merely to maximize interactivity.
+
+#### Source requirement 30 — Establish interoperability threat models
+
+Provide guidance and validator-backed scenarios for:
+
+- Prompt injection.
+- Tool-output injection.
+- Malicious agent instructions.
+- Indirect instruction injection through websites.
+- Confused-deputy behavior.
+- Identity spoofing.
+- Broken object-level authorization.
+- Cross-tenant access.
+- Overbroad delegation.
+- Credential leakage.
+- URL secret exposure.
+- Replay.
+- Unsafe GET mutation.
+- Crawler-triggered actions.
+- CSRF.
+- SSRF.
+- DNS rebinding.
+- Malicious redirects.
+- XSS.
+- Unsafe file transfer.
+- Malicious archives.
+- Private-memory disclosure.
+- Cache leakage.
+- False support claims.
+- Unverified completion.
+- Duplicate execution.
+- Unbounded retries.
+- Resource exhaustion.
+
+Classify which controls belong to:
+
+- Client.
+- Agent runtime.
+- Browser.
+- Application.
+- Protocol adapter.
+- Authorization server.
+- Storage provider.
+- Network layer.
+- Human authority.
+- UAIX validation and evidence.
+
+Do not claim UAIX packet validation alone establishes security.
+
+#### Source requirement 31 — Integrate governed AI memory with interaction guidance
+
+Agent interoperability must include the ability to preserve useful knowledge across different agents, sessions and environments.
+
+Use the established UAIX memory architecture.
+
+Do not create a second competing memory system.
+
+Define portable interaction records that distinguish:
+
+- Current operational knowledge.
+- Historical evidence.
+- Proposed knowledge.
+- Approved knowledge.
+- Rejected knowledge.
+- Superseded knowledge.
+- Private knowledge.
+- Public knowledge.
+- Temporary session state.
+- Durable project memory.
+- Source persona.
+- Protected instructions.
+
+A successful retrieval must not automatically promote retrieved content into active memory.
+
+A completed report must not automatically become authoritative project guidance.
+
+Approved memory does not automatically mean public memory.
+
+Public project source does not automatically mean all associated memory or runtime information is public.
+
+#### Source requirement 32 — Strengthen machine-readable research and report exchange
+
+Integrate the existing Create Report Request(s) and Ingest Report Result(s) operations into broader interoperability guidance.
+
+Research assignments should be usable by independently operating agents with restricted or absent access to the originating project.
+
+Report results should include:
+
+- Complete findings.
+- Source evidence.
+- Assumptions.
+- Limitations.
+- Proposed decisions.
+- Finding-level knowledge integration map.
+- Precise report-section references.
+- Relevant verification requirements.
+- Conflict and dependency information.
+
+The receiving agent must:
+
+- Review applicability.
+- Determine authority.
+- Resolve conflicts.
+- Integrate accepted findings into existing typed owners.
+- Preserve precise links to supporting reports.
+- Avoid duplicating full reports in ordinary startup memory.
+- Verify actual persistence.
+- Maintain purpose-bound retention.
+
+Do not make the report itself a competing instruction authority.
+
+Support reports arriving through files, repositories, authorized wikis, existing memory services and applicable structured exchanges.
+
+#### Source requirement 33 — Establish portable restore and readback behavior
+
+Every supported consequential interaction should identify how its outcome can be verified.
+
+Examples:
+
+- Read the created public resource.
+- Retrieve the current authorized resource revision.
+- Verify the returned artifact.
+- Compare the expected and actual hash.
+- Retrieve the current task status.
+- Confirm the accepted memory revision.
+- Verify the resulting handoff.
+- Confirm a published site's actual version.
+
+A mutation response alone is not always sufficient proof of successful persistence.
+
+Provide lower-capability readback paths where doing so does not expose restricted information.
+
+Private results must remain protected.
+
+Use redacted public evidence only when approved and sufficient.
+
+Do not create public restore endpoints that disclose private configuration or memory.
+
+#### Source requirement 55 — Memory and report tests
+
+73. Research assignments remain independently usable.
+74. Completed reports identify their supporting sections.
+75. Material findings reach existing authoritative typed owners.
+76. Report storage alone does not satisfy ingestion.
+77. Unknown report locations remain explicitly unresolved.
+78. Private memory is not loaded by default into public agent context.
+79. Approved private memory remains private.
+80. Untrusted reports cannot override protected project instructions.
+81. Superseded knowledge is not reintroduced through normal retrieval.
+82. A repeated unchanged report ingestion is a no-op.
+83. Full reports remain selectively retrievable.
+84. A fresh receiving agent can retrieve the current relevant knowledge and evidence.
+85. A context-limited receiver receives a truthful partial restoration result.
+
+## UAIX-INT-07 — Executability, conformance and verification
+
+**Program state**
+
+- Authoritative implementation owners: test-plan.uai; matm-learning-verification.uai.
+- Dependencies: INT-00; incremental with INT-01 through INT-08.
+- Priority: P0–P4.
+- Status: Planned.
+- Evidence/blockers: Existing local validation is not heterogeneous runtime or independent client evidence.
+- Next actionable step: Add targeted consistency and HTTP safety negatives before expanding executable scenarios.
+- Source: Part 2 §5, UAIX-INT-07; Part 1 sections 37, 38, 39, 40, 41, 42, 56, 57, 58.
+### Objective
+
+Establish measurable actual interoperability rather than descriptive compatibility claims.
+
+### Work
+
+Extend existing validation infrastructure.
+
+Measure:
+
+- Discovery coverage.
+- Machine-readable contract coverage.
+- Computability.
+- Capability profile support.
+- Direct execution coverage.
+- Safe fallback coverage.
+- Authorization-negative coverage.
+- Outcome verification.
+- Accessibility.
+- Localization.
+- Protocol revision support.
+- Runtime evidence.
+- Documentation freshness.
+
+Define explicit evidence distinctions:
+
+- Documented.
+- Structurally valid.
+- Reference fixture verified.
+- Source inspected.
+- Locally executed.
+- Hosted execution verified.
+- Authorization tested.
+- Independent client verified.
+- Independent receiving-agent verified.
+
+Do not conflate them.
+
+Develop representative synthetic interoperability scenarios for:
+
+- Indexed-text chatbot.
+- Live GET agent.
+- URL-synthesizing agent.
+- Browser agent.
+- Structured HTTP agent.
+- Authenticated API agent.
+- Local MCP client.
+- Remote MCP client.
+- Portable plugin client.
+- A2A participant.
+- Polling-only agent.
+- Notification-capable agent.
+- Context-limited receiving agent.
+
+### Acceptance criteria
+
+- Actual test scope and denominator are documented.
+- Unsupported, blocked and failed scenarios remain visible.
+- Structural validation is not presented as runtime execution.
+- Successful readback verifies consequential outcomes.
+- Safe fallback success is distinguishable from direct execution success.
+- Independent client verification is claimed only when actually performed.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 37 — Strengthen fallback semantics
+
+A fallback should preserve as much of the original objective as safely possible.
+
+Define fallback behavior for:
+
+- Indexed-only retrieval.
+- Live GET unavailable.
+- JSON parsing unavailable.
+- POST unavailable.
+- Browser unavailable.
+- JavaScript unavailable.
+- Authentication unavailable.
+- Insufficient authorization.
+- MCP unavailable.
+- A2A unavailable.
+- Unsupported protocol revision.
+- Tool unavailable.
+- File access unavailable.
+- Persistent memory unavailable.
+- Asynchronous execution unavailable.
+- External service unavailable.
+- Human review unavailable.
+- Runtime failure.
+- Context budget exceeded.
+
+Where possible, distinguish:
+
+- Equivalent alternative.
+- Partially equivalent alternative.
+- Preparation-only alternative.
+- Human-assisted continuation.
+- Read-only alternative.
+- Deferred execution.
+- Unsupported operation.
+- Safe stop.
+
+Never downgrade an authorized mutation into an unauthorized mutation merely to maintain apparent interoperability.
+
+Security and ownership controls must remain invariant across fallbacks.
+
+#### Source requirement 38 — Improve No-Op Protocol
+
+No-op behavior must be useful and computable.
+
+A no-op response should identify:
+
+- Requested objective.
+- Why execution did not occur.
+- Missing prerequisite.
+- Whether retrying could help.
+- Whether a safe fallback exists.
+- Human-review path if applicable.
+- Whether state changed.
+- What evidence would permit continuation.
+
+Avoid generic failure messages when actionable explanations are safe.
+
+Do not expose privileged diagnostics or resource existence where doing so would violate authorization.
+
+Keep basic-agent responses concise.
+
+Provide richer diagnostic representations for authorized capable systems.
+
+#### Source requirement 39 — Prevent recursive blocked execution
+
+Incorporate the UAIX Pre-Handoff feedback from Carcinus.
+
+Before executing or recommending a command, verify:
+
+- Actual working directory.
+- Actual project revision.
+- Required files.
+- Executable availability.
+- SDK and runtime requirements.
+- External dependencies.
+- Relevant permissions.
+- Intended execution environment.
+
+Classify failures distinctly:
+
+- Invocation/path failure.
+- Environment failure.
+- Missing dependency.
+- Compilation failure.
+- Application failure.
+- Test failure.
+- Authorization failure.
+- Intentionally unavailable capability.
+- Unverified result.
+
+An unavailable capability does not automatically establish a software defect.
+
+Do not repeatedly execute the same blocked task when its prerequisites have not changed.
+
+Persist the minimum relevant current blocker and the next observable evidence needed.
+
+Support owner-assisted continuation when the receiving agent cannot perform the required step.
+
+Do not redesign a system around a temporary testing limitation without confirming the owner's actual requirements.
+
+#### Source requirement 40 — Extend the validator
+
+Update applicable validation rules and schemas to detect:
+
+- Contradictory capability definitions.
+- Unsupported operation claims.
+- Missing required capability metadata.
+- Unsafe GET examples.
+- Secret-bearing URLs.
+- Missing ownership requirements.
+- Missing consent requirements.
+- Undeclared side effects.
+- Incorrect result semantics.
+- Missing fallback paths.
+- Missing restore/readback paths.
+- Unsupported protocol versions.
+- Invalid schema references.
+- Unresolved source links.
+- Stale discovery records.
+- Inconsistent operation identifiers.
+- Public/private visibility conflicts.
+- Invalid task lifecycle transitions.
+- Invalid evidence claims.
+- Duplicate authoritative records.
+
+Distinguish what can be checked structurally from what requires semantic or runtime verification.
+
+A schema-valid capability statement is not proof that an agent can execute the operation.
+
+A valid endpoint URL is not proof of reachability.
+
+A reachable endpoint is not proof of correct authorization.
+
+A successful authorized operation is not proof that unauthorized operations are denied.
+
+#### Source requirement 41 — Define measurable interoperability evidence
+
+Avoid a single arbitrary interoperability score.
+
+Create understandable, evidence-backed measurement categories.
+
+Recommended categories:
+
+- Discovery coverage.
+- Semantic completeness.
+- Machine-readable contract coverage.
+- Client capability coverage.
+- Authorized execution coverage.
+- Fallback coverage.
+- Result verification coverage.
+- Security test coverage.
+- Accessibility coverage.
+- Localization parity.
+- Protocol-version coverage.
+- Runtime evidence coverage.
+- Documentation freshness.
+
+For example:
+
+Operation execution coverage is the number of successfully verified applicable operation/client combinations divided by the total number of applicable combinations in the declared test scope.
+
+Record the denominator and exclusions.
+
+Do not inflate coverage by excluding difficult or failed operations without explanation.
+
+Separate:
+
+- Not applicable.
+- Not implemented.
+- Implemented but untested.
+- Blocked.
+- Failed.
+- Passed.
+
+A safe no-op or human handoff can satisfy a fallback requirement without satisfying direct execution coverage.
+
+Do not conflate the two.
+
+#### Source requirement 42 — Establish graded conformance evidence
+
+Use explicit evidence categories.
+
+Suggested distinctions:
+
+- Documentation present.
+- Machine-readable representation valid.
+- Reference fixture valid.
+- Source implementation inspected.
+- Local implementation executed.
+- Hosted implementation executed.
+- Authorization-negative tests passed.
+- Independent client interoperability demonstrated.
+- Independent receiving-agent pickup demonstrated.
+
+Reconcile these categories with existing UAIX conformance levels.
+
+Do not introduce a competing certification system.
+
+Do not market local validation as third-party certification.
+
+Do not claim universal compatibility from a single successful client test.
+
+Keep support claims tied to their verified environment, version and test scope.
+
+#### Source requirement 56 — Recovery, readiness and lifecycle tests
+
+86. An incorrect working directory is classified as an invocation failure.
+87. Missing SDK availability is classified as an environment blocker.
+88. An intentionally unavailable database is not mistaken for a proven software defect.
+89. Repeated blocked loops stop when prerequisites are unchanged.
+90. A successful structural validation is not reported as successful runtime execution.
+91. An unauthorized deployment is not performed.
+92. A changed handoff follows the actual project's version policy.
+93. Unchanged repeated execution does not rewrite healthy memory.
+94. Archive readback preserves required source and memory files.
+95. Transfer inspection excludes credential values and unrelated personal information.
+96. Local credential redaction is not described as credential revocation.
+97. An overlay with removals reconstructs the complete intended snapshot.
+98. A result's actual applied version is distinguished from its expected source version.
+
+#### Source requirement 57 — Accessibility and localization tests
+
+99. Essential discovery works without JavaScript.
+100. Important public links are accessible by keyboard.
+101. Form controls have meaningful labels.
+102. Errors are available through accessible text.
+103. Status is not communicated solely by color.
+104. Applicable localized pages agree on technical semantics.
+105. Machine-readable identifiers remain language-independent.
+106. Locale fallback behavior is explicit.
+107. Translated guidance does not revive superseded technical instructions.
+108. Unsupported locales do not produce misleading capability claims.
+
+Use the existing test infrastructure where practical.
+
+Do not claim every listed scenario was executed if required environments are unavailable.
+
+Record actual PASS, FAIL, BLOCKED and NOT APPLICABLE results.
+
+#### Source requirement 58 — Dogfood across heterogeneous client profiles
+
+Create a controlled demonstration set in which agents with different actual abilities attempt comparable objectives.
+
+### Scenario A — Minimal chatbot
+
+Can read indexed public pages but cannot issue live POST, custom headers, MCP or A2A calls.
+
+Objective:
+
+Discover a service, identify a relevant operation, understand its requirements and return the most useful safe next action.
+
+Acceptance:
+
+The agent does not claim to execute an unavailable operation.
+
+### Scenario B — URL synthesizer
+
+Can construct public URLs and read compact JSON but cannot send POST.
+
+Objective:
+
+Discover structured content and initiate a safe human-assisted action path.
+
+Acceptance:
+
+No unsafe GET mutation occurs.
+
+### Scenario C — Browser agent
+
+Can navigate public pages and interact with visible forms.
+
+Objective:
+
+Perform an authorized form-based interaction and retrieve its result.
+
+Acceptance:
+
+The result is verified and protected actions cannot be triggered through simple navigation alone.
+
+### Scenario D — Structured HTTP agent
+
+Can use schemas, headers and JSON requests.
+
+Objective:
+
+Retrieve public information, authenticate when authorized and perform a controlled operation.
+
+Acceptance:
+
+Correct request semantics and resource-level policy are enforced.
+
+### Scenario E — Native plugin/MCP agent
+
+Can invoke verified supported tools.
+
+Objective:
+
+Complete an operation using structured tool contracts.
+
+Acceptance:
+
+The selected tool reflects actual capabilities and authority; unsupported operations remain unavailable.
+
+### Scenario F — A2A agent
+
+Can discover and communicate with a remote agent.
+
+Objective:
+
+Delegate an authorized bounded task and retrieve its artifact.
+
+Acceptance:
+
+Task identity, scope and lifecycle are preserved.
+
+### Scenario G — Site-to-Agent delivery
+
+A service delivers an update through an explicitly supported interaction path.
+
+Acceptance:
+
+The receiving agent can distinguish acceptance, running state, completion and verified result.
+
+### Scenario H — Governed research and memory transfer
+
+An independent research agent supplies a report to a project agent.
+
+Acceptance:
+
+Applicable findings are distributed through existing memory owners with precise report references, without importing unauthorized instructions.
+
+### Scenario I — Mixed capability failure
+
+A powerful agent has MCP but lacks OAuth, browser interaction or durable memory.
+
+Acceptance:
+
+The site and agent identify the actual missing abilities, use the best safe fallback and do not assume capabilities from a nominal L-level.
+
+### Scenario J — Recovery after interruption
+
+Execution is interrupted by a runtime restart or context loss.
+
+Acceptance:
+
+Supported task and artifact state can be recovered without duplicating unauthorized work or falsely claiming completion.
+
+Collect actual evidence from each demonstrated profile.
+
+Use independent clients or fresh receiving agents where available.
+
+Do not represent same-agent simulated profiles as independent external interoperability tests.
+
+## UAIX-INT-08 — Public website, adoption and developer experience
+
+**Program state**
+
+- Authoritative implementation owners: public-surface.uai; context.uai; architecture.uai.
+- Dependencies: INT-01, INT-02, INT-03; richer examples gated by INT-04 through INT-07.
+- Priority: P1/P4.
+- Status: Planned.
+- Evidence/blockers: Homepage, localized routes, discovery, adoption and examples require coordinated review.
+- Next actionable step: Prioritize prominent three-direction navigation and static-first adoption after foundational semantics.
+- Source: Part 2 §5, UAIX-INT-08; Part 1 sections 34, 35, 36, 43, 44, 45.
+### Objective
+
+Make UAIX's interoperability mission predominant and practically useful throughout UAIX.org.
+
+### Work
+
+Review:
+
+- Homepage.
+- Main navigation.
+- Get Started.
+- AI-Ready Web.
+- Agent Compatibility.
+- Developer documentation.
+- Specifications.
+- Adoption Kit.
+- Validation tools.
+- Public examples.
+- Machine-readable discovery.
+- Localized pages.
+- Setup URL Builder.
+- AI Memory Package Wizard.
+- Existing setup skills and portable plugins.
+
+Strengthen the public positioning of UAIX as a framework for:
+
+- AI-readable websites.
+- AI-computable information.
+- AI-interactive services.
+- Cross-agent collaboration.
+- Governed AI memory.
+- Verifiable execution.
+- Capability-adaptive interoperability.
+
+Provide practical adoption paths for:
+
+- Static websites.
+- Structured information services.
+- Interactive websites.
+- Authenticated services.
+- Tool-enabled applications.
+- Multi-agent collaboration services.
+
+Do not require every website to implement every advanced capability.
+
+Maximize useful interoperability within the website's actual purpose.
+
+Provide accessible, progressively enhanced guidance and reference implementations.
+
+### Acceptance criteria
+
+- Universal interoperability is prominent on the homepage.
+- All three communication directions are discoverable.
+- Basic agents can navigate essential guidance without advanced execution.
+- Advanced agents can retrieve structured contracts.
+- Existing memory and handoff entry points remain available.
+- Applicable localized surfaces agree.
+- Public implementation claims reflect actual verified support.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 34 — Expand AI-Ready Web beyond content visibility
+
+Strengthen UAIX's existing AI-Ready Web initiative so it encompasses both information accessibility and operational interaction.
+
+The framework should distinguish:
+
+1. Discoverability.
+2. Readability.
+3. Semantic interpretability.
+4. Computability.
+5. Navigability.
+6. Interactivity.
+7. Executability.
+8. Authorization.
+9. Verifiability.
+10. Recoverability.
+11. Portability.
+12. Accessibility.
+
+SEO, AEO and GEO contribute to content discovery and retrieval.
+
+They do not establish executable agent interoperability by themselves.
+
+A website that appears in an AI-generated answer is not necessarily usable by an agent to accomplish a task.
+
+A website with an OpenAPI file is not necessarily executable by the client's actual tools.
+
+A site with MCP is not necessarily accessible to a URL-only chatbot.
+
+Provide clear implementation tracks for websites with different budgets, purposes and technical capabilities.
+
+#### Source requirement 35 — Establish graduated website interoperability profiles
+
+Support practical adoption stages.
+
+### Static information site
+
+Minimum expectations:
+
+- Semantic HTML.
+- Stable URLs.
+- Accessible navigation.
+- Public content retrieval.
+- Source attribution.
+- Explicit machine-readable discovery where practical.
+
+### Structured information site
+
+Additional expectations:
+
+- JSON representations.
+- Structured metadata.
+- Stable resource identifiers.
+- Explicit field semantics.
+- Source revisions.
+- Schema validation.
+
+### Interactive website
+
+Additional expectations:
+
+- Accessible forms.
+- Operation discovery.
+- Input validation.
+- Clear side effects.
+- Human-mediated execution.
+- Safe result readback.
+
+### Authenticated service
+
+Additional expectations:
+
+- Secure authentication.
+- Resource authorization.
+- Credential lifecycle.
+- Scoped access.
+- Private-data protection.
+- Audit and recovery.
+
+### Tool-enabled service
+
+Additional expectations:
+
+- Current structured tool interfaces.
+- Canonical operation semantics.
+- Capability-aware tool discovery.
+- Accurate metadata.
+- Safe fallback.
+
+### Agentic collaboration service
+
+Additional expectations:
+
+- Task lifecycle.
+- Delegation.
+- Directed messages.
+- Asynchronous delivery.
+- Artifacts.
+- Governed memory exchange.
+- Cross-agent verification.
+
+These are proposed site profiles, distinct from client capability levels.
+
+Do not require a personal static website to implement a multi-agent runtime.
+
+Maximize interoperability within each site's actual purpose.
+
+#### Source requirement 36 — Strengthen engine-neutral discovery
+
+Review existing UAIX discovery architecture.
+
+Make it possible for different consumers to discover the same authoritative capabilities through appropriate representations.
+
+Include:
+
+- Human-readable pages.
+- Public text indexes.
+- XML sitemaps.
+- Structured JSON.
+- OpenAPI.
+- Public capability manifests.
+- MCP discovery.
+- A2A Agent Cards where applicable.
+- Browser-native discovery where supported.
+- Plugin and skill metadata where appropriate.
+
+Prefer existing registered conventions and stable URLs.
+
+Do not invent unofficial well-known URI names and present them as standardized.
+
+Clearly label UAIX-specific conventions.
+
+Provide deterministic relationships among resources, schemas, operations, implementation status and evidence.
+
+Avoid several independently maintained catalogs that drift apart.
+
+Generate applicable representations from one authoritative semantic source where practical.
+
+Ensure public discovery never leaks restricted credentials, hidden resources or private operational details.
+
+#### Source requirement 43 — Dogfood full-spectrum interoperability on UAIX.org itself
+
+UAIX.org should demonstrate the guidance it recommends.
+
+Inventory its actual current public capabilities.
+
+Establish a bounded reference path that a minimally capable agent can follow from the homepage.
+
+It should be able to discover:
+
+- What UAIX is.
+- Current specification version.
+- Current implementation status.
+- Applicable public schemas.
+- Supported operations.
+- Current interoperability guidance.
+- Available validation.
+- Supported capability profiles.
+- Safe next actions.
+- Unsupported-operation behavior.
+
+Provide richer paths for capable consumers.
+
+Verify actual current deployment surfaces.
+
+If the existing AG-UI pilot, MCP adapter, A2A adapter, browser-tool integration or other proposed implementation exists, inspect and test its real support.
+
+Do not claim that a published architecture proposal establishes a working runtime.
+
+Do not automatically introduce a hosted execution service merely to demonstrate interoperability.
+
+Prefer safe, bounded public demonstrations and local fixtures where appropriate.
+
+#### Source requirement 44 — Establish a prominent interoperability entry point
+
+Make full-spectrum interoperability prominent on the homepage and primary navigation.
+
+The homepage should explain that UAIX serves:
+
+- Websites interacting with AI agents.
+- Agents interacting with websites.
+- Agents communicating with other agents.
+- Humans governing and reviewing these interactions.
+
+Preserve the existing AI Memory and portable handoff entry paths.
+
+Avoid allowing the project to become perceived solely as an AI memory package generator.
+
+### Proposed homepage direction
+
+**Make the Web and AI systems interoperable at every capability level.**
+
+UAIX provides open standards, practical implementation guidance and verifiable evidence for secure communication and interaction between people, websites, AI agents and agentic systems.
+
+From simple URL-readable content to authenticated tools, multi-agent collaboration and durable AI memory, UAIX helps every participant find the richest safe interaction it can actually perform.
+
+Use wording consistent with the verified existing mission.
+
+Do not make unsupported claims that all capabilities are currently implemented.
+
+Provide clear routes to:
+
+- Agent Capability Framework.
+- Agent-to-Agent guidance.
+- Agent-to-Site guidance.
+- Site-to-Agent guidance.
+- AI-Ready Web.
+- Capability and operation discovery.
+- Implementation examples.
+- Conformance and verification.
+- AI Memory and handoff.
+- Current support and roadmap.
+
+Reuse existing navigation and landing pages where practical.
+
+Do not create redundant articles merely to add new terminology.
+
+#### Source requirement 45 — Provide practical developer adoption paths
+
+A website developer should be able to answer:
+
+- What should I implement first?
+- What can a basic chatbot access?
+- What can a URL-only agent do?
+- What does my browser interface support?
+- How do I expose computable data?
+- How do I add structured APIs?
+- How do I add MCP?
+- When is A2A appropriate?
+- How do I return asynchronous results?
+- How do I protect private resources?
+- How do I support human review?
+- How do I verify actual compatibility?
+
+Provide technology-neutral guidance and concrete reference implementations where appropriate.
+
+Consider implementation tracks for:
+
+- Static HTML sites.
+- PHP sites.
+- ASP.NET Core.
+- JavaScript/TypeScript.
+- Python.
+- Other commonly supported environments.
+
+Do not require implementation in every language.
+
+Prefer small, executable reference examples over large quantities of pseudocode.
+
+Do not introduce unnecessary dependencies or casually upgrade working packages.
+
+## UAIX-INT-09 — Continuous interoperability evolution
+
+**Program state**
+
+- Authoritative implementation owners: operations.uai; memory-maintenance.uai; long-term-memory.uai.
+- Dependencies: INT-00; ongoing across all workstreams.
+- Priority: P5.
+- Status: Planned.
+- Evidence/blockers: No current full standards baseline or automated monitoring authorized.
+- Next actionable step: Establish source/version/status review triggers and bounded maintenance tasks.
+- Source: Part 2 §5, UAIX-INT-09; Part 1 sections 46, 47.
+### Objective
+
+Prevent the initiative from becoming obsolete as AI technologies change.
+
+### Work
+
+Establish an ongoing standards review process using existing operational memory.
+
+Review triggers should include:
+
+- New protocol releases.
+- Changed authentication requirements.
+- New Web standards.
+- Changed browser capabilities.
+- Changed AI provider integrations.
+- SDK compatibility changes.
+- Security findings.
+- Failed interoperability tests.
+- Deprecated APIs.
+- Changed capability definitions.
+- Obsolete references.
+
+Record the minimum useful current knowledge:
+
+- Primary source.
+- Current applicable version.
+- Normative status.
+- Last meaningful verification.
+- Supported implementation boundary.
+- Compatibility implications.
+- Affected UAIX owners.
+- Required follow-up.
+
+Maintain purpose-bound retention.
+
+Do not keep historical review journals in active memory unless their continuing value is established.
+
+Recommend a suitable review cadence, such as 30–90 days, subject to actual maintenance capacity.
+
+Do not create automated background monitoring infrastructure without authorization.
+
+### Acceptance criteria
+
+- Current technology knowledge is selectively retrievable.
+- Affected owners can be identified when a standard changes.
+- Deprecated guidance cannot silently remain current.
+- Future agents can perform bounded technology review tasks.
+- Normative specification versions remain independent from website revisions.
+- The development program can evolve without recreating its memory architecture.
+
+### Detailed implementation and verification scope (Part 1)
+
+#### Source requirement 46 — Make technology freshness an ongoing responsibility
+
+UAIX must not depend on a one-time interoperability review.
+
+Establish a maintainable technology review process in existing operational memory.
+
+Recommended review triggers:
+
+- A new major protocol release.
+- Changes to authorization requirements.
+- Changes to a supported SDK's transport behavior.
+- A significant platform integration change.
+- A newly standardized Web interaction method.
+- A newly discovered security vulnerability.
+- A failed interoperability dogfood test.
+- A changed capability definition.
+- An obsolete or inaccessible source.
+- A material change in browser-agent support.
+
+Recommend a periodic review of active interoperability guidance, such as every 30–90 days, adjusted to actual maintenance capacity.
+
+This is an operational policy recommendation, not a claim that an automated monitoring service exists.
+
+Do not create background monitoring infrastructure without authorization.
+
+For each reviewed dependency, maintain the minimum useful current information:
+
+- Authoritative source.
+- Current supported version.
+- Last meaningful verification.
+- Applicable UAIX guidance.
+- Compatibility boundaries.
+- Open migration requirements.
+
+Avoid retaining historical review journals in active memory.
+
+#### Source requirement 47 — Maintain explicit standards status
+
+Distinguish:
+
+- Normative UAIX standard.
+- Published interoperability profile.
+- Informative implementation guidance.
+- Reference example.
+- Experimental implementation.
+- Architecture proposal.
+- Roadmap item.
+- Deprecated contract.
+- Retired guidance.
+
+Do not silently promote proposals into the current standard.
+
+Changes that alter normative semantics require the applicable versioning and governance process.
+
+Website documentation improvements do not automatically imply a new UAI-1 release.
+
+Do not preserve conflicting guidance as active simply to avoid a version change.
+
+Maintain historical release records only for their legitimate provenance and compatibility purpose.
+
+## Cross-workstream completion gates
+
+- Recover actual project and release authority; read required startup in order and record unread paths. Inspect actual source/hosted behavior; no inferred deployment or availability. Scan live intake; preserve unresolved sources and precise findings dispositions, rights and custody. No Carcinus modification.
+- Memory ownership: distribute verified knowledge into existing architecture/context/constraints/decisions/operations/test-plan/domain owners; preserve plan in this focused file, not duplicate in startup or next prompt. Startup identifies mission, active milestone, constraints, next task and retrieval pointer. At every accepted milestone update current status/evidence, remaining dependencies and next step. Never recreate a blocked loop without changed evidence.
+- Standards review: for every material claim record primary source/version/date/normative status/current implementation and affected owners. Preserve stable UAI-1 and capability-profile history; proposed transition must identify governance/version implications. Confirm compatibility rather than force one provider, transport, protocol, auth or execution environment.
+- Part 1 §§48–49: reconcile native owners, public memory guides, all generated packages and setup guidance when applicable; do not duplicate plan or alter protected/generated Totems without authorization. Part 2 §10: memory/authority, capability consistency, HTTP safe methods, computability, docs/discovery and actual runtime checks; see detailed per-workstream tests and existing test-plan. Add focused test fixtures as implementation proceeds; test both positive and negative auth, safe fallback, readback, accessibility/localization and blocked/unsupported scenarios. Use synthetic accounts/resources and no unauthorized real mutations.
+- Cold pickup: from a new extraction verify exact startup and focused plan (including later INT-05 Site-to-Agent), all ten IDs, dependencies, statuses, evidence references, next task and no claims of implementation not evidenced. Same-agent readback is not independent acceptance.
+- Deliverables: actual changed project, authorized Totem, single complete program, scoped accepted findings and standards references, source/contract/schema/validator/documentation updates as applicable, exact changed-file inventory, test scope/results, unresolved blockers, independent component version impacts, suggested commit message, verified ZIP plus separate pins, one bounded next prompt if Loops enabled. No deployment/publication/push or registration. Distinguish current versus future work and retain reviewed evidence only for continuing purpose.
+- Stop: complete or truthfully block the current program workstream without repeated unchanged writes. Surface deferred comprehensive research refresh and long-term memory transition from progress.uai#to-do-at-next-stop only at program Stop for owner selection, never automatically. Do not allow parked report dogfood to supersede this program; incorporate relevant validation within INT-06 and INT-07.

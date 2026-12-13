@@ -50,7 +50,7 @@ final class SearchController
             't' => $translate,
             'escape' => static fn (mixed $value): string => Escaper::html(is_scalar($value) ? (string) $value : ''),
         ]);
-        $titleTemplate = $translate('UAIX Search Results for "%1$s" | Universal Artificial Intelligence Exchange');
+        $titleTemplate = \Uaix\Support\InteroperabilityFoundation::brand($translate('UAIX Search Results for "%1$s" | Universal Artificial Intelligence Exchange'));
         $descriptionTemplate = $translate(
             'Search UAIX for UAI-1 documents, schemas, registry records, examples, validator guidance, '
                 . 'implementation tracks, references, news, and press assets related to %1$s.'

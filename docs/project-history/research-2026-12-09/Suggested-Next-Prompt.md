@@ -1,18 +1,18 @@
 **Feature/improvement focus**
 
-Dogfood Create Report Request(s) and Ingest Report Result(s) with realistic independent research assignments and a bounded receiving-agent review, using the structured report controls and preserved UAI-1 architecture.
+Reconcile the remaining terminology surfaces and prepare versioned INT-01/03 capability and safe URL-first contracts. Preserve the full program and current owner authority.
 
 **Code/source changes**
 
-- Verify both sender pins and actual current settings; preserve protected anchors, visibility, Loops, report originals and AIWikis custody. Select a real project research gap and explicitly confirmed recipient inputs.
-- Generate and review standalone assignment prompts with the selected count, workstream, evidence and deliverable policies. Run assignments only when separately authorized; no inaccessible dependencies or fabricated research.
-- Exercise review-only with a real complete report, then integrate only verified accepted findings if explicitly authorized. Confirm exact source sections, owner readback, conflicts, rights and unresolved dependencies. Correct only demonstrated defects in current owners or composer.
+- Recover the actual program and proposed source-scoped capability registry. Review complete applicable Carcinus reports if authorized exact sources become available. Finish the L0–L7 consumer inventory and validate compatibility mappings without silently changing published meanings.
+- Complete Advanced Intelligence current-copy migration across authored text, generated discovery, localized strings, assets and portable bundles; preserve external official titles, historical evidence, exact identifiers and legacy retrieval aliases. Reconcile all current brand surfaces and review translations.
+- Prepare a coordinated versioned safe URL-first replacement for legacy GET-Action contracts, including discovery, schemas, validators, examples and clients. Preserve safe GET/HEAD, authorized mutations, useful human fallback, readback and distinct outcome states. Do not deploy or publish.
 
 **Automated tests/checks**
 
-- Repeat actual browser interaction and clipboard checks in an authorized browser; test required inputs, all four locales, operation isolation, private data exclusion and accessibility. Compare generic URL and tailored prompt semantics without encoding local choices.
-- Run native report-operation/skill parity, report form regression, Restore, pickup, retention, intake, identity and continuation checks on the sealed package. Separately verify independent recipient completion and ingestion no-write/write boundaries; unavailable external evidence remains blocked.
+- Verify actual sender pins, protected bytes, configuration, held intake, program retrieval and continuation parity. Run Restore, pickup, retention, report and release identity gates.
+- Verify current branding in all four locales and preserve exact historical evidence. Test mixed and unknown capabilities, authority and consent boundaries, safe methods, compact outcomes and actual non-mutation/readback in authorized fixtures. Keep hosted and independent acceptance separate.
 
 **Stop condition**
 
-Stop without a new revision if no material defect or authorized report work exists. No deployment, publication, storage migration or retirement of held originals.
+Stop without repeating unchanged blockers. At a genuine interoperability-program Stop, surface .uai/progress.uai#to-do-at-next-stop for explicit owner selection. Preserve held originals and existing configuration; do not start the deferred comprehensive research refresh, migrate AIWikis, deploy or publish.

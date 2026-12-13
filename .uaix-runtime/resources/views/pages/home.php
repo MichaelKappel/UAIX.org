@@ -44,7 +44,7 @@ $card = static fn (string $label, string $title, string $detail, string $target 
     'url' => $target,
 ];
 
-$eyebrow = $homepageValue('eyebrow', $t('Universal Artificial Intelligence Exchange (UAIX)'));
+$eyebrow = \Uaix\Support\InteroperabilityFoundation::name($locale) . ' (UAIX)';
 $heroTitle = $homepageValue(
     'hero_title',
     $t('UAIX is the public evidence and handoff layer for agentic systems.')

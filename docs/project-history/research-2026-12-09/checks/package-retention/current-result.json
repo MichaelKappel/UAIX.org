@@ -1,47 +1,18 @@
 {
   "schema": "uaix.private-retention-current-result.v1",
-  "candidate": "4.52.54",
-  "parent_sha256": "70b0ebf1c9ba8d99b24a4968b640b5ff4db9ecd06d6efd1c077ac09a1028b4a1",
-  "scope": "Visible structured report-request and ingestion composer, localized controls, local task contract and regression; current undeployed skill snapshot reconciliation. No deployment.",
+  "candidate": "4.52.57",
+  "parent_sha256": "f368a4b03b8e120e8415c6cd12afd7f4c3c32140dffb29c3d4bab409e642904a",
+  "scope": "Scoped brand presentation, source-scoped proposed capabilities and interim HTTP guidance",
   "before": {
-    "file_count": 3102,
-    "payload_bytes": 115947268,
-    "historical_files": 922,
-    "historical_bytes": 48064008,
-    "historical_sha256": "53d3f03e7348b5cf8830e7f393156fabe1e9df1fc6149a178836b0f5b53e082d",
-    "historical_classes": {
-      "current_dependency": {
-        "files": 155,
-        "bytes": 5242182
-      },
-      "held_source": {
-        "files": 34,
-        "bytes": 6580904
-      },
-      "historical_manifest": {
-        "files": 50,
-        "bytes": 20964284
-      },
-      "historical_unique_or_dependency_review_pending": {
-        "files": 683,
-        "bytes": 15276638
-      }
-    },
-    "duplicate_groups": 182,
-    "duplicate_extra_copies": 218,
-    "duplicate_extra_bytes": 2988776,
-    "historical_duplicate_extra_bytes": 121780
-  },
-  "after": {
-    "file_count": 3104,
-    "payload_bytes": 116011835,
+    "file_count": 3105,
+    "payload_bytes": 116123734,
     "historical_files": 923,
-    "historical_bytes": 48068700,
-    "historical_sha256": "f6e8345da1d2b2bbff32f9139656dbc68d838b7bca3f354b4e13fbda5c3dffda",
+    "historical_bytes": 48069401,
+    "historical_sha256": "c044ac3162d59509bc01c4a2b9f6e163a272105f72507e581079415e3f28484a",
     "historical_classes": {
       "current_dependency": {
         "files": 156,
-        "bytes": 5246874
+        "bytes": 5247575
       },
       "held_source": {
         "files": 34,
@@ -58,26 +29,44 @@
     },
     "duplicate_groups": 182,
     "duplicate_extra_copies": 218,
-    "duplicate_extra_bytes": 2988776,
+    "duplicate_extra_bytes": 2988878,
+    "historical_duplicate_extra_bytes": 121780
+  },
+  "after": {
+    "file_count": 3107,
+    "payload_bytes": 116142378,
+    "historical_files": 924,
+    "historical_bytes": 48072212,
+    "historical_sha256": "6946baa25656e77290109c9f3eb1cd41a724f737e52cad484c67cec64174683f",
+    "historical_classes": {
+      "current_dependency": {
+        "files": 157,
+        "bytes": 5250386
+      },
+      "held_source": {
+        "files": 34,
+        "bytes": 6580904
+      },
+      "historical_manifest": {
+        "files": 50,
+        "bytes": 20964284
+      },
+      "historical_unique_or_dependency_review_pending": {
+        "files": 683,
+        "bytes": 15276638
+      }
+    },
+    "duplicate_groups": 182,
+    "duplicate_extra_copies": 218,
+    "duplicate_extra_bytes": 2988878,
     "historical_duplicate_extra_bytes": 121780
   },
   "startup_bytes": {
-    "before": 188774,
-    "after": 190997,
-    "records": 18
+    "after": 196389
   },
   "actual_preseal_checks": {
-    "report_ssr_native_skill": 353,
-    "offline_chromium_scenarios": 16,
-    "pickup": 192,
-    "archive_preflight": 21,
-    "intake": 8,
-    "restore_adapter": 2,
-    "actual_intake_sources": 10,
-    "stale_owner_proofs": 0,
-    "retirement_candidates": 0,
-    "retention_resolved": 166,
-    "runtime_identity": "pass"
+    "foundation": "6 legacy source identities; 8 profiles; 42 method/effect, 25 capability/authority, 20 local rendered page scenarios passed",
+    "intake": "8/8 passed"
   },
-  "limits": "Offline rendered-page browser fixture, not actual navigation or clipboard acceptance; no independent report execution/ingestion, live-origin, accessibility or complete research semantic/rights review; upstream unavailable."
+  "limits": "Partial semantic reading; no independent receiver, hosted verification, full report review, complete terminology migration or normative replacement."
 }

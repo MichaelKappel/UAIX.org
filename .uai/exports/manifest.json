@@ -42,8 +42,8 @@
     },
     {
       "path": ".uai/totem.uai",
-      "bytes": 19322,
-      "sha256": "34b0fbc3267ece1d3148d39dd5ab1c460e11838997686941c572e557142be0cb",
+      "bytes": 20890,
+      "sha256": "f19cdd919e652f9aa6ac2e5ee8febe67e742899c28f3e283d97aa849dd915cef",
       "role": "protected-source-evidence"
     }
   ],
@@ -122,8 +122,8 @@
     },
     {
       "path": ".uai/index.uai",
-      "bytes": 6770,
-      "sha256": "8f83b6903f96e573fb56745ca05388816e94d2410451eacb98e7ca6f7a6e1b45",
+      "bytes": 7238,
+      "sha256": "a99c5824e58c057866c9d7d519c1523fe1d5f53ec01a6dc8af1cbbb50f9872c2",
       "role": "current-memory",
       "retrieval_role": "startup"
     },
@@ -133,6 +133,13 @@
       "sha256": "9c000c9e831a8b2c6ced4543f248cec0ebdc5e7926305a184b8d0a65ffc09d69",
       "role": "current-memory",
       "retrieval_role": "startup"
+    },
+    {
+      "path": ".uai/interoperability-program.uai",
+      "bytes": 111507,
+      "sha256": "1fe2739ec6d2c01119d2ec092fa614e551c9b9e2bb77c57ba5b9b4d39ce923a1",
+      "role": "current-memory",
+      "retrieval_role": "focused-current-owner"
     },
     {
       "path": ".uai/long-term-memory.uai",
@@ -213,8 +220,8 @@
     },
     {
       "path": ".uai/next-recursive-prompt.uai",
-      "bytes": 6813,
-      "sha256": "d511e38dc5b7c9878ee38c86724302cd9345c1148970b46f56e52e26926af8e7",
+      "bytes": 7008,
+      "sha256": "05213d4eeb8ca1d4c7ceba48c6a418ffe90ad33d6847a89cb03efc70a8362bf1",
       "role": "current-memory",
       "retrieval_role": "startup"
     },
@@ -227,15 +234,15 @@
     },
     {
       "path": ".uai/progress.uai",
-      "bytes": 4384,
-      "sha256": "3101a9bdbe219750ac75e18c668f8e948937d02518e900d1e0919b3a48c29122",
+      "bytes": 7545,
+      "sha256": "96f7bd2428208b72cc407b05c798367a2fa917631dbc65afcaebe17089884ac8",
       "role": "current-memory",
       "retrieval_role": "startup"
     },
     {
       "path": ".uai/public-surface.uai",
-      "bytes": 21874,
-      "sha256": "dd3baa9fee24e085dfa7de455df4021472dd920f24306e760a6cc95b0cb45fd6",
+      "bytes": 22387,
+      "sha256": "9d8c19b7219cfd64bbdcd9a3db63a3f249a04ea7cf5affb864fcd092bf4e8eb3",
       "role": "current-memory",
       "retrieval_role": "focused-current-owner"
     },
@@ -283,8 +290,8 @@
     },
     {
       "path": ".uai/style.uai",
-      "bytes": 3529,
-      "sha256": "dd5496e2f4e89e5693a2d1835ef77a0e6315f2c767ee7cc8eea7c0266bac3c16",
+      "bytes": 4347,
+      "sha256": "dc7f29b07bd146541bed21c62f17c8b2f82d902d3590aa996a04b7e53ce3bc9d",
       "role": "current-memory",
       "retrieval_role": "focused-current-owner"
     },
@@ -325,8 +332,8 @@
     },
     {
       "path": ".uai/totem.uai",
-      "bytes": 19322,
-      "sha256": "34b0fbc3267ece1d3148d39dd5ab1c460e11838997686941c572e557142be0cb",
+      "bytes": 20890,
+      "sha256": "f19cdd919e652f9aa6ac2e5ee8febe67e742899c28f3e283d97aa849dd915cef",
       "role": "protected-source-evidence",
       "retrieval_role": "startup"
     },
@@ -381,6 +388,7 @@
       ".uai/deployment-memory-and-test-report.uai",
       ".uai/dotnet-nuget.uai",
       ".uai/handoff-pattern.uai",
+      ".uai/interoperability-program.uai",
       ".uai/matm-artifacts.uai",
       ".uai/matm-capabilities.uai",
       ".uai/matm-coordination.uai",
@@ -424,33 +432,33 @@
     },
     {
       "path": ".uai/exports/knowledge-graph.json",
-      "bytes": 17631,
-      "sha256": "a972bdb872a555a7e3f91ad847ace27c539be573e7206f580a4368220880cd4c"
+      "bytes": 18063,
+      "sha256": "601876f30d4cf12616c4558105e8a182fe463fcfbf93f99e45b5c9b9f7de0e8d"
     },
     {
       "path": ".uai/exports/llms-full.uai",
-      "bytes": 2745,
-      "sha256": "ccf7984e774417d304f4d5b389cb8e24523eb19146ccaf96ff147e23afff6fdf"
+      "bytes": 2847,
+      "sha256": "cf718b45052b90b9bf938da60614b0f29ff862d25ec80fa2b19298990d05e87a"
     },
     {
       "path": ".uai/exports/llms.uai",
-      "bytes": 2745,
-      "sha256": "ccf7984e774417d304f4d5b389cb8e24523eb19146ccaf96ff147e23afff6fdf"
+      "bytes": 2847,
+      "sha256": "cf718b45052b90b9bf938da60614b0f29ff862d25ec80fa2b19298990d05e87a"
     },
     {
       "path": ".uai/exports/manifest-overlay.json",
-      "bytes": 3493,
-      "sha256": "68fe8c87960243ff4c1f1b2ba64bdd5e8361a20023c6555173fb92d77765339d"
+      "bytes": 3536,
+      "sha256": "6a1020dacf3c18e40b6fb16703bea1cfeb9e29859346f5d7b0ae30d5f6322eb0"
     },
     {
       "path": ".uai/exports/package-model.json",
-      "bytes": 5411,
-      "sha256": "d1b83b9a376f4824477f22a1adff7b5514a9abac2d19477ef8c91b72f8d90f2c"
+      "bytes": 5495,
+      "sha256": "a37aeff06c5a0a8e4e13b1a5a774095034631b834a8edafd64a2e0d084526ae3"
     },
     {
       "path": "docs/project-history/research-2026-12-09/Suggested-Next-Prompt.md",
-      "bytes": 1783,
-      "sha256": "865bbc1e4e66a521fcf1810a15cee01a8a339be82977eee7477c668a49d3abbd"
+      "bytes": 1957,
+      "sha256": "881c59ee9a5871429b251d9936ed1a2be3da83b7d9889f1f4f58f86d2b8ed8f9"
     },
     {
       "path": "docs/project-history/research-2026-12-09/checks/purpose-bound-memory-4.52.40/retired-fingerprints.json",
@@ -464,8 +472,8 @@
     },
     {
       "path": "docs/project-history/research-2026-12-09/checks/pickup-isolation-4.52.42/authority-review.json",
-      "bytes": 8493,
-      "sha256": "7a9ce2b2effb9b7cdf53a705140c9e94ca1e7aeb1726494f9ea320a19979ed55"
+      "bytes": 8630,
+      "sha256": "71817bab591eb9582d8e05234a3c97dc1833603ed27d562b43bb5e50a10db424"
     },
     {
       "path": "agent-setup.txt",
